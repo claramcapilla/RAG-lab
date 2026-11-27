@@ -1,0 +1,143 @@
+
+# ============================================================
+# PYTHON
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Build y distribución
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# ============================================================
+# ENTORNOS VIRTUALES
+# ============================================================
+
+.venv
+.venv/
+venv/
+env/
+ENV/
+
+# ============================================================
+# VARIABLES DE ENTORNO Y CREDENCIALES
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+# Claves y credenciales
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ============================================================
+# CACHÉS DE PYTHON Y TESTS
+# ============================================================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.cache/
+
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# ============================================================
+# JUPYTER
+# ============================================================
+
+.ipynb_checkpoints/
+
+# ============================================================
+# MODELOS Y CACHÉS DE HUGGING FACE
+# ============================================================
+
+models/
+hf_cache/
+huggingface_cache/
+transformers_cache/
+sentence_transformers_cache/
+
+# ============================================================
+# QDRANT LOCAL
+# ============================================================
+
+qdrant_storage/
+qdrant_data/
+storage/qdrant/
+
+# ============================================================
+# DATOS CLÍNICOS Y GROUND TRUTH
+# ============================================================
+
+# Evitar subir documentos clínicos y datasets
+# potencialmente sensibles.
+
+data/input/*
+!data/input/.gitkeep
+
+data/ground_truth/*
+!data/ground_truth/.gitkeep
+
+# data/taxonomy/ no se ignora:
+# permite versionar las etiquetas clínicas.
+
+# ============================================================
+# RESULTADOS EXPERIMENTALES
+# ============================================================
+
+output/*
+!output/.gitkeep
+
+# Los scripts de eval/ sí se versionan.
+# Las gráficas generadas deben guardarse en output/.
+
+# ============================================================
+# LOGS Y ARCHIVOS TEMPORALES
+# ============================================================
+
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ============================================================
+# EDITORES
+# ============================================================
+
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+
+.cursorignore
+.cursorindexingignore
+
+# ============================================================
+# SISTEMA OPERATIVO
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+~BROMIUM/
