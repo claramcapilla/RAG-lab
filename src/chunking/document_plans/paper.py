@@ -4,18 +4,18 @@ Organiza el contenido bibliográfico, metodológico y clínico en grupos
 semánticos; las hojas del árbol indican las rutas JSON que se agrupan.
 """
 
-from chunking.chunkers.json.JSON_chunker import SplitNode
+from chunking.utilities import SplitNode
 
 DOCUMENT_PLAN_PAPER = SplitNode(
-    name="complete_document",
+    name="scientific_article_information",
     children=[
 
         # Identificación bibliográfica, clasificación y datos administrativos.
         SplitNode(
-            name="metadata",
+            name="article_bibliography_classification_and_disclosures",
             children=[
                 SplitNode(
-                    name="bibliographic_info",
+                    name="article_title_authors_and_publication",
                     children=[
                         SplitNode(
                             name="title_authors",
@@ -55,7 +55,7 @@ DOCUMENT_PLAN_PAPER = SplitNode(
                     ]
                 ),
                 SplitNode(
-                    name="article_clasification",
+                    name="article_classification_keywords_and_language",
                     children=[
                         SplitNode(
                             name="type_subtype_specialty",
@@ -95,7 +95,7 @@ DOCUMENT_PLAN_PAPER = SplitNode(
                     ]
                 ),
                 SplitNode(
-                    name="administrative_info",
+                    name="trial_registration_funding_and_disclosures",
                     children=[
                         SplitNode(
                             name="trial_funding",
@@ -121,7 +121,7 @@ DOCUMENT_PLAN_PAPER = SplitNode(
 
         # Contexto clínico del estudio y preguntas que pretende responder.
         SplitNode(
-            name="background_and_objective",
+            name="clinical_background_objectives_and_research_question",
             children=[
                 SplitNode(
                     name="clinical_background",
@@ -154,11 +154,11 @@ DOCUMENT_PLAN_PAPER = SplitNode(
 
         # Diseño, población, criterios, intervenciones, resultados y métodos.
         SplitNode(
-            name="methods",
+            name="study_design_population_interventions_and_analysis",
             children=[
                 # Diseño del estudio y características de la población incluida.
                 SplitNode(
-                    name="design",
+                    name="study_design_population_and_outcomes",
                     children=[
                         SplitNode(
                             name="design_data",
@@ -205,7 +205,7 @@ DOCUMENT_PLAN_PAPER = SplitNode(
                                 ),
                                 # Criterios que determinan qué participantes pueden incluirse.
                                 SplitNode(
-                                    name="inclusion_exclusion",
+                                    name="inclusion_exclusion_criteria",
                                     children=[
                                         SplitNode(
                                             name="inclusion_criteria",
@@ -255,7 +255,7 @@ DOCUMENT_PLAN_PAPER = SplitNode(
                 ),
                 # Análisis estadístico, seguimiento y fuentes de evidencia.
                 SplitNode(
-                    name="statistics",
+                    name="statistical_methods_followup_and_evidence_sources",
                     children=[
                         SplitNode(
                             name="statistical_follow_search",
@@ -308,7 +308,7 @@ DOCUMENT_PLAN_PAPER = SplitNode(
 
         # Hallazgos principales, de seguridad, secundarios y por subgrupos.
         SplitNode(
-            name="results",
+            name="study_results_and_subgroup_findings",
             children=[
                 SplitNode(
                     name="main_findings",
@@ -329,9 +329,15 @@ DOCUMENT_PLAN_PAPER = SplitNode(
             ]
         ),
 
+        # Secciones del documento
+        SplitNode(
+            name="document_sections",
+            fields=["document_sections"]
+        ),
+
         # Interpretación de resultados, limitaciones e implicaciones futuras.
         SplitNode(
-            name="discussion_and_implications",
+            name="interpretation_limitations_and_clinical_implications",
             children=[
                 SplitNode(
                         name="discussion",
@@ -400,7 +406,7 @@ DOCUMENT_PLAN_PAPER = SplitNode(
 
         # Entidades clínicas y datos numéricos extraídos del artículo.
         SplitNode(
-            name="clinical_entities",
+            name="extracted_clinical_entities_and_numeric_data",
             children=[
                 SplitNode(
                     name="diseases_and_conditions",
@@ -427,11 +433,11 @@ DOCUMENT_PLAN_PAPER = SplitNode(
 
         # Tablas, conclusión principal y resumen narrativo.
         SplitNode(
-            name="tables",
+            name="study_tables",
             fields=["tables"]
         ),
         SplitNode(
-            name="conclusion_summary",
+            name="main_conclusion_and_narrative_summary",
             children=[
                 SplitNode(
                     name="main_conclusion",

@@ -1,0 +1,26 @@
+
+{
+  "paths": {
+    "chunks_dir": "output/chunking/tests",
+    "output_dir": "output/indexing"
+  },
+  "collection_mode": "subspecialty",
+  "embeddings": {
+    "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "model_key": "qwen3",
+    "normalize_embeddings": true,
+    "trust_remote_code": false,
+    "document_prefix": "test"
+  },
+  "execution": {
+    "num_workers": 1,
+    "gpu_ids": [],
+    "cpu_threads": 1,
+    "embedding_batch_size": 2,
+    "cache_batch_size": 4,
+    "upsert_batch_size": 4,
+    "use_cache": true,
+    "recreate_collections": false
+  },
+  "qdrant_config": "configs/qdrant_config.json"
+}

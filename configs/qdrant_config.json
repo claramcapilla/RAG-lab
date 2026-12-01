@@ -1,0 +1,14 @@
+
+{
+  "url": "http://localhost:6333",
+  "timeout": 60,
+  "collection_prefix": "test",
+  "distance": "Cosine",
+  "payload_indexes": {
+    "doc_id": "keyword",
+    "document_type": "keyword",
+    "specialty": "keyword",
+    "subspecialty": "keyword",
+    "group_name": "keyword"
+  }
+}

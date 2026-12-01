@@ -5,21 +5,21 @@ La jerarquía agrupa campos relacionados y separa secciones conceptualmente
 distintas.
 """
 
-from chunking.chunkers.json.JSON_chunker import SplitNode
+from chunking.utilities import SplitNode
 
 DOCUMENT_PLAN_GL = SplitNode(
-    name="complete_document",
+    name="clinical_guideline_information",
     children=[
         # Identificación, procedencia, versión y público destinatario de la guía.
         SplitNode(
-            name="metadata",
+            name="guideline_metadata_and_summary",
             children=[
                 SplitNode(
                     # Identificación formal y versionado del documento.
-                    name="info_metadata",
+                    name="document_identity_and_publication",
                     children=[
                         SplitNode(
-                            name="title_info",
+                            name="schema_title_and_authorship",
                             children=[
                                 SplitNode(
                                     name="schema_document",
@@ -37,7 +37,7 @@ DOCUMENT_PLAN_GL = SplitNode(
                                 # El título, la organización y los autores se agrupan para
                                 # identificar conjuntamente quién publica la guía.
                                 SplitNode(
-                                    name="title_org_authors",
+                                    name="guideline_title_organisation_and_authors",
                                     children=[
                                         SplitNode(
                                             name="title_org",
@@ -61,7 +61,7 @@ DOCUMENT_PLAN_GL = SplitNode(
                             ]
                         ),
                         SplitNode(
-                            name="date_info",
+                            name="publication_and_extraction_details",
                             children=[
                                 SplitNode(
                                     name="info_publication",
@@ -117,7 +117,7 @@ DOCUMENT_PLAN_GL = SplitNode(
                 # Audiencia y especialidad describen a quién se dirige; la
                 # jurisdicción identifica el ámbito geográfico de aplicación.
                 SplitNode(
-                    name="audience_specialty_jurisdiction",
+                    name="intended_audience_specialty_and_jurisdiction",
                     children=[
                         SplitNode(
                             name="audience_specialty",
@@ -147,7 +147,7 @@ DOCUMENT_PLAN_GL = SplitNode(
         ),
         # Relaciona las condiciones abordadas con sus áreas terapéuticas.
         SplitNode(
-            name="scope",
+            name="clinical_scope_and_target_population",
             children=[
                 SplitNode(
                     name="conditions_areas",
@@ -185,7 +185,7 @@ DOCUMENT_PLAN_GL = SplitNode(
         ),
         # # Contenido clínico y recursos organizados por tema.
         SplitNode(
-            name="conditions",
+            name="condition_specific_guidance",
             fields=["conditions"] # Se conserva cada condición como una unidad completa.
         ),
         SplitNode(
@@ -193,12 +193,16 @@ DOCUMENT_PLAN_GL = SplitNode(
             fields=["treatment_pathways"] # Cada itinerario se mantiene completo.
         ),
         SplitNode(
+            name="document_sections",
+            fields=["document_sections"] # Cada sección se mantiene completa
+        ),
+        SplitNode(
             name="therapies_index",
             fields=["therapies_index"] # Cada entrada del índice se mantiene completa.
         ),
         # Medidas de seguridad y manejo de toxicidades e infecciones.
         SplitNode(
-            name="safety",
+            name="treatment_safety_and_risk_management",
             children=[
                 # Agrupa los distintos tipos de medidas de seguridad de la guía.
                 SplitNode(
@@ -217,11 +221,11 @@ DOCUMENT_PLAN_GL = SplitNode(
         ),
         # Recomendaciones clínicas y materiales de apoyo relacionados.
         SplitNode(
-            name="recommendations",
+            name="clinical_recommendations",
             fields=["recommendations"] # Cada recomendación se conserva como una unidad.
         ),
         SplitNode(
-            name="artifacts",
+            name="supporting_clinical_resources",
             fields=["artifacts"] # Se mantienen completos los recursos asociados.
         ),
         SplitNode(
