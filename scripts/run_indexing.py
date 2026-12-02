@@ -213,6 +213,32 @@ def append_run_log(
         )
 
 
+def save_indexing_summary(
+    output_file: Path,
+    record: dict[str, Any],
+) -> None:
+    """Guarda el resumen de una ejecución de indexing."""
+
+    output_file.parent.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
+
+    if output_file.exists():
+        raise FileExistsError(
+            f"El archivo ya existe: {output_file}. "
+            "No se sobrescribirá automáticamente."
+        )
+
+    with output_file.open("w", encoding="utf-8") as file:
+        json.dump(
+            record,
+            file,
+            ensure_ascii=False,
+            indent=2,
+        )
+
+
 # ============================================================
 # COMPROBACIÓN PREVIA DE DOCUMENTOS
 # ============================================================
@@ -221,7 +247,6 @@ def inspect_indexing_data(
     chunks_dir: Path,
     mode: str,
     prefix: str,
-    model_key: str,
 ) -> dict[str, Any]:
     """Valida los documentos antes de modificar Qdrant.
 
@@ -247,7 +272,6 @@ def inspect_indexing_data(
         chunks_dir=chunks_dir,
         mode=mode,
         prefix=prefix,
-        model_key=model_key,
     )
 
     for record in records:
@@ -475,13 +499,21 @@ def main(args: argparse.Namespace) -> None:
         output_dir / "logs" / "run_log.jsonl"
     )
 
-    prefix = qdrant_config.get(
-        "collection_prefix",
-        "umi",
+    output_name = config.get(
+        "output_name",
+        "indexing01.json",
     )
 
+    output_file = output_dir / output_name
+
+    prefix = config.get("collection_prefix")
+
+    if not isinstance(prefix, str) or not prefix.strip():
+        raise ValueError(
+            "Debes definir 'collection_prefix' en indexing_config.json "
+        )
+
     model_name = embeddings_config["model_name"]
-    model_key = embeddings_config["model_key"]
 
     upsert_batch_size = positive_int(
         execution_config.get("upsert_batch_size", 128),
@@ -543,7 +575,6 @@ def main(args: argparse.Namespace) -> None:
         chunks_dir=chunks_dir,
         mode=mode,
         prefix=prefix,
-        model_key=model_key,
     )
 
     preflight_seconds = (
@@ -642,7 +673,6 @@ def main(args: argparse.Namespace) -> None:
                 chunks_dir=chunks_dir,
                 mode=mode,
                 prefix=prefix,
-                model_key=model_key,
             )
 
             # El tamaño del lote de lectura coincide con el
@@ -782,7 +812,7 @@ def main(args: argparse.Namespace) -> None:
         "collection_mode": mode,
 
         "model_name": model_name,
-        "model_key": model_key,
+        
         "vector_size": vector_size,
 
         "gpu_ids": execution_config.get(
@@ -826,6 +856,11 @@ def main(args: argparse.Namespace) -> None:
 
     append_run_log(
         log_file=log_file,
+        record=run_record,
+    )
+
+    save_indexing_summary(
+        output_file=output_file,
         record=run_record,
     )
 

@@ -26,7 +26,7 @@ DOCUMENT_PLAN_GL = SplitNode(
                                     children=[
                                         SplitNode(
                                             name="schema_version",
-                                            fields=["metadata.schema_version"]
+                                            fields=["schema_version"]
                                         ),
                                         SplitNode(
                                             name="document_type",

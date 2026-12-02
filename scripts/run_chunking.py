@@ -732,7 +732,6 @@ def get_document_output_paths(
         / f"{doc_id}.json"
     )
 
-    # Ruta del JSON que contiene las métricas.
     metrics_path = (
         document_dir
         / "metrics"

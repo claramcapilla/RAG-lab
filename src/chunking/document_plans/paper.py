@@ -448,6 +448,10 @@ DOCUMENT_PLAN_PAPER = SplitNode(
                     fields=["narrative_summary"]
                 )
             ]
+        ),
+        SplitNode(
+            name="shchema_version",
+            fields=["schema_version"]
         )
     ]
 )

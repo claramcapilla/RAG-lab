@@ -1,13 +1,14 @@
 
 {
   "paths": {
-    "chunks_dir": "output/chunking/tests",
+    "chunks_dir": "output/chunking/tests_oncohematologia",
     "output_dir": "output/indexing"
   },
   "collection_mode": "subspecialty",
+  "collection_prefix": "exp01",
+  "output_name": "indexing01.json",
   "embeddings": {
-    "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
-    "model_key": "qwen3",
+    "model_name": "Qwen/Qwen3-Embedding-4B",
     "normalize_embeddings": true,
     "trust_remote_code": false,
     "document_prefix": "test"

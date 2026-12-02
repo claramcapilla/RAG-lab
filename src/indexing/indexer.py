@@ -199,31 +199,18 @@ def validate_document(
 # SELECCIÓN DE COLECCIONES
 # ============================================================
 
+
 def get_collection_names(
     document: dict[str, Any],
     mode: str,
     prefix: str,
-    model_key: str,
 ) -> list[str]:
     """Determina las colecciones donde se indexará un documento.
 
-    Modos disponibles
-    -----------------
-    global:
-        Todos los documentos comparten una colección.
-
-    specialty:
-        Una colección por especialidad.
-
-    subspecialty:
-        Una colección por combinación de especialidad
-        y subespecialidad.
-
-    En el modo subspecialty, un documento puede pertenecer
-    a varias colecciones si tiene varias subespecialidades.
-
-    Esto no implica recalcular sus embeddings: indexer.py
-    únicamente devuelve los destinos de cada chunk.
+    Ejemplos:
+        exp01_global
+        exp01_specialty_oncohematologia
+        exp01_subspecialty_oncohematologia_leucemia_mieloide_cronica
     """
 
     if mode not in COLLECTION_MODES:
@@ -249,20 +236,15 @@ def get_collection_names(
             f"'subspecialty' debe ser una lista en {doc_id}"
         )
 
-    # Prefijo común para identificar el modelo y el tipo
-    # de vector utilizado por la colección.
-    base = (
-        _collection_component(prefix),
-        _collection_component(model_key),
-        "dense",
-    )
+    # Identificador del conjunto de colecciones.
+    # Por ejemplo: exp01, exp02...
+    base = (_collection_component(prefix),)
 
     # --------------------------------------------------------
-    # MODO GLOBAL
+    # GLOBAL
     # --------------------------------------------------------
 
     if mode == "global":
-
         return [
             _build_collection_name(
                 *base,
@@ -271,11 +253,10 @@ def get_collection_names(
         ]
 
     # --------------------------------------------------------
-    # MODO POR ESPECIALIDAD
+    # ESPECIALIDAD
     # --------------------------------------------------------
 
     if mode == "specialty":
-
         return [
             _build_collection_name(
                 *base,
@@ -285,7 +266,7 @@ def get_collection_names(
         ]
 
     # --------------------------------------------------------
-    # MODO POR SUBESPECIALIDAD
+    # SUBESPECIALIDAD
     # --------------------------------------------------------
 
     if not subspecialty:
@@ -294,14 +275,10 @@ def get_collection_names(
             "asignadas y no puede indexarse en modo subspecialty."
         )
 
-    # Normalizar las subespecialidades y eliminar duplicados
-    # sin alterar la lista original del documento.
-    normalized_subspecialties = set()
-
-    for value in subspecialty:
-        normalized_subspecialties.add(
-            _collection_component(value)
-        )
+    normalized_subspecialties = {
+        _collection_component(value)
+        for value in subspecialty
+    }
 
     collections = [
         _build_collection_name(
@@ -313,15 +290,12 @@ def get_collection_names(
         for sub in sorted(normalized_subspecialties)
     ]
 
-    # Evitar que dos nombres diferentes terminen generando
-    # una misma colección tras la normalización/truncamiento.
     if len(collections) != len(set(collections)):
         raise ValueError(
             f"Colisión en los nombres de colección de {doc_id}"
         )
 
     return collections
-
 
 # ============================================================
 # VALIDACIÓN DE CHUNKS
@@ -422,7 +396,6 @@ def iter_index_records(
     chunks_dir: Path,
     mode: str,
     prefix: str,
-    model_key: str,
 ) -> Iterator[dict[str, Any]]:
     """Lee los resultados del chunking y genera registros indexables.
 
@@ -523,7 +496,6 @@ def iter_index_records(
             document=document,
             mode=mode,
             prefix=prefix,
-            model_key=model_key,
         )
 
         # Recuperar los metadatos comunes a todos los chunks.
