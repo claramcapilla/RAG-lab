@@ -405,10 +405,22 @@ def load_documents(settings: Settings) -> list[dict[str, Any]]:
                 print(f"Tipo de title: {type(data.get('title')).__name__}")
             raise
 
-        document_name = extract_document_name(
-            data,
-            document_type,
-        )
+        try:
+            document_name = extract_document_name(
+                data,
+                document_type,
+            )
+        except ValueError as exc:
+            if "No se encontró un nombre válido" not in str(exc):
+                raise
+
+            # Fallback: utilizar el nombre del archivo JSON
+            document_name = Path(relative_path).stem
+
+            print(
+                f"[AVISO] Documento sin nombre en el JSON. "
+                f"Se utilizará el nombre del archivo: {document_name}"
+            )
 
         specialty, subspecialty = extract_taxonomy(
             data,
