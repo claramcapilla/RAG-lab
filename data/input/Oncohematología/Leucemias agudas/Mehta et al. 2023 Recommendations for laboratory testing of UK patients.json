@@ -1,0 +1,2768 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Recommendations for laboratory testing of UK patients with acute myeloid leukaemia",
+  "organization": "British Society for Haematology (BSH)",
+  "doi": null,
+  "authors": [
+   {
+    "name": "Priyanka Mehta",
+    "role": "Corresponding author",
+    "affiliation": "University Hospitals of Bristol and Weston NHS Foundation Trust, Bristol, UK"
+   },
+   {
+    "name": "Nick Telford",
+    "role": "Equal contributor",
+    "affiliation": "Oncology Cytogenetics, The Christie NHS Foundation Trust, Manchester, UK"
+   },
+   {
+    "name": "Chris Wragg",
+    "role": "Equal contributor",
+    "affiliation": "Bristol Genetic Laboratory, North Bristol NHS Trust, Westbury on Trym, UK"
+   },
+   {
+    "name": "Richard Dillon",
+    "role": "Equal contributor",
+    "affiliation": "Cancer Genetics Laboratory, Department of Medical and Molecular Genetics, King's College, London, UK"
+   },
+   {
+    "name": "Sylvie Freeman",
+    "role": "Equal contributor",
+    "affiliation": "Institute of Immunology and Immunotherapy, University of Birmingham, Birmingham, UK"
+   },
+   {
+    "name": "Damian Finnegan",
+    "role": null,
+    "affiliation": "Department of Haematology, Belfast City Hospital, Belfast, UK"
+   },
+   {
+    "name": "Angela Hamblin",
+    "role": null,
+    "affiliation": "NIHR Oxford Biomedical Research Centre, Oxford University Hospitals NHS Foundation Trust & Genomics, Oxford, UK"
+   },
+   {
+    "name": "Mhairi Copland",
+    "role": null,
+    "affiliation": "Paul O'Gorman Leukaemia Research Centre, School of Cancer Sciences, College of Medical, Veterinary and Life Sciences, University of Glasgow, Glasgow, UK"
+   },
+   {
+    "name": "Steve Knapper",
+    "role": null,
+    "affiliation": "Department of Haematology, School of Medicine, Cardiff University, Cardiff, UK"
+   }
+  ],
+  "year": null,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Haematology",
+  "jurisdiction": "UK",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This BSH Good Practice Paper sets out laboratory investigation recommendations for UK patients with suspected or established acute myeloid leukaemia at diagnosis, during response monitoring and at relapse. It addresses sampling, morphology, flow cytometry, cytogenetic and molecular testing, measurable residual disease assessment, and investigation of possible inherited predisposition. Recommended reporting practices and turnaround times aim to support disease classification, genetic risk assessment and timely access to approved treatments defined by disease subtype or genetic findings.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "acute myeloid leukaemia (AML)",
+   "AML with defining genetic abnormalities (DGA)",
+   "AML defined by differentiation",
+   "AML with other defined genetic alterations",
+   "acute promyelocytic leukaemia (APL)",
+   "core-binding factor (CBF) AML",
+   "t(8;21)/RUNX1::RUNX1T1 AML",
+   "AML-Myelodysplasia Related (AML-MR)",
+   "AML with myelodysplasia-related changes (AMLMRC)",
+   "AML with myelodysplasia-related cytogenetic abnormalities",
+   "AML with monocytic or myelomonocytic differentiation",
+   "Acute Erythroid Leukaemia (AEL)",
+   "acute megakaryoblastic leukaemia",
+   "AML with plasmacytoid dendritic cell expansion",
+   "NPM1 mutated AML",
+   "FLT3-mutated AML",
+   "therapy-related AML",
+   "IDH-2 mutated AML",
+   "IDH-1 mutated AML",
+   "blastic plasmacytoid dendritic cell neoplasm (BPDCN)",
+   "ambiguous leukaemias",
+   "high risk MDS",
+   "MDS/AML",
+   "AML with MDS related gene mutations",
+   "AML with MDS related cytogenetic abnormalities",
+   "AML predisposition syndrome",
+   "inherited bone marrow failure disorder",
+   "Fanconi anaemia"
+  ],
+  "care_settings": [
+   "Specialist Integrated Haematological Malignancy Diagnostic Service (SIHMDS)",
+   "Flow cytometry laboratories",
+   "Specialist reference laboratories for MFC-MRD",
+   "Cytogenetics and molecular genetics laboratories",
+   "Clinical Genetics",
+   "Clinical trials"
+  ],
+  "target_population": [
+   "UK patients with suspected or confirmed AML at initial diagnosis",
+   "Patients undergoing remission or measurable residual disease assessment",
+   "Patients with suspected or confirmed relapsed AML",
+   "Patients with high risk MDS requiring investigation through the AML pathway",
+   "Older or frail patients, including those for whom best supportive care is likely to be most appropriate",
+   "Patients with suspected CNS involvement",
+   "Children and young adults without other primary genetic changes",
+   "Children with known trisomy 21",
+   "Patients with suspected inherited predisposition or potential germline findings",
+   "Patients being considered for transplantation, including transplantation from a related donor"
+  ],
+  "therapeutic_areas": [
+   "intensive induction and consolidation chemotherapy",
+   "maintenance therapy",
+   "FLT3 inhibitors",
+   "Anti-CD33 antibodydrug conjugate",
+   "liposomal daunorubicin/ cytarabine",
+   "IDH2 inhibitor",
+   "IDH1 inhibitor",
+   "BCL2 inhibitor",
+   "Smoothened inhibitor",
+   "Oral hypomethylating agent",
+   "Arsenic trioxide",
+   "all-trans-retinoic acid (ATRA)",
+   "azacitidine",
+   "low dose cytarabine",
+   "haematopoietic SCT",
+   "immunotherapy",
+   "best supportive care"
+  ]
+ },
+ "safety": {
+  "toxicities": [],
+  "prophylaxis": [],
+  "infection_management": []
+ },
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "A bone marrow aspirate and trephine biopsy should be obtained, with examination of at least 200 nucleated cells to establish an AML diagnosis.",
+   "context": "Initial diagnostic assessment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Morphology recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Morphological findings should be communicated promptly to specialist laboratory staff to guide additional investigations, particularly when APL or core-binding factor (CBF) AML with t(8;21), t(16;16) or inv(16) is suspected.",
+   "context": "Communication of initial morphological findings.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Rapid communication helps direct further laboratory testing.",
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Morphology recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Flow cytometric testing is essential for diagnosis and remission assessment, and its results require prompt reporting.",
+   "context": "Diagnostic and remission assessment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Flow cytometry recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Diagnostic reports should explicitly state whether the AML cells express CD33.",
+   "context": "Diagnostic flow cytometry reporting.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Authorisation of GO treatment requires CD33 positivity.",
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Flow cytometry recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Flow cytometric subtyping of suspected AML should take blastic plasmacytoid dendritic cell neoplasm (BPDCN) into consideration.",
+   "context": "Diagnostic immunophenotypic subtyping.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Flow cytometry recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "For flow cytometric MRD monitoring, a sample collected at diagnosis is preferred for identifying targets that can subsequently be tracked.",
+   "context": "Establishing targets for flow cytometric MRD follow-up.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Characterising aberrant leukaemic phenotypes at diagnosis informs subsequent monitoring.",
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Flow cytometry recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Cytogenetic and molecular genetic investigations are essential both at diagnosis and at relapse.",
+   "context": "Initial and relapse genetic evaluation.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Disease-specific genetic findings support diagnosis, classification and prognostic risk assessment.",
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Genetics recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "When indicated, testing for PML::RARA must be completed within 24 hours after the sample is received.",
+   "context": "Selected cases with a high suspicion of APL based on other investigations, such as morphology.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "acute promyelocytic leukaemia",
+   "source_heading": "Genetics recommendations",
+   "condition_ref": "cond_04"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Core binding factor leukaemia and FLT3 internal tandem duplication (ITD) and tyrosine kinase domain (TKD) mutations must be identified rapidly.",
+   "context": "Rapid genetic characterisation.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Prompt genetic characterisation enables timely selection of specific therapeutic interventions.",
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Genetics recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "Full conventional cytogenetic analysis must be completed within 7 days after sample receipt.",
+   "context": "Laboratory turnaround for conventional cytogenetics.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Genetics recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Molecular MRD testing should be undertaken in patients with an NPM1 mutation or CBFB::MYH11, RUNX1::RUNX1T1 or PML::RARA fusions, and should be considered for other fusion genes.",
+   "context": "Selection of patients for molecular MRD assessment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Genetics recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "A finding suspected to be germline in a cancer susceptibility gene should be prominently identified in the genetic report.",
+   "context": "Reporting potential germline findings.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Variants detected by somatic-only testing may have a germline origin; recognising familial predisposition is particularly important when a related donor is being considered for transplantation.",
+   "condition": "acute myeloid leukaemia",
+   "source_heading": "Genetics recommendations",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "therapies_index": [
+  {
+   "name": "Midostaurin",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits multiple kinase targets.",
+   "approved_indications": [
+    "NICE-recommended for newly diagnosed FLT3-mutated AML, alongside intensive induction and consolidation chemotherapy, followed by single-agent maintenance after complete response."
+   ],
+   "administration": "Combined with intensive induction and consolidation chemotherapy; subsequently given alone as maintenance after complete response.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_02",
+    "path_03"
+   ]
+  },
+  {
+   "name": "Arsenic trioxide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "NICE-recommended with all-trans-retinoic acid (ATRA) for previously untreated, low-to-intermediate risk acute promyelocytic leukaemia (APL), defined by WBC < 10x109/ml.",
+    "NICE-recommended for relapsed or refractory APL following treatment with a retinoid and chemotherapy."
+   ],
+   "administration": "Given with all-trans-retinoic acid (ATRA) for previously untreated, low-to-intermediate risk APL.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_04",
+    "path_05"
+   ]
+  },
+  {
+   "name": "all-trans-retinoic acid (ATRA)",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used with Arsenic trioxide in its NICE-recommended indication for untreated, low-to-intermediate risk APL with WBC < 10x109/ml."
+   ],
+   "administration": "Combined with Arsenic trioxide in this APL setting.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Gemtuzumab ozogamicin",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An antibody–drug conjugate directed against CD33.",
+   "approved_indications": [
+    "NICE-recommended for adults with previously untreated de novo CD33-positive AML when cytogenetics are favourable, intermediate, unsuccessful or not yet available."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "CPX-351",
+   "type": "regimen",
+   "components": [
+    "daunorubicin",
+    "cytarabine"
+   ],
+   "mechanism": "A liposomal cytotoxic combination of daunorubicin and cytarabine.",
+   "approved_indications": [
+    "NICE-recommended for adults with previously untreated therapy-related AML or AML with myelodysplasia-related changes."
+   ],
+   "administration": "Liposomal formulation.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_07",
+    "path_08"
+   ]
+  },
+  {
+   "name": "daunorubicin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of CPX-351, which is NICE-recommended for adults with untreated therapy-related AML or AML with myelodysplasia-related changes."
+   ],
+   "administration": "Included in the liposomal CPX-351 formulation.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cytarabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of CPX-351, which is NICE-recommended for adults with untreated therapy-related AML or AML with myelodysplasia-related changes.",
+    "Low dose cytarabine is combined with Glasdegib in the stated US FDA indication for newly diagnosed AML in patients unsuitable for intensive chemotherapy."
+   ],
+   "administration": "Included in liposomal CPX-351; also described at low dose in combination with Glasdegib.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Gilteritinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits FLT3.",
+   "approved_indications": [
+    "NICE-recommended for adults with relapsed or refractory FLT3-mutation-positive AML."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "Enasidenib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits IDH2.",
+   "approved_indications": [
+    "The stated US FDA indication is relapsed/refractory IDH-2 mutated AML; NICE had not assessed this therapy."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10"
+   ]
+  },
+  {
+   "name": "Ivosidenib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits IDH1.",
+   "approved_indications": [
+    "The stated US FDA indication is relapsed/refractory IDH-1 mutated AML; NICE had not assessed this therapy."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_11"
+   ]
+  },
+  {
+   "name": "Venetoclax",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits BCL2.",
+   "approved_indications": [
+    "NICE-recommended with azacitidine for newly diagnosed AML in patients unsuitable for intensive chemotherapy."
+   ],
+   "administration": "Given in combination with azacitidine.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_12"
+   ]
+  },
+  {
+   "name": "azacitidine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used with Venetoclax in its NICE-recommended indication for newly diagnosed AML in patients unsuitable for intensive chemotherapy."
+   ],
+   "administration": "Given in combination with Venetoclax.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Glasdegib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits Smoothened.",
+   "approved_indications": [
+    "The stated US FDA indication is newly diagnosed AML in patients unsuitable for intensive chemotherapy, in combination with low dose cytarabine; NICE had not assessed this therapy."
+   ],
+   "administration": "Given with low dose cytarabine.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_12"
+   ]
+  },
+  {
+   "name": "CC-486",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A hypomethylating agent.",
+   "approved_indications": [
+    "The stated US FDA indication is maintenance for adults who achieve CR/CRi after intensive induction chemotherapy and are not proceeding to haematopoietic SCT; NICE assessment was ongoing."
+   ],
+   "administration": "Oral maintenance following intensive induction chemotherapy.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_13"
+   ]
+  },
+  {
+   "name": "tagraxofusp",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "FDA- and EMA-approved as first-line treatment for BPDCN."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_14"
+   ]
+  },
+  {
+   "name": "intensive induction and consolidation chemotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Forms the combination-treatment backbone for Midostaurin in its NICE-recommended indication for newly diagnosed FLT3-mutated AML."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "MFC-MRD assessment of remission BM provides additional prognostic information after induction chemotherapy.",
+    "For NPM1-mutated cases, a PB sample at the post-course 2 time point is essential for risk stratification."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "haematopoietic SCT",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Pre-transplant MFC-MRD assessment of remission BM provides additional prognostic information."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "best supportive care",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": [
+   "cytogenetics",
+   "flow cytometry",
+   "leukaemia diagnosis",
+   "molecular genetics",
+   "myeloid leukaemia"
+  ]
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "AML",
+   "setting": "first_line",
+   "patient_population": "Patients with newly diagnosed FLT3-mutated AML receiving intensive induction chemotherapy.",
+   "biomarker_condition": "FLT3-mutated AML",
+   "decision_rules": [
+    "Rapidly identify FLT3 internal tandem duplication (ITD) and tyrosine kinase domain (TKD) mutations to support timely selection of FLT3-directed treatment."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Midostaurin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "NICE-approved in combination with intensive induction chemotherapy for newly diagnosed FLT3-mutated AML.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document identifies midostaurin as an agent incorporated into frontline intensive treatment algorithms for newly diagnosed non-APL AML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "AML",
+   "setting": "consolidation",
+   "patient_population": "Patients with newly diagnosed FLT3-mutated AML receiving intensive consolidation chemotherapy.",
+   "biomarker_condition": "FLT3-mutated AML",
+   "decision_rules": [],
+   "recommended_regimens": [
+    {
+     "name": "Midostaurin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The NICE-approved indication includes administration alongside intensive consolidation chemotherapy.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "AML",
+   "setting": "maintenance",
+   "patient_population": "Patients with newly diagnosed FLT3-mutated AML who have achieved complete response.",
+   "biomarker_condition": "FLT3-mutated AML",
+   "decision_rules": [
+    "Use the maintenance component of the approved indication after complete response."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Midostaurin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "NICE approval includes single-agent maintenance following complete response.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "Acute promyelocytic leukaemia (APL)",
+   "setting": "first_line",
+   "patient_population": "Patients with previously untreated, low-to-intermediate risk disease.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The approved untreated-disease indication specifies WBC < 10x109/ml.",
+    "When morphology or other findings strongly suggest APL, initiate PML::RARA testing rapidly; indicated testing must be available within 24 h.",
+    "If suspicion remains despite negative initial investigations, offer molecular characterisation for cryptic abnormalities, with supplementary results available within 72 h."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Arsenic trioxide",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "NICE-approved with all-trans-retinoic acid (ATRA) for untreated low-to-intermediate risk APL.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Follow-up",
+     "method": "Molecular MRD assessment of PML::RARA",
+     "interpretation": "Molecular MRD assessment should be undertaken in patients with PML::RARA fusions."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "Acute promyelocytic leukaemia (APL)",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients with relapsed or refractory disease previously treated with a retinoid and chemotherapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The approved relapsed or refractory indication applies after treatment with a retinoid and chemotherapy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Arsenic trioxide",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "NICE-approved for relapsed or refractory APL following a retinoid and chemotherapy.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Follow-up",
+     "method": "Molecular MRD assessment of PML::RARA",
+     "interpretation": "Molecular MRD assessment should be undertaken in patients with PML::RARA fusions."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "AML",
+   "setting": "first_line",
+   "patient_population": "Adults with untreated de novo CD33-positive AML whose cytogenetics are favourable, intermediate, failed or not yet available.",
+   "biomarker_condition": "CD33-positive AML; cytogenetics favourable, intermediate, failed or not yet available",
+   "decision_rules": [
+    "Treatment authorisation for GO requires CD33 positivity, which should be clearly documented in diagnostic reports.",
+    "The document places gemtuzumab ozogamicin within frontline intensive treatment algorithms for CD33-positive AML with non-adverse risk karyotype.",
+    "Partial or weak blast CD33 positivity does not preclude effectiveness; activity has been observed in CBF AMLs."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Gemtuzumab ozogamicin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "NICE-approved for untreated de novo CD33-positive AML in adults with favourable, intermediate, failed or pending cytogenetics.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Clinical effectiveness varies and correlates in part with higher CD33 expression. Drug access should follow the relevant funding criteria because UK approvals use earlier disease classifications and definitions.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "therapy-related AML",
+   "setting": "first_line",
+   "patient_population": "Adults with untreated therapy-related AML.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Determine eligibility using the relevant funding approval criteria, which rely on earlier disease classifications and definitions."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "CPX-351",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "NICE-approved for adults with untreated therapy-related AML.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "CPX-351 is described as liposomal daunorubicin/cytarabine and as an agent incorporated into frontline intensive treatment algorithms.",
+   "condition_ref": "cond_22"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "AML with myelodysplasia-related changes",
+   "setting": "first_line",
+   "patient_population": "Adults with untreated AML with myelodysplasia-related changes.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Accurate recognition of AML with myelodysplasia-related cytogenetic abnormalities supports timely selection of CPX-351.",
+    "Apply the relevant funding approval criteria rather than assuming that updated disease classifications determine access."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "CPX-351",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "NICE-approved for untreated AML with myelodysplasia-related changes in adults.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The 2022 WHO classification replaces AML with myelodysplasia-related changes with AML-Myelodysplasia Related (AML-MR), but UK drug access remains based on earlier classifications and disease definitions.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "AML",
+   "setting": "relapsed_refractory",
+   "patient_population": "Adults with relapsed or refractory FLT3-mutation-positive AML.",
+   "biomarker_condition": "FLT3-mutation-positive AML",
+   "decision_rules": [
+    "Repeat FLT3 ITD and FLT3 TKD hotspot testing at relapse to support treatment selection.",
+    "Cytogenetic and molecular genetic evaluation is required at relapse."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Gilteritinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "NICE-approved for adults with relapsed or refractory FLT3-mutation-positive AML.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "AML",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients with relapsed or refractory IDH-2 mutated AML.",
+   "biomarker_condition": "IDH-2 mutated AML",
+   "decision_rules": [],
+   "recommended_regimens": [
+    {
+     "name": "Enasidenib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Listed as a US FDA-approved option for relapsed or refractory IDH-2 mutated AML; NICE had not assessed it.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "This is an approval indication presented as background, not a stated preferred UK treatment recommendation.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "AML",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients with relapsed or refractory IDH-1 mutated AML.",
+   "biomarker_condition": "IDH-1 mutated AML",
+   "decision_rules": [],
+   "recommended_regimens": [
+    {
+     "name": "Ivosidenib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Listed as a US FDA-approved option for relapsed or refractory IDH-1 mutated AML; NICE had not assessed it.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "This is an approval indication presented as background, not a stated preferred UK treatment recommendation.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "AML",
+   "setting": "first_line",
+   "patient_population": "Patients with newly diagnosed AML who are unsuitable for intensive chemotherapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The approved combination applies when intensive chemotherapy is unsuitable."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Venetoclax",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "NICE-approved with azacitidine for newly diagnosed AML in patients unsuitable for intensive chemotherapy.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Glasdegib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Listed as a US FDA-approved treatment with low dose cytarabine for newly diagnosed AML in patients unsuitable for intensive chemotherapy; NICE had not assessed it.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The table reports approval indications rather than a comparative preference between these combinations. Glasdegib is included as regulatory background, not as a preferred UK treatment recommendation.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_13",
+   "condition": "AML",
+   "setting": "maintenance",
+   "patient_population": "Adults who have achieved CR/CRi after intensive induction chemotherapy and are not proceeding to haematopoietic SCT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The maintenance indication requires CR/CRi after intensive induction chemotherapy and no planned progression to haematopoietic SCT."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "CC-486",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Listed as a US FDA-approved maintenance treatment for adults in CR/CRi after intensive induction chemotherapy who are not proceeding to haematopoietic SCT; NICE assessment was ongoing.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The approval indication is presented as background rather than a stated preferred UK maintenance recommendation.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_14",
+   "condition": "blastic plasmacytoid dendritic cell neoplasm (BPDCN)",
+   "setting": "first_line",
+   "patient_population": "Patients with BPDCN.",
+   "biomarker_condition": null,
+   "decision_rules": [],
+   "recommended_regimens": [
+    {
+     "name": "tagraxofusp",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Mentioned as FDA- and EMA-approved first-line treatment for BPDCN.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The discussion uses CD123 expression and tagraxofusp as an example of immunophenotypic information that may be required for immunotherapy indications; it does not state a preferred UK treatment pathway.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_15",
+   "condition": "AML",
+   "setting": "palliative",
+   "patient_population": "Patients for whom best supportive care is likely to be the most appropriate treatment, including older or frail patients considered in the sampling discussion.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Peripheral blood diagnostic investigation may be suitable instead of bone marrow examination in older or frail patients, or when best supportive care is likely to be the most appropriate option."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Best supportive care is acknowledged as a potentially appropriate treatment approach."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "New AML drug approvals during 2018–21",
+   "source_heading": "INTRODUCTION — Table 1",
+   "data": {
+    "columns": [
+     "Drug",
+     "Drug class",
+     "Approved indication",
+     "NICE",
+     "FDA",
+     "EMEA"
+    ],
+    "rows": [
+     [
+      "Midostaurin",
+      "Kinase inhibitor with multiple targets",
+      "Newly diagnosed FLT3-mutated AML: combined with intensive induction and consolidation chemotherapy, followed by single-agent maintenance after complete response.",
+      "Recommended (June 2018); https://www.nice.org.uk/guidance/ta523",
+      null,
+      null
+     ],
+     [
+      "Arsenic trioxide",
+      "Inorganic compound",
+      "Acute promyelocytic leukaemia (APL): 1. Previously untreated low-to-intermediate risk disease (WBC < 10x109/ml), combined with all-trans-retinoic acid (ATRA); or 2. Relapsed or refractory disease following a retinoid and chemotherapy.",
+      "Recommended (June 2018); https://www.nice.org.uk/guidance/ta526",
+      "ü",
+      null
+     ],
+     [
+      "Gemtuzumab ozogamicin",
+      "Antibody-drug conjugate directed against CD33",
+      "Adults with previously untreated de novo CD33-positive AML and favourable or intermediate cytogenetics, or with cytogenetic testing that failed or is not yet available.",
+      "Recommended (Oct 2018); https://www.nice.org.uk/guidance/ta545",
+      null,
+      null
+     ],
+     [
+      "CPX-351",
+      "Cytotoxic formulation containing liposomal daunorubicin/cytarabine",
+      "Adults with untreated therapy-related AML or AML with myelodysplasia-related changes.",
+      "Recommended (Nov 2018); https://www.nice.org.uk/guidance/ta552",
+      null,
+      null
+     ],
+     [
+      "Gilteritinib",
+      "FLT3 inhibitor",
+      "Adults with FLT3-mutation-positive AML that is relapsed or refractory.",
+      "Recommended (Aug 2020); https://www.nice.org.uk/guidance/ta642",
+      null,
+      null
+     ],
+     [
+      "Enasidenib",
+      "IDH2 inhibitor",
+      "IDH-2 mutated AML that is relapsed/refractory.",
+      "Not assessed; reference 6",
+      null,
+      null
+     ],
+     [
+      "Ivosidenib",
+      "IDH1 inhibitor",
+      "IDH-1 mutated AML that is relapsed/refractory.",
+      "Not assessed; reference 7",
+      null,
+      null
+     ],
+     [
+      "Venetoclax",
+      "BCL2 inhibitor",
+      "Combined with azacitidine for newly diagnosed AML in patients unsuitable for intensive chemotherapy.",
+      "Recommended (Feb 2022); https://www.nice.org.uk/guidance/TA765/",
+      null,
+      null
+     ],
+     [
+      "Glasdegib",
+      "Smoothened inhibitor",
+      "Combined with low dose cytarabine for newly diagnosed AML in patients unsuitable for intensive chemotherapy.",
+      "Not assessed; reference 8",
+      null,
+      null
+     ],
+     [
+      "CC-486",
+      "Orally administered hypomethylating agent",
+      "Maintenance for adults achieving CR/CRi after intensive induction chemotherapy who will not proceed to haematopoietic SCT.",
+      "Under assessment; reference 9",
+      null,
+      null
+     ]
+    ]
+   },
+   "description": "For drugs approved by NICE, the indications reflect NICE guidance; otherwise, they reflect US FDA approval terms. EMEA denotes European Medicines Agency, NICE denotes National Institute for Health and Care Excellence, and FDA denotes US Food and Drug Administration. Although the table title specifies 2018–21, its Venetoclax entry gives Recommended (Feb 2022).",
+   "summary": "Lists new AML drugs, their classes, approved clinical indications and NICE assessment status. Several indications depend on molecular findings, CD33 expression or cytogenetic classification.",
+   "clinical_relevance": "The availability of subgroup-specific treatments makes timely genetic and immunophenotypic characterisation important for treatment access. The document also cautions that UK drug funding criteria use previous disease classifications and definitions, so the relevant approval criteria should be consulted."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Specimen requirements for AML laboratory investigations",
+   "source_heading": "FLOW CYTOMETRY — Table 2",
+   "data": {
+    "columns": [
+     "Test",
+     "Sample requirements",
+     null
+    ],
+    "rows": [
+     [
+      "Morphology (PB & BM)",
+      "At diagnosis, during follow-up and when relapse is suspected",
+      "Count at least 200 leucocytes on blood films and 500 nucleated cells on particulate marrow films."
+     ],
+     [
+      "Trephine biopsy",
+      "At diagnosis and when relapse is suspected",
+      "Use the biopsy to quantify blasts, perform immunohistochemistry and assess pre-existing or concurrent haematological findings, including fibrosis and mast cells."
+     ],
+     [
+      "Flow cytometry",
+      "Key specimen features at diagnosis, specified follow-up time points and suspected relapse",
+      "Fresh leukocytes are necessary; maintain samples at room temperature and dispatch them immediately to the flow cytometry laboratory. Prefer first-pull marrow over larger haemodilute specimens. BM clots compromise findings."
+     ],
+     [
+      null,
+      "At diagnosis or when relapse is suspected",
+      "BM is recommended, although PB may suffice to establish (1) lineage and (2) a PB blast percentage of ≥20%. With circulating blasts, PB may be used to characterise leukaemic aberrant immunophenotypes for MRD target work-up. BM: 2–5 ml in an EDTA tube. PB: 10–20 ml in an EDTA tube."
+     ],
+     [
+      null,
+      "Follow-up, including MRD assessment",
+      "BM: 2–5 ml in an EDTA tube."
+     ],
+     [
+      null,
+      "CSF when CNS involvement is suspected",
+      "A CSF volume of <2 ml is uninformative unless blast infiltration is substantial. Because CSF cells rapidly lose viability ex vivo, specimens should arrive for processing within a few hours to avoid false negative findings; collection in Transfix medium may also be considered. For patients with a cytogenetic abnormality, such as APL or CBF AML, FISH on a CSF cytospin is recommended and is preferred over molecular analysis because cell numbers are limited."
+     ],
+     [
+      "Genetics",
+      "Cytogenetics and FISH",
+      "BM is recommended, but PB may suffice when involved. Collect BM in heparinised Transport Medium supplied by the Cytogenetics laboratory or in a lithium heparin tube. Laboratory receipt should occur within 24 h."
+     ],
+     [
+      null,
+      "Rapid single-target molecular testing and myeloid gene panel analysis",
+      "BM: 2–3 ml in an EDTA tube and/or PB: 4 ml in an EDTA tube."
+     ],
+     [
+      null,
+      "Molecular fusion detection and MRD assessment",
+      "At diagnosis, BM is preferred for RNA extraction. BM: 5 ml in an EDTA tube and/or PB: 20 ml in an EDTA tube. Laboratory receipt should occur within 48 h."
+     ]
+    ]
+   },
+   "description": "BM denotes bone marrow; CNS, Central Nervous System; CSF, cerebrospinal fluid; EDTA, Ethylenediaminetetraaceticacid; FISH, Fluorescence in situ hybridisation; MRD, measurable (minimal) residual disease; PB, peripheral blood; and RNA, Ribonucleic acid. The morphology recommendations specify examination of at least 200 nucleated cells, whereas this table specifies at least 200 leucocytes in blood films and 500 nucleated cells in particulate marrow films.",
+   "summary": "Specifies specimen selection, volumes, containers, handling and transport requirements for morphology, biopsy, flow cytometry and genetic testing. It also addresses MRD sampling and CSF investigation.",
+   "clinical_relevance": "Appropriate specimen quality and prompt delivery support reliable diagnosis and MRD assessment. Haemodilution, clotting, low CSF volume and delayed CSF processing can compromise interpretation."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Antibody markers supporting diagnostic subtyping and MRD assessment",
+   "source_heading": "Diagnostic panels — Table 3",
+   "data": {
+    "columns": [
+     null,
+     "Antibody markers",
+     "Comments"
+    ],
+    "rows": [
+     [
+      "Acute megakaryoblastic leukaemia",
+      "Extended assessment includes CD41, CD61 and CD36; CD9 may additionally help.",
+      "Platelet adherence to other cells can confound CD41/CD61 interpretation. Platelets express CD42, whereas megakaryoblasts usually do not."
+     ],
+     [
+      "Blastic plasmacytoid dendritic neoplasm (BPDCN)",
+      "Extended assessment includes CD123, CD4 and CD56.",
+      "BPDCN invariably expresses CD123, CD4 and HLA-DR, and frequently expresses CD56. Almost all cases lack CD34 and CD13, helping distinguish BPDCN from AML. Consider AML with plasmacytoid dendritic cell expansion, which is associated with RUNX1 mutations."
+     ],
+     [
+      "t(8;21)",
+      "CD19, CD56, CD34, CD33",
+      "Blasts show aberrant CD19, although this is not a stable MRD marker; aberrant CD56 sometimes occurs. CD34 is typically high, CD33 may be weak, and myeloperoxidase is positive."
+     ],
+     [
+      "t(15;17)",
+      "CD117, CD34, CD11b, HLA-DR, CD33, CD13",
+      "Promyelocytes in both classical and variant forms have higher side scatter (SSC) than mononuclear cells. They express CD33, CD13, CD117 and myeloperoxidase, but lack CD34, HLA-DR and CD11b."
+     ],
+     [
+      "MRD panel",
+      "CD45 CD33 CD13 CD34 CD117 HLA-DR CD56 CD7",
+      "ELN recommends this 8-colour antibody combination at diagnosis and follow-up. Myeloid maturation/monocyte markers also matter, for example CD11b and CD14 with CD13 and HLA-DR. ‘LSC’ combinations may provide additional prognostic information, including CD34 and CD38 with aberrant ‘LSC’ markers such as CLL-1, CD45RA, CD123, CD56, CD7 and TIM-3."
+     ]
+    ]
+   },
+   "description": "MRD denotes measurable (minimal) residual disease. The footnote to the t(15;17) phenotype notes that NPM1 mutated AML blasts can likewise lack CD34, HLA-DR and CD11b while expressing CD117; however, they usually have lower side scatter and may include a monocytic component.",
+   "summary": "Outlines antibody markers and interpretive features for selected diagnostic subtypes and an MRD panel. It includes important phenotypic overlaps and marker-related limitations.",
+   "clinical_relevance": "These patterns support subtype recognition, selection of confirmatory genetic tests and identification of MRD targets. The caveats help avoid misclassification and reliance on unstable or confounded markers."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Diagnostic tests for all patients and required turnaround times",
+   "source_heading": "GENETICS — Table 4",
+   "data": {
+    "columns": [
+     "Test name",
+     "TAT (days)"
+    ],
+    "rows": [
+     [
+      "FLT3 ITD",
+      "3"
+     ],
+     [
+      "NPM1 exon 11",
+      "3"
+     ],
+     [
+      "FLT3 TKD hotspot",
+      "3"
+     ],
+     [
+      "FISH/PCR or Karyotype CBFB::MYH11 [inv16]",
+      "3"
+     ],
+     [
+      "FISH/PCR or Karyotype RUNX1::RUNX1T1 [t(8;21)]",
+      "3"
+     ],
+     [
+      "AML Karyotype",
+      "7"
+     ],
+     [
+      "KMT2A::R FISH",
+      "14"
+     ],
+     [
+      "AML NGS Panel",
+      "14"
+     ],
+     [
+      "WGS Germline and Tumour",
+      "42"
+     ]
+    ]
+   },
+   "description": "TAT denotes Turnaround time. FLT3 ITD, FLT3 TKD hotspot, AML Karyotype and AML NGS Panel must be repeated at relapse; repetition of other tests depends on the clinical circumstances. Persistent diagnostic suspicion requires exclusion of cytogenetically cryptic CBF. The minimum NGS panel listed in the table footnote comprises ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2, STAG2, U2AF1, ZRSR2, TP53, FLT3, IDH1, IDH2, DNMT3a and WT1. WGS may supplement standard-of-care investigations and may be considered during assessment of germline predisposition. The accompanying genetics discussion additionally includes CEBPA among mandatory NGS targets.",
+   "summary": "Lists baseline genetic investigations and their turnaround targets in days. Footnotes identify tests requiring repetition at relapse and define minimum panel content and the supplementary role of WGS.",
+   "clinical_relevance": "Timely genetic results support disease classification, risk stratification, access to targeted treatments and identification of molecular MRD targets."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "table",
+   "title": "Additional tests for selected diagnostic indications",
+   "source_heading": "GENETICS — Table 5",
+   "data": {
+    "columns": [
+     "Test name",
+     "Indication",
+     "TAT (days)"
+    ],
+    "rows": [
+     [
+      "FISH PML::RARA [t(15;17)]",
+      "APL suspected on morphological or flow cytometric findings.",
+      "1"
+     ],
+     [
+      "RT-PCR PML::RARA [t(15;17)]",
+      "APL suspected on morphological or flow cytometric findings.",
+      "3"
+     ],
+     [
+      "MyeChild01 FISH panel",
+      "Children and young adults without another primary genetic change.",
+      "7"
+     ],
+     [
+      "MLDS NGS panel (GATA 1)",
+      "Children with established trisomy 21.",
+      "21"
+     ],
+     [
+      "Fanconi breakage testing",
+      "Suspected Fanconi anaemia before transplant.",
+      "84"
+     ],
+     [
+      "Inherited bone marrow failure syndrome panel",
+      "Suspected familial predisposition syndrome.",
+      "84"
+     ]
+    ]
+   },
+   "description": "The MyeChild01 FISH panel comprises t(5;11)(q35;p15.5)/NUP98::NSD1, t(7;12)(q36;p13)/MNX1::ETV6 and inv (16)(p13.3q24.3)/CBFA2T3::GLIS2.",
+   "summary": "Pairs indication-specific genetic tests with turnaround targets. It covers suspected APL, selected investigations in children and young adults, trisomy 21, Fanconi anaemia and familial predisposition.",
+   "clinical_relevance": "The table supports selection and prioritisation of additional investigations according to diagnostic suspicion, age and inherited disease considerations, including pre-transplant assessment."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "table",
+   "title": "Genetic risk groups in the 2022 European Leukaemia net AML stratification",
+   "source_heading": "APPENDIX B — B.1 | 2022 European Leukaemia net risk stratification of AML by genetics",
+   "data": {
+    "columns": [
+     "Genetic group",
+     "Subsets"
+    ],
+    "rows": [
+     [
+      "Favourable",
+      "t(8;21)(q22;q22); RUNX1::RUNX1T1; inv (16)(p13.1q22) or t(16;16)(p13.1;q22); CBFB::MYH11; NPM1 mutation without FLT3-ITD; bZIP in-frame mutated CEBPA."
+     ],
+     [
+      "Intermediate",
+      "NPM1 mutation with FLT3-ITD; wild-type NPM1 with FLT3-ITD; t(9;11)(p21.3;q23.3)/MLLT3::KMT2A; cytogenetic and/or molecular findings outside the favourable and adverse categories."
+     ],
+     [
+      "Adverse",
+      "inv (3)(q21q26.2) or t(3;3)(q21;q26.2); GATA2, MECOM (EVI1); t(6;9)(p23;q34)/DEK::NUP214; t(v;11)(q23.3)/KMT2A-rearranged; t(9;22)(q34.1;q11.2)/BCR::ABL1; −5 or del(5q); −7; −17/abn(17p); complex karyotype (≥3 abnormalities) / monosomal karyotype; mutations in ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2, STAG2, U2AF1 or ZRSR2; TP53 mutation."
+     ]
+    ]
+   },
+   "description": "An initial favourable/intermediate assignment based on genetics may change during treatment in light of MRD findings.",
+   "summary": "Groups AML-associated cytogenetic and molecular findings into Favourable, Intermediate and Adverse genetic risk categories. It also notes that MRD findings can modify an initial favourable/intermediate classification.",
+   "clinical_relevance": "The document identifies ELN 2022 as the current standard-of-care framework for AML risk stratification, requiring both cytogenetic and molecular assessment."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "METHODOLOGY",
+   "content": "The paper was developed using the BSH process. BSH Good Practice Papers address topics with a limited evidence base where agreement or more consistent practice is expected to benefit patient care. The Grading of Recommendations Assessment, Development and Evaluation (GRADE) terminology was applied to evaluate evidence levels and recommendation strength."
+  },
+  {
+   "heading": "REVIEW OF THE MANUSCRIPT",
+   "content": "The BSH Guidelines Committee and BSH Haematology Oncology sounding board reviewed the manuscript, which was also made available for comments in the members section of the BSH website. Additional review involved the National Genomic Medicine Service, the Association for Clinical Genomic Science, with consultation on the genetics sections for 4 weeks from 20/09/2021, and the NCRI AML working party. Participation in review does not necessarily indicate approval or endorsement by these organisations."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "Diagnosing acute myeloid leukaemia (AML) requires clinical presentation to be considered alongside morphological, immunophenotypic and genetic investigations of blood, bone marrow and, where appropriate, cerebrospinal fluid (CSF). Recent developments include revised disease classification and risk stratification, increasing routine use of new laboratory methods, and substantial treatment-algorithm changes following approval of new agents. The revised 2022 World Health Organisation (WHO) Classification divides AML into AML with defining genetic abnormalities (DGA) and AML defined by differentiation, as referenced in Appendix A. For AML with DGA, the 20% blast requirement has been removed except for BCR::ABL1 and CEBPA mutation. The new category ‘AML with other defined genetic alterations’ accommodates new and/or uncommon subtypes that may be recognised subsequently. The International Consensus Classification (ICC) has independently revised AML classification. Both classifications give greater weight to genetics, but morphology remains important for initial diagnosis and selection of additional investigations, and is essential for emergency recognition of acute promyelocytic leukaemia (APL). The European Leukaemia Net (ELN) recommendations were updated in 2022 and represent the current standard-of-care for AML risk stratification, summarised in Appendix B. They require genetic evaluation across multiple platforms, combining cytogenetics and molecular testing, including next-generation sequencing (NGS). Relevant findings include CEBPA and TP53 mutations and mutations associated with secondary AML: ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2, STAG2, U2AF1 and ZRSR2. Since 2018, the US Food and Drug Administration (FDA) has approved ten new AML drugs; six are now approved by the National Institute for Health and Care Excellence (NICE), as outlined in Table 1. Three NICE-approved agents have entered frontline intensive treatment algorithms for newly diagnosed ‘non-APL’ AML. Their use highlights the importance of timely FLT3 mutation results for midostaurin, accurate recognition of AML with myelodysplasia-related cytogenetic abnormalities for CPX-351, and identification of CD33-positive AML with a non-adverse risk karyotype for gemtuzumab ozogamicin; GO. Increasing recognition of the prognostic implications of TP53 mutations and their interaction with cytogenetic findings makes early detection progressively more relevant to individual treatment decisions. Differences in uptake of new diagnostic methods and regional laboratory practices have produced substantial variation in access to testing and turnaround times. This paper recommends laboratory practice at AML diagnosis and relapse, including reporting times, to support prompt access throughout the UK to approved therapies selected by genetic findings and disease subgroup."
+  },
+  {
+   "heading": "Sampling considerations",
+   "content": "Patients with suspected AML should undergo a bone marrow (BM) examination comprising an aspirate and trephine biopsy. When the presenting white blood cell count is high, peripheral blood (PB) may be used for diagnostic investigations instead of BM. PB-based assessment may also suit older/frail patients or those for whom best supportive care is likely to be the most appropriate treatment. Table 2 describes the specimens needed for individual investigations. Diagnostic sampling should also address material for trials and/or biobanking; material to establish a flow cytometric or molecular measurable (minimal) residual disease (MRD) marker for later monitoring in patients treated outside trials; adequate consent; and transport arrangements. Storage of DNA and RNA is considered mandatory, while obtaining a specimen to assess leukaemia-associated immunophenotype (LAIP) is strongly recommended. NICE Improving Outcomes Guidance in 2016 recommended integrated reporting of morphology, immunophenotyping and genetics by a Specialist Integrated Haematological Malignancy Diagnostic Service (SIHMDS). The integrated report should identify the classification used to diagnose AML."
+  },
+  {
+   "heading": "Morphology",
+   "content": "Under the 2022 WHO revision, a BM or PB blast count of ≥20% is required only for AML without defining genetic abnormalities (DGA), as referenced in Appendix A. For AML with DGA, >20% blasts are not required and no specific blast threshold is set; interpretation places greater emphasis on agreement between morphology and molecular genetic findings. The 2022 International Consensus Classification of AML (ICC) suggests a lower threshold of ≥10% blasts for AML with DGA. It also proposes MDS/AML for patients with 10%–19% PB or BM blasts, including subcategories with MDS related gene mutations or MDS related cytogenetic abnormalities in patients without DGA. The 2022 WHO classification replaces AML with myelodysplasia-related changes (AMLMRC) with AML-Myelodysplasia Related (AML-MR) and revises its diagnostic criteria. Morphology alone no longer establishes AML-MR; cytogenetic criteria have changed and mutation-based diagnosis has been introduced. AML arising from MDS or MDS/MPN remains within AML-MR because of shared broader biological characteristics. Blast enumeration includes myeloblasts, monoblasts and megakaryoblasts. In AML showing monocytic or myelomonocytic differentiation, monoblasts and promonocytes count as blast equivalents, whereas abnormal monocytes do not. Acute Erythroid Leukaemia (AEL) criteria include erythroid predominance, usually >80% of BM elements, with >30% of that erythroid population being proerythroblasts. Endnote: Access to AML drugs currently approved in the UK depends on earlier classifications and disease definitions; the relevant funding approval criteria should therefore be consulted when seeking access."
+  },
+  {
+   "heading": "TA BL E 1 Summary of new drug approvals in AML (2018–21)",
+   "content": "The table summarises new AML drugs, their classes, approved indications and regulatory or NICE assessment status. For NICE-approved drugs, indications follow NICE guidance; otherwise, the indications reflect US FDA approval."
+  },
+  {
+   "heading": "Morphology recommendations",
+   "content": "AML diagnosis should include a bone marrow aspirate and trephine biopsy, with examination of at least 200 nucleated cells. Morphological findings should be communicated promptly to specialist laboratory staff to guide further investigations, particularly when APL or core-binding factor (CBF) AML is suspected. Relevant CBF abnormalities are t(8;21), t(16;16) and inv(16)."
+  },
+  {
+   "heading": "FLOW CYTOMETRY",
+   "content": "Multiparametric flow cytometry (MFC) immunophenotyping is essential at diagnosis, during remission assessment and when relapse is suspected. Suspected CNS disease requires CSF testing. Eight-colour MFC panels are standard, although newer clinical cytometers are expected to make 10-colour panels routine within the next few years. MFC-MRD analysis of remission BM adds prognostic information after induction chemotherapy and before transplantation, and may be informative at other time-points. Each SIHMDS is recommended to identify a named reference laboratory for MFC-MRD; additional standard operating procedures (SOPs) may be needed for specimens sent elsewhere. Table 2 specifies MFC specimen requirements."
+  },
+  {
+   "heading": "TA BL E 2 Sample requirements",
+   "content": "The table sets out specimen requirements for morphology, trephine biopsy, flow cytometry, cytogenetics, FISH and molecular testing. It covers diagnosis, follow-up, MRD assessment, suspected relapse and suspected CNS involvement, including sample selection, volumes, collection conditions, handling and transport."
+  },
+  {
+   "heading": "Turnaround times",
+   "content": "Urgent specimens must be delivered and notified to the laboratory in accordance with local guidance. If received before 3:30 pm, they should be processed on the same working day. Non-urgent specimens, including remission/MRD assessments, should be processed that day or the following morning, with results available <2–3 working days after receipt."
+  },
+  {
+   "heading": "Diagnostic panels",
+   "content": "Most MFC laboratories investigate suspected acute leukaemia using a two-stage panel. An initial acute leukaemia screen, such as the Euroflow ALOT combination, confirms leukaemic blasts and assesses lineage. An AML-specific panel follows immediately when appropriate. Additional extended testing may be needed for blastic plasmacytoid dendritic cell neoplasm (BPDCN), ambiguous leukaemias or acute megakaryoblastic leukaemia, as outlined in Table 3. Myeloid lineage may be assigned using myeloperoxidase positivity when ≥20% of acute leukaemic cells exceed a lymphocyte-based threshold. APL and t(8;21)/RUNX1::RUNX1T1 AML have characteristic blast immunophenotypes. Rapid reporting of these findings together with morphology can accelerate confirmatory genetic investigations. Defining aberrant leukaemic phenotypes at diagnosis supports subsequent monitoring. Both diagnostic and follow-up AML specimens must therefore be assessed with an AML MRD minimum marker set, shown in Table 3. Routine referral of diagnostic specimens to the reference MFCMRD laboratory may consequently be necessary."
+  },
+  {
+   "heading": "TA BL E 3 Antibody markers for further diagnostic subtyping and MRD",
+   "content": "The table describes antibody markers and interpretative considerations for acute megakaryoblastic leukaemia, BPDCN, t(8;21), t(15;17) and MRD panels. It also outlines relevant immunophenotypic pitfalls, differential diagnostic features and potentially prognostic marker combinations."
+  },
+  {
+   "heading": "Diagnostic panels",
+   "content": "GO treatment authorisation requires CD33 positivity. Every diagnostic and relapse AML report should clearly state whether blasts express CD33. Clinical effectiveness of GO varies and correlates partly with higher CD33 expression, but patients with partial or weak blast CD33 positivity can still benefit, as observed in CBF AMLs. MFC laboratories will have validated fluorescence thresholds for measuring the percentage of CD33-positive blasts and maintain satisfactory external quality assurance performance for this marker, for example through UK NEQAS Leukaemia Immunophenotyping Part 1. Other marker results may become necessary for future immunotherapy indications. One example is CD123 for tagraxofusp as first line treatment of BPDCN, which has FDA and EMA approval."
+  },
+  {
+   "heading": "Flow cytometric remission and MRD assessment",
+   "content": "BM specimens may be inadequate or suboptimal for assessing remission or MRD. Reports should identify this and specify the cause, such as poor cell viability, haemodilution or insufficient leukocytes. Reports should also state the blast percentage, the markers used to define blasts and whether the denominator is leukocytes or nucleated cells. Flow cytometric and morphological remission assessments sometimes disagree. Integrated SIHMDS reporting should consider technical and sampling explanations for such discrepancies. Cited studies indicate that when morphology suggests refractory disease but MFC-MRD is negative, the MFC-MRD result appears more reliable for prognosis. MFC-MRD should use a qualified assay consistent with ELN guidance. Assessment is best undertaken by a laboratory with specialist AML MFC-MRD expertise that works with genetic AML MRD laboratories to advise on test selection and interpretation. Differences in instrument settings, panels and analytical methods may reduce the prognostic value of MFC-MRD."
+  },
+  {
+   "heading": "Flow cytometry recommendations",
+   "content": "Flow cytometry is critical to diagnosis and remission assessment and requires rapid reporting. Diagnostic reports should state whether AML cells are CD33 positive. Flow cytometric diagnostic subtyping should consider blastic plasmacytoid dendritic cell neoplasm (BPDCN). For flow cytometric MRD monitoring, a diagnostic specimen is preferred so that suitable targets can be identified."
+  },
+  {
+   "heading": "GENETICS",
+   "content": "Comprehensive genetic assessment, combining cytogenetics and molecular genetics, is integral to AML diagnosis and classification, as outlined in Table 4. Identifying disease-specific abnormalities supports accurate diagnosis and prognostic risk assignment and is critical both at diagnosis and relapse. If high risk MDS, for example with a high blast count, is recognised at the initial request or later, investigations should follow the AML pathway. Routine subsequent monitoring with FISH or karyotyping is not recommended, although these methods may help resolve atypical or discordant findings from other tests or investigate suspected progression or relapse. PML::RARA testing is not mandatory in every AML case, but must be initiated rapidly when other findings, such as morphology, strongly suggest APL. When indicated, PML::RARA results must be available within 24 h. A small proportion of rearrangements are both chromosomally cryptic and undetectable by FISH. Persistent clinical suspicion should prompt an offer of molecular characterisation to identify cryptic abnormalities in difficult cases; these additional results must be available within 72 h. Rapid, accurate genetic characterisation enables timely selection of interventions based on cytogenetic subtypes, such as CBF AML and AML with myelodysplasia-related cytogenetic abnormalities, or mutations such as FLT3 and IDH1/2. Characteristic lesions also identify patients eligible for molecular residual-disease monitoring. Appropriate material for later molecular and cytogenetic investigations must be stored for every patient. With appropriate written informed consent, cell suspension, DNA and RNA should be retained at diagnosis and, where possible, at relapse. CBF-associated CBFB::MYH11 and RUNX1::RUNX1T1 should be identified within 72 h of specimen receipt using FISH, molecular characterisation or rapid karyotyping. Where CBF leukaemia remains diagnostically suspected, FISH or molecular testing must exclude cytogenetically cryptic CBFB rearrangements. Cytogenetic testing is mandatory at diagnosis and relapse. Rapid fluorescence in situ hybridisation (FISH) may supplement conventional karyotyping to identify key subtype-associated lesions promptly. Without a diagnostic finding, FISH must always be supplemented with a rapid karyotype. If karyotyping fails, SNP Microarray or FISH for del(5q), del(7q), monosomy 7 and del17p (TP53) will identify a significant proportion of myelodysplasia-related abnormalities. FISH alone may nevertheless miss multiple rare abnormalities and complex karyotype. Testing for KMT2A (MLL) rearrangement is essential, but less urgent than CBF or FLT3 testing because it is less likely to alter initial treatment. KMT2A rearrangements can be cytogenetically cryptic and constitute a disease-defining entity in the revised WHO classification; testing is therefore mandatory if no other DGA has been found. Because KMT2A has heterogeneous fusion partners, a partner-agnostic method such as ‘break-apart’ FISH is essential. An RNA-based NGS fusion panel may provide useful supplementary information. If a partner-agnostic method detects a KMT2A rearrangement, further investigation by karyotyping, metaphase FISH or molecular characterisation is essential for appropriate risk assignment. As genomically based classifications develop, broader profiling through approaches such as rapid whole genome sequencing or RNA-based NGS fusion panels will become increasingly important for AML diagnosis."
+  },
+  {
+   "heading": "TA BL E 4 Tests at diagnosis (all patients)",
+   "content": "The table lists genetic investigations at diagnosis and their turnaround times. Its notes identify tests requiring repetition at relapse, circumstances requiring exclusion of cryptic CBF abnormalities, minimum NGS panel coverage and potential supplementary use of WGS."
+  },
+  {
+   "heading": "GENETICS",
+   "content": "FLT3 internal tandem duplications (ITD) and tyrosine kinase domain (TKD) driver variants have been shown to respond to FLT3 inhibitors, making rapid detection critical. The FLT3-ITD allelic ratio (AR) is no longer needed to assign an ELN risk group. Nevertheless, reporting AR is recommended when the assay has appropriate standardisation and validation, because it supplies additional prognostic information that may be useful in some circumstances. Rapid detection of recurrent NPM1 exon 11 driver variants is not mandatory, but in practice these are often tested alongside FLT3 for prognostic purposes. NPM1 findings can also help interpret suspected APL without PML::RARA rearrangement and cases showing morphological dysplasia. NGS panel testing is mandatory for pathogenic variants in CEBPA, TP53, FLT3, IDH1, IDH2, ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2, STAG2, U2AF1, DNMT3a, WT1 and ZRSR2. These results support genomic AML classification and ELN 2022 risk stratification. UK Genetics Laboratories do not use a single standard NGS panel; commercial and in house approaches differ in panel design, enrichment and sequencing. Methods must meet the minimum practice standards and requirements of local or National testing algorithms, such as the National Genomic Test Directory for NHS England-commissioned services, while allowing adaptation to changing practice. NGS performance varies, particularly for difficult targets such as CEBPA and for FLT3 ITD quantification. Testing laboratories are responsible for robust detection of typical mutations in mandatory targets or provision of alternative quality assured single-target tests. Most AML NGS panels also include genes associated with other myeloid diagnoses. Reporting these additional genes is desirable but currently not mandatory. Rapid testing for these and other abnormalities may eventually be needed for initial therapy selection; currently this applies only within particular clinical trials, whose laboratories should provide the testing when required. Variants detected by somatic-only testing may originate in the germline. Robust identification and confirmation protocols are essential for high-actionability germline cancer predisposition genes, including RUNX1, CEBPA, DDX41, ANKRD26, ETV6 and GATA2. Laboratories must have processes to recognise and report potential germline findings in high-actionability genes detected through somatic-only sequencing. A potential germline result requires detailed clinical and family history to determine whether confirmatory testing should follow. When germline testing is indicated, a skin biopsy for cultured skin fibroblasts is required for further characterisation. Discussion with Clinical Genetics and, according to local practice, referral should be considered. Recognising familial predisposition to haematological cancer is particularly important when wider testing is needed before transplantation from a related donor. A family history should always be sought for MDS, acute leukaemia, aplastic anaemia, early-onset cancer of any type, or cancer in multiple close relatives. Personal or family histories should also address cytopenias, abnormal bleeding, skin/nail abnormalities, idiopathic liver disease, immune defects, atypical infections, lymphoedema, limb abnormalities and pulmonary fibrosis."
+  },
+  {
+   "heading": "TA BL E 5 Tests to be considered for specific diagnostic indications",
+   "content": "The table outlines indication-specific investigations and turnaround times for suspected APL, selected paediatric and young adult presentations, children with trisomy 21, suspected Fanconi anaemia before transplantation and suspected familial predisposition syndromes. It also specifies the rearrangements included in the MyeChild01 FISH panel."
+  },
+  {
+   "heading": "GENETICS",
+   "content": "Index patients reporting the relevant personal or family history should be referred to Clinical Genetics for counselling and specialist advice. Conversely, a clinical or family history suggesting an AML predisposition syndrome or inherited bone marrow failure disorder may justify germline testing upfront. This usually involves a large constitutional NGS panel. If Fanconi anaemia is suspected, functional cytogenetic assessment of sensitivity to a mutagen, such as Diepoxybutane DEB or Mitomycin C MMC, may be appropriate. Positive findings should undergo further molecular characterisation to guide broader family investigations. Whole genome sequencing (WGS) is emerging in UK clinical practice and may currently supplement standard-of-care studies. It has the potential to enhance and replace standard diagnostics. As pathways become established and expand, and turnaround times improve, WGS is likely to replace some existing testing methods. Lesions currently suitable for quantitative polymerase chain reaction (PCR) molecular MRD monitoring include NPM1 mutation, PML::RARA, and CBF and KMT2A fusion genes. Turnaround is 3–14 days. Faster reporting, for example 3–7 days, is needed for urgent samples: NPM1-mutated cases after course 2, when a PB specimen is essential for risk stratification; repeat samples following concerning findings, such as suspected molecular relapse or molecular progression; and clinically suspected relapse, for example falling counts. These assays depend on RNA, so diagnostic RNA storage is essential for accurate baseline assessment. Follow-up specimens must reach the molecular MRD laboratory within 2 days of collection. Further molecular MRD recommendations are expected in NHS England guidance. Digital droplet PCR and NGS-based molecular MRD approaches remain under investigation and are not yet recommended for routine clinical care."
+  },
+  {
+   "heading": "Genetics recommendations",
+   "content": "Cytogenetic and molecular genetic analyses are critical at both diagnosis and relapse. When indicated, PML::RARA testing must be completed within 24 hours after specimen receipt. Rapid identification of core binding factor leukaemia, FLT3 internal tandem duplication (ITD) and tyrosine kinase domain (TKD) mutations is essential. Complete conventional cytogenetic analysis is required within 7 days of receipt. Molecular MRD assessment should be undertaken for patients with an NPM1 mutation or CBFB::MYH11, RUNX1::RUNX1T1 or PML::RARA fusions, and considered for other fusion genes. A suspected germline finding in a cancer susceptibility gene should be prominently identified in the genetic report."
+  },
+  {
+   "heading": "APPENDIX A",
+   "content": "The appendix identifies the 2022 WHO classification of acute myeloid Leukaemia."
+  },
+  {
+   "heading": "APPENDIX B",
+   "content": "The appendix presents the 2022 European Leukaemia net genetic risk stratification of AML, grouping genetic subsets as Favourable, Intermediate or Adverse. Initial genetically assigned favourable/intermediate risk may change during treatment in response to MRD findings."
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "acute myeloid leukaemia",
+   "synonyms": [
+    "AML"
+   ],
+   "description": "Diagnosis integrates the clinical presentation with morphological, immunophenotypic and genetic assessment of blood, bone marrow and, where appropriate, CSF. Laboratory evaluation at diagnosis and relapse supports classification, risk assessment and access to subtype-directed treatment.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "AML with defining genetic abnormalities",
+     "distinguishing_features": "One of the two principal categories in the 2022 WHO classification."
+    },
+    {
+     "name": "AML defined by differentiation",
+     "distinguishing_features": "The other principal category in the 2022 WHO classification."
+    },
+    {
+     "name": "AML with other defined genetic alterations",
+     "distinguishing_features": "A category intended to accommodate newly recognised and/or uncommon genetically defined forms."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Bone marrow aspirate and trephine biopsy",
+     "purpose": "Establish AML and assess blasts, immunohistochemistry and evidence of a preceding or concurrent haematological disorder.",
+     "when_indicated": "Suspected AML; trephine biopsy is also indicated at suspected relapse.",
+     "interpretation": "The morphology recommendations specify examination of at least 200 nucleated cells. Table 2 specifies counting at least 200 leucocytes in blood films and 500 nucleated cells in particulate marrow films. Myeloblasts, monoblasts and megakaryoblasts contribute to the blast count."
+    },
+    {
+     "test": "Peripheral blood assessment",
+     "purpose": "Provide a possible alternative to BM-based diagnostic investigation.",
+     "when_indicated": "A high presenting white blood cell count, an older/frail patient, or a situation in which best supportive care is likely to be the most suitable treatment.",
+     "interpretation": "PB may substitute for BM in these circumstances."
+    },
+    {
+     "test": "Multiparametric flow cytometry",
+     "purpose": "Confirm leukaemic blasts, establish lineage, characterise diagnostic immunophenotypes and assess remission or suspected relapse.",
+     "when_indicated": "Diagnosis, remission assessment and suspected relapse.",
+     "interpretation": "Eight-colour panels are standard. Most MFC laboratories use an acute leukaemia screen, such as Euroflow ALOT, followed immediately by an AML-specific panel when appropriate. Extended testing may be necessary for ambiguous leukaemias, BPDCN or acute megakaryoblastic leukaemia. Urgent samples received before 3:30 pm should be reported the same working day; non-urgent samples should be processed the same day or next morning, with results available <2–3 working days after receipt."
+    },
+    {
+     "test": "Flow cytometry sample collection",
+     "purpose": "Obtain viable cells and minimise compromised immunophenotyping results.",
+     "when_indicated": "Diagnostic, follow-up and suspected-relapse sampling.",
+     "interpretation": "Send fresh leukocytes immediately at room temperature. First-pull BM is preferred to larger haemodilute samples; clots compromise assessment. BM: 2–5 ml in EDTA tube; PB: 10–20 ml in EDTA tube. BM is recommended, although PB can establish lineage and a PB blast percentage of ≥20%. Circulating blasts permit PB characterisation of diagnostic MRD targets."
+    },
+    {
+     "test": "CSF flow cytometry",
+     "purpose": "Investigate suspected CNS involvement.",
+     "when_indicated": "Clinical suspicion of CNS disease.",
+     "interpretation": "<2 ml CSF will not be informative without a major blast infiltrate. Processing should occur within a few hours of sampling because ex vivo loss of viability can produce false-negative findings; collection into Transfix medium may be considered."
+    },
+    {
+     "test": "FISH on CSF cytospin",
+     "purpose": "Assess CSF involvement in a patient with an established cytogenetic abnormality.",
+     "when_indicated": "Suspected CNS involvement in patients with abnormalities such as those associated with APL or CBF AML.",
+     "interpretation": "Recommended in this setting and preferred to molecular analysis because cell numbers are limited."
+    },
+    {
+     "test": "Conventional karyotyping",
+     "purpose": "Identify diagnostic and prognostic cytogenetic abnormalities.",
+     "when_indicated": "Mandatory at diagnosis and relapse.",
+     "interpretation": "Complete analysis is required within 7 days of sample receipt. Rapid FISH can supplement karyotyping, but a non-diagnostic FISH result must be supplemented by a rapid karyotype. BM is recommended; involved PB may suffice. Collect BM into heparinised Transport Medium or a lithium heparin tube and deliver within 24 h."
+    },
+    {
+     "test": "SNP Microarray or FISH for del(5q), del(7q), monosomy 7 and del17p (TP53)",
+     "purpose": "Recover diagnostically relevant information when karyotyping fails.",
+     "when_indicated": "Failure of conventional karyotyping.",
+     "interpretation": "These approaches detect a significant proportion of myelodysplasia-related abnormalities, but FISH alone can miss multiple rare abnormalities and complex karyotype."
+    },
+    {
+     "test": "FLT3 ITD and FLT3 TKD hotspot testing",
+     "purpose": "Rapidly identify mutations relevant to targeted treatment and risk assessment.",
+     "when_indicated": "Diagnosis and relapse.",
+     "interpretation": "The diagnostic TAT is 3 days for each test. Continue reporting FLT3-ITD allelic ratio when the assay is appropriately standardised and validated, despite its removal from ELN risk-group assignment."
+    },
+    {
+     "test": "NPM1 exon 11 testing",
+     "purpose": "Provide prognostic information and help interpret selected cases.",
+     "when_indicated": "Diagnostic testing; often performed alongside FLT3 analyses.",
+     "interpretation": "Table 4 gives a TAT of 3 days. Rapid identification is not mandated in the narrative. Results can aid interpretation of suspected APL without PML::RARA and cases showing morphological dysplasia."
+    },
+    {
+     "test": "AML NGS Panel",
+     "purpose": "Detect pathogenic variants needed for genomic classification and ELN 2022 risk assessment.",
+     "when_indicated": "Mandatory at diagnosis and repeated at relapse.",
+     "interpretation": "The narrative requires CEBPA, TP53, FLT3, IDH1, IDH2, ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2, STAG2, U2AF1, DNMT3a, WT1 and ZRSR2. Diagnostic TAT is 14 days. Laboratories must reliably detect typical mutations in mandatory targets or provide quality-assured single-target alternatives. NGS performance can vary, particularly for CEBPA and FLT3 ITD quantification. Reporting additional genes associated with other myeloid diagnoses is desirable but not mandatory."
+    },
+    {
+     "test": "KMT2A::R FISH",
+     "purpose": "Identify a disease-defining rearrangement that may be cytogenetically cryptic.",
+     "when_indicated": "Mandatory when no other DGA is identified.",
+     "interpretation": "Diagnostic TAT is 14 days. A partner-agnostic method is essential; a positive result requires further characterisation for risk categorisation."
+    },
+    {
+     "test": "WGS Germline and Tumour",
+     "purpose": "Supplement standard-of-care genetic investigations and support investigation of germline predisposition.",
+     "when_indicated": "May be used as an adjunct to standard testing and considered during germline-predisposition investigation.",
+     "interpretation": "Table 4 gives a TAT of 42 days. WGS is described as an emerging supplementary technique rather than a current replacement for standard investigations."
+    },
+    {
+     "test": "Integrated SIHMDS report",
+     "purpose": "Combine morphology, immunophenotyping and genetics into a unified diagnostic assessment.",
+     "when_indicated": "Laboratory evaluation of AML.",
+     "interpretation": "The report should identify the classification used. Remission reports should state blast percentage, the markers identifying blasts and whether the percentage denominator is leukocytes or nucleated cells. Sample inadequacy and its cause should be documented. Technical and sampling explanations should be considered when morphology and flow cytometry disagree."
+    },
+    {
+     "test": "Diagnostic material storage and MRD target characterisation",
+     "purpose": "Retain material for additional genetic studies and establish markers for subsequent monitoring.",
+     "when_indicated": "Diagnosis and, where possible, relapse, with appropriate written informed consent.",
+     "interpretation": "DNA and RNA storage is mandatory; a sample for LAIP assessment is strongly recommended. Cell suspension, DNA and RNA should be retained. Diagnostic samples may need referral to the reference MFC-MRD laboratory."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "myeloperoxidase",
+     "expected_result": "Myeloid-lineage positivity can be defined by ≥20% of acute leukaemic cells exceeding a lymphocyte-based threshold.",
+     "clinical_significance": "Supports assignment of myeloid lineage."
+    },
+    {
+     "marker": "CD33",
+     "expected_result": "Expression may be partial or weak; diagnostic and relapse reports should explicitly state whether blasts are positive.",
+     "clinical_significance": "CD33 positivity is required for GO authorisation. Higher expression partly correlates with clinical effectiveness, but partial or weak positivity does not preclude effectiveness. Laboratories should use validated fluorescence thresholds for quantifying the percentage of positive blasts and participate satisfactorily in external quality assurance."
+    },
+    {
+     "marker": "CD45 CD33 CD13 CD34 CD117 HLA-DR CD56 CD7",
+     "expected_result": null,
+     "clinical_significance": "The ELN-recommended 8-colour combination supports diagnostic and follow-up MRD assessment."
+    },
+    {
+     "marker": "CD11b, CD14 with CD13, HLA-DR",
+     "expected_result": null,
+     "clinical_significance": "These myeloid maturation/monocyte markers are also important for MRD assessment."
+    },
+    {
+     "marker": "CD34, CD38 with CLL-1, CD45RA, CD123, CD56, CD7, TIM-3",
+     "expected_result": null,
+     "clinical_significance": "Combinations incorporating these 'LSC' aberrant markers may provide additional prognostic information."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "CEBPA and TP53",
+     "technique": "NGS",
+     "clinical_significance": "Prognostically relevant mutations contribute to genetic classification and risk assessment. Early TP53 identification is increasingly relevant to individual treatment decisions, including interpretation alongside cytogenetic findings."
+    },
+    {
+     "marker": "ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2, STAG2, U2AF1, ZRSR2",
+     "technique": "NGS",
+     "clinical_significance": "These mutations are associated with secondary AML and contribute to contemporary risk stratification."
+    },
+    {
+     "marker": "FLT3 ITD and FLT3 TKD",
+     "technique": "Rapid mutation testing; NGS",
+     "clinical_significance": "Driver variants respond to FLT3 inhibitors, making rapid detection critical. FLT3-ITD allelic ratio is no longer necessary for ELN risk assignment but may provide additional prognostic information."
+    },
+    {
+     "marker": "NPM1",
+     "technique": "Exon 11 mutation analysis; quantitative PCR for MRD",
+     "clinical_significance": "Mutation status informs prognosis and identifies a molecular MRD target."
+    },
+    {
+     "marker": "IDH1 and IDH2",
+     "technique": "NGS",
+     "clinical_significance": "Specific mutations can identify patients for mutation-directed therapeutic interventions."
+    },
+    {
+     "marker": "DNMT3a and WT1",
+     "technique": "NGS",
+     "clinical_significance": "Both are included among the mandatory pathogenic-variant targets in the narrative."
+    },
+    {
+     "marker": "RUNX1, CEBPA, DDX41, ANKRD26, ETV6, GATA2",
+     "technique": "Somatic sequencing with confirmatory germline investigation when indicated",
+     "clinical_significance": "Variants detected by somatic-only testing may be germline. Laboratories require processes to identify and report potential germline findings in these high-actionability predisposition genes."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "2022 European Leukaemia net risk stratification of AML by genetics",
+     "components": [
+      "Cytogenetic abnormalities",
+      "Molecular mutation profile",
+      "MRD results during treatment"
+     ],
+     "risk_groups": [
+      {
+       "group": "Favourable",
+       "criteria": "t(8;21)(q22;q22); RUNX1::RUNX1T1; inv (16)(p13.1q22) or t(16;16)(p13.1;q22); CBFB::MYH11; mutated NPM1 without FLT3-ITD; bZIP in-frame mutated CEBPA.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Intermediate",
+       "criteria": "Mutated NPM1 with FLT3-ITD; wild-type NPM1 with FLT3-ITD; t(9;11)(p21.3;q23.3)/MLLT3::KMT2A; cytogenetic and/or molecular abnormalities not assigned to favourable or adverse groups.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Adverse",
+       "criteria": "inv (3)(q21q26.2) or t(3;3)(q21;q26.2); GATA2, MECOM (EVI1); t(6;9)(p23;q34)/ DEK::NUP214; t(v;11)(q23.3)/KMT2A-rearranged; t(9;22)(q34.1;q11.2)/ BCR::ABL1; −5 or del(5q); −7; −17/abn(17p); complex karyotype (≥3 abnormalities) / monosomal karyotype; mutated ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2, STAG2, U2AF1 or ZRSR2; mutated TP53.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "This is presented as the current standard-of-care risk framework. Initial favourable/intermediate genetic assignments may change during treatment in response to MRD findings."
+    },
+    {
+     "name": "MFC-MRD",
+     "components": [
+      "Remission BM assessment",
+      "Diagnostic LAIP characterisation",
+      "Qualified assay performed according to ELN guidelines"
+     ],
+     "risk_groups": [],
+     "interpretation": "Provides additional prognostic information after induction chemotherapy and before transplantation and may be informative at other time points. Methodological variability can reduce prognostic value. In cited studies, MFC-MRD negativity appeared more prognostically reliable when morphology suggested refractory disease."
+    }
+   ],
+   "follow_up": {
+    "schedule": "MFC-MRD is informative after induction chemotherapy and before transplantation and may be useful at other time points. Molecular MRD assays have a TAT of 3–14 days; urgent investigations may require 3–7 days.",
+    "recommended_tests": [
+     "Use a qualified MFC-MRD assay according to ELN guidance, preferably in a specialist AML MFC-MRD laboratory coordinating with genetic MRD laboratories.",
+     "For flow cytometric follow-up, including MRD, obtain BM: 2–5 ml in EDTA tube; a diagnostic sample is preferred for identifying trackable targets.",
+     "Perform molecular MRD assessment for NPM1 mutation, CBFB::MYH11, RUNX1::RUNX1T1 and PML::RARA; consider assessment for other fusion genes, including KMT2A fusion genes suitable for quantitative PCR.",
+     "Retain diagnostic RNA to establish a reliable molecular baseline. For molecular fusion detection and MRD assessment, BM: 5 ml in EDTA tube and/or PB: 20 ml in EDTA tube; samples should reach the laboratory within 48 h, also expressed as within 2 days of sampling.",
+     "Request urgent molecular MRD assessment after a concerning previous result or when clinical relapse is suspected, for example because counts are falling.",
+     "Do not routinely monitor with FISH or karyotyping; these may help resolve atypical or discordant findings or investigate suspected progression or relapse.",
+     "Repeat cytogenetic analysis, FLT3 ITD, FLT3 TKD hotspot and AML NGS Panel testing at relapse; repeat other investigations according to the clinical situation.",
+     "Digital droplet PCR and NGS-based molecular MRD approaches remain investigational and are not yet recommended for routine clinical care."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "AML with defining genetic abnormalities",
+   "synonyms": [
+    "AML with DGA"
+   ],
+   "description": "The 2022 WHO classification recognises a genetically defined AML category in which the usual 20% blast requirement is generally removed.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "AML with other defined genetic alterations",
+     "distinguishing_features": "Accommodates new and/or uncommon genetically defined AML forms."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Morphological assessment correlated with molecular genetic studies",
+     "purpose": "Establish the relationship between the blast findings and a defining genetic lesion.",
+     "when_indicated": "Suspected genetically defined AML.",
+     "interpretation": "The introduction identifies BCR::ABL1 and CEBPA mutation as exceptions to removal of the WHO 20% blast requirement. The morphology section otherwise states that >20% blasts are not required and that WHO sets no specific blast cutoff for AML with DGA. ICC proposes ≥10% blasts for AML with DGA."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "BCR::ABL1 and CEBPA",
+     "technique": null,
+     "clinical_significance": "These are named exceptions to the general removal of the 20% blast requirement."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "AML defined by differentiation",
+   "synonyms": [],
+   "description": "A principal AML category in the 2022 WHO classification, distinct from AML with defining genetic abnormalities.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "BM or PB blast enumeration",
+     "purpose": "Apply the morphological diagnostic threshold in the absence of defining genetic abnormalities.",
+     "when_indicated": "Suspected AML without DGA.",
+     "interpretation": "A blast count of ≥20% is required under the 2022 WHO approach described in the morphology section."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "acute promyelocytic leukaemia",
+   "synonyms": [
+    "APL"
+   ],
+   "description": "An AML form requiring emergency morphological recognition and rapid genetic confirmation when suspected.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Morphology and multiparametric flow cytometry",
+     "purpose": "Recognise a pattern suspicious for APL and expedite confirmatory genetics.",
+     "when_indicated": "Initial acute leukaemia evaluation.",
+     "interpretation": "Suspicious morphological or immunophenotypic findings should be rapidly communicated to specialist laboratory staff."
+    },
+    {
+     "test": "FISH PML::RARA [t(15;17)]",
+     "purpose": "Provide rapid genetic confirmation.",
+     "when_indicated": "Suspicion of APL from morphology or flow cytometry; universal testing of all AML cases is not mandatory.",
+     "interpretation": "Table 5 gives a TAT of 1 day. Where indicated, PML::RARA testing must be available within 24 h."
+    },
+    {
+     "test": "RT-PCR PML::RARA [t(15;17)]",
+     "purpose": "Molecularly characterise suspected APL, including difficult cases with cryptic abnormalities.",
+     "when_indicated": "Suspicion from morphology or flow cytometry, including persistent suspicion despite other negative investigations.",
+     "interpretation": "Table 5 gives a TAT of 3 days. A small proportion of rearrangements are chromosomally cryptic and undetected by FISH; supplementary molecular studies must be available within 72 h."
+    },
+    {
+     "test": "FISH on CSF cytospin",
+     "purpose": "Assess suspected CNS involvement using the known cytogenetic lesion.",
+     "when_indicated": "Suspected CNS disease in a patient with the relevant cytogenetic abnormality.",
+     "interpretation": "Preferred to molecular analysis when CSF cell numbers are limited."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD33, CD13, CD117",
+     "expected_result": "Positive.",
+     "clinical_significance": "Part of the characteristic promyelocyte phenotype associated with t(15;17)."
+    },
+    {
+     "marker": "CD34, HLA-DR, CD11b",
+     "expected_result": "Negative.",
+     "clinical_significance": "Supports the characteristic phenotype, although NPM1-mutated AML may share this pattern."
+    },
+    {
+     "marker": "myeloperoxidase",
+     "expected_result": "Positive.",
+     "clinical_significance": "Included in the characteristic promyelocyte phenotype."
+    },
+    {
+     "marker": "side scatter (SSC)",
+     "expected_result": "Higher than mononuclear cells in both classical and variant forms.",
+     "clinical_significance": "Helps distinguish this phenotype from NPM1-mutated AML, which typically has lower side scatter."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "PML::RARA",
+     "technique": "FISH; RT-PCR; quantitative PCR for MRD",
+     "clinical_significance": "Provides genetic confirmation and a target for molecular MRD assessment. Some rearrangements can escape both chromosome analysis and FISH."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Molecular MRD assay TAT: 3–14 days; urgent samples may require 3–7 days.",
+    "recommended_tests": [
+     "Perform molecular MRD assessment for PML::RARA.",
+     "Store diagnostic RNA for baseline assessment and ensure follow-up samples reach the molecular MRD laboratory within 2 days."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "core-binding factor (CBF) AML",
+   "synonyms": [
+    "CBF AML",
+    "CBF leukaemia"
+   ],
+   "description": "A genetically defined AML grouping whose prompt identification informs diagnosis, therapeutic selection and molecular monitoring.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "t(8;21)/RUNX1::RUNX1T1 AML",
+     "distinguishing_features": "Associated with RUNX1::RUNX1T1."
+    },
+    {
+     "name": "inv(16)",
+     "distinguishing_features": "Associated with CBFB::MYH11."
+    },
+    {
+     "name": "t(16;16)",
+     "distinguishing_features": "Associated with CBFB::MYH11."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Morphological assessment",
+     "purpose": "Trigger rapid targeted genetic investigation.",
+     "when_indicated": "Suspected CBF AML.",
+     "interpretation": "Communicate suspicious findings promptly to specialist laboratory personnel."
+    },
+    {
+     "test": "FISH, molecular characterisation or rapid karyotype",
+     "purpose": "Identify CBFB::MYH11 and RUNX1::RUNX1T1.",
+     "when_indicated": "Diagnostic evaluation.",
+     "interpretation": "Identify the characteristic lesions within 72 h of sample receipt; Table 4 gives a TAT of 3 days. Persistent suspicion requires exclusion of cytogenetically cryptic CBFB rearrangements by FISH or molecular characterisation."
+    },
+    {
+     "test": "FISH on CSF cytospin",
+     "purpose": "Investigate suspected CNS involvement using an established cytogenetic abnormality.",
+     "when_indicated": "Suspected CNS disease.",
+     "interpretation": "Recommended and preferred to molecular testing because of limited CSF cell numbers."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD33",
+     "expected_result": "Blast positivity may be partial or weak.",
+     "clinical_significance": "GO may remain effective despite partial or weak expression."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "RUNX1::RUNX1T1",
+     "technique": "FISH, molecular characterisation or rapid karyotype; quantitative PCR for MRD",
+     "clinical_significance": "Defines a characteristic CBF lesion and supports molecular MRD monitoring."
+    },
+    {
+     "marker": "CBFB::MYH11",
+     "technique": "FISH, molecular characterisation or rapid karyotype; quantitative PCR for MRD",
+     "clinical_significance": "Defines a characteristic CBF lesion. Cryptic CBFB rearrangements require targeted exclusion when suspicion persists."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "2022 European Leukaemia net risk stratification of AML by genetics",
+     "components": [
+      "CBF-associated genetic lesions"
+     ],
+     "risk_groups": [
+      {
+       "group": "Favourable",
+       "criteria": "t(8;21)(q22;q22); RUNX1::RUNX1T1 or inv (16)(p13.1q22) or t(16;16)(p13.1;q22); CBFB::MYH11.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Initial favourable risk assignment may change during treatment according to MRD findings."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Molecular MRD TAT: 3–14 days, or 3–7 days for urgent samples.",
+    "recommended_tests": [
+     "Perform molecular MRD assessment for CBFB::MYH11 and RUNX1::RUNX1T1.",
+     "Retain diagnostic RNA and deliver follow-up samples to the molecular MRD laboratory within 2 days."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "t(8;21)/RUNX1::RUNX1T1 AML",
+   "synonyms": [],
+   "description": "A CBF AML form with a recognisable blast immunophenotype that can expedite confirmatory genetic testing.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Flow cytometry with CD19, CD56, CD34, CD33",
+     "purpose": "Recognise the characteristic blast phenotype.",
+     "when_indicated": "Diagnostic acute leukaemia assessment.",
+     "interpretation": "Prompt reporting alongside morphology can accelerate confirmatory genetic testing."
+    },
+    {
+     "test": "FISH/PCR or Karyotype RUNX1::RUNX1T1 [t(8;21)]",
+     "purpose": "Confirm the genetic lesion.",
+     "when_indicated": "Diagnostic assessment.",
+     "interpretation": "Table 4 specifies a TAT of 3 days; the narrative requires identification within 72 h."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD19",
+     "expected_result": "Aberrant expression.",
+     "clinical_significance": "Characteristic diagnostically, but not a stable MRD marker."
+    },
+    {
+     "marker": "CD56",
+     "expected_result": "Sometimes aberrantly expressed.",
+     "clinical_significance": "Can contribute to recognition of the blast phenotype."
+    },
+    {
+     "marker": "CD34",
+     "expected_result": "Typically high expression.",
+     "clinical_significance": "Part of the characteristic blast phenotype."
+    },
+    {
+     "marker": "CD33",
+     "expected_result": "May be weak.",
+     "clinical_significance": "Part of the characteristic blast phenotype."
+    },
+    {
+     "marker": "myeloperoxidase",
+     "expected_result": "Positive.",
+     "clinical_significance": "Part of the characteristic blast phenotype."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "RUNX1::RUNX1T1",
+     "technique": "FISH/PCR or karyotype; quantitative PCR for MRD",
+     "clinical_significance": "Defines this CBF lesion and provides a molecular monitoring target."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "2022 European Leukaemia net risk stratification of AML by genetics",
+     "components": [
+      "t(8;21)(q22;q22); RUNX1::RUNX1T1"
+     ],
+     "risk_groups": [
+      {
+       "group": "Favourable",
+       "criteria": "t(8;21)(q22;q22); RUNX1::RUNX1T1.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "MRD results during treatment can modify initial risk assignment."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Perform molecular MRD assessment for RUNX1::RUNX1T1."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "AML-Myelodysplasia Related",
+   "synonyms": [
+    "AML-MR"
+   ],
+   "description": "The 2022 WHO category replacing AML with myelodysplasia-related changes. Its revised criteria remove morphology alone as a basis for diagnosis, update cytogenetic criteria and introduce a mutation-based diagnostic route. AML arising from MDS or MDS/MPN remains included.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Clinical history, cytogenetic analysis and molecular testing",
+     "purpose": "Apply the revised diagnostic criteria.",
+     "when_indicated": "Suspected AML-MR.",
+     "interpretation": "Morphological dysplasia alone no longer establishes AML-MR. A history of transformation from MDS or MDS/MPN remains relevant."
+    },
+    {
+     "test": "SNP Microarray or FISH for del(5q), del(7q), monosomy 7 and del17p (TP53)",
+     "purpose": "Identify a significant proportion of myelodysplasia-related abnormalities after karyotyping failure.",
+     "when_indicated": "Failed karyotype.",
+     "interpretation": "FISH alone may miss rare abnormalities and complex karyotype."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Drug access currently relies on previous classifications and disease definitions; consult the applicable funding criteria rather than assuming that revised diagnostic terminology determines eligibility."
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "Acute Erythroid Leukaemia",
+   "synonyms": [
+    "AEL"
+   ],
+   "description": "An AML form whose diagnostic criteria include predominant erythroid marrow elements and a substantial proerythroblast component.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Bone marrow morphology",
+     "purpose": "Assess erythroid predominance and the proerythroblast fraction.",
+     "when_indicated": "Suspected AEL.",
+     "interpretation": "Diagnostic criteria include erythroid predominance, usually >80% of BM elements, of which >30% are proerythroblasts."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_09",
+   "name": "AML with monocytic or myelomonocytic differentiation",
+   "synonyms": [],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Morphological blast enumeration",
+     "purpose": "Apply the appropriate blast-equivalent counting rules.",
+     "when_indicated": "AML with monocytic or myelomonocytic differentiation.",
+     "interpretation": "Count monoblasts and promonocytes as blast equivalents, but do not count abnormal monocytes as blast equivalents."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_10",
+   "name": "Acute megakaryoblastic leukaemia",
+   "synonyms": [],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Extended flow cytometry",
+     "purpose": "Support diagnostic subtyping.",
+     "when_indicated": "Suspected acute megakaryoblastic leukaemia.",
+     "interpretation": "Extended testing includes CD41, CD61 and CD36; CD9 may also be helpful. Platelet attachment to other cells can confound CD41/CD61 interpretation."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD41, CD61, CD36",
+     "expected_result": null,
+     "clinical_significance": "Included in extended diagnostic testing; platelet attachment can confound CD41/CD61 interpretation."
+    },
+    {
+     "marker": "CD9",
+     "expected_result": null,
+     "clinical_significance": "May be useful in extended testing."
+    },
+    {
+     "marker": "CD42",
+     "expected_result": "Usually not expressed by megakaryoblasts, despite expression on platelets.",
+     "clinical_significance": "Relevant to distinguishing megakaryoblast staining from platelet-associated findings."
+    }
+   ],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_11",
+   "name": "blastic plasmacytoid dendritic cell neoplasm",
+   "synonyms": [
+    "BPDCN",
+    "Blastic plasmacytoid dendritic neoplasm"
+   ],
+   "description": "A diagnostic consideration during flow cytometric subtyping of suspected AML that may require extended secondary testing.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Extended flow cytometry with CD123, CD4, CD56",
+     "purpose": "Identify BPDCN and distinguish it from AML.",
+     "when_indicated": "Diagnostic acute leukaemia subtyping.",
+     "interpretation": "Consider AML with plasmacytoid dendritic cell expansion in the differential diagnosis."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD123, CD4, HLA-DR",
+     "expected_result": "Always expressed.",
+     "clinical_significance": "Characteristic BPDCN immunophenotype; CD123 expression is also relevant to tagraxofusp."
+    },
+    {
+     "marker": "CD56",
+     "expected_result": "Frequently expressed.",
+     "clinical_significance": "Included in extended diagnostic testing."
+    },
+    {
+     "marker": "CD34 and CD13",
+     "expected_result": "Negative in almost all cases.",
+     "clinical_significance": "Helps distinguish BPDCN from AML."
+    }
+   ],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_12",
+   "name": "AML with plasmacytoid dendritic cell expansion",
+   "synonyms": [],
+   "description": "An AML form to consider when evaluating a possible BPDCN immunophenotype.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "RUNX1",
+     "technique": null,
+     "clinical_significance": "Mutations are associated with this AML form."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_13",
+   "name": "NPM1 mutated AML",
+   "synonyms": [
+    "NPM1-mutated"
+   ],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "NPM1 exon 11 mutation analysis",
+     "purpose": "Identify recurrent driver variants for prognostic assessment and subsequent molecular monitoring.",
+     "when_indicated": "Diagnostic AML testing, often alongside FLT3 analysis.",
+     "interpretation": "Table 4 specifies a TAT of 3 days, although the narrative does not mandate rapid identification. Detection can help interpret suspected APL without PML::RARA and cases with morphological dysplasia."
+    },
+    {
+     "test": "Flow cytometry",
+     "purpose": "Distinguish an APL-like immunophenotype from NPM1-mutated AML.",
+     "when_indicated": "Blasts show a phenotype overlapping with APL.",
+     "interpretation": "Blasts may lack CD34, HLA-DR and CD11b and express CD117, but usually have lower side scatter than APL and may include a monocytic component."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD34, HLA-DR, CD11b",
+     "expected_result": "May be negative.",
+     "clinical_significance": "Can resemble the APL immunophenotype."
+    },
+    {
+     "marker": "CD117",
+     "expected_result": "May be positive.",
+     "clinical_significance": "Can contribute to phenotypic overlap with APL."
+    },
+    {
+     "marker": "side scatter",
+     "expected_result": "Typically lower than in APL.",
+     "clinical_significance": "Helps interpret an otherwise overlapping phenotype."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "NPM1",
+     "technique": "Exon 11 mutation testing; quantitative PCR for MRD",
+     "clinical_significance": "Mutation status contributes to ELN risk assignment and supplies a molecular monitoring target."
+    },
+    {
+     "marker": "FLT3-ITD",
+     "technique": "Mutation testing",
+     "clinical_significance": "Its presence or absence modifies the ELN genetic risk category of NPM1-mutated AML."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "2022 European Leukaemia net risk stratification of AML by genetics",
+     "components": [
+      "NPM1 mutation",
+      "FLT3-ITD status",
+      "MRD"
+     ],
+     "risk_groups": [
+      {
+       "group": "Favourable",
+       "criteria": "Mutated NPM1 without FLT3-ITD.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Intermediate",
+       "criteria": "Mutated NPM1 with FLT3-ITD.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "MRD findings during treatment may change the initial favourable/intermediate assignment."
+    }
+   ],
+   "follow_up": {
+    "schedule": "The post-course 2 assessment requires urgent molecular testing, for example a TAT of 3–7 days.",
+    "recommended_tests": [
+     "Perform molecular MRD assessment for NPM1 mutation.",
+     "Obtain a PB sample at the post-course 2 time point because it is essential for risk stratification.",
+     "Store diagnostic RNA and ensure follow-up samples arrive at the molecular MRD laboratory within 2 days."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_14",
+   "name": "FLT3-mutated AML",
+   "synonyms": [],
+   "description": "A mutation-defined AML group in which rapid detection can guide FLT3 inhibitor use.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "FLT3 ITD and FLT3 TKD hotspot testing",
+     "purpose": "Rapidly identify treatment-relevant driver variants.",
+     "when_indicated": "Diagnosis and relapse.",
+     "interpretation": "Table 4 gives a TAT of 3 days for each test. Laboratories must ensure robust detection, using quality-assured single-target testing where required because NGS performance may vary, particularly for FLT3 ITD quantification."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "FLT3 ITD and FLT3 TKD",
+     "technique": "Rapid mutation testing; NGS",
+     "clinical_significance": "Driver variants have shown responses to FLT3 inhibitors, making rapid identification critical."
+    },
+    {
+     "marker": "FLT3-ITD allelic ratio",
+     "technique": "Appropriately standardised and validated assay",
+     "clinical_significance": "No longer required for ELN risk assignment, but continued reporting is recommended when technically validated because it can add prognostic information."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "2022 European Leukaemia net risk stratification of AML by genetics",
+     "components": [
+      "FLT3-ITD",
+      "NPM1 status"
+     ],
+     "risk_groups": [
+      {
+       "group": "Intermediate",
+       "criteria": "Mutated NPM1 with FLT3-ITD or wild-type NPM1 with FLT3-ITD.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "FLT3-ITD allelic ratio is not required to assign the ELN risk group."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Repeat FLT3 ITD and FLT3 TKD hotspot testing at relapse."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_15",
+   "name": "KMT2A-rearranged",
+   "synonyms": [],
+   "description": "A disease-defining genetic entity in the updated WHO classification; rearrangements may be cytogenetically cryptic and have heterogeneous fusion partners.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "KMT2A (MLL) break-apart FISH",
+     "purpose": "Detect rearrangement without relying on a particular partner.",
+     "when_indicated": "Mandatory when no other DGA is identified.",
+     "interpretation": "A partner-agnostic approach is essential. Table 4 specifies a TAT of 14 days. Testing is less time-critical than CBF or FLT3 because it is less likely to influence initial therapy."
+    },
+    {
+     "test": "RNA-based NGS fusion panel",
+     "purpose": "Supplement rearrangement detection.",
+     "when_indicated": "Further characterisation of suspected or detected KMT2A rearrangement.",
+     "interpretation": "May be helpful as a supplement."
+    },
+    {
+     "test": "Karyotype, metaphase FISH or molecular characterisation",
+     "purpose": "Further characterise a rearrangement for correct risk assignment.",
+     "when_indicated": "A KMT2A rearrangement has been detected by a partner-agnostic approach.",
+     "interpretation": "Further testing is essential for appropriate risk categorisation."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "KMT2A (MLL)",
+     "technique": "Break-apart FISH; RNA-based NGS fusion panel; karyotype; metaphase FISH; molecular characterisation",
+     "clinical_significance": "Rearrangement is disease-defining and requires further characterisation for risk assessment. KMT2A fusion genes can be suitable for quantitative PCR MRD monitoring."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "2022 European Leukaemia net risk stratification of AML by genetics",
+     "components": [
+      "KMT2A rearrangement characterisation"
+     ],
+     "risk_groups": [
+      {
+       "group": "Intermediate",
+       "criteria": "t(9;11)(p21.3;q23.3)/MLLT3::KMT2A.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Adverse",
+       "criteria": "t(v;11)(q23.3)/KMT2A-rearranged.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Fusion characterisation is necessary to apply the appropriate genetic risk category."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Quantitative PCR molecular MRD TAT: 3–14 days.",
+    "recommended_tests": [
+     "Consider molecular MRD monitoring for suitable KMT2A fusion genes."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_16",
+   "name": "MDS/AML",
+   "synonyms": [],
+   "description": "A category proposed by the 2022 ICC for patients with 10%–19% blasts in PB or BM.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "AML with MDS related gene mutations",
+     "distinguishing_features": "An ICC subcategory described for patients without DGA."
+    },
+    {
+     "name": "AML with MDS related cytogenetic abnormalities",
+     "distinguishing_features": "An ICC subcategory described for patients without DGA."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "PB or BM blast enumeration with genetic assessment",
+     "purpose": "Identify the proposed ICC category and relevant subcategory.",
+     "when_indicated": "Patients with 10%–19% blasts in PB or BM.",
+     "interpretation": "The stated subcategories concern patients without DGA."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_17",
+   "name": "high risk MDS",
+   "synonyms": [],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "AML pathway cytogenetic and molecular genetic testing",
+     "purpose": "Provide comprehensive genetic evaluation.",
+     "when_indicated": "A case is recognised as high risk MDS, for example because of a high blast count, either at the initial request or subsequently.",
+     "interpretation": "Testing should follow the AML pathway."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_18",
+   "name": "AML predisposition syndrome",
+   "synonyms": [],
+   "description": "A potential inherited basis for AML that may be suggested by clinical or family history or by a variant initially detected through somatic-only testing.",
+   "epidemiology": null,
+   "clinical_presentation": "Relevant personal or family findings include MDS/acute leukaemia/aplastic anaemia, early cancers of any type, multiple close relatives with cancer, cytopenias, abnormal bleeding, skin/nail abnormalities, idiopathic liver disease, immune defects, atypical infections, lymphoedema, limb abnormalities or pulmonary fibrosis.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Detailed clinical and family history",
+     "purpose": "Determine whether germline confirmation is warranted and identify possible familial cancer predisposition.",
+     "when_indicated": "Potential germline findings on somatic testing or clinical suspicion of inherited predisposition.",
+     "interpretation": "Always seek the specified family and personal history. Index patients reporting a suggestive history should be referred to Clinical Genetics for counselling and expert advice."
+    },
+    {
+     "test": "Somatic sequencing review for potential germline variants",
+     "purpose": "Identify high-actionability predisposition findings that could otherwise be treated as solely somatic.",
+     "when_indicated": "Somatic-only sequencing.",
+     "interpretation": "Laboratories must identify and report potential germline findings. Suspected germline findings in cancer susceptibility genes should be clearly highlighted in the genetic report."
+    },
+    {
+     "test": "Skin biopsy with cultured skin fibroblasts",
+     "purpose": "Further characterise a potentially germline variant.",
+     "when_indicated": "Germline testing is indicated.",
+     "interpretation": "Required for further characterisation in the described confirmatory pathway."
+    },
+    {
+     "test": "Large constitutional NGS panel analysis",
+     "purpose": "Investigate an inherited predisposition.",
+     "when_indicated": "A clinical or family history suggests an AML predisposition syndrome or inherited bone marrow failure disorder.",
+     "interpretation": "Up-front germline testing may be warranted. Clinical Genetics discussion and, according to local practice, referral should be considered."
+    },
+    {
+     "test": "WGS Germline and Tumour",
+     "purpose": "Supplement standard investigations during germline predisposition assessment.",
+     "when_indicated": "May be considered in patients undergoing investigation for germline predisposition.",
+     "interpretation": "Table 4 gives a TAT of 42 days."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "RUNX1, CEBPA, DDX41, ANKRD26, ETV6, GATA2",
+     "technique": "Somatic sequencing with germline confirmation where indicated",
+     "clinical_significance": "These high-actionability germline cancer predisposition genes require robust protocols for identification and confirmation of possible inherited variants."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Identify familial predisposition to support wider family testing, particularly when a related transplantation donor is being considered."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_19",
+   "name": "inherited bone marrow failure disorder",
+   "synonyms": [],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Inherited bone marrow failure syndrome panel",
+     "purpose": "Investigate a suspected familial predisposition syndrome.",
+     "when_indicated": "Clinical or family history suggests an inherited bone marrow failure disorder.",
+     "interpretation": "Up-front germline testing may be warranted and is typically performed using a large constitutional NGS panel. Table 5 gives a TAT of 84 days for the inherited bone marrow failure syndrome panel."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_20",
+   "name": "Fanconi anaemia",
+   "synonyms": [],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Fanconi breakage testing",
+     "purpose": "Investigate suspected Fanconi anaemia.",
+     "when_indicated": "Suspected Fanconi anaemia before transplantation.",
+     "interpretation": "Table 5 gives a TAT of 84 days."
+    },
+    {
+     "test": "Functional cytogenetic mutagen sensitivity studies",
+     "purpose": "Assess sensitivity to agents such as Diepoxybutane DEB or Mitomycin C MMC.",
+     "when_indicated": "Clinical suspicion of Fanconi anaemia.",
+     "interpretation": "May be appropriate. Positive findings should be further characterised by molecular studies to inform wider family investigation."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_21",
+   "name": "MLDS",
+   "synonyms": [],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "MLDS NGS panel (GATA 1)",
+     "purpose": null,
+     "when_indicated": "Children with known trisomy 21.",
+     "interpretation": "Table 5 gives a TAT of 21 days."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "GATA 1",
+     "technique": "MLDS NGS panel",
+     "clinical_significance": "Named as the panel target for testing children with known trisomy 21."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_22",
+   "name": "therapy-related AML",
+   "synonyms": [],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_23",
+   "name": "IDH-2 mutated AML",
+   "synonyms": [],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "NGS panel testing",
+     "purpose": "Identify pathogenic IDH2 variants.",
+     "when_indicated": "Mandatory AML genetic investigation.",
+     "interpretation": "IDH2 is a required target in the AML NGS panel."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "IDH2",
+     "technique": "NGS",
+     "clinical_significance": "Mutation identification can support mutation-directed therapeutic selection; Table 1 lists Enasidenib for relapsed/refractory IDH-2 mutated AML under the stated FDA indication."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_24",
+   "name": "IDH- 1 mutated AML",
+   "synonyms": [],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "NGS panel testing",
+     "purpose": "Identify pathogenic IDH1 variants.",
+     "when_indicated": "Mandatory AML genetic investigation.",
+     "interpretation": "IDH1 is a required target in the AML NGS panel."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "IDH1",
+     "technique": "NGS",
+     "clinical_significance": "Mutation identification can support mutation-directed therapeutic selection; Table 1 lists Ivosidenib for relapsed/refractory IDH- 1 mutated AML under the stated FDA indication."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

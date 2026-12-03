@@ -1,0 +1,4467 @@
+{
+ "title": "Real-world outcomes with duvelisib and romidepsin for relapsed/refractory peripheral and cutaneous T-cell lymphomas",
+ "authors": [
+  "Josie G. Ford",
+  "Min Jung Koh",
+  "Alexandra W. Lenart",
+  "Caroline MacVicar",
+  "Kusha Chopra",
+  "Arushi Meharwal",
+  "Mark N. Sorial",
+  "Mwanasha Merrill",
+  "Anna B. Rider",
+  "Aliyah R. Sohani",
+  "Sean M. McCabe",
+  "Ronnie A. Nemec",
+  "Makoto Iwasaki",
+  "Dhruv Mistry",
+  "Khyati Maulik Kariya",
+  "Steven Chen",
+  "Jeffrey Barnes",
+  "Steven McAfee",
+  "Yi-Bin Chen",
+  "Corben Yuwai Wong",
+  "Kristiana Nasto",
+  "Eric Jacobsen",
+  "Salvia Jain"
+ ],
+ "journal": "Blood Advances",
+ "year": 2025,
+ "doi": "10.1182/bloodadvances.2025016347",
+ "trial_registration": null,
+ "article_type": "cohort",
+ "article_subtype": "Multicenter observational study combining retrospective and prospective data",
+ "medical_specialty": "Hematology",
+ "keywords": [],
+ "language": "en",
+ "condition_or_topic": "Real-world efficacy and safety of duvelisib/romidepsin (duv/romi) in relapsed or refractory (R/R) peripheral T-cell lymphomas (PTCL) and cutaneous T-cell lymphoma (CTCL).",
+ "clinical_background": "Patients with R/R PTCL have poor outcomes: previously reported OS and PFS range from 2.5 to 29.1 months and 3.1 to 9.6 months, respectively. Treatments that produce deeper, longer-lasting responses and permit safe bridging to allo-HSCT are needed, because transplantation can be curative for a subset of patients. Duvelisib is an oral dual inhibitor of PI3K-δ and PI3K-γ. In a phase 1 trial, it produced ORRs of 50.0% in PTCL and 31.6% in CTCL. In the phase 2 PRIMO-EP trial, single-agent duv achieved an ORR of 48% and a CRR of 33% in heavily pretreated patients, although AEs required treatment interruption in 44.7%. Combining duv with the HDAC inhibitor romidepsin was proposed to improve efficacy while reducing PI3K inhibitor–related toxicity. A previous phase 1b/2a trial reported an ORR of 55%, a CRR of 34%, event-free survival NR among patients achieving CR, and grade 3 to 4 transaminitis in 14%. Although duv/romi is emerging as a guideline-recommended option for R/R PTCL and CTCL, its evidence base remains limited. Real-world confirmation of response and toxicity findings is needed to inform treatment decisions.",
+ "objectives": [
+  "Assess ORR, including CRR and PRR, as a primary objective in patients with R/R PTCL and CTCL receiving duv/romi.",
+  "Assess grade 3/4 hematologic and nonhematologic AEs as a primary objective.",
+  "Describe the multicenter real-world efficacy and toxicity of duv/romi, including AE management and its functional consequences.",
+  "Discuss duv/romi in relation to other double-drug combinations involving PI3K, HDAC, and DNA methyltransferase inhibitors and immunomodulatory drugs."
+ ],
+ "clinical_question": null,
+ "study_design": "Multicenter observational study with retrospective and prospective enrollment and descriptive analysis. Approval was obtained from the Dana-Farber Cancer Institute Institutional Review Board under DFCI protocol number 22-355, and the study followed the Declaration of Helsinki.",
+ "population": {
+  "description": "Patients with pathologically established R/R PTCL and/or CTCL treated with duv/romi outside clinical trials. The analysis comprised 38 treatment lines among 36 patients because 2 patients underwent retreatment in separate lines, with responses evaluated independently. The treatment-line cohort included 17 nTFH and 21 non-nTFH lymphomas. Median age at diagnosis was 62 years (IQR, 53-72), and the median number of previous treatment lines was 1 (IQR, 1-2). Relapsed disease meant recurrence after CR to previous treatment; refractory disease meant failure to attain CR by the end of previous treatment.",
+  "inclusion_criteria": [
+   "Pathologically confirmed PTCL and/or CTCL classified according to the 2016 (fourth edition) or 2022 (fifth edition) World Health Organization classification of lymphoid neoplasms.",
+   "Relapse or progression after at least 1 systemic therapy.",
+   "Receipt of combination duv/romi between January 2016 and November 2024."
+  ],
+  "exclusion_criteria": [
+   "Receipt of duv/romi within a clinical trial."
+  ],
+  "n_patients": 36,
+  "mean_age": null,
+  "care_setting": "Massachusetts General Hospital Cancer Center, Massachusetts General Hospital–affiliated community practices, and Dana-Farber Cancer Institute."
+ },
+ "interventions": [
+  "Combination duvelisib/romidepsin (duv/romi), generally following the previously established phase 1b/2a maximum tolerated dose and schedule, including intravenous romi at 10 mg/m2 on days 1, 8, and 15 of a 28-day cycle.",
+  "Duv starting doses included 75 mg twice daily, 25 mg twice daily, and 50 mg twice daily. Some patients followed the PRIMO-EP schedule of 75 mg twice daily during cycles 1 and 2 followed by 25 mg twice daily in cycle 3. Romi starting doses ranged from 10 mg/m2 to 14 mg/m2.",
+  "Treatment could include duv or romi lead-in cycles, and doses could be interrupted, reduced, or discontinued during treatment."
+ ],
+ "comparators": [
+  "Histological subgroup comparisons: nTFH versus non-nTFH, and nTFH versus PTCL-NOS versus all other subtypes.",
+  "Descriptive comparison of treatment with versus without duv lead-in.",
+  "Survival comparison by best response: CR + PR versus SD + PD.",
+  "Comparison of patients proceeding directly to allo-HSCT after duv/romi with those not undergoing allo-HSCT."
+ ],
+ "outcomes": {
+  "primary": [
+   "ORR, including CRR and PRR, based on best PET response to duv/romi. Response assessment used the 2014 Consensus of the International Conference on Malignant Lymphomas Imaging Working Group and its 5-point Deauville scale for positron emission tomography/computed tomography.",
+   "Gr 3/4 hematologic and nonhematologic AEs, graded using the National Cancer Institute Common Terminology Criteria for Adverse Events version 5.0. Each patient's maximum AE gr was recorded regardless of causality or attribution to duv/romi. Preexisting clinical or laboratory abnormalities were counted if they worsened significantly during treatment; neutrophilic leukocytosis associated with granulocyte colony-stimulating factor was excluded."
+  ],
+  "secondary": []
+ },
+ "statistical_methods": "Kaplan-Meier estimation was used for PFS, OS, DoR, time to next therapy, time to response, and time to AE onset; follow-up duration was estimated using reverse Kaplan-Meier. Survival analyses included standard censoring and censoring at allo-HSCT after duv/romi. OS, PFS, and EFS were calculated from treatment initiation, and survival estimates were also presented from the best-response date. Results included HRs with 95% CIs. Fisher exact test was used for ORR comparisons, log-rank tests for survival, TTNT, follow-up, and DoR comparisons, and Kruskal-Wallis for TTR. Baseline comparisons used Kruskal-Wallis for nonnormally distributed continuous variables and χ2 tests for categorical variables. TTR was measured from treatment initiation to first response only among patients achieving CR/PR. DoR extended from the first evaluable PET response to progression or last follow-up among patients achieving CR/PR. TTNT extended from treatment initiation to the next treatment line among patients receiving subsequent therapy. AE onset was measured from treatment initiation to the first gr 3 or 4 event. A held dose that deviated from the planned duv, romi, or combined schedule counted as a dose delay; repeated delays across cycles caused by the same AE counted as 1 delay.",
+ "follow_up": "Electronic medical record data were collected through 15 January 2025. PET/computed tomography was obtained at baseline and when clinically indicated. Patients in remission were assessed every 6 months for 2 years or until progression. Long-term monitoring captured treatment courses, responses, and survival irrespective of response or allo-HSCT eligibility, with continuous AE review throughout treatment. Follow-up was measured from treatment initiation to the latest clinical update; median follow-up was 11 months (95% CI, 9.5-17).",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "interpretation": "The authors interpret the multicenter real-world findings as reinforcing the activity, safety, and tolerability previously observed with duv/romi in R/R TCLs. Responses were particularly pronounced in nTFH, while an ORR of 43% and CRR of 29% in non-nTFH support potential usefulness across nodal PTCL histologies, including PTCL-NOS. Activity in patients aged up to 89 years, with up to 8 prior treatment lines and intermediate to high-risk disease, suggests relevance to clinically challenging populations. All 3 patients previously refractory to azacitidine and romi achieved a durable CR with duv/romi. In 2 patients whose lymphoma relapsed after an initial allo-HSCT, the combination produced durable remission and enabled a second allo-HSCT; both were alive at day +100. Brief treatment interruptions and duv dose reductions from cycle 3 onward were not accompanied by an observed reduction in ORR or CRR. Hematologic events predominated among gr 3 to 4 toxicities, whereas transaminitis generally remained manageable. The authors emphasize that these findings add evidence of regimen activity but cannot establish definitive conclusions without randomized evidence.",
+ "comparison_with_prior_evidence": "The authors consider the real-world response and tolerability findings consistent with earlier phase 1b/2a duv/romi evidence and SA studies, with particularly strong nTFH activity that exceeded the responses observed in the phase 1b/2a trial. Overall ORR and CRR remained comparable despite broader eligibility, including cytopenias, previous treatment toxicities, and no mandatory washout period. Gr 3 to 4 lymphopenia and neutropenia each affected 42% of patients, resembling the phase 1b/2a experience. Gr 3 to 4 transaminitis occurred more frequently than previously reported, but caused treatment discontinuation in only 1 patient. In the authors’ review of 11 contemporary combination studies, reported OS ranged from 10.2 to 32.9 months, PFS from 2.2 to 23.2 months, DoR from 8.2 to 25.3 months, ORRs from 35.7% to 78%, and CRRs from 13% to 55%. In 4 of the 11 studies providing subgroup outcomes, nTFH responses were generally better than overall-cohort responses; with duv/ruxolitinib, nTFH had higher ORR but lower CRR. Among 8 of the 11 studies mentioning allo-HSCT, transplantation rates ranged from 0% to 55%, with histology seldom specified. Commonly reported gr 3 to 4 events included thrombocytopenia, with event rates of 11%-53%, and neutropenia, with rates of 8%-45%. The authors explicitly caution that these doublets cannot be compared directly. They regard the detailed reporting of curative-intent transplantation after duv/romi, without an increased incidence of GVHD or post-HSCT toxicity, as informative relative to the limited transplantation detail in other doublet studies.",
+ "clinical_implications": [
+  "Duv/romi may provide an additional treatment option across nodal PTCL histologies, with especially notable activity in nTFH and potentially meaningful activity in non-nTFH, including PTCL-NOS.",
+  "The observed efficacy and tolerability suggest potential usefulness in patients aged >60 years, a population described as having poor outcomes related to age and comorbidities.",
+  "Responses after prior failure of azacitidine and romi suggest that duv/romi may retain activity in patients previously unresponsive to epigenetic modifiers, although the mechanisms remain unresolved.",
+  "The combination may serve as a bridge to curative-intent allo-HSCT, including a second allo-HSCT after post-transplant relapse.",
+  "Dose reduction after an early CR could potentially limit toxicity and allow longer treatment in transplant-ineligible patients; this remains a plausible approach rather than an established strategy.",
+  "In this small cohort, CR after cycle 2 might indicate a clinically meaningful response. No patient with PR after cycle 2 subsequently achieved CR, and all patients with PR experienced lymphoma progression within 6 weeks.",
+  "The authors consider duv/romi a viable option for transplant-eligible and transplant-ineligible patients with R/R PTCL who cannot enter clinical trials, while acknowledging that additional evidence is needed."
+ ],
+ "practice_implications": [
+  "The authors suggest that a dose decrease could be permitted after CR is achieved following 2 cycles, with the aim of mitigating toxicity.",
+  "Treatment-related toxicities may be managed with dose interruptions, dose reductions, short-term steroids, and growth factor support to facilitate continued therapy.",
+  "The authors describe appropriate antibiotic prophylaxis and preemptive cytomegalovirus monitoring, when feasible, as supportive measures accompanying treatment.",
+  "Following TB reactivation in a patient from a TB-endemic region, the authors advise considering chemoprophylaxis with isoniazid-like antibiotics in populations at high risk of active TB."
+ ],
+ "limitations": [
+  "The partially retrospective analyses are susceptible to systematic errors, including variation in documentation over 8 years.",
+  "Pathology and treatment-response assessments were not centrally reviewed.",
+  "The small prospective and retrospective real-world cohort is insufficient by itself to support broad conclusions.",
+  "The absence of a randomized trial prevents definitive conclusions.",
+  "Direct comparisons among the contemporary combination regimens reviewed by the authors cannot be made.",
+  "Additional studies or real-world observations are needed to establish the role of duv/romi in CTCL."
+ ],
+ "strengths": [
+  "Eligibility was broader than in the phase 1b/2a trial, encompassing patients with cytopenias, prior treatment toxicities, and no mandated washout period, which the authors consider supportive of applicability to high-risk real-world populations.",
+  "The multicenter experience included patients aged up to 89 years and patients with up to 8 previous treatment lines.",
+  "Detailed reporting of gr 3 to 4 AEs included onset, associated dose changes, delays, discontinuations, management, and subsequent outcomes.",
+  "The study provides detailed documentation of responses enabling curative-intent allo-HSCT and of post-transplant outcomes, areas the authors describe as incompletely reported in other doublet studies."
+ ],
+ "open_questions": [
+  "Whether duv/romi is superior to other available regimens for R/R PTCL remains unresolved.",
+  "The contribution of duv/romi to CTCL management requires further clarification.",
+  "How duv/romi produces responses in patients previously resistant to epigenetic modifiers remains unknown.",
+  "Which molecularly defined patient groups and nTFH subsets preferentially benefit from particular combinations remains to be established.",
+  "Whether reducing treatment doses after early CR can preserve efficacy, reduce toxicity, and extend therapy in transplant-ineligible patients requires further investigation."
+ ],
+ "future_directions": [
+  "Randomized studies are needed to determine whether any contemporary combination is superior to the alternatives in R/R PTCL.",
+  "The authors propose a randomized phase 3 comparison of duv/romi against investigators’ choice in the upfront and/or relapsed/refractory setting.",
+  "Further studies and real-world observations should clarify duv/romi activity in CTCL.",
+  "Systematic next-generation sequencing studies should investigate molecular vulnerabilities and heterogeneity across the 3 nTFH subtypes to identify patients likely to benefit from particular combinations.",
+  "A biomarker-driven master trial could help select appropriate doublets for molecularly defined nTFH subsets.",
+  "Prospectively collected longitudinal samples, including cellfree DNA from diagnosis through treatment, relapse, and after allo-HSCT, are being investigated alongside diagnostic and relapsed tumor tissues using whole exome and cellfree DNA–based sequencing to track personalized somatic variants associated with response and resistance.",
+  "The ongoing larger multicenter effort aims to characterize molecular residual disease in nodal PTCL and provide genomic evidence supporting precision therapy.",
+  "The authors support further investigation of duv/romi or its individual agents in transplant-ineligible patients, preferably guided by minimal residual disease–based assays.",
+  "The findings may inform planned phase 2 studies combining PI3K, HDAC, and DNA methyltransferase inhibitors in TCL."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "peripheral T-cell lymphomas",
+   "context": "Principal lymphoma population evaluated after relapse or resistance to systemic treatment."
+  },
+  {
+   "name": "cutaneous T-cell lymphoma",
+   "context": "Included in the cohort and in the review of combination treatments; its treatment role requires further investigation."
+  },
+  {
+   "name": "nodal T follicular helper cell lymphoma",
+   "context": "Histological subgroup with particularly high response rates to duv/romi."
+  },
+  {
+   "name": "angioimmunoblastic T-cell lymphoma",
+   "context": "Most frequent nTFH subtype in the cohort."
+  },
+  {
+   "name": "PTCL-NOS",
+   "context": "Most frequent non-nTFH subtype and a subgroup evaluated for treatment response and survival."
+  },
+  {
+   "name": "mycosis fungoides",
+   "context": "CTCL subtype represented in the cohort and cited combination studies."
+  },
+  {
+   "name": "Sezary´ syndrome",
+   "context": "CTCL subtype represented in the cohort, including a patient subsequently treated with alemtuzumab and allo-HSCT."
+  },
+  {
+   "name": "primary cutaneous gammadelta",
+   "context": "CTCL subtype represented in the cohort."
+  },
+  {
+   "name": "ALK-negative anaplastic large cell lymphoma",
+   "context": "Non-nTFH histology represented in the cohort."
+  },
+  {
+   "name": "extranodal natural killer/T-cell lymphoma",
+   "context": "Represented in the cohort and cited studies; also developed during subsequent salvage treatment in association with Epstein–Barr virus viremia."
+  },
+  {
+   "name": "adult T-cell leukemia/lymphoma",
+   "context": "Non-nTFH histology represented in the cohort and cited studies."
+  },
+  {
+   "name": "hepatosplenic T-cell lymphoma",
+   "context": "Non-nTFH histology represented in the cohort."
+  },
+  {
+   "name": "diffuse large B-cell lymphoma",
+   "context": "Previous diagnosis in patients later treated with duv/romi for nTFH."
+  },
+  {
+   "name": "primary cutaneous DLBCL",
+   "context": "Previous lymphoma diagnosis in a patient subsequently treated with duv/romi for nTFH."
+  },
+  {
+   "name": "Hodgkin lymphomas",
+   "context": "Included in some populations contributing treatment-history or safety data to cited combination studies."
+  },
+  {
+   "name": "B-cell lymphomas",
+   "context": "Included in some populations contributing treatment-history or safety data to cited combination studies."
+  },
+  {
+   "name": "FL",
+   "context": "Concurrent histology listed in a cited Romi + azacitidine study."
+  },
+  {
+   "name": "enteropathy-associated T-cell lymphoma",
+   "context": "Histology included in cited combination studies."
+  },
+  {
+   "name": "monomorphic epitheliotropic intestinal T-cell lymphoma",
+   "context": "Histology identified in the literature comparison."
+  },
+  {
+   "name": "T-PLL",
+   "context": "Histology included in cited combination studies."
+  },
+  {
+   "name": "T-cell large granular lymphocytic leukemia",
+   "context": "Histology included in the cited Duv + ruxolitinib study."
+  },
+  {
+   "name": "Subcutaneous panniculitis PTCL",
+   "context": "Histology included in the cited Romi + pralatrexate study."
+  },
+  {
+   "name": "ALK+ ALCL",
+   "context": "Histology represented in the cited Duv + ruxolitinib study."
+  },
+  {
+   "name": "relapsed disease",
+   "context": "Defined as recurrence after a CR to preceding treatment."
+  },
+  {
+   "name": "primary refractory lymphoma",
+   "context": "Defined by failure to attain CR by completion of preceding treatment."
+  },
+  {
+   "name": "central nervous system involvement",
+   "context": "Prompted addition of methotrexate during treatment after duv/romi progression."
+  },
+  {
+   "name": "graft-versus-host disease",
+   "context": "Occurred after allo-HSCT following duv/romi, with acute disease progressing to chronic disease."
+  },
+  {
+   "name": "cytopenias",
+   "context": "Baseline abnormalities permitted by the broader real-world eligibility criteria."
+  },
+  {
+   "name": "pancytopenia",
+   "context": "Led to duv dose reduction and was associated with the fatal septic shock event."
+  },
+  {
+   "name": "neutropenia",
+   "context": "Frequent hematologic toxicity associated with treatment delays, dose changes, and some discontinuations."
+  },
+  {
+   "name": "febrile neutropenia",
+   "context": "Reported toxicity; cases with bacteremia contributed to treatment discontinuation."
+  },
+  {
+   "name": "anemia",
+   "context": "Hematologic toxicity reported in the cohort and cited combination studies."
+  },
+  {
+   "name": "thrombocytopenia",
+   "context": "Hematologic toxicity prompting dose delays, reductions, or omission of a romi dose."
+  },
+  {
+   "name": "lymphopenia",
+   "context": "One of the most frequent severe hematologic toxicities during duv/romi."
+  },
+  {
+   "name": "leukocytosis",
+   "context": "Early hematologic adverse event reported during treatment."
+  },
+  {
+   "name": "neutrophilic leukocytosis",
+   "context": "Not counted as an adverse event when occurring with granulocyte colony-stimulating factor."
+  },
+  {
+   "name": "Leukopenia",
+   "context": "Adverse event reported in cited combination studies."
+  },
+  {
+   "name": "transaminitis",
+   "context": "ALT or AST elevation during treatment, usually managed through interruptions rather than permanent discontinuation."
+  },
+  {
+   "name": "elevated bilirubin",
+   "context": "No gr 3 to 4 events were observed among evaluable patients."
+  },
+  {
+   "name": "Alkaline phosphatase elevation",
+   "context": "No severe events were reported during duv/romi."
+  },
+  {
+   "name": "enterocolitis",
+   "context": "Noninfectious drug-mediated toxicity that could lead to treatment discontinuation."
+  },
+  {
+   "name": "autoimmune enterocolitis",
+   "context": "Reported with severe noninfectious diarrhea in a patient who discontinued treatment."
+  },
+  {
+   "name": "colitis",
+   "context": "Contributed to sequential discontinuation of duv and romi."
+  },
+  {
+   "name": "Noninfectious diarrhea",
+   "context": "Severe gastrointestinal toxicity associated with discontinuation in a patient with enterocolitis."
+  },
+  {
+   "name": "rash",
+   "context": "Reported toxicity with relatively delayed onset."
+  },
+  {
+   "name": "fatigue",
+   "context": "Reported toxicity associated with treatment modifications."
+  },
+  {
+   "name": "anorexia",
+   "context": "No cases were reported."
+  },
+  {
+   "name": "nausea",
+   "context": "Adverse event reported in a cited real-world Romi + azacitidine study."
+  },
+  {
+   "name": "hypertension",
+   "context": "Adverse event reported in the cited Duv + ruxolitinib study."
+  },
+  {
+   "name": "heart failure",
+   "context": "Adverse event reported in the cited Romi + pralatrexate study."
+  },
+  {
+   "name": "sinus tachycardia",
+   "context": "Adverse event reported in the cited Romi + pralatrexate study."
+  },
+  {
+   "name": "Pneumocystis jirovecii pneumonia",
+   "context": "Target of prophylaxis during duv/romi and a complication of previous CHOP in one patient."
+  },
+  {
+   "name": "varicella zoster virus",
+   "context": "Target of antiviral prophylaxis during duv/romi."
+  },
+  {
+   "name": "cytomegalovirus viremia",
+   "context": "Most frequent documented infectious event, without organ involvement."
+  },
+  {
+   "name": "Tuberculosis",
+   "context": "Reactivation occurred in a patient from an endemic region, prompting discussion of chemoprophylaxis in high-risk populations."
+  },
+  {
+   "name": "COVID-19 infection",
+   "context": "Infectious complication associated with temporary treatment interruption."
+  },
+  {
+   "name": "Pseudomonas bacteremia",
+   "context": "Occurred with severe neutropenic toxicity and contributed to discontinuation."
+  },
+  {
+   "name": "Klebsiella bacteremia",
+   "context": "Occurred with severe neutropenic toxicity and contributed to discontinuation."
+  },
+  {
+   "name": "bacterial sepsis",
+   "context": "Cause of death in a patient who had achieved CR with duv/romi."
+  },
+  {
+   "name": "septic shock",
+   "context": "Fatal event attributed to duv-associated pancytopenia."
+  },
+  {
+   "name": "Epstein–Barr virus reactivation",
+   "context": "Associated with extranodal natural killer/T-cell lymphoma during subsequent salvage treatment."
+  },
+  {
+   "name": "respiratory failure",
+   "context": "Complication of previous CHOP requiring mechanical ventilation."
+  },
+  {
+   "name": "anuric acute kidney injury",
+   "context": "Complication during previous treatment associated with dialysis."
+  },
+  {
+   "name": "Pseudomonas urinary tract infection",
+   "context": "Complication during previous CHOP treatment."
+  },
+  {
+   "name": "sepsis",
+   "context": "Required vasopressors during previous CHOP and was also reported in a cited combination study."
+  },
+  {
+   "name": "fungal infection",
+   "context": "No cases were observed despite limited antifungal prophylaxis."
+  },
+  {
+   "name": "disseminated viral infections with organ involvement",
+   "context": "No cases were observed with antibiotic prophylaxis and preemptive cytomegalovirus monitoring when feasible."
+  },
+  {
+   "name": "staphylococcal infection",
+   "context": "Infectious adverse event included in a cited Romi + pralatrexate study."
+  },
+  {
+   "name": "lymph node infection",
+   "context": "Infectious adverse event included in a cited Romi + pralatrexate study."
+  },
+  {
+   "name": "upper respiratory infection",
+   "context": "Infectious adverse event included in a cited Romi + pralatrexate study."
+  },
+  {
+   "name": "appendicitis",
+   "context": "Infectious adverse event included in a cited Romi + pralatrexate study."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "duvelisib",
+   "mechanism": "Oral dual inhibitor of phosphatidylinositol 3-kinase-δ (PI3K-δ) and PI3K-γ.",
+   "context": "Principal study drug, administered with romidepsin and sometimes as lead-in treatment."
+  },
+  {
+   "name": "romidepsin",
+   "mechanism": "Histone deacetylase (HDAC) inhibitor.",
+   "context": "Principal combination partner, also used in previous treatment and cited doublets."
+  },
+  {
+   "name": "duv/romi",
+   "mechanism": "Combines dual PI3K-δ and PI3K-γ inhibition with HDAC inhibition.",
+   "context": "Regimen evaluated for response, safety, and bridging to allo-HSCT."
+  },
+  {
+   "name": "hematopoietic stem cell transplantation",
+   "mechanism": null,
+   "context": "Previous or subsequent treatment recorded in the cohort."
+  },
+  {
+   "name": "allo-HSCT",
+   "mechanism": null,
+   "context": "Potentially curative consolidation for eligible patients; also used as a censoring event in survival analyses."
+  },
+  {
+   "name": "Autologous",
+   "mechanism": null,
+   "context": "HSCT modality received by some patients before duv/romi."
+  },
+  {
+   "name": "CHOP",
+   "mechanism": null,
+   "context": "Previous regimen containing cyclophosphamide, doxorubicin, vincristine, and prednisone."
+  },
+  {
+   "name": "Mini-CHOP",
+   "mechanism": null,
+   "context": "Previous CHOP treatment using abbreviated doses."
+  },
+  {
+   "name": "CHOEP",
+   "mechanism": null,
+   "context": "Previous regimen containing cyclophosphamide, doxorubicin, vincristine, etoposide, and prednisone."
+  },
+  {
+   "name": "CEOP",
+   "mechanism": null,
+   "context": "Previous regimen containing cyclophosphamide, etoposide, vincristine, and prednisone."
+  },
+  {
+   "name": "CHOP + azacitidine",
+   "mechanism": null,
+   "context": "Frontline treatment received before duv/romi."
+  },
+  {
+   "name": "BV-CHP",
+   "mechanism": null,
+   "context": "Previous regimen containing brentuximab vedotin, cyclophosphamide, doxorubicin, and prednisone."
+  },
+  {
+   "name": "azacitidine",
+   "mechanism": null,
+   "context": "Previous epigenetic treatment, subsequent salvage treatment, and component of cited combinations."
+  },
+  {
+   "name": "Alemtuzumab",
+   "mechanism": null,
+   "context": "Used before duv/romi and as subsequent salvage leading to CR and allo-HSCT in one patient."
+  },
+  {
+   "name": "Azacitidine + romi",
+   "mechanism": "Combination directed at HDAC and DNMT1.",
+   "context": "Previous regimen and a comparator doublet discussed through cited studies."
+  },
+  {
+   "name": "Extracorporeal photopheresis + bexarotene",
+   "mechanism": null,
+   "context": "Previous frontline treatment recorded in the cohort."
+  },
+  {
+   "name": "Extracorporeal photopheresis",
+   "mechanism": null,
+   "context": "Component of a previous frontline CTCL treatment."
+  },
+  {
+   "name": "bexarotene",
+   "mechanism": null,
+   "context": "Combined with extracorporeal photopheresis before duv/romi."
+  },
+  {
+   "name": "Methotrexate + prednisolone",
+   "mechanism": null,
+   "context": "Previous frontline treatment recorded in the cohort."
+  },
+  {
+   "name": "methotrexate",
+   "mechanism": null,
+   "context": "Used in previous treatment and added to salvage treatment for central nervous system involvement."
+  },
+  {
+   "name": "prednisolone",
+   "mechanism": null,
+   "context": "Component of previous treatment with methotrexate."
+  },
+  {
+   "name": "ICE",
+   "mechanism": null,
+   "context": "Previous regimen containing ifosfamide, carboplatin, and etoposide."
+  },
+  {
+   "name": "Pola-R-CHP",
+   "mechanism": null,
+   "context": "Previous regimen containing polatuzumab, rituximab, cyclophosphamide, doxorubicin, and prednisone."
+  },
+  {
+   "name": "CHP",
+   "mechanism": null,
+   "context": "Previous regimen containing cyclophosphamide, doxorubicin, and prednisone."
+  },
+  {
+   "name": "Gemcitabine + oxaliplatin",
+   "mechanism": null,
+   "context": "Previous salvage regimen recorded in the cohort."
+  },
+  {
+   "name": "Pegasparaginase",
+   "mechanism": null,
+   "context": "Previous second-line treatment."
+  },
+  {
+   "name": "Pralatrexate",
+   "mechanism": null,
+   "context": "Used before or after duv/romi and in a cited romi combination."
+  },
+  {
+   "name": "Pembrolizumab",
+   "mechanism": null,
+   "context": "Previous treatment and partner in a cited romi combination."
+  },
+  {
+   "name": "Ruxolitinib",
+   "mechanism": null,
+   "context": "Previous treatment and subsequent or investigational partner for duv."
+  },
+  {
+   "name": "IVAC",
+   "mechanism": null,
+   "context": "Previous regimen described as containing ifosfamide, vinblastine, and cytarabine."
+  },
+  {
+   "name": "DHAP + cytarabine",
+   "mechanism": null,
+   "context": "Previous salvage regimen recorded in the cohort."
+  },
+  {
+   "name": "DHAP",
+   "mechanism": null,
+   "context": "Previous regimen described as containing dexamethasone, doxorubicin, and cisplatin."
+  },
+  {
+   "name": "Nivolumab",
+   "mechanism": null,
+   "context": "Previous treatment and partner in a cited azacitidine combination."
+  },
+  {
+   "name": "Brentuximab vedotin",
+   "mechanism": null,
+   "context": "Used individually and within previous or subsequent regimens."
+  },
+  {
+   "name": "Brentuximab vedotin + gemcitabine",
+   "mechanism": null,
+   "context": "Used before duv/romi and as subsequent salvage."
+  },
+  {
+   "name": "Denileukin diftitox",
+   "mechanism": null,
+   "context": "Previous treatment administered under NCT01871727."
+  },
+  {
+   "name": "rituximab-CHOP",
+   "mechanism": null,
+   "context": "Previous frontline treatment for DLBCL in a patient subsequently diagnosed with AITL."
+  },
+  {
+   "name": "Pola-R-cyclophosphamide, etoposide phosphate, prednisone (CEP)",
+   "mechanism": null,
+   "context": "Previous regimen used after Pola-R-CHP in a patient subsequently diagnosed with AITL."
+  },
+  {
+   "name": "cyclophosphamide",
+   "mechanism": null,
+   "context": "Named component of several previous chemotherapy regimens."
+  },
+  {
+   "name": "doxorubicin",
+   "mechanism": null,
+   "context": "Named component of previous and subsequent chemotherapy regimens."
+  },
+  {
+   "name": "vincristine",
+   "mechanism": null,
+   "context": "Named component of CHOP, CHOEP, and CEOP."
+  },
+  {
+   "name": "prednisone",
+   "mechanism": null,
+   "context": "Named component of several previous regimens."
+  },
+  {
+   "name": "etoposide",
+   "mechanism": null,
+   "context": "Named component of CHOEP, CEOP, and ICE."
+  },
+  {
+   "name": "etoposide phosphate",
+   "mechanism": null,
+   "context": "Component of a previous Pola-R-containing regimen."
+  },
+  {
+   "name": "ifosfamide",
+   "mechanism": null,
+   "context": "Named component of ICE and IVAC."
+  },
+  {
+   "name": "carboplatin",
+   "mechanism": null,
+   "context": "Component of ICE and subsequent GCD treatment."
+  },
+  {
+   "name": "polatuzumab",
+   "mechanism": null,
+   "context": "Named component of Pola-R-CHP."
+  },
+  {
+   "name": "rituximab",
+   "mechanism": null,
+   "context": "Named component of previous DLBCL-directed regimens."
+  },
+  {
+   "name": "dexamethasone",
+   "mechanism": null,
+   "context": "Component of previous and subsequent chemotherapy regimens."
+  },
+  {
+   "name": "cisplatin",
+   "mechanism": null,
+   "context": "Named component of DHAP."
+  },
+  {
+   "name": "vinblastine",
+   "mechanism": null,
+   "context": "Named component of IVAC."
+  },
+  {
+   "name": "cytarabine",
+   "mechanism": null,
+   "context": "Used within previous salvage regimens."
+  },
+  {
+   "name": "gemcitabine",
+   "mechanism": null,
+   "context": "Used in previous and subsequent salvage treatment, alone or in combinations."
+  },
+  {
+   "name": "oxaliplatin",
+   "mechanism": null,
+   "context": "Component of previous and subsequent gemcitabine combinations."
+  },
+  {
+   "name": "Atovaquone",
+   "mechanism": null,
+   "context": "Pneumocystis jirovecii pneumonia prophylaxis during duv/romi."
+  },
+  {
+   "name": "Trimethoprim-sulfamethoxazole",
+   "mechanism": null,
+   "context": "Pneumocystis jirovecii pneumonia prophylaxis during duv/romi."
+  },
+  {
+   "name": "Acyclovir",
+   "mechanism": null,
+   "context": "Varicella zoster virus prophylaxis during duv/romi."
+  },
+  {
+   "name": "Valacyclovir",
+   "mechanism": null,
+   "context": "Varicella zoster virus prophylaxis during duv/romi."
+  },
+  {
+   "name": "Valganciclovir",
+   "mechanism": null,
+   "context": "Antiviral prophylaxis listed during duv/romi."
+  },
+  {
+   "name": "fluconazole",
+   "mechanism": null,
+   "context": "Antifungal prophylaxis used in one patient."
+  },
+  {
+   "name": "granulocyte colony-stimulating factor",
+   "mechanism": null,
+   "context": "Supportive treatment administered during duv/romi."
+  },
+  {
+   "name": "filgrastim",
+   "mechanism": null,
+   "context": "Granulocyte colony-stimulating factor support during treatment."
+  },
+  {
+   "name": "pegfilgrastim",
+   "mechanism": null,
+   "context": "Granulocyte colony-stimulating factor support during treatment."
+  },
+  {
+   "name": "CFT74455",
+   "mechanism": "IKZF1/3 degrader.",
+   "context": "Subsequent salvage treatment, producing CR followed by allo-HSCT in one patient."
+  },
+  {
+   "name": "azacitidine and lenalidomide",
+   "mechanism": null,
+   "context": "Subsequent salvage combination producing CR before a fatal infectious complication."
+  },
+  {
+   "name": "lenalidomide",
+   "mechanism": null,
+   "context": "Subsequent salvage partner and component of cited combination studies."
+  },
+  {
+   "name": "mogamulizumab",
+   "mechanism": null,
+   "context": "Subsequent salvage treatment associated with PD in the reported patient."
+  },
+  {
+   "name": "Dexamethasone + methotrexate",
+   "mechanism": null,
+   "context": "Subsequent salvage treatment in a patient with central nervous system involvement."
+  },
+  {
+   "name": "GVD",
+   "mechanism": null,
+   "context": "Subsequent gemcitabine, vinorelbine, and doxorubicin treatment, with pralatrexate in cycle 1 only."
+  },
+  {
+   "name": "vinorelbine",
+   "mechanism": null,
+   "context": "Named component of subsequent GVD treatment."
+  },
+  {
+   "name": "GCD",
+   "mechanism": null,
+   "context": "Subsequent gemcitabine, carboplatin, and dexamethasone regimen."
+  },
+  {
+   "name": "GemDOx",
+   "mechanism": null,
+   "context": "Subsequent gemcitabine, oxaliplatin, and dexamethasone regimen."
+  },
+  {
+   "name": "Duv + ruxolitinib",
+   "mechanism": "Combination directed at PI3K-δ and JAK.",
+   "context": "Subsequent salvage treatment and a doublet evaluated in a cited study."
+  },
+  {
+   "name": "Romi + lenalidomide",
+   "mechanism": "Combination directed at HDAC and E3 ubiquitin.",
+   "context": "Doublet reviewed through a cited phase 2 study."
+  },
+  {
+   "name": "Romi + pembrolizumab",
+   "mechanism": "Combination directed at HDAC and PD1.",
+   "context": "Doublet reviewed through a cited phase 2 study."
+  },
+  {
+   "name": "Romi + pralatrexate",
+   "mechanism": "Combination directed at HDAC and DHFR.",
+   "context": "Doublet reviewed through a cited phase 2 study."
+  },
+  {
+   "name": "Duv + azacitidine",
+   "mechanism": "Combination directed at PI3K-δ and DNMT1.",
+   "context": "Doublet reviewed through a cited phase 1 study."
+  },
+  {
+   "name": "Durvalumab + lenalidomide",
+   "mechanism": "Listed as directed at PD1 and E3 ubiquitin.",
+   "context": "Doublet reviewed through a cited CTCL study."
+  },
+  {
+   "name": "Durvalumab",
+   "mechanism": null,
+   "context": "Partner for lenalidomide in a cited CTCL study."
+  },
+  {
+   "name": "Chidamide + sintilimab",
+   "mechanism": "Combination directed at HDAC and PD1.",
+   "context": "Doublet reviewed through a cited ENKTCL study."
+  },
+  {
+   "name": "Chidamide",
+   "mechanism": null,
+   "context": "Partner for sintilimab in a cited ENKTCL study."
+  },
+  {
+   "name": "sintilimab",
+   "mechanism": null,
+   "context": "Partner for Chidamide in a cited ENKTCL study."
+  },
+  {
+   "name": "Azacitidine + nivolumab",
+   "mechanism": "Combination directed at PD1 and DNMT1.",
+   "context": "Doublet reviewed through a cited AITL study."
+  },
+  {
+   "name": "histone deacetylase (HDAC) inhibitors",
+   "mechanism": "HDAC inhibition.",
+   "context": "Combination strategy investigated to improve response and reduce PI3K inhibitor-associated toxicity."
+  },
+  {
+   "name": "PI3K inhibitor",
+   "mechanism": "PI3K inhibition.",
+   "context": "Therapeutic class discussed in relation to combination efficacy and toxicity."
+  },
+  {
+   "name": "DNA methyltransferase inhibitors",
+   "mechanism": "DNA methyltransferase inhibition.",
+   "context": "Therapeutic class discussed for planned combination studies in TCL."
+  },
+  {
+   "name": "immunomodulatory drugs",
+   "mechanism": null,
+   "context": "Class included in the discussion of alternative doublets."
+  },
+  {
+   "name": "anthracycline-based therapy",
+   "mechanism": null,
+   "context": "Common initial treatment in the cohort."
+  },
+  {
+   "name": "steroids",
+   "mechanism": null,
+   "context": "Short-term use discussed as part of adverse-event management."
+  },
+  {
+   "name": "antibiotics",
+   "mechanism": null,
+   "context": "Prophylactic use discussed alongside infection monitoring."
+  },
+  {
+   "name": "isoniazid-like antibiotics",
+   "mechanism": null,
+   "context": "Chemoprophylaxis warrants consideration for patients at high risk of TB reactivation."
+  },
+  {
+   "name": "mechanical ventilation",
+   "mechanism": null,
+   "context": "Support required for respiratory failure during previous CHOP treatment."
+  },
+  {
+   "name": "dialysis",
+   "mechanism": null,
+   "context": "Support required during anuric acute kidney injury after previous treatment."
+  },
+  {
+   "name": "vasopressors",
+   "mechanism": null,
+   "context": "Support required for sepsis during previous CHOP treatment."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "PI3K-δ",
+   "role": "Therapeutic target",
+   "context": "One of the two PI3K targets inhibited by duvelisib."
+  },
+  {
+   "name": "PI3K-γ",
+   "role": "Therapeutic target",
+   "context": "Second PI3K target inhibited by duvelisib."
+  },
+  {
+   "name": "HDAC",
+   "role": "Therapeutic target",
+   "context": "Target of romidepsin and several combinations discussed in the article."
+  },
+  {
+   "name": "DNMT1",
+   "role": "Therapeutic target",
+   "context": "Listed target in azacitidine-containing doublets."
+  },
+  {
+   "name": "E3 ubiquitin",
+   "role": "Therapeutic target",
+   "context": "Listed target in lenalidomide-containing doublets."
+  },
+  {
+   "name": "PD1",
+   "role": "Therapeutic target",
+   "context": "Listed target in several doublets reviewed from other studies."
+  },
+  {
+   "name": "DHFR",
+   "role": "Therapeutic target",
+   "context": "Listed target in the Romi + pralatrexate combination."
+  },
+  {
+   "name": "JAK",
+   "role": "Therapeutic target",
+   "context": "Listed target in the Duv + ruxolitinib combination."
+  },
+  {
+   "name": "IKZF1/3",
+   "role": "Therapeutic target",
+   "context": "Degradation target of subsequent salvage agent CFT74455."
+  },
+  {
+   "name": "anaplastic lymphoma kinase",
+   "role": "Histological classification",
+   "context": "Negative status identifies an anaplastic large cell lymphoma subtype in the cohort; positive and negative subtypes appear in cited studies."
+  },
+  {
+   "name": "ALT",
+   "role": "Safety monitoring",
+   "context": "Elevation defines a component of treatment-associated transaminitis and informs treatment modification."
+  },
+  {
+   "name": "AST",
+   "role": "Safety monitoring",
+   "context": "Elevation defines a component of treatment-associated transaminitis and informs treatment modification."
+  },
+  {
+   "name": "bilirubin",
+   "role": "Safety monitoring",
+   "context": "Laboratory abnormality assessed among severe adverse events."
+  },
+  {
+   "name": "alkaline phosphatase",
+   "role": "Safety monitoring",
+   "context": "Laboratory abnormality assessed among severe adverse events."
+  },
+  {
+   "name": "cytomegalovirus polymerase chain reaction",
+   "role": "Infection monitoring",
+   "context": "Used to establish evaluability for cytomegalovirus viremia."
+  },
+  {
+   "name": "cellfree DNA",
+   "role": "Exploratory molecular monitoring",
+   "context": "Collected longitudinally for sequencing and investigation of response, resistance, and molecular residual disease."
+  },
+  {
+   "name": "personalized somatic variants",
+   "role": "Exploratory response and resistance monitoring",
+   "context": "Being investigated through tumor and cellfree DNA sequencing for noninvasive longitudinal tracking."
+  },
+  {
+   "name": "minimal residual disease",
+   "role": "Potential treatment guidance",
+   "context": "Assay-guided investigation is proposed for transplant-ineligible patients."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "2016 (fourth edition) or 2022 (fifth edition) World Health Organization classification of lymphoid neoplasms",
+   "description": "Classification framework used to establish eligible PTCL and CTCL diagnoses."
+  },
+  {
+   "name": "2014 Consensus of the International Conference on Malignant Lymphomas Imaging Working Group",
+   "description": "Framework used for lymphoma response assessment."
+  },
+  {
+   "name": "5-point Deauville scale",
+   "description": "Scale used to interpret positron emission tomography/computed tomography for response assessment."
+  },
+  {
+   "name": "National Cancer Institute Common Terminology Criteria for Adverse Events version 5.0",
+   "description": "System used to grade adverse events; the study reported gr 3 and 4 events."
+  },
+  {
+   "name": "International Prognostic Index",
+   "description": "Baseline prognostic index used to characterize risk and compare histological subgroups."
+  },
+  {
+   "name": "Prognostic Index for T-cell lymphoma (PIT)",
+   "description": "Baseline prognostic index used to characterize risk and compare patient groups."
+  },
+  {
+   "name": "PIRT (Prognostic Index for Relapsed/Refractory mature T-cell and natural killer cell lymphomas)",
+   "description": "Prognostic index with Low (0-1), Intermediate (2-3), and High (4-6) categories; scores were lower in nTFH than in non-nTFH patients."
+  }
+ ],
+ "main_findings": [
+  {
+   "description": "The best overall response to duv/romi, irrespective of duv lead-in, was achieved in 23 treatment lines.",
+   "metric": "ORR",
+   "value": "61%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "23",
+   "context": "The analysis comprised 38 lines of therapy in 36 patients; 2 patients received duv/romi again in separate treatment lines."
+  },
+  {
+   "description": "Complete responses accounted for 18 treatment lines.",
+   "metric": "CRR",
+   "value": "47%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "18",
+   "context": "Best response to duv/romi across 38 lines of therapy."
+  },
+  {
+   "description": "Partial responses were documented in 5 treatment lines.",
+   "metric": "PRR",
+   "value": "13%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "5",
+   "context": "Best response to duv/romi across 38 lines of therapy."
+  },
+  {
+   "description": "Stable disease was the best response in 2 treatment lines.",
+   "metric": "SD rate",
+   "value": "5%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "2",
+   "context": "Best-response classification in Table 3."
+  },
+  {
+   "description": "Progressive disease was the best response in 13 treatment lines.",
+   "metric": "PD rate",
+   "value": "34%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "13",
+   "context": "Best-response classification in Table 3; the later clinical-outcome classification separately reports 21/38 (55) with PD."
+  },
+  {
+   "description": "Median OS from initiation of duv/romi was 16 months using standard censoring.",
+   "metric": "Median OS",
+   "value": "16 months",
+   "ci_95": "9.5 to NR",
+   "p_value": null,
+   "n_events": null,
+   "context": "Overall cohort; median follow-up was 11 months (95% CI, 9.5-17)."
+  },
+  {
+   "description": "Censoring at allo-HSCT yielded a median OS of 9.7 months from treatment initiation.",
+   "metric": "Median OS",
+   "value": "9.7 months",
+   "ci_95": "8.3 to NR",
+   "p_value": null,
+   "n_events": null,
+   "context": "Overall cohort, allo-HSCT–censored analysis."
+  },
+  {
+   "description": "Median PFS from treatment initiation was 8.6 months with standard censoring.",
+   "metric": "Median PFS",
+   "value": "8.6 months",
+   "ci_95": "3.0 to NR",
+   "p_value": null,
+   "n_events": null,
+   "context": "Overall cohort."
+  },
+  {
+   "description": "Median PFS from treatment initiation was 5.0 months when allo-HSCT was a censoring event.",
+   "metric": "Median PFS",
+   "value": "5.0 months",
+   "ci_95": "3.0 to NR",
+   "p_value": null,
+   "n_events": null,
+   "context": "Overall cohort."
+  },
+  {
+   "description": "Median EFS from treatment initiation was 4.5 months with standard censoring.",
+   "metric": "Median EFS",
+   "value": "4.5 months",
+   "ci_95": "2.8 to NR",
+   "p_value": null,
+   "n_events": null,
+   "context": "Overall cohort."
+  },
+  {
+   "description": "Median EFS from treatment initiation was 5.0 months after censoring at allo-HSCT.",
+   "metric": "Median EFS",
+   "value": "5.0 months",
+   "ci_95": "3.0 to NR",
+   "p_value": null,
+   "n_events": null,
+   "context": "Overall cohort."
+  },
+  {
+   "description": "Responders first responded after a median of 1.9 months.",
+   "metric": "Median TTR",
+   "value": "1.9 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "23",
+   "context": "IQR, 1.7-2.6; measured from treatment initiation to first CR/PR."
+  },
+  {
+   "description": "Responses lasted a median of 21 months.",
+   "metric": "Median DoR",
+   "value": "21 months",
+   "ci_95": "11 to NR",
+   "p_value": null,
+   "n_events": "23",
+   "context": "Measured among patients achieving CR/PR."
+  },
+  {
+   "description": "Median time from duv/romi initiation to the next therapy was 17 months.",
+   "metric": "Median TTNT",
+   "value": "17 months",
+   "ci_95": "6.4 to NR",
+   "p_value": null,
+   "n_events": null,
+   "context": "Evaluated among patients who received subsequent therapy."
+  },
+  {
+   "description": "Eleven patients proceeded directly to curative-intent allo-HSCT after duv/romi.",
+   "metric": "Allo-HSCT bridging rate",
+   "value": "11 (29)",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "11",
+   "context": "Table 3 reports 11 (29) across 38 treatment lines; the narrative reports 11 (33%). The transplanted group comprised 6 nTFH and 5 non-nTFH patients."
+  },
+  {
+   "description": "Allo-HSCT was received at any subsequent point, including after later treatment lines, in 14 cases.",
+   "metric": "Subsequent allo-HSCT rate",
+   "value": "14 (37)",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "14",
+   "context": "Overall cohort in Table 3."
+  },
+  {
+   "description": "Patients achieving CR/PR had significantly longer OS than those classified as SD/PD, regardless of censoring strategy.",
+   "metric": "OS comparison",
+   "value": null,
+   "ci_95": null,
+   "p_value": "< .0001",
+   "n_events": null,
+   "context": "Response-based Kaplan-Meier comparisons included 23 with CR/PR and 15 with SD/PD."
+  },
+  {
+   "description": "With CRR/PRR as the reference, progression was associated with a higher OS hazard under standard censoring.",
+   "metric": "HR",
+   "value": "17.9",
+   "ci_95": "3.9-82",
+   "p_value": ".0002",
+   "n_events": null,
+   "context": "Table 4; OS calculated from treatment initiation."
+  },
+  {
+   "description": "With CRR/PRR as the reference, progression was associated with a higher OS hazard after censoring at allo-HSCT.",
+   "metric": "HR",
+   "value": "13.0",
+   "ci_95": "2.9-58",
+   "p_value": ".0008",
+   "n_events": null,
+   "context": "Table 4; OS calculated from treatment initiation."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": "Among 36 evaluable patients, hematologic AEs affected 26 (72), gastrointestinal AEs 9 (25), and other gr 3 and 4 AEs 10 (28). Infectious AEs are reported as 38% (9/38) in the narrative and 9/29 (38) in Table 6; these denominators and percentages are inconsistent within the document.",
+  "discontinuations": "Duv/romi was discontinued because of AEs in 4 patients: gastrointestinal toxicity in 2 and febrile neutropenia/neutropenia with bacteremia in 2. Table 6 identifies 1 discontinuation associated with ALT elevation and 1 associated with duv-related gr 3 enterocolitis and gr 4 noninfectious diarrhea.",
+  "related_deaths": "One patient died from septic shock following duv-associated pancytopenia despite a cycle 1 duv reduction from 75- to 50-mg. Table 5 records treatment-related death as 1/17 (6) among its responder-outcome group.",
+  "notable_adverse_events": [
+   "Neutropenia occurred in 15/36 (42%): gr 3 in 5 (14) and gr 4 in 10 (28). Median onset was 0.5 months (IQR, 0.2-1.4). Dose delays affected 2/36 (6): 1 combined romi/duv delay for gr 3 and 1 combined delay plus 1 duv-only delay for gr 4.",
+   "Febrile neutropenia affected 4/36 (11%), including gr 3 in 3 (8) and gr 4 in 1 (3); median onset was 2.2 months (IQR, 2.1-2.7). Table 6 records 0 in the overall dose-delay row but 2 combined romi/duv delays (6) in the gr 3 row.",
+   "Gr 3 anemia affected 6/36 (17%); median onset was 1.9 months (IQR, 0.2-4.2), with 0 dose delays.",
+   "Thrombocytopenia affected 10/36 (28%), including gr 3 in 2 (6) and gr 4 in 8 (22). Median onset was 1.6 months (IQR, 0.4-1.9). Dose delays affected 4/36 (11), comprising 1 combined romi/duv delay for gr 3 and 1 combined plus 2 romi-only delays for gr 4.",
+   "Lymphopenia affected 15/36 (42%), including gr 3 in 10 (28) and gr 4 in 5 (14). Median onset was 2.2 months (IQR, 0.8-3.0); 0 dose delays were recorded.",
+   "Leukocytosis affected 4/36 (11%), including gr 3 in 3 (8) and gr 4 in 1 (3). Median onset was 0.2 months (IQR, 0-1.2); 0 dose delays were recorded.",
+   "ALT elevation affected 6/36 (17%), including gr 3 in 5 (14) and gr 4 in 1 (3). Median onset was 2.0 months (IQR, 1.7-2.6). ALT-related dose delays affected 5/36 (14).",
+   "AST elevation affected 6/36 (17%); all cases were gr 3. Median onset was 1.1 months (IQR, 1.0-1.7), and dose delays affected 3/36 (8).",
+   "Drug-mediated noninfectious gr 3 enterocolitis occurred in 2 (6), with median onset at 2.8 months (IQR, 2.5-3.2). A duv-only delay was recorded in 1/36 (3).",
+   "Noninfectious diarrhea affected 1/36 (3). Table 6 and the discontinuation narrative classify it as gr 4, whereas the general AE narrative describes it alongside gr 3 enterocolitis. Onset is reported as 3.4 months in the narrative and 3.39 months in Table 6. A duv-only delay occurred in 1/36 (3).",
+   "No gr 3 to 4 bilirubin or alkaline phosphatase elevations were observed among 36 evaluable patients; alkaline phosphatase elevation had 0 dose delays.",
+   "Cytomegalovirus viremia without organ involvement affected 5/29 (17%) evaluable patients, with median onset at 1.2 months (IQR, 1.1-1.4) and 0 dose delays. Nine patients had no cytomegalovirus polymerase chain reaction values during treatment.",
+   "TB reactivation occurred in 1 patient (3%) from a TB-endemic region; 1 romi dose was withheld.",
+   "COVID-19 occurred in 2 patients: the general AE narrative reports 7%, Table 6 reports 2 (6), and the dose-interruption analysis reports 6% [2/32]. Both had combined duv/romi interruptions.",
+   "Pseudomonas bacteremia and Klebsiella bacteremia each affected 1 patient (3%). Table 6 lists 0 dose delays for each infection, while its footnote attributes discontinuation in 2 patients to associated gr 3 febrile neutropenia and gr 4 neutropenia.",
+   "Rash affected 5/36 (14%); median onset was delayed to 9.5 months (IQR, 1.2-9.9). A romi-only delay occurred in 1 (3).",
+   "Gr 3 fatigue affected 6/36 (17%), with median onset at 2.1 months (IQR, 1.5-2.4). Dose delays comprised 1 duv-only and 1 combined romi/duv delay (6).",
+   "No anorexia was recorded.",
+   "No disseminated viral infection with organ involvement was observed with prophylactic antibiotics and preemptive cytomegalovirus monitoring when feasible. No fungal infection was observed although most patients did not receive antifungal prophylaxis.",
+   "Sixteen patients had gr 3 to 4 AE-related dose interruptions. The most frequent causes were ALT elevation, 14% [5/36]; AST elevation, 8% [3/36]; and thrombocytopenia, 11% [4/36].",
+   "Gr 3 transaminitis prompted duv-only interruptions lasting 3 to 28 days in 3 patients. A patient with gr 3 AST and gr 4 ALT elevations had both drugs interrupted for 1 week, followed by a 3-week duv interruption. No transaminitis-related dose reductions occurred.",
+   "One patient discontinued duv and subsequently romi for gastrointestinal toxicity; the detailed discontinuation account describes gr 3 ALT elevation in cycle 3 prompting duv discontinuation, followed by colitis in cycle 4 prompting romi discontinuation.",
+   "Thrombocytopenia caused both drugs to be interrupted in 2 patients, 1 with gr 3 and 1 with gr 4 toxicity; 1 also had neutropenia. Another patient with gr 4 thrombocytopenia and neutropenia had a romi-only delay. In 1 patient, gr 4 thrombocytopenia led to omission of romi day 8 for the remaining treatment.",
+   "Thrombocytopenia led to romi reductions from 10 to 8 mg/m2 in cycles 2 and 4 in 2 patients, 1 with gr 3 and 1 with gr 4 toxicity; the patient with gr 4 toxicity also had a romi interruption. No duv-only interruption was attributed to thrombocytopenia during combination treatment.",
+   "During duv lead-in, gr 4 thrombocytopenia and gr 4 neutropenia in 1 patient resulted in a 1-week delay and reduction from 75 to 25 mg twice daily.",
+   "Other duv-only reductions to 50 mg occurred in cycle 1 because of gr 4 pancytopenia and gr 3 neutropenia in 1 patient each. Gr 3 fatigue caused a romi-only reduction to 8 mg/m2 in cycle 4 in 1 patient.",
+   "COVID-19 led to interruption of duv/romi for 1 cycle in 1 patient and omission of 1 dose of each drug per cycle for 2 cycles in another.",
+   "One gastrointestinal discontinuation involved gr 3 autoimmune enterocolitis and associated gr 4 noninfectious diarrhea in cycle 4. The 2 hematologic/infectious discontinuations occurred in cycle 1 after 5 duv lead-in cycles and in cycle 2, with Pseudomonas and Klebsiella bacteremia.",
+   "After direct bridging to allo-HSCT, 2/11 (18%) developed GVHD, described as acute stage 1 and 2 progressing to chronic disease, and received institution-standard management."
+  ]
+ },
+ "subgroup_analyses": [
+  "The nTFH group comprised 17 treatment lines and the non-nTFH group 21. ORR was significantly higher with nTFH: 14 (82) versus 9 (43), P = .02 by Fisher exact test. CR occurred in 12 (71) versus 6 (29), PR in 2 (12) versus 3 (14), SD in 0 versus 2 (10), and PD in 3 (18) versus 10 (48).",
+  "Among AITL cases (n = 13), OR and CR were each 11 (85); PR and SD were 0, and PD was 2 (15).",
+  "Among PTCL-NOS cases (n = 14), OR was 5 (36), CR 4 (29), PR 1 (7), SD 2 (14), and PD 7 (50).",
+  "Among CTCL cases (n = 3), OR was 2 (67), CR 0, PR 2 (67), SD 0, and PD 1 (33).",
+  "Table 3 records OR and CR of 1 (100) each for ALK– ALCL (n = 1) and ENKTCL (n = 1), with 0 PR, SD, and PD. ATLL (n = 1) and HSTCL (n = 1) each had 0 OR, CR, PR, and SD, and PD of 1 (100).",
+  "The Table 3 lead-in duv subgroup (n = 10) had OR 5 (50), CR 4 (40), PR 1 (10), SD 1 (10), and PD 4 (40). Without lead-in duv (n = 28), these were 18 (64), 14 (50), 4 (14), 1 (4), and 9 (32), respectively. The lead-in subgroup size differs from the 9 (24) lead-in recipients reported in Table 2 and the treatment narrative.",
+  "From treatment initiation with standard censoring, median OS was 16 months (95% CI, 9.5 to NR) for nTFH and NR (95% CI, 8.0 to NR) for non-nTFH. With non-nTFH as reference, HR was 0.72 [0.26-2.02], P = .5. Figure 1 separately displays P = .3 for its histological comparison.",
+  "From treatment initiation with allo-HSCT censoring, median OS was 16 months (95% CI, 9.5 to NR) for nTFH and 8.3 months (95% CI, 8.0 to NR) for non-nTFH; this was not statistically significant. HR was 0.66 [0.23-1.87], P = .4. Figure 1 separately displays P = .3.",
+  "From treatment initiation with standard censoring, median PFS was 23 months (95% CI, 8.6 to NR) for nTFH and 3.3 months (95% CI, 2.2 to NR) for non-nTFH; the difference was not significant. HR was 0.44 [0.18-1.09], P = .07.",
+  "From treatment initiation with allo-HSCT censoring, median PFS was significantly longer for nTFH: 11 months (95% CI, 8.6 to NR) versus 3.3 months (95% CI, 2.2 to NR). HR was 0.31 [0.11-0.87], P = .03. Figure 2 displays P = .02 for the corresponding 2-group curve comparison.",
+  "Median EFS with standard censoring was 23 months (95% CI, 8.6 to NR) for nTFH and 3.0 months (95% CI, 2.2 to NR) for non-nTFH. HR was 0.45 [0.19-1.07], P = .07; Figure 4 displays P = .06.",
+  "Median EFS with allo-HSCT censoring was 11 months (95% CI, 8.6 to NR) for nTFH and 3.3 months (95% CI, 2.2 to NR) for non-nTFH. HR was 0.31 [0.11-0.87], P = .03; Figure 4 displays P = .02.",
+  "In the 3-category OS analysis with all other histologies as reference, standard-censoring HRs were nTFH 0.74 [0.18-3.0], P = .7, and PTCL-NOS 1.0 [0.26-4.2], P = .96. With allo-HSCT censoring, HRs were nTFH 0.66 [0.16-2.7], P = .6, and PTCL-NOS 0.99 [0.25-4.0], P = .99.",
+  "In the 3-category PFS analysis with all other histologies as reference, standard-censoring HRs were nTFH 0.82 [0.21-3.2], P = .8, and PTCL-NOS 2.50 [0.68-9.2], P = .2. With allo-HSCT censoring, HRs were nTFH 0.45 [0.12-1.7], P = .2, and PTCL-NOS 1.84 [0.57-6.0], P = .3. Figure 2 reports overall 3-group P values of .046 and .03, respectively.",
+  "In the 3-category EFS analysis with all other histologies as reference, standard-censoring HRs were nTFH 0.93 [0.25-3.5], P = .9, and PTCL-NOS 2.9 [0.80-11], P = .1. With allo-HSCT censoring, HRs were nTFH 0.45 [0.12-1.7], P = .2, and PTCL-NOS 1.84 [0.57-6.0], P = .3. Figure 4 reports overall 3-group P values of .02 and .03, respectively.",
+  "Median DoR was 21 months (95% CI, 8.6 to NR) for nTFH and 11 months (95% CI, 11 to NR) for non-nTFH; the difference was not significant, P = .8. Median TTR was 2.0 months (IQR, 1.8-2.8) and 1.8 months (IQR, 1.5-2.3), respectively, P = .3.",
+  "Median TTNT was 25 months (95% CI, 11 to NR) for nTFH and 6.4 months (95% CI, 2.5 to NR) for non-nTFH, P = .2. Median follow-up was 11 months (95% CI, 8.5 to NR) and 11 months (95% CI, 8.2 to NR), respectively, P = .9.",
+  "For lead-in duv versus no lead-in duv, median TTNT was 11 months (95% CI, 11 to NR) versus 17 months (95% CI, 3.7 to NR); median follow-up was 18 months (95% CI, 10 to NR) versus 11 months (95% CI, 8.5 to 17); median TTR was 2.4 months (IQR, 2.3-5.6; n = 5) versus 1.8 months (IQR, 1.7-2.2; n = 18); and median DoR was 8.6 months (95% CI, 2.3 to NR) versus 21 months (95% CI, 11 to NR).",
+  "For AITL, median TTNT was 25 months (95% CI, 25 to NR), follow-up 12 months (95% CI, 9.5 to NR), TTR 2.1 months (IQR, 1.7-2.6; n = 11), and DoR 21 months (95% CI, 8.6 to NR). For PTCL-NOS, the corresponding values were 6.4 months (95% CI, 3.5 to NR), 14 months (95% CI, 7.5 to NR), 1.5 months (IQR, 1.4-1.8; n = 5), and 11 months (95% CI, 1.8 to NR).",
+  "For the Table 3 aggregate of all other histologies, median TTNT was 6.5 months (95% CI, 2.3 to NR), follow-up 10 months (95% CI, 8.2 to NR), TTR 2.1 months (IQR, 1.8-3.1; n = 4), and DoR NR (95% CI, 0.9 to NR).",
+  "For AITL, survival from treatment initiation was: median OS 16 months (95% CI, 9.5 to NR), allo-HSCT–censored OS 16 months (95% CI, 9.5 to NR), PFS 23 months (95% CI, 11 to NR), allo-HSCT–censored PFS 11 months (95% CI, 8.6 to NR), EFS 23 months (95% CI, 8.6 to NR), and allo-HSCT–censored EFS 11 months (95% CI, 8.6 to NR).",
+  "For PTCL-NOS, survival from treatment initiation was: median OS NR (95% CI, 8.3 to NR), allo-HSCT–censored OS 9.7 months (95% CI, 3.3 to NR), PFS 3.0 months (95% CI, 1.7 to NR), allo-HSCT–censored PFS 3.0 months (95% CI, 1.7 to NR), EFS 2.8 months (95% CI, 1.7 to NR), and allo-HSCT–censored EFS 3.0 months (95% CI, 1.7 to NR).",
+  "For the Table 3 aggregate of all other histologies, survival from treatment initiation was: median OS NR (95% CI, 3.6 to NR), allo-HSCT–censored OS 8.0 months (95% CI, 3.6 to NR), PFS NR (95% CI, 2.2 to NR), allo-HSCT–censored PFS 6.5 months (95% CI, 2.2 to NR), EFS NR (95% CI, 2.2 to NR), and allo-HSCT–censored EFS 6.5 months (95% CI, 2.2 to NR).",
+  "Direct allo-HSCT consolidation in Table 3 occurred in 1 (10) with lead-in duv, 10 (36) without lead-in duv, 6 (35) with nTFH, 5 (24) with non-nTFH, 5 (38) with AITL, 3 (21) with PTCL-NOS, and 2 (29) with all other histologies. Allo-HSCT at any subsequent time occurred in 2 (20), 12 (43), 7 (41), 7 (33), 5 (38), 4 (29), and 3 (43), respectively.",
+  "Patients bridged directly to allo-HSCT were younger than those not transplanted: median 50 versus 66 years, P = .008. PIT did not differ significantly, P = .5. Transplanted patients had received a median of 1 prior line (IQR, 1-2). Survival at last follow-up was 100% versus 45%, P = .002, with median follow-up of 7.5 months (IQR, 4.2-12.2).",
+  "All 3 patients previously refractory to azacitidine and romi achieved durable CR with duv/romi. One underwent allo-HSCT and remained in remission at 11 months without GVHD. Two remained in CR on active treatment; 1 was planning allo-HSCT and 1 declined future HSCT.",
+  "Duv/romi produced durable remissions and enabled a second allo-HSCT in 2 patients whose lymphoma had relapsed after their first allo-HSCT; both were alive at day +100.",
+  "No patient with PR after cycle 2 subsequently achieved CR despite continued treatment. All patients with PR developed progression within 6 weeks.",
+  "The authors observed activity in patients aged up to 89 years, with up to 8 previous treatment lines and intermediate to high-risk features. Brief interruptions and duv reductions from cycle 3 onward were not accompanied by an observed decrease in ORR or CRR.",
+  "Baseline age did not differ significantly between nTFH and non-nTFH: 65 years (IQR, 61-71) versus 56 years (IQR, 50-72), P = .4. Biological sex comparison had P >.99, self-identified race P = .7, and ethnicity P = .2.",
+  "Baseline IPI and PIT distributions were comparable between nTFH and non-nTFH, with P = .2 and P = .6, respectively. PIRT was lower in nTFH, P = .009: low (0-1), 1 (6) versus 0; intermediate (2-3), 11 (65) versus 5 (24); high (4-6), 0 versus 6 (29); unavailable, 5 (29) versus 10 (48).",
+  "Previous treatment exposure was a median of 1 line (IQR, 1-2) in both histological groups, P = .1. Relapsed versus primary refractory disease did not differ significantly, P = .9: nTFH 6 (35) versus 11 (65), and non-nTFH 9 (43) versus 12 (57)."
+ ],
+ "secondary_results": [
+  "The cohort included 38 treatment lines in 36 patients. Histologies comprised nTFH (n = 17), PTCL-NOS (n = 14), CTCL (n = 3), ALK– ALCL (n = 1), ENKTCL (n = 1), ATLL (n = 1), and HSTCL (n = 1). CTCL comprised 1 mycosis fungoides, 1 Sezary´ syndrome, and 1 primary cutaneous gamma-delta case. AITL accounted for 13/17 (76%) of nTFH.",
+  "Overall median diagnostic age was 62 years (IQR, 53-72). Table 1 reports 19 (50) female and 19 (50) male, whereas the baseline narrative describes male sex as n = 17/38 [50%]. White patients accounted for 28/38 (74%).",
+  "Patients had received a median of 1 prior treatment line (IQR, 1-2); 15 (39%) had relapsed disease and 23 (61%) primary refractory disease. Anthracycline-based initial therapy had been given to 29 (76%). Prior HSCT occurred in 8/38 (21): Table 1 and the abstract report 5 autologous and 3 allogeneic, whereas the baseline narrative reports 6 autologous and 2 allogeneic.",
+  "Pneumocystis jirovecii pneumonia prophylaxis was used in 31 (82), with Atovaquone in 12 (32) and Trimethoprim-sulfamethoxazole in 21 (55). Varicella zoster virus prophylaxis was used in 32 (84), with Acyclovir in 25 (66), Valacyclovir in 8 (21), and Valganciclovir in 1 (3). Fluconazole prophylaxis was given to 1 (3).",
+  "Granulocyte colony-stimulating factor was used at least once in 16 (42%): filgrastim in 9 (24%) and pegfilgrastim in 7 (18%).",
+  "Table 2 and the treatment narrative report 9 (24%) recipients of duv lead-in, spanning 1 to 5 cycles. AITL recipients received 1 cycle in 2 (5), 2 cycles in 1 (3), and 3 cycles in 1 (3); PTCL-NOS recipients received 3 cycles in 2 (6) and 5 cycles in 1 (3); CTCL and ENKTCL each included 1 (3) receiving 1 cycle.",
+  "Romi lead-in was given in 2 (5), each for 4 cycles: 1 (3) with AITL and 1 (3) with PTCL/CTCL-MF.",
+  "The median number of combination cycles was 3 (IQR, 2-4). By histology, it was nTFH including AITL 4 (3-5), PTCL-NOS 2 (2-3), CTCL 2 (2-3), ALK– ALCL 4, ENKTCL 4, ATLL 3, and HSTCL 2. Four patients received ≤1 cycle, 12 received 2 cycles, and 22 received >2 cycles.",
+  "Median treatment duration at full or abbreviated doses was 2.9 months (IQR, 1.8-4.1): nTFH including AITL 3.9 (3.1-4.9), PTCL-NOS 2.0 (1.3-2.8), CTCL 1.8 (1.7-3.0), ALK– ALCL 3.4, ENKTCL 3.7, ATLL 2.0, and HSTCL 1.4 months.",
+  "Duv was initiated at 75 mg twice daily in 28 (74%); 19/28 (68%) maintained that dose for at least half their total lead-in or combination cycles. Eight of these patients (8/28 [29%]) received 75 mg twice daily in cycles 1 and 2 and 25 mg twice daily in cycle 3 according to PRIMO-EP dosing.",
+  "At cycle 3, day 1, 9/26 (35%) still on treatment received duv 75 mg twice daily. Among these, 1 had started duv at cycle 1, day 14; 1 had received 25-mg duv in cycle 1; and 1 resumed treatment after a 6-week interruption in cycles 1 and 2 for motor vehicle trauma. For the remaining 6, no specific reason for maintaining 75 mg was recorded.",
+  "At cycle 4, day 1, 3/17 (18%) remaining on the doublet received duv 75 mg twice daily; the document reports 13/17 (76%) receiving 25 mg (n = 12) or 50 mg (n = 1). Seven of 38 (18%) started duv at 25 mg twice daily, with 3 of 7 increasing to 75 mg by cycle 2. Three (3/38) started at 50 mg twice daily and remained at that dose (n = 2) or lower (n = 1).",
+  "In cycle 1, 15/31 (48%) receiving romi started at 10 mg/m2; other starting doses extended up to 14 mg/m2. By cycle 2, 18/32 (56%) received 10 mg/m2. Gr 3 to 4 AE-related romi modifications were more often delays than reductions.",
+  "From best-response date, overall median OS was 13 months (95% CI, 6.9 to NR), allo-HSCT–censored OS 7.3 months (95% CI, 4.1 to NR), PFS 2.8 months (95% CI, 1.1 to NR), and allo-HSCT–censored PFS 1.8 months (95% CI, 1.1 to NR).",
+  "From best-response date, nTFH median OS was 13 months (95% CI, 3.2 to NR), allo-HSCT–censored OS 13 months (95% CI, 3.2 to NR), PFS 21 months (95% CI, 2.3 to NR), and allo-HSCT–censored PFS 8.6 months (95% CI, 1.3 to NR). Non-nTFH values were 7.3 months (95% CI, 4.1 to NR), 6.9 months (95% CI, 4.1 to NR), 1.7 months (95% CI, 0 to NR), and 1.1 months (95% CI, 0 to NR), respectively.",
+  "From best-response date, AITL median OS was 13 months (95% CI, 3.2 to NR), allo-HSCT–censored OS 13 months (95% CI, 3.2 to NR), PFS 21 months (95% CI, 8.6 to NR), and allo-HSCT–censored PFS 8.6 months (95% CI, 2.3 to NR). PTCL-NOS values were NR (95% CI, 1.6 to NR), 7.3 months (95% CI, 1.6 to NR), 0.9 months (95% CI, 0 to NR), and 0.9 months (95% CI, 0 to NR), respectively.",
+  "From best-response date, the all-other-histologies aggregate had median OS 6.9 months (95% CI, 1.8 to NR), allo-HSCT–censored OS 6.9 months (95% CI, 1.8 to NR), PFS NR (95% CI, 0 to NR), and allo-HSCT–censored PFS 1.1 months (95% CI, 0 to NR).",
+  "Overall survival probabilities from treatment initiation, with 95% CIs, were: standard OS at 6, 12, and 24 months, 00.7 (0.6-0.9), 00.6 (0.4-0.8), and 00.5 (0.3-0.8); allo-HSCT–censored OS, 00.7 (0.6-0.9), 00.5 (0.3-0.8), and 00.3 (0.1-0.8); standard PFS, 00.5 (0.4-0.7), 00.4 (0.2-0.6), and 00.3 (0.1-0.6); allo-HSCT–censored PFS, 00.5 (0.3-0.7), 00.2 (0.1-0.6), and 00.2 (0.1-0.6).",
+  "Overall EFS probabilities from treatment initiation, with 95% CIs, were 00.5 (0.3-0.7), 00.3 (0.2-0.6), and 00.2 (0.1-0.6) at 6, 12, and 24 months using standard censoring; allo-HSCT–censored values were 00.5 (0.3-0.7), 00.2 (0.1-0.6), and 00.2 (0.1-0.6).",
+  "Overall survival probabilities from best-response date, with 95% CIs, were: standard OS at 6, 12, and 24 months, 00.7 (0.5-0.8), 00.6 (0.4-0.8), and 00.5 (0.3-0.8); allo-HSCT–censored OS at 6 and 12 months, 00.6 (0.4-0.8) and 00.4 (0.3-0.8); standard PFS at 6, 12, and 24 months, 00.5 (0.4-0.7), 00.3 (0.2-0.6), and 00.2 (0.04-0.8); allo-HSCT–censored PFS at 6 and 12 months, 0.4 (0.2-0.6) and 0.2 (0.04-0.8).",
+  "At data cutoff, the clinical-outcome responder group in Table 5 comprised 17/38 (45), which differs from the 23 best overall responses in Table 3. Of these 17, 3/17 (18) were still receiving duv/romi, 1/17 (6) had PR followed by PD despite pralatrexate, 1/17 (6) discontinued by preference, 11/17 (65) bridged to allo-HSCT, and 1/17 (6) died from a treatment AE.",
+  "Among the 11 directly bridged to allo-HSCT, 10/11 (91) had CR at day 100, 3/10 (30) remained in CR at day +290, 2/10 (20) developed PD after day 200, and 1/11 (9) was not yet evaluable at day <100.",
+  "One patient relapsed after allo-HSCT following duv/romi, responded to duv/romi retreatment, underwent a second allo-HSCT, and remained in remission.",
+  "Of the clinical-outcome PD group, 21/38 (55), 14/21 (67) received salvage therapy, 6/21 (29) died from lymphoma, and 1/21 (5) entered hospice without a known death at cutoff. Table 5 separately labels receipt of immediate subsequent therapy as 14/21 (66).",
+  "CFT74455 (IKZF1/3 degrader) was the immediate subsequent treatment in 3/21 (14): 1 (5) achieved CR and bridged to allo-HSCT, while 2 (10) had PD. The narrative identifies the CR recipient as nTFH and the 2 PD recipients as PTCL-NOS.",
+  "Azacitidine + lenalidomide produced CR in 1/21 (5), but the patient developed Epstein–Barr virus viremia–related extranodal natural killer/T-cell lymphoma during cycle 2 in the setting of severe immunocompromise, did not proceed to allo-HSCT, and died from the infectious complication. Alemtuzumab produced CR followed by allo-HSCT in 1/21 (5), identified in the narrative as Sezary´ syndrome.",
+  "Immediate subsequent therapies with PD each accounted for 1/21 (5): Brentuximab vedotin + gemcitabine, Dexamethasone + methotrexate, GVD, GemDOx, Gemcitabine, and Mogamulizumab. Methotrexate was added because of central nervous system involvement.",
+  "Immediate subsequent treatments that were unevaluable because of transition to hospice each accounted for 1/21 (5): Azacitidine, GCD, and Duv + ruxolitinib. The narrative identifies these as nTFH on azacitidine and PTCL-NOS on the other 2 regimens.",
+  "In the cited phase 1 duv study, ORR was 50.0% in PTCL and 31.6% in CTCL. In the cited phase 2 PRIMO-EP cohort, duv monotherapy had ORR 48%, CRR 33%, and AE-related interruptions in 44.7%.",
+  "The abstract cites previous phase 1/2 duv/romi results of ORR 58%, CRR 42%, and gr 3 to 4 transaminitis 14%. The introduction separately cites a phase 1b/2a trial with ORR 55%, CRR 34%, EFS NR among complete responders, and gr 3 to 4 transaminitis 14%; these are external-study findings.",
+  "The authors' comparison of 11 other doublet studies found OS ranging from 10.2 to 32.9 months, PFS from 2.2 to 23.2 months, DoR from 8.2 to 25.3 months, ORR from 35.7% to 78%, and CRR from 13% to 55%. In 4 of the 11 studies providing subgroup results, nTFH generally had higher responses than the overall population; the discussion describes duv/ruxolitinib as an exception with higher ORR but lower CRR. Eight of 11 studies mentioned allo-HSCT, with rates from 0% to 55% and infrequent histological detail. Common gr 3 to 4 AE ranges were thrombocytopenia 11%-53% and neutropenia 8%-45%. These are not direct comparisons with the present cohort.",
+  "Table 7, reference 8, real-world Romi + azacitidine: 27 enrolled, 26 evaluated, previous lines 1 (0-5), ORR 76.9%, CRR 53%, median OS NR, PFS 7.07 months, and DoR NR. In AITL + TFH (n = 23), ORR was 69.5% and CRR 60.8%. Reported AEs were thrombocytopenia 14 (51), nausea 11 (40), neutropenia 10 (37), fatigue 8 (29), and anemia 6 (22); AE grades were unspecified. Three (3/27) treatment-naive patients were included, without separate R/R results.",
+  "Table 7, reference 9, phase 2 Romi + azacitidine: 14 enrolled, 13 evaluated, previous lines 2 (1-6), ORR 54%, CRR 38%, median OS 20.6 months, PFS 8.0 months, and DoR 13.5 months. AEs were thrombocytopenia 12 (48), neutropenia 10 (40), lymphopenia 8 (32), anemia 4 (16), and febrile neutropenia 3 (12); AE rates included treatment-naive patients.",
+  "Table 7, reference 10, phase 1 Romi + azacitidine: 11 enrolled and evaluated, previous lines 6 (1-15), ORR 73%, CRR 55%, and PFS NR. AEs were lymphopenia 11 (42), neutropenia 11 (42), thrombocytopenia 7 (27), leukopenia 6 (23), and anemia 5 (19). Prior-line and AE results included treatment-naive patients and patients with Hodgkin and B-cell lymphomas.",
+  "Table 7, reference 11, phase 2 Romi + lenalidomide: 27 enrolled, 24 evaluated, previous lines 3 (1-12), ORR 50%, CRR 13%, median OS 18.3 months, PFS 4.8 months, and DoR 15.7 months. PTCL (n = 15) had ORR 53% and CRR 13%; CTCL (n = 9) had ORR 44% and CRR 11%. AEs were thrombocytopenia 26 (53), lymphopenia 25 (51), neutropenia 24 (49), leukopenia 22 (45), and anemia 13 (27). Prior-line and DoR estimates included R/R Hodgkin and B-cell lymphomas.",
+  "Table 7, reference 12, phase 2 Romi + pembrolizumab: 38 enrolled and evaluated, previous lines 2 (1-6), ORR 47.3%, CRR 37.3%, and median OS 21.3 months. AEs included infection, NOS, 11 (28), with grade and infection type unspecified, and thrombocytopenia 10 (26).",
+  "Table 7, reference 13, phase 2 Romi + pralatrexate: 18 enrolled, 14 evaluated, previous lines 2 (0-7), ORR 35.7%, CRR 14.3%, median OS 20.2 months, PFS 3.56 months, and DoR 8.2 months. The table places 33 in the PTCL-NOS CRR column (n = 6 evaluated) and 50 in the PTCL with TFH phenotype/AITL CRR column (n = 3 evaluated). AEs were infection 4 (24), sepsis 1 (6), anemia 1 (6), heart failure 1 (6), and sinus tachycardia 1 (6). Infections included staphylococcal, lymph node, and upper respiratory infections and appendicitis. Three (3/18) treatment-naive patients were included without separate R/R results.",
+  "Table 7, reference 14, phase 1 Duv + azacitidine: 14 enrolled and evaluated, previous lines 2 (1-21), ORR 46%, CRR 31%, median OS 10.2 months, and PFS 2.2 months. TFH (n = 4) had ORR 100% and CRR 100%. AEs were neutropenia 4 (28), anemia 3 (21), transaminitis 2 (14), thrombocytopenia 2 (14), and leukopenia 1 (7); grades were unspecified for the listed cytopenias.",
+  "Table 7, reference 15, phase 1 Duv + ruxolitinib: 49 enrolled and evaluated, ORR 41%, CRR 24%, and DoR NR. ORR/CRR were PTCL-NOS (n = 13), 23%/15%; TFH (n = 14), 79%/64%; T-PLL (n = 3), 60%/0%; T-LGL (n = 3), 67%/33%; and MF (n = 7), 14%/0%. AEs were neutropenia (38), anemia (16), thrombocytopenia (12), transaminitis (4), and hypertension (4). Response and AE results included an unspecified number of treatment-naive patients.",
+  "Table 7, reference 16, phase 2 Durvalumab + lenalidomide in CTCL: 13 enrolled, 12 evaluated, median prior systemic therapies 3, ORR 75%, PFS NR, and neutropenia 1 (8).",
+  "Table 7, reference 17, phase 1b/2 Chidamide + sintilimab: 38 enrolled, 37 evaluated, previous lines 1 (1-2), ORR 59.5%, CRR 48.6%, median OS 32.9 months, PFS 23.2 months, and DoR 25.3 months. ENKTCL phase 1b (n = 9) had ORR 66.7% and CRR 55.6%; phase 2 (n = 28) had ORR 57.1% and CRR 46.4%. AEs were neutropenia 11 (29), leukopenia 3 (8), lymphopenia 3 (8), and thrombocytopenia 4 (11).",
+  "Table 7, reference 18, Azacitidine + nivolumab in AITL: 9 enrolled and evaluated, previous lines 1 (1-2), ORR 78%, and CRR 33%. Neutropenia, anemia, and colitis each occurred in 1 (11)."
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Pretreatment demographic and disease features in the multicenter R/R duv/romi cohort",
+   "data": {
+    "columns": [
+     "Characteristic",
+     "All* (N = 38)",
+     "nTFH (n = 17)",
+     "Non-nTFH (n = 21)",
+     "P value†"
+    ],
+    "rows": [
+     [
+      "Age at diagnosis, median (IQR), y",
+      "62 (53-72)",
+      "65 (61-71)",
+      "56 (50-72)",
+      ".4"
+     ],
+     [
+      "Biological sex, n (%)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Female",
+      "19 (50)",
+      "9 (53)",
+      "10 (48)",
+      ">.99"
+     ],
+     [
+      "Male",
+      "19 (50)",
+      "8 (47)",
+      "11 (52)",
+      null
+     ],
+     [
+      "Self-reported race, n (%)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "White",
+      "28 (74)",
+      "13 (76)",
+      "15 (71)",
+      ".7"
+     ],
+     [
+      "African American or Black",
+      "1 (3)",
+      "1 (6)",
+      "0",
+      null
+     ],
+     [
+      "Asian",
+      "3 (8)",
+      "2 (12)",
+      "1 (5)",
+      null
+     ],
+     [
+      "Other",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "Unknown",
+      "3 (8)",
+      "001 (6)",
+      "34 (19)",
+      null
+     ],
+     [
+      "Self-reported ethnicity, n (%)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Hispanic",
+      "4 (11)",
+      "3 (18)",
+      "1 (5)",
+      ".2"
+     ],
+     [
+      "Non-Hispanic",
+      "32 (84)",
+      "13 (76)",
+      "19 (90)",
+      null
+     ],
+     [
+      "Other",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "Unknown",
+      "1 (3)",
+      "1 (6)",
+      "0",
+      null
+     ],
+     [
+      "Histological category, n (%)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "nTFH",
+      "17 (48)",
+      "17 (100)",
+      "0",
+      "—"
+     ],
+     [
+      "AITL",
+      "13 (34)",
+      "13 (76)",
+      "0",
+      null
+     ],
+     [
+      "ALK– ALCL",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "ATLL",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "CTCL",
+      "3 (8)",
+      "0",
+      "3 (14)",
+      null
+     ],
+     [
+      "MF",
+      "1 (3)",
+      "0",
+      "1 (6)",
+      null
+     ],
+     [
+      "SS",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "GD",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "ENKTCL",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "HSTCL",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "PTCL-NOS",
+      "14 (37)",
+      "0",
+      "14 (67)",
+      null
+     ],
+     [
+      "IPI at diagnosis, n (%)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "0",
+      ".2"
+     ],
+     [
+      "1",
+      "5 (13)",
+      "1 (6)",
+      "4 (19)",
+      null
+     ],
+     [
+      "2",
+      "14 (37)",
+      "9 (53)",
+      "5 (24)",
+      null
+     ],
+     [
+      "3",
+      "10 (26)",
+      "3 (18)",
+      "7 (33)",
+      null
+     ],
+     [
+      "4",
+      "4 (11)",
+      "2 (12)",
+      "2 (10)",
+      null
+     ],
+     [
+      "5",
+      "0",
+      "0",
+      "0",
+      null
+     ],
+     [
+      "NA",
+      "5 (13)",
+      "2 (12)",
+      "3 (14)",
+      null
+     ],
+     [
+      "PIT at diagnosis, n (%)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "0",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      ".6"
+     ],
+     [
+      "1",
+      "14 (37)",
+      "6 (35)",
+      "8 (38)",
+      null
+     ],
+     [
+      "2",
+      "14 (37)",
+      "8 (47)",
+      "6 (29)",
+      null
+     ],
+     [
+      "3",
+      "4 (11)",
+      "1 (6)",
+      "3 (14)",
+      null
+     ],
+     [
+      "4",
+      "0",
+      "0",
+      "0",
+      null
+     ],
+     [
+      "NA",
+      "5 (13)",
+      "2 (12)",
+      "3 (14)",
+      null
+     ],
+     [
+      "PIRT at diagnosis, n (%)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Low (0-1)",
+      "1 (3)",
+      "1 (6)",
+      "0",
+      ".009"
+     ],
+     [
+      "Intermediate (2-3)",
+      "16 (42)",
+      "11 (65)",
+      "5 (24)",
+      null
+     ],
+     [
+      "High (4-6)",
+      "6 (16)",
+      "0",
+      "6 (29)",
+      null
+     ],
+     [
+      "NA",
+      "15 (39)",
+      "5 (29)",
+      "10 (48)",
+      null
+     ],
+     [
+      "Earlier treatment lines, median (IQR)",
+      "1 (1-2)",
+      "1 (1-2)",
+      "1 (1-2)",
+      ".1"
+     ],
+     [
+      "Frontline regimens received, n (%)",
+      "38 (100)",
+      "17/17 (100)",
+      "21/21 (100)",
+      null
+     ],
+     [
+      "CHOP",
+      "12 (32)",
+      "7 (41)",
+      "5 (24)",
+      null
+     ],
+     [
+      "Mini-CHOP",
+      "2 (5)",
+      "1 (6)",
+      "1 (65)",
+      null
+     ],
+     [
+      "CHOEP",
+      "9 (24)",
+      "3 (17)",
+      "6 (29)",
+      null
+     ],
+     [
+      "CEOP‡",
+      "1 (3)",
+      "1 (6)",
+      "0",
+      null
+     ],
+     [
+      "CHOP + azacitidine",
+      "2 (5)",
+      "2 (12)",
+      "0",
+      null
+     ],
+     [
+      "BV-CHP",
+      "3 (8)",
+      "0",
+      "3 (14)",
+      null
+     ],
+     [
+      "Alemtuzumab",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "Azacitidine + romi",
+      "2 (5)",
+      "2 (12)",
+      "0",
+      null
+     ],
+     [
+      "Extracorporeal photopheresis + bexarotene",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "Methotrexate + prednisolone",
+      "2 (5)",
+      "0",
+      "2 (10)",
+      null
+     ],
+     [
+      "ICE",
+      "2 (5)",
+      "0",
+      "2 (10)",
+      null
+     ],
+     [
+      "Pola-R-CHP§",
+      "2 (5)",
+      "2 (12)",
+      "0",
+      null
+     ],
+     [
+      "CHP‖",
+      "1 (3)",
+      "1 (6)",
+      "0",
+      null
+     ],
+     [
+      "Second-line regimens received, n (%)",
+      "10/38 (26)",
+      "4/17 (24)",
+      "6/21 (29)",
+      null
+     ],
+     [
+      "BV-CHP",
+      "2 (5)",
+      "0",
+      "2 (10)",
+      null
+     ],
+     [
+      "Alemtuzumab",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "Azacitidine",
+      "1 (3)",
+      "1 (6)",
+      "0",
+      null
+     ],
+     [
+      "Romi",
+      "2 (5)",
+      "1 (6)",
+      "1 (5)",
+      null
+     ],
+     [
+      "Azacitidine + romi",
+      "2 (5)",
+      "2 (12)",
+      "0",
+      null
+     ],
+     [
+      "Gemcitabine + oxaliplatin",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "Pegasparaginase",
+      "1 (3)",
+      "0",
+      "1 (5)",
+      null
+     ],
+     [
+      "Third-line or later regimens received, n (%)",
+      "5/38 (13)",
+      "0",
+      "5/21 (24)",
+      null
+     ],
+     [
+      "Romi",
+      "2 (5)",
+      null,
+      "2 (10)",
+      null
+     ],
+     [
+      "Pralatrexate",
+      "1 (3)",
+      null,
+      "1 (5)",
+      null
+     ],
+     [
+      "Alemtuzumab",
+      "1 (3)",
+      null,
+      "1 (5)",
+      null
+     ],
+     [
+      "Pembrolizumab",
+      "1 (3)",
+      null,
+      "1 (5)",
+      null
+     ],
+     [
+      "Ruxolitinib",
+      "1 (3)",
+      null,
+      "1 (5)",
+      null
+     ],
+     [
+      "IVAC",
+      "1 (3)",
+      null,
+      "1 (5)",
+      null
+     ],
+     [
+      "DHAP + cytarabine",
+      "2 (5)",
+      null,
+      "2 (10)",
+      null
+     ],
+     [
+      "Gemcitabine + oxaliplatin",
+      "2 (5)",
+      null,
+      "2 (10)",
+      null
+     ],
+     [
+      "Nivolumab",
+      "1 (3)",
+      null,
+      "1 (5)",
+      null
+     ],
+     [
+      "Brentuximab vedotin",
+      "1 (3)",
+      null,
+      "1 (5)",
+      null
+     ],
+     [
+      "Brentuximab vedotin + gemcitabine",
+      "1 (3)",
+      null,
+      "1 (5)",
+      null
+     ],
+     [
+      "Denileukin diftitox (NCT01871727)",
+      "1 (3)",
+      null,
+      "1 (5)",
+      null
+     ],
+     [
+      "HSCT preceding duv/romi, n (%)",
+      "8/38 (21)",
+      "5/17 (29)",
+      "3/21 (14)",
+      null
+     ],
+     [
+      "Autologous",
+      "5 (13)",
+      "4 (24)",
+      "(5)",
+      null
+     ],
+     [
+      "Allogeneic",
+      "3 (8)",
+      "1 (6)",
+      "2 (10)",
+      null
+     ],
+     [
+      "Disease status after the preceding regimen, n (%)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Relapsed",
+      "15 (39)",
+      "6 (35)",
+      "9 (43)",
+      ".9"
+     ],
+     [
+      "Primary refractory",
+      "23 (61)",
+      "11 (65)",
+      "12 (57)",
+      null
+     ]
+    ]
+   },
+   "summary": "The cohort was predominantly White and had a median diagnostic age of 62 years; nTFH and PTCL-NOS were the largest histological groups. PIRT differed between nTFH and non-nTFH (P = .009). The table footnote specifies 38 treatment lines in 36 patients because 2 patients underwent separate courses of duv/romi, assessed independently. Relapse required recurrence after a prior CR; primary refractoriness meant no CR by completion of the preceding regimen. Reported comparison tests were Kruskal-Wallis and χ2. One patient received CHOP initially and CEOP in cycles 2 to 6. The Pola-R-CHP histories included prior DLBCL: one patient received frontline rituximab-CHOP, then 4 cycles of Pola-R-CHP and 2 cycles of Pola-R-CEP before AITL diagnosis; another received frontline Pola-R-CHP for primary cutaneous DLBCL before second-line duv/romi for nTFH. Another patient changed from CHOP after 5 weeks to CHP after severe infectious, respiratory, renal, and septic complications, received CHP for 2 weeks, and then started azacitidine + romi. The document contains inconsistencies: the prose gives male sex as n = 17/38 [50%], whereas the table lists 19 (50); prior HSCT is described in the prose as 6 autologous and 2 allogeneic, versus 5 and 3 in this table. The unknown-race cells contain 001 (6) and 34 (19), and the non-nTFH autologous cell gives only (5)."
+  },
+  {
+   "title": "Table 2. Prophylaxis, supportive care, and duv/romi treatment exposure",
+   "data": {
+    "columns": [
+     "Treatment feature",
+     "All* (N = 38)"
+    ],
+    "rows": [
+     [
+      "Pneumocystis jirovecii pneumonia prophylaxis, n (%)",
+      "31 (82)"
+     ],
+     [
+      "Atovaquone",
+      "12 (32)"
+     ],
+     [
+      "Trimethoprim-sulfamethoxazole",
+      "21 (55)"
+     ],
+     [
+      "Varicella zoster virus prophylaxis, n (%)",
+      "32 (84)"
+     ],
+     [
+      "Acyclovir",
+      "25 (66)"
+     ],
+     [
+      "Valacyclovir",
+      "8 (21)"
+     ],
+     [
+      "Valganciclovir",
+      "1 (3)"
+     ],
+     [
+      "Antifungal prophylaxis with fluconazole, n (%)",
+      "1 (3)"
+     ],
+     [
+      "Granulocyte colony-stimulating factor, n (%)",
+      "16 (42)"
+     ],
+     [
+      "Filgrastim",
+      "9 (24)"
+     ],
+     [
+      "Pegfilgrastim",
+      "7 (18)"
+     ],
+     [
+      "Lead-in duv cycles by histology, n (%)",
+      "9 (24)"
+     ],
+     [
+      "AITL",
+      null
+     ],
+     [
+      "1",
+      "2 (5)"
+     ],
+     [
+      "2",
+      "1 (3)"
+     ],
+     [
+      "3",
+      "1 (3)"
+     ],
+     [
+      "PTCL-NOS",
+      null
+     ],
+     [
+      "3",
+      "2 (6)"
+     ],
+     [
+      "5",
+      "1 (3)"
+     ],
+     [
+      "CTCL",
+      null
+     ],
+     [
+      "1",
+      "1 (3)"
+     ],
+     [
+      "ENKTCL",
+      null
+     ],
+     [
+      "1",
+      "1 (3)"
+     ],
+     [
+      "Lead-in romi cycles by histology, n (%)",
+      "2 (5)"
+     ],
+     [
+      "AITL",
+      null
+     ],
+     [
+      "4",
+      "1 (3)"
+     ],
+     [
+      "PTCL/CTCL-MF",
+      null
+     ],
+     [
+      "4",
+      "1 (3)"
+     ],
+     [
+      "Combination duv/romi cycles, median (IQR)",
+      "3 (2-4)"
+     ],
+     [
+      "nTFH including AITL",
+      "4 (3-5)"
+     ],
+     [
+      "PTCL-NOS",
+      "2 (2-3)"
+     ],
+     [
+      "CTCL",
+      "2 (2-3)"
+     ],
+     [
+      "ALK– ALCL",
+      "4"
+     ],
+     [
+      "ENKTCL",
+      "4"
+     ],
+     [
+      "ATLL",
+      "3"
+     ],
+     [
+      "HSTCL",
+      "2"
+     ],
+     [
+      "Combination treatment duration at full or reduced doses, median (IQR), mo",
+      "2.9 (1.8-4.1)"
+     ],
+     [
+      "nTFH including AITL",
+      "3.9 (3.1-4.9)"
+     ],
+     [
+      "PTCL-NOS",
+      "2.0 (1.3-2.8)"
+     ],
+     [
+      "CTCL",
+      "1.8 (1.7-3.0)"
+     ],
+     [
+      "ALK– ALCL",
+      "3.4"
+     ],
+     [
+      "ENKTCL",
+      "3.7"
+     ],
+     [
+      "ATLL",
+      "2.0"
+     ],
+     [
+      "HSTCL",
+      "1.4"
+     ]
+    ]
+   },
+   "summary": "Most treatment courses included Pneumocystis jirovecii pneumonia and varicella zoster virus prophylaxis, whereas fluconazole prophylaxis was uncommon. Granulocyte colony-stimulating factor was used in 16 (42). Median combination exposure was 3 (2-4) cycles and 2.9 (1.8-4.1) months; nTFH including AITL had longer treatment exposure than PTCL-NOS. Lead-in duv, combination cycles, and treatment duration were assessed across all treatment lines (N = 38). The lead-in duv total here is 9 (24), whereas Table 3 labels its lead-in group n = 10."
+  },
+  {
+   "title": "Table 3. Response, survival, response timing, and transplantation after duv/romi",
+   "data": {
+    "columns": [
+     "Outcome",
+     "All (N = 38)",
+     "Lead-in duv (n = 10)",
+     "No lead-in duv (n = 28)",
+     "nTFH including AITL (n = 17)",
+     "Non-nTFH (n = 21)",
+     "AITL (n = 13)",
+     "PTCL-NOS (n = 14)",
+     "CTCL (n = 3)",
+     "ALK– ALCL (n = 1) / ENKTCL (n = 1)",
+     "ATLL (n = 1)",
+     "HSTCL (n = 1)"
+    ],
+    "rows": [
+     [
+      "Treatment response, n (%)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OR*",
+      "23 (61)",
+      "5 (50)",
+      "18 (64)",
+      "14 (82)",
+      "9 (43)",
+      "11 (85)",
+      "5 (36)",
+      "2 (67)",
+      "1 (100) 1 (100)",
+      "0",
+      "0"
+     ],
+     [
+      "CR",
+      "18 (47)",
+      "4 (40)",
+      "14 (50)",
+      "12 (71)",
+      "6 (29)",
+      "11 (85)",
+      "4 (29)",
+      "0",
+      "1 (100) 1 (100)",
+      "0",
+      "0"
+     ],
+     [
+      "PR",
+      "5 (13)",
+      "1 (10)",
+      "4 (14)",
+      "2 (12)",
+      "3 (14)",
+      "0",
+      "1 (7)",
+      "2 (67)",
+      "0 0",
+      "0",
+      "0"
+     ],
+     [
+      "SD",
+      "2 (5)",
+      "1 (10)",
+      "1 (4)",
+      "0",
+      "2 (10)",
+      "0",
+      "2 (14)",
+      "0",
+      "0 0",
+      "0",
+      "0"
+     ],
+     [
+      "PD",
+      "13 (34)",
+      "4 (40)",
+      "9 (32)",
+      "3 (18)",
+      "10 (48)",
+      "2 (15)",
+      "7 (50)",
+      "1 (33)",
+      "0 0",
+      "1 (100)",
+      "1 (100)"
+     ],
+     [
+      "Survival measures, mo; T = 0 at best response",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS: median (95% CI)",
+      "13 (6.9 to NR)",
+      null,
+      null,
+      "13 (3.2 to NR)",
+      "7.3 (4.1 to NR)",
+      "13 (3.2 to NR)",
+      "NR (1.6 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS: S(t) at t = 6 (95% CI)",
+      "00.7 (0.5-0.8)",
+      null,
+      null,
+      "00.7 (0.5-1.0)",
+      "00.6 (0.5-0.9)",
+      "00.7 (0.5-1.0)",
+      "00.6 (0.4-0.9)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS: S(t) at t = 12 (95% CI)",
+      "00.6 (0.4-0.8)",
+      null,
+      null,
+      "00.7 (0.5-1.0)",
+      "00.5 (0.3-0.8)",
+      "00.7 (0.5-1.0)",
+      "00.5 (0.3-0.9)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS: S(t) at t = 24 (95% CI)",
+      "00.5 (0.3-0.8)",
+      null,
+      null,
+      "00.5 (0.2-1.0)",
+      "00.5 (0.3-0.8)",
+      "00.5 (0.2-1.0)",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS with allo-HSCT censoring: median (95% CI)",
+      "7.3 (4.1 to NR)",
+      null,
+      null,
+      "13 (3.2 to NR)",
+      "6.9 (4.1 to NR)",
+      "13 (3.2 to NR)",
+      "7.3 (1.6 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS with allo-HSCT censoring: S(t) at t = 6 (95% CI)",
+      "00.6 (0.4-0.8)",
+      null,
+      null,
+      "00.6 (0.3-1.0)",
+      "00.6 (0.4-0.9)",
+      "00.6 (0.3-1.0)",
+      "00.5 (0.3-1.0)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS with allo-HSCT censoring: S(t) at t = 12 (95% CI)",
+      "00.4 (0.3-0.8)",
+      null,
+      null,
+      "00.6 (0.3-1.0)",
+      "00.3 (0.1-0.9)",
+      "00.6 (0.3-1.0)",
+      "00.4 (0.1-1.0)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS: median (95% CI)",
+      "2.8 (1.1 to NR)",
+      null,
+      null,
+      "21 (2.3 to NR)",
+      "1.7 (0 to NR)",
+      "21 (8.6 to NR)",
+      "0.9 (0 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS: S(t) at t = 6 (95% CI)",
+      "00.5 (0.4-0.7)",
+      null,
+      null,
+      "00.7 (0.5-1.0)",
+      "00.3 (0.2-0.6)",
+      "00.8 (0.6-1.0)",
+      "00.3 (0.1-0.7)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS: S(t) at t = 12 (95% CI)",
+      "00.3 (0.2-0.6)",
+      null,
+      null,
+      "00.6 (0.3-1.0)",
+      "00.2 (0.1-0.6)",
+      "00.6 (0.4-1.0)",
+      "00.1 (0.02-0.7)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS: S(t) at t = 24 (95% CI)",
+      "00.2 (0.04-0.8)",
+      null,
+      null,
+      "—",
+      "00.2 (0.1-0.6)",
+      "—",
+      "-",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS with allo-HSCT censoring: median (95% CI)",
+      "1.8 (1.1 to NR)",
+      null,
+      null,
+      "8.6 (1.3 to NR)",
+      "1.1 (0 to NR)",
+      "8.6 (2.3 to NR)",
+      "0.9 (0 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS with allo-HSCT censoring: S(t) at t = 6 (95% CI)",
+      "0.4 (0.2-0.6)",
+      null,
+      null,
+      "—",
+      "—",
+      "—",
+      "—",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS with allo-HSCT censoring: S(t) at t = 12 (95% CI)",
+      "0.2 (0.04-0.8)",
+      null,
+      null,
+      "—",
+      "—",
+      "—",
+      "—",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Survival measures, mo; T = 0 at treatment initiation",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS: median (95% CI)",
+      "16 (9.5 to NR)",
+      null,
+      null,
+      "16 (9.5 to NR)",
+      "NR (8.0 to NR)",
+      "16 (9.5 to NR)",
+      "NR (8.3 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS: S(t) at t = 6 (95% CI)",
+      "00.7 (0.6-0.9)",
+      null,
+      null,
+      "00.8 (0.6-1.0)",
+      "00.7 (0.5-0.9)",
+      "00.8 (0.6-1.0)",
+      "00.7 (0.5-1.0)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS: S(t) at t = 12 (95% CI)",
+      "00.6 (0.4-0.8)",
+      null,
+      null,
+      "00.7 (0.5-1.0)",
+      "00.5 (0.3-0.8)",
+      "00.7 (0.5-1.0)",
+      "00.5 (0.3-0.9)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS: S(t) at t = 24 (95% CI)",
+      "00.5 (0.3-0.8)",
+      null,
+      null,
+      "00.5 (0.2-1.0)",
+      "00.5 (0.3-0.8)",
+      "00.4 (0.2-1.0)",
+      "00.5 (0.3-0.9)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS with allo-HSCT censoring: median (95% CI)",
+      "9.7 (8.3 to NR)",
+      null,
+      null,
+      "16 (9.5 to NR)",
+      "8.3 (8.0 to NR)",
+      "16 (9.5 to NR)",
+      "9.7 (3.3 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS with allo-HSCT censoring: S(t) at t = 6 (95% CI)",
+      "00.7 (0.6-0.9)",
+      null,
+      null,
+      "00.8 (0.6-1.0)",
+      "00.7 (0.5-0.9)",
+      "00.8 (0.6-1.0)",
+      "00.7 (0.5-1.0)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS with allo-HSCT censoring: S(t) at t = 12 (95% CI)",
+      "00.5 (0.3-0.8)",
+      null,
+      null,
+      "00.6 (0.4-1.0)",
+      "00.4 (0.2-0.8)",
+      "00.6 (0.3-1.0)",
+      "00.3 (0.1-1.0)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "OS with allo-HSCT censoring: S(t) at t = 24 (95% CI)",
+      "00.3 (0.1-0.8)",
+      null,
+      null,
+      "00.3 (0.1-1.0)",
+      "00.4 (0.2-0.8)",
+      "00.3 (0.1-1.0)",
+      "00.3 (0.1-1.0)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS: median (95% CI)",
+      "8.6 (3.0 to NR)",
+      null,
+      null,
+      "23 (8.6 to NR)",
+      "3.3 (2.2 to NR)",
+      "23 (11 to NR)",
+      "3.0 (1.7 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS: S(t) at t = 6 (95% CI)",
+      "00.5 (0.4-0.7)",
+      null,
+      null,
+      "00.8 (0.6-1.0)",
+      "00.4 (0.2-0.6)",
+      "00.8 (0.7-1.0)",
+      "00.2 (0.1-0.6)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS: S(t) at t = 12 (95% CI)",
+      "00.4 (0.2-0.6)",
+      null,
+      null,
+      "00.6 (0.3-0.9)",
+      "00.2 (0.1-0.6)",
+      "00.6 (0.4-1.0)",
+      "00.1 (0.02-0.7)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS: S(t) at t = 24 (95% CI)",
+      "00.3 (0.1-0.6)",
+      null,
+      null,
+      "00.3 (0.1-1.0)",
+      "00.2 (0.1-0.6)",
+      "00.3 (0.1-1.0)",
+      "-",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS with allo-HSCT censoring: median (95% CI)",
+      "5.0 (3.0 to NR)",
+      null,
+      null,
+      "11 (8.6 to NR)",
+      "3.3 (2.2 to NR)",
+      "11 (8.6 to NR)",
+      "3.0 (1.7 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS with allo-HSCT censoring: S(t) at t = 6 (95% CI)",
+      "00.5 (0.3-0.7)",
+      null,
+      null,
+      "00.7 (0.5-1.0)",
+      "00.3 (0.1-0.7)",
+      "00.8 (0.7-1.0)",
+      "—",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS with allo-HSCT censoring: S(t) at t = 12 (95% CI)",
+      "00.2 (0.1-0.6)",
+      null,
+      null,
+      "00.3 (0.1-1.0)",
+      "—",
+      "00.4 (0.2-1.0)",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PFS with allo-HSCT censoring: S(t) at t = 24 (95% CI)",
+      "00.2 (0.1-0.6)",
+      null,
+      null,
+      "00.3 (0.1-1.0)",
+      "—",
+      "00.4 (0.2-1.0)",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "EFS: median (95% CI)",
+      "4.5 (2.8 to NR)",
+      null,
+      null,
+      "23 (8.6 to NR)",
+      "3.0 (2.2 to NR)",
+      "23 (8.6 to NR)",
+      "2.8 (1.7 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "EFS: S(t) at t = 6 (95% CI)",
+      "00.5 (0.3-0.7)",
+      null,
+      null,
+      "00.7 (0.5-1.0)",
+      "00.3 (0.1-0.6)",
+      "00.8 (0.6-1.0)",
+      "00.2 (0.04-0.6)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "EFS: S(t) at t = 12 (95% CI)",
+      "00.3 (0.2-0.6)",
+      null,
+      null,
+      "00.5 (0.3-0.9)",
+      "00.2 (0.03-0.7)",
+      "00.6 (0.3-1.0)",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "EFS: S(t) at t = 24 (95% CI)",
+      "00.2 (0.1-0.6)",
+      null,
+      null,
+      "00.3 (0.1-1.0)",
+      "00.2 (0.03-0.7)",
+      "00.3 (0.1-1.0)",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "EFS with allo-HSCT censoring: median (95% CI)",
+      "5.0 (3.0 to NR)",
+      null,
+      null,
+      "11 (8.6 to NR)",
+      "3.3 (2.2 to NR)",
+      "11 (8.6 to NR)",
+      "3.0 (1.7 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "EFS with allo-HSCT censoring: S(t) at t = 6 (95% CI)",
+      "00.5 (0.3-0.7)",
+      null,
+      null,
+      "00.7 (0.5-1.0)",
+      "00.3 (0.1-0.1)",
+      "00.8 (0.7-1.0)",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "EFS with allo-HSCT censoring: S(t) at t = 12 (95% CI)",
+      "00.2 (0.1-0.6)",
+      null,
+      null,
+      "00.3 (0.1-1.0)",
+      "—",
+      "00.4 (0.2-1.0)",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "EFS with allo-HSCT censoring: S(t) at t = 24 (95% CI)",
+      "00.2 (0.1-0.6)",
+      null,
+      null,
+      "00.3 (0.1-1.0)",
+      "—",
+      "00.4 (0.2-1.0)",
+      "—",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Time intervals, mo",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "TTNT†, median (95% CI)",
+      "17 (6.4 to NR)",
+      "11 (11 to NR)",
+      "17 (3.7 to NR)",
+      "25 (11 to NR)",
+      "6.4 (2.5 to NR)",
+      "25 (25 to NR)",
+      "6.4 (3.5 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Follow-up‡, median (95% CI)",
+      "11 (9.5-17)",
+      "18 (10 to NR)",
+      "11 (8.5 to 17)",
+      "11 (8.5 to NR)",
+      "11 (8.2 to NR)",
+      "12 (9.5 to NR)",
+      "14 (7.5 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Responders evaluated for TTR and DoR",
+      "(n = 23)",
+      "(n = 5)",
+      "(n = 18)",
+      "(n = 14)",
+      "(n = 9)",
+      "(n = 11)",
+      "(n = 5)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "TTR§, median (IQR)",
+      "1.9 (1.7-2.6)",
+      "2.4 (2.3-5.6)",
+      "1.8 (1.7-2.2)",
+      "2.0 (1.8-2.8)",
+      "1.8 (1.5-2.3)",
+      "2.1 (1.7-2.6)",
+      "1.5 (1.4-1.8)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "DoR‖, median (95% CI)",
+      "21 (11 to NR)",
+      "8.6 (2.3 to NR)",
+      "21 (11 to NR)",
+      "21 (8.6 to NR)",
+      "11 (11 to NR)",
+      "21 (8.6 to NR)",
+      "11 (1.8 to NR)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Allo-HSCT consolidation after duv/romi, n (%)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Directly afterward, including bridging treatment",
+      "11 (29)",
+      "1 (10)",
+      "10 (36)",
+      "6 (35)",
+      "5 (24)",
+      "5 (38)",
+      "3 (21)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "At any subsequent point, including later treatment lines",
+      "14 (37)",
+      "2 (20)",
+      "12 (43)",
+      "7 (41)",
+      "7 (33)",
+      "5 (38)",
+      "4 (29)",
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   },
+   "summary": "Best PET response yielded OR 23 (61), CR 18 (47), and PR 5 (13). nTFH had higher response rates than non-nTFH. Survival is presented with time origins at best response and treatment initiation, both with standard and allo-HSCT censoring. TTNT was measured from treatment initiation to subsequent treatment among those receiving another line; follow-up extended to the latest clinical update. TTR and DoR were restricted to CR/PR responders, with DoR beginning at the first evaluable PET response. Values spanning the other-histology columns belong to the pooled 'All other subtypes' category, not to individual histologies, and are therefore retained here rather than assigned to an individual column. From best response, pooled other-subtype OS was 6.9 (1.8 to NR), with S(t) at 6, 12, and 24 months of 0.7 (0.4-1.0), 0.4 (0.1-1.0), and 0.4 (0.1-1.0); allo-HSCT-censored OS was 6.9 (1.8 to NR), with 6-month S(t) 0.7 (0.4-1.0) and 12-month S(t) -. Pooled other-subtype PFS from best response was NR (0 to NR), with 6-, 12-, and 24-month S(t) each 0.5 (0.3-1.0); allo-HSCT-censored PFS was 1.1 (0 to NR), with 6- and 12-month S(t) -. From treatment initiation, pooled other-subtype OS was NR (3.6 to NR), with 6-, 12-, and 24-month S(t) of 0.7 (0.4-1.0), 0.5 (0.3-1.0), and 0.5 (0.3-1.0); allo-HSCT-censored OS was 8.0 (3.6 to NR), with 6-month S(t) 0.7 (0.4-1.0) and 12- and 24-month S(t) -. Pooled other-subtype PFS and EFS from treatment initiation were each NR (2.2 to NR), with 6-, 12-, and 24-month S(t) each 0.6 (0.3-1.0). Their allo-HSCT-censored medians were each 6.5 (2.2 to NR), with 6-month S(t) 0.6 (0.3-1.0) and 12- and 24-month S(t) -. Other-subtype TTNT was 6.5 (2.3 to NR), follow-up 10 (8.2 to NR), responder count (n = 4), TTR 2.1 (1.8-3.1), and DoR NR (0.9 to NR); direct and any later allo-HSCT counts were 2 (29) and 3 (43). The document reports 23 best responders in this table but 17 responders in Table 5. The non-nTFH allo-HSCT-censored EFS probability at 6 months is reported as 00.3 (0.1-0.1)."
+  },
+  {
+   "title": "Table 4. Survival hazard ratios and response-related comparisons for duv/romi",
+   "data": {
+    "columns": [
+     "Outcome and censoring",
+     "nTFH vs non-nTFH (ref): HR [95% CI] (P value)",
+     "nTFH vs PTCL-NOS vs all other (ref): HR [95% CI] (P value)",
+     "CRR/PRR (ref) vs progression: HR [95% CI] (P value)"
+    ],
+    "rows": [
+     [
+      "OS*",
+      null,
+      null,
+      null
+     ],
+     [
+      "Standard censoring",
+      "0.72 [0.26-2.02] (.5)",
+      "nTFH: 0.74 [0.18-3.0] (.7); PTCL-NOS: 1.0 [0.26-4.2] (.96)",
+      "17.9 [3.9-82] (.0002)"
+     ],
+     [
+      "Allo-HSCT–censored",
+      "0.66 [0.23-1.87] (.4)",
+      "nTFH: 0.66 [0.16-2.7] (.6); PTCL-NOS: 0.99 [0.25-4.0] (.99)",
+      "13.0 [2.9-58] (.0008)"
+     ],
+     [
+      "PFS*",
+      null,
+      null,
+      null
+     ],
+     [
+      "Standard censoring",
+      "0.44 [0.18-1.09] (.07)",
+      "nTFH: 0.82 [0.21-3.2] (.8); PTCL-NOS: 2.50 [0.68-9.2] (.2)",
+      "—"
+     ],
+     [
+      "Allo-HSCT–censored",
+      "0.31 [0.11-0.87] (.03)",
+      "nTFH: 0.45 [0.12-1.7] (.2); PTCL-NOS: 1.84 [0.57-6.0] (.3)",
+      "—"
+     ],
+     [
+      "EFS*",
+      null,
+      null,
+      null
+     ],
+     [
+      "Standard censoring",
+      "0.45 [0.19-1.07] (.07)",
+      "nTFH: 0.93 [0.25-3.5] (.9); PTCL-NOS: 2.9 [0.80-11] (.1)",
+      null
+     ],
+     [
+      "Allo-HSCT–censored",
+      "0.31 [0.11-0.87] (.03)",
+      "nTFH: 0.45 [0.12-1.7] (.2); PTCL-NOS: 1.84 [0.57-6.0] (.3)",
+      null
+     ],
+     [
+      "Response and time-interval comparisons",
+      null,
+      null,
+      null
+     ],
+     [
+      "ORR",
+      "P† = .02",
+      null,
+      null
+     ],
+     [
+      "TTNT",
+      "P‡ = .2",
+      null,
+      null
+     ],
+     [
+      "Follow-up duration",
+      "P‡ = .9",
+      null,
+      null
+     ],
+     [
+      "TTR",
+      "P§ = .3",
+      null,
+      null
+     ],
+     [
+      "DoR",
+      "P‡ = .8",
+      null,
+      null
+     ]
+    ]
+   },
+   "summary": "nTFH had significantly lower hazards for PFS and EFS than non-nTFH when allo-HSCT was treated as a censoring event, whereas standard-censoring comparisons were not significant. OS did not differ significantly by these histological groups. Progression was associated with worse OS than CRR/PRR under both censoring approaches. OS, PFS, and EFS began at treatment initiation. ORR used Fisher exact testing; TTNT, follow-up, and DoR comparisons used log-rank testing; TTR used Kruskal-Wallis testing."
+  },
+  {
+   "title": "Table 5. Clinical status and subsequent treatment after duv/romi",
+   "data": {
+    "columns": [
+     "Clinical outcome",
+     "All (N = 38)"
+    ],
+    "rows": [
+     [
+      "Outcomes among responders after duv/romi, n (%)",
+      "17/38 (45)"
+     ],
+     [
+      "Continuing duv/romi",
+      "3/17 (18)"
+     ],
+     [
+      "PR with duv/romi followed by PD despite pralatrexate",
+      "1/17 (6)"
+     ],
+     [
+      "Stopped duv/romi at patient request",
+      "1/17 (6)"
+     ],
+     [
+      "Bridged to allo-HSCT",
+      "11/17 (65)"
+     ],
+     [
+      "CR at day 100",
+      "10/11 (91)"
+     ],
+     [
+      "CR at day +290",
+      "3/10 (30)"
+     ],
+     [
+      "PD after day 200",
+      "2/10 (20)*"
+     ],
+     [
+      "Not evaluable yet, day <100",
+      "1/11 (9)"
+     ],
+     [
+      "Fatal duv/romi AE",
+      "1/17 (6)"
+     ],
+     [
+      "Outcomes among patients with PD, n (%)",
+      "21/38 (55)"
+     ],
+     [
+      "Salvage treatment after duv/romi",
+      "14/21 (67)"
+     ],
+     [
+      "Lymphoma-related death",
+      "6/21 (29)"
+     ],
+     [
+      "Hospice without a known death at cutoff",
+      "1/21 (5)"
+     ],
+     [
+      "Immediate treatment after duv/romi progression and associated response, n (%)",
+      "14/21 (66)"
+     ],
+     [
+      "CFT74455 (IKZF1/3 degrader)",
+      "3/21 (14)"
+     ],
+     [
+      "CR followed by allo-HSCT bridging",
+      "1 (5)"
+     ],
+     [
+      "PD",
+      "2 (10)"
+     ],
+     [
+      "Azacitidine; unevaluable, followed by hospice",
+      "1/21 (5)"
+     ],
+     [
+      "Azacitidine + lenalidomide; CR†",
+      "1/21 (5)"
+     ],
+     [
+      "Alemtuzumab; CR followed by allo-HSCT bridging",
+      "1/21 (5)"
+     ],
+     [
+      "Brentuximab vedotin + gemcitabine; PD",
+      "1/21 (5)"
+     ],
+     [
+      "Dexamethasone + methotrexate‡; PD",
+      "1/21 (5)"
+     ],
+     [
+      "GVD; PD",
+      "1/21 (5)"
+     ],
+     [
+      "GCD; unevaluable, followed by hospice",
+      "1/21 (5)"
+     ],
+     [
+      "GemDOx; PD",
+      "1/21 (5)"
+     ],
+     [
+      "Gemcitabine; PD",
+      "1/21 (5)"
+     ],
+     [
+      "Mogamulizumab; PD",
+      "1/21 (5)"
+     ],
+     [
+      "Duv + ruxolitinib; unevaluable, followed by hospice",
+      "1/21 (5)"
+     ]
+    ]
+   },
+   "summary": "Among the 17 responders classified in this table, 11/17 (65) bridged to allo-HSCT and 3/17 (18) remained on treatment. After transplantation, CR was recorded in 10/11 (91) at day 100 and 3/10 (30) at day +290. One patient relapsed after allo-HSCT, responded to duv/romi retreatment, underwent a second allo-HSCT, and remained in remission. The patient receiving azacitidine + lenalidomide developed Epstein–Barr virus viremia–related extranodal natural killer/T-cell lymphoma during cycle 2 in the setting of severe immunocompromise, preventing allo-HSCT bridging. Methotrexate was added for central nervous system involvement in the dexamethasone + methotrexate case. GCD denotes gemcitabine, carboplatin, and dexamethasone; GVD denotes gemcitabine, vinorelbine, and doxorubicin, with pralatrexate confined to cycle 1; GemDOx denotes gemcitabine, oxaliplatin, and dexamethasone. The table reports salvage treatment as 14/21 (67) in the outcome section and 14/21 (66) in the subsequent-regimen section."
+  },
+  {
+   "title": "Table 6. Grade 3 to 4 adverse events, onset, and treatment delays during duv/romi",
+   "data": {
+    "columns": [
+     "AE",
+     "n (%) (n = 36)",
+     "Time to event* (mo), median (IQR)",
+     "AE-related dose delay†, n (%)"
+    ],
+    "rows": [
+     [
+      "Hematologic",
+      "26 (72)",
+      null,
+      "5/36 (14)"
+     ],
+     [
+      "Neutropenia",
+      "15 (42)",
+      "00.5 (0.2-1.4)",
+      "2/36 (6)"
+     ],
+     [
+      "Gr 3",
+      "5 (14)",
+      null,
+      "1RD (3)"
+     ],
+     [
+      "Gr 4",
+      "10 (28)",
+      null,
+      "1RD, 1D (6)"
+     ],
+     [
+      "Febrile neutropenia",
+      "4 (11)",
+      "2.2 (2.1-2.7)",
+      "0"
+     ],
+     [
+      "Gr 3",
+      "3 (8)",
+      null,
+      "2RD‡ (6)"
+     ],
+     [
+      "Gr 4",
+      "1 (3)",
+      null,
+      null
+     ],
+     [
+      "Anemia, gr 3",
+      "6 (17)",
+      "1.9 (0.2-4.2)",
+      "0"
+     ],
+     [
+      "Thrombocytopenia",
+      "10 (28)",
+      "1.6 (0.4-1.9)",
+      "4/36 (11)"
+     ],
+     [
+      "Gr 3",
+      "2 (6)",
+      null,
+      "1RD (3)"
+     ],
+     [
+      "Gr 4",
+      "8 (22)",
+      null,
+      "1RD, 2R (8)"
+     ],
+     [
+      "Lymphopenia",
+      "15 (42)",
+      "2.2 (0.8-3.0)",
+      "0"
+     ],
+     [
+      "Gr 3",
+      "10 (28)",
+      null,
+      null
+     ],
+     [
+      "Gr 4",
+      "5 (14)",
+      null,
+      null
+     ],
+     [
+      "Leukocytosis",
+      "4 (11)",
+      "00.2 (0-1.2)",
+      "0"
+     ],
+     [
+      "Gr 3",
+      "3 (8)",
+      "—",
+      null
+     ],
+     [
+      "Gr 4",
+      "1 (3)",
+      null,
+      null
+     ],
+     [
+      "Gastrointestinal",
+      "9 (25)",
+      null,
+      "5/36 (14)"
+     ],
+     [
+      "Transaminitis (ALT elevation)",
+      "6 (17)",
+      "2.0 (1.7-2.6)",
+      "5/36 (14)"
+     ],
+     [
+      "Gr 3",
+      "5 (14)",
+      null,
+      "2RD,§ 2D (6)"
+     ],
+     [
+      "Gr 4",
+      "1 (3)",
+      null,
+      "1RD,D (3)"
+     ],
+     [
+      "Transaminitis (AST elevation)",
+      "6 (17)",
+      "1.1 (1.0-1.7)",
+      "3/36 (8)"
+     ],
+     [
+      "Gr 3",
+      null,
+      null,
+      "1RD,D, 2D (8)"
+     ],
+     [
+      "Enterocolitis",
+      "2 (6)",
+      "2.8 (2.5-3.2)",
+      "1/36 (3)"
+     ],
+     [
+      "Gr 3",
+      null,
+      null,
+      "1D‖ (3)"
+     ],
+     [
+      "Noninfectious diarrhea",
+      null,
+      "3.39",
+      "1/36 (3)"
+     ],
+     [
+      "Gr 4",
+      "1 (3)",
+      null,
+      "1D‖ (3)"
+     ],
+     [
+      "Alkaline phosphatase elevation",
+      "0",
+      "—",
+      "0"
+     ],
+     [
+      "Infectious",
+      "9/29 (38)",
+      null,
+      "3/36 (8)"
+     ],
+     [
+      "Cytomegalovirus viremia¶",
+      "5/29 (17)",
+      "1.2 (1.1-1.4)",
+      "0"
+     ],
+     [
+      "TB reactivation",
+      "1 (3)",
+      "—",
+      "1R (3)"
+     ],
+     [
+      "COVID-19 infection",
+      "2 (6)",
+      "—",
+      "2RD (6)"
+     ],
+     [
+      "Pseudomonas bacteremia",
+      "1 (3)",
+      "—",
+      "0"
+     ],
+     [
+      "Klebsiella bacteremia",
+      "1 (3)",
+      "—",
+      "0"
+     ],
+     [
+      "Other gr 3 and 4 AEs",
+      "10 (28)",
+      null,
+      "3/36 (8)"
+     ],
+     [
+      "Rash",
+      "5 (14)",
+      "9.5 (1.2-9.9)",
+      "1R (3)"
+     ],
+     [
+      "Fatigue (gr 3)",
+      "6 (17)",
+      "2.1 (1.5-2.4)",
+      "1D, 1RD (6)"
+     ],
+     [
+      "Anorexia",
+      "0",
+      "—",
+      "0"
+     ]
+    ]
+   },
+   "summary": "Hematologic events were most frequent; neutropenia and lymphopenia each affected 15 (42), and thrombocytopenia affected 10 (28). ALT and AST elevations each occurred in 6 (17). Rash had a later median onset than the other listed toxicities. RD indicates a delay of both romi and duv, D a duv delay, and R a romi delay. Event timing began at treatment initiation and was assessed only among affected patients. A withheld dose altering the intended schedule counted as a delay; repeated delays for the same AE counted once, and delays did not invariably involve dose modification. Gr 3 febrile neutropenia and gr 4 neutropenia with secondary Pseudomonas or Klebsiella bacteremia led to duv/romi discontinuation in 2 patients. ALT transaminitis caused discontinuation in 1 patient; duv-associated gr 3 enterocolitis with gr 4 noninfectious diarrhea caused discontinuation in another. Cytomegalovirus assessment included 29 patients because 9 had no polymerase chain reaction measurements. The document gives infectious events as 9/29 (38) here but 38% (9/38) in the prose; diarrhea onset is 3.39 here and 3.4 months in the prose. COVID-19 is 2 (6) here versus 2 patients (7%) in the AE narrative."
+  },
+  {
+   "title": "Table 7. Published two-drug regimens for R/R PTCL and CTCL: efficacy and safety",
+   "data": {
+    "columns": [
+     "Drug combination",
+     "Drug targets",
+     "Trial phase",
+     "Enrolled TCL patients (n)",
+     "Previous treatment lines, median (range)",
+     "Evaluated patients (n)",
+     "ORR (%)",
+     "CRR (%)",
+     "Median OS (mo)",
+     "Median PFS (mo)",
+     "Median DoR (mo)",
+     "Most frequent gr 3-4 AEs",
+     "AEs, n (%)",
+     "Reference"
+    ],
+    "rows": [
+     [
+      "Romi + azacitidine*",
+      "HDAC + DNMT1",
+      "Real-world",
+      "Overall: 27†",
+      "1 (0-5)",
+      "Overall: 26",
+      "76.9",
+      "53",
+      "NR",
+      "7.07",
+      "NR",
+      "Thrombocytopenia‡",
+      "14 (51)",
+      "8"
+     ],
+     [
+      null,
+      null,
+      null,
+      "AITL: 19",
+      null,
+      "AITL + TFH: 23",
+      "69.5",
+      "60.8",
+      null,
+      null,
+      null,
+      "Nausea‡",
+      "11 (40)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "TFH: 3",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Neutropenia‡",
+      "10 (37)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "PTCL-NOS: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Fatigue‡",
+      "8 (29)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ATLL: 2",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Anemia‡",
+      "6 (22)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "TFH-PTCL + DLBCL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ALK– ALCL + FL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Romi + azacitidine†",
+      "HDAC + DNMT1",
+      "2",
+      "Overall: 14",
+      "2 (1-6)",
+      "Overall: 13",
+      "54",
+      "38",
+      "20.6",
+      "8.0",
+      "13.5",
+      "Thrombocytopenia",
+      "12 (48)",
+      "9"
+     ],
+     [
+      null,
+      null,
+      null,
+      "AITL: 9",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Neutropenia",
+      "10 (40)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "PTCL-NOS: 2",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Lymphopenia",
+      "8 (32)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ALCL: 1:",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Anemia",
+      "4 (16)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "EATL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Febrile neutropenia",
+      "3 (12)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ENKTCL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Romi + azacitidine§",
+      "HDAC + DNMT1",
+      "1",
+      "Overall: 11",
+      "6 (1-15)",
+      "Overall: 11",
+      "73",
+      "55",
+      "—",
+      "NR",
+      "—",
+      "Lymphopenia",
+      "11 (42)",
+      "10"
+     ],
+     [
+      null,
+      null,
+      null,
+      "AITL: 3",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Neutropenia",
+      "11 (42)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "PTCL-NOS: 2",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Thrombocytopenia",
+      "7 (27)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ATLL: 2",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Leukopenia",
+      "6 (23)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ALCL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Anemia",
+      "5 (19)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "CTCL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "EATL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ENKTCL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Romi + lenalidomide‖",
+      "HDAC + E3 ubiquitin",
+      "2",
+      "Overall: 27",
+      "3 (1-12)",
+      "Overall: 24",
+      "50",
+      "13",
+      "18.3",
+      "4.8",
+      "15.7",
+      "Thrombocytopenia",
+      "26 (53)",
+      "11"
+     ],
+     [
+      null,
+      null,
+      null,
+      "AITL: 3",
+      null,
+      "PTCL: 15",
+      "53",
+      "13",
+      null,
+      null,
+      null,
+      "Lymphopenia",
+      "25 (51)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "PTCL-NOS: 5",
+      null,
+      "CTCL: 9",
+      "44",
+      "11",
+      null,
+      null,
+      null,
+      "Neutropenia",
+      "24 (49)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ATLL: 7",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Leukopenia",
+      "22 (45)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ENKTCL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Anemia",
+      "13 (27)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "T-PLL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "CTCL, MF: 7",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "CTCL-SS: 3",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Romi + pembrolizumab",
+      "HDAC + PD1",
+      "2",
+      "Overall: 38",
+      "2 (1-6)",
+      "Overall: 38",
+      "47.3",
+      "37.3",
+      "21.3",
+      "—",
+      "—",
+      "Infection, NOS‡¶",
+      "11 (28)",
+      "12"
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Thrombocytopenia",
+      "10 (26)",
+      null
+     ],
+     [
+      "Romi + pralatrexate#",
+      "HDAC + DHFR",
+      "2",
+      "Overall: 18",
+      "2 (0-7)",
+      "Overall: 14",
+      "35.7",
+      "14.3",
+      "20.2",
+      "3.56",
+      "8.2",
+      "Infection**",
+      "4 (24)",
+      "13"
+     ],
+     [
+      null,
+      null,
+      null,
+      "PTCL-NOS: 8",
+      null,
+      "PTCL-NOS: 6",
+      null,
+      "33",
+      null,
+      null,
+      null,
+      "Sepsis",
+      "1 (6)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "PTCL with TFH phenotype/ AITL: 4",
+      null,
+      "PTCL with TFH phenotype/ AITL: 3",
+      null,
+      "50",
+      null,
+      null,
+      null,
+      "Anemia",
+      "1 (6)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ATLL: 2",
+      null,
+      "ATLL: 2",
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Heart failure",
+      "1 (6)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ENKTCL: 1",
+      null,
+      "ENKTCL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Sinus tachycardia",
+      "1 (6)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "CTCL: 1",
+      null,
+      "CTCL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "Subcutaneous panniculitis PTCL: 2",
+      null,
+      "Subcutaneous panniculitis PTCL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Duv + azacitidine",
+      "PI3K-δ + DNMT1",
+      "1",
+      "Overall: 14",
+      "2 (1-21)",
+      "Overall: 14",
+      "46",
+      "31",
+      "10.2",
+      "2.2",
+      "—",
+      "Neutropenia‡",
+      "4 (28)",
+      "14"
+     ],
+     [
+      null,
+      null,
+      null,
+      "TFH: 4",
+      null,
+      "TFH: 4",
+      "100",
+      "100",
+      null,
+      null,
+      null,
+      "Anemia‡",
+      "3 (21)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "CTCL: 2",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Transaminitis",
+      "2 (14)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Thrombocytopenia‡",
+      "2 (14)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Leukopenia‡",
+      "1 (7)",
+      null
+     ],
+     [
+      "Duv + ruxolitinib††",
+      "PI3K-δ + JAK",
+      "1",
+      "Overall: 49",
+      "‡",
+      "Overall: 49",
+      "41",
+      "24",
+      "—",
+      "—",
+      "NR",
+      "Neutropenia",
+      "(38)",
+      "15"
+     ],
+     [
+      null,
+      null,
+      null,
+      "PTCL-NOS: 13",
+      null,
+      "PTCL-NOS: 13",
+      "23",
+      "15",
+      null,
+      null,
+      null,
+      "Anemia",
+      "(16)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "TFH: 14",
+      null,
+      "TFH: 14",
+      "79",
+      "64",
+      null,
+      null,
+      null,
+      "Thrombocytopenia",
+      "(12)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "T-PLL: 3",
+      null,
+      "T-PLL: 3",
+      "60",
+      "0",
+      null,
+      null,
+      null,
+      "Transaminitis",
+      "(4)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "T-LGL: 3",
+      null,
+      "T-LGL: 3",
+      "67",
+      "33",
+      null,
+      null,
+      null,
+      "Hypertension",
+      "(4)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "MF: 7",
+      null,
+      "MF: 7",
+      "14",
+      "0",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ATLL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ALCL, ALK–: 3",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ALCL, ALK+: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "MEITL: 1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Durvalumab + lenalidomide",
+      "PD1 + E3 ubiquitin",
+      "2",
+      "Overall: 13",
+      "3‡‡",
+      "Overall: 12",
+      "75",
+      "—",
+      "—",
+      "NR",
+      "—",
+      "Neutropenia",
+      "1 (8)",
+      "16"
+     ],
+     [
+      null,
+      null,
+      null,
+      "CTCL: 13",
+      null,
+      "CTCL: 12",
+      "75",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Chidamide + sintilimab",
+      "HDAC + PD1",
+      "1b/2",
+      "Overall: 38",
+      "1 (1-2)",
+      "Overall: 37",
+      "59.5",
+      "48.6",
+      "32.9",
+      "23.2",
+      "25.3",
+      "Neutropenia",
+      "11 (29)",
+      "17"
+     ],
+     [
+      null,
+      null,
+      null,
+      "ENKTCL, phase 1b: 9",
+      null,
+      "ENKTCL, phase 1b: 9",
+      "66.7",
+      "55.6",
+      null,
+      null,
+      null,
+      "Leukopenia",
+      "3 (8)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "ENKTCL, phase 2: 28",
+      null,
+      "ENKTCL, phase 2: 28",
+      "57.1",
+      "46.4",
+      null,
+      null,
+      null,
+      "Lymphopenia",
+      "3 (8)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Thrombocytopenia",
+      "4 (11)",
+      null
+     ],
+     [
+      "Azacitidine + nivolumab",
+      "PD1 + DNMT1",
+      "NA",
+      "Overall: 9",
+      "1 (1-2)",
+      "Overall: 9",
+      "78",
+      "33",
+      "—",
+      "—",
+      "—",
+      "Neutropenia",
+      "1 (11)",
+      "18"
+     ],
+     [
+      null,
+      null,
+      null,
+      "AITL: 9",
+      null,
+      "AITL: 9",
+      "78",
+      "33",
+      null,
+      null,
+      null,
+      "Anemia",
+      "1 (11)",
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Colitis",
+      "1 (11)",
+      null
+     ]
+    ]
+   },
+   "summary": "These are results from cited studies, not additional arms of the duv/romi cohort. The table compares 11 published doublet experiences, including epigenetic, PI3K, immunomodulatory, and other combinations; the authors state that direct comparisons between doublets cannot be made. Important population qualifications apply: the real-world Romi + azacitidine study included 3/27 treatment-naive patients of unspecified histology in response and AE analyses, without R/R-specific results. The † marker indicates AE estimates that include treatment-naive patients; ‡ indicates that AE grade was unspecified. For the phase 1 Romi + azacitidine study, prior-treatment and AE data include treatment-naive patients and patients with Hodgkin and B-cell lymphomas. For Romi + lenalidomide, prior-treatment and DoR estimates include R/R Hodgkin and B-cell lymphomas. The infection type for Romi + pembrolizumab was unspecified. Romi + pralatrexate included 3/18 treatment-naive patients of unspecified histology in response and AE analyses without separate R/R outcomes; its gr 3 to 4 infections included staphylococcal, lymph node, and upper respiratory infections and appendicitis. Duv + ruxolitinib response and AE estimates include an unspecified number of treatment-naive patients. The Durvalumab + lenalidomide median prior-treatment count includes systemic treatments only, without a reported range. In the Romi + pralatrexate PTCL-NOS row, 33 is assigned to CRR by the table, although the principal presentation leaves its response-column placement less explicit."
+  }
+ ],
+ "main_conclusion": "The authors regard duv/romi as an active and generally tolerable option for R/R PTCL, particularly nTFH, with potential to bridge suitable patients to curative-intent allo-HSCT. They consider it viable for transplant-eligible and transplant-ineligible patients unable to enter clinical trials, while emphasizing that the small, partly retrospective observational study cannot establish definitive conclusions and that randomized evaluation and further CTCL-specific evidence are needed.",
+ "narrative_summary": "This multicenter retrospective and prospective observational study evaluated real-world duv/romi for R/R PTCL and CTCL after at least 1 systemic therapy. Although described as a 38-patient cohort, the table footnote specifies 38 treatment lines among 36 patients, including retreatment. Median diagnostic age was 62 years; 17 treatment records involved nTFH and 21 non-nTFH disease.\n\nAfter a median 3 (2-4) combination cycles, ORR was 61% and CRR 47%. nTFH had higher ORR than non-nTFH, 82% versus 43%, with CRR 71% versus 29% and ORR comparison P = .02. Median follow-up was 11 months (95% CI, 9.5-17). With allo-HSCT censoring, median PFS was 11 months (95% CI, 8.6 to NR) for nTFH versus 3.3 months (95% CI, 2.2 to NR) for non-nTFH, P = .03. Median response onset was 1.9 months (IQR, 1.7-2.6), and median DoR was 21 months (95% CI, 11 to NR). Eleven patients proceeded directly to allo-HSCT.\n\nAmong 36 safety-evaluable patients, gr 3 to 4 neutropenia and lymphopenia each occurred in 15 (42), thrombocytopenia in 10 (28), and ALT elevation in 6 (17). Treatment stopped for toxicity in 4 patients; 1 patient died from septic shock associated with duv-related pancytopenia. The authors emphasize AE management, prophylaxis, and cytomegalovirus monitoring when feasible, and suggest considering TB chemoprophylaxis in high-risk populations. Small sample size, partial retrospective ascertainment, variable documentation, and absent centralized pathology/response review limit inference; randomized studies are required.",
+ "document_sections": [
+  {
+   "heading": "Key Points",
+   "content": "Real-world experience confirms the efficacy, tolerability, and safety of duv/romi in R/R PTCL. The combination provides a new approach for bringing eligible patients with R/R PTCL to allogeneic transplantation."
+  },
+  {
+   "heading": "Real-world evidence of duvelisib and romidepsin in relapsed/refractory peripheral and cutaneous T-cell lymphomas",
+   "content": "Patients with R/R PTCL need lineage-directed treatments that can bridge them to HSCT. A previous phase 1/2 investigation of duvelisib/romidepsin (duv/romi) reported an ORR of 58%, a CRR of 42%, and reduced grade 3 to 4 transaminitis of 14%. This multicenter real-world analysis reports outcomes in a 38-patient R/R PTCL cohort. Median age at diagnosis was 62 years. Histologies comprised nTFH (n = 17), PTCL-not otherwise specified (n = 14), cutaneous TCL (n = 3), extranodal natural killer/TCL (n = 1), ALK-negative anaplastic large cell lymphoma (n = 1), adult T-cell leukemia/lymphoma (n = 1), and hepatosplenic TCL (n = 1). Patients had received a median of 1 previous therapy (IQR, 1-2). Prior treatment had been followed by relapse in 15 patients and refractory disease in 23; 8 had undergone HSCT, including 5 autologous and 3 allogeneic procedures. After a median of 3 cycles, the abstract gives the IQR as 24, whereas Table 2 reports 2-4. ORR was 61% and CRR was 47%. Compared with non-nTFH, nTFH had higher ORR (82% vs 43%) and CRR (71% vs 29%). With HSCT censoring, median PFS and OS were 11 and 16 months for nTFH, compared with 3.3 and 8.3 months for non-nTFH. Median response time was 1.9 months (IQR, 1.7-2.6), response duration was 21 months, and time to next therapy was 17 months. Following duv/romi, 11 patients proceeded to allo-HSCT. Treatment was generally well tolerated. The leading grade 3 to 4 toxicities were lymphopenia (n = 15), neutropenia (n = 15), thrombocytopenia (n = 10), and transaminitis (n = 6). Toxicity infrequently resulted in treatment discontinuation (n = 4) or death (n = 1). The authors interpret these findings as additional support for duv/romi activity and its use as a bridge to potentially curative HSCT in high-risk R/R PTCL."
+  },
+  {
+   "heading": "Introduction",
+   "content": "Published outcomes in R/R PTCL include OS ranging from 2.5 to 29.1 months and PFS from 3.1 to 9.6 months, illustrating the poor prognosis. New treatments are needed to improve response depth and durability and permit safe bridging to allo-HSCT, which can cure a subset of patients and thereby improve survival. Duvelisib (duv), an oral dual inhibitor of phosphatidylinositol 3-kinase-δ (PI3K-δ) and PI3K-γ, produced ORRs of 50.0% in PTCL and 31.6% in CTCL in a phase 1 trial. In the heavily pretreated phase 2 PRIMO-EP population, SA duv achieved an ORR of 48% and a CRR of 33%; AEs required dose interruption in 44.7% of patients. Combining treatment with HDACis was proposed as a way to improve response and survival. In a recent phase 1b/2a trial in R/R TCL, adding the HDACi romidepsin (romi) to duv improved efficacy and attenuated PI3K inhibitor–related toxicity. That trial reported an ORR of 55% and a CRR of 34%, with event-free survival NR among patients attaining CR. Grade 3 to 4 transaminitis, defined by increased ALT/AST, occurred in only 14%. Duv/romi is emerging as a guideline-recommended treatment for R/R PTCL and CTCL, but its evidence base remains limited. Real-world confirmation of improved responses and fewer AEs is needed to clarify efficacy and toxicity and guide clinical decisions. Such evidence might improve access through faster insurance and regulatory approvals for at least a subset of patients and inform planned phase 2 combinations involving PI3K, HDAC, and DNA methyltransferase inhibitors in TCL. The present multicenter descriptive analysis evaluates duv/romi efficacy and toxicity in R/R PTCL and CTCL. The authors report that adding duv to romi is safe, well tolerated, and associated with high response rates, especially in nTFH. They also address AE management and functional consequences and compare duv/romi with other doublets involving PI3K, HDAC, and DNA methyltransferase inhibitors and immunomodulatory drugs."
+  },
+  {
+   "heading": "Study design and patient eligibility",
+   "content": "This multi-institution observational study combined retrospective and prospective enrollment. Approval was obtained from the DFCI Institutional Review Board under protocol 22-355, and the study followed the Declaration of Helsinki. Participating care settings were Massachusetts General Hospital Cancer Center, Massachusetts General Hospital–affiliated community practices, and DFCI. Eligibility required pathologically confirmed PTCL and/or CTCL that had relapsed or progressed after at least 1 systemic therapy, classified according to the 2016 (fourth edition) or 2022 (fifth edition) World Health Organization classification of lymphoid neoplasms. Patients had to have received combination duv/romi between January 2016 and November 2024. Most were treated using the previously established phase 1b/2a maximum tolerated dose and schedule, including intravenous romi at 10 mg/m2 on days 1, 8, and 15 of a 28-day cycle. Relapse meant recurrence after CR to the preceding treatment; refractory disease meant failure to attain CR by the completion of that treatment. Patients treated with duv/romi within a clinical trial were excluded. Screening and enrollment occurred both prospectively and retrospectively. Electronic medical record data were collected through 15 January 2025. Response assessment followed the 2014 Consensus of the International Conference on Malignant Lymphomas Imaging Working Group and its 5-point Deauville scale for positron emission tomography/computed tomography interpretation. Imaging was obtained at baseline and when clinically indicated. Patients in remission were assessed every 6 months for 2 years or until progression. Long-term follow-up captured treatment courses, responses, and survival irrespective of response or allo-HSCT eligibility. AEs were continuously assessed through chart review during treatment and graded using National Cancer Institute Common Terminology Criteria for Adverse Events version 5.0. Reporting was restricted to gr 3 and 4 AEs and their management. AE onset time extended from treatment initiation to the first gr 3 or 4 event. Each patient's maximum AE gr was reported regardless of causality or attribution to duv/romi. Preexisting clinical or laboratory abnormalities counted as AEs if they worsened significantly during treatment. Neutrophilic leukocytosis occurring with granulocyte colony-stimulating factor was not counted as an AE. Primary objectives were ORR, including CRR and PRR, and gr 3/4 hematologic or nonhematologic AEs. Kaplan-Meier estimation was used for PFS, OS, DoR, time to next therapy, time to response, and time to AE onset. Follow-up duration was estimated with reverse Kaplan-Meier. Additional methodological information is provided in the supplemental Data."
+  },
+  {
+   "heading": "Baseline and treatment characteristics",
+   "content": "Prospective and retrospective identification yielded a reported cohort of 38 patients receiving duv/romi: 17 with nTFH and 21 with non-nTFH lymphomas. The latter included 14 PTCL-NOS, 3 CTCL, 1 anaplastic lymphoma kinase–negative anaplastic large cell lymphoma, 1 extranodal natural killer/T-cell lymphoma, 1 hepatosplenic T-cell lymphoma, and 1 adult T-cell leukemia/lymphoma. CTCL comprised 1 mycosis fungoides, 1 Sezary´ syndrome, and 1 primary cutaneous gammadelta case. Table 1 presents baseline demographic and clinical characteristics by histological group, previous treatments, prior transplantation, and response to preceding therapy. Its footnote clarifies that 2 patients received duv/romi again in separate treatment lines, with each line assessed independently; thus, the analysis comprised 38 lines of therapy in 36 patients. Median age was 62 years. The narrative describes equal sex distribution but gives male n = 17/38 [50%], whereas Table 1 reports 19 (50) males. The cohort was predominantly White (n = 28/38 [74%]). The most frequent histologies were angioimmunoblastic T-cell lymphoma among nTFH cases (n = 13/17 [76%]) and PTCL-NOS among non-nTFH cases (n = 14/21 [67%]). Most patients had intermediate- to high-risk International Prognostic Index and PIT scores, with comparable distributions between nTFH and non-nTFH. PIRT scores were lower in nTFH than in non-nTFH (P = .009). Initial therapy was anthracycline-based in 29 of 38 patients (76%). Before study entry, 8 of 38 (21%) had received HSCT. The baseline narrative gives 6 autologous and 2 allogeneic procedures, whereas Table 1 and the abstract give 5 autologous and 3 allogeneic procedures. Relapsed disease was present in 15 of 38 patients (39%), and primary refractory lymphoma in 23 (61%). The median number of preceding therapies was 1, without a statistically significant difference between nTFH and non-nTFH. Common second- and third-line salvage treatments before duv/romi included chemotherapy and HDACis such as romi. Table 1 states that comparisons between different national cohorts used Kruskal-Wallis tests for nonnormally distributed continuous variables and χ2 tests for categorical variables. Its clinical notes describe a patient who received CHOP during the first cycle and CEOP during cycles 2 to 6. Another patient received frontline rituximab-CHOP for DLBCL, then 4 cycles of Pola-R-CHP and 2 cycles of Pola-R-cyclophosphamide, etoposide phosphate, prednisone (CEP) after relapse; the disease was primarily refractory, and AITL was subsequently diagnosed. A different patient received frontline Pola-R-CHP for primary cutaneous DLBCL and second-line duv/romi for nTFH. Another patient received CHOP for 5 weeks, complicated by Pneumocystis jirovecii pneumonia, respiratory failure requiring mechanical ventilation, anuric acute kidney injury after dialysis, Pseudomonas urinary tract infection, and sepsis requiring vasopressors. Treatment was changed to CHP after 5 weeks; CHP continued for 2 weeks before second-line azacitidine + romi. Table 1 defines relapsed disease as recurrence after prior CR and primary refractory disease as failure to achieve CR by the end of preceding treatment. Most patients received prophylaxis against Pneumocystis jirovecii pneumonia (n = 31/38 [82%]) and varicella zoster virus (n = 32/38 [84%]); fluconazole antifungal prophylaxis was used in 3% (n = 1). Granulocyte colony-stimulating factor was administered at least once during duv/romi in 16 of 38 patients (42%): filgrastim in 9 (24%) and pegfilgrastim in 7 (18%). Duv lead-in treatment was given to 24% (n = 9/38), ranging from 1 to 5 cycles. Table 2 summarizes prophylaxis, growth factor support, lead-in therapy, combination cycles, and treatment duration by subtype. Its lead-in duv, combination-cycle, and treatment-duration measures cover all treatment lines (N = 38). Median combination exposure was 3 cycles. The nTFH group received a median of 4 cycles, compared with 2 cycles for PTCL-NOS, a common non-nTFH subtype. Combination exposure was ≤1 cycle in 4 patients, 2 cycles in 12, and >2 cycles in 22."
+  },
+  {
+   "heading": "Efficacy",
+   "content": "Duv/romi activity differed by histology. With or without duv lead-in, ORR was 61%, including 47% CRR and 13% PRR. The nTFH group had a significantly higher ORR of 82%, with 71% CRR and 12% PRR (P = .02, Fisher exact test). PTCL-NOS, a non-nTFH subtype, had 36% ORR, 29% CRR, and 7% PRR. Median follow-up was 11 months (95% CI, 9.5-17). CR occurred in 11 of 13 patients (85%) with angioimmunoblastic T-cell lymphoma within nTFH. From treatment initiation, median OS for the overall cohort was 16 months (95% CI, 9.5 to NR) with standard censoring and 9.7 months (95% CI, 8.3 to NR) when allo-HSCT was a censoring event. With standard censoring, median OS was 16 months for nTFH (95% CI, 9.5 to NR) and NR for non-nTFH (95% CI, 8.0 to NR). After allo-HSCT censoring, median OS was longer for nTFH at 16 months (95% CI, 9.5 to NR) than for non-nTFH at 8.3 months (95% CI, 8.0 to NR), but the difference was not statistically significant. With standard censoring, median PFS was considered comparable between nTFH, at 23 months (95% CI, 8.6 to NR), and non-nTFH, at 3.3 months (95% CI, 2.2 to NR). Under allo-HSCT censoring, nTFH had significantly longer median PFS: 11 months (95% CI, 8.6 to NR) versus 3.3 months (95% CI, 2.2 to NR) for non-nTFH (P = .03). Patients achieving an overall response, defined as CRR + PRR, had significantly longer OS than those grouped as progression, defined as stable disease + PD, regardless of censoring (P < .0001). Median event-free survival followed a pattern similar to median PFS in the overall cohort. Histological comparisons of event-free survival were significant only when allo-HSCT censoring was applied. Among responders, median time to first response was 1.9 months (IQR, 1.7-2.6). Overall median DoR was 21 months (95% CI, 11 to NR). DoR was longer for nTFH at 21 months (95% CI, 8.6 to NR) than for non-nTFH at 11 months (95% CI, 11 to NR), but this difference was not statistically significant, with comparable follow-up and time to next therapy. At cutoff, 3 of the 17 responders (18%) remained on active treatment. The narrative reports that 11 patients (33%), including 6 nTFH and 5 non-nTFH, proceeded directly to curative-intent allo-HSCT after duv/romi; Table 3 gives 11 (29) for immediate allo-HSCT consolidation. These 11 patients were younger than those not receiving allo-HSCT, with median ages of 50 vs 66 years (P = .008), but had no significant PIT-score difference (P = .5). They had received a median of 1 previous treatment line (IQR, 1-2). Survival at last follow-up was 100% in the allo-HSCT group versus 45% in the non–allo-HSCT group (P = .002), with median follow-up of 7.5 months (IQR, 4.2-12.2). Of the 11 patients, 10 (91%) underwent allo-HSCT and were in remission at day 100; 3 of these 10 (30%) remained in remission at day +290. Disease progressed after day 200 in 2 patients, and 1 was not yet evaluable. GVHD occurred in 2 of 11 patients (18%) after allo-HSCT directly following duv/romi, with acute stage 1 and 2 evolving into chronic GVHD; management followed institutional standards. One patient who achieved CR on duv/romi died from bacterial sepsis. Among 21 patients developing PD on duv/romi, 6 died from lymphoma progression, 1 entered hospice, and 14 received further salvage treatment. The most frequent subsequent treatment was CFT74455, an IKZF1/3 degrader, used in 3 patients. One patient with nTFH achieved CR and proceeded to allo-HSCT, while 2 patients described as having PTCL-NOS developed PD. The ensuing narrative describes 1 of these 2 patients as nTFH, an inconsistency in histological attribution. That patient received azacitidine and lenalidomide, achieved CR, and later died from an infectious complication involving Epstein–Barr virus reactivation leading to extranodal natural killer/T-cell lymphoma. The other patient is subsequently described as having Sezary´ syndrome; alemtuzumab produced CR and enabled allo-HSCT. Three patients could not be evaluated for their next treatment because they soon entered hospice: an nTFH patient receiving azacitidine alone, a PTCL-NOS patient receiving gemcitabine, carboplatin, and dexamethasone, and a PTCL-NOS patient receiving duv and ruxolitinib. Seven patients developed PD on varied regimens, including conventional chemotherapy, CFT74455, and mogamulizumab. Figure 5 is referenced as showing individual response courses over time. Table 3 summarizes best responses, survival estimates, treatment-related time intervals, and subsequent allo-HSCT by lead-in status and histology. Response rates were based on the best PET response to duv/romi. TTNT was measured from treatment initiation to the start of the next treatment line among patients receiving subsequent treatment. The table note also states that subsequent events were censored at their event dates without specifying the event in that sentence. Follow-up extended from treatment initiation to the latest clinical update. TTR extended from treatment initiation to first response and was restricted to CR/PR responders. DoR extended from the first evaluable PET response to progression or last follow-up, also restricted to CR/PR responders. Table 4 presents survival estimates and HRs, together with tests of response and duration outcomes. Table 5 summarizes treatment status among responders, transplantation outcomes, outcomes after progression, and subsequent salvage treatments and responses. Figure 1 presents Kaplan-Meier OS curves for the overall cohort and for nTFH versus non-nTFH, using standard censoring or censoring at allo-HSCT after duv/romi; the caption describes estimates from treatment initiation, while the plotted axes identify time since best response. Figure 1 P values were calculated with the log-rank test."
+  },
+  {
+   "heading": "AEs",
+   "content": "Treatment was generally well tolerated. Among 36 evaluable patients, there were no gr 3 to 4 bilirubin or alkaline phosphatase elevations. Table 6 summarizes severe AEs. Hematologic events predominated, affecting 72% (26/36). Neutropenia occurred in 42% (15/36), including gr 3 in 14% and gr 4 in 28%, with median onset at 0.5 months (IQR, 0.2-1.4). Febrile neutropenia occurred less often, in 11% (4/36), with median onset at 2.2 months (IQR, 2.1-2.7). Gr 3 anemia affected 17% (6/36), with median onset at 1.9 months (IQR, 0.2-4.2). Thrombocytopenia affected 28% (10/36), comprising gr 3 in 6% and gr 4 in 22%. Median onset was 1.6 months; the narrative gives IQR, 0.41.9, whereas Table 6 reports 0.4-1.9. Lymphopenia occurred in 42% (15/36), with gr 3 events in 28% and gr 4 events in 14%; median onset was 2.2 months (IQR, 0.8-3.0). Leukocytosis was reported in 11% (4/36).\n\nFigure 2 presents Kaplan-Meier PFS estimates from duv/romi initiation for the overall cohort, with standard censoring and with subsequent allo-HSCT treated as a censoring event. Histological comparisons include nTFH versus non-nTFH and PTCL-NOS versus nTFH versus other subtypes. The displayed log-rank P values are .07 for nTFH versus non-nTFH with standard censoring and .02 with allo-HSCT censoring; the corresponding comparisons across PTCL-NOS, nTFH, and other subtypes have P = .046 and P = .03. Table 4 summarizes survival estimates, HRs, and statistical comparisons of treatment response and response-related durations. Leukocytosis was predominantly gr 3 (8%), with gr 4 accounting for 3%; median onset was 0.2 months (IQR, 0-1.2). Gastrointestinal AEs affected 25% (9/36) of patients. ALT elevation occurred in 17% (6/36), comprising gr 3 events in n = 5 and a single gr 4 event; median onset was 2 months (IQR, 1.7-2.6). AST elevation also affected 17% (6/36), consisted entirely of gr 3 events, and appeared after a median of 1.1 months (IQR, 1.0-1.7). Drug-related noninfectious gr 3 enterocolitis occurred in 2 patients, with onset at 2.8 months (IQR, 2.5-3.2). Noninfectious diarrhea affected 3% (1/36), with onset at 3.4 months. Infectious AEs were reported as 38% (9/38). Cytomegalovirus viremia without organ involvement was the most frequent infection, affecting 17% (5/29) of evaluable patients after a median of 1.2 months (IQR, 1.1-1.4). Figure 3 compares OS from treatment initiation between patients whose best response was CR + PR and those classified as progression, defined in the figure as PD + SD. Both the standard-censored and allo-HSCT-censored comparisons have P < .0001 by log-rank testing. Figure 4 presents EFS from treatment initiation for the overall cohort and by histological subtype, using standard censoring and allo-HSCT censoring. Its displayed comparisons have P = .06 for nTFH versus non-nTFH with standard censoring and P = .02 with allo-HSCT censoring; comparisons across PTCL-NOS, nTFH, and other subtypes have P = .03 with either censoring approach. Table 5 describes outcomes after duv/romi among responders and patients with PD, including subsequent therapies, transplantation, remission, hospice care, and deaths. Its clinical notes describe a patient who relapsed after bridging to allo-HSCT, responded to repeat duv/romi, underwent a second allo-HSCT, and remained in remission. Another patient developed Epstein–Barr virus viremia–related extranodal natural killer/T-cell lymphoma during cycle 2 in the setting of severe immunocompromise and therefore did not proceed to allo-HSCT. Methotrexate was added for a patient who developed central nervous system involvement. TB reactivation occurred in 1 patient (3%) from a TB-endemic region. COVID-19 affected 2 patients (7%); Pseudomonas bacteremia and Klebsiella bacteremia each occurred in 1 patient (3%). Other notable gr 3 and 4 AEs affected 28% (10/36). Rash occurred in 14% (5/36), with a relatively late median onset of 9.5 months (IQR, 1.2-9.9). Gr 3 fatigue affected 17% (6/36), with median onset at 2.1 months (IQR, 1.5-2.4). No anorexia was reported. Overall, hematologic events predominated, and neutropenia and leukocytosis tended to arise early. Gastrointestinal and infectious complications were less frequent but remained clinically important. Rash was less common and generally appeared later."
+  },
+  {
+   "heading": "Dose delays/reductions/discontinuations",
+   "content": "Dose interruptions attributable to gr 3 to 4 AEs occurred in 16 patients. The most frequent reasons were ALT transaminitis, 14% [5/36]; AST transaminitis, 8% [3/36]; and thrombocytopenia, 11% [4/36]. Gr 3 transaminitis prompted duv-only interruptions lasting 3 to 28 days in 3 patients. A patient with gr 3 AST and gr 4 ALT transaminitis had both drugs withheld for 1 week, followed by a further 3-week interruption of duv. Another patient stopped duv and subsequently romi because of gr 3 colitis. Transaminitis did not result in dose reductions. Thrombocytopenia caused interruption of both drugs in 2 patients, 1 with gr 3 and 1 with gr 4 disease; 1 also had neutropenia. Another patient with gr 4 thrombocytopenia and concurrent neutropenia had a romi-only delay. In a further patient with gr 4 thrombocytopenia, the romi day 8 dose was removed for the rest of treatment. Thrombocytopenia also led to romi reductions from 10 to 8 mg/m2 in cycles 2 and 4 in 2 patients, 1 with gr 3 and 1 with gr 4 thrombocytopenia; the patient with gr 4 thrombocytopenia also had a romi interruption. The authors report no duv-only interruption caused by thrombocytopenia during combination treatment. During duv lead-in, however, gr 4 thrombocytopenia and gr 4 neutropenia in 1 patient required a 1-week duv delay and reduction from 75 to 25 mg twice daily. Other duv-only reductions to 50 mg occurred in cycle 1 because of gr 4 pancytopenia in 1 patient and gr 3 neutropenia in 1 patient. A further romi-only reduction to 8 mg/m2 occurred in cycle 4 for gr 3 fatigue in 1 patient. Infections also caused interruptions. COVID-19 affected 2 patients, 6% [2/32]: both drugs were withheld for 1 cycle in 1 patient, while the other missed 1 dose of each drug per cycle for 2 cycles. TB reactivation in 1 patient, 3% [1/32], led to omission of 1 romi dose. Duv/romi was discontinued in 4 patients. One had gr 3 autoimmune enterocolitis with gr 4 noninfectious diarrhea in cycle 4. Another discontinued duv for gr 3 ALT transaminitis in cycle 3 and then romi for colitis in cycle 4. The other 2 discontinuations involved gr 3 febrile neutropenia and gr 4 neutropenia with bacteremia: 1 occurred in cycle 1 after 5 cycles of duv lead-in and involved Pseudomonas bacteremia; the other occurred in cycle 2 with Klebsiella bacteremia. One patient died from septic shock resulting from duv-associated pancytopenia after the duv dose had been reduced in cycle 1 from 75- to 50-mg."
+  },
+  {
+   "heading": "Dose schedule",
+   "content": "Duv was initiated at 75 mg twice daily in 28 (74%) patients. Most of these patients, 19/28 [68%], retained that dose for at least half of their total lead-in or combination cycles. Figure 5 depicts individual treatment courses from duv/romi initiation, identifying progression-free periods, progression, complete response, allogeneic HSCT, and survival status at data cutoff. Table 6 summarizes gr 3 to 4 AEs, their onset, and associated dose delays. For this analysis, time to an AE ran from treatment initiation to the event and was reported only for patients experiencing that event. A dose delay meant withholding either drug or both because of an AE, thereby departing from the planned schedule in any cycle. Repeated delays across cycles caused by the same AE counted as 1 delay. Delays frequently, but not invariably, accompanied dose modifications. Nine patients had no cytomegalovirus polymerase chain reaction measurements during treatment, leaving 29 evaluable patients. Eight patients, 8/28 [29%], received duv 75 mg twice daily in cycles 1 and 2, followed by 25 mg twice daily in cycle 3 according to the PRIMO-EP schedule. At cycle 3, day 1, 35% (9/26) of patients still receiving treatment remained on 75-mg duv twice daily. Within this group, 1 had begun duv on cycle 1, day 14; 1 had received 25-mg duv during cycle 1; and 1 had resumed treatment after a 6-week interruption during cycles 1 and 2 following motor vehicle trauma. For the other 6 patients continuing 75-mg duv twice daily at cycle 3, day 1, provider notes gave no specific reason for maintaining that dose. Table 7 reviews efficacy and safety findings from other 2-drug regimens in R/R PTCL and CTCL, including drug targets, study phase, enrolled and evaluable populations, previous treatment, response, survival, response duration, and common AEs. Some cited studies included treatment-naive patients in response and AE analyses without separate R/R estimates. Some previous-treatment, AE, and DoR measures also included patients with Hodgkin and B-cell lymphomas. The table distinguishes studies in which AE grades or infection types were unspecified and notes when prior-treatment counts included systemic therapies only. By cycle 4, day 1, 18% (3/17) of patients remaining on the doublet received duv 75 mg twice daily, while the reported remaining 76% (13/17) received 25 mg (n = 12) or 50 mg (n = 1). Seven of 38 patients (18%) began duv at 25 mg twice daily in cycle 1; 3 of 7 increased to 75 mg by cycle 2. Three patients (3/38) began at 50 mg twice daily and remained at that dose (n = 2) or a lower dose (n = 1) until treatment ended. In cycle 1, 15/31 [48%] of patients receiving romi began at 10 mg/m2; the others received higher doses, up to 14 mg/m2. In cycle 2, most patients receiving romi, 18/32 [56%], were given 10 mg/m2. For romi, gr 3 to 4 AEs more often prompted delays than dose reductions."
+  },
+  {
+   "heading": "Discussion",
+   "content": "The authors interpret this less-selected real-world cohort as confirming earlier observations of favorable tolerability, safety, and high ORR and CRR with duv/romi in R/R TCLs, malignancies that remain difficult to treat. Responses in nTFH were particularly notable and agreed with earlier combination and SA studies, although they exceeded those in the phase 1b/2a trial. The non-nTFH ORR of 43%, including a CRR of 29%, supports the authors' view that the regimen offers a new option across nodal PTCLs, including PTCL-NOS. They state that the ORR difference between nTFH and non-nTFH persisted despite comparable baseline IPI, PIT, and PIRT, while acknowledging the small sample. The cohort provides evidence of activity and safety in patients aged up to 89 years, with up to 8 prior treatment lines and intermediate to high-risk disease. The authors consider this relevant to patients aged >60 years, whose reported outcomes are poor because of age and comorbidity. Responses also occurred after previous exposure to romi and azacitidine, whether administered individually or together. All 3 patients previously refractory to azacitidine and romi achieved durable CR with duv/romi. One proceeded to allo-HSCT and remained in remission 11 months after HSCT without GVHD. The other 2 remained in CR on active treatment; 1 was planning allo-HSCT and 1 had declined future HSCT. In 2 patients who relapsed after an initial allo-HSCT, duv/romi produced durable remission and enabled a second allo-HSCT; both were alive at day +100. Eligibility was broader than in the phase 1b/2a trial, encompassing patients with cytopenias or toxicity from prior treatment and imposing no mandatory washout. Comparable ORR and CRR under these conditions enhance applicability to high-risk real-world populations. Many patients had brief interruptions and duv reductions from cycle 3 onward. Despite these changes and the higher doses permitted in the phase 1b/2a trial, the investigators observed no reduction in overall efficacy, ORR, or CRR. They therefore propose, cautiously, that a reduction could be allowed after CR is achieved following 2 cycles to reduce toxicity. Such an approach might permit longer treatment in transplant-ineligible patients. Hematologic events were the predominant gr 3 to 4 toxicities; lymphopenia and neutropenia each affected 42%, resembling the phase 1b/2a findings. Bacteremia accompanying gr 3 febrile neutropenia and gr 4 neutropenia caused discontinuation in 2 patients. Although gr 3 to 4 transaminitis was more frequent than previously reported, it caused discontinuation in only 1 patient. The authors suggest that interruptions, reductions, short-term steroids, and growth factor support can permit treatment continuation. With appropriate antibiotic prophylaxis and preemptive cytomegalovirus monitoring where feasible, no disseminated viral infections involving organs were observed. No fungal infection occurred despite most patients not receiving antifungal prophylaxis. Nevertheless, TB reactivation in 1 patient from a TB-endemic region warrants consideration of chemoprophylaxis with isoniazid-like antibiotics in high-risk populations to prevent active TB. The authors regard the detailed reporting of gr 3 to 4 AEs, their timing, dose changes, delays, discontinuations, management, and outcomes as useful for clinical decisions and treatment optimization. No patient with PR after cycle 2 later achieved CR despite continued treatment. All patients with PR experienced lymphoma progression within 6 weeks and required alternative approaches. Given the small cohort and median response time of 1.9 months, the authors suggest that CR after cycle 2 might be a surrogate for a meaningful response. Their review of contemporary combination regimens included phase 1 to 3 trials and real-world studies. Across the cited studies, OS ranged from 10.2 to 32.9 months, PFS from 2.2 to 23.2 months, and DoR from 8.2 to 25.3 months. ORRs ranged from 35.7% to 78%, and CRRs from 13% to 55%. In 4 of the 11 studies providing subgroup information, nTFH responses were consistently better than those of the overall cohort, apart from duv/ruxolitinib, for which nTFH had a lower CRR but a higher ORR. Eight of the 11 studies mentioned allo-HSCT, but usually supplied little histological detail; transplantation rates ranged from 0% to 55%. The most frequently reported gr 3 to 4 AEs were thrombocytopenia, with event rates of 11%-53%, and neutropenia, with rates of 8%-45%. Direct comparisons between these doublets cannot be made. The authors nevertheless regard duv/romi as a tolerable and effective R/R PTCL option and emphasize that randomized studies are essential to establish whether any regimen is superior. Systematic next-generation sequencing–based studies are expected to help identify populations most likely to benefit from particular combinations according to molecular vulnerabilities and heterogeneity across the 3 nTFH subtypes. A biomarker-driven master trial might help select suitable doublets for individual nTFH subsets. Prospective longitudinal specimens, including cellfree DNA obtained from diagnosis through treatment, relapse, and after allo-HSCT, have been collected in this cohort. Diagnostic and relapsed tumor samples are undergoing whole exome and cellfree DNA–based sequencing to support noninvasive tracking of personalized somatic variants associated with response and resistance. These findings are planned for reporting within a larger multicenter effort to define molecular residual disease in nodal PTCL and provide genomic support for precision therapy. The authors emphasize their detailed documentation of responses enabling curative-intent allo-HSCT without an increased incidence of GVHD or post-HSCT toxicity, contrasting this with limited transplantation reporting in other doublet studies. They consider this further support for duv/romi in transplant-eligible R/R PTCL. Declared limitations include systematic errors related to partially retrospective analysis, variable documentation across 8 years, and absence of centralized pathology and treatment-response review. The small prospective and retrospective real-world study cannot independently support broad conclusions, although it adds evidence of activity in patients with few treatment options. Definitive conclusions require randomized evidence. The authors call for further research, such as a randomized phase 3 comparison of duv/romi with investigators' choice in upfront and/or relapsed/refractory disease. Additional studies or real-world observations are needed to establish its role in CTCL. Pending these data, including clarification of how duv/romi overcomes resistance after epigenetic modifiers, the authors consider the combination a viable option for transplant-eligible and transplant-ineligible R/R PTCL patients unable to enter clinical trials. They also support further investigation of the combination or its individual components in transplant-ineligible patients, preferably using minimal residual disease–based assays to guide treatment."
+  }
+ ],
+ "key_numeric_data": [
+  {
+   "parameter": "Response time for external data requests",
+   "value": "within 1 month",
+   "context": "Requests from external researchers for study data."
+  },
+  {
+   "parameter": "Maximum starting romi dose",
+   "value": "up to 14 mg/ m2",
+   "context": "Patients receiving romi in cycle 1 who began treatment at doses above 10 mg/m2."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

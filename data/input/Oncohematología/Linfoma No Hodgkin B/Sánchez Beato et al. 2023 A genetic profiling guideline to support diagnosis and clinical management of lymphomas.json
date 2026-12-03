@@ -1,0 +1,4894 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "A genetic profiling guideline to support diagnosis and clinical management of lymphomas",
+  "organization": null,
+  "doi": "10.1007/s12094-023-03307-1",
+  "authors": [
+   {
+    "name": "Margarita Sánchez-Beato",
+    "role": "Corresponding author",
+    "affiliation": "Servicio de Oncología Médica, Grupo de Investigación en Linfomas, Hospital Universitario Puerta de Hierro-Majadahonda, IDIPHISA, Madrid, Spain; Grupo Oncológico para el Tratamiento y Estudio de los Linfomas-GOTEL, Madrid, Spain"
+   },
+   {
+    "name": "Miriam Méndez",
+    "role": null,
+    "affiliation": "Servicio de Oncología Médica, Grupo de Investigación en Linfomas, Hospital Universitario Puerta de Hierro-Majadahonda, IDIPHISA, Madrid, Spain; Grupo Oncológico para el Tratamiento y Estudio de los Linfomas-GOTEL, Madrid, Spain; Servicio de Oncología Médica, Hospital Universitario Puerta de Hierro-Majadahonda, IDIPHISA, Madrid, Spain"
+   },
+   {
+    "name": "María Guirado",
+    "role": null,
+    "affiliation": "Grupo Oncológico para el Tratamiento y Estudio de los Linfomas-GOTEL, Madrid, Spain; Servicio de Oncología Médica, Hospital General Universitario de Elche, Alicante, Spain"
+   },
+   {
+    "name": "Lucía Pedrosa",
+    "role": null,
+    "affiliation": "Servicio de Oncología Médica, Grupo de Investigación en Linfomas, Hospital Universitario Puerta de Hierro-Majadahonda, IDIPHISA, Madrid, Spain"
+   },
+   {
+    "name": "Silvia Sequero",
+    "role": null,
+    "affiliation": "Grupo Oncológico para el Tratamiento y Estudio de los Linfomas-GOTEL, Madrid, Spain; Servicio de Oncología Médica, Hospital Universitario San Cecilio, Granada, Spain"
+   },
+   {
+    "name": "Natalia Yanguas-Casás",
+    "role": null,
+    "affiliation": "Servicio de Oncología Médica, Grupo de Investigación en Linfomas, Hospital Universitario Puerta de Hierro-Majadahonda, IDIPHISA, Madrid, Spain"
+   },
+   {
+    "name": "Luis de la Cruz-Merino",
+    "role": null,
+    "affiliation": "Grupo Oncológico para el Tratamiento y Estudio de los Linfomas-GOTEL, Madrid, Spain; Servicio de Oncología Médica, Facultad de Medicina, Hospital Universitario Virgen Macarena, Universidad de Sevilla, Instituto de Biomedicina de Sevilla (IBID)/CSIC, Seville, Spain"
+   },
+   {
+    "name": "Laura Gálvez",
+    "role": null,
+    "affiliation": "Grupo Oncológico para el Tratamiento y Estudio de los Linfomas-GOTEL, Madrid, Spain; Unidad de Gestión Clínica Intercentros de Oncología Médica, Hospitales Universitarios Regional y Virgen de la Victoria, Málaga, Spain"
+   },
+   {
+    "name": "Marta Llanos",
+    "role": null,
+    "affiliation": "Grupo Oncológico para el Tratamiento y Estudio de los Linfomas-GOTEL, Madrid, Spain; Servicio de Oncología Médica, Hospital Universitario de Canarias, La Laguna, Sta. Cruz de Tenerife, Spain"
+   },
+   {
+    "name": "Juan Fernando García",
+    "role": null,
+    "affiliation": "Servicio de Anatomía Patológica, Hospital MD Anderson Cancer Center, Madrid, Spain"
+   },
+   {
+    "name": "Mariano Provencio",
+    "role": null,
+    "affiliation": "Servicio de Oncología Médica, Grupo de Investigación en Linfomas, Hospital Universitario Puerta de Hierro-Majadahonda, IDIPHISA, Madrid, Spain; Grupo Oncológico para el Tratamiento y Estudio de los Linfomas-GOTEL, Madrid, Spain; Servicio de Oncología Médica, Departamento de Medicina, Facultad de Medicina, Hospital Universitario Puerta de Hierro-Majadahonda, Universidad Autónoma de Madrid, IDIPHISA, Madrid, Spain"
+   }
+  ],
+  "year": 2023,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Medical oncology; anatomical pathology",
+  "jurisdiction": null,
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This review examines genetic abnormalities in mature B-cell, T-cell, NK-cell, and Hodgkin lymphomas, emphasizing their relevance to classification, diagnosis, prognosis, and treatment-response prediction. It proposes targeted NGS panels for detecting mutations and CNAs in B-cell and T-cell lymphomas. It also discusses tissue profiling and liquid biopsy for genotyping, response monitoring, and MRD assessment, while emphasizing the standardization and quality controls required for clinical implementation.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Chronic lymphocytic leukemia (CLL)",
+   "mutated CLL, M-CLL",
+   "unmutated CLL, U-CLL",
+   "Richter transformation",
+   "Lymphoplasmacytic lymphoma/Waldenström macroglobulinemia (LPL/WM)",
+   "Marginal zone lymphomas (MZLs)",
+   "splenic MZL (SMZLs)",
+   "nodal MZLs (NMZLs)",
+   "extranodal MZLs of mucosal-associated lymphoid tissue (EMZLs or MALTs)",
+   "ocular adnexal MALT lymphoma",
+   "Follicular lymphoma (FL)",
+   "in situ follicular B-cell neoplasm",
+   "duodenal-type FL",
+   "primary cutaneous follicle cell lymphoma",
+   "pediatric-type FL",
+   "testicular FL",
+   "diffuse follicular lymphoma (dFL)",
+   "Mantle cell lymphoma (MCL)",
+   "conventional MCL (cMCL)",
+   "nonnodal leukemic phase (nnMCL)",
+   "Diffuse large B-cell lymphoma",
+   "DLBCL-NOS",
+   "germinal center (GCB)",
+   "activated B-cell (ABC) or non-GCB",
+   "unclassifiable DLBCL",
+   "MCD",
+   "BN2",
+   "N1",
+   "EZB",
+   "A53",
+   "ST2",
+   "C1",
+   "C5",
+   "C4",
+   "C3",
+   "C2",
+   "NOTCH2",
+   "MYD88",
+   "BCL2",
+   "TET2/SGK1",
+   "SOCS1/SGK1",
+   "EZB-MYC",
+   "primary DLBCL of the central nervous system (PCNSL)",
+   "primary DLBCL of the testis",
+   "primary cutaneous DLBCL, leg type",
+   "breast DLBCL",
+   "EBV-positive DLBCL",
+   "HHV-8-associated",
+   "Large B-cell lymphoma (LBCL) with the IRF4 rearrangement",
+   "LBCL with 11q aberration",
+   "high-grade B-cell lymphoma (HGBCL)",
+   "HGBCL-DH-BCL2",
+   "HGBCL-DHBCL6",
+   "HGBCL-NOS",
+   "Burkitt’s lymphoma (BL)",
+   "endemic",
+   "non-endemic or sporadic",
+   "immunodeficiency associated",
+   "EBV-positive BL",
+   "EBV-negative BL",
+   "Hodgkin lymphoma (HL)",
+   "classic Hodgkin lymphoma (cHL)",
+   "nodular lymphocyte-predominant Hodgkin lymphoma (NLPHL)",
+   "primary mediastinal large B-cell lymphoma",
+   "mediastinal gray-zone lymphomas",
+   "Follicular helper T-cell (TFH) lymphoma",
+   "angioimmunoblastic (AITL)",
+   "Follicular type",
+   "Not otherwise specified (NOS)",
+   "Anaplastic large cell lymphoma (ALCL)",
+   "ALK-positive ALCL",
+   "ALK-negative ALCL",
+   "ALK-negative ALCL with DUSP22 rearrangements",
+   "peripheral TCL not otherwise specified (PTCL-NOS)",
+   "PTCL-TBX21",
+   "PTCL-GATA3",
+   "Primary nodal EBV-positive T-/NK-cell lymphoma",
+   "Cutaneous T-cell lymphoma (CTCL)",
+   "mycosis fungoides (MF)",
+   "Sézary syndrome (SS)",
+   "Hepatosplenic T-cell lymphoma (HSTCL)",
+   "Breast implant-associated ALCL (BIA-ALCL)",
+   "Intestinal T-cell lymphomas (ITCLs)",
+   "enteropathy-associated TCL (EATL)",
+   "monomorphic epitheliotropic intestinal TCL (MEITL)",
+   "ITCL-NOS",
+   "Extranodal NK/T-cell lymphoma (ENKTL), nasal type"
+  ],
+  "care_settings": [
+   "Clinical laboratory",
+   "Routine clinical practice"
+  ],
+  "target_population": [
+   "Patients with mature B-cell lymphomas",
+   "Patients with Hodgkin lymphoma",
+   "Patients with mature T-cell and NK-cell lymphomas",
+   "Adult and pediatric patients with lymphoma",
+   "Patients requiring molecular assessment at diagnosis, relapse, or transformation",
+   "Patients undergoing treatment-response or MRD monitoring"
+  ],
+  "therapeutic_areas": [
+   "immunochemotherapy",
+   "targeted therapies",
+   "BTK inhibitors",
+   "BCL2 inhibition",
+   "Therapeutic targeting of epigenetic deregulation",
+   "inhibitors for EZH2",
+   "chemotherapy"
+  ]
+ },
+ "safety": {
+  "toxicities": [],
+  "prophylaxis": [],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "EBV infection",
+    "prevention": null,
+    "management": null
+   }
+  ]
+ },
+ "therapies_index": [
+  {
+   "name": "ibrutinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Targets BTK, through which MYD88L265P promotes tumor-cell growth.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "venetoclax",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "tazemetostat",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits EZH2.",
+   "approved_indications": [],
+   "administration": "Oral administration.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "rituximab",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cyclophosphamide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "adriamycin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vincristine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "prednisone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "R-CHOP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "cyclophosphamide",
+    "adriamycin",
+    "vincristine",
+    "prednisone"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "CVP",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CHOP",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "BTK inhibitors",
+   "type": "other",
+   "components": [],
+   "mechanism": "Inhibit BTK.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "BCL2 inhibition",
+   "type": "other",
+   "components": [],
+   "mechanism": "Inhibits BCL2.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "inhibitors for EZH2",
+   "type": "other",
+   "components": [],
+   "mechanism": "Inhibit EZH2.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "chemotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "immunochemotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "targeted therapies",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "antibiotics",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "Chronic lymphocytic leukemia",
+   "setting": null,
+   "patient_population": null,
+   "biomarker_condition": "17p/TP53 and IGHV status; BTK, PLCG2, CARD11, and BCL2 mutations.",
+   "decision_rules": [
+    "The choice between immunochemotherapy and targeted therapies depends substantially on 17p/TP53 and IGHV status.",
+    "Although sequencing is not strictly required to select treatment, its findings should inform treatment decisions and subsequent follow-up.",
+    "Genetic abnormalities associated with adverse prognosis and apparently poorer responses to conventional chemotherapy may help guide consideration of BTK or BCL2 inhibition.",
+    "Consider the association of BTK, PLCG2, and CARD11 mutations with resistance to BTK inhibitors, and of BCL2 mutations with resistance to venetoclax."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "immunochemotherapy",
+     "evidence_level": null,
+     "summary": "Discussed as a treatment category whose selection relative to targeted therapies is strongly influenced by molecular findings.",
+     "conditions_for_use": "Treatment selection depends substantially on 17p/TP53 and IGHV status."
+    },
+    {
+     "name": "BTK or BCL2 inhibition",
+     "evidence_level": null,
+     "summary": "Discussed as treatment options that may be considered when genetic findings suggest adverse prognosis and poorer response to conventional chemotherapy.",
+     "conditions_for_use": "Integrate prognostic genetic abnormalities and mutations associated with treatment resistance."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "TP53 mutations have been associated with chemotherapy refractoriness and reduced OS.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "Lymphoplasmacytic lymphoma/Waldenström macroglobulinemia",
+   "setting": null,
+   "patient_population": null,
+   "biomarker_condition": "MYD88L265P and CXCR4 mutational status.",
+   "decision_rules": [
+    "Molecular testing can inform treatment planning as well as diagnosis and risk stratification.",
+    "Account for differences in ibrutinib response associated with MYD88 and CXCR4 mutations.",
+    "CXCR4 mutations are associated with shorter treatment-free survival and resistance to ibrutinib."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "ibrutinib",
+     "evidence_level": null,
+     "summary": "The cited study reports differing treatment responses according to MYD88 and CXCR4 mutational status, rather than establishing a preferred regimen.",
+     "conditions_for_use": "MYD88 and CXCR4 testing can inform expectations of treatment response."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The cited study reports overall response rates with ibrutinib of 100% in patients with MYD88L265P and without CXCR4 mutations, 85.7% in patients with both mutations, and 71.4% in patients with neither mutation.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "Follicular lymphoma",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients with relapsed or refractory FL enrolled in the cited phase II study.",
+   "biomarker_condition": "Mutated EZH2 or wild-type EZH2.",
+   "decision_rules": [
+    "The cited phase II study evaluated tazemetostat in both EZH2-mutated and wild-type disease; these findings are presented as study evidence rather than a preferred-treatment recommendation."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "tazemetostat",
+     "evidence_level": null,
+     "summary": "An oral inhibitor of EZH2 demonstrated antitumor activity in the cited phase II study of relapsed or refractory FL.",
+     "conditions_for_use": "The study included patients with and without EZH2 mutations."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "In the cited phase II study, objective responses occurred in 69% of patients with mutated EZH2 and 35% of patients with wild-type EZH2.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "Follicular lymphoma",
+   "setting": "first_line",
+   "patient_population": "Patients receiving first-line rituximab plus chemotherapy in the clinicogenetic risk-model study.",
+   "biomarker_condition": "m7-FLIPI incorporates ARID1A, EZH2, EP300, FOXO1, MEF2B, CREBBP and CARD11 mutational status, ECOG performance status, and FLIPI.",
+   "decision_rules": [
+    "The cited study used m7-FLIPI to stratify outcomes following first-line rituximab plus chemotherapy, not to establish a preferred regimen.",
+    "A low-risk m7-FLIPI classification should not be interpreted as evidence of a more indolent course, because all patients in the study required chemotherapy.",
+    "The prognostic performance of m7-FLIPI appears to depend on the treatment regimen."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "rituximab and chemotherapy (CVP or CHOP)",
+     "evidence_level": null,
+     "summary": "This first-line treatment was received by patients in the study evaluating the m7-FLIPI risk model.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "In the cited study, the 5-year failure-free survival rate was 38% in the high-risk m7-FLIPI group and 77% in the low-risk group.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "Mantle cell lymphoma",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients with ibrutinib-refractory MCL or disease progression or transformation during ibrutinib treatment.",
+   "biomarker_condition": "BIRC3, TRAF2, CARD11, TP53, and NSD2 alterations.",
+   "decision_rules": [],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Ibrutinib-refractory MCL is associated with poor survival, and an optimal management strategy has not been established. Studies have investigated BIRC3, TRAF2, and CARD11 mutations in relation to progression and ibrutinib resistance. A cited targeted NGS study detected TP53 alterations in 75% of patients after progression on ibrutinib and NSD2 mutations in 75% of patients with transformed MCL during ibrutinib therapy; these findings do not establish a subsequent treatment regimen.",
+   "condition_ref": "cond_15"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "Diffuse large B-cell lymphoma",
+   "setting": "first_line",
+   "patient_population": "Patients across the GCB, ABC or non-GCB, and unclassifiable DLBCL molecular subtypes.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "COO classification provides prognostic information but does not determine different treatments; R-CHOP remains the treatment backbone across subtypes.",
+    "To advance personalized management, the diagnostic assessment should include MYC, BCL2, and BCL6 rearrangements, COO determination, and the selected NGS panel."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "R-CHOP",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "rituximab, cyclophosphamide, adriamycin, vincristine and prednisone form the treatment backbone irrespective of COO subtype.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "ABC-DLBCL has poorer outcomes. Up to 40% of DLBCLs are refractory to first-line treatment or subsequently recur.",
+   "condition_ref": "cond_18"
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Sequencing results should inform treatment decisions and follow-up, even though sequencing is not strictly required to select treatment.",
+   "context": "Selection between immunochemotherapy and targeted therapies depends heavily on 17p/TP53 and IGHV status.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Several genetic abnormalities adversely affect prognosis, appear to predict poorer responses to conventional chemotherapy, and may help when considering BTK or BCL2 inhibition.",
+   "condition": "Chronic lymphocytic leukemia",
+   "source_heading": "Chronic lymphocytic leukemia",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "An optimal CLL NGS panel should assess IGHV SHM, gene mutations, and CNAs together.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Chronic lymphocytic leukemia",
+   "source_heading": "Chronic lymphocytic leukemia",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "To support personalized management, the diagnostic assessment should include, at minimum, MYC, BCL2, and BCL6 rearrangement testing, COO determination at diagnosis, and the selected NGS panel.",
+   "context": "The proposed approach accompanies efforts to assign DLBCL genetic groups.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Diffuse large B-cell lymphoma",
+   "source_heading": "Diffuse large B-cell lymphoma",
+   "condition_ref": "cond_18"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "The new WHO classification recommends distinguishing EBV-positive BL from EBV-negative BL as separate entities.",
+   "context": "This recommendation is attributed to the new WHO classification.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "EBV-positive BL has significantly greater aberrant SHM, fewer driver mutations, particularly in the apoptosis pathway, and fewer TCF3 and ID3 mutations.",
+   "condition": "Burkitt’s lymphoma",
+   "source_heading": "Burkitt’s lymphoma",
+   "condition_ref": "cond_32"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "For BL diagnosis and differential diagnosis, identifying MYC translocations and establishing the absence of the characteristic chromosome 11q-gain/loss pattern seen in Burkitt-like lymphoma are mandatory.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Burkitt’s lymphoma",
+   "source_heading": "Burkitt’s lymphoma",
+   "condition_ref": "cond_32"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "NGS assessment should examine the contrasting mutation patterns involving TCF3 and ID3, which are recurrently mutated in BL, and EZH2, CREBBP, and KMT2D, which are mutated in other lymphomas.",
+   "context": "The authors describe this testing as recommendable for differential diagnosis.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "These differing mutation patterns may help distinguish BL from other lymphomas.",
+   "condition": "Burkitt’s lymphoma",
+   "source_heading": "Burkitt’s lymphoma",
+   "condition_ref": "cond_32"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "The proposed B-cell lymphoma NGS panel identifies the following genes as mandatory: B2M, KTM2D, BCL10, MYC, BCL2, MYD88, BIRC3, NOTCH2, BCL6, NOTCH1, BTG1, PIM1, BTK, PIM2, CARD11, PLCG2, CCND3, POU2AF1, CD58, PRDM1, CD70, SF3B1, CD79B, SGK1, EP300, TCF3, DTX1, STAT6, CHD2, SOCS1, CREBBP, STAT3, HIST1H1E, TNFRSF14, GNA13, TNFAIP3, ID3, UBE2A, KLF2, IGHV, EZH2, TET2, IRF8, TP53.",
+   "context": "Composition of the proposed sequencing panel for B-cell lymphomas.",
+   "strength": "Mandatory",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "The proposed panels are intended to facilitate adoption of NGS-based lymphoma diagnosis.",
+   "condition": null,
+   "source_heading": "Table 4",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "The proposed B-cell lymphoma NGS panel additionally recommends including ARID1A, MEF2B, ARID1B, MKLN1, ATM, NFKBIE, DDX3X, PLEKHG1, CSFR2B, P2RY8, CD79A, NSD2, FBXW7, POT1, FOXO1, PTPN11, HIVEP2, S1PR2, IGLL5, SIN3A, IKBK, RPS15, IKZF3, TRAF2, MAP3K14, ZNF292, MAP2K1, ZMYM3, ITPKB, TRAF3, LYN, XPO1.",
+   "context": "Additional gene content for the proposed sequencing panel for B-cell lymphomas.",
+   "strength": "Recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "The proposed panels are intended to facilitate adoption of NGS-based lymphoma diagnosis.",
+   "condition": null,
+   "source_heading": "Table 4",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "The proposed T-cell lymphoma NGS panel identifies the following genes as mandatory: CD28, RHOA, DNMT3A, SETD2, IDH2, STAT3, PI3KCD, TET2, JAK3, TET1, JAK1, STAT5B, PLCG1, TP53, PRDM1, VAV1.",
+   "context": "Composition of the proposed sequencing panel for T-cell lymphomas.",
+   "strength": "Mandatory",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "The proposed panels are intended to facilitate adoption of NGS-based lymphoma diagnosis.",
+   "condition": null,
+   "source_heading": "Table 4",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "The proposed T-cell lymphoma NGS panel additionally recommends including ARID1A, NOTCH1, CTCF, PREX2, FYN, PRKCQ, NFAT5, TRRAP, LCK, TET3, IN080, RB1, NFATC2.",
+   "context": "Additional gene content for the proposed sequencing panel for T-cell lymphomas.",
+   "strength": "Recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "The proposed panels are intended to facilitate adoption of NGS-based lymphoma diagnosis.",
+   "condition": null,
+   "source_heading": "Table 4",
+   "condition_ref": null
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": [
+   "Lymphoma",
+   "Next-generation sequencing",
+   "Diagnosis",
+   "Prognosis"
+  ]
+ },
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1. Genetic findings in B-cell lymphomas and their clinical applications",
+   "source_heading": "Mature B-cell lymphomas",
+   "data": {
+    "columns": [
+     "B-cell Lymphoma",
+     null,
+     "Genetic alterations",
+     "Clinical significance",
+     "Refs."
+    ],
+    "rows": [
+     [
+      "Chronic lymphocytic leukemia (CLL)",
+      null,
+      "IGVH SHM, Del(17p)/TP53, Del(11q), Del(13q), trisomy 12, NOTCH1, SF3B1, ATM, BIRC3, NFKBIE, EGR2, MYD88, XPO1, CHD2",
+      "DIAGNOSTIC/PROGNOSTIC",
+      "[5, 15, 17, 19, 22]"
+     ],
+     [
+      null,
+      null,
+      "BTK, PLCG2, BCL2, TP53, CARD11",
+      "PREDICTIVE",
+      "[26–28]"
+     ],
+     [
+      "Lymphoplasmacytic lymphoma (LPL)",
+      null,
+      "MYD88L265P#, CXCR4",
+      "DIAGNOSTIC/PROGNOSTIC/PREDICTIVE",
+      "[29, 32, 33]"
+     ],
+     [
+      "Marginal zone lymphoma (MZL)",
+      "Spleenic MZL",
+      "KLF2, NOTCH2, TP53, NOTCH1, MLL2, ARID1A, SIN3A, TNFAIP3, MYD88, CARD11, trisomies 3, 18, Del(7q)",
+      "DIAGNOSTIC",
+      "[35, 37, 40]"
+     ],
+     [
+      null,
+      "Nodal MZL",
+      "KLF2, NOTCH2, KMT2D, PTPRP, trisomies 3, 18, 7, 12",
+      "DIAGNOSTIC",
+      "[38, 41]"
+     ],
+     [
+      null,
+      "Extranodal MZL",
+      "trisomies 3, 18, 12, T(11;18)#, T(1;14), T(3;14), T(14;18) (IGH::MALT1); TNFAIP3, CD79A, CD79B, CARD11, BIRC3, TRAF3, TNFRSF11A",
+      "DIAGNOSTIC/PROGNOSTIC (m7-FLIPI)/THERAPY",
+      "[42–45]"
+     ],
+     [
+      "Follicular lymphoma (FL)",
+      "FL",
+      "T(14;18); KMT2D, EZH2*#, CREBBP#, EP300#, MEF2B#, ARID1A#, FOXO1#, CARD11#",
+      "DIAGNOSIS/PROGNOSTIC#/THERAPY*",
+      "[54, 56]"
+     ],
+     [
+      null,
+      null,
+      "NOTCH2, DTX1, UBE2A, HIST1H1E, MYC, TP53, CCND3, GNA13, S1PR2, P2RY8, POU2AF1, CDKN2A/B loss",
+      "PROGNOSTIC (HT)",
+      "[58–61]"
+     ],
+     [
+      null,
+      "Diffuse FL",
+      "TNFRSF14, STAT6, CREBBP, EZH2",
+      "DIAGNOSTIC",
+      "[47]"
+     ],
+     [
+      null,
+      "Pediatric TFL",
+      "TNFRSF14, MAP2K1",
+      "DIAGNOSTIC",
+      "[50]"
+     ],
+     [
+      null,
+      "Duodenal type FL",
+      "TNFRSF14, CREBBP, EZH2",
+      "DIAGNOSTIC",
+      "[49]"
+     ],
+     [
+      "Mantle cell lymphoma (MCL)",
+      null,
+      "T(11;14), CCND2 and CCND3 rearr",
+      "DIAGNOSTIC",
+      "[1, 2]"
+     ],
+     [
+      null,
+      null,
+      "IGVH SHM, Del(17p)/TP53, ATM, NOTCH1/2, KMT2D",
+      "PROGNOSTIC",
+      "[64]"
+     ],
+     [
+      null,
+      null,
+      "Del(17p)/TP53, BIRC3, TRAF2, NSD2, CARD11",
+      "PREDICTIVE",
+      "[66–68]"
+     ],
+     [
+      "Diffuse large B-cell lymphoma, not otherwise specified (DLBCL-NOS)",
+      null,
+      "MYD88, CD79B, PIM1, PIM2, PRDM1, BTG1, CD58, NOTCH1, SGK1, SOCS1, TET2, STAT3, NOTCH2, BCL10, TNFAIP3, UBE2A, CD70, CCND3, DTX1, BCL2, EZH2, CREBBP, TNFRSF14, KMT2D, IRF8, EP300, GNA13, TP53; MYC rear., BCL2 rearr., BCL6 rear",
+      "DIAGNOSTIC/PROGNOSTIC",
+      "[73–77]"
+     ],
+     [
+      "Large B-cell lymphoma with IRF4 rearrangement",
+      null,
+      "IRF4 rear, IRF4, CARD11, MYD88, CD79B",
+      "DIAGNOSTIC",
+      "[69]"
+     ],
+     [
+      "Large B-cell lymphoma with 11q aberration",
+      null,
+      "11q aberration, GNA13",
+      "DIAGNOSTIC",
+      "[83]"
+     ],
+     [
+      "High grade B-cell lymphoma (HGBCL)",
+      "HGBCL-DH-BCL2",
+      "MYC rear., BCL2 rear., BCL2, KMT2D, CREBBP, TNFRS14, EZH2",
+      "DIAGNOSTIC/PROGNOSTIC",
+      "[1, 2]"
+     ],
+     [
+      null,
+      "HGBCL-DH-BCL6",
+      "MYC rear., BCL6 rear",
+      "DIAGNOSTIC",
+      "[1, 2]"
+     ],
+     [
+      null,
+      "HGBCL-NOS",
+      "MYD88, CD79B, TBL1XR1, TP53, KMT2D",
+      "DIAGNOSTIC",
+      "[1, 2]"
+     ],
+     [
+      "Burkitt Lymphoma (BL)",
+      "EBV +",
+      "MYC rear., MYC aSHM, CDKN2A, DDX3X",
+      "DIAGNOSTIC",
+      "[100, 101]"
+     ],
+     [
+      null,
+      null,
+      "TP53",
+      "PROGNOSTIC",
+      "[102]"
+     ],
+     [
+      null,
+      "EBV -",
+      "MYC rear., TCF3, ID3, CDKN2A, DDX3X",
+      "DIAGNOSTIC",
+      "[100, 101]"
+     ],
+     [
+      null,
+      null,
+      "TP53",
+      "PROGNOSTIC",
+      "[102]"
+     ],
+     [
+      "Hodgkin Lymphoma (HL)",
+      null,
+      "XPO1, EP300, CREBBP, TP53, B2M, NFKBIE, TNFAIP3, STAT3, STAT6, PTPN1, ITPKB, GNA13, ARID1A, KTM2D, IGLL5, CSFR2B, BTK",
+      "FUTURE",
+      "[108–110]"
+     ]
+    ]
+   },
+   "description": "The table groups findings by lymphoma entity and, where applicable, subtype, separating diagnostic, prognostic, predictive and therapeutic applications. Blank entity cells continue the preceding group. HT denotes histological transformation; rear. denotes rearrangement; Del denotes deletion; SHM denotes somatic hypermutation; EBV denotes Epstein–Barr virus; DH denotes double hit; NOS denotes not otherwise specified. Bold emphasis identifies findings considered particularly relevant. The Extranodal MZL row includes “PROGNOSTIC (m7-FLIPI)” in its clinical-significance entry, whereas the accompanying discussion describes m7-FLIPI under Follicular lymphoma. The table uses PTPRP for Nodal MZL, while the accompanying discussion names PTPRD.",
+   "summary": "This table brings together genetic findings across mature B-cell lymphomas and Hodgkin Lymphoma, with their stated diagnostic, prognostic, predictive or therapeutic uses. It also links each group of findings to supporting references.",
+   "clinical_relevance": "The entity-specific organization helps identify molecular findings relevant to lymphoma classification, risk assessment and treatment-response prediction, while distinguishing established clinical applications from findings labelled for future use."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Table 2. Genetic classification groups in DLBCL",
+   "source_heading": "Diffuse large B-cell lymphoma",
+   "data": {
+    "columns": [
+     "Genetic types",
+     "Subtypes",
+     "Main alterations",
+     "COO",
+     "Clinical outcome [73–77]"
+    ],
+    "rows": [
+     [
+      "MCD/MYD88",
+      null,
+      "MYD88L265P, CD79B, PIM1, PRMD1, BTG1. CD58",
+      "ABC",
+      "Bad prognosis"
+     ],
+     [
+      "BN2/NOTCH2",
+      null,
+      "BCL6 rear., NOTCH2, BCL10, TNFAIP3, CD70, SPEN, CCND3, UBE2A, DTX1",
+      "ABC / GCB",
+      "Intermediate prognosis"
+     ],
+     [
+      "EZB/BCL2",
+      "EZB",
+      "BCL2 rear., BCL2, EZH2, CREBBP, IRF8, KMT2D, TNFSR14, EP300.",
+      "GCB",
+      "Good prognosis"
+     ],
+     [
+      null,
+      "EZB-MYC",
+      "MYC rear",
+      "DH",
+      "Bad prognosis"
+     ],
+     [
+      "N1/NEC",
+      null,
+      "NOTCH1",
+      "Mostly ABC",
+      "Bad prognosis"
+     ],
+     [
+      "A53/NEC",
+      null,
+      "TP53, aneuploidy",
+      "Mostly ABC",
+      "Intermediate prognosis"
+     ],
+     [
+      "ST2",
+      null,
+      "SOCS1, TET2 & SGK1, STAT3, NFKBIE, BRAF, CD83",
+      "Mostly GCB",
+      "Good prognosis"
+     ]
+    ]
+   },
+   "description": "The table aligns the genetic groups described by Wright [74], Chapuy [75] and Lacy [76] with characteristic alterations, COO and reported clinical outcomes. COO denotes cell-of-origin; ABC denotes activated B-cell; GCB denotes germinal center B-cell; DH denotes double hit; rear. denotes rearrangement. The table names PRMD1 and TNFSR14, whereas the accompanying discussion uses PRDM1 and TNFRSF14.",
+   "summary": "This table compares DLBCL genetic classification groups, their principal molecular findings, their relationship to COO and their associated prognosis. It distinguishes EZB from the EZB-MYC subgroup.",
+   "clinical_relevance": "The comparison supports interpretation of genetic profiles in DLBCL and their prognostic associations. The accompanying discussion cautions that the genetic classifiers are not yet agreed upon and that the underlying comprehensive sequencing approaches are not routinely applicable."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Table 3. Genetic findings in T-cell lymphomas and their clinical applications",
+   "source_heading": "Mature T-cell and NK-cell lymphomas",
+   "data": {
+    "columns": [
+     "T-cell Lymphoma",
+     null,
+     "Genetic alterations",
+     "Clinical significance",
+     "Refs."
+    ],
+    "rows": [
+     [
+      "Follicular helper T-cell lymphoma (TFH)",
+      "Angioimmunoblastic (AITL)\nFollicular type\nNot otherwise specified (NOS)",
+      "IDH2R172, RHOAG17V, TET2, DNMT3A$, VAV1, CD28, ICOS, FYN and LCK rearr",
+      "DIAGNOSTIC/PREDICTIVE$",
+      "[121, 122]"
+     ],
+     [
+      "Anaplastic large cell lymphoma (ALCL)",
+      "ALK-positive",
+      "ALK fusion, NOTCH1*",
+      "DIAGNOSTIC/THERAPY*",
+      "[123, 125]"
+     ],
+     [
+      null,
+      "ALK-negative",
+      "DUSP22 rearr#, JAK1, JAK3, STAT3",
+      "DIAGNOSTIC/PROGNOSTIC#/PREDICTIVE",
+      "[127, 128]"
+     ],
+     [
+      null,
+      null,
+      "Del(17p)/TP53, TP63 rearr., PRDM1 loss",
+      "PROGNOSTIC",
+      "[128]"
+     ],
+     [
+      "Peripheral T-cell lymphoma, not otherwise specified (PTCL-NOS)",
+      "PTCL-TBX21",
+      "TET1, TET3, DNMT3A",
+      "DIAGNOSTIC/PROGNOSTIC#",
+      "[126, 130]"
+     ],
+     [
+      null,
+      "PTCL-GATA3",
+      "TP53#, PRDM1, CDKN2A/B, RB1 and PTEN loss, STAT3 and MYC gain",
+      null,
+      "[120, 129, 130]"
+     ],
+     [
+      "Primary nodal EBV-positive T-/NK-cell lymphoma",
+      null,
+      "TET2, PI3KCD, STAT3, TP53, CARD11",
+      "DIAGNOSTIC",
+      "[131, 132]"
+     ],
+     [
+      "Cutaneous T-cell lymphoma (CTCL)",
+      null,
+      "PLCG1, NFATC2, NFAT5, ZEB1, PRKCQ, RHOA, VAV1, PREX2, CTCF, ARID1A, TRRAP",
+      "DIAGNOSTIC",
+      "[134, 136, 137, 139]"
+     ],
+     [
+      "Hepatosplenic T-cell lymphoma (HTCL)",
+      null,
+      "STAT5B, STAT3, PIK3CD, SETD2, IN080, ARID1; Loss of 7p, amplification of 7q",
+      "DIAGNOSTIC",
+      "[140, 141]"
+     ],
+     [
+      "Breast implant-associated ALCL",
+      null,
+      "STAT3, JAK1, JAK3, DNMT3, TP53",
+      "DIAGNOSTIC",
+      "[143–145]"
+     ],
+     [
+      "Extranodal NK/T-cell lymphoma (ENKT), nasal type",
+      null,
+      "TP53#, DDX3X#, Del(6q), STAT3, JAK3, STAT5B",
+      "PROGNOSTIC#",
+      "[119]"
+     ]
+    ]
+   },
+   "description": "The table organizes molecular findings by lymphoma entity and selected molecular subgroups, alongside clinical-use labels and references. Blank entity cells continue the preceding group; the clinical-significance entry for PTCL-NOS spans its molecular subgroups. Del denotes deletion; EBV denotes Epstein–Barr virus; NK denotes natural killer; rear denotes rearrangement. Bold emphasis highlights findings regarded as particularly relevant. The table names DNMT3 in Breast implant-associated ALCL, while the accompanying discussion names DNMT3A.",
+   "summary": "This table compiles recurrent genetic findings in nodal and extranodal T-cell and NK-cell lymphomas. It identifies their stated diagnostic, prognostic, predictive and therapeutic relevance.",
+   "clinical_relevance": "The comparison helps relate molecular findings to specific lymphoma entities and subgroups, including ALK-positive and ALK-negative ALCL and the PTCL-NOS molecular groups. Its application labels distinguish findings used for classification from those associated with prognosis or treatment response."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Table 4. Suggested NGS panel contents for B-cell and T-cell lymphomas",
+   "source_heading": "Liquid biopsy in lymphomas",
+   "data": {
+    "columns": [
+     "B-cell lymphomas — Mandatory",
+     null,
+     "B-cell lymphomas — Recommended",
+     null,
+     "B-cell lymphomas — CNAs",
+     null,
+     "T-cell lymphomas — Mandatory",
+     null,
+     "T-cell lymphomas — Recommended",
+     null,
+     "T-cell lymphomas — CNAs",
+     null
+    ],
+    "rows": [
+     [
+      "B2M",
+      "KTM2D",
+      "ARID1A",
+      "MEF2B",
+      "ATM",
+      "CN gain 11p",
+      "CD28",
+      "RHOA",
+      "ARID1A",
+      "NOTCH1",
+      "TP53",
+      "CN loss 17p13.1"
+     ],
+     [
+      "BCL10",
+      "MYC",
+      "ARID1B",
+      "MKLN1",
+      "BCL2",
+      "CN gain 18q21.33",
+      "DNMT3A",
+      "SETD2",
+      "CTCF",
+      "PREX2",
+      "MYC",
+      "CN gain 8q24.21"
+     ],
+     [
+      "BCL2",
+      "MYD88",
+      "ATM",
+      "NFKBIE",
+      "BCL6",
+      "CN gain 3q27.3",
+      "IDH2",
+      "STAT3",
+      "FYN",
+      "PRKCQ",
+      "CDKN2A",
+      "CN loss 9p21.3"
+     ],
+     [
+      "BTG1",
+      "PIM1",
+      "DDX3X",
+      "PLEKHG1",
+      "MYC",
+      "CN gain 8q24.21",
+      "PI3KCD",
+      "TET2",
+      "NFAT5",
+      "TRRAP",
+      null,
+      null
+     ],
+     [
+      "BIRC3",
+      "NOTCH2",
+      "CSFR2B",
+      "P2RY8",
+      "FOXO1",
+      "CN gain 13q",
+      "JAK3",
+      "TET1",
+      "LCK",
+      "TET3",
+      null,
+      null
+     ],
+     [
+      "BCL6",
+      "NOTCH1",
+      "CD79A",
+      "NSD2",
+      "CDKN2A",
+      "CN loss 9p21.3",
+      "JAK1",
+      "STAT5B",
+      "IN080",
+      "RB1",
+      null,
+      null
+     ],
+     [
+      "BTK",
+      "PIM2",
+      "FBXW7",
+      "POT1",
+      "TP53",
+      "CN loss 17p13.1",
+      "PLCG1",
+      "TP53",
+      "NFATC2",
+      null,
+      null,
+      null
+     ],
+     [
+      "CARD11",
+      "PLCG2",
+      "FOXO1",
+      "PTPN11",
+      "CCND1",
+      "CN gain 11q13",
+      "PRDM1",
+      "VAV1",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "CCND3",
+      "POU2AF1",
+      "HIVEP2",
+      "S1PR2",
+      "Del (7q)",
+      "CN loss 7q31–32",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "CD58",
+      "PRDM1",
+      "IGLL5",
+      "SIN3A",
+      "TRISOMY 3",
+      "CN gain",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "CD70",
+      "SF3B1",
+      "IKBK",
+      "RPS15",
+      "TRISOMY 12",
+      "CN gain",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "CD79B",
+      "SGK1",
+      "IKZF3",
+      "TRAF2",
+      "TRISOMY 18",
+      "CN gain",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "EP300",
+      "TCF3",
+      "MAP3K14",
+      "ZNF292",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "DTX1",
+      "STAT6",
+      "MAP2K1",
+      "ZMYM3",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "CHD2",
+      "SOCS1",
+      "ITPKB",
+      "TRAF3",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "CREBBP",
+      "STAT3",
+      "LYN",
+      "XPO1",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "HIST1H1E",
+      "TNFRSF14",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "GNA13",
+      "TNFAIP3",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "ID3",
+      "UBE2A",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "KLF2",
+      "IGHV",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "EZH2",
+      "TET2",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "IRF8",
+      "TP53",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   },
+   "description": "Separate B-cell and T-cell panel proposals classify genes as Mandatory or Recommended and list CNAs with the corresponding copy-number change and genomic location. Each Mandatory, Recommended and CNAs group occupies paired columns; blank headers continue the adjacent group. CNAs denotes copy number alterations and CN denotes copy number. The table uses KTM2D and CSFR2B, while the discussion elsewhere uses KMT2D and CSF2RB.",
+   "summary": "This table proposes NGS panel contents for B-cell and T-cell lymphomas, separating mandatory genes, recommended additional genes and copy-number targets. It is intended to support implementation of mutation and CNA testing in lymphoma diagnosis.",
+   "clinical_relevance": "The proposed contents provide a practical basis for selecting panel targets relevant to diagnostic classification, prognosis and treatment-related molecular assessment. The document emphasizes that implementation requires standardized procedures and quality controls."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "The International Consensus Classification of Mature Lymphoid Neoplasms and the 5th World Health Organization Classification of Lymphoid Neoplasms incorporate genetic findings into lymphoma diagnosis. This supports more precise subclassification, risk assessment, and prediction of treatment response. Few recurrent mutations are specific to individual lymphoma diseases. Instead, most entities have heterogeneous genetic profiles containing many recurrently mutated genes, usually altered at low frequencies, consistent with their clinical diversity. Studies have identified genetic markers that improve diagnosis and prognosis, while next-generation sequencing is becoming an important clinical laboratory tool. This review offers a lymphoma sequencing guide, examines alterations with diagnostic, prognostic, or predictive potential in the most frequent mature lymphoma entities, and proposes targeted panels for mutation and copy-number analysis in B- and NK/T-cell lymphomas."
+  },
+  {
+   "heading": "Introduction",
+   "content": "Mature lymphoid malignancies, including Hodgkin (HL) and nonHodgkin lymphomas (NHL), are the most frequent hematological solid neoplasms. High-throughput molecular methods have substantially expanded knowledge of their molecular biology. Classification continues to rely principally on morphology, immunophenotype, and a limited set of genetic features. Nevertheless, the International Consensus Classification (ICC) of Mature Lymphoid Neoplasms and the 5th World Health Organization (WHO) Classification of Lymphoid Neoplasms incorporate newer technologies, and genetic alterations now contribute to diagnostic criteria. Standardization for full clinical implementation remains in progress, and the preferred sequencing strategy is still debated. Particularly important questions concern the analytical method and panel composition. An ideal panel should assist diagnosis, prognosis, treatment selection, and monitoring while remaining sufficiently compact for widespread, consistent use. Whole-exome and whole-genome sequencing are becoming more available, but customized panels currently offer the most accessible route to broader implementation. Targeting fewer genes allows deeper sequencing, greater sensitivity, and lower costs. Both amplicon- and capture-based panels are options. Capture-based panels can identify single nucleotide variations (SNVs), indels (insertions and deletions), copy-number alterations (CNAs), and some structural variants, although structural alteration detection still requires improvement. Clinically useful implementation also requires standardized sample handling, panel design, sequencing, bioinformatic processing, and variant interpretation. The review aims to outline the main molecular features of lymphoma types and identify subtype-relevant genes suitable for massive sequencing or next-generation sequencing (NGS) panels."
+  },
+  {
+   "heading": "Chronic lymphocytic leukemia",
+   "content": "Chronic lymphocytic leukemia (CLL) is a low-grade lymphoproliferative disorder in which clonal mature B-cells, typically CD5 +, proliferate and accumulate in blood, bone marrow, lymph nodes, and spleen. More than 80% of cases have a cytogenetic abnormality; fluorescence in situ hybridization (FISH) detection allows risk stratification. Del(13q), involving the long arm of chromosome 13, occurs in approximately 55% of cases. Trisomy 12 is the second most frequent recurrent chromosomal abnormality, affecting 10–20% of cases. Del(11q), involving the long arm of chromosome 11, occurs in approximately 25% of chemotherapy-naïve patients with advanced disease and 10% of those with early disease. Del(17p), involving the short arm of chromosome 17, is present in 5–8% of chemotherapy-naïve patients. Among these abnormalities, only del(17p) is regarded as a significantly adverse prognostic factor. Other recurrent abnormalities include 6q deletion (5%) and 2p gain (5–16%). Somatic hypermutation (SHM) of the immunoglobulin heavy chain variable region (IGHV), defined by < 98% IGHV sequence similarity and designated mutated CLL (M-CLL), predicts a better prognosis than unmutated CLL (U-CLL). IGLV3-21R110, found in around 5–15% of CLL, can indicate an adverse prognosis irrespective of IGHV mutation status. TP53 mutations occur in 4–37% of cases, either alone or, more often, together with del(17p), and have been associated with chemotherapy refractoriness and shorter overall survival (OS). NGS studies have identified additional prognostically relevant mutations in BIRC3, NOTCH1, SF3B1, MYD88, ATM, FBXW7, POT1, NFKBIE, CHD2, RPS15, IKZF3, ZNF292, ZMYM3, ARID1A, and PTPN11. Richter transformation denotes progression from CLL to an aggressive lymphoma, most often diffuse large B-cell lymphoma (DLBCL). These patients generally respond more poorly to conventional chemotherapy than patients with de novo DLBCL, and their mutation profile differs from DLBLC-not otherwise specified (NOS). Prior treatment, U-CLL, NOTCH1 mutations, del(17p), and del(11q) have been associated with transformation risk. Mutations in BTK, PLCG2, and CARD11 have been linked to resistance to BTK inhibitors, while BCL2 mutations have been linked to venetoclax resistance. Selection between immunochemotherapy and targeted treatment therefore depends strongly on 17p/TP53 and IGHV status. Sequencing is not strictly required to choose treatment, but sequencing findings should inform treatment decisions and follow-up. Several genetic abnormalities worsen prognosis, appear to predict poorer responses to conventional chemotherapy, and may help when considering BTK or BCL2 inhibition. An ideal CLL NGS panel should assess IGHV SHM, gene mutations, and CNAs. Table 1 and Fig. 1 summarize the relevant alterations."
+  },
+  {
+   "heading": "Lymphoplasmacytic lymphoma/Waldenström macroglobulinemia",
+   "content": "Lymphoplasmacytic lymphoma/Waldenström macroglobulinemia (LPL/WM) is an uncommon low-grade B-cell lymphoma with an annual incidence of 3–4 cases per million people. It involves clonal lymphoplasmacytic infiltration of bone marrow and excessive immunoglobulin M secretion. Because no specific morphological, immunophenotypic, or chromosomal feature establishes the diagnosis, other small B-cell lymphomas must first be excluded. Identification of recurrent MYD88 and CXCR4 mutations has substantially improved understanding of this rare disease. More than 90% of LPL/MW cases carry MYD88L265P. This mutation is neither required nor specific for diagnosis: it also occurs in non-germinal center (GC) DLBCL, CLL, splenic marginal zone lymphomas, primary cutaneous DLBCL, leg type DLBCL, primary central nervous system DLBCL, and testicular DLBCL. Concurrent MYD88 and CXCR4 mutations are nevertheless highly suggestive of LPL/WM. MYD88L265P promotes tumor growth through BTK, which is targeted by ibrutinib. CXCR4 mutations occur in 30% of LPL/WM patients, are associated with shorter treatment-free survival, and confer ibrutinib resistance. Mutation-defined groups differ importantly in presentation and response to ibrutinib. In the cited study, overall response rates were 100% with MYD88L265P and no CXCR4 mutation, 85.7% with both mutations, and 71.4% with neither mutation. Other reported abnormalities include 6q deletion in 40–60% of cases, PRDM2 and BTG1 mutations in approximately 90% of cases, and alterations involving HIVEP2, MKLN1, PLEKHG1, LYN, ARID1B, FOXP1, and ARID1A. Mutation-based diagnostic methods, particularly NGS, have refined LPL/WM diagnostic criteria. Molecular testing can additionally guide risk assessment and treatment planning. Table 1 and Fig. 1 summarize relevant findings."
+  },
+  {
+   "heading": "Marginal zone lymphoma",
+   "content": "Marginal zone lymphomas (MZLs) are indolent B-cell malignancies arising from marginal-zone B lymphocytes. The main entities are splenic MZL (SMZLs), with or without villous lymphocytes; nodal MZLs (NMZLs); and extranodal MZLs of mucosal-associated lymphoid tissue (EMZLs or MALTs). They have distinct diagnostic criteria, genetic characteristics, clinical behavior, and treatment implications. MZLs account for approximately 10% of all NHLs and derive from post-GC memory B-cells in the lymph-node marginal zone. Genomic studies show substantial overlap in mutated genes across MZL entities. KLF2 and NOTCH2 are the most commonly mutated genes in SMZL; TP53 and NOTCH1 are also frequently mutated. Reported abnormalities include NF-κB-activating mutations in TNFAIP3, CARD11, MYD88 outside the p.265 hotspot, and TRAF3, together with alterations in chromatin remodelers KMT2D, ARID1A, and SIN3A. More than 30% of splenic MZLs have 7q31–32 deletion. SMZL and NMZL share several abnormalities. Trisomies 3 and 18 co-occur in around 25% of SMZL and NMZL cases. NMZL also shows recurrent trisomies 7 and 12 and 6q deletion. Mutation studies have identified KLF2, PTPRD, KMT2D, NOTCH2, LRP1B, TET2, and TNFRSF14 alterations; BRAF, EZH2, and HIST1H1E mutations are less frequent. EMZL/MALT pathogenesis is associated with recurrent chromosomal abnormalities, including trisomies 3, 12, and 18 in 20–30% of cases. Recurrent translocations also occur. The most frequent, t(11;18)(p21;q21), creates a functional BIRC3–MALT1 chimeric fusion product. It is associated with a low likelihood of antibiotic response, Helicobacter pylori-negative status, more advanced disease, and a lower risk of DLBCL transformation. It is specific to EMZL, having not been reported in SMZL or NMZL. Additional translocations include t(3;14)(p14;q32) (FOXP1::IGH) in around 10% of EMZL cases, t(14;18)(q32;q21) (IGH::MALT1) in 15–20% non-gastrointestinal EMZLs, and the rare t(1;14)(p22;q32) (BCL10::IGH) in 1–2% of EMZLs."
+  },
+  {
+   "heading": "Summary of genetic alterations in B-cell lymphomas and their clinical utility",
+   "content": "Table 1 summarizes genetic abnormalities across B-cell lymphomas and indicates their diagnostic, prognostic, predictive, therapeutic, or potential future relevance. It covers CLL, LPL, the MZL entities, FL and selected variants, MCL, DLBCL-NOS, large B-cell lymphoma with IRF4 rearrangement, large B-cell lymphoma with 11q aberration, high-grade B-cell lymphoma categories, EBV-positive and EBV-negative BL, and HL. It also identifies abnormalities relevant to histological transformation and the m7-FLIPI model."
+  },
+  {
+   "heading": "Marginal zone lymphoma",
+   "content": "Homozygous deletion of 6q23 involving TNFAIP3 (A20) has been reported in EMZL and may promote lymphomagenesis through constitutive NF-κB activation. MYD88 mutations occur in ocular adnexal MALT lymphoma in 5% of cases and can activate NF-κB, STAT3, and AP1 transcription factors. In addition to TNFAIP3 and MYD88, altered NF-κB regulators include CD79A, CD79B, CARD11, BIRC3, TRAF3, and TNFRSF11A. NF-κB pathway activation resulting from these recurrent genetic changes represents a possible treatment target in MALT lymphomas."
+  },
+  {
+   "heading": "Follicular lymphoma",
+   "content": "Follicular lymphoma (FL) arises from GC B-cells and is the most frequent indolent B-cell lymphoma. It remains incurable, although OS may last 20 years. The t(14;18)(q32;q21) IGH::BCL2 translocation is a defining feature and an initiating oncogenic event. The new WHO and ICC classifications recognize distinct entities including in situ follicular B-cell neoplasm, duodenal-type FL, primary cutaneous follicle cell lymphoma, pediatric-type FL, and testicular FL. A distinctive diffuse follicular lymphoma (dFL) variant without t(14;18) was first described in 2009. A recent NGS study identified two molecular clusters: one characterized by TNFRSF14 mutations, and another with few genetic alterations, including a subgroup with concurrent STAT6 and CREBBP mutations but without TNFRSF14 or EZH2 mutations. These observations suggest that dFL may be a subtype of t(14;18)-negative FL. Gastrointestinal FL, particularly duodenal-type FL (DTFL), is a frequent extranodal FL presentation. DTFL commonly involves the second part of the duodenum, behaves indolently, and cannot be distinguished from typical FL by morphology or immunophenotype. NGS studies found no significant difference from typical FL in the mutation frequencies of TNFRSF14, CREBBP, and EZH2, whereas KMT2D mutations were less frequent in DTFL. Pediatric-type FL (PTFL) affects younger patients and preferentially involves the head and neck. NGS studies describe a mutation profile distinct from typical FL and other lymphomas. TNFRSF14 and MAP2K1 are the most frequently reported mutated genes. One or the other is altered in about 80% of cases, but the mutations usually do not coexist, suggesting that both genes are essential to PTFL pathogenesis. Fig. 1 depicts B-cell maturation through the germinal center, from naïve cells to memory and plasma B-cells, and the mature B-cell lymphomas arising along this process. It also presents proposed DLBCL genetic subtypes, their defining genes, their relationship to the COO classification, and important mutated genes associated with each lymphoma subtype. In 2011, Morin et al. reported frequent KMT2D mutations and alterations in other chromatin-modifying genes (CMGs). These encode histone methyltransferases, including EZH2 and KMT2D, or histone acetylases, including MEF2B, CREBBP, and EP300. Their alteration is a central genetic feature of FL and is important in determining GC and post-GC B-cell fate. A high CMG mutation rate distinguishes FL from other B-cell lymphomas. KMT2D is the most frequently mutated CMG in FL (72%), followed by CREBBP (∼65% of FLs) and EP300 (15%). EZH2 mutations occur in 25% of FLs, have prognostic relevance, and are being investigated as therapeutically targetable alterations. EZH2 regulates the GC phenotype; its mutation arrests B-cells and prevents differentiation into plasma cells. Targeting epigenetic dysregulation is an attractive therapeutic strategy, but common KMT2D and CREBBP alterations cause loss of function or protein, making direct drug targeting difficult. Consequently, development has focused on EZH2 inhibitors. In a recent phase II study, the oral EZH2 inhibitor tazemetostat showed antitumor activity in relapsed or refractory FL. Patients with mutated or wild-type EZH2 received treatment; objective responses occurred in 69% of patients with mutated EZH2 and 35% with wild-type EZH2. The Follicular Lymphoma International Prognostic Index (FLIPI) is the most commonly used risk predictor. Pastore et al. developed m7-FLIPI to predict failure-free survival by combining mutation status for ARID1A, EZH2, EP300, FOXO1, MEF2B, CREBBP and CARD11 with Eastern Cooperative Oncology Group (ECOG) performance status and FLIPI. Among patients receiving first-line rituximab with chemotherapy (CVP or CHOP), the model identified a high-risk group with a 5-year failure-free survival rate of 38%, versus 77% in the low-risk group. Low-risk m7-FLIPI should not be interpreted as indicating a more indolent disease course, because all patients required chemotherapy. Several studies have concluded that the model's prognostic value appears to depend on the treatment regimen. Histological transformation (HT) is reported in 15–30% of FL patients and denotes progression to a clinically aggressive lymphoma such as DLBCL or Burkitt lymphoma. It is generally associated with adverse prognosis and chemotherapy resistance. HT has been linked to alterations affecting cell-cycle control and DNA-damage responses, including CDKN2A/B, MYC, and TP53, and to mutations more common in transformed samples than in FL tumors, including CCND3, GNA13, S1PR2, and P2RY8. A study comparing FL samples from patients who subsequently transformed with those who did not found that diagnostic-biopsy mutations in NOTCH2, DTX1, UBE2A, and HIST1H1E were associated with shorter time to transformation. That study also identified mutations enriched at transformation, including POU2AF1, which contributes to GC architecture and migration. Table 1 and Fig. 1 summarize relevant genetic and clinical associations."
+  },
+  {
+   "heading": "Mantle cell lymphoma",
+   "content": "Mantle cell lymphoma (MCL) accounts for about 6% of NHL cases. Conventional MCL (cMCL), occurring in 90% of patients, generally behaves aggressively and has SOX-11-positive cells and unmutated IGHV. An indolent presentation occurs in 10% of patients, usually as nonnodal leukemic phase disease (nnMCL), with SOX-11-negative cells, CCND1 and TLR2 mutations, and IGHV somatic hypermutation. Although MCL is usually aggressive and incurable, an indolent course is possible in some patients. Its characteristic t(11;14)(q13;q32) translocation causes Cyclin D1 (CCND1) overexpression and is detected in nearly 95% of cases. Detecting CCND1 supports MCL diagnosis in otherwise unclear mature B-cell neoplasms. FISH remains the gold standard for recurrent cytogenetic abnormalities, although complex or cryptic rearrangements may escape detection. The few cases lacking the characteristic CCDN1 rearrangement have CCND2 or CCND3 translocations. Studies have identified significantly mutated genes including ATM and TP53, as well as NOTCH2 mutations in aggressive tumors with poorer prognosis. MIPI (MCL International Prognostic Index) combines weighted performance status, age, lactate dehydrogenase (LDH), and white blood cell count. Refinements such as “MIPI genetic” (MIPIg) are under investigation. In MIPIg, KMT2D mutations and TP53 deletion or mutation are associated with greater risks of progression and death. TP53 mutations occur in about 11–25% of patients at diagnosis and increase to 45% at relapse. TP53 deletion assessed by FISH and TP53 mutations were associated with the poorest survival. Patients with ibrutinib-refractory MCL have poor survival, and an optimal management strategy is lacking. Studies have examined associations between BIRC3, TRAF2, and CARD11 mutations, MCL progression, and ibrutinib resistance. A recent targeted NGS study investigated patients who developed progression or transformation during ibrutinib treatment. TP53 alterations were detected in 75% of patients after progression on ibrutinib. Chromatin-modifier mutations, including NSD2, were found in 75% of patients with transformed MCL during ibrutinib therapy. The investigators concluded that NSD2 mutations contribute to altered methylation and chromatin dysfunction, causing aberrant gene expression with pathological relevance to MCL progression and ibrutinib resistance. Table 1 and Fig. 1 summarize relevant abnormalities."
+  },
+  {
+   "heading": "Diffuse large B-cell lymphoma",
+   "content": "DLBCL is the most common NHL subtype, representing 30–35% of cases, and has the morphology and phenotype of large mature B-cells. Clinical behavior and pathological and molecular characteristics are heterogeneous. DLBCL-NOS accounts for 80% of DLBCL and lacks a specific clinical presentation or pathology. The WHO recognizes three molecular groups based on cell of origin (COO): germinal center (GCB), activated B-cell (ABC) or non-GCB, and unclassifiable DLBCL. COO classification has prognostic value, with poorer outcomes in ABC-DLBCL, but does not determine different treatments. R-CHOP (rituximab, cyclophosphamide, adriamycin, vincristine and prednisone) remains the treatment backbone across subtypes. Up to 40% of DLBCLs are refractory to first-line therapy or subsequently recur. Recently proposed genetic classifications show substantial agreement and suggest that mutation analysis may offer prognostic and theragnostic classification of DLCBL. Each cluster has a distinct mutation profile. Schmitz et al. described MCD, with coexisting MYD88L265P and CD79B mutations; BN2, with BCL6 fusions and NOTCH2 mutations; N1, with NOTCH1 mutations; EZB, with EZH2 mutations and BCL2 translocations; A53, with TP53 mutations and deletions; and ST2, with SGK1 and TET2 mutations. Another classification identified five DLBCL subsets. These included two ABC-DLBCL groups: C1, with low risk and a possible marginal-zone origin, and C5, with high risk and enrichment for MYD88, CD79B, and PIM1 mutations. It also identified GC-DLBCL groups with favorable outcomes (C4) and poor outcomes (C3), together with an ABC/GC-independent C2 group showing biallelic TP53 inactivation, CDKN2A loss, and related genomic instability. Seeking to reconcile these classifications, Lacy et al. defined NOTCH2, MYD88, BCL2, TET2/SGK1, and SOCS1/SGK1 subtypes according to their most enriched mutated genes. These studies rely mainly on whole-genome sequencing and are not applicable to routine clinical practice. More practical classifiers have therefore been proposed using mutation and translocation data from selected genes representative of each subtype. Consensus on an NGS panel for genetic-group assignment may be achievable soon. To advance personalized medicine, assessment should include at least MYC, BCL2, and BCL6 rearrangements, COO determination at diagnosis, and the selected NGS panel. Despite the absence of agreement on genetic subtype classification, a preliminary panel could combine common classifier genes: MYD88, CD79B, PIM1, PIM2, PRDM1, BTG1, CD58, ETV6, and TBL1XR1 for MCD; NOTCH2, TNFAIP3, BCL10, UBE2A, CD70, CCND3, and DTX1 for BN2; EZH2, CREBBP, TNFRSF14, KMT2D, BCL2, IRF8, and EP300 for EZB; SGK1, SOCS1, TET2, NFKBIA, and STAT3 for ST2; and NOTCH1 for N1. Tables 1 and 2 and Fig. 1 present the relevant genetic classifications and alterations."
+  },
+  {
+   "heading": "Diffuse large B‑cell lymphoma",
+   "content": "Extranodal DLBCL arising at immune-privileged sites—including primary DLBCL of the central nervous system (PCNSL), primary DLBCL of the testis, and primary cutaneous DLBCL, leg type—and related entities such as breast DLBCL share molecular characteristics, although their classification remains debated. Most lymphomas at these sites belong to the non-GCB/ABC category and appear to share a high prevalence of MYD88L265P and CD79B mutations, characteristic of the DLBCL-MCD/MYD88 genetic subtype. Table 2 brings together proposed DLBCL genetic subtypes and relates their defining alterations to COO and clinical outcomes. DLBCL associated with EBV or HHV-8 is uncommon; diagnosis generally relies on clinical presentation and pathological findings. Studies of EBV-positive DLBCL have identified a potentially disease-specific group of mutated genes—CCR6, CCR7, DAPK1, TNFRSF21, CSNK2B and YY1—as well as frequent PD-L1 genetic abnormalities. Large B-cell lymphoma (LBCL) with the IRF4 rearrangement occurs predominantly in younger patients and preferentially involves Waldeyer’s ring lymphoid tissue and head and neck lymph nodes. A pediatric LBCL study found that cases with IRF4 rearrangement had a GCB phenotype and frequent mutations in IRF4 and the NF-κB pathway genes CARD11, MYD88 and CD79B. LBCL with 11q aberration, termed “HGBCL with 11q aberrations” in the 5th WHO classification, was previously designated Burkitt-like lymphoma with 11q aberration. Its mutation profile resembles GCB-DLBCL more closely than Burkitt-like lymphoma. It lacks MYC rearrangements and frequently carries GNA13 mutations. Alterations of the ID3-TCF3 complex are quite exceptional in LBCL-11q."
+  },
+  {
+   "heading": "High‑grade B‑cell lymphoma",
+   "content": "The revised 5th edition of the WHO Classification of Hematolymphoid Tumors and the ICC recognize high-grade B-cell lymphoma (HGBCL) with MYC and BCL2 rearrangements, with or without BCL6 rearrangement (HGBCL-DH-BCL2); a provisional entity with MYC and BCL6 rearrangements (HGBCL-DHBCL6); and HGBCL-NOS. HGBCL-DH-BCL2 has a relatively uniform mutational profile resembling FL, with frequent abnormalities in BCL2, KMT2D, CREBBP, TNFRS14 and EZH2. Recent studies have described DLBCL cases with a gene expression signature resembling HGBCL, referred to as a DH-like GEP signature, together with frequent mutations in MYC, BCL2, DDX3X, TP53 and KMT2D. Lymphoid neoplasms with concurrent MYC and BCL6 rearrangements are now regarded as a subtype of DLBCLNOS or HGBCL. Their gene expression profiles are highly variable and differ from those of DLBCL/HGB-cell lymphomas with MYC and BCL2 rearrangements. HGBCL-NOS encompasses cases that do not fit other entities. This molecularly heterogeneous category includes activated B-cell lymphomas carrying MYD88, CD79B or TBL1XR1 mutations. TP53 and KMT2D are the most frequently mutated genes. Gene-expression studies found the previously described DH-like GEP signature in approximately half the HGBCL-NOS cases."
+  },
+  {
+   "heading": "Burkitt’s lymphoma",
+   "content": "Burkitt’s lymphoma (BL) is a rapidly proliferating, highly aggressive mature B-cell NHL. It represents 1–2% of adult lymphomas but is a common pediatric neoplasm. The WHO classification recognizes the historically described endemic, non-endemic or sporadic, and immunodeficiency associated clinical variants. Their morphology and immunophenotype are identical, although their clinical and epidemiological characteristics differ. All variants share pathological features. A defining event is constitutive MYC overexpression caused by translocation involving one of the immunoglobulin genes on chromosomes 14, 2 and 22, occurring in nearly 80%, 15%, and 5% of cases, respectively. The BCL2 and BCL6 translocations typical of other lymphomas do not occur in BL. MYC deregulation alone is insufficient for lymphomagenesis, and next-generation approaches commonly identify additional genetic changes. Distinguishing BL from other HGBCLs remains an important clinical challenge. Gene expression studies have established a distinct BL signature supporting its status as an independent entity. Studies of BL genetics implicate the ID3/TCF3-dependent centroblast expression program, tonic PI3K-AKT-mTOR signaling, and deregulation of the cell cycle and apoptosis as essential pathogenic mechanisms. Recurrent inactivating mutations affect TP53, CDKN2A and DDX3X. Studies have proposed TP53 inactivation as a prognostic biomarker because these mutations were enriched among refractory patients. Inactivating DDX3X alterations may partly explain the male predominance of BL. Loss-of-function DDX3X mutations restrain MYC-driven global protein synthesis; established malignant cells regain full protein synthesis through abnormal expression of the Y chromosome homolog DDX3Y, normally restricted to the testis. Inactivation of P2RY8 and GNA13 contributes to abnormal migration and dissemination. High proliferation reflects both CCND3 activation and CDKN2A inactivation. Mutations in TCF3 and its negative regulator ID3 also cause constitutive BCR signaling, which activates PI3K-AKTmTOR signaling. Alterations affecting PTEN and FOXO1 are highlighted as essential for BL survival. Although several chromatin regulators are recurrently mutated in BL, EZH2, CREBBP and KMT2D mutations are rare, unlike in GCB-DLBCL. Studies exploring clinically relevant BL subdivisions suggest that EBV status may offer a promising approach. EBV-positive BL has significantly higher aberrant SHM, fewer driver mutations, especially in the apoptosis pathway, and fewer TCF3 and ID3 mutations. The new WHO classification recommends recognizing EBV-positive and EBV-negative BL as separate entities. For differential diagnosis, identifying MYC translocations and establishing the absence of the characteristic chromosome 11q-gain/loss pattern seen in Burkitt-like lymphoma are mandatory. NGS assessment of differential mutation patterns in TCF3 and ID3, recurrently mutated in BL, and EZH2, CREBBP and KMT2D, mutated in other lymphomas, would be recommendable. TP53 mutation status could additionally inform prognosis."
+  },
+  {
+   "heading": "Hodgkin lymphoma",
+   "content": "Hodgkin lymphoma (HL) is a clonal neoplasm that usually originates from B-cells. It accounts for 25–30% of lymphomas and comprises classic Hodgkin lymphoma (cHL), representing 95% of cases, and nodular lymphocyte-predominant Hodgkin lymphoma (NLPHL), representing 5% of cases. Unlike most tumors, the neoplastic Hodgkin and Reed–Sternberg [HRS] cells, or lymphocytic and histiocytic [L&H] cells in the nodular lymphocyte-predominant form, constitute less than 1–2% of total cellularity. The ICC and new WHO classifications propose “nodular lymphocyte predominant B-cell lymphoma” (NLPBL) as the replacement term for NLPHL because of its substantial biological and clinical differences from cHL and its close relationship to T-cell/histiocyte-rich large B-cell lymphoma. cHL, primary mediastinal large B-cell lymphoma and mediastinal gray-zone lymphomas share genetic, phenotypic and clinical features, including anterior mediastinal involvement. cHL consists of a monoclonal HRS-cell proliferation, including variants, within a reactive microenvironment; recognition of both components is essential for diagnosis. In addition to aneuploidy and hyper-tetraploidy, HRS cells have recurrent chromosomal imbalances: gains of 2p13 (REL), 9p24.1 (CD274 (PDL1), PDCD1LG2 (PDL2), JAK2), and 17q21 (MAP3K14), and loss of 6q23-q24 (TNFAIP3). The small number of tumor cells has limited genetic characterization. Nevertheless, tissue microdissection and flow-cytometric cell isolation studies indicate deregulation of particular pathways rather than a pattern centered on individual mutated genes. Reported recurrent somatic mutations involve NF-κB components TNFAIP3, NFKBIA and REL; JAK/STAT components SOCS1, PTPN1, STAT6, STAT3 and CSF2RB; epigenetic regulators EP300 and CREBBP; and TP53. Immune-escape alterations include inactivating mutations in B2M, encoding an MHC class 1 component, and the MHC class 2 transactivator C2TA. FAS mutations have also been reported. These changes favor escape from apoptosis and cell proliferation. MAPK/ERK, AP1, PI3K/AKT and NOTCH signaling also contribute to cHL pathogenesis."
+  },
+  {
+   "heading": "Mature T‑cell and NK‑cell lymphomas",
+   "content": "Non-Hodgkin T-cell lymphomas (NHL-Ts) form a heterogeneous group of relatively uncommon malignancies arising from T lymphocytes or natural killer (NK) cells, usually with aggressive behavior. T-cell lymphomas (TCLs) account for 5–10% of NHLs in Western countries, with an overall annual incidence of 0.5–2.0 per 100,000 inhabitants. Presentation is nodal or extranodal according to histological subtype. The recent WHO and ICC classifications identify follicular helper TCL (TFH), anaplastic large cell lymphoma (ALCL; ALK-positive and ALK-negative), peripheral TCL not otherwise specified (PTCL-NOS), and primary nodal EBV-positive T-/NK-cell lymphoma as the main nodal T- and NK-derived neoplasms. Common extranodal categories include cutaneous TCL (CTCL), extranodal NK/T-cell lymphomas nasal type (ENKL), breast implant-associated anaplastic large cell lymphoma (BIA-ALCL), intestinal TCL (ITCL), and hepatosplenic TCL (HSTCL)."
+  },
+  {
+   "heading": "Follicular helper T‑cell lymphoma",
+   "content": "Follicular helper T-cell (TFH) lymphoma includes angioimmunoblastic (AITL), follicular and NOS types. These entities share molecular characteristics and a gene expression signature resembling TFH cells. Table 3 summarizes genetic alterations in T-cell lymphomas and their clinical utility. The TFH entities have similar mutation profiles, including loss-of-function alterations in the methylation-associated genes TET2, present in around 80% of cases, and DNMT3A, present in 30–40%. Other recurrently mutated genes include CD28, RHOA (G17V), IDH2 (R172), primarily observed in a subset of AITLs, and genes involved in TCR signaling. Reported recurrent fusions include ICOS::CD28, ITK::SYK and fusions involving VAV1. Overall, alterations in epigenetic regulation and TCR signaling are shared features of TFH lymphomas."
+  },
+  {
+   "heading": "Anaplastic large cell lymphoma",
+   "content": "Anaplastic large cell lymphoma (ALCL) contains pleomorphic tumor cells with uniform CD30 expression and comprises four distinct subtypes: two nodal and two extranodal. This section addresses systemic ALK-positive ALCL, characterized by ALK rearrangements with different fusion partners, and ALK-negative ALCL. The document describes greater frequency in children and young adults in this discussion. The most common ALK rearrangement is t(2;5) (p23;q35), joining nucleophosmin (NPM1) to ALK and producing a chimeric protein. These cases also have recurrent NOTCH1 mutations, which may provide a therapeutic target. Mutations affecting TP53 and the epigenetic regulators EP300 and KMT2D/C have also been reported. Correct diagnosis of ALKpositive ALCL requires integrated immunophenotypic, histological, molecular and clinical information. ALK-negative ALCL is highly heterogeneous. DUSP22 rearrangement occurs in around 20–30% of cases and defines a distinct genetic ALK-negative subtype. Around 60% of ALK-negative cases have JAK-STAT3 activation, mainly through JAK1, JAK3 and STAT3 mutations or rearrangements involving TYK2, ROS1 and FRK. This activation is absent in ALK-negative ALCL with DUSP22 rearrangements. A small percentage of ALK-negative cases carry TP63 rearrangement and losses of TP53 and PRDM1, associated with aggressive clinical behavior. Figure 2 depicts T- and NK-cell malignancies according to their lymphocyte of origin and nodal or extranodal location, alongside the principal genetic alterations of each entity."
+  },
+  {
+   "heading": "Peripheral T‑cell lymphomas, PTCL‑NOS",
+   "content": "PTCL-NOS accounts for 34% of nodal PTCLs and includes cases that do not satisfy criteria for other defined entities. Studies report frequent FAT1 mutations associated with worse prognosis. This category has two molecular subgroups, PTCL-TBX21 and PTCLGATA3, with distinct genetic profiles. Mortality is high and prognosis poor. PTCL-GATA3 is genetically more complex and has worse outcomes. Frequent abnormalities include TP53 and PRDM1 losses and mutations, CDKN2A/B, RB1 and PTEN losses, and STAT3 and MYC gains. PTCL-TBX21 frequently carries mutations in CMG, including TET1, TET3 and DNMT3A."
+  },
+  {
+   "heading": "Primary nodal EBV‑positive T‑/NK‑cell lymphoma",
+   "content": "The ICC and WHO classifications designate primary nodal EBV-positive T-/NK-cell lymphoma as a new provisional entity. This uncommon disease affects elderly or immunocompromised patients and has a poor prognosis. Its molecular features include low genomic instability, reduced EBV microRNA expression, and frequent mutations in STAT3, TET2, CARD11, BCOR, ARID1B, TP53 and PI3KCD."
+  },
+  {
+   "heading": "Cutaneous T‑cell lymphoma",
+   "content": "Cutaneous T-cell lymphoma (CTCL) is an ectopic lymphoproliferative disease originating in the skin. Its most common manifestation is mycosis fungoides (MF), presenting with skin patches, plaques or tumors and histological infiltration by CD4 + lymphocytes. Sézary syndrome (SS) is a leukemic form of MF. Whole-genome, exome and targeted sequencing studies of SS and MF have identified somatic mutations and CNAs affecting multiple cellular processes. DNA-damage genes include TP53, with mutations and deletions, and ATM, mainly with deletions. TCR signaling alterations involve PLCG1 and ZEB1 deletion; NF-κB signaling alterations involve CARD11 and TNFRSF1B; CCR4/MAPK alterations involve CCR4; and JAK/STAT alterations involve JAK1/2/3, STAT3 and STAT5B. Alterations affecting migration include RHOA and VAV1. The most common RHOA changes affect p.N117, which is not found in other T-cell neoplasias. Chromatin-remodeling alterations include ARID1A and CTCF. Most of these changes are not specific for CTCL diagnosis, but some, including PLCG1 and JAK/STAT genes, could have theragnostic relevance. RHOA (p.N117I) appears to be specific to CTCL."
+  },
+  {
+   "heading": "Hepatosplenic T‑cell lymphoma",
+   "content": "Hepatosplenic T-cell lymphoma (HSTCL) is a rare, aggressive TCL affecting adolescents and young adults. It represents less than 1% of NHLs and is associated with chronic immunosuppression. Isochromosome (7q), usually detectable, is its most frequent chromosomal abnormality. Loss of 7p and amplification of 7q alter expression of chromosome 7 oncogenes, including CHN2, ABCB1 and PPP1R9A. Recent studies have identified genetic changes that could be regarded as oncogenic drivers in the near future. Mutations in SETD2, IN080 and ARID1 participate in chromatin modification and occur almost exclusively in HSTCL compared with other TCL subtypes. STAT5B, STAT3 and PIK3CD mutations have also been identified."
+  },
+  {
+   "heading": "Breast implant‑associated ALCL",
+   "content": "Breast implant-associated ALCL (BIA-ALCL) is an uncommon TCL developing after a relatively long interval following breast implant placement, 8–11 years. It involves fluid and capsules surrounding the prosthesis. Its clinical, genomic and molecular features differ from those of other ALCLs. Cases show clonal TCR rearrangements, and recurrent STAT3 mutations occur in up to 64% of BIA-ALCLs. Other mutated genes include JAK1, JAK3, DNMT3A and TP53. Studies have not found ALK, DUSP22 or TP63 rearrangements in BIA-ALCA cases."
+  },
+  {
+   "heading": "Extranodal NK/T‑cell lymphoma, nasal type",
+   "content": "Extranodal NK/T-cell lymphoma (ENKTL), nasal type represents around 20–25% of mature T/NK-cell lymphomas in Asia and Central and South America, compared with only 5% in Europe and North America. It usually involves the upper aerodigestive tract. ENKTL is strongly associated with EBV infection, although the mechanisms underlying EBV involvement remain incompletely understood. Deletion 6q21-25, encompassing PRDM1, PTPRK and FOXO3, is among the most frequent genomic abnormalities. The most common mutations involve JAK/STAT signaling genes STAT3, JAK3 and STAT5B; tumor suppressor genes TP53 and DDX3X; and epigenetic modifiers TET2 [~ 5–10%], KMT2D and KMT2C."
+  },
+  {
+   "heading": "T‑cell lymphomas of the gastrointestinal tract",
+   "content": "Intestinal T-cell lymphomas (ITCLs) comprise enteropathy-associated TCL (EATL), monomorphic epitheliotropic intestinal TCL (MEITL), and ITCL-NOS. ITCL-NOS is a diagnosis of exclusion without specific clinicopathological features. EATL is more prevalent in Western populations and typically arises in patients with celiac disease. Recurrent mutations affect JAK/STAT pathway genes JAK1 and STAT3, the NFkB gene TNFAIP3, and epigenetic regulators KMT2D, BCOR and DDX3X. MEITL is rare, unrelated to celiac disease, affects older patients, and is the predominant ITCL in Asia. Its most prevalent mutations affect STAT5B and JAK3. Mutually exclusive BRAF, KRAS and NRAS alterations occur more frequently than in EATL. SETD2 mutations are also frequent."
+  },
+  {
+   "heading": "Liquid biopsy in lymphomas",
+   "content": "High-throughput sequencing has been successfully applied to liquid biopsy (LB), particularly circulating tumor DNA (ctDNA). ctDNA is cell-free DNA released by tumor cells into body fluids; blood plasma is the most extensively studied source. Table 4 presents proposed next-generation sequencing panels for B- and T-cell lymphomas, distinguishing mandatory and recommended targets and CNAs. LB, especially ctDNA, is increasingly used to support conventional solid-biopsy diagnostics because it is minimally invasive and permits disease monitoring and minimal residual disease (MRD) detection. Peripheral-blood MRD assessment is a powerful tool in several cancers, including hematological malignancies. Studies have demonstrated its clinical significance in DLBLC, cHL, MCL and PTCL, and more recently in indolent lymphomas such as FL. Tissue biopsy remains the gold standard for mutation profiling, while cfDNA genotyping would provide complementary information. It could be particularly useful for inaccessible tumors, small tissue biopsies, or situations requiring repeat biopsy after relapse, transformation or other clinical events. Concordance between ctDNA and FFPE in aggressive lymphomas is around 80%; it is somewhat lower in indolent lymphomas with low tumor burden, although ctDNA analysis has proved valid in those cases as well. Baseline or pre-treatment cfDNA analysis is useful for tumor genotyping and as a surrogate measure of tumor burden. Serial testing enables real-time assessment of treatment response, monitoring of clonal evolution and MRD measurement. Consequently, ctDNA genotyping may soon complement tissue analysis. Two research groups using slightly different approaches improved the ctDNA detection limit by analyzing “in-phase” variants. This method tracks two or more somatic mutations within the same cfDNA fragment, reducing background signals caused by technical or biological errors. It is advantageous in lymphomas enriched for regions of aberrant SHM and could increase sensitivity for ctDNA and therefore MRD detection. Successful clinical implementation of LB still requires standardization across all steps, from sample handling to bioinformatic analysis. These technical and analytical obstacles remain substantial and are being addressed through multiple cooperative initiatives aimed at eventual routine clinical use."
+  },
+  {
+   "heading": "Conclusions",
+   "content": "Genomic advances have improved lymphoma diagnosis, and molecular alterations now contribute to diagnostic criteria. NGS can detect multiple mutations, copy number alterations and structural aberrations simultaneously. These genomic findings may be integrated with morphology and immunophenotyping for diagnosis and prognostication. Implementation of NGS in lymphoma diagnosis requires standardization of the entire workflow and appropriate quality controls. The proposed panels in Table 4 are intended to support adoption of NGS-based lymphoma diagnosis through detection of SNVs and CNAs."
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Chronic lymphocytic leukemia",
+   "synonyms": [
+    "CLL"
+   ],
+   "description": "An indolent lymphoproliferative neoplasm involving clonal expansion and accumulation of mature B-cells in blood, bone marrow, lymph nodes, and spleen.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "M-CLL",
+     "distinguishing_features": "IGHV SHM with < 98% similarity of the IGHV sequence; associated with a more favorable prognosis than U-CLL."
+    },
+    {
+     "name": "U-CLL",
+     "distinguishing_features": "Absence of IGHV mutation; associated with less favorable prognosis and increased Richter transformation risk."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "FISH",
+     "purpose": "Identify cytogenetic abnormalities for risk stratification.",
+     "when_indicated": null,
+     "interpretation": "More than 80% of cases have a cytogenetic abnormality."
+    },
+    {
+     "test": "NGS",
+     "purpose": "Assess mutations and CNAs and support treatment decisions and follow-up.",
+     "when_indicated": "Sequencing information should be incorporated into treatment selection and follow-up, although treatment selection does not strictly require it.",
+     "interpretation": "An ideal panel should jointly evaluate IGHV SHM, gene mutations, and CNAs."
+    },
+    {
+     "test": "IGHV SHM",
+     "purpose": "Distinguish M-CLL from U-CLL and inform prognosis and treatment selection.",
+     "when_indicated": null,
+     "interpretation": "< 98% similarity of the IGHV sequence defines the mutated category."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD5",
+     "expected_result": "Typically positive in the mature B-cell population.",
+     "clinical_significance": "Characteristic immunophenotypic finding."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "del(13q)",
+     "technique": "FISH",
+     "clinical_significance": "Reported in approximately 55% of cases."
+    },
+    {
+     "marker": "trisomy 12",
+     "technique": "FISH",
+     "clinical_significance": "The second most frequent recurrent chromosomal abnormality, occurring in 10–20% of cases."
+    },
+    {
+     "marker": "del(11q)",
+     "technique": "FISH",
+     "clinical_significance": "Present in approximately 25% of chemotherapy-naïve patients with advanced disease and 10% of patients with early disease; associated with Richter transformation risk."
+    },
+    {
+     "marker": "del(17p)",
+     "technique": "FISH",
+     "clinical_significance": "Present in 5–8% of chemotherapy-naïve patients and identified as a significantly adverse prognostic abnormality; also associated with Richter transformation risk."
+    },
+    {
+     "marker": "6q deletion",
+     "technique": null,
+     "clinical_significance": "Reported in 5% of cases."
+    },
+    {
+     "marker": "2p gain",
+     "technique": null,
+     "clinical_significance": "Reported in 5–16% of cases."
+    },
+    {
+     "marker": "IGHV",
+     "technique": "SHM analysis",
+     "clinical_significance": "Mutation status informs prognosis and the choice between immunochemotherapy and targeted therapies."
+    },
+    {
+     "marker": "IGLV3-21R110",
+     "technique": null,
+     "clinical_significance": "Found in around 5–15% of CLL and can indicate poor prognosis independently of IGHV mutation status."
+    },
+    {
+     "marker": "TP53",
+     "technique": "NGS",
+     "clinical_significance": "Mutations occur in 4–37% of cases, either alone or more commonly with del(17p), and are associated with chemotherapy refractoriness and reduced OS. The 17p/TP53 status strongly influences treatment selection."
+    },
+    {
+     "marker": "NOTCH1",
+     "technique": "NGS",
+     "clinical_significance": "Has prognostic relevance and is associated with Richter transformation risk."
+    },
+    {
+     "marker": "BIRC3, SF3B1, MYD88, ATM, FBXW7, POT1, NFKBIE, CHD2, RPS15, IKZF3, ZNF292, ZMYM3, ARID1A, PTPN11",
+     "technique": "NGS",
+     "clinical_significance": "Reported mutations have prognostic relevance."
+    },
+    {
+     "marker": "EGR2, XPO1",
+     "technique": null,
+     "clinical_significance": "Listed among alterations with diagnostic or prognostic utility."
+    },
+    {
+     "marker": "BTK, PLCG2, CARD11",
+     "technique": null,
+     "clinical_significance": "Mutations have been associated with resistance to BTK inhibitors."
+    },
+    {
+     "marker": "BCL2",
+     "technique": null,
+     "clinical_significance": "Mutations have been linked to venetoclax resistance."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Integrate sequencing findings into follow-up."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "Richter transformation",
+   "synonyms": [],
+   "description": "Evolution of CLL into an aggressive lymphoma, most often DLBCL.",
+   "epidemiology": null,
+   "clinical_presentation": "Patients generally respond less well to conventional chemotherapy than patients with de novo DLBCL.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "NOTCH1",
+     "technique": null,
+     "clinical_significance": "Mutations in the antecedent CLL are associated with transformation risk."
+    },
+    {
+     "marker": "del(17p), del(11q)",
+     "technique": null,
+     "clinical_significance": "Associated with transformation risk."
+    },
+    {
+     "marker": "IGHV",
+     "technique": "SHM analysis",
+     "clinical_significance": "U-CLL is associated with increased transformation risk."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Prior therapy is associated with transformation risk. The mutation pattern differs from that of DLBCL-NOS."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "Lymphoplasmacytic lymphoma/Waldenström macroglobulinemia",
+   "synonyms": [
+    "LPL/WM"
+   ],
+   "description": "An uncommon indolent B-cell lymphoma featuring clonal lymphoplasmacytic infiltration of bone marrow and excessive immunoglobulin M production.",
+   "epidemiology": "Annual incidence is 3–4 cases per million people.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Morphological, immunophenotypic, and chromosomal assessment",
+     "purpose": "Establish the diagnosis by excluding other small B-cell lymphomas.",
+     "when_indicated": "Diagnostic evaluation.",
+     "interpretation": "No specific morphological, immunophenotypic, or chromosomal feature independently establishes this diagnosis."
+    },
+    {
+     "test": "NGS",
+     "purpose": "Refine diagnosis and support risk stratification and treatment planning.",
+     "when_indicated": null,
+     "interpretation": "Concurrent MYD88 and CXCR4 mutations are highly suggestive of LPL/WM, but MYD88L265P alone is neither required nor specific."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYD88L265P",
+     "technique": "NGS",
+     "clinical_significance": "Present in more than 90% of cases but neither necessary nor specific for diagnosis. It promotes tumor-cell growth through BTK, a target of ibrutinib."
+    },
+    {
+     "marker": "CXCR4",
+     "technique": "NGS",
+     "clinical_significance": "Mutated in 30% of patients; associated with shorter treatment-free survival and ibrutinib resistance."
+    },
+    {
+     "marker": "MYD88, CXCR4",
+     "technique": "NGS",
+     "clinical_significance": "A cited study reported ibrutinib overall response rates of 100% with MYD88L265P and no CXCR4 mutation, 85.7% with both mutations, and 71.4% with neither mutation."
+    },
+    {
+     "marker": "6q",
+     "technique": null,
+     "clinical_significance": "Deletion occurs in 40–60% of cases."
+    },
+    {
+     "marker": "PRDM2, BTG1",
+     "technique": null,
+     "clinical_significance": "Mutations are reported in approximately 90% of cases."
+    },
+    {
+     "marker": "HIVEP2, MKLN1, PLEKHG1, LYN, ARID1B, FOXP1, ARID1A",
+     "technique": null,
+     "clinical_significance": "Additional reported genetic alterations."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "Marginal zone lymphoma",
+   "synonyms": [
+    "MZL"
+   ],
+   "description": "A group of indolent lymphomas arising from marginal-zone B lymphocytes, with overlapping mutations but distinct clinicopathological and therapeutic characteristics.",
+   "epidemiology": "Accounts for approximately 10% of all NHLs.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "splenic MZL",
+     "distinguishing_features": "May occur with or without villous lymphocytes."
+    },
+    {
+     "name": "nodal MZLs",
+     "distinguishing_features": "A distinct nodal entity with its own diagnostic and genetic features."
+    },
+    {
+     "name": "extranodal MZLs of mucosal-associated lymphoid tissue",
+     "distinguishing_features": "An extranodal entity with characteristic recurrent chromosomal translocations."
+    }
+   ],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "splenic MZL",
+   "synonyms": [
+    "SMZL"
+   ],
+   "description": "A distinct indolent marginal-zone lymphoma involving the spleen.",
+   "epidemiology": null,
+   "clinical_presentation": "May be accompanied by villous lymphocytes.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "KLF2, NOTCH2",
+     "technique": null,
+     "clinical_significance": "The most commonly mutated genes in this entity."
+    },
+    {
+     "marker": "TP53, NOTCH1",
+     "technique": null,
+     "clinical_significance": "Additional frequently mutated genes."
+    },
+    {
+     "marker": "TNFAIP3, CARD11, MYD88, TRAF3",
+     "technique": null,
+     "clinical_significance": "Alterations can activate NF-κB signaling; the reported MYD88 mutations lie outside the p.265 hotspot."
+    },
+    {
+     "marker": "KMT2D, ARID1A, SIN3A",
+     "technique": null,
+     "clinical_significance": "Reported alterations affect chromatin remodeling."
+    },
+    {
+     "marker": "7q31–32",
+     "technique": null,
+     "clinical_significance": "Deletion is present in more than 30% of splenic MZLs."
+    },
+    {
+     "marker": "trisomies of chromosomes 3 and 18",
+     "technique": null,
+     "clinical_significance": "Co-occur in around 25% of SMZL and NMZL cases."
+    },
+    {
+     "marker": "MLL2",
+     "technique": null,
+     "clinical_significance": "Included in the summary of diagnostically relevant alterations."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "nodal MZLs",
+   "synonyms": [
+    "NMZLs",
+    "NMZL"
+   ],
+   "description": "A nodal marginal-zone lymphoma with genetic overlap with SMZL but a distinct diagnostic profile.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Mutational analysis",
+     "purpose": "Characterize recurrent genetic abnormalities.",
+     "when_indicated": null,
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "trisomies of chromosomes 3 and 18",
+     "technique": null,
+     "clinical_significance": "Co-occur in around 25% of SMZL and NMZL cases."
+    },
+    {
+     "marker": "trisomies 7 and 12, 6q deletion",
+     "technique": null,
+     "clinical_significance": "Recurrent clonal abnormalities."
+    },
+    {
+     "marker": "KLF2, PTPRD, KMT2D, NOTCH2, LRP1B, TET2, TNFRSF14",
+     "technique": "Mutational analysis",
+     "clinical_significance": "Reported recurrent mutations."
+    },
+    {
+     "marker": "BRAF, EZH2, HIST1H1E",
+     "technique": null,
+     "clinical_significance": "Less frequently reported mutations."
+    },
+    {
+     "marker": "PTPRP",
+     "technique": null,
+     "clinical_significance": "Listed among diagnostically relevant alterations in the summary table."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "extranodal MZLs of mucosal-associated lymphoid tissue",
+   "synonyms": [
+    "EMZLs",
+    "MALTs",
+    "EMZL/MALT"
+   ],
+   "description": "An extranodal marginal-zone lymphoma associated with recurrent chromosomal abnormalities and alterations of NF-κB signaling.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "ocular adnexal MALT lymphoma",
+     "distinguishing_features": "MYD88 mutations occur in 5% of cases."
+    }
+   ],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "trisomies of 3, 12, and 18",
+     "technique": null,
+     "clinical_significance": "Detected in 20–30% of cases."
+    },
+    {
+     "marker": "t(11;18)(p21;q21)",
+     "technique": null,
+     "clinical_significance": "The most frequent translocation produces a functional fusion between BIRC3 and MALT1. It is associated with a low probability of antibiotic response, Helicobacter pylori-negative disease, more advanced disease, and lower DLBCL transformation risk. It is specific to EMZL and has not been reported in SMZL or NMZL."
+    },
+    {
+     "marker": "t(3;14)(p14;q32) (FOXP1::IGH)",
+     "technique": null,
+     "clinical_significance": "Reported in around 10% of EMZL cases."
+    },
+    {
+     "marker": "t(14;18)(q32;q21) (IGH::MALT1)",
+     "technique": null,
+     "clinical_significance": "Present in 15–20% of non-gastrointestinal EMZLs."
+    },
+    {
+     "marker": "t(1;14)(p22;q32) (BCL10::IGH)",
+     "technique": null,
+     "clinical_significance": "An uncommon translocation occurring in 1–2% of EMZLs."
+    },
+    {
+     "marker": "TNFAIP3 (A20)",
+     "technique": null,
+     "clinical_significance": "Homozygous deletion of 6q23 involving this gene may promote lymphomagenesis through constitutive NF-κB activation."
+    },
+    {
+     "marker": "MYD88",
+     "technique": null,
+     "clinical_significance": "Mutations occur in ocular adnexal MALT lymphoma in 5% of cases and can activate NF-κB, STAT3, and AP1."
+    },
+    {
+     "marker": "CD79A, CD79B, CARD11, BIRC3, TRAF3, TNFRSF11A",
+     "technique": null,
+     "clinical_significance": "Altered NF-κB regulators; resulting pathway activation represents a possible therapeutic target."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "Follicular lymphoma",
+   "synonyms": [
+    "FL"
+   ],
+   "description": "A GC B-cell malignancy distinguished by frequent alterations of chromatin-modifying genes.",
+   "epidemiology": "The most common indolent B-cell lymphoma.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "in situ follicular B-cell neoplasm",
+     "distinguishing_features": null
+    },
+    {
+     "name": "duodenal-type FL",
+     "distinguishing_features": "Typically indolent extranodal disease."
+    },
+    {
+     "name": "primary cutaneous follicle cell lymphoma",
+     "distinguishing_features": null
+    },
+    {
+     "name": "pediatric-type FL",
+     "distinguishing_features": "A distinct mutation profile in younger patients."
+    },
+    {
+     "name": "testicular FL",
+     "distinguishing_features": null
+    },
+    {
+     "name": "diffuse follicular lymphoma",
+     "distinguishing_features": "Lacks t(14;18)."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "NGS",
+     "purpose": "Characterize subtype-associated mutations and clinicogenetic risk.",
+     "when_indicated": null,
+     "interpretation": null
+    },
+    {
+     "test": "Biopsy",
+     "purpose": "Identify mutations associated with subsequent histological transformation.",
+     "when_indicated": "At diagnosis in the cited transformation study.",
+     "interpretation": "NOTCH2, DTX1, UBE2A, and HIST1H1E mutations were associated with shorter time to transformation."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "t(14;18)(q32;q21) IGH::BCL2",
+     "technique": null,
+     "clinical_significance": "A defining genetic hallmark and initiating oncogenic event."
+    },
+    {
+     "marker": "KMT2D",
+     "technique": "NGS",
+     "clinical_significance": "The most frequently mutated CMG, reported in 72% of FLs."
+    },
+    {
+     "marker": "CREBBP",
+     "technique": "NGS",
+     "clinical_significance": "Mutated in ∼65% of FLs; common alterations are loss-of-function or loss-of-protein events."
+    },
+    {
+     "marker": "EP300",
+     "technique": "NGS",
+     "clinical_significance": "Mutations occur in 15% of FLs."
+    },
+    {
+     "marker": "EZH2",
+     "technique": "NGS",
+     "clinical_significance": "Mutated in 25% of FLs, with prognostic and therapeutic relevance. Mutations sustain the GC phenotype and prevent plasma-cell differentiation. A cited phase II tazemetostat study in relapsed or refractory FL reported objective responses in 69% with mutated EZH2 and 35% with wild-type EZH2."
+    },
+    {
+     "marker": "ARID1A, EZH2, EP300, FOXO1, MEF2B, CREBBP, CARD11",
+     "technique": "Mutational analysis",
+     "clinical_significance": "The seven genes incorporated into m7-FLIPI."
+    },
+    {
+     "marker": "CDKN2A/B, MYC, TP53",
+     "technique": null,
+     "clinical_significance": "Alterations affecting cell-cycle control and DNA-damage responses are associated with histological transformation."
+    },
+    {
+     "marker": "CCND3, GNA13, S1PR2, P2RY8",
+     "technique": null,
+     "clinical_significance": "More frequently mutated in transformed samples than in FL tumors."
+    },
+    {
+     "marker": "NOTCH2, DTX1, UBE2A, HIST1H1E",
+     "technique": "Mutational analysis of diagnostic biopsies",
+     "clinical_significance": "A cited study associated mutations at diagnosis with a shorter interval to histological transformation."
+    },
+    {
+     "marker": "POU2AF1",
+     "technique": null,
+     "clinical_significance": "A cited study found mutations enriched at transformation; the gene participates in GC architecture and migration."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Follicular Lymphoma International Prognostic Index (FLIPI)",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Described as the most widely used FL risk predictor."
+    },
+    {
+     "name": "m7-FLIPI",
+     "components": [
+      "ARID1A",
+      "EZH2",
+      "EP300",
+      "FOXO1",
+      "MEF2B",
+      "CREBBP",
+      "CARD11",
+      "Eastern Cooperative Oncology Group (ECOG) performance status",
+      "FLIPI"
+     ],
+     "risk_groups": [
+      {
+       "group": "High-risk",
+       "criteria": "High-risk classification by the Pastore et al. clinicogenetic model.",
+       "expected_outcome": "5-year failure-free survival of 38% in patients receiving first-line rituximab with CVP or CHOP."
+      },
+      {
+       "group": "Low-risk",
+       "criteria": "Low-risk classification by the Pastore et al. clinicogenetic model.",
+       "expected_outcome": "5-year failure-free survival of 77% in patients receiving first-line rituximab with CVP or CHOP."
+      }
+     ],
+     "interpretation": "A low-risk score does not establish a more indolent course because all patients in the cited analysis required chemotherapy. Other studies suggest that prognostic performance depends on the treatment regimen."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Investigational serial ctDNA analysis for treatment-response assessment, clonal evolution, and MRD measurement."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "The disease remains incurable, although OS may last 20 years. Histological transformation occurs in 15–30% of patients and can produce DLBCL or Burkitt lymphoma, generally with poor prognosis and chemotherapy resistance. ctDNA applications still require standardization for routine clinical use."
+   }
+  },
+  {
+   "condition_id": "cond_09",
+   "name": "diffuse follicular lymphoma",
+   "synonyms": [
+    "dFL",
+    "Diffuse FL"
+   ],
+   "description": "A diffuse FL variant first described in 2009 and lacking t(14;18).",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "TNFRSF14-mutated cluster",
+     "distinguishing_features": "One molecular cluster identified by a cited NGS study."
+    },
+    {
+     "name": "STAT6-mutated cluster",
+     "distinguishing_features": "A cluster with few genetic alterations, including concurrent STAT6 and CREBBP mutations without TNFRSF14 and EZH2 mutations."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "NGS",
+     "purpose": "Define molecular clusters.",
+     "when_indicated": null,
+     "interpretation": "The cited findings suggest that dFL may be a subtype of t(14;18)-negative FL."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "t(14;18)",
+     "technique": null,
+     "clinical_significance": "Absent in this variant."
+    },
+    {
+     "marker": "TNFRSF14",
+     "technique": "NGS",
+     "clinical_significance": "Mutations characterize one molecular cluster."
+    },
+    {
+     "marker": "STAT6, CREBBP",
+     "technique": "NGS",
+     "clinical_significance": "Concurrent mutations characterize a subgroup without TNFRSF14 and EZH2 mutations."
+    },
+    {
+     "marker": "EZH2",
+     "technique": "NGS",
+     "clinical_significance": "Absence of mutations contributes to the profile of the STAT6/CREBBP-mutated subgroup."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_10",
+   "name": "duodenal-type FL",
+   "synonyms": [
+    "DTFL",
+    "Duodenal type FL"
+   ],
+   "description": "An extranodal gastrointestinal FL that is morphologically and immunophenotypically indistinguishable from typical FL.",
+   "epidemiology": null,
+   "clinical_presentation": "Usually involves the second part of the duodenum and follows an indolent clinical course.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "NGS",
+     "purpose": "Characterize the molecular profile.",
+     "when_indicated": null,
+     "interpretation": "A cited study found no significant difference from typical FL in mutation frequencies of TNFRSF14, CREBBP, and EZH2, whereas KMT2D mutations were less common."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TNFRSF14, CREBBP, EZH2",
+     "technique": "NGS",
+     "clinical_significance": "Mutation frequencies were not significantly different from typical FL in a cited study."
+    },
+    {
+     "marker": "KMT2D",
+     "technique": "NGS",
+     "clinical_significance": "Less frequently mutated than in typical FL."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_11",
+   "name": "Pediatric-type FL",
+   "synonyms": [
+    "PTFL",
+    "pediatric-type FL",
+    "Pediatric TFL"
+   ],
+   "description": "A form of FL with a molecular profile distinct from typical FL and other lymphomas.",
+   "epidemiology": "Occurs in younger patients.",
+   "clinical_presentation": "Preferentially involves the head and neck.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "NGS",
+     "purpose": "Identify the characteristic mutational profile.",
+     "when_indicated": null,
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TNFRSF14, MAP2K1",
+     "technique": "NGS",
+     "clinical_significance": "The most frequently reported mutated genes. One or the other is present in about 80% of cases, and the mutations usually do not co-occur."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_12",
+   "name": "in situ follicular B-cell neoplasm",
+   "synonyms": [],
+   "description": "Recognized as a distinct FL entity in the new WHO and ICC classifications.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_13",
+   "name": "primary cutaneous follicle cell lymphoma",
+   "synonyms": [],
+   "description": "Listed as a distinct FL entity recognized by the new WHO and ICC classifications.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_14",
+   "name": "testicular FL",
+   "synonyms": [],
+   "description": "Included among the distinct FL entities recognized by the new WHO and ICC classifications.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_15",
+   "name": "Mantle cell lymphoma",
+   "synonyms": [
+    "MCL"
+   ],
+   "description": "Usually an aggressive, incurable B-cell malignancy, although an indolent course occurs in some patients.",
+   "epidemiology": "Accounts for about 6% of NHL cases.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "common conventional MCL",
+     "distinguishing_features": "Accounts for 90% of patients and generally behaves aggressively."
+    },
+    {
+     "name": "nonnodal leukemic phase",
+     "distinguishing_features": "An indolent presentation accounting for 10% of patients."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "CCND1 detection",
+     "purpose": "Support an MCL diagnosis in diagnostically unclear mature B-cell neoplasms.",
+     "when_indicated": null,
+     "interpretation": "CCND1 overexpression follows the characteristic t(11;14)(q13;q32), detected in nearly 95% of cases."
+    },
+    {
+     "test": "FISH",
+     "purpose": "Identify recurrent cytogenetic abnormalities and TP53 deletion.",
+     "when_indicated": null,
+     "interpretation": "The current gold standard for recurrent cytogenetic alterations, but complex or cryptic rearrangements may be missed."
+    },
+    {
+     "test": "Targeted NGS",
+     "purpose": "Characterize genetic risk and alterations accompanying progression or transformation.",
+     "when_indicated": "Used in a cited study of progression or transformation during ibrutinib treatment.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "Cyclin D1 (CCND1)",
+     "expected_result": "Overexpression in the characteristic translocation-positive disease.",
+     "clinical_significance": "Supports diagnosis."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "t(11;14)(q13;q32)",
+     "technique": "FISH",
+     "clinical_significance": "Characteristic translocation producing CCND1 overexpression; detected in nearly 95% of cases."
+    },
+    {
+     "marker": "CCND2, CCND3",
+     "technique": null,
+     "clinical_significance": "Translocations characterize the few cases lacking the usual CCND1 rearrangement."
+    },
+    {
+     "marker": "ATM",
+     "technique": null,
+     "clinical_significance": "Identified as significantly mutated in cited studies."
+    },
+    {
+     "marker": "NOTCH2",
+     "technique": null,
+     "clinical_significance": "Mutations have been found in aggressive tumors with poorer prognosis."
+    },
+    {
+     "marker": "TP53",
+     "technique": "FISH for deletion; sequencing for mutations",
+     "clinical_significance": "Mutation frequency is about 11–25% at diagnosis and increases to 45% at relapse. Deletion and mutation are associated with the worst survival."
+    },
+    {
+     "marker": "KMT2D",
+     "technique": null,
+     "clinical_significance": "Mutations contribute to the increased progression and death risk captured by MIPIg."
+    },
+    {
+     "marker": "BIRC3, TRAF2, CARD11",
+     "technique": null,
+     "clinical_significance": "Cited studies investigated associations with progression and ibrutinib resistance."
+    },
+    {
+     "marker": "TP53",
+     "technique": "Targeted NGS",
+     "clinical_significance": "A cited study detected alterations in 75% of patients after progression on ibrutinib."
+    },
+    {
+     "marker": "NSD2",
+     "technique": "Targeted NGS",
+     "clinical_significance": "A cited study found mutations in 75% of patients with transformed MCL during ibrutinib therapy and linked them to altered methylation, chromatin dysfunction, progression, and resistance."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "MIPI (MCL International Prognostic Index)",
+     "components": [
+      "Performance status",
+      "Age",
+      "lactate dehydrogenase (LDH) levels",
+      "White blood cell count"
+     ],
+     "risk_groups": [],
+     "interpretation": "Uses a weighted sum of its clinical components."
+    },
+    {
+     "name": "MIPI genetic",
+     "components": [
+      "MIPI",
+      "KMT2D mutations",
+      "TP53 deletion or mutation"
+     ],
+     "risk_groups": [],
+     "interpretation": "Also termed MIPIg; being explored to refine risk assessment. KMT2D mutations and TP53 deletion or mutation are associated with greater risk of progression and death."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Investigational ctDNA or peripheral-blood MRD assessment."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Ibrutinib-refractory disease has poor survival and no optimal management strategy. Liquid-biopsy methods require further standardization before routine application."
+   }
+  },
+  {
+   "condition_id": "cond_16",
+   "name": "common conventional MCL",
+   "synonyms": [
+    "cMCL"
+   ],
+   "description": "The usual clinical form of MCL, generally associated with aggressive behavior.",
+   "epidemiology": "Represents 90% of patients with MCL.",
+   "clinical_presentation": "Usually has an aggressive clinical course.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "IGHV mutation analysis",
+     "purpose": "Characterize the conventional presentation.",
+     "when_indicated": null,
+     "interpretation": "IGHV is unmutated."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "SOX-11",
+     "expected_result": "Positive.",
+     "clinical_significance": "Characteristic of the conventional presentation."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "IGHV",
+     "technique": "Mutation analysis",
+     "clinical_significance": "Unmutated status characterizes this presentation."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_17",
+   "name": "nonnodal leukemic phase",
+   "synonyms": [
+    "nnMCL"
+   ],
+   "description": "An indolent MCL presentation generally manifesting as nonnodal leukemic disease.",
+   "epidemiology": "Represents 10% of patients with MCL.",
+   "clinical_presentation": "Typically follows an indolent course.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "IGHV SHM analysis",
+     "purpose": "Characterize the indolent presentation.",
+     "when_indicated": null,
+     "interpretation": "Somatic hypermutation is present."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "SOX-11",
+     "expected_result": "Negative.",
+     "clinical_significance": "Characteristic of this presentation."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "CCND1, TLR2",
+     "technique": null,
+     "clinical_significance": "Mutations characterize the indolent presentation."
+    },
+    {
+     "marker": "IGHV",
+     "technique": "SHM analysis",
+     "clinical_significance": "Somatic hypermutation is characteristic."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_18",
+   "name": "Diffuse large B-cell lymphoma",
+   "synonyms": [
+    "DLBCL"
+   ],
+   "description": "A heterogeneous lymphoma defined by large mature B-cell morphology and phenotype, with variable clinical, pathological, and molecular characteristics.",
+   "epidemiology": "The most frequent NHL subtype, accounting for 30–35% of cases.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "DLBCL-NOS",
+     "distinguishing_features": "Accounts for 80% of DLBCL and lacks a specific clinical presentation or pathology."
+    },
+    {
+     "name": "germinal center (GCB)",
+     "distinguishing_features": "A WHO-recognized COO category."
+    },
+    {
+     "name": "activated B-cell (ABC)",
+     "distinguishing_features": "Also described as non-GCB; associated with poorer outcomes."
+    },
+    {
+     "name": "unclassifiable DLBCL",
+     "distinguishing_features": "A WHO-recognized COO category."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Morphological and phenotypic assessment",
+     "purpose": "Establish large mature B-cell morphology and phenotype.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": null
+    },
+    {
+     "test": "COO determination",
+     "purpose": "Assign the COO subtype and provide prognostic information.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "ABC-DLBCL has poorer outcomes; COO classification does not itself imply different treatments."
+    },
+    {
+     "test": "MYC, BCL2, and BCL6 rearrangement analysis",
+     "purpose": "Support molecular classification and personalized management.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "Should accompany COO determination and the selected NGS panel."
+    },
+    {
+     "test": "NGS",
+     "purpose": "Characterize mutations for proposed genetic classification.",
+     "when_indicated": "As part of the proposed molecular evaluation.",
+     "interpretation": "No consensus genetic-subtype classification has been established; selected-gene classifiers combining mutations and translocations are being developed."
+    },
+    {
+     "test": "Tissue biopsy",
+     "purpose": "Provide the reference specimen for mutational profiling.",
+     "when_indicated": null,
+     "interpretation": "Remains the gold standard for mutational profiling."
+    },
+    {
+     "test": "cfDNA genotyping",
+     "purpose": "Complement tissue analysis and assess genotype, tumor burden, response, clonal evolution, and MRD.",
+     "when_indicated": "Potentially useful with inaccessible tumors, limited tissue, or a need for reassessment after relapse or transformation.",
+     "interpretation": "Concordance between ctDNA and FFPE in aggressive lymphomas is around 80%; routine clinical application still requires standardization."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYC, BCL2, BCL6",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Their analysis should be included in the diagnostic molecular assessment."
+    },
+    {
+     "marker": "MYD88L265P, CD79B",
+     "technique": "NGS",
+     "clinical_significance": "Co-occurrence defines the proposed MCD subtype and is common in DLBCL at immune-privileged sites."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "COO",
+     "components": [
+      "germinal center (GCB)",
+      "activated B-cell (ABC)",
+      "unclassifiable DLBCL"
+     ],
+     "risk_groups": [
+      {
+       "group": "ABC-DLBCL",
+       "criteria": "ABC COO classification.",
+       "expected_outcome": "Poorer outcomes."
+      }
+     ],
+     "interpretation": "Has prognostic value but does not prescribe different treatment by subtype; R-CHOP remains the therapeutic backbone for all COO categories."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Investigational serial cfDNA or ctDNA analysis for treatment response, clonal evolution, and MRD."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Up to 40% of DLBCLs are refractory to first-line therapy or recur. Liquid-biopsy techniques require further standardization before routine use."
+   }
+  },
+  {
+   "condition_id": "cond_19",
+   "name": "DLBCL-NOS",
+   "synonyms": [
+    "Diffuse large B-cell lymphoma, not otherwise specified"
+   ],
+   "description": "The most common DLBCL category, without a distinctive clinical presentation or pathological pattern.",
+   "epidemiology": "Represents 80% of DLBCL.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "MCD",
+     "distinguishing_features": "Defined by concurrent MYD88L265P and CD79B mutations; the integrated MCD/MYD88 group is ABC-associated with poor prognosis."
+    },
+    {
+     "name": "BN2",
+     "distinguishing_features": "Characterized by BCL6 fusions and NOTCH2 mutations; the integrated BN2/NOTCH2 group spans ABC and GCB and has intermediate prognosis."
+    },
+    {
+     "name": "N1",
+     "distinguishing_features": "Defined by NOTCH1 mutations; predominantly ABC with poor prognosis."
+    },
+    {
+     "name": "EZB",
+     "distinguishing_features": "Defined by EZH2 mutations and BCL2 translocations; GCB-associated with good prognosis in the integrated classification."
+    },
+    {
+     "name": "EZB-MYC",
+     "distinguishing_features": "The DH subgroup has poor prognosis."
+    },
+    {
+     "name": "A53",
+     "distinguishing_features": "Characterized by TP53 mutations and deletions; the integrated table associates TP53 and aneuploidy with predominantly ABC disease and intermediate prognosis."
+    },
+    {
+     "name": "ST2",
+     "distinguishing_features": "Defined by SGK1 and TET2 mutations; mostly GCB with good prognosis."
+    },
+    {
+     "name": "C1",
+     "distinguishing_features": "A low-risk ABC-DLBCL group with possible marginal-zone origin in the Chapuy et al. classification."
+    },
+    {
+     "name": "C5",
+     "distinguishing_features": "A high-risk ABC-DLBCL group enriched for MYD88, CD79B, and PIM1 mutations."
+    },
+    {
+     "name": "C4",
+     "distinguishing_features": "A GC-DLBCL group associated with favorable outcomes."
+    },
+    {
+     "name": "C3",
+     "distinguishing_features": "A GC-DLBCL group associated with poor outcomes."
+    },
+    {
+     "name": "C2",
+     "distinguishing_features": "An ABC/GC-independent group with biallelic TP53 inactivation, CDKN2A loss, and genomic instability."
+    },
+    {
+     "name": "NOTCH2",
+     "distinguishing_features": "A Lacy et al. group named for an enriched mutated gene."
+    },
+    {
+     "name": "MYD88",
+     "distinguishing_features": "A Lacy et al. group named for an enriched mutated gene."
+    },
+    {
+     "name": "BCL2",
+     "distinguishing_features": "A Lacy et al. group named for an enriched mutated gene."
+    },
+    {
+     "name": "TET2/SGK1",
+     "distinguishing_features": "A Lacy et al. group named for enriched mutated genes."
+    },
+    {
+     "name": "SOCS1/SGK1",
+     "distinguishing_features": "A Lacy et al. group named for enriched mutated genes."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Whole-genome sequencing",
+     "purpose": "Define genetic classification in cited studies.",
+     "when_indicated": "Research classification.",
+     "interpretation": "The whole-genome-based approaches described are not applicable in routine clinical practice."
+    },
+    {
+     "test": "NGS with translocation analysis",
+     "purpose": "Provide a feasible selected-gene classification.",
+     "when_indicated": "Proposed preliminary molecular classification.",
+     "interpretation": "A consensus classifier has not yet been agreed."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYD88, CD79B, PIM1, PIM2, PRDM1, BTG1, CD58, ETV6, TBL1XR1",
+     "technique": "NGS",
+     "clinical_significance": "Proposed genes for the MCD component of a preliminary panel."
+    },
+    {
+     "marker": "NOTCH2, TNFAIP3, BCL10, UBE2A, CD70, CCND3, DTX1",
+     "technique": "NGS",
+     "clinical_significance": "Proposed genes for the BN2 component of a preliminary panel."
+    },
+    {
+     "marker": "BCL6",
+     "technique": "Fusion or rearrangement analysis",
+     "clinical_significance": "Fusions characterize BN2."
+    },
+    {
+     "marker": "SPEN",
+     "technique": null,
+     "clinical_significance": "Listed among the main BN2/NOTCH2 alterations."
+    },
+    {
+     "marker": "EZH2, CREBBP, TNFRSF14, KMT2D, BCL2, IRF8, EP300",
+     "technique": "NGS",
+     "clinical_significance": "Proposed genes for the EZB component of a preliminary panel."
+    },
+    {
+     "marker": "MYC",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "The integrated table distinguishes the poor-prognosis EZB-MYC DH subgroup."
+    },
+    {
+     "marker": "SGK1, SOCS1, TET2, NFKBIA, STAT3",
+     "technique": "NGS",
+     "clinical_significance": "Proposed genes for the ST2 component of a preliminary panel."
+    },
+    {
+     "marker": "NFKBIE, BRAF, CD83",
+     "technique": null,
+     "clinical_significance": "Additional main ST2 alterations listed in the integrated table."
+    },
+    {
+     "marker": "NOTCH1",
+     "technique": "NGS",
+     "clinical_significance": "Defines the N1 subtype."
+    },
+    {
+     "marker": "TP53",
+     "technique": "Mutation and deletion analysis",
+     "clinical_significance": "Alterations define A53; biallelic inactivation also characterizes C2."
+    },
+    {
+     "marker": "CDKN2A",
+     "technique": null,
+     "clinical_significance": "Loss is characteristic of the C2 group with genomic instability."
+    },
+    {
+     "marker": "GNA13",
+     "technique": null,
+     "clinical_significance": "Included among diagnostically or prognostically relevant alterations in the summary table."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_20",
+   "name": "primary DLBCL of the central nervous system",
+   "synonyms": [
+    "PCNSL",
+    "primary central nervous system DLBCL"
+   ],
+   "description": "An extranodal DLBCL arising in an immune-privileged site and sharing molecular features with related extranodal entities.",
+   "epidemiology": null,
+   "clinical_presentation": "Involves the central nervous system.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYD88L265P, CD79B",
+     "technique": null,
+     "clinical_significance": "Common mutations shared by this group of extranodal lymphomas, resembling the DLBCL-MCD/MYD88 subtype; most lymphomas at these sites are non-GCB/ABC."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_21",
+   "name": "primary DLBCL of the testis",
+   "synonyms": [
+    "testicular DLBCL"
+   ],
+   "description": "An extranodal DLBCL of an immune-privileged site with molecular similarities to related extranodal lymphomas.",
+   "epidemiology": null,
+   "clinical_presentation": "Involves the testis.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYD88L265P, CD79B",
+     "technique": null,
+     "clinical_significance": "Commonly shared molecular features of the described extranodal group, which is mostly non-GCB/ABC and resembles DLBCL-MCD/MYD88."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_22",
+   "name": "primary cutaneous DLBCL, leg type",
+   "synonyms": [
+    "leg type DLBCL"
+   ],
+   "description": "An extranodal DLBCL sharing molecular characteristics with lymphomas arising at immune-privileged sites.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYD88L265P, CD79B",
+     "technique": null,
+     "clinical_significance": "Common features of the described extranodal group, most of which is non-GCB/ABC and resembles DLBCL-MCD/MYD88."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_23",
+   "name": "breast DLBCL",
+   "synonyms": [],
+   "description": "An extranodal entity discussed alongside DLBCL at immune-privileged sites because of shared molecular characteristics.",
+   "epidemiology": null,
+   "clinical_presentation": "Involves the breast.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYD88L265P, CD79B",
+     "technique": null,
+     "clinical_significance": "The related extranodal group commonly shows these mutations and is mostly non-GCB/ABC."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_24",
+   "name": "EBV-positive DLBCL",
+   "synonyms": [
+    "EBV-associated"
+   ],
+   "description": "A rare virus-associated DLBCL diagnosed primarily through clinical and pathological features.",
+   "epidemiology": "Described as rare.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Clinical and pathological assessment",
+     "purpose": "Establish the diagnosis.",
+     "when_indicated": null,
+     "interpretation": "Diagnosis is usually based on presentation and pathology."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "CCR6, CCR7, DAPK1, TNFRSF21, CSNK2B, YY1",
+     "technique": null,
+     "clinical_significance": "A possibly disease-specific set of mutated genes has been reported."
+    },
+    {
+     "marker": "PD-L1",
+     "technique": null,
+     "clinical_significance": "Genetic aberrations are commonly reported."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_25",
+   "name": "HHV-8-associated",
+   "synonyms": [],
+   "description": "A rare virus-associated DLBCL category.",
+   "epidemiology": "Described as rare.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Clinical and pathological assessment",
+     "purpose": "Establish the diagnosis of virus-associated DLBCL.",
+     "when_indicated": null,
+     "interpretation": "Diagnosis is usually based on presentation and pathological findings."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_26",
+   "name": "Large B-cell lymphoma with IRF4 rearrangement",
+   "synonyms": [
+    "LBCL with the IRF4 rearrangement"
+   ],
+   "description": "An LBCL subtype defined by IRF4 rearrangement.",
+   "epidemiology": "Most commonly occurs in younger patients.",
+   "clinical_presentation": "Preferentially involves Waldeyer’s ring and head and neck lymph nodes.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "IRF4 rearrangement analysis",
+     "purpose": "Identify the defining genetic alteration.",
+     "when_indicated": null,
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "IRF4",
+     "technique": "Rearrangement and mutation analysis",
+     "clinical_significance": "Rearrangement defines the entity; mutations were frequent in a cited pediatric LBCL study."
+    },
+    {
+     "marker": "CARD11, MYD88, CD79B",
+     "technique": null,
+     "clinical_significance": "Frequent NF-κB pathway mutations in the IRF4-rearranged pediatric subgroup, which had a GCB phenotype."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_27",
+   "name": "Large B-cell lymphoma with 11q aberration",
+   "synonyms": [
+    "LBCL with 11q aberration",
+    "HGBCL with 11q aberrations",
+    "Burkitt-like lymphoma with 11q aberration",
+    "LBCL-11q"
+   ],
+   "description": "A lymphoma whose mutational profile resembles GCB-DLBCL more closely than Burkitt-like lymphoma; its name differs between current classifications.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Chromosome 11q analysis",
+     "purpose": "Identify the characteristic 11q aberration.",
+     "when_indicated": "Differential diagnosis from BL.",
+     "interpretation": "The typical chromosome 11q-gain/loss pattern must be absent for BL diagnosis."
+    },
+    {
+     "test": "MYC rearrangement analysis",
+     "purpose": "Distinguish this entity from BL.",
+     "when_indicated": null,
+     "interpretation": "MYC rearrangements are absent."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "11q aberration",
+     "technique": "Chromosomal analysis",
+     "clinical_significance": "Defines the entity."
+    },
+    {
+     "marker": "MYC",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Rearrangements are absent."
+    },
+    {
+     "marker": "GNA13",
+     "technique": null,
+     "clinical_significance": "Frequently mutated."
+    },
+    {
+     "marker": "ID3-TCF3",
+     "technique": null,
+     "clinical_significance": "Genomic alterations affecting this complex are exceptional."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_28",
+   "name": "High-grade B-cell lymphoma",
+   "synonyms": [
+    "HGBCL"
+   ],
+   "description": "A category subdivided by MYC and BCL2 or BCL6 rearrangements and by exclusion of other defined entities.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "HGBCL-DH-BCL2",
+     "distinguishing_features": "MYC and BCL2 rearrangements, with or without BCL6 rearrangement."
+    },
+    {
+     "name": "HGBCL-DHBCL6",
+     "distinguishing_features": "A provisional ICC entity with MYC and BCL6 rearrangements."
+    },
+    {
+     "name": "HGBCL-NOS",
+     "distinguishing_features": "Cases not assignable to other defined entities."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "MYC, BCL2, and BCL6 rearrangement analysis",
+     "purpose": "Define rearrangement-associated subgroups.",
+     "when_indicated": null,
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_29",
+   "name": "HGBCL-DH-BCL2",
+   "synonyms": [],
+   "description": "A relatively molecularly homogeneous HGBCL subtype with similarities to FL.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "MYC, BCL2, and BCL6 rearrangement analysis",
+     "purpose": "Identify the defining rearrangement combination.",
+     "when_indicated": null,
+     "interpretation": "MYC and BCL2 rearrangements define the subtype; BCL6 rearrangement may also be present."
+    },
+    {
+     "test": "GEP",
+     "purpose": "Identify a DH-like GEP signature in related DLBCL cases.",
+     "when_indicated": "Used in cited studies.",
+     "interpretation": "Some DLBCL cases share a signature resembling HGBCL."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYC, BCL2",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Concurrent rearrangements define the subtype."
+    },
+    {
+     "marker": "BCL6",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "May additionally be rearranged."
+    },
+    {
+     "marker": "BCL2, KMT2D, CREBBP, TNFRS14, EZH2",
+     "technique": null,
+     "clinical_significance": "Frequent molecular abnormalities resembling those of FL."
+    },
+    {
+     "marker": "MYC, BCL2, DDX3X, TP53, KMT2D",
+     "technique": null,
+     "clinical_significance": "Frequently mutated in DLBCL cases with a DH-like GEP signature in cited studies."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_30",
+   "name": "HGBCL-DHBCL6",
+   "synonyms": [
+    "HGBCL-DH-BCL6"
+   ],
+   "description": "A provisional entity with dual MYC and BCL6 rearrangements; such neoplasms are considered a subtype of DLBCL-NOS or HGBCL.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "MYC and BCL6 rearrangement analysis",
+     "purpose": "Identify the defining dual rearrangements.",
+     "when_indicated": null,
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYC, BCL6",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Dual rearrangements define the group. Gene-expression profiles are heterogeneous and unrelated to those of DLBCL/HGB-cell lymphomas with MYC and BCL2 rearrangements."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_31",
+   "name": "HGBCL-NOS",
+   "synonyms": [],
+   "description": "A molecularly heterogeneous HGBCL category for cases that cannot be assigned to other entities.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Gene-expression profiling",
+     "purpose": "Characterize the molecular signature.",
+     "when_indicated": "Used in cited studies.",
+     "interpretation": "Approximately half of cases harbor a DH-like GEP signature."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYD88, CD79B, TBL1XR1",
+     "technique": null,
+     "clinical_significance": "Mutations occur in activated B-cell lymphomas within this heterogeneous category."
+    },
+    {
+     "marker": "TP53, KMT2D",
+     "technique": null,
+     "clinical_significance": "The most frequently mutated genes reported."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_32",
+   "name": "Burkitt’s lymphoma",
+   "synonyms": [
+    "BL",
+    "Burkitt Lymphoma",
+    "Burkitt lymphoma"
+   ],
+   "description": "A highly aggressive mature B-cell NHL with rapid proliferation and constitutive MYC overexpression.",
+   "epidemiology": "Accounts for 1–2% of adult lymphomas and is common among pediatric neoplasms. Inactivating DDX3X alterations may partly explain the greater prevalence in males.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "endemic",
+     "distinguishing_features": "A clinical variant with morphology and immunophenotype shared by the other clinical variants."
+    },
+    {
+     "name": "non-endemic or sporadic",
+     "distinguishing_features": "Clinically and epidemiologically distinct from the other clinical variants."
+    },
+    {
+     "name": "immunodeficiency associated",
+     "distinguishing_features": "A clinical variant sharing the same pathological features."
+    },
+    {
+     "name": "EBV-positive BL",
+     "distinguishing_features": "Recommended as a distinct entity in the new WHO classification."
+    },
+    {
+     "name": "EBV-negative BL",
+     "distinguishing_features": "Recommended as a distinct entity in the new WHO classification."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "MYC translocation analysis",
+     "purpose": "Establish a mandatory molecular feature for BL diagnosis.",
+     "when_indicated": "Diagnostic assessment.",
+     "interpretation": "MYC is translocated to an immunoglobulin gene on chromosome 14, 2, or 22 in nearly 80%, 15%, and 5% of cases, respectively."
+    },
+    {
+     "test": "Chromosome 11q-gain/loss analysis",
+     "purpose": "Differentiate BL from Burkitt-like lymphoma.",
+     "when_indicated": "Diagnostic assessment.",
+     "interpretation": "The typical chromosome 11q-gain/loss pattern of Burkitt-like lymphoma must be absent."
+    },
+    {
+     "test": "Gene expression profile",
+     "purpose": "Distinguish BL from other HGBCLs.",
+     "when_indicated": null,
+     "interpretation": "Cited studies identified a distinct BL expression signature."
+    },
+    {
+     "test": "NGS",
+     "purpose": "Assess differential mutation patterns and potential prognostic markers.",
+     "when_indicated": "The review recommends consideration in differential diagnosis.",
+     "interpretation": "Evaluate TCF3 and ID3, recurrently mutated in BL, alongside EZH2, CREBBP, and KMT2D, which are more characteristic of other lymphomas; TP53 status may add prognostic information."
+    },
+    {
+     "test": "EBV status",
+     "purpose": "Distinguish the EBV-associated molecular entities.",
+     "when_indicated": null,
+     "interpretation": "The new WHO classification recommends recognizing EBV-positive and EBV-negative BL separately."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYC",
+     "technique": "Translocation analysis",
+     "clinical_significance": "Constitutive overexpression results from translocation to an immunoglobulin gene; deregulation alone is insufficient for lymphomagenesis."
+    },
+    {
+     "marker": "BCL2, BCL6",
+     "technique": "Translocation analysis",
+     "clinical_significance": "The typical lymphoma translocations involving these genes do not occur in BL."
+    },
+    {
+     "marker": "TCF3, ID3",
+     "technique": "NGS",
+     "clinical_significance": "Recurrent alterations drive constitutive BCR and PI3K-AKT-mTOR signaling and are recommended targets of differential mutation assessment."
+    },
+    {
+     "marker": "TP53",
+     "technique": "NGS",
+     "clinical_significance": "Inactivating mutations are recurrent and were enriched in refractory patients, supporting potential prognostic value."
+    },
+    {
+     "marker": "CDKN2A",
+     "technique": null,
+     "clinical_significance": "Recurrent inactivation contributes to increased proliferation."
+    },
+    {
+     "marker": "DDX3X",
+     "technique": null,
+     "clinical_significance": "Recurrent inactivating mutations moderate MYC-driven global protein synthesis and may partly account for male predominance."
+    },
+    {
+     "marker": "DDX3Y",
+     "technique": null,
+     "clinical_significance": "Aberrant expression can restore protein synthesis in established malignant cells with loss-of-function DDX3X mutations."
+    },
+    {
+     "marker": "P2RY8, GNA13",
+     "technique": null,
+     "clinical_significance": "Inactivation contributes to disturbed migration and dissemination."
+    },
+    {
+     "marker": "CCND3",
+     "technique": null,
+     "clinical_significance": "Activation contributes to high proliferation."
+    },
+    {
+     "marker": "PTEN, FOXO1",
+     "technique": null,
+     "clinical_significance": "Alterations involve PI3K-AKT-mTOR signaling, which is important for BL survival."
+    },
+    {
+     "marker": "EZH2, CREBBP, KMT2D",
+     "technique": "NGS",
+     "clinical_significance": "Mutations are rare compared with GCB-DLBCL and may aid differential diagnosis."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_33",
+   "name": "EBV-positive BL",
+   "synonyms": [],
+   "description": "An EBV-defined BL entity that the new WHO classification recommends distinguishing from EBV-negative BL.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "EBV status",
+     "purpose": "Assign the EBV-defined BL entity.",
+     "when_indicated": null,
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYC",
+     "technique": "Rearrangement and mutation analysis",
+     "clinical_significance": "Rearrangement and MYC aSHM are listed as diagnostic alterations."
+    },
+    {
+     "marker": "CDKN2A, DDX3X",
+     "technique": null,
+     "clinical_significance": "Listed among diagnostically relevant alterations."
+    },
+    {
+     "marker": "TCF3, ID3",
+     "technique": null,
+     "clinical_significance": "Less frequently mutated than in EBV-negative BL."
+    },
+    {
+     "marker": "TP53",
+     "technique": null,
+     "clinical_significance": "Listed as prognostically relevant in the BL summary."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Compared with EBV-negative BL, cited studies report significantly greater aberrant SHM and fewer driver mutations, particularly in the apoptosis pathway."
+   }
+  },
+  {
+   "condition_id": "cond_34",
+   "name": "EBV-negative BL",
+   "synonyms": [],
+   "description": "An EBV-defined BL entity that the new WHO classification recommends distinguishing from EBV-positive BL.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "EBV status",
+     "purpose": "Assign the EBV-defined BL entity.",
+     "when_indicated": null,
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYC",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Rearrangement is listed as diagnostically relevant."
+    },
+    {
+     "marker": "TCF3, ID3, CDKN2A, DDX3X",
+     "technique": null,
+     "clinical_significance": "Listed among diagnostically relevant mutations."
+    },
+    {
+     "marker": "TP53",
+     "technique": null,
+     "clinical_significance": "Listed as prognostically relevant."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_35",
+   "name": "Hodgkin lymphoma",
+   "synonyms": [
+    "HL",
+    "Hodgkin Lymphoma"
+   ],
+   "description": "A clonal neoplasm that is usually B-cell-derived, with neoplastic cells forming only a small fraction of the overall cellular population.",
+   "epidemiology": "Accounts for 25–30% of all lymphomas. cHL constitutes 95% of cases and NLPHL 5% of cases.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "classic Hodgkin lymphoma",
+     "distinguishing_features": "Contains Hodgkin and Reed–Sternberg cells."
+    },
+    {
+     "name": "nodular lymphocyte-predominant Hodgkin lymphoma",
+     "distinguishing_features": "Contains lymphocytic and histiocytic cells and differs substantially from cHL."
+    }
+   ],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "XPO1, EP300, CREBBP, TP53, B2M, NFKBIE, TNFAIP3, STAT3, STAT6, PTPN1, ITPKB, GNA13, ARID1A, KTM2D, IGLL5, CSFR2B, BTK",
+     "technique": null,
+     "clinical_significance": "The summary table lists these genetic alterations as having potential future clinical utility."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Neoplastic cells account for less than 1–2% of total cellularity, complicating genetic characterization."
+   }
+  },
+  {
+   "condition_id": "cond_36",
+   "name": "classic Hodgkin lymphoma",
+   "synonyms": [
+    "cHL"
+   ],
+   "description": "A monoclonal HRS-cell proliferation within a reactive microenvironment; recognizing both components is essential for diagnosis.",
+   "epidemiology": "Represents 95% of HL cases.",
+   "clinical_presentation": "Can involve the anterior mediastinum, a feature shared with primary mediastinal large B-cell lymphoma and mediastinal gray-zone lymphomas.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Histological assessment",
+     "purpose": "Identify HRS cells and their reactive microenvironment.",
+     "when_indicated": "Diagnostic assessment.",
+     "interpretation": "Both elements are required for recognition of cHL."
+    },
+    {
+     "test": "Tissue microdissection",
+     "purpose": "Enable genetic characterization despite sparse tumor cells.",
+     "when_indicated": "Used in cited genetic studies.",
+     "interpretation": "Studies emphasize dysregulated pathways rather than a single specific mutated gene."
+    },
+    {
+     "test": "Flow cytometry-based cell isolation",
+     "purpose": "Enrich tumor cells for genetic analysis.",
+     "when_indicated": "Used in cited genetic studies.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "2p13 (REL)",
+     "technique": "Cytogenetic analysis",
+     "clinical_significance": "Recurrent gain in HRS cells."
+    },
+    {
+     "marker": "9p24.1 (CD274 (PDL1), PDCD1LG2 (PDL2), JAK2)",
+     "technique": "Cytogenetic analysis",
+     "clinical_significance": "Recurrent gain in HRS cells."
+    },
+    {
+     "marker": "17q21 (MAP3K14)",
+     "technique": "Cytogenetic analysis",
+     "clinical_significance": "Recurrent gain in HRS cells."
+    },
+    {
+     "marker": "6q23-q24 (TNFAIP3)",
+     "technique": "Cytogenetic analysis",
+     "clinical_significance": "Recurrent loss in HRS cells."
+    },
+    {
+     "marker": "TNFAIP3, NFKBIA, REL",
+     "technique": "Genetic analysis of enriched tumor cells",
+     "clinical_significance": "Recurrent somatic mutations affect NF-κB signaling."
+    },
+    {
+     "marker": "SOCS1, PTPN1, STAT6, STAT3, CSF2RB",
+     "technique": "Genetic analysis of enriched tumor cells",
+     "clinical_significance": "Recurrent mutations involve the JAK/STAT pathway."
+    },
+    {
+     "marker": "EP300, CREBBP, TP53",
+     "technique": "Genetic analysis of enriched tumor cells",
+     "clinical_significance": "Reported recurrent somatic mutations."
+    },
+    {
+     "marker": "B2M, C2TA",
+     "technique": "Genetic analysis of enriched tumor cells",
+     "clinical_significance": "Inactivating mutations affect MHC-associated immune recognition and support immune escape."
+    },
+    {
+     "marker": "FAS",
+     "technique": null,
+     "clinical_significance": "Mutations favor apoptosis evasion and cell proliferation."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Investigational ctDNA or peripheral-blood MRD assessment."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Cited studies support the clinical significance of liquid-biopsy MRD assessment, but routine use requires further standardization."
+   }
+  },
+  {
+   "condition_id": "cond_37",
+   "name": "nodular lymphocyte-predominant Hodgkin lymphoma",
+   "synonyms": [
+    "NLPHL",
+    "nodular lymphocyte predominant B-cell lymphoma",
+    "NLPBL"
+   ],
+   "description": "A lymphoma biologically and clinically distinct from cHL and closely related to T-cell/histiocyte-rich large B-cell lymphoma. The classifications discussed propose the term NLPBL.",
+   "epidemiology": "Represents 5% of HL cases.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_38",
+   "name": "primary mediastinal large B-cell lymphoma",
+   "synonyms": [],
+   "description": "A disease related to cHL and mediastinal gray-zone lymphomas through shared genetic, phenotypic, and clinical characteristics.",
+   "epidemiology": null,
+   "clinical_presentation": "Anterior mediastinal involvement is a shared clinical feature.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_39",
+   "name": "mediastinal gray-zone lymphomas",
+   "synonyms": [],
+   "description": "Lymphomas related to cHL and primary mediastinal large B-cell lymphoma through overlapping genetic, phenotypic, and clinical features.",
+   "epidemiology": null,
+   "clinical_presentation": "Anterior mediastinal involvement is a shared feature.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_40",
+   "name": "Follicular helper T-cell lymphoma",
+   "synonyms": [
+    "TFH",
+    "Follicular helper T-cell (TFH) lymphoma"
+   ],
+   "description": "A group of three nodal entities with shared molecular abnormalities and a gene-expression signature resembling TFH cells.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "angioimmunoblastic (AITL)",
+     "distinguishing_features": "IDH2 (R172) and RHOA (G17V) are primarily seen in a subset of AITLs."
+    },
+    {
+     "name": "follicular",
+     "distinguishing_features": "Shares alterations in epigenetic and TCR signaling genes with the other TFH entities."
+    },
+    {
+     "name": "NOS",
+     "distinguishing_features": "Shares the TFH molecular landscape."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Gene expression analysis",
+     "purpose": "Identify a TFH-like gene-expression signature.",
+     "when_indicated": null,
+     "interpretation": "The shared expression signature helps define the group."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TET2",
+     "technique": null,
+     "clinical_significance": "Loss-of-function mutations occur in around 80% of cases."
+    },
+    {
+     "marker": "DNMT3A",
+     "technique": null,
+     "clinical_significance": "Loss-of-function mutations occur in 30–40% of cases; the summary table assigns predictive relevance to the marked alteration."
+    },
+    {
+     "marker": "CD28, RHOA (G17V), IDH2 (R172)",
+     "technique": null,
+     "clinical_significance": "Recurrent mutations; RHOA (G17V) and IDH2 (R172) are primarily observed in a subset of AITLs."
+    },
+    {
+     "marker": "ICOS::CD28, ITK::SYK",
+     "technique": "Fusion analysis",
+     "clinical_significance": "Reported recurrent fusions involving signaling pathways."
+    },
+    {
+     "marker": "VAV1",
+     "technique": "Fusion analysis",
+     "clinical_significance": "Recurrent fusions have been described."
+    },
+    {
+     "marker": "FYN, LCK",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Included among genetic alterations with diagnostic utility in the summary table."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_41",
+   "name": "angioimmunoblastic (AITL)",
+   "synonyms": [
+    "Angioimmunoblastic (AITL)",
+    "AITL"
+   ],
+   "description": "A TFH lymphoma entity sharing epigenetic and TCR-signaling abnormalities with the other TFH subtypes.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "IDH2R172, RHOAG17V",
+     "technique": null,
+     "clinical_significance": "Mutations are primarily found in a subset of AITLs and have diagnostic relevance."
+    },
+    {
+     "marker": "TET2, DNMT3A, VAV1, CD28, ICOS, FYN, LCK",
+     "technique": null,
+     "clinical_significance": "Listed in the shared TFH genetic profile, which includes epigenetic and signaling alterations."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_42",
+   "name": "Follicular type",
+   "synonyms": [],
+   "description": "A TFH lymphoma subtype sharing the group’s molecular profile and TFH-like gene-expression signature.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TET2, DNMT3A",
+     "technique": null,
+     "clinical_significance": "Part of the shared TFH landscape of methylation-associated loss-of-function mutations."
+    },
+    {
+     "marker": "CD28, ICOS::CD28, ITK::SYK, VAV1",
+     "technique": null,
+     "clinical_significance": "Mutations or fusions are described within the shared TFH signaling landscape."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_43",
+   "name": "Not otherwise specified (NOS)",
+   "synonyms": [],
+   "description": "A TFH lymphoma subtype with molecular features and a gene-expression signature shared with the other TFH entities.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TET2, DNMT3A",
+     "technique": null,
+     "clinical_significance": "Part of the shared TFH landscape of methylation-associated loss-of-function mutations."
+    },
+    {
+     "marker": "CD28, ICOS::CD28, ITK::SYK, VAV1",
+     "technique": null,
+     "clinical_significance": "Mutations or fusions occur in the shared TFH signaling landscape."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_44",
+   "name": "Anaplastic large cell lymphoma",
+   "synonyms": [
+    "ALCL"
+   ],
+   "description": "A lymphoma with pleomorphic tumor cells and uniform CD30 expression, encompassing two nodal and two extranodal subtypes.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "ALK-positive",
+     "distinguishing_features": "Systemic disease with ALK rearrangement."
+    },
+    {
+     "name": "ALK-negative",
+     "distinguishing_features": "A genetically heterogeneous systemic category."
+    },
+    {
+     "name": "Breast implant-associated ALCL",
+     "distinguishing_features": "An extranodal entity with distinct clinical and molecular characteristics."
+    }
+   ],
+   "diagnostic_workup": [],
+   "pathology_markers": [
+    {
+     "marker": "CD30",
+     "expected_result": "Uniform tumor-cell expression.",
+     "clinical_significance": "Characteristic of ALCL."
+    }
+   ],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_45",
+   "name": "ALK-positive ALCL",
+   "synonyms": [],
+   "description": "A systemic ALCL subtype defined by ALK rearrangements with different fusion partners.",
+   "epidemiology": "The systemic ALCL discussion identifies greater frequency in children and young adults.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Integrated immunophenotypic, histological, molecular, and clinical assessment",
+     "purpose": "Establish the correct diagnosis.",
+     "when_indicated": "Diagnostic evaluation.",
+     "interpretation": "The diagnosis requires integration of all these data."
+    },
+    {
+     "test": "ALK rearrangement analysis",
+     "purpose": "Identify the defining fusion.",
+     "when_indicated": null,
+     "interpretation": "The most frequent rearrangement is t(2;5) (p23;q35), producing an NPM1-ALK chimeric protein."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD30",
+     "expected_result": "Uniform expression in tumor cells.",
+     "clinical_significance": "Characteristic of ALCL."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "ALK",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Rearrangements with multiple fusion partners define this systemic subtype."
+    },
+    {
+     "marker": "t(2;5) (p23;q35)",
+     "technique": null,
+     "clinical_significance": "The most common rearrangement fuses NPM1 to ALK."
+    },
+    {
+     "marker": "NOTCH1",
+     "technique": null,
+     "clinical_significance": "Recurrent mutations may offer a candidate therapeutic target."
+    },
+    {
+     "marker": "TP53, EP300, KMT2D/C",
+     "technique": null,
+     "clinical_significance": "Additional reported mutations."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_46",
+   "name": "ALK-negative ALCL",
+   "synonyms": [],
+   "description": "A genetically heterogeneous systemic ALCL entity.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "ALK-negative ALCL with DUSP22 rearrangements",
+     "distinguishing_features": "A distinct genetic subtype lacking the JAK-STAT3 activation described in many other ALK-negative cases."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "DUSP22 rearrangement analysis",
+     "purpose": "Identify the distinct DUSP22-rearranged genetic subtype.",
+     "when_indicated": null,
+     "interpretation": "Rearrangement is present in around 20–30% of cases."
+    },
+    {
+     "test": "Mutation and rearrangement analysis",
+     "purpose": "Characterize JAK-STAT3 pathway activation and adverse genetic features.",
+     "when_indicated": null,
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD30",
+     "expected_result": "Uniform tumor-cell expression.",
+     "clinical_significance": "Characteristic of ALCL."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "DUSP22",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Rearranged in around 20–30% of cases; defines a distinct genetic subtype and is listed as prognostically relevant."
+    },
+    {
+     "marker": "JAK1, JAK3, STAT3",
+     "technique": "Mutation analysis",
+     "clinical_significance": "Mutations contribute to JAK-STAT3 activation, present in around 60% of ALK-negative cases."
+    },
+    {
+     "marker": "TYK2, ROS1, FRK",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Rearrangements can activate JAK-STAT3 signaling."
+    },
+    {
+     "marker": "TP63",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Rearrangement occurs in a small percentage of cases and is associated with an aggressive course."
+    },
+    {
+     "marker": "TP53, PRDM1",
+     "technique": "Loss analysis",
+     "clinical_significance": "Losses are associated with aggressive disease."
+    },
+    {
+     "marker": "Del(17p)/TP53",
+     "technique": null,
+     "clinical_significance": "Listed as prognostically relevant in the summary table."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_47",
+   "name": "ALK-negative ALCL with DUSP22 rearrangements",
+   "synonyms": [],
+   "description": "A distinct genetic subtype within ALK-negative ALCL.",
+   "epidemiology": "DUSP22 rearrangement occurs in around 20–30% of ALK-negative ALCL cases.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "DUSP22 rearrangement analysis",
+     "purpose": "Identify the genetic subtype.",
+     "when_indicated": null,
+     "interpretation": "Positive rearrangement defines the subtype."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "DUSP22",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Defines this subtype. The JAK-STAT3 activation described in other ALK-negative cases is not present."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_48",
+   "name": "Peripheral T-cell lymphoma, not otherwise specified",
+   "synonyms": [
+    "PTCL-NOS",
+    "Peripheral T-cell lymphomas, PTCL-NOS"
+   ],
+   "description": "A nodal PTCL category for cases that fail to meet criteria for other defined entities.",
+   "epidemiology": "Accounts for 34% of nodal PTCLs.",
+   "clinical_presentation": "Associated with high mortality and poor prognosis.",
+   "subtypes": [
+    {
+     "name": "PTCL-TBX21",
+     "distinguishing_features": "Characterized by frequent mutations in chromatin-modifying genes."
+    },
+    {
+     "name": "PTCL-GATA3",
+     "distinguishing_features": "More genetically complex and associated with poorer prognosis."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Clinicopathological exclusion of other defined entities",
+     "purpose": "Assign the PTCL-NOS category.",
+     "when_indicated": "Diagnostic evaluation.",
+     "interpretation": "Cases must not meet criteria for other entities."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "FAT1",
+     "technique": null,
+     "clinical_significance": "Mutations are reported as frequent and associated with poorer prognosis."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Investigational peripheral-blood MRD or ctDNA assessment."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Cited studies support the clinical significance of liquid-biopsy MRD assessment in PTCL, but routine application requires further standardization."
+   }
+  },
+  {
+   "condition_id": "cond_49",
+   "name": "PTCL-TBX21",
+   "synonyms": [],
+   "description": "A molecular PTCL-NOS subgroup with a genetic landscape distinct from PTCL-GATA3.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TET1, TET3, DNMT3A",
+     "technique": null,
+     "clinical_significance": "Frequently mutated chromatin-modifying genes characterizing this molecular subgroup."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_50",
+   "name": "PTCL-GATA3",
+   "synonyms": [],
+   "description": "A genetically complex PTCL-NOS molecular subgroup associated with poorer prognosis.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TP53, PRDM1",
+     "technique": null,
+     "clinical_significance": "Frequent losses and mutations characterize this subgroup; TP53 is marked as prognostically relevant in the summary table."
+    },
+    {
+     "marker": "CDKN2A/B, RB1, PTEN",
+     "technique": null,
+     "clinical_significance": "Frequently lost."
+    },
+    {
+     "marker": "STAT3, MYC",
+     "technique": null,
+     "clinical_significance": "Frequently gained."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_51",
+   "name": "Primary nodal EBV-positive T-/NK-cell lymphoma",
+   "synonyms": [],
+   "description": "A provisional entity in the ICC and WHO classifications, showing low genomic instability and reduced EBV microRNA expression.",
+   "epidemiology": "A rare disease occurring in elderly or immunocompromised patients.",
+   "clinical_presentation": "Associated with poor prognosis.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "STAT3, TET2, CARD11, BCOR, ARID1B, TP53, PI3KCD",
+     "technique": null,
+     "clinical_significance": "Frequently mutated genes; the summary table identifies a subset of these alterations as diagnostically relevant."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_52",
+   "name": "Cutaneous T-cell lymphoma",
+   "synonyms": [
+    "CTCL"
+   ],
+   "description": "A lymphoproliferative malignancy arising in the skin.",
+   "epidemiology": null,
+   "clinical_presentation": "The most common manifestation is MF, with cutaneous patches, plaques, or tumors.",
+   "subtypes": [
+    {
+     "name": "mycosis fungoides",
+     "distinguishing_features": "The most common clinical form."
+    },
+    {
+     "name": "Sézary syndrome",
+     "distinguishing_features": "A leukemic form of MF."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Histological assessment",
+     "purpose": "Characterize the cutaneous lymphocytic infiltrate.",
+     "when_indicated": null,
+     "interpretation": "A CD4 + lymphocyte infiltrate is described."
+    },
+    {
+     "test": "Whole-genome, exome and targeted sequencing",
+     "purpose": "Identify somatic mutations and CNAs in MF and SS.",
+     "when_indicated": "Used in the cited molecular studies.",
+     "interpretation": "Most alterations are not specific for CTCL diagnosis; some may have theragnostic value."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD4",
+     "expected_result": "Positive lymphocytic infiltration.",
+     "clinical_significance": "Histological finding described in CTCL."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "TP53",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "Mutations and deletions affect DNA-damage responses."
+    },
+    {
+     "marker": "ATM",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "Mainly deletions affecting DNA-damage responses."
+    },
+    {
+     "marker": "PLCG1, ZEB1",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "Alterations involve TCR signaling, including ZEB1 deletion. PLCG1 alterations may have theragnostic value."
+    },
+    {
+     "marker": "CARD11, TNFRSF1B",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "Alterations affect NF-κB signaling."
+    },
+    {
+     "marker": "CCR4",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "Alterations affect CCR4/MAPK signaling."
+    },
+    {
+     "marker": "JAK1/2/3, STAT3, STAT5B",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "JAK/STAT pathway alterations may have theragnostic value."
+    },
+    {
+     "marker": "RHOA",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "Migration-associated alterations most commonly affect p.N117, which is not found in other T-cell neoplasias."
+    },
+    {
+     "marker": "RHOA (p.N117I)",
+     "technique": null,
+     "clinical_significance": "Appears to be CTCL-specific."
+    },
+    {
+     "marker": "VAV1",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "Alterations involve cell migration."
+    },
+    {
+     "marker": "ARID1A, CTCF",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "Alterations affect chromatin remodeling."
+    },
+    {
+     "marker": "NFATC2, NFAT5, PRKCQ, PREX2, TRRAP",
+     "technique": null,
+     "clinical_significance": "Additional alterations listed as diagnostically relevant in the summary table."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_53",
+   "name": "mycosis fungoides",
+   "synonyms": [
+    "MF"
+   ],
+   "description": "The most common clinical manifestation of CTCL.",
+   "epidemiology": null,
+   "clinical_presentation": "Presents with cutaneous patches, plaques, or tumors.",
+   "subtypes": [
+    {
+     "name": "Sézary syndrome",
+     "distinguishing_features": "Described as a leukemic form of MF."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Whole-genome, exome and targeted sequencing",
+     "purpose": "Characterize somatic mutations and CNAs.",
+     "when_indicated": "Used in the cited MF and SS studies.",
+     "interpretation": "The reported genomic profile involves DNA-damage, TCR, NF-κB, CCR4/MAPK, JAK/STAT, migration, and chromatin-remodeling pathways."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD4",
+     "expected_result": "Positive lymphocyte infiltration.",
+     "clinical_significance": "Described histological finding in the CTCL discussion."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "TP53, ATM, PLCG1, ZEB1, CARD11, TNFRSF1B, CCR4, JAK1/2/3, STAT3, STAT5B, RHOA, VAV1, ARID1A, CTCF",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "Alterations were identified in studies of MF and SS; most are not specific for CTCL diagnosis."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_54",
+   "name": "Sézary syndrome",
+   "synonyms": [
+    "SS"
+   ],
+   "description": "A leukemic form of MF.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Whole-genome, exome and targeted sequencing",
+     "purpose": "Identify somatic mutations and CNAs.",
+     "when_indicated": "Used in the cited SS and MF studies.",
+     "interpretation": "Most identified abnormalities are not specific to CTCL."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TP53, ATM, PLCG1, ZEB1, CARD11, TNFRSF1B, CCR4, JAK1/2/3, STAT3, STAT5B, RHOA, VAV1, ARID1A, CTCF",
+     "technique": "Whole-genome, exome and targeted sequencing",
+     "clinical_significance": "Alterations were reported in the joint SS and MF molecular literature summarized in the review."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_55",
+   "name": "Hepatosplenic T-cell lymphoma",
+   "synonyms": [
+    "HSTCL",
+    "HTCL"
+   ],
+   "description": "A rare, aggressive TCL associated with chronic immunosuppression.",
+   "epidemiology": "Affects adolescents and young adults and represents less than 1% of NHLs.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Chromosomal analysis",
+     "purpose": "Identify the characteristic isochromosome abnormality.",
+     "when_indicated": null,
+     "interpretation": "Isochromosome (7q) is usually detectable and is the most frequent chromosomal abnormality."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "Isochromosome (7q)",
+     "technique": "Chromosomal analysis",
+     "clinical_significance": "The most common chromosomal abnormality."
+    },
+    {
+     "marker": "Loss of 7p, amplification of 7q",
+     "technique": null,
+     "clinical_significance": "Alter expression of chromosome 7 oncogenes, including CHN2, ABCB1, and PPP1R9A."
+    },
+    {
+     "marker": "CHN2, ABCB1, PPP1R9A",
+     "technique": null,
+     "clinical_significance": "Expression is altered by the characteristic chromosome 7 abnormalities."
+    },
+    {
+     "marker": "SETD2, IN080, ARID1",
+     "technique": null,
+     "clinical_significance": "Chromatin-modification mutations occur almost exclusively in HSTCL compared with other TCL subtypes and may represent oncogenic drivers."
+    },
+    {
+     "marker": "STAT5B, STAT3, PIK3CD",
+     "technique": null,
+     "clinical_significance": "Additional detected mutations."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_56",
+   "name": "Breast implant-associated ALCL",
+   "synonyms": [
+    "BIA-ALCL"
+   ],
+   "description": "A rare TCL arising around breast implants with clinical, genomic, and molecular features distinct from other ALCLs.",
+   "epidemiology": "Develops after a relatively long interval following implant placement, reported as 8–11 years.",
+   "clinical_presentation": "Occurs in fluid and capsules surrounding the prosthesis.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "TCR rearrangement analysis",
+     "purpose": "Characterize T-cell clonality.",
+     "when_indicated": null,
+     "interpretation": "Clonal TCR rearrangements are present."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TCR",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Clonal rearrangements are observed."
+    },
+    {
+     "marker": "STAT3",
+     "technique": null,
+     "clinical_significance": "Recurrently mutated in up to 64% of BIA-ALCLs."
+    },
+    {
+     "marker": "JAK1, JAK3, DNMT3A, TP53",
+     "technique": null,
+     "clinical_significance": "Additional mutated genes described in the disease."
+    },
+    {
+     "marker": "DNMT3",
+     "technique": null,
+     "clinical_significance": "Listed among diagnostically relevant alterations in the summary table."
+    },
+    {
+     "marker": "ALK, DUSP22, TP63",
+     "technique": "Rearrangement analysis",
+     "clinical_significance": "Rearrangements have not been found in the reported cases."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_57",
+   "name": "Extranodal NK/T-cell lymphoma, nasal type",
+   "synonyms": [
+    "ENKTL",
+    "Extranodal NK/T-cell lymphoma (ENKT), nasal type",
+    "ENKL"
+   ],
+   "description": "An extranodal T/NK-cell lymphoma strongly associated with EBV infection, although the mechanisms underlying that association remain incompletely understood.",
+   "epidemiology": "Represents around 20–25% of mature T/NK-cell lymphomas in Asia and Central and South America, compared with only 5% in Europe and North America.",
+   "clinical_presentation": "Usually involves the upper aerodigestive tract.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "Deletion 6q21-25",
+     "technique": null,
+     "clinical_significance": "One of the most frequent genomic abnormalities; the deleted region includes PRDM1, PTPRK, and FOXO3."
+    },
+    {
+     "marker": "PRDM1, PTPRK, FOXO3",
+     "technique": null,
+     "clinical_significance": "Genes located within the recurrently deleted 6q21-25 region."
+    },
+    {
+     "marker": "STAT3, JAK3, STAT5B",
+     "technique": null,
+     "clinical_significance": "Common mutations affect JAK/STAT signaling."
+    },
+    {
+     "marker": "TP53, DDX3X",
+     "technique": null,
+     "clinical_significance": "Commonly mutated tumor suppressor genes, marked as prognostically relevant in the summary table."
+    },
+    {
+     "marker": "TET2",
+     "technique": null,
+     "clinical_significance": "Epigenetic-modifier mutations occur in ~ 5–10%."
+    },
+    {
+     "marker": "KMT2D, KMT2C",
+     "technique": null,
+     "clinical_significance": "Additional mutated epigenetic modifiers."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_58",
+   "name": "Intestinal T-cell lymphomas",
+   "synonyms": [
+    "ITCLs",
+    "ITCL"
+   ],
+   "description": "A group of gastrointestinal TCLs comprising EATL, MEITL, and an exclusion-defined NOS category.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "enteropathy-associated TCL",
+     "distinguishing_features": "Typically associated with celiac disease."
+    },
+    {
+     "name": "monomorphic epitheliotropic intestinal TCL",
+     "distinguishing_features": "Unrelated to celiac disease."
+    },
+    {
+     "name": "ITCL-NOS",
+     "distinguishing_features": "Diagnosed by exclusion without specific clinicopathological characteristics."
+    }
+   ],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_59",
+   "name": "enteropathy-associated TCL",
+   "synonyms": [
+    "EATL",
+    "enteropathy-associated T-cell lymphoma"
+   ],
+   "description": "An intestinal TCL typically arising in patients with celiac disease.",
+   "epidemiology": "More prevalent in Western populations.",
+   "clinical_presentation": "Usually occurs in the setting of celiac disease.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK1, STAT3",
+     "technique": null,
+     "clinical_significance": "Recurrent mutations affect JAK/STAT signaling."
+    },
+    {
+     "marker": "TNFAIP3",
+     "technique": null,
+     "clinical_significance": "Recurrent mutations involve NFkB signaling."
+    },
+    {
+     "marker": "KMT2D, BCOR, DDX3X",
+     "technique": null,
+     "clinical_significance": "Recurrently mutated epigenetic regulators."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_60",
+   "name": "monomorphic epitheliotropic intestinal TCL",
+   "synonyms": [
+    "MEITL",
+    "monomorphic epitheliotropic intestinal T-cell lymphoma"
+   ],
+   "description": "A rare intestinal TCL without an association with celiac disease.",
+   "epidemiology": "Affects older patients and is the predominant ITCL in Asia.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "STAT5B, JAK3",
+     "technique": null,
+     "clinical_significance": "The most prevalent mutations in this entity."
+    },
+    {
+     "marker": "BRAF, KRAS, NRAS",
+     "technique": null,
+     "clinical_significance": "Mutually exclusive alterations occur more often than in EATL."
+    },
+    {
+     "marker": "SETD2",
+     "technique": null,
+     "clinical_significance": "Frequently mutated epigenetic gene."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_61",
+   "name": "ITCL-NOS",
+   "synonyms": [],
+   "description": "An intestinal TCL category established by exclusion, without distinctive clinicopathological characteristics.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Clinicopathological exclusion of other ITCL entities",
+     "purpose": "Establish the NOS diagnosis.",
+     "when_indicated": "Diagnostic assessment.",
+     "interpretation": "The category lacks specific clinicopathological features and is assigned by exclusion."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

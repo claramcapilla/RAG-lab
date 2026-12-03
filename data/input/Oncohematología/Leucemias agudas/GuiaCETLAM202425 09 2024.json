@@ -1,0 +1,2839 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Guía para el manejo de Venetoclax y Azacitidina (Venaza) en pacientes con leucemia mieloblástica aguda (LMA) no candidatos a quimioterapia intensiva",
+  "organization": "Grupo Cooperativo de Estudio y Tratamiento de las Leucemias Agudas y Mielodisplásicas (CETLAM)",
+  "doi": null,
+  "authors": [
+   {
+    "name": "Montserrat Arnan",
+    "role": "Autora",
+    "affiliation": null
+   },
+   {
+    "name": "Joan Bargay",
+    "role": "Autor",
+    "affiliation": null
+   },
+   {
+    "name": "Marta Cervera",
+    "role": "Autora",
+    "affiliation": null
+   },
+   {
+    "name": "Marina Díaz-Beyá",
+    "role": "Autora",
+    "affiliation": null
+   },
+   {
+    "name": "María Antonia Durán",
+    "role": "Autora",
+    "affiliation": null
+   },
+   {
+    "name": "Antoni García",
+    "role": "Autor",
+    "affiliation": null
+   },
+   {
+    "name": "Sara García",
+    "role": "Autora",
+    "affiliation": null
+   },
+   {
+    "name": "Marta Gómez",
+    "role": "Autora",
+    "affiliation": null
+   },
+   {
+    "name": "Cristina Motlló",
+    "role": "Autora",
+    "affiliation": null
+   },
+   {
+    "name": "Guadalupe Oñate",
+    "role": "Autora",
+    "affiliation": null
+   },
+   {
+    "name": "Olga Salamero",
+    "role": "Autora",
+    "affiliation": null
+   },
+   {
+    "name": "María del Mar Tormo",
+    "role": "Autora y coordinadora",
+    "affiliation": "Hospital Clínico Universitario de Valencia, Servicio de Hematología Clínica"
+   },
+   {
+    "name": "Ferran Vall-llovera Calmet",
+    "role": "Autor y coordinador",
+    "affiliation": "Hospital Universitari Mútua Terrassa, Servei d´ Hematologia Clínica"
+   },
+   {
+    "name": "Susana Vives Polo",
+    "role": "Autora y coordinadora",
+    "affiliation": "ICO - Hospital Germans Trias i Pujol, Servei d´ Hematologia Clínica"
+   }
+  ],
+  "year": 2024,
+  "version": "12 de septiembre de 2024",
+  "language": "es",
+  "audience": "clinician",
+  "specialty": "Hematología Clínica",
+  "jurisdiction": null,
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "La guía orienta el tratamiento asistencial con Venetoclax y Azacitidina en pacientes con LMA de diagnóstico reciente, de novo o secundaria, que no pueden recibir quimioterapia intensiva. Abarca la valoración basal y de fragilidad, la administración y los ajustes del tratamiento, la prevención del SLT y de infecciones, y el manejo de citopenias y otras toxicidades. También establece la evaluación de respuesta y EMR, el seguimiento, los criterios de suspensión y las consideraciones para pacientes de edad avanzada o con insuficiencia renal o hepática.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "leucemia mieloblástica aguda (LMA)",
+   "LMA de novo",
+   "LMA secundaria"
+  ],
+  "care_settings": [
+   "Atención ambulatoria con seguimiento hematológico",
+   "Hospital de día de Onco-Hematología",
+   "Hospitalización de Hematología",
+   "Centro de referencia para leucemias agudas",
+   "Administración domiciliaria de Azacitidina s.c. a partir del segundo ciclo cuando exista un circuito habilitado"
+  ],
+  "target_population": [
+   "Pacientes con LMA de novo o secundaria sin tratamiento previo y no candidatos a quimioterapia intensiva; quedan excluidos los pacientes con LMA con t(15;17), leucemia aguda (LA) bifenotípica o crisis blástica de leucemia mieloide crónica.",
+   "Pacientes mayoritariamente de edad avanzada, cuya estrategia terapéutica debe individualizarse según su fragilidad y no únicamente por la edad cronológica.",
+   "Pacientes con insuficiencia renal o insuficiencia hepática que requieren consideraciones específicas para el tratamiento."
+  ],
+  "therapeutic_areas": [
+   "Venetoclax con Azacitidina",
+   "Inducción",
+   "Tratamiento hasta progresión",
+   "Citorreducción con Hidroxiurea o Ara-C",
+   "Profilaxis del síndrome de lisis tumoral (SLT)",
+   "Profilaxis antiinfecciosa",
+   "Tratamiento antiemético",
+   "Soporte transfusional",
+   "Uso de G-CSF",
+   "Ajuste de dosis por interacciones farmacológicas y toxicidad",
+   "Tratamiento de rescate",
+   "Soporte paliativo"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Síndrome de lisis tumoral (SLT)",
+    "associated_therapies": [
+     "Venetoclax"
+    ],
+    "incidence": null,
+    "recognition": [
+     "El riesgo aumenta con leucocitos elevados, LDH elevada, blastos circulantes, insuficiencia renal, ácido úrico elevado y deshidratación.",
+     "La afectación medular leucémica elevada también constituye un factor de riesgo.",
+     "La valoración analítica comprende equilibrio venoso, potasio, lactato deshidrogenasa (LDH), ácido úrico, fósforo, calcio y creatinina.",
+     "Las mutaciones NPM1, IDH1/2 se vinculan a mayor riesgo por una mayor sensibilidad a la inhibición de BCL2."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Antes de iniciar Venetoclax debe evaluarse el riesgo de SLT, corregirse las alteraciones bioquímicas y establecerse la profilaxis, el ajuste de dosis y la vigilancia analítica.",
+     "Se recomienda iniciar Venetoclax con leucocitos <25x109/L. Si los leucocitos son >25x109/L, se requiere citorreducción previa con Hidroxiurea o Ara-C. En presencia de NPM1, IDH1/2, se recomienda valorar una citorreducción superior, hasta <10x109/L.",
+     "Todos los pacientes deben recibir hidratación adecuada y agentes antihiperuricémicos antes del C1D1 y durante el ajuste de dosis.",
+     "Realizar controles bioquímicos antes de la dosis, de 6 a 8 horas después de cada nueva escalada y 24 horas después de alcanzar la dosis final.",
+     "En pacientes con factores de riesgo deben considerarse controles analíticos adicionales, una dosis inicial menor de Venetoclax e incluso hospitalización.",
+     "Durante el C1 se prefiere administrar Venetoclax por la noche (00:00h), de modo que la analítica matutina permita el control 8 horas post-administración.",
+     "Durante el ramp-up (D1-D5), realizar vigilancia clínica y analítica cada 24 horas durante la primera semana, incluyendo hemograma y bioquímica con función hepática, renal y parámetros de SLT.",
+     "En insuficiencia renal se recomienda vigilancia clínica y analítica exhaustiva, especialmente durante los primeros ciclos.",
+     "La insuficiencia renal, la leucocitosis franca y las dificultades logísticas o de soporte familiar pueden justificar ingreso durante el ramp-up, con alta al finalizar si no aparecen incidencias."
+    ],
+    "dose_modifications": "Debe efectuarse un escalado inicial de Venetoclax y ajustar su dosis ante inhibidores moderados o potentes de CYP3A. Sin inhibidor de CYP3A: día 1, 1 comprimido de 100 mg; día 2, 2 comprimidos de 100 mg; día 3 y posteriores, 4 comprimidos de 100 mg, por vía oral una vez al día. Con inhibidor moderado: día 1, 1 comprimido de 50 mg; día 2, 1 comprimido de 100 mg; día 3 y posteriores, 2 comprimidos de 100 mg, por vía oral una vez al día. Con inhibidor potente: día 1, 1 comprimido de 10 mg; día 2, 2 comprimidos de 10mg; día 3, 1 comprimido de 50 mg; día 4 y posteriores, 1 comprimido de 100 mg, por vía oral una vez al día. En pacientes con riesgo de SLT debe considerarse reducir la dosis inicial."
+   },
+   {
+    "event": "Citopenias, incluidas neutropenia, trombopenia y anemia",
+    "associated_therapies": [
+     "Azacitidina",
+     "Venetoclax"
+    ],
+    "incidence": "Con Azacitidina y Venetoclax se describen acontecimientos hematológicos en prácticamente todos los pacientes, en la mayoría con grado igual o superior a 3, especialmente durante los primeros ciclos. En VIALE-A, el 42% de los pacientes presentaron neutropenia.",
+    "recognition": [
+     "Las toxicidades hematológicas se enumeran, por frecuencia, como trombopenia, neutropenia, neutropenia febril y anemia.",
+     "Debe controlarse el hemograma durante todo el tratamiento.",
+     "El aspirado medular del D22 (+/-4) del primer ciclo debe valorar porcentaje de blastos y celularidad para distinguir citopenia relacionada con persistencia de leucemia de citopenia tras respuesta.",
+     "En remisión, las citopenias nuevas o persistentes/prolongadas (> de una semana) deben motivar la consideración de un aspirado medular.",
+     "Si no se produce recuperación hemoperiférica tras 2-3 semanas de citopenias después de suspender la medicación, se recomienda repetir el estudio medular."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Neutropenia grado 4 sin evaluación de respuesta o sin RC, RCi, RCh, MFLS ni médula ósea en aplasia sin blastos",
+      "actions": "No se recomienda G-CSF profiláctico. Debe mantenerse venetoclax, comenzar el C2 y reevaluar después de ese ciclo."
+     },
+     {
+      "severity": "Blastos medulares ≥ 5% tras el C1",
+      "actions": "Comenzar el C2 el día 29 aunque no exista recuperación hematológica, al atribuirse esta situación a la leucemia. Si la infiltración no explica la falta de recuperación, puede individualizarse la suspensión de Venetoclax y el retraso del ciclo siguiente."
+     },
+     {
+      "severity": "Respuesta alcanzada con neutropenia o trombopenia grado 4",
+      "actions": "Interrumpir Venetoclax hasta recuperar al menos 0,5 x 109/L neutrófilos y 50 x 109/L plaquetas, preferiblemente 1 x 109/L neutrófilos y 100 x 109/L plaquetas. Se recomienda G-CSF en pacientes que han respondido para acortar la neutropenia. Los estudios citados indican que su uso en remisión no afecta a la tasa de respuesta ni a la SG."
+     },
+     {
+      "severity": "Citopenias grado 4 con ausencia de leucemia morfológica en médula ósea (<5% blastos, aplasia medular secundaria)",
+      "actions": "Suspender Venetoclax y diferir el C2 hasta neutrófilos >0,5x109/L, idealmente > 1,0 x109/L, y plaquetas >50x109/L, idealmente 100x109/L. Pueden utilizarse G-CSF para reducir los días de neutropenia."
+     },
+     {
+      "severity": "Primera neutropenia grado 4 en el día 28 del ciclo en un paciente con respuesta",
+      "actions": "Suspender Venetoclax hasta recuperación a < G2, controlar semanalmente el hemograma y añadir G-CSF diario o a días alternos hasta la recuperación."
+     },
+     {
+      "severity": "Citopenias sin repercusión clínica",
+      "actions": "Por sí solas no obligan al ingreso; la guía distingue esta situación de la presencia de fiebre o insuficiencia cardíaca congestiva."
+     },
+     {
+      "severity": "Citopenias grado 4 persistentes pese a los ajustes previos",
+      "actions": "Debe ampliarse el intervalo entre ciclos, por ejemplo cada 5 semanas, y/o añadirse G-CSF profiláctico."
+     }
+    ],
+    "prevention": [
+     "Realizar hemograma y bioquímica básica al menos mensualmente durante el tratamiento, con controles más frecuentes según la fase, el estado clínico y las necesidades transfusionales.",
+     "Tras alcanzar respuesta, se recomienda utilizar G-CSF para reducir la duración de la neutropenia."
+    ],
+    "dose_modifications": "Después de recuperar las citopenias en pacientes con respuesta, intentar conservar la duración inicial de Venetoclax, por ejemplo 28 ó 21 días. Si las citopenias se prolongan más de una semana en remisión o reaparecen en ciclos sucesivos, reducir la exposición una semana: de 28 días a 21 días; de 21 días a 14 días; de 14 días a 7 días. Si tras reducir Venetoclax reaparecen citopenias grado 4 superiores a 7 días, pueden considerarse reducciones de Azacitidina a partir del 3er ciclo según ficha técnica: reducción en un 50% con celularidad medular entre 15% y 50%, y en un 33% con celularidad <15%. Otra posibilidad es reducir Azacitidina a 5 días en lugar de 7. La guía también recomienda reducir Azacitidina tras el 3er ciclo si persisten citopenias pese a disminuir Venetoclax y añadir G-CSF. Las citopenias graves prolongadas durante más de 42 días, pese a los ajustes de Venetoclax hasta un mínimo de 7 días consecutivos, los ajustes de Azacitidina, G-CSF y mayores descansos, constituyen un criterio para suspender el tratamiento en pacientes con respuesta."
+   },
+   {
+    "event": "Náuseas, estreñimiento, diarrea y vómitos",
+    "associated_therapies": [
+     "Azacitidina",
+     "Venetoclax"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Se describen como los acontecimientos no hematológicos gastrointestinales destacados de la combinación."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Las pautas con Azacitidina deben incorporar obligatoriamente Ondansetrón u otro antiemético.",
+     "Como premedicación se recomienda Ondansetrón 8 mg vo una hora antes de Azacitidina."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Reacción cutánea y del tejido subcutáneo en el lugar de inyección",
+    "associated_therapies": [
+     "Azacitidina"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Reacción localizada en la zona de punción."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Alternar los lugares de inyección subcutánea entre muslo, abdomen y parte superior del brazo, manteniendo al menos 2,5 cm respecto al punto anterior.",
+     "Puede utilizarse la vía intravenosa cuando la subcutánea no resulte conveniente."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Toxicidad renal y alteraciones de bicarbonato sérico, creatinina o ácido úrico",
+    "associated_therapies": [
+     "Azacitidina",
+     "Venetoclax"
+    ],
+    "incidence": null,
+    "recognition": [
+     "La guía describe toxicidad renal con menor frecuencia con cada uno de los fármacos.",
+     "Para Azacitidina se contemplan descensos inexplicados del bicarbonato sérico a menos de 20 mmol/L.",
+     "También se contemplan aumentos inexplicados de creatinina sérica o ácido úrico en sangre igual o superior a 2 veces los valores iniciales y al límite superior de la normalidad."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Insuficiencia renal",
+      "actions": "Venetoclax no requiere ajuste de dosis por insuficiencia renal, pero exige vigilancia clínica y analítica exhaustiva para reducir el riesgo de SLT, especialmente al principio."
+     },
+     {
+      "severity": "Insuficiencia renal grave",
+      "actions": "Utilizar Venetoclax únicamente cuando el beneficio supere al riesgo. La guía señala que los ensayos excluyeron a pacientes con filtrado glomerular < 30ml/min y considera poco probable una eliminación significativa por diálisis."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "Con Azacitidina, si el bicarbonato sérico desciende de forma inexplicada a menos de 20 mmol/L, reducir en un 50% la dosis del siguiente ciclo. Ante un aumento inexplicado de creatinina sérica o ácido úrico en sangre igual o superior a 2 veces los valores iniciales y al límite superior de la normalidad, retrasar el ciclo siguiente hasta normalización o retorno al valor basal y reducir en un 50% la dosis de ese ciclo."
+   },
+   {
+    "event": "Toxicidad hepática",
+    "associated_therapies": [
+     "Azacitidina",
+     "Venetoclax"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Se describe toxicidad hepática con menor frecuencia con cada uno de los fármacos.",
+     "Con Azacitidina, valorar los aumentos ≥ 2 de los enzimas de citolisis y/o colestasis que aparezcan después del inicio y no se expliquen por otras causas."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Insuficiencia hepática moderada",
+      "actions": "Intensificar la vigilancia de toxicidad por Venetoclax al inicio y durante el ajuste de dosis."
+     },
+     {
+      "severity": "Tumores hepáticos malignos avanzados",
+      "actions": "Azacitidina está contraindicada."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "No se recomienda ajustar Venetoclax en insuficiencia hepática leve o moderada. En insuficiencia hepática grave (Child Pugh C), se recomienda reducir la dosis al menos un 50%. Azacitidina no precisa una modificación específica de la dosis inicial por insuficiencia hepática; si aparecen aumentos ≥ 2 de los enzimas de citolisis y/o colestasis sin otra explicación, individualizar el retraso o la modificación de dosis."
+   },
+   {
+    "event": "Toxicidad hematológica y no hematológica relacionada con interacciones farmacológicas",
+    "associated_therapies": [
+     "Venetoclax"
+    ],
+    "incidence": null,
+    "recognition": [
+     "El metabolismo de Venetoclax por CYP3A obliga a revisar los tratamientos concomitantes, especialmente quinolonas, macrólidos y azoles.",
+     "Entre los inhibidores potentes de CYP3A se citan Itraconazol, Ketoconazol, Posaconazol, Voriconazol, Claritromicina y Ritonavir.",
+     "Entre los inhibidores moderados de CYP3A se citan Ciprofloxacino, Diltiazem, Eritromicina, Fluconazol, Isavuconazol y Verapamilo.",
+     "Venetoclax también presenta interacciones con inhibidores de P-gp."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Administración concomitante de inhibidores de P-gp",
+      "actions": "La ficha técnica desaconseja la combinación. Si no existe alternativa terapéutica, la guía recomienda ajustar Venetoclax al 50% y vigilar estrechamente la toxicidad."
+     }
+    ],
+    "prevention": [
+     "Revisar la medicación con el Servicio de Farmacia y consultar las guías de interacciones, incluida https://cancer-druginteractions.org/checker.",
+     "Indicar al paciente que consulte con su médico antes de consumir productos de parafarmacia o herboristería.",
+     "En personas de edad avanzada no se requiere un ajuste específico por edad, pero debe revisarse la polifarmacia para detectar inhibidores de CYP3A o P-gp."
+    ],
+    "dose_modifications": "Ajustar Venetoclax cuando se utilice con inhibidores moderados o potentes de CYP3A. Recuperar la dosis previa de Venetoclax de 2 a 3 días después de retirar el inhibidor de CYP3A. Con inhibidores de P-gp, ajustar Venetoclax al 50%. La guía señala que los antivíricos y antibióticos usados más habitualmente en profilaxis no requieren ajuste, aunque exige revisar las interacciones de cualquier medicación concomitante."
+   },
+   {
+    "event": "Toxicidad hematológica o extra-hematológica persistente",
+    "associated_therapies": [
+     "Azacitidina",
+     "Venetoclax"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Toxicidad mayor a grado 3 que persiste más allá de 42 días pese a los ajustes de ambos fármacos y las medidas de soporte."
+    ],
+    "grading": "CTCAE v5.0, 2017",
+    "management": [
+     {
+      "severity": "Toxicidad hematológica o extra-hematológica mayor a grado 3 persistente más allá de 42 días",
+      "actions": "Constituye un criterio de suspensión si persiste pese a los ajustes de dosis de ambos fármacos y al soporte habitual; debe individualizarse la valoración riesgo / beneficio."
+     }
+    ],
+    "prevention": [
+     "Venetoclax debe iniciarlo y supervisarlo un hematólogo con experiencia en leucemia aguda.",
+     "En general, no se recomienda este tratamiento en Hospitales Comarcales sin hospitalización de Hematología ni especialista en Hematología Clínica localizable, especialmente en los primeros ciclos, antes de alcanzar RC y establecer la dosis.",
+     "El tratamiento ambulatorio requiere hospital de día con hidratación durante el ramp-up, consultas cada 24-48h durante ese período y al menos semanales en el C1, circuito de urgencias hematológicas y Hematología de guardia presencial o localizable al menos durante los primeros ciclos.",
+     "Si el centro no reúne estas condiciones, debe valorar la derivación al centro de referencia para los primeros ciclos o el ingreso durante el primer ciclo para controles seriados, con continuación ambulatoria una vez descartadas complicaciones.",
+     "Si existe administración domiciliaria de Azacitidina s.c., se recomienda comenzarla a partir del segundo ciclo, tras comprobar tolerancia y ausencia de reacciones adversas durante el primero."
+    ],
+    "dose_modifications": "El tratamiento debe mantenerse hasta progresión o toxicidad inaceptable."
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": "Profilaxis del síndrome de lisis tumoral (SLT)",
+    "recommendation": "Antes de Venetoclax se recomienda un recuento de leucocitos <25x109/L. Si es >25x109/L, realizar citorreducción con Hidroxiurea o Ara-C. En leucemias con NPM1, IDH1/2, valorar una citorreducción superior hasta <10x109/L.",
+    "target_population": "Pacientes que van a iniciar Venetoclax, con medidas de citorreducción según leucocitos y mutaciones.",
+    "duration": "Antes del inicio de Venetoclax."
+   },
+   {
+    "type": "Profilaxis del síndrome de lisis tumoral (SLT)",
+    "recommendation": "Proporcionar hidratación adecuada, por ejemplo 2-3 L de suero glucosalino o fisiológico 0,9% cada 24 horas, y Alopurinol o Rasburicasa según el riesgo. En casos seleccionados con riesgo previsible francamente bajo puede valorarse hidratación oral de 2-3L diarios.",
+    "target_population": "Todos los pacientes que inicien Venetoclax; la opción oral se limita a pacientes seleccionados de riesgo francamente bajo.",
+    "duration": "Antes del C1D1 y durante la fase de ajuste de dosis."
+   },
+   {
+    "type": "Profilaxis del síndrome de lisis tumoral (SLT)",
+    "recommendation": "Para 0-1 punto se indica hidratación > 2L/m2 VO o IV y Alopurinol 300 mg/12-24h vo, con posibilidad de añadir HCO3 1/6M /12h.",
+    "target_population": "Pacientes con 0-1 punto en la clasificación de riesgo de SLT.",
+    "duration": null
+   },
+   {
+    "type": "Profilaxis del síndrome de lisis tumoral (SLT)",
+    "recommendation": "Para 2-3 puntos se indica hidratación > 2L/m2 IV y Rasburicasa 0,2 mg/Kg en dosis única 4 horas antes del tratamiento.",
+    "target_population": "Pacientes con 2-3 puntos en la clasificación de riesgo de SLT.",
+    "duration": "Rasburicasa en dosis única 4 horas antes del tratamiento."
+   },
+   {
+    "type": "Profilaxis del síndrome de lisis tumoral (SLT)",
+    "recommendation": "Para 4-6 puntos se indica hidratación > 2L/m2 IV y Rasburicasa 0,2 mg/Kg durante 2-4 días; administrar la 1ª dosis 4 horas antes del tratamiento.",
+    "target_population": "Pacientes con 4-6 puntos en la clasificación de riesgo de SLT.",
+    "duration": "Rasburicasa durante 2-4 días, con la 1ª dosis 4 horas antes del tratamiento."
+   },
+   {
+    "type": "Profilaxis antiinfecciosa",
+    "recommendation": "Las recomendaciones ECIL citadas proponen plantear esquemas profilácticos similares a los empleados con terapia intensiva cuando se combina Venetoclax con HMA. La guía señala que no existe consenso sobre el tipo de profilaxis ni su duración.",
+    "target_population": "Pacientes con LMA tratados con Venetoclax en combinación con HMA.",
+    "duration": null
+   },
+   {
+    "type": "Profilaxis antifúngica",
+    "recommendation": "CETLAM recomienda administrarla con neutrófilos <0,5 x 109/L y retirarla en ciclos posteriores cuando la cifra se estabilice >0,5 x 109/L. Posaconazol es el único azol con indicación profiláctica; debe considerarse Isavuconazol en algunos pacientes por su inhibición moderada de CYP3A y su mejor perfil de seguridad respecto a Posaconazol, con menos interacciones y acortamiento del intervalo QTc. Ajustar Venetoclax según la interacción.",
+    "target_population": "Pacientes con neutrófilos <0,5 x 109/L. Como criterio general, la guía describe el uso de profilaxis con neutropenia grave (< 0,5 x 109/L) de duración prevista mayor de 7 días.",
+    "duration": "Retirar en ciclos sucesivos cuando los neutrófilos se estabilicen >0,5 x 109/L."
+   },
+   {
+    "type": "Profilaxis antibiótica",
+    "recommendation": "Valorar profilaxis con neutropenia <0,5 x 109/L, preferiblemente con Levofloxacino por la ausencia de interacciones. La evidencia no permite una recomendación general a favor ni en contra de la profilaxis antibiótica, por lo que también deben seguirse las recomendaciones del centro.",
+    "target_population": "Pacientes con neutropenia <0,5 x 109/L.",
+    "duration": null
+   },
+   {
+    "type": "Profilaxis antivírica",
+    "recommendation": "No existe evidencia a favor ni en contra de Aciclovir durante el tratamiento. Valorar su administración en los primeros ciclos según la inmunosupresión y la práctica habitual del centro.",
+    "target_population": "Pacientes en tratamiento, individualizando según su inmunosupresión.",
+    "duration": "Valorar durante los primeros ciclos."
+   },
+   {
+    "type": null,
+    "recommendation": "Las pautas de Azacitidina deben incluir obligatoriamente Ondansetrón u otro antiemético. Se recomienda Ondansetrón 8 mg vo una hora antes de administrar Azacitidina.",
+    "target_population": "Pacientes que reciben Azacitidina.",
+    "duration": "Antes de la administración de Azacitidina."
+   },
+   {
+    "type": "G-CSF profiláctico",
+    "recommendation": "Su uso depende de la respuesta de la enfermedad. No se recomienda con neutropenia grado 4 si la respuesta no se ha evaluado o no se cumple ningún criterio de respuesta. Se recomienda G-CSF tras respuesta para reducir la duración de la neutropenia; si persisten citopenias grado 4 pese a los ajustes, debe ampliarse el intervalo entre ciclos y/o añadirse G-CSF profiláctico.",
+    "target_population": "Pacientes con respuesta, definida como RC, RCi, RCh, MFLS o médula ósea en aplasia sin blastos, según la situación de citopenias.",
+    "duration": null
+   }
+  ],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "Sospecha de infección en un paciente con respuesta",
+    "prevention": null,
+    "management": "Suspender el tratamiento, iniciar inmediatamente un antimicrobiano empírico y utilizar factores de crecimiento cuando corresponda."
+   },
+   {
+    "pathogen_or_syndrome": "Neutropenia febril",
+    "prevention": "Aplicar las recomendaciones de profilaxis antiinfecciosa según neutropenia y situación de respuesta.",
+    "management": "En VIALE-A se comunicó fiebre neutropénica en el 39% de los pacientes. El meta-análisis citado de 8 estudios de Venetoclax en LMA o SMD encontró neutropenia febril en el 47%."
+   },
+   {
+    "pathogen_or_syndrome": "Neumonía",
+    "prevention": null,
+    "management": "En VIALE-A se comunicó neumonía en el 17% de los pacientes."
+   },
+   {
+    "pathogen_or_syndrome": "Infección fúngica invasiva",
+    "prevention": "En VIALE-A, sólo el 20% recibió profilaxis antifúngica; la tasa de infección fúngica invasiva fue similar con independencia del uso de inhibidores de CYP3A. La guía recomienda profilaxis antifúngica según la cifra de neutrófilos y ajuste de Venetoclax ante interacciones.",
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "Complicaciones infecciosas graves persistentes",
+    "prevention": null,
+    "management": "Las infecciones graves que obligan a ingresos persistentes pese a alcanzar respuesta completa tras el 2o ó 3er ciclo constituyen un criterio de suspensión por toxicidad inaceptable."
+   },
+   {
+    "pathogen_or_syndrome": "Sepsis",
+    "prevention": null,
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "Fascitis necrosante",
+    "prevention": null,
+    "management": null
+   }
+  ]
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "leucemia mieloblástica aguda (LMA)",
+   "synonyms": [
+    "LMA",
+    "leucemia mieloide aguda"
+   ],
+   "description": "La guía aborda la LMA de diagnóstico reciente, de novo o secundaria, sin tratamiento previo, en pacientes no candidatos a quimioterapia intensiva. Quedan excluidas la LMA con t(15;17), la leucemia aguda (LA) bifenotípica y la crisis blástica de leucemia mieloide crónica. La selección del tratamiento debe individualizarse según la fragilidad y no depender únicamente de la edad cronológica.",
+   "epidemiology": "La frecuencia de LMA aumenta con la edad; en el entorno descrito, la mediana de edad al diagnóstico es de 68 años. En pacientes de edad avanzada son más frecuentes la displasia trilineal, las alteraciones citogenéticas y moleculares desfavorables, las leucemias secundarias a tratamiento o a otras neoplasias mieloides y la resistencia a citostáticos. Las alteraciones asociadas a buen pronóstico son muy poco frecuentes en esta población.",
+   "clinical_presentation": "Los pacientes de edad avanzada presentan con frecuencia comorbilidades y peor tolerancia a la quimioterapia, con neutropenias prolongadas. Antes de comenzar el tratamiento puede existir neutropenia grado 3 ó 4. En los pacientes por encima de los 70 años, el pronóstico se considera muy desfavorable.",
+   "subtypes": [
+    {
+     "name": "LMA de novo",
+     "distinguishing_features": "Está incluida en la población de tratamiento cuando el diagnóstico es reciente, no se ha administrado tratamiento previo y el paciente no es candidato a quimioterapia intensiva."
+    },
+    {
+     "name": "LMA secundaria",
+     "distinguishing_features": "Está incluida en la población de tratamiento cuando no ha recibido tratamiento previo y el paciente no es candidato a quimioterapia intensiva. El documento menciona formas secundarias a tratamiento o a otras neoplasias mieloides entre las características desfavorables más frecuentes en pacientes de edad avanzada."
+    },
+    {
+     "name": "LMA de riesgo favorable",
+     "distinguishing_features": "Se distingue mediante la estratificación molecular y citogenética de la European LeukemiaNet (ELNet) 2022; el grupo CETLAM mantiene la recomendación de tratamiento intensivo tras valorar individualmente la elegibilidad."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Anamnesis",
+     "purpose": "Valorar comorbilidades, estado funcional, medicación habitual y fragilidad para fundamentar la no inclusión en tratamientos intensivos.",
+     "when_indicated": "Evaluación basal, 1-14 días antes del inicio del tratamiento.",
+     "interpretation": "Debe prestarse especial atención a las complicaciones médicas recientes, <3 meses, y/o descompensadas."
+    },
+    {
+     "test": "Bioquímica sérica",
+     "purpose": "Evaluar las comorbilidades y la función orgánica antes del tratamiento.",
+     "when_indicated": "Evaluación basal, 1-14 días antes del inicio del tratamiento.",
+     "interpretation": "Debe incluir función renal, hepática, uratos, calcio, fosfato y LDH."
+    },
+    {
+     "test": "ECG",
+     "purpose": "Evaluar las comorbilidades basales y, cuando proceda durante el tratamiento, posibles efectos adversos.",
+     "when_indicated": "Evaluación basal y monitorización de efectos adversos según las necesidades clínicas.",
+     "interpretation": null
+    },
+    {
+     "test": "MUGA o Ecocardiografía",
+     "purpose": "Determinar la fracción de eyección de ventrículo izquierdo.",
+     "when_indicated": "Evaluación basal, 1-14 días antes del inicio del tratamiento.",
+     "interpretation": null
+    },
+    {
+     "test": "Radiografía de tórax",
+     "purpose": "Completar la evaluación de comorbilidades.",
+     "when_indicated": "Evaluación basal, 1-14 días antes del inicio del tratamiento.",
+     "interpretation": null
+    },
+    {
+     "test": "Estudio medular con caracterización genética y molecular",
+     "purpose": "Definir el riesgo biológico y clasificar la LMA mediante la Clasificación pronóstica LMA según ELNet 2022, la Clasificación diagnóstica LMA según ICC 2022 y la Clasificación diagnóstica LMA según WHO 2022.",
+     "when_indicated": "En el diagnóstico y durante la evaluación basal.",
+     "interpretation": null
+    },
+    {
+     "test": "Hemograma con fórmula manual",
+     "purpose": "Identificar blastos en sangre periférica y contribuir a la evaluación del riesgo basal de SLT.",
+     "when_indicated": "Antes de iniciar el tratamiento.",
+     "interpretation": "El riesgo se valora junto con la carga leucémica medular, LDH, función renal, uratos y estado de hidratación."
+    },
+    {
+     "test": "Bioquímica sérica para evaluación de SLT",
+     "purpose": "Determinar el riesgo de SLT, detectar su aparición y corregir alteraciones previas al tratamiento.",
+     "when_indicated": "Antes de iniciar Venetoclax, antes de la dosis, de 6 a 8 horas después de cada nueva escalada de dosis y 24 horas después de alcanzar la dosis final.",
+     "interpretation": "Incluye equilibrio venoso, potasio, LDH, ácido úrico, fósforo, calcio y creatinina. Los pacientes con factores de riesgo pueden requerir controles adicionales."
+    },
+    {
+     "test": "Hemograma y bioquímica sérica con función hepática, renal y parámetros de SLT",
+     "purpose": "Monitorizar toxicidades, necesidades transfusionales y aparición de SLT.",
+     "when_indicated": "Durante el ramp-up (D1-D5), con seguimiento clínico y analítico cada 24 horas durante la primera semana.",
+     "interpretation": null
+    },
+    {
+     "test": "Aspirado de médula ósea",
+     "purpose": "Evaluar precozmente la respuesta mediante el porcentaje de blastos y la celularidad medular para ajustar la duración de Venetoclax y el inicio del siguiente ciclo.",
+     "when_indicated": "Día 22 (+/- 4 días) del ciclo 1.",
+     "interpretation": "En presencia de citopenias grado 4 y ausencia de leucemia morfológica, definida en este contexto por <5% blastos o aplasia medular secundaria, se suspende Venetoclax. Si los blastos son ≥ 5% tras el C1, se considera que la falta de recuperación hematológica puede deberse a la leucemia; debe individualizarse si la infiltración no explica las citopenias."
+    },
+    {
+     "test": "Aspirado de médula ósea",
+     "purpose": "Reevaluar el estado de la enfermedad ante falta de recuperación hematológica o citopenias durante la remisión.",
+     "when_indicated": "Si no hay recuperación hemoperiférica tras 2-3 semanas de citopenias después de suspender la medicación; también debe considerarse ante citopenias persistentes/prolongadas (> de una semana) o de nueva aparición durante la remisión.",
+     "interpretation": null
+    },
+    {
+     "test": "Aspirado medular y estudio de EMR",
+     "purpose": "Evaluar la respuesta al C2 y realizar una primera determinación de EMR.",
+     "when_indicated": "Día 28 del C2 (+/-7d), independientemente de que Venetoclax se administre 28 días, 21 días ó 14 días.",
+     "interpretation": "Constituye la evaluación post-inducción si no se había conseguido respuesta después del C1. El apartado de fases sitúa la reevaluación de los pacientes sin respuesta tras C1 al finalizar el C2 (C2D29), mientras que el calendario detallado la establece en el día 28 del C2 (+/-7d)."
+    },
+    {
+     "test": "Estudio de EMR por biología molecular",
+     "purpose": "Evaluar la EMR durante las reevaluaciones de la enfermedad.",
+     "when_indicated": "En pacientes con mutación en NPM1, t(8;21) o inv(16).",
+     "interpretation": null
+    },
+    {
+     "test": "Citometría de flujo multiparamétrica",
+     "purpose": "Determinar la EMR.",
+     "when_indicated": "En las demás LMA, sin los marcadores señalados para seguimiento molecular.",
+     "interpretation": null
+    },
+    {
+     "test": "Evaluación de respuesta según ELN2022",
+     "purpose": "Clasificar la respuesta al tratamiento.",
+     "when_indicated": "En las evaluaciones de eficacia.",
+     "interpretation": "Para las decisiones de manejo de citopenias, el documento contempla RC, RCi, RCh, MFLS o médula ósea en aplasia sin blastos."
+    },
+    {
+     "test": "Evaluación clínica, analítica y de médula ósea con nuevo perfil citogenético y molecular",
+     "purpose": "Reevaluar la enfermedad y valorar opciones de terapia dirigida en ensayos clínicos o en la práctica asistencial, si están disponibles.",
+     "when_indicated": "Ante recaída o progresión.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "NPM1",
+     "technique": "Biología molecular.",
+     "clinical_significance": "La mutación permite seguimiento de EMR por biología molecular. El documento también la vincula con mayor riesgo de SLT por mayor sensibilidad a la inhibición de BCL2, por lo que recomienda valorar una citorreducción superior (<10x109/L) antes de Venetoclax."
+    },
+    {
+     "marker": "t(8;21)",
+     "technique": "Biología molecular para el seguimiento de EMR.",
+     "clinical_significance": "Su presencia determina el uso de biología molecular para estudiar la EMR en las reevaluaciones."
+    },
+    {
+     "marker": "inv(16)",
+     "technique": "Biología molecular para el seguimiento de EMR.",
+     "clinical_significance": "Su presencia determina el uso de biología molecular para estudiar la EMR en las reevaluaciones."
+    },
+    {
+     "marker": "IDH1/2",
+     "technique": null,
+     "clinical_significance": "Las mutaciones se relacionan con mayor riesgo de SLT por mayor sensibilidad a la inhibición de BCL2; se recomienda valorar una citorreducción superior (<10x109/L) antes de Venetoclax."
+    },
+    {
+     "marker": "t(15;17)",
+     "technique": null,
+     "clinical_significance": "La LMA con esta alteración queda excluida de la población a tratar siguiendo la guía."
+    },
+    {
+     "marker": "t(1;17)(q42.3;q21.2)/IRF2BP2::RARA",
+     "technique": null,
+     "clinical_significance": "Figura entre las alteraciones incluidas en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(5;17)(q35.1;q21.2)/NPM1::RARA",
+     "technique": null,
+     "clinical_significance": "Figura entre las alteraciones incluidas en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(11;17)(q23.2;q21.2)/ZBTB16::RARA",
+     "technique": null,
+     "clinical_significance": "Figura entre las alteraciones incluidas en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "cryptic inv(17q) or del(17) (q21.2q21.2)/STAT5B::RARA, STAT3::RARA",
+     "technique": null,
+     "clinical_significance": "Las notas de la Clasificación diagnóstica LMA según ICC 2022 incluyen estas alteraciones."
+    },
+    {
+     "marker": "TBL1XR1 (3q26.3)",
+     "technique": null,
+     "clinical_significance": "Se menciona como uno de los genes que rara vez presentan reordenamientos con RARA en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "FIP1L1 (4q12)",
+     "technique": null,
+     "clinical_significance": "Se menciona como uno de los genes que rara vez presentan reordenamientos con RARA en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "BCOR (Xp11.4)",
+     "technique": null,
+     "clinical_significance": "Se menciona como uno de los genes que rara vez presentan reordenamientos con RARA en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(4;11)(q21.3;q23.3)/AFF1::KMT2A",
+     "technique": null,
+     "clinical_significance": "Está incluida en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(6;11)(q27;q23.3)/AFDN::KMT2A",
+     "technique": null,
+     "clinical_significance": "Está incluida en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(10;11)(p12.3;q23.3)/MLLT10::KMT2A",
+     "technique": null,
+     "clinical_significance": "Está incluida en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(10;11)(q21.3;q23.3)/TET1::KMT2A",
+     "technique": null,
+     "clinical_significance": "Está incluida en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(11;19) (q23.3; p13.1)/KMT2A::ELL",
+     "technique": null,
+     "clinical_significance": "Está incluida en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(11;19)(q23.3;p13.3)/KMT2A::MLLT1",
+     "technique": null,
+     "clinical_significance": "Las notas de la Clasificación diagnóstica LMA según ICC 2022 señalan que aparece predominantemente en lactantes y niños."
+    },
+    {
+     "marker": "t(2;3)(p11_23;q26.2)/MECOM::?",
+     "technique": null,
+     "clinical_significance": "Está incluida en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(3;8)(q26.2;q24.2)/MYC,MECOM",
+     "technique": null,
+     "clinical_significance": "Está incluida en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(3;12)(q26.2;p13.2)/ETV6::MECOM",
+     "technique": null,
+     "clinical_significance": "Está incluida en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "t(3;21)(q26.2;q22.1)/MECOM::RUNX1",
+     "technique": null,
+     "clinical_significance": "Está incluida en las notas de la Clasificación diagnóstica LMA según ICC 2022."
+    },
+    {
+     "marker": "BCR::ABL1",
+     "technique": null,
+     "clinical_significance": "Las notas de la Clasificación diagnóstica LMA según ICC 2022 indican que la categoría MDS/AML no se emplea para AML con BCR::ABL1 por su solapamiento con la progresión de CML, BCR::ABL1-positive."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "European LeukemiaNet (ELNet) 2022",
+     "components": [
+      "Estratificación molecular.",
+      "Estratificación citogenética."
+     ],
+     "risk_groups": [
+      {
+       "group": "Riesgo pronóstico favorable",
+       "criteria": "Clasificación molecular y citogenética favorable según European LeukemiaNet (ELNet) 2022.",
+       "expected_outcome": "El documento señala que algunos de estos pacientes pueden curarse con tratamiento intensivo, con probabilidades aceptables de SG y SLE."
+      }
+     ],
+     "interpretation": "Se utiliza para establecer el riesgo biológico de la LMA y orientar la selección terapéutica."
+    },
+    {
+     "name": "HCT-CI",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "El índice de comorbilidad de Sorror se utiliza para objetivar las comorbilidades y apoyar la evaluación individual de elegibilidad para quimioterapia intensiva. En la evaluación basal también se cita como HCTI-CI."
+    },
+    {
+     "name": "Criterios de Ferrara",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Se emplean junto con la valoración de comorbilidades para decidir individualmente la elegibilidad para tratamiento intensivo."
+    },
+    {
+     "name": "Valoración Geriátrica Integral (VGI)",
+     "components": [
+      "Evaluación multidimensional y multidisciplinar mediante exploraciones validadas.",
+      "Valoración de las condiciones biológicas y funcionales del paciente.",
+      "Evaluación del entorno y de aspectos vitales que pueden influir en la tolerancia y respuesta al tratamiento.",
+      "Plan de intervenciones geriátricas de optimización y soporte, con seguimiento durante el tratamiento."
+     ],
+     "risk_groups": [],
+     "interpretation": "Se considera la referencia para clasificar la fragilidad. Tiene capacidad predictiva de toxicidad y de pronóstico no dependiente del cáncer y apoya las decisiones terapéuticas multidisciplinares. Las herramientas abreviadas no sustituyen sus beneficios."
+    },
+    {
+     "name": "VES-13",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Herramienta validada de cribado de fragilidad en pacientes oncológicos para diferenciar a quienes pueden seguir un manejo habitual de quienes requieren valoración geriátrica."
+    },
+    {
+     "name": "G8",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Herramienta validada de cribado de fragilidad en pacientes oncológicos que ayuda a identificar la necesidad de valoración geriátrica."
+    },
+    {
+     "name": "GAH",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Escala de valoración global incluida entre las evaluaciones geriátricas basales para ajustar el tratamiento a la situación integral del paciente."
+    },
+    {
+     "name": "ECOG",
+     "components": [
+      "Estado funcional."
+     ],
+     "risk_groups": [],
+     "interpretation": "Se incluye en la evaluación funcional basal."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Durante el ramp-up (D1-D5), el seguimiento clínico y analítico se realiza cada 24 horas durante la primera semana. Entre D6-D22 se efectúa semanalmente o con mayor frecuencia según la situación individual. Se evalúa la médula en el día 22 del C1 (+/-4d). En el C2 se recomienda hemograma y bioquímica sérica completa en D1, controles clínicos y analíticos 1-2 veces por semana y aspirado medular en el día 28 (+/-7d); el apartado de fases sitúa la evaluación de pacientes sin respuesta tras C1 en C2D29. Desde C3, se realizan hemograma y bioquímica sérica completa en D1 y controles adicionales según la situación clínica y los requerimientos transfusionales. Durante el primer año se evalúan médula y EMR después de los ciclos 4, 6, 9 y 12. Desde el segundo año se mantienen los controles en D1 y la evaluación medular con EMR cada tres meses o según la evolución. El apartado de fases resume las evaluaciones tras alcanzar RC como cada 2 ciclos durante el primer semestre y cada 3 meses posteriormente, o antes si lo justifican los datos clínicos y/o analíticos. Durante el tratamiento se indican hemograma y bioquímica básica al menos mensualmente. Ante recaída o progresión, el seguimiento clínico y analítico debe ser como mínimo semanal hasta decidir tratamiento de rescate o soporte.",
+    "recommended_tests": [
+     "Evaluación clínica de toxicidades, infecciones y necesidades de soporte transfusional.",
+     "Hemograma durante todo el tratamiento.",
+     "Bioquímica sérica con función renal y hepática.",
+     "Parámetros bioquímicos de SLT durante el inicio y el ajuste de dosis de Venetoclax.",
+     "Aspirado medular con porcentaje de blastos y celularidad.",
+     "EMR por biología molecular en presencia de mutación en NPM1, t(8;21) o inv(16).",
+     "EMR por citometría de flujo multiparamétrica en las demás LMA.",
+     "Nuevo estudio citogenético y molecular ante recaída o progresión.",
+     "Hemograma semanal hasta la recuperación cuando aparece por primera vez neutropenia grado 4 en el día 28 del ciclo en un paciente con respuesta."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "El tratamiento se mantiene hasta progresión o toxicidad inaceptable. La ausencia de respuesta tras 2 ciclos constituye un criterio de suspensión, aunque puede individualizarse hasta un máximo de 4 ciclos según las toxicidades. También se contempla suspender ante respuesta parcial mantenida tras 6 ciclos sin beneficio clínico ni mejoría o ausencia de requerimiento transfusional. En la recaída o progresión deben valorarse terapia dirigida, ensayos clínicos, rescate o soporte, así como la necesidad de contactar con el equipo de soporte paliativo."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "LMA de riesgo favorable",
+   "synonyms": [],
+   "description": "Subgrupo definido mediante la estratificación molecular y citogenética de la European LeukemiaNet (ELNet) 2022. A diferencia de la población general de edad avanzada descrita, puede obtener curación con tratamiento intensivo. CETLAM recomienda mantener esta alternativa tras evaluar individualmente la elegibilidad.",
+   "epidemiology": "Las alteraciones de buen pronóstico tienen una frecuencia muy baja entre los pacientes de edad avanzada.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Estudio molecular y citogenético",
+     "purpose": "Identificar la categoría favorable según European LeukemiaNet (ELNet) 2022.",
+     "when_indicated": "En la evaluación diagnóstica y la selección de la estrategia terapéutica.",
+     "interpretation": "La clasificación favorable apoya la consideración de tratamiento intensivo, previa evaluación individual de elegibilidad."
+    },
+    {
+     "test": "Evaluación individual mediante HCT-CI y Criterios de Ferrara",
+     "purpose": "Objetivar las condiciones del paciente para determinar si puede recibir tratamiento intensivo.",
+     "when_indicated": "Antes de elegir entre tratamiento intensivo y no intensivo.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "European LeukemiaNet (ELNet) 2022",
+     "components": [
+      "Estratificación molecular.",
+      "Estratificación citogenética."
+     ],
+     "risk_groups": [
+      {
+       "group": "Riesgo pronóstico favorable",
+       "criteria": "Asignación a riesgo favorable según la estratificación molecular y citogenética de European LeukemiaNet (ELNet) 2022.",
+       "expected_outcome": "En el análisis CETLAM de pacientes con LMA de riesgo favorable (n=34), la SG al año fue del 32% (IC95% 8-56%) con tratamiento no-intensivo (CETLAM2016, n=17), frente al 94% (IC95% 83-100%) con tratamiento intensivo (CETLAM2012, n=17), con p<0,001."
+      }
+     ],
+     "interpretation": "Los resultados del análisis CETLAM sustentan que el grupo continúe recomendando la alternativa intensiva en estos pacientes, con evaluación individual de su elegibilidad."
+    },
+    {
+     "name": "HCT-CI",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Apoya la valoración objetiva de elegibilidad para tratamiento intensivo."
+    },
+    {
+     "name": "Criterios de Ferrara",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Apoyan la valoración objetiva de elegibilidad para tratamiento intensivo."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "therapies_index": [
+  {
+   "name": "VENAZA",
+   "type": "regimen",
+   "components": [
+    "Venetoclax",
+    "Azacitidina"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "LMA de diagnóstico reciente, de novo o secundaria, sin tratamiento previo, en pacientes no tributarios de quimioterapia intensiva. Se excluyen LMA con t(15;17), LA bifenotípica y crisis blástica de leucemia mieloide crónica."
+   ],
+   "administration": "Combina Venetoclax oral con Azacitidina sc o iv. Azacitidina se administra a 75 mg/m² los días 1-7 de cada ciclo de 28 días; se admite la pauta 5-2-2. Venetoclax requiere escalado inicial y ajuste según interacciones, respuesta y toxicidad. Continuar hasta progresión o toxicidad inaceptable. El tratamiento debe iniciarlo y supervisarlo un hematólogo con experiencia en leucemia aguda. Puede realizarse ambulatoriamente con los recursos asistenciales indicados por la guía; algunos pacientes requieren hospitalización durante el ramp-up.",
+   "key_toxicities": [
+    "Toxicidad hematológica en prácticamente todos los pacientes, en la mayoría de grado igual o superior a 3, principalmente durante los primeros ciclos; por frecuencia: trombopenia, neutropenia, neutropenia febril y anemia.",
+    "Náuseas, estreñimiento, diarrea y vómitos.",
+    "Hipocalemia, edema periférico, pirexia, fatiga y anorexia.",
+    "Infecciones, especialmente neumonía, y sepsis.",
+    "El ensayo VIALE-A comunicó neutropenia en el 42%, fiebre neutropénica en el 39% y neumonía en el 17%."
+   ],
+   "monitoring": [
+    "Evaluación basal 1-14 días antes del inicio: anamnesis, comorbilidades, estado funcional, medicación habitual, bioquímica sérica, ECG, fracción de eyección de ventrículo izquierdo mediante MUGA o Ecocardiografía y radiografía de tórax; evaluación medular genética y molecular y valoración del riesgo de SLT.",
+    "Durante el ramp-up (D1-D5), seguimiento clínico y analítico cada 24 horas durante la primera semana, con valoración de toxicidades, necesidades transfusionales y SLT; realizar hemograma y bioquímica con función hepática y renal y parámetros de SLT.",
+    "Entre D6-D22, seguimiento clínico y analítico semanal, o más frecuente según la situación del paciente.",
+    "Aspirado medular en el día 22 del C1 (+/-4d) para ajustar la duración de Venetoclax.",
+    "En C2, hemograma y bioquímica sérica completa en D1 y seguimiento clínico y analítico 1-2 veces por semana. El capítulo de evaluación indica aspirado medular en el día 28 del C2 (+/-7d), independientemente de la duración de Venetoclax, y recomienda un primer estudio de EMR; el capítulo de fases sitúa la reevaluación de quienes no responden al C1 en C2D29.",
+    "Desde C3, hemograma y bioquímica sérica completa en D1, con seguimiento individualizado según situación clínica y necesidades transfusionales; evaluación medular y EMR tras los ciclos 4, 6, 9 y 12.",
+    "A partir del segundo año, evaluación medular y EMR cada tres meses o según evolución y criterio del investigador.",
+    "Determinar EMR mediante biología molecular en LMA con mutación en NPM1, t(8;21) o inv(16); en las demás, mediante citometría de flujo multiparamétrica.",
+    "Suspender por ausencia de respuesta tras 2 ciclos, individualizando la posibilidad de administrar como máximo 4 ciclos según toxicidad; también por respuesta parcial mantenida tras 6 ciclos sin beneficio clínico ni mejoría o ausencia de requerimiento transfusional, o por recaída o progresión.",
+    "Valorar suspensión por infecciones graves con ingresos persistentes pese a respuesta completa tras el 2o ó 3er ciclo, citopenias graves durante más de 42 días pese a los ajustes y soporte indicados, o toxicidad hematológica o extra-hematológica mayor a grado 3 [CTCAE v5.0, 2017] persistente más allá de 42 días pese a las medidas oportunas, individualizando el riesgo / beneficio."
+   ],
+   "pathway_refs": [
+    "path_02",
+    "path_03",
+    "path_04",
+    "path_05",
+    "path_06",
+    "path_07",
+    "path_08",
+    "path_09"
+   ]
+  },
+  {
+   "name": "Venetoclax",
+   "type": "drug",
+   "components": [],
+   "mechanism": "La inhibición de BCL-2 provoca un inicio rápido de apoptosis en las células leucémicas. Su metabolismo depende principalmente del citocromo CYP3A y presenta interacciones con inhibidores de P-gp.",
+   "approved_indications": [
+    "En combinación con un agente hipometilante para la LMA de diagnóstico reciente en pacientes no tributarios de quimioterapia intensiva."
+   ],
+   "administration": "Venclyxto® oral, en comprimidos de 10 mg, 50 mg y 100 mg. Administrar una vez al día con comida, tragando el comprimido entero con agua, sin partirlo, triturarlo ni masticarlo. Se prefiere la administración nocturna; durante C1 se propone 00:00h para que la analítica matutina corresponda al control 8 horas post-administración. Sin inhibidor de CYP3A: día 1, 1 comprimido de 100 mg; día 2, 2 comprimidos de 100 mg; día 3 y posteriores, 4 comprimidos de 100 mg. Con inhibidor moderado de CYP3A: día 1, 1 comprimido de 50 mg; día 2, 1 comprimido de 100 mg; día 3 y posteriores, 2 comprimidos de 100 mg. Con inhibidor potente de CYP3A: día 1, 1 comprimido de 10 mg; día 2, 2 comprimidos de 10mg; día 3, 1 comprimido de 50 mg; día 4 y posteriores, 1 comprimido de 100 mg. Con inhibidores de P-gp, la ficha técnica desaconseja la asociación; si no existe alternativa, la guía recomienda ajustar Venetoclax al 50% y vigilar estrechamente la toxicidad. Recuperar la dosis previa de Venetoclax de 2 a 3 días después de retirar un inhibidor de CYP3A. En C1 se recomiendan 28 días, ajustables según respuesta y toxicidad. Si no se alcanza respuesta parcial en C1D22, mantener hasta el día 28. Tras respuesta, conservar inicialmente la duración eficaz; ante citopenias recurrentes, acortar una semana: de 28 días a 21 días, de 21 días a 14 días o de 14 días a 7 días. En respuesta con neutropenia o trombopenia grado 4, interrumpir hasta alcanzar al menos 0,5 x 109/L neutrófilos y 50 x 109/L plaquetas, preferiblemente 1 x 109/L neutrófilos y 100 x 109/L plaquetas. No precisa ajuste específico por edad avanzada ni por insuficiencia renal; en insuficiencia renal grave, utilizar sólo si el beneficio supera el riesgo. No se recomienda ajuste en insuficiencia hepática leve o moderada; en insuficiencia hepática grave (Child Pugh C), reducir al menos un 50%.",
+   "key_toxicities": [
+    "SLT.",
+    "Toxicidades hematológicas y no hematológicas cuyo riesgo aumenta con interacciones farmacológicas.",
+    "Con menor frecuencia se han descrito hemorragias, toxicidad renal y hepática, fascitis necrosante, toxicidad cardíaca y pulmonar y síndrome de diferenciación."
+   ],
+   "monitoring": [
+    "Revisar medicación concomitante, incluidos productos de parafarmacia y herboristería, con especial atención a inhibidores de CYP3A y P-gp; consultar con Farmacia.",
+    "Antes del inicio, evaluar leucocitos, blastos circulantes, carga leucémica medular, LDH, función renal, ácido úrico e hidratación para estimar riesgo de SLT.",
+    "Medir equilibrio venoso, potasio, LDH, ácido úrico, fósforo, calcio y creatinina, corrigiendo anomalías antes del tratamiento. Repetir la bioquímica antes de la dosis, de 6 a 8 horas después de cada escalada y 24 horas después de alcanzar la dosis final.",
+    "Ante riesgo elevado de SLT, considerar controles analíticos adicionales, menor dosis inicial e ingreso hospitalario.",
+    "Evaluación medular en C1D22 (+/- 4 días) para ajustar la duración; si no existe recuperación hemoperiférica tras 2-3 semanas de citopenias después de suspender la medicación, repetir el estudio medular.",
+    "Realizar hemogramas durante todo el tratamiento. Ante primera neutropenia grado 4 en el día 28 en un paciente en respuesta, interrumpir hasta recuperación hasta < G2 y controlar semanalmente el hemograma.",
+    "En remisión con citopenias persistentes/prolongadas (> de una semana) o nuevas, considerar aspirado medular.",
+    "Seguimiento clínico y analítico exhaustivo en insuficiencia renal, especialmente durante los primeros ciclos. No existen datos en pacientes con filtrado glomerular < 30ml/min, excluidos de los ensayos clínicos.",
+    "En insuficiencia hepática moderada, intensificar la vigilancia de toxicidad al inicio y durante el ajuste de dosis."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Azacitidina",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Agente hipometilante.",
+   "approved_indications": [
+    "En combinación con Venetoclax para pacientes con LMA de novo o secundaria, no tratados previamente y no tributarios de quimioterapia intensiva."
+   ],
+   "administration": "Vidaza®, en viales de 100 mg. Administrar 75 mg/m² por vía subcutánea o intravenosa los días 1-7 de cada ciclo de 28 días, o mediante pauta 5-2-2. En administración subcutánea, alternar muslo, abdomen y parte superior del brazo, dejando al menos 2,5 cm respecto al punto previo. Usar vía intravenosa cuando la subcutánea no resulte conveniente. Es obligatorio añadir Ondansetrón u otro antiemético; se recomienda Ondansetrón 8 mg vo una hora antes. Si existe circuito domiciliario de Azacitidina s.c., se recomienda utilizarlo a partir del segundo ciclo, tras comprobar tolerancia y ausencia de reacciones adversas en el primero. Continuar hasta progresión o toxicidad inaceptable. Ante citopenias prolongadas pese a reducir Venetoclax y añadir G-CSF, ajustar según ficha técnica: el apartado de posología lo sitúa tras el 3er ciclo, mientras que el de citopenias permite considerarlo a partir del 3er ciclo. Si reaparecen citopenias grado 4 superiores a 7 días, podría reducirse la dosis en un 50% con celularidad medular entre el 15% y el 50%, y en un 33% con celularidad <15%; otra posibilidad es acortar de 7 a 5 días. Si el bicarbonato sérico desciende de forma inexplicada a menos de 20 mmol/L, disminuir un 50% la dosis del siguiente ciclo. Si creatinina sérica o ácido úrico aumentan de manera inexplicada hasta valores iguales o superiores a 2 veces los iniciales y al límite superior de la normalidad, retrasar el siguiente ciclo hasta normalización o retorno al nivel inicial y reducir su dosis un 50%. No se recomienda una modificación específica de la dosis inicial por insuficiencia hepática. Está contraindicada en tumores hepáticos malignos avanzados.",
+   "key_toxicities": [
+    "Reacciones cutáneas y del tejido subcutáneo en el punto de inyección.",
+    "Con menor frecuencia se han descrito hemorragias, toxicidad renal y hepática, fascitis necrosante, toxicidad cardíaca y pulmonar, síndrome de diferenciación y SLT."
+   ],
+   "monitoring": [
+    "Vigilar citopenias y celularidad medular para decidir ajustes de dosis o duración.",
+    "Controlar bicarbonato sérico, creatinina y ácido úrico para aplicar los ajustes renales indicados.",
+    "Ante aumento ≥ 2 de enzimas de citolisis y/o colestasis sin otra causa tras iniciar el tratamiento, individualizar el retraso o la modificación de dosis."
+   ],
+   "pathway_refs": [
+    "path_06",
+    "path_08"
+   ]
+  },
+  {
+   "name": "3+7",
+   "type": "regimen",
+   "components": [
+    "antraciclinas",
+    "citarabina"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Se describe como tratamiento estándar intensivo de la LMA. CETLAM mantiene la recomendación de la alternativa intensiva en LMA de riesgo favorable, previa evaluación individual de elegibilidad."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "La tolerancia empeora conforme aumenta la edad; en pacientes de edad avanzada pueden aparecer períodos prolongados de neutropenia."
+   ],
+   "monitoring": [
+    "Valorar individualmente la elegibilidad para tratamiento intensivo mediante HCT-CI y Criterios de Ferrara."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "antraciclinas",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componentes de los esquemas de quimioterapia intensiva 3+7 para LMA."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "citarabina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de los esquemas intensivos 3+7 para LMA."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Ara-C",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Citorreducción previa a Venetoclax en pacientes con leucocitos >25x109/L.",
+    "El ensayo VIALE-C estudió su administración a dosis bajas junto con Venetoclax."
+   ],
+   "administration": "La guía menciona dosis bajas en la combinación estudiada en VIALE-C.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "HMA",
+   "type": "other",
+   "components": [],
+   "mechanism": "Agentes hipometilantes.",
+   "approved_indications": [
+    "Tratamientos de baja intensidad para pacientes con LMA no sometidos a tratamiento intensivo.",
+    "Combinación con Venetoclax."
+   ],
+   "administration": "Su efecto se manifiesta después de varios ciclos.",
+   "key_toxicities": [
+    "Los estudios de tratamientos de baja intensidad publicados a partir de 2010 comunicaron mortalidad en inducción < 10%."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "FLUGA",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Se menciona como esquema de quimioterapia atenuada comparado con Azacitidina en el ensayo FLUGAZA."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Hidroxiurea",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Citorreducción antes de iniciar Venetoclax cuando los leucocitos son >25x109/L."
+   ],
+   "administration": "Realizar la citorreducción antes del inicio de Venetoclax. Se recomienda un recuento previo <25x109/L; en LMA con NPM1 o IDH1/2, valorar una citorreducción superior hasta <10x109/L por el mayor riesgo de SLT.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Controlar el recuento leucocitario antes de iniciar Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Ondansetrón",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Prevención de náuseas y vómitos asociados a Azacitidina."
+   ],
+   "administration": "Se recomienda 8 mg vo una hora antes de Azacitidina. La pauta con Azacitidina debe incorporar Ondansetrón u otro antiemético.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "G-CSF",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Factor estimulante de colonias granulocíticas utilizado para acortar la neutropenia.",
+   "approved_indications": [
+    "Acortar la neutropenia en pacientes que han respondido al tratamiento.",
+    "Soporte ante sospecha de infección en pacientes en respuesta, según proceda.",
+    "Profilaxis cuando persisten citopenias grado 4 pese a los ajustes terapéuticos."
+   ],
+   "administration": "Puede administrarse por vía sc. En pacientes en respuesta con primera neutropenia grado 4 en el día 28, añadir diariamente o a días alternos hasta recuperación. No se recomienda profilaxis con G-CSF en neutropenia grado 4 antes de evaluar respuesta o si no se cumplen criterios de RC, RCi, RCh, MFLS o médula ósea en aplasia sin blastos.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar la respuesta de la enfermedad antes de indicar profilaxis.",
+    "En la primera neutropenia grado 4 del día 28 en un paciente en respuesta, controlar semanalmente el hemograma hasta recuperación."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Alopurinol",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Agente antihiperuricémico.",
+   "approved_indications": [
+    "Prevención de SLT antes de C1D1 y durante el ajuste de dosis de Venetoclax, según riesgo."
+   ],
+   "administration": "Para 0-1 punto, la guía indica hidratación > 2L/m2 VO o IV junto con Alopurinol 300 mg/12-24h vo +/- HCO3 1/6M /12h.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Rasburicasa",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Agente antihiperuricémico.",
+   "approved_indications": [
+    "Prevención de SLT antes de C1D1 y durante el ajuste de dosis de Venetoclax, según riesgo."
+   ],
+   "administration": "Para 2-3 puntos, hidratación > 2L/m2 IV y Rasburicasa 0,2 mg/Kg en dosis única 4 horas antes del tratamiento. Para 4-6 puntos, hidratación > 2L/m2 IV y Rasburicasa 0,2 mg/Kg durante 2-4 días, con la 1ª dosis 4 horas antes del tratamiento.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "HCO3",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente opcional de la profilaxis de SLT para 0-1 punto."
+   ],
+   "administration": "HCO3 1/6M /12h, como opción añadida a hidratación > 2L/m2 VO o IV y Alopurinol 300 mg/12-24h vo.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "hidratación",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Prevención de SLT en todos los pacientes tratados con Venetoclax."
+   ],
+   "administration": "Antes de C1D1 y durante el ajuste de dosis, asegurar hidratación adecuada; como ejemplo, 2-3 L de suero glucosalino o fisiológico 0,9% cada 24 horas. En casos seleccionados con riesgo previsible de SLT francamente bajo, puede valorarse hidratación oral de 2-3L diarios. La pauta por puntuación indica > 2L/m2 VO o IV para 0-1 punto y > 2L/m2 IV para 2-3 puntos o 4-6 puntos.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "suero glucosalino",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Hidratación para prevenir SLT al iniciar Venetoclax."
+   ],
+   "administration": "Se propone como ejemplo 2-3 L cada 24 horas, antes de C1D1 y durante el ajuste de dosis.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "fisiológico 0,9%",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Hidratación para prevenir SLT al iniciar Venetoclax."
+   ],
+   "administration": "Se propone como ejemplo 2-3 L cada 24 horas, antes de C1D1 y durante el ajuste de dosis.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "profilaxis antifúngica",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "CETLAM recomienda administrarla con neutrófilos <0,5 x 109/L."
+   ],
+   "administration": "Retirar en ciclos posteriores cuando el recuento de neutrófilos se estabilice >0,5 x 109/L. Como contexto general, se utiliza ante neutropenia grave (< 0,5 x 109/L) con duración prevista mayor de 7 días.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Controlar neutrófilos para decidir inicio y retirada.",
+    "Revisar las interacciones y ajustar Venetoclax cuando se utilicen inhibidores de CYP3A."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Posaconazol",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor potente del CYP3A.",
+   "approved_indications": [
+    "Es el único azol que la guía identifica con indicación de profilaxis."
+   ],
+   "administration": "Su asociación con Venetoclax requiere el ajuste de dosis de Venetoclax correspondiente a inhibidores potentes de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Revisar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Isavuconazol",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor moderado de CYP3A.",
+   "approved_indications": [
+    "La guía recomienda considerar su uso profiláctico en algunos pacientes, aunque identifica Posaconazol como el único azol con indicación de profilaxis."
+   ],
+   "administration": "La asociación requiere ajustar Venetoclax según la pauta para inhibidores moderados de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Revisar las interacciones con Venetoclax; la guía señala menos interacciones y acortamiento del intervalo QTc en comparación con Posaconazol."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Itraconazol",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor potente de CYP3A.",
+   "approved_indications": [],
+   "administration": "Si se utiliza junto con Venetoclax, ajustar la dosis de Venetoclax para inhibidores potentes de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Ketoconazol",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor potente de CYP3A.",
+   "approved_indications": [],
+   "administration": "Si se utiliza junto con Venetoclax, ajustar la dosis de Venetoclax para inhibidores potentes de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Voriconazol",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor potente de CYP3A.",
+   "approved_indications": [],
+   "administration": "Si se utiliza junto con Venetoclax, ajustar la dosis de Venetoclax para inhibidores potentes de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Claritromicina",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor potente de CYP3A.",
+   "approved_indications": [],
+   "administration": "Si se utiliza junto con Venetoclax, ajustar la dosis de Venetoclax para inhibidores potentes de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Ritonavir",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor potente de CYP3A.",
+   "approved_indications": [],
+   "administration": "Si se utiliza junto con Venetoclax, ajustar la dosis de Venetoclax para inhibidores potentes de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Ciprofloxacino",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor moderado de CYP3A.",
+   "approved_indications": [],
+   "administration": "Si se utiliza junto con Venetoclax, ajustar la dosis de Venetoclax para inhibidores moderados de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Diltiazem",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor moderado de CYP3A.",
+   "approved_indications": [],
+   "administration": "Si se utiliza junto con Venetoclax, ajustar la dosis de Venetoclax para inhibidores moderados de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Eritromicina",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor moderado de CYP3A.",
+   "approved_indications": [],
+   "administration": "Si se utiliza junto con Venetoclax, ajustar la dosis de Venetoclax para inhibidores moderados de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Fluconazol",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor moderado de CYP3A.",
+   "approved_indications": [],
+   "administration": "Si se utiliza junto con Venetoclax, ajustar la dosis de Venetoclax para inhibidores moderados de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Verapamilo",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibidor moderado de CYP3A.",
+   "approved_indications": [],
+   "administration": "Si se utiliza junto con Venetoclax, ajustar la dosis de Venetoclax para inhibidores moderados de CYP3A.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las interacciones con Venetoclax."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "profilaxis antibiótica",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "CETLAM recomienda valorarla con neutropenia <0,5 x 109/L, preferiblemente con Levofloxacino por la ausencia de interacciones."
+   ],
+   "administration": "No existe evidencia suficiente para establecer una recomendación general a favor o en contra; su utilización depende de las recomendaciones de cada Centro.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Levofloxacino",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Opción preferida por CETLAM al valorar profilaxis antibiótica con neutropenia <0,5 x 109/L, por la ausencia de interacciones."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Aciclovir",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Puede valorarse su uso profiláctico durante los primeros ciclos según la inmunosupresión y la práctica habitual de cada Centro; no existe evidencia a favor ni en contra de esta profilaxis durante el tratamiento."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "antimicrobiano empírico",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Sospecha de infección en pacientes que han respondido al tratamiento."
+   ],
+   "administration": "Iniciar inmediatamente, suspendiendo el tratamiento antileucémico y utilizando factores de crecimiento cuando corresponda.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "transfusiones",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Soporte durante el tratamiento según las necesidades del paciente."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar las necesidades transfusionales mediante controles clínicos y analíticos durante el ramp-up.",
+    "Adaptar la frecuencia del seguimiento en los ciclos posteriores a la situación clínica y al requerimiento transfusional."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "diálisis",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "La guía considera poco probable una eliminación significativa de Venetoclax mediante diálisis por su volumen de distribución y su elevada unión a proteínas."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "terapia dirigida",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "En recaída o progresión, valorar opciones en ensayos clínicos o en asistencia habitual si están disponibles en el Centro."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Reevaluar clínica, analítica y médula ósea, incluyendo un nuevo perfil citogenético y molecular para identificar opciones."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "tratamiento de rescate",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Alternativa que debe valorarse ante recaída o progresión."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Seguimiento clínico y analítico como mínimo semanal hasta decidir entre rescate y soporte."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "tratamiento de soporte",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Alternativa que debe valorarse ante recaída o progresión."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Mantener seguimiento clínico y analítico como mínimo semanal hasta decidir la estrategia.",
+    "Valorar contacto con el equipo de médicos de soporte paliativo e ingreso cuando la situación clínica lo requiera."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "intervenciones geriátricas",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Actuaciones integradas en la VGI para optimizar o apoyar las condiciones biológicas y funcionales del paciente."
+   ],
+   "administration": "Incorporar un plan individual de intervenciones dentro de la valoración multidimensional y multidisciplinar.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Realizar seguimiento durante el tratamiento."
+   ],
+   "pathway_refs": []
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "LMA",
+   "setting": "first_line",
+   "patient_population": "Pacientes de edad avanzada con riesgo pronóstico favorable, cuya aptitud para recibir tratamiento intensivo debe evaluarse individualmente.",
+   "biomarker_condition": "Riesgo pronóstico favorable según la estratificación molecular y citogenética de European LeukemiaNet (ELNet) 2022.",
+   "decision_rules": [
+    "CETLAM mantiene la recomendación de tratamiento intensivo para estos pacientes.",
+    "La elegibilidad para quimioterapia intensiva debe establecerse mediante valoración individual apoyada en HCT-CI y Criterios de Ferrara, sin decidir únicamente por la edad."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "quimioterapia intensiva",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Alternativa recomendada por CETLAM para pacientes con LMA de riesgo favorable que sean aptos para recibirla.",
+     "key_outcomes": "En el análisis de CETLAM de pacientes con LMA de riesgo favorable (n=34), la probabilidad de SG al año fue del 32% (IC95% 8-56%) con tratamiento no-intensivo (CETLAM2016, n=17), frente al 94% (IC95% 83-100%) con tratamiento intensivo (CETLAM2012, n=17) (p<0,001).",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "La guía señala que las alteraciones de buen pronóstico son muy poco frecuentes en pacientes de edad avanzada.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "LMA",
+   "setting": "first_line",
+   "patient_population": "Pacientes con diagnóstico reciente de LMA de novo o secundaria, sin tratamiento previo y no tributarios de quimioterapia intensiva; predominantemente de edad avanzada.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Quedan fuera de esta vía los pacientes con LMA con t(15;17), leucemia aguda (LA) bifenotípica o crisis blástica de leucemia mieloide crónica.",
+    "La elección debe basarse en la fragilidad individual y no exclusivamente en la edad cronológica. La Valoración Geriátrica Integral (VGI) es la referencia; VES-13 y G8 permiten identificar a quienes requieren valoración geriátrica, y pueden emplearse herramientas de valoración geriátrica básica.",
+    "Debe considerarse la inclusión de esta población en ensayos clínicos.",
+    "El inicio y la supervisión de Venetoclax corresponden a un hematólogo con experiencia en leucemia aguda.",
+    "Antes del tratamiento deben revisarse las interacciones. Con inhibidores moderados o potentes de CYP3A se debe adaptar la pauta de Venetoclax.",
+    "La ficha técnica desaconseja asociar Venetoclax con inhibidores de P-gp; si no existe alternativa, CETLAM recomienda ajustar Venetoclax al 50% y vigilar estrechamente las toxicidades.",
+    "Se recomienda un recuento de leucocitos <25x109/L antes de Venetoclax. Si los leucocitos son >25x109/L, se requiere citorreducción previa con Hidroxiurea o Ara-C.",
+    "En presencia de NPM1, IDH1/2, debe valorarse una citorreducción mayor, hasta <10x109/L, antes de iniciar Venetoclax.",
+    "La duración de Venetoclax en C1 se ajusta a la respuesta medular y a la toxicidad hematológica.",
+    "Debe suspenderse por falta de respuesta tras 2 ciclos, individualizando la posibilidad de administrar como máximo 4 ciclos en función de las toxicidades.",
+    "Debe suspenderse ante respuesta parcial persistente tras 6 ciclos si no existe beneficio clínico ni mejoría o ausencia de requerimiento transfusional, o ante recaída o progresión en cualquier momento.",
+    "La toxicidad inaceptable constituye un motivo de suspensión, incluidos los supuestos detallados para citopenias prolongadas, infecciones graves y toxicidad persistente."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "VENAZA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Asociación de Venetoclax con Azacitidina basada en VIALE-A. Azacitidina se administra a 75 mg/m² por vía intravenosa o subcutánea los días 1-7 de cada ciclo de 28 días; se admite la pauta 5-2-2. Venetoclax se toma una vez al día con comida, preferentemente por la noche; durante C1 se propone 00:00h para que la analítica matutina corresponda al control 8 horas post-administración. Los comprimidos deben ingerirse enteros con agua, sin partirlos, triturarlos ni masticarlos.",
+     "key_outcomes": "En el ensayo fase 3 VIALE-A, VENAZA fue superior a AZA en tasa de RC y probabilidad de SG. La mediana de SG fue de 14,7 meses con VENAZA frente a 9,6 meses con AZA (P < 0,001).",
+     "duration_cycles": "En C1 se recomienda Venetoclax durante 28 días, con ajuste por respuesta y toxicidad. El tratamiento continúa hasta progresión o toxicidad inaceptable."
+    },
+    {
+     "name": "Venetoclax sin inhibidor de CYP3A",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Escalado oral de C1: día 1, Venetoclax 100 mg, 1 comprimido al día; día 2, Venetoclax 100 mg, 2 comprimidos al día; día 3 y posteriores, Venetoclax 100 mg, 4 comprimidos al día. Se utiliza junto con Azacitidina.",
+     "key_outcomes": null,
+     "duration_cycles": "Escalado inicial de tres días; la duración posterior depende de la respuesta y de las citopenias."
+    },
+    {
+     "name": "Venetoclax con inhibidor moderado de CYP3A",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Escalado oral de C1: día 1, Venetoclax 50 mg, 1 comprimido al día; día 2, Venetoclax 100 mg, 1 comprimido al día; día 3 y posteriores, Venetoclax 100 mg, 2 comprimidos al día. Se utiliza junto con Azacitidina.",
+     "key_outcomes": null,
+     "duration_cycles": "Escalado durante C1; la dosis previa al inhibidor del CYP3A debe recuperarse de 2 a 3 días después de retirarlo."
+    },
+    {
+     "name": "Venetoclax con inhibidor potente de CYP3A",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Escalado oral de C1: día 1, Venetoclax 10 mg, 1 comprimido al día; día 2, Venetoclax 10mg, 2 comprimidos al día; día 3, Venetoclax 50 mg, 1 comprimido al día; día 4 y posteriores, Venetoclax 100 mg, 1 comprimido al día. Se utiliza junto con Azacitidina.",
+     "key_outcomes": null,
+     "duration_cycles": "Escalado durante C1; la dosis previa al inhibidor del CYP3A debe recuperarse de 2 a 3 días después de retirarlo."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "VENAZA en Hospitales Comarcales sin Servicio de Hospitalización de Hematología ni especialista en Hematología Clínica localizable",
+     "reason": "La guía desaconseja este entorno de administración, especialmente en los primeros ciclos, mientras no se haya alcanzado RC ni establecido la dosis de Venetoclax."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "1-14 días antes del inicio",
+     "method": "Historia clínica, revisión de medicación, comorbilidades recientes <3 meses o descompensadas, estado funcional y fragilidad; bioquímica con función renal y hepática, uratos, calcio, fosfato y LDH; ECG, MUGA o Ecocardiografía y radiografía de tórax. Estudio medular con caracterización genética y molecular.",
+     "interpretation": "Determinar la falta de aptitud para tratamiento intensivo, clasificar la LMA según ELNet 2022, ICC 2022 y WHO 2022, y establecer el riesgo basal de SLT."
+    },
+    {
+     "timepoint": "D1-D5",
+     "method": "Seguimiento clínico y analítico cada 24 horas durante la primera semana, con hemograma y bioquímica que incluya función hepática, renal y parámetros de SLT.",
+     "interpretation": "Detectar toxicidades y SLT, y valorar las necesidades transfusionales."
+    },
+    {
+     "timepoint": "D6-D22",
+     "method": "Controles clínicos y analíticos semanales, o más frecuentes según el estado del paciente.",
+     "interpretation": null
+    },
+    {
+     "timepoint": "C1D22 +/- 4 días",
+     "method": "Aspirado medular con valoración del porcentaje de blastos y de la celularidad, junto con control clínico y analítico.",
+     "interpretation": "Determinar los días de Venetoclax y orientar el inicio de C2."
+    }
+   ],
+   "supportive_care": [
+    "Todos los pacientes deben recibir prevención del SLT y vigilancia analítica estrecha. Antes de Venetoclax deben corregirse las alteraciones bioquímicas existentes.",
+    "Hidratar antes de C1D1 y durante el escalado, por ejemplo con 2-3 L de suero glucosalino o fisiológico 0,9% cada 24 horas, y administrar Alopurinol o Rasburicasa según el riesgo. En casos seleccionados de riesgo francamente bajo puede considerarse hidratación oral de 2-3L diarios.",
+    "La pauta preventiva por puntuación establece: 0-1 punto, hidratación > 2L/m2 VO o IV + Alopurinol 300 mg/12-24h vo +/- HCO3 1/6M /12h; 2-3 puntos, hidratación > 2L/m2 IV + Rasburicasa 0,2 mg/Kg, dosis única 4 horas antes del tratamiento; 4-6 puntos, hidratación > 2L/m2 IV + Rasburicasa 0,2 mg/Kg durante 2-4 días, con la 1ª dosis 4 horas antes del tratamiento.",
+    "Controlar equilibrio venoso, potasio, LDH, ácido úrico, fósforo, calcio y creatinina antes de la dosis, de 6 a 8 horas después de cada nueva escalada y 24 horas después de alcanzar la dosis final.",
+    "Si existen blastos circulantes, infiltración medular elevada, LDH alta o función renal alterada, deben considerarse controles adicionales, menor dosis inicial de Venetoclax e incluso ingreso hospitalario.",
+    "Azacitidina requiere antiemético previo; se recomienda Ondansetrón 8 mg vo una hora antes. La guía considera obligatoria la incorporación de Ondansetrón u otro antiemético a las pautas con Azacitidina.",
+    "En administración subcutánea de Azacitidina deben alternarse muslo, abdomen y parte superior del brazo, separando cada punción al menos 2,5 cm del lugar anterior.",
+    "CETLAM recomienda profilaxis antifúngica con neutrófilos <0,5 x 109/L y retirarla en ciclos posteriores cuando el recuento se estabilice >0,5 x 109/L.",
+    "Posaconazol es el único azol con indicación de profilaxis; debe considerarse Isavuconazol en determinados pacientes por ser inhibidor moderado y presentar un perfil de seguridad más favorable, con menos interacciones y acortamiento del intervalo QTc.",
+    "Con neutropenia <0,5 x 109/L debe valorarse profilaxis antibiótica, preferiblemente Levofloxacino por la ausencia de interacciones.",
+    "No existe evidencia a favor o en contra de Aciclovir profiláctico; puede valorarse durante los primeros ciclos según la inmunosupresión y la práctica del Centro.",
+    "Debe revisarse la medicación con el Servicio de Farmacia y aconsejar consulta médica antes de consumir productos de parafarmacia o herboristería."
+   ],
+   "special_considerations": "El tratamiento puede ser íntegramente ambulatorio en la mayoría de los pacientes. Insuficiencia renal, leucocitosis franca o limitaciones logísticas o familiares pueden justificar ingreso durante el ramp-up. El Centro debe disponer de Hospital de día de Onco-Hematología con hidratación, visitas cada 24-48h durante el ramp-up y al menos semanales en C1, circuito de urgencias y monitorización hematológica, y Hematología de guardia presencial o localizable durante los primeros ciclos. Si no cumple estos requisitos, debe valorar derivación al Centro de referencia o ingreso durante el primer ciclo con posterior continuación ambulatoria si no aparecen complicaciones. Las citopenias sin repercusión clínica no obligan por sí solas al ingreso. No se requiere ajuste específico por edad avanzada, pero sí revisión de la polifarmacia.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "LMA",
+   "setting": "first_line",
+   "patient_population": "Pacientes tratados con VENAZA que presentan citopenias grado 4 y ausencia de evidencia morfológica de leucemia tras C1, o respuesta RC, RCi, RCh, MFLS o médula ósea en aplasia sin blastos.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Con citopenias grado 4 y médula sin evidencia morfológica de leucemia (<5% blastos, aplasia medular secundaria), debe interrumpirse Venetoclax.",
+    "Debe diferirse C2 hasta recuperar neutrófilos >0,5x109/L, idealmente > 1,0 x109/L, y plaquetas >50x109/L, idealmente 100x109/L.",
+    "El apartado de manejo de citopenias indica como recuperación mínima al menos 0,5 x 109/L neutrófilos y 50 x 109/L plaquetas, y como preferible 1 x 109/L neutrófilos y 100 x 109/L plaquetas.",
+    "Ante la primera neutropenia grado 4 en el día 28 de un ciclo en un paciente con respuesta, debe interrumpirse Venetoclax hasta recuperación a < G2.",
+    "Tras recuperar las citopenias se reanuda el tratamiento intentando conservar la duración inicial, por ejemplo 28 ó 21 días."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "VENAZA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Interrupción transitoria de Venetoclax y retraso del siguiente ciclo según la recuperación hematológica; después se reinicia intentando mantener la duración con la que se obtuvo respuesta.",
+     "key_outcomes": "La guía atribuye al VIALE-A que las reducciones precoces de dosis no perjudican la SG.",
+     "duration_cycles": "Pausa hasta recuperación hematológica; reinicio con la duración inicial de 28 ó 21 días cuando sea posible."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "C1D22 +/- 4 días",
+     "method": "Aspirado medular con blastos y celularidad.",
+     "interpretation": "Distinguir la citopenia asociada a respuesta o aplasia sin blastos de la persistencia de leucemia."
+    },
+    {
+     "timepoint": "Durante la interrupción por neutropenia grado 4",
+     "method": "Hemograma semanal hasta recuperación.",
+     "interpretation": null
+    },
+    {
+     "timepoint": "Tras 2-3 semanas de citopenias sin recuperación después de suspender la medicación",
+     "method": "Nuevo estudio medular.",
+     "interpretation": "Reevaluar el estado de la enfermedad."
+    }
+   ],
+   "supportive_care": [
+    "Se pueden emplear G-CSF para acortar la neutropenia; la guía recomienda su utilización cuando se ha alcanzado respuesta.",
+    "En la primera neutropenia grado 4 del día 28 con respuesta, añadir G-CSF diario o a días alternos hasta recuperación.",
+    "Si se sospecha infección en un paciente con respuesta, debe suspenderse el tratamiento, iniciar de inmediato un antimicrobiano empírico y utilizar factores de crecimiento cuando corresponda."
+   ],
+   "special_considerations": "Los estudios citados por la guía indican que G-CSF durante la remisión acorta la neutropenia sin afectar a la tasa de respuesta ni a la SG.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "LMA",
+   "setting": "first_line",
+   "patient_population": "Pacientes sin respuesta suficiente o con persistencia morfológica de leucemia después de C1 de VENAZA.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Si en C1D22 no se alcanza respuesta parcial, debe mantenerse Venetoclax hasta el día 28.",
+    "Si después de C1 los blastos medulares son ≥ 5%, debe iniciarse C2 el día 29 aunque no exista recuperación hematológica, al atribuirse la citopenia a la leucemia.",
+    "Si la infiltración blástica no explica la falta de recuperación hemoperiférica, puede considerarse individualmente interrumpir Venetoclax y retrasar el siguiente ciclo.",
+    "En neutropenia grado 4 sin evaluación de respuesta, o sin RC, RCi, RCh, MFLS ni médula ósea en aplasia sin blastos, se debe continuar Venetoclax, iniciar C2 y reevaluar después.",
+    "La ausencia de respuesta tras 2 ciclos es criterio de suspensión, aunque se puede individualizar hasta un máximo de 4 ciclos en ausencia de respuesta según la toxicidad."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "VENAZA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Continuación de Venetoclax durante C1 e inicio de C2 sin esperar recuperación hematológica cuando persiste la leucemia y esta explica las citopenias.",
+     "key_outcomes": null,
+     "duration_cycles": "Venetoclax hasta el día 28 de C1 si no existe respuesta parcial; C2 el día 29 con blastos ≥ 5%. Reevaluación tras 2 ciclos, individualizando como máximo 4 ciclos sin respuesta."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "G-CSF profiláctico",
+     "reason": "No se recomienda en neutropenia grado 4 si aún no se ha valorado la respuesta o si no se cumple ninguno de los estados RC, RCi, RCh, MFLS o médula ósea en aplasia sin blastos."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "C1D22 +/- 4 días",
+     "method": "Estudio medular.",
+     "interpretation": "La ausencia de respuesta parcial determina continuar Venetoclax hasta el día 28; la persistencia de blastos ≥ 5% orienta al inicio de C2 el día 29."
+    },
+    {
+     "timepoint": "D1 de C2",
+     "method": "Hemograma y bioquímica sérica completa.",
+     "interpretation": null
+    },
+    {
+     "timepoint": "Durante C2",
+     "method": "Control clínico y analítico 1-2 veces por semana.",
+     "interpretation": "Adaptar la frecuencia a la situación clínica y a las necesidades transfusionales."
+    },
+    {
+     "timepoint": "Final de C2",
+     "method": "Aspirado medular y primer estudio de EMR.",
+     "interpretation": "El capítulo de fases sitúa la reevaluación sin respuesta tras C1 en C2D29; el capítulo de evaluación indica día 28 del C2 (+/-7d), con independencia de que Venetoclax dure 28 días, 21 días ó 14 días. Esta última evaluación se considera post-inducción si no hubo respuesta después de C1."
+    }
+   ],
+   "supportive_care": [
+    "Mantener controles de hemograma durante todo el tratamiento y adaptar el seguimiento a las necesidades transfusionales."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "LMA",
+   "setting": "maintenance",
+   "patient_population": "Pacientes que alcanzan respuesta con VENAZA y continúan el tratamiento sin citopenias que obliguen a modificarlo.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Una vez obtenida respuesta, los ciclos posteriores deben conservar la pauta de Venetoclax con la que se documentó, por ejemplo 28 ó 21 días.",
+    "El tratamiento debe mantenerse hasta progresión o toxicidad inaceptable.",
+    "Si existe circuito de Azacitidina s.c. domiciliaria, se recomienda utilizarlo desde el segundo ciclo, una vez comprobada la tolerancia y la ausencia de reacciones adversas en el primero."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "VENAZA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Continuación de Venetoclax con Azacitidina después de alcanzar respuesta, manteniendo inicialmente la pauta eficaz y adaptando el seguimiento a la tolerancia.",
+     "key_outcomes": null,
+     "duration_cycles": "Hasta progresión o toxicidad inaceptable; Venetoclax con la duración que permitió alcanzar respuesta, por ejemplo 28 ó 21 días."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Tras alcanzar RC",
+     "method": "Evaluaciones cada 2 ciclos durante el primer semestre y cada 3 meses posteriormente mientras se mantenga RC, o cuando lo aconsejen los datos clínicos o analíticos.",
+     "interpretation": "La respuesta debe valorarse según ELN2022."
+    },
+    {
+     "timepoint": "D1 de C3 y ciclos posteriores",
+     "method": "Hemograma y bioquímica sérica completa.",
+     "interpretation": "Durante cada ciclo, individualizar los controles clínicos y analíticos según el estado clínico y el requerimiento transfusional."
+    },
+    {
+     "timepoint": "Después de los ciclos 4, 6, 9 y 12",
+     "method": "Estudio medular con EMR.",
+     "interpretation": "En LMA con mutación en NPM1, t(8;21) o inv(16), estudiar EMR por biología molecular; en las demás LMA, mediante citometría de flujo multiparamétrica."
+    },
+    {
+     "timepoint": "A partir del segundo año",
+     "method": "Evaluación medular con EMR cada tres meses o según criterio clínico; hemograma y bioquímica completa en D1, con seguimiento durante C13 y posteriores individualizado.",
+     "interpretation": "Adaptar las evaluaciones a la evolución de cada paciente."
+    }
+   ],
+   "supportive_care": [
+    "Realizar hemograma y bioquímica básica al menos mensualmente durante el tratamiento.",
+    "Retirar la profilaxis antifúngica en ciclos posteriores cuando los neutrófilos se estabilicen >0,5 x 109/L."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "LMA",
+   "setting": "maintenance",
+   "patient_population": "Pacientes en respuesta con VENAZA que presentan citopenias persistentes, recurrentes o de nueva aparición durante los ciclos posteriores.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Ante citopenias persistentes/prolongadas (> de una semana) o nuevas durante la remisión, debe considerarse aspirado medular para reevaluar la enfermedad.",
+    "Tras recuperar la citopenia inicial debe intentarse mantener la duración previa; si recurre en ciclos sucesivos, se disminuye Venetoclax una semana: de 28 días a 21 días, de 21 días a 14 días y de 14 días a 7 días.",
+    "En los ciclos posteriores, si las citopenias se prolongan más de una semana y el paciente sigue en remisión, la guía recomienda acortar Venetoclax una semana y administrar G-CSF vía sc.",
+    "Si después de acortar Venetoclax reaparecen citopenias grado 4 superiores a 7 días, pueden considerarse reducciones de Azacitidina a partir del 3er ciclo según ficha técnica.",
+    "Azacitidina podría reducirse en un 50% con celularidad medular entre el 15% y el 50%, y en un 33% con celularidad <15%. También puede acortarse de 7 a 5 días.",
+    "Si persisten las citopenias grado 4, debe aumentarse el intervalo entre ciclos, por ejemplo cada 5 semanas, y/o añadir G-CSF profiláctico.",
+    "Debe suspenderse el tratamiento si las citopenias graves duran más de 42 días pese a los ajustes de Venetoclax hasta un mínimo de 7 días consecutivos, los de Azacitidina, G-CSF y los descansos prolongados entre ciclos en pacientes con respuesta.",
+    "Son criterios de suspensión las infecciones graves con ingresos persistentes pese a respuesta completa tras el 2o ó 3er ciclo, y la toxicidad hematológica o extra-hematológica mayor a grado 3 [CTCAE v5.0, 2017] que persista más allá de 42 días pese a ajustes y soporte, individualizando el riesgo / beneficio."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "VENAZA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Adaptación escalonada de la duración de Venetoclax, seguida cuando sea necesario de modificación de Azacitidina y del intervalo entre ciclos para manejar citopenias durante la respuesta.",
+     "key_outcomes": null,
+     "duration_cycles": "Venetoclax puede acortarse de 28 días a 21 días, de 21 días a 14 días y de 14 días a 7 días. Si persisten las citopenias grado 4, pueden espaciarse los ciclos, por ejemplo cada 5 semanas."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Azacitidina",
+     "evidence_level": null,
+     "summary": "Como alternativa a reducir su dosis, puede considerarse disminuir la administración de 7 a 5 días dentro del tratamiento combinado.",
+     "conditions_for_use": "Citopenias grado 4 superiores a 7 días que recurren pese a reducir Venetoclax, a partir del 3er ciclo."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Citopenias persistentes/prolongadas (> de una semana) o nuevas durante la remisión",
+     "method": "Considerar aspirado medular.",
+     "interpretation": "Comprobar la situación de la enfermedad antes de atribuir las citopenias al tratamiento."
+    },
+    {
+     "timepoint": "Durante todo el tratamiento",
+     "method": "Hemogramas de control.",
+     "interpretation": "Ajustar interrupciones, reinicio y duración según recuperación hematológica y estado de la LMA."
+    }
+   ],
+   "supportive_care": [
+    "Administrar G-CSF para favorecer la recuperación en pacientes con respuesta; puede añadirse profilácticamente si continúan las citopenias grado 4.",
+    "Ante sospecha de infección en un paciente en respuesta, interrumpir el tratamiento, iniciar inmediatamente antimicrobianos empíricos y utilizar factores de crecimiento cuando proceda."
+   ],
+   "special_considerations": "Las modificaciones por neutropenia grave dependen de si existe respuesta o persistencia de la enfermedad.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "LMA",
+   "setting": "first_line",
+   "patient_population": "Pacientes no tributarios de quimioterapia intensiva con insuficiencia renal o alteraciones renales durante VENAZA.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Venetoclax no requiere ajuste por insuficiencia renal, pero sí vigilancia clínica y analítica exhaustiva para reducir el riesgo de SLT, especialmente durante los primeros ciclos.",
+    "En insuficiencia renal grave, Venetoclax debe utilizarse únicamente si el beneficio supera el riesgo.",
+    "Si el bicarbonato sérico desciende de forma inexplicada a menos de 20 mmol/L, debe reducirse Azacitidina en un 50% en el siguiente ciclo.",
+    "Si la creatinina sérica o el ácido úrico en sangre aumentan de forma inexplicada hasta un valor igual o superior a 2 veces los valores iniciales y al límite superior de la normalidad, debe retrasarse el ciclo siguiente hasta normalización o retorno a valores iniciales, y reducir su dosis de Azacitidina en un 50%."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "VENAZA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Mantener Venetoclax sin ajuste renal específico, con vigilancia reforzada; adaptar Azacitidina según las alteraciones bioquímicas descritas.",
+     "key_outcomes": null,
+     "duration_cycles": "El ciclo siguiente se retrasa cuando se cumplen los criterios de elevación de creatinina o ácido úrico, hasta recuperar valores normales o iniciales."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Especialmente durante los primeros ciclos",
+     "method": "Seguimiento clínico y analítico exhaustivo.",
+     "interpretation": "Detectar SLT y alteraciones que requieran retrasar el ciclo o modificar Azacitidina."
+    }
+   ],
+   "supportive_care": [
+    "La insuficiencia renal puede justificar ingreso durante el ramp-up y medidas adicionales de prevención y monitorización del SLT."
+   ],
+   "special_considerations": "Los ensayos excluyeron a pacientes con filtrado glomerular < 30ml/min, por lo que no hay datos en ese grupo. La guía considera poco probable una eliminación significativa de Venetoclax mediante diálisis por su volumen de distribución y su elevada unión a proteínas.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "LMA",
+   "setting": "first_line",
+   "patient_population": "Pacientes no tributarios de quimioterapia intensiva con insuficiencia hepática o alteraciones hepáticas durante VENAZA.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "No se recomienda modificar Venetoclax por insuficiencia hepática leve o moderada.",
+    "En insuficiencia hepática moderada debe intensificarse la vigilancia de toxicidad al inicio y durante el escalado.",
+    "En insuficiencia hepática grave (Child Pugh C), se recomienda reducir Venetoclax al menos un 50%.",
+    "Azacitidina no precisa una modificación específica de la dosis inicial por insuficiencia hepática.",
+    "Si después del inicio aparece un aumento ≥ 2 de los enzimas de citolisis y/o colestasis que no se explica por otras causas, debe valorarse individualmente retrasar o modificar la dosis."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "VENAZA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Tratamiento combinado con ajuste de Venetoclax en Child Pugh C y modificaciones individualizadas de Azacitidina ante alteraciones hepáticas posteriores al inicio.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Azacitidina",
+     "reason": "Está contraindicada en pacientes con tumores hepáticos malignos avanzados."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Inicio y fase de ajuste de dosis en insuficiencia hepática moderada",
+     "method": "Vigilancia más estrecha de efectos tóxicos.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "LMA",
+   "setting": "relapsed_refractory",
+   "patient_population": "Pacientes con recaída o progresión durante el tratamiento con VENAZA.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La recaída o progresión en cualquier momento obliga a suspender VENAZA.",
+    "Debe repetirse la caracterización citogenética y molecular para valorar terapias dirigidas en ensayo clínico o en práctica asistencial si están disponibles en el Centro.",
+    "Debe decidirse entre tratamiento de rescate y tratamiento de soporte según la evaluación clínica.",
+    "Debe ingresarse al paciente cuando su situación clínica lo requiera y valorar el contacto con el equipo de soporte paliativo."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "VENAZA",
+     "reason": "La recaída o la progresión constituyen criterios de suspensión del tratamiento."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "En la recaída o progresión",
+     "method": "Evaluación clínica, analítica y medular con nuevo estudio citogenético y molecular.",
+     "interpretation": "Identificar posibles opciones de terapia dirigida en ensayo clínico o asistencial."
+    },
+    {
+     "timepoint": "Hasta decidir rescate o soporte",
+     "method": "Seguimiento clínico y analítico como mínimo semanal.",
+     "interpretation": "Determinar la estrategia posterior y la necesidad de ingreso."
+    }
+   ],
+   "supportive_care": [
+    "Valorar la intervención del equipo de médicos de soporte paliativo.",
+    "Ofrecer ingreso en cualquier momento si lo exige la situación clínica."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  }
+ ],
+ "special_populations": [
+  {
+   "population": "Pacientes de edad avanzada",
+   "considerations": "La elección terapéutica no debe depender únicamente de la edad cronológica, sino adaptarse al perfil individual de fragilidad. La Valoración Geriátrica Integral (VGI) constituye la referencia para esta evaluación y permite orientar intervenciones de apoyo y seguimiento. Las herramientas de cribado VES-13 y G8 y las valoraciones geriátricas básicas pueden facilitar la evaluación, aunque no sustituyen los beneficios de la VGI. Se debe revisar la polifarmacia para identificar inhibidores de CYP3A o de la P-gp que obliguen a modificar la dosis de Venetoclax.",
+   "treatment_modifications": "La edad avanzada por sí misma no requiere un ajuste específico de dosis.",
+   "conditions": [
+    "leucemia mieloblástica aguda (LMA)"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Pacientes con insuficiencia renal",
+   "considerations": "Se recomienda una vigilancia clínica y analítica exhaustiva para disminuir el riesgo de SLT, especialmente durante los primeros ciclos. En la insuficiencia renal grave, Venetoclax solo debe utilizarse cuando el beneficio supere el riesgo. No existen datos en pacientes con filtrado glomerular < 30ml/min, puesto que fueron excluidos de los ensayos clínicos. Por su volumen de distribución y elevada unión a proteínas, es poco probable que la diálisis elimine una cantidad significativa de Venetoclax.",
+   "treatment_modifications": "La insuficiencia renal no exige ajustar la dosis de Venetoclax. Con Azacitidina, una disminución inexplicada del bicarbonato sérico a menos de 20 mmol/L obliga a reducir la dosis en un 50% en el siguiente ciclo. Si la creatinina sérica o el ácido úrico en sangre presentan un aumento inexplicado igual o superior a 2 veces los valores iniciales y al límite superior de la normalidad, se debe posponer el siguiente ciclo hasta recuperar los valores normales o iniciales y reducir en un 50% la dosis de ese ciclo.",
+   "conditions": [
+    "leucemia mieloblástica aguda (LMA)"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Pacientes con insuficiencia hepática",
+   "considerations": "En la insuficiencia hepática moderada se requiere una vigilancia más estrecha de los efectos tóxicos al comienzo del tratamiento con Venetoclax y durante el ajuste de dosis. Azacitidina está contraindicada en pacientes con tumores hepáticos malignos avanzados.",
+   "treatment_modifications": "No se recomienda modificar la dosis de Venetoclax en la insuficiencia hepática leve o moderada. En la insuficiencia hepática grave (Child Pugh C), se recomienda reducirla al menos un 50%. Para Azacitidina no se recomienda una modificación específica de la dosis inicial por insuficiencia hepática. Si después de iniciar el tratamiento aparece un aumento ≥ 2 de los enzimas de citolisis y/o colestasis sin otra causa que lo explique, debe valorarse individualmente retrasar el tratamiento o modificar la dosis.",
+   "conditions": [
+    "leucemia mieloblástica aguda (LMA)"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  }
+ ],
+ "keywords": {
+  "from_document": []
+ },
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "algorithm",
+   "title": "Escalado de Venetoclax sin inhibidor de CYP3A",
+   "source_heading": "5.2. POSOLOGÍA — VENETOCLAX — C1",
+   "data": null,
+   "description": "Paso 1: En el Día 1, administrar Venetoclax 100 mg, 1 comprimido al día por vía oral. Paso 2: En el Día 2, administrar Venetoclax 100 mg, 2 comprimidos al día por vía oral. Paso 3: En el Día 3 y posteriores, administrar Venetoclax 100 mg, 4 comprimidos al día por vía oral.",
+   "summary": "Presenta el incremento inicial de Venetoclax durante el C1 cuando no se administra un inhibidor de CYP3A.",
+   "clinical_relevance": "Define la pauta de escalado que debe acompañarse de prevención y vigilancia del SLT al comenzar el tratamiento."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Tabla 1. Criterios de definición y clasificación del SLT",
+   "source_heading": "5.3. PROFILAXIS DEL SÍNDROME DE LISIS TUMORAL (SLT)",
+   "data": {
+    "columns": [],
+    "rows": []
+   },
+   "description": null,
+   "summary": "Se presenta como una clasificación del SLT y de sus criterios de definición.",
+   "clinical_relevance": "La identificación del SLT es relevante para la vigilancia de los pacientes que comienzan Venetoclax."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Tabla 2. Estratificación del riesgo de SLT en la LMA",
+   "source_heading": "5.3. PROFILAXIS DEL SÍNDROME DE LISIS TUMORAL (SLT)",
+   "data": {
+    "columns": [],
+    "rows": []
+   },
+   "description": null,
+   "summary": "Se utiliza como referencia para estimar el riesgo basal de SLT en pacientes con LMA.",
+   "clinical_relevance": "La guía vincula esta valoración basal con la selección de medidas preventivas y de monitorización al iniciar el tratamiento."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Tabla 3. Medidas preventivas según el riesgo de SLT",
+   "source_heading": "5.3. PROFILAXIS DEL SÍNDROME DE LISIS TUMORAL (SLT)",
+   "data": {
+    "columns": [],
+    "rows": []
+   },
+   "description": "Las pautas asociadas a la tabla se organizan por puntuación. Para 0-1 punto: hidratación > 2L/m2 VO o IV y Alopurinol 300 mg/12-24h vo, con posibilidad de añadir HCO3 1/6M /12h. Para 2-3 puntos: hidratación > 2L/m2 IV y Rasburicasa 0,2 mg/Kg en dosis única, 4 horas antes del tratamiento. Para 4-6 puntos: hidratación > 2L/m2 IV y Rasburicasa 0,2 mg/Kg durante 2-4 días, con la 1ª dosis 4 horas antes del tratamiento.",
+   "summary": "Relaciona la puntuación de riesgo de SLT con la hidratación y el tratamiento antihiperuricémico preventivo.",
+   "clinical_relevance": "Permite seleccionar la profilaxis con Alopurinol o Rasburicasa y su duración según el riesgo."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "checklist",
+   "title": "Requisitos del centro para el tratamiento ambulatorio con VENAZA",
+   "source_heading": "5.4. RECOMENDACIÓN DE CRITERIOS MÍNIMOS DEL CENTRO ADMINISTRADOR Y CRITERIOS TRATAMIENTO EN RÉGIMEN HOSPITALARIO/AMBULATORIO",
+   "data": null,
+   "description": "Comprobar la disponibilidad de un Hospital de día de Onco-Hematología que pueda proporcionar hidratación durante el ramp-up. Comprobar que existe un sistema de consultas que permita valorar al paciente cada 24-48h durante el ramp-up y al menos semanalmente durante el C1, adaptando las consultas posteriores a la tolerancia. Verificar un circuito de consultas o urgencias hematológicas para la monitorización de efectos adversos, incluidas analíticas, transfusiones y ECG. Confirmar que hay un Servicio de Hematología de guardia, presencial o localizable, al menos en los primeros ciclos. Si alguno de estos requisitos no se cumple, valorar la derivación al centro de referencia para leucemias agudas durante los primeros ciclos o el ingreso durante el primer ciclo para controles analíticos seriados, con continuación ambulatoria si no aparecen complicaciones.",
+   "summary": "Reúne las condiciones asistenciales recomendadas para administrar VENAZA de manera íntegramente ambulatoria y las alternativas cuando no se cumplen.",
+   "clinical_relevance": "Orienta la elección del lugar de tratamiento y asegura acceso a hidratación, controles y atención hematológica durante los primeros ciclos."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "table",
+   "title": "Tabla 4. Ajustes de Venetoclax al asociar inhibidores de CYP3A",
+   "source_heading": "5.5. PROFILAXIS ANTIINFECCIOSA + AJUSTE DE DOSIS EN FUNCIÓN DE USO CONCOMITANTE DE INHIBIDORES MODERADOS/POTENTES DE CYP3A",
+   "data": {
+    "columns": [],
+    "rows": []
+   },
+   "description": null,
+   "summary": "Se presenta como referencia para reducir la dosis de Venetoclax cuando se administran inhibidores de CYP3A.",
+   "clinical_relevance": "La guía exige ajustar Venetoclax ante inhibidores moderados o potentes de CYP3A para prevenir toxicidad por interacciones."
+  },
+  {
+   "artifact_id": "art_07",
+   "type": "checklist",
+   "title": "Criterios de interrupción definitiva por ineficacia o toxicidad",
+   "source_heading": "6.3. CRITERIOS PARA SUSPENDER EL TRATAMIENTO",
+   "data": null,
+   "description": "Comprobar los siguientes criterios de ineficacia: falta de respuesta tras 2 ciclos, con posibilidad de individualizar según la toxicidad hasta un máximo de 4 ciclos sin respuesta; persistencia de respuesta parcial tras 6 ciclos sin beneficio clínico ni mejoría o ausencia de requerimiento transfusional; recaída o progresión en cualquier momento. Comprobar los siguientes criterios de toxicidad inaceptable: infecciones graves con ingresos persistentes pese a alcanzar respuesta completa tras el 2o ó 3er ciclo; citopenias graves durante más de 42 días en pacientes en respuesta pese a ajustar Venetoclax hasta un mínimo de 7 días consecutivos y Azacitidina, utilizar G-CSF y ampliar los descansos entre ciclos; toxicidad hematológica o extra-hematológica mayor a grado 3 según CTCAE v5.0, 2017 que persista más allá de 42 días de tratamiento pese a los ajustes de ambos fármacos y al soporte habitual, valorando individualmente el riesgo / beneficio.",
+   "summary": "Agrupa los motivos de suspensión del tratamiento por falta de eficacia y por toxicidad inaceptable.",
+   "clinical_relevance": "Ayuda a decidir cuándo no continuar VENAZA, conservando las posibilidades de individualización que establece la guía."
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Se recomienda mantener la opción de tratamiento intensivo en los pacientes con LMA de riesgo pronóstico favorable, tras valorar individualmente su elegibilidad mediante criterios objetivos como HCT-CI y Criterios de Ferrara.",
+   "context": "Selección de la intensidad terapéutica en pacientes de edad avanzada.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "En el análisis CETLAM de pacientes con LMA de riesgo favorable, la probabilidad de SG al año fue superior con tratamiento intensivo frente al no-intensivo.",
+   "condition": "LMA",
+   "source_heading": "2.1. JUSTIFICACIÓN DE LA GUÍA",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Debe considerarse la inclusión en ensayos clínicos de los pacientes que no son candidatos a quimioterapia intensiva.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La guía considera que esta población es especialmente adecuada para participar en ensayos clínicos.",
+   "condition": "LMA",
+   "source_heading": "2.1. JUSTIFICACIÓN DE LA GUÍA",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "La estrategia terapéutica debe individualizarse según la fragilidad y no establecerse únicamente por la edad cronológica. La Valoración Geriátrica Integral (VGI) constituye la herramienta de referencia; como alternativas de implementación se plantean el cribado con Vulnerable Elderly Survey (VES-13) o Geriátrico 8 (G8), y las herramientas de valoración geriátrica básica.",
+   "context": "Valoración de pacientes predominantemente de edad avanzada.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La heterogeneidad del estado de salud requiere una valoración individual. Las alternativas propuestas no sustituyen los beneficios de la VGI.",
+   "condition": "LMA",
+   "source_heading": "4.1. DEFINICIÓN DE LA POBLACIÓN",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "El inicio y la supervisión de Venetoclax deben quedar a cargo de un hematólogo con experiencia en leucemia aguda. Antes de administrarlo deben evaluarse el riesgo de SLT, la profilaxis, la necesidad de ingreso o vigilancia diaria estrecha, el ajuste de dosis y la monitorización analítica.",
+   "context": "Inicio del tratamiento con Venetoclax y Azacitidina.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Los pacientes tratados con Venetoclax pueden presentar SLT.",
+   "condition": "LMA",
+   "source_heading": "5.1. INTRODUCCIÓN",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "En general, no se recomienda administrar VENAZA en Hospitales Comarcales sin Servicio de Hospitalización de Hematología ni especialista en Hematología Clínica localizable, especialmente en los primeros ciclos, antes de alcanzar la RC y de establecer la dosis de Venetoclax.",
+   "context": "Selección del centro administrador.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.1. INTRODUCCIÓN",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Azacitidina debe administrarse a 75 mg/m² por vía intravenosa o subcutánea los días 1-7 de cada ciclo de 28 días; se permite la pauta 5-2-2. El tratamiento debe mantenerse hasta progresión o toxicidad inaceptable.",
+   "context": "Tratamiento combinado con Venetoclax.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.1. INTRODUCCIÓN",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "En la administración subcutánea de Azacitidina deben alternarse los puntos de inyección, separados al menos 2,5 cm del anterior. Debe utilizarse premedicación antiemética; se recomienda Ondansetrón 8 mg vo una hora antes.",
+   "context": "Azacitidina puede administrarse por vía intravenosa cuando la vía subcutánea no resulte conveniente.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.2. POSOLOGÍA AZACITIDINA",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Se recomienda reducir la dosis de Azacitidina según ficha técnica tras el 3er ciclo de VENAZA cuando persistan citopenias prolongadas pese a reducir Venetoclax y añadir G-CSF.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.2. POSOLOGÍA AZACITIDINA",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Durante el C1, Venetoclax debe administrarse preferentemente por la noche (00:00h). Los comprimidos se tomarán una vez al día con comida y agua, enteros, sin romperlos, triturarlos ni masticarlos.",
+   "context": "Administración oral de Venetoclax.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La administración nocturna permite utilizar la analítica matutina como control 8 horas post-administración para vigilar el SLT.",
+   "condition": "LMA",
+   "source_heading": "5.2. POSOLOGÍA — VENETOCLAX",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "Se recomienda administrar Venetoclax durante 28 días en el C1, ajustando la duración según la toxicidad hematológica y la respuesta en la evaluación precoz a C1D22+/-4 días.",
+   "context": "La dosis debe individualizarse según las interacciones con la medicación concomitante.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "1.2. DESCRIPCIÓN DE LOS FÁRMACOS ADMINISTRADOS — Administración",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Debe realizarse un estudio medular en el día 22 (+/- 4 días) del ciclo 1 para ajustar la duración de Venetoclax a la respuesta. Si no se ha alcanzado respuesta parcial a C1D22, se mantendrá Venetoclax hasta el día 28.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.2. POSOLOGÍA — VENETOCLAX",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Ante citopenias grado 4 sin evidencia morfológica de leucemia medular (<5% blastos, aplasia medular secundaria), debe suspenderse Venetoclax y diferirse el C2 hasta neutrófilos >0,5x109/L, idealmente > 1,0 x109/L, y plaquetas >50x109/L, idealmente 100x109/L. Puede utilizarse G-CSF para acortar la neutropenia. Si no hay recuperación hemoperiférica tras 2-3 semanas de citopenias después de suspender la medicación, se recomienda repetir el estudio medular.",
+   "context": "Evaluación de la respuesta después del C1.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "El nuevo estudio medular permite reevaluar el estado de la enfermedad.",
+   "condition": "LMA",
+   "source_heading": "5.2. POSOLOGÍA — VENETOCLAX",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Si tras el C1 persisten blastos medulares ≥ 5%, debe iniciarse el C2 en el día 29 aunque no exista recuperación hematológica. Si la infiltración no explica la falta de recuperación hemoperiférica, puede considerarse individualmente suspender Venetoclax y retrasar el ciclo siguiente.",
+   "context": "Estudio medular con persistencia morfológica de leucemia.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "En presencia de leucemia persistente, la guía atribuye la ausencia de recuperación hematológica a la enfermedad, salvo que la infiltración no la justifique.",
+   "condition": "LMA",
+   "source_heading": "5.2. POSOLOGÍA — Estudio medular CON evidencia morfológica de leucemia",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Todos los pacientes deben recibir prevención del SLT y vigilancia analítica estrecha. Se recomienda un recuento de leucocitos <25x109/L antes de iniciar Venetoclax; con leucocitos >25x109/L se requiere citorreducción previa con Hidroxiurea o Ara-C. En presencia de NPM1 o IDH1/2, se recomienda valorar una citorreducción superior (<10x109/L).",
+   "context": "Preparación para el inicio de Venetoclax.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "NPM1 e IDH1/2 se vinculan a mayor riesgo de SLT por mayor sensibilidad a la inhibición de BCL2.",
+   "condition": "LMA",
+   "source_heading": "5.3. PROFILAXIS DEL SÍNDROME DE LISIS TUMORAL (SLT)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Antes del C1D1 y durante el ajuste de dosis, todos los pacientes deben recibir hidratación adecuada, por ejemplo 2-3 L de suero glucosalino o fisiológico 0,9% cada 24 horas, y Alopurinol o Rasburicasa según el riesgo de SLT. En pacientes seleccionados con riesgo francamente bajo puede valorarse hidratación oral de 2-3L diarios.",
+   "context": "Profilaxis del SLT.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.3. PROFILAXIS DEL SÍNDROME DE LISIS TUMORAL (SLT)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Antes de iniciar Venetoclax debe analizarse equilibrio venoso, potasio, LDH, ácido úrico, fósforo, calcio y creatinina, corrigiendo las alteraciones existentes. La vigilancia bioquímica del SLT debe realizarse antes de la dosis, de 6 a 8 horas después de cada escalada y 24 horas después de alcanzar la dosis final.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.3. PROFILAXIS DEL SÍNDROME DE LISIS TUMORAL (SLT)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Cuando existan factores de riesgo de SLT, deben considerarse controles analíticos adicionales, una dosis inicial menor de Venetoclax e incluso ingreso hospitalario.",
+   "context": "Entre los factores citados figuran blastos circulantes, elevada carga medular de leucemia, LDH elevada antes del tratamiento o deterioro renal.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.3. PROFILAXIS DEL SÍNDROME DE LISIS TUMORAL (SLT)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Se recomienda tratamiento íntegramente ambulatorio cuando exista Hospital de día de Onco-Hematología con hidratación durante el ramp-up, visitas cada 24-48h durante el ramp-up y al menos semanales en el C1, un circuito de consultas o urgencias hematológicas para monitorizar efectos adversos y Hematología de guardia presencial o localizable al menos en los primeros ciclos.",
+   "context": "Las visitas de ciclos posteriores se adaptarán a la tolerancia. Algunos pacientes pueden precisar ingreso durante el ramp-up por insuficiencia renal, leucocitosis franca o circunstancias logísticas y de soporte familiar.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.4. RECOMENDACIÓN DE CRITERIOS MÍNIMOS DEL CENTRO ADMINISTRADOR Y CRITERIOS TRATAMIENTO EN RÉGIMEN HOSPITALARIO/AMBULATORIO",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Si no se cumple alguno de los requisitos del centro, debe valorarse remitir al paciente al centro de referencia de leucemias agudas durante los primeros ciclos o ingresarlo en el primer ciclo para controles analíticos seriados, con continuación ambulatoria si no presenta complicaciones.",
+   "context": "Organización del tratamiento con VENAZA.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.4. RECOMENDACIÓN DE CRITERIOS MÍNIMOS DEL CENTRO ADMINISTRADOR Y CRITERIOS TRATAMIENTO EN RÉGIMEN HOSPITALARIO/AMBULATORIO",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "Las citopenias sin repercusión clínica no obligan al ingreso. Si existe un circuito de Azacitidina s.c. domiciliaria, se recomienda utilizarlo desde el segundo ciclo, después de comprobar la tolerancia y la ausencia de reacciones adversas en el primer ciclo.",
+   "context": "La fiebre y la insuficiencia cardíaca congestiva se citan como ejemplos de repercusión clínica.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.4. RECOMENDACIÓN DE CRITERIOS MÍNIMOS DEL CENTRO ADMINISTRADOR Y CRITERIOS TRATAMIENTO EN RÉGIMEN HOSPITALARIO/AMBULATORIO — Otras consideraciones",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Las recomendaciones del grupo ECIL plantean considerar esquemas de profilaxis antiinfecciosa semejantes a los empleados con terapia intensiva cuando se utiliza Venetoclax junto con HMA.",
+   "context": "Recomendación del grupo ECIL citada por la guía.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.5. PROFILAXIS ANTIINFECCIOSA + AJUSTE DE DOSIS EN FUNCIÓN DE USO CONCOMITANTE DE INHIBIDORES MODERADOS/POTENTES DE CYP3A",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "Debe revisarse siempre si la medicación concomitante requiere ajustar Venetoclax, especialmente ante quinolonas, macrólidos o azoles. La dosis debe ajustarse cuando se asocie con inhibidores moderados o potentes de CYP3A.",
+   "context": "La guía remite a la ficha técnica y a su tabla de ajuste de dosis.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Venetoclax se metaboliza principalmente mediante CYP3A.",
+   "condition": "LMA",
+   "source_heading": "5.5. PROFILAXIS ANTIINFECCIOSA + AJUSTE DE DOSIS EN FUNCIÓN DE USO CONCOMITANTE DE INHIBIDORES MODERADOS/POTENTES DE CYP3A",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "La ficha técnica desaconseja asociar Venetoclax con inhibidores de P-gp. Si no existe alternativa terapéutica, la guía recomienda ajustar Venetoclax al 50% y vigilar estrechamente la toxicidad. Es muy aconsejable revisar las guías de interacciones y consultar con el Servicio de Farmacia; debe indicarse al paciente que consulte antes de tomar productos de parafarmacia o herboristería.",
+   "context": "Revisión de la medicación concomitante.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Venetoclax presenta interacciones con los inhibidores de P-gp.",
+   "condition": "LMA",
+   "source_heading": "5.1. INTRODUCCIÓN; 5.5. PROFILAXIS ANTIINFECCIOSA + AJUSTE DE DOSIS EN FUNCIÓN DE USO CONCOMITANTE DE INHIBIDORES MODERADOS/POTENTES DE CYP3A",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Debe administrarse profilaxis antifúngica con neutrófilos <0,5 x 109/L y retirarse en ciclos posteriores cuando el recuento se estabilice >0,5 x 109/L.",
+   "context": "Recomendaciones CETLAM de profilaxis antiinfecciosa.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.5. Recomendaciones CETLAM",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "Aunque Posaconazol es el único azol con indicación en profilaxis, debe considerarse Isavuconazol en algunos pacientes.",
+   "context": "Elección de profilaxis antifúngica durante el tratamiento con Venetoclax.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Frente a Posaconazol, Isavuconazol es un inhibidor moderado y presenta un perfil de seguridad más favorable, con menos interacciones y acortamiento del intervalo QTc.",
+   "condition": "LMA",
+   "source_heading": "5.5. Recomendaciones CETLAM",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "La dosis de Venetoclax previa al inhibidor del CYP3A debe recuperarse de 2 a 3 días después de suspender dicho inhibidor.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.5. Recomendaciones CETLAM",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "Debe valorarse profilaxis antibiótica con neutropenia <0,5 x 109/L, preferentemente con Levofloxacino.",
+   "context": "La guía señala que la evidencia global no permite recomendar a favor o en contra de la profilaxis antibiótica y que su utilización depende de cada Centro.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La preferencia por Levofloxacino se fundamenta en la ausencia de interacciones.",
+   "condition": "LMA",
+   "source_heading": "5.5. Recomendaciones CETLAM",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "Puede valorarse Aciclovir durante los primeros ciclos según la inmunosupresión y la práctica clínica habitual del Centro.",
+   "context": "No existe evidencia a favor ni en contra de la profilaxis con Aciclovir durante el tratamiento.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.5. Recomendaciones CETLAM",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_29",
+   "statement": "Deben realizarse hemogramas durante todo el tratamiento. Se recomienda G-CSF cuando el paciente haya respondido. Si se sospecha infección en un paciente en respuesta, debe suspenderse el tratamiento, iniciarse inmediatamente un antimicrobiano empírico y utilizarse factores de crecimiento según corresponda.",
+   "context": "Manejo de neutropenia durante VENAZA.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Los estudios citados muestran que G-CSF en remisión acorta la neutropenia sin afectar la tasa de respuesta ni la SG.",
+   "condition": "LMA",
+   "source_heading": "5.6. MANEJO DE CITOPENIAS (USO DE G-CSF, ESPACIADO CICLOS Y AJUSTE DE DOSIS)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_30",
+   "statement": "No se recomienda G-CSF profiláctico en pacientes con neutropenia grado 4 cuya respuesta no se haya evaluado o que no cumplan criterios de RC, RCi, RCh, MFLS o médula ósea en aplasia sin blastos. En estas circunstancias debe continuarse venetoclax, iniciarse el C2 y reevaluarse después.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.6. MANEJO DE CITOPENIAS (USO DE G-CSF, ESPACIADO CICLOS Y AJUSTE DE DOSIS)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_31",
+   "statement": "En pacientes con respuesta y neutropenia o trombopenia grado 4, debe interrumpirse Venetoclax hasta alcanzar al menos 0,5 x 109/L neutrófilos y 50 x 109/L plaquetas, preferiblemente 1 x 109/L neutrófilos y 100 x 109/L plaquetas.",
+   "context": "Respuesta definida como RC, RCi, RCh, MFLS o médula ósea en aplasia sin blastos.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Según el VIALE-A citado, los ajustes precoces de dosis no afectan negativamente a la SG.",
+   "condition": "LMA",
+   "source_heading": "5.6. MANEJO DE CITOPENIAS (USO DE G-CSF, ESPACIADO CICLOS Y AJUSTE DE DOSIS)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_32",
+   "statement": "Si un paciente en respuesta presenta por primera vez neutropenia grado 4 en el día 28, debe suspenderse Venetoclax hasta recuperación a < G2, controlarse semanalmente el hemograma y añadirse G-CSF diario o a días alternos hasta la recuperación.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.6. MANEJO DE CITOPENIAS (USO DE G-CSF, ESPACIADO CICLOS Y AJUSTE DE DOSIS)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_33",
+   "statement": "En remisión, ante citopenias persistentes o prolongadas (> de una semana), o de nueva aparición, debe considerarse un aspirado medular para reevaluar la enfermedad.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.6. MANEJO DE CITOPENIAS (USO DE G-CSF, ESPACIADO CICLOS Y AJUSTE DE DOSIS)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_34",
+   "statement": "Tras recuperarse las citopenias en pacientes en respuesta, debe intentarse reanudar el tratamiento con la duración inicial. Si reaparecen en ciclos posteriores, se reducirá Venetoclax una semana: de 28 días a 21 días, de 21 días a 14 días y de 14 días a 7 días.",
+   "context": "La guía también recomienda G-CSF vía sc para acelerar la recuperación cuando las citopenias se prolongan más de una semana en remisión.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.2. POSOLOGÍA — C2 Y POSTERIORES; 5.6. MANEJO DE CITOPENIAS (USO DE G-CSF, ESPACIADO CICLOS Y AJUSTE DE DOSIS)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_35",
+   "statement": "Si, pese a reducir Venetoclax, reaparecen citopenias grado 4 de duración superior a 7 días, puede considerarse reducir Azacitidina desde el 3er ciclo según ficha técnica: en un 50% con celularidad medular entre el 15% y el 50%, y en un 33% con celularidad <15%. Como alternativa puede acortarse su administración, por ejemplo a 5 días en lugar de 7. Si las citopenias grado 4 persisten, debe espaciarse la cadencia de los ciclos, por ejemplo cada 5 semanas, y/o añadirse G-CSF profiláctico.",
+   "context": "Ajustes en pacientes en respuesta con citopenias recurrentes.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.6. MANEJO DE CITOPENIAS (USO DE G-CSF, ESPACIADO CICLOS Y AJUSTE DE DOSIS)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_36",
+   "statement": "Las pautas con Azacitidina deben incorporar obligatoriamente Ondansetrón u otro antiemético.",
+   "context": "Prevención de toxicidad gastrointestinal.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.7. TOXICIDADES",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_37",
+   "statement": "La edad avanzada no requiere un ajuste específico de dosis. Debe revisarse la polifarmacia para identificar inhibidores de CYP3A o P-gp que exijan modificar Venetoclax.",
+   "context": "Pacientes de edad avanzada.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.8. POBLACIONES ESPECIALES — Pacientes de edad avanzada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_38",
+   "statement": "La insuficiencia renal no requiere ajustar Venetoclax, pero se recomienda vigilancia clínica y analítica exhaustiva, especialmente en los primeros ciclos. En insuficiencia renal grave debe utilizarse únicamente si el beneficio supera el riesgo.",
+   "context": "No existen datos de pacientes con filtrado glomerular < 30ml/min, excluidos de los ensayos clínicos.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La vigilancia busca reducir el riesgo de SLT.",
+   "condition": "LMA",
+   "source_heading": "5.8. POBLACIONES ESPECIALES — Insuficiencia renal",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_39",
+   "statement": "Con Azacitidina, una caída inexplicada del bicarbonato sérico a menos de 20 mmol/L exige reducir en un 50% la dosis del siguiente ciclo. Si la creatinina sérica o el ácido úrico aumentan de forma inexplicada hasta valores iguales o superiores a 2 veces los iniciales y al límite superior de la normalidad, debe retrasarse el ciclo siguiente hasta normalización o retorno al valor inicial y reducirse su dosis en un 50%.",
+   "context": "Ajustes por alteraciones renales o bioquímicas durante el tratamiento.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.8. POBLACIONES ESPECIALES — Insuficiencia renal",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_40",
+   "statement": "No se recomienda ajustar Venetoclax en insuficiencia hepática leve o moderada. En la moderada debe intensificarse la vigilancia de toxicidad al inicio y durante el ajuste de dosis. En insuficiencia hepática grave (Child Pugh C), se recomienda reducir la dosis al menos un 50%.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.8. POBLACIONES ESPECIALES — Insuficiencia hepática",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_41",
+   "statement": "No se recomienda modificar específicamente la dosis inicial de Azacitidina por insuficiencia hepática. Debe valorarse individualmente retrasar o modificar la dosis si, después de iniciarla, aparece un aumento ≥ 2 de los enzimas de citolisis y/o colestasis sin otra explicación. Azacitidina está contraindicada en tumores hepáticos malignos avanzados.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "5.8. POBLACIONES ESPECIALES — Insuficiencia hepática",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_42",
+   "statement": "La evaluación basal debe realizarse 1-14 días antes del tratamiento e incluir anamnesis, comorbilidades, estado funcional y medicación habitual, con atención a problemas recientes <3 meses o descompensados. Deben valorarse Criterios Ferrara, HCTI-CI, ECOG y las escalas G8, VES-13 y GAH.",
+   "context": "Determinación objetiva de la fragilidad que condiciona la exclusión de tratamientos intensivos.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.1. DESARROLLO — Evaluación basal (1-14 días antes del inicio del tratamiento)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_43",
+   "statement": "La evaluación de comorbilidades requiere bioquímica sérica con función renal y hepática, uratos, calcio, fosfato y LDH, además de ECG, valoración de la fracción de eyección ventricular izquierda mediante MUGA o Ecocardiografía y radiografía de tórax. Debe efectuarse estudio medular con caracterización genética y molecular para clasificar la LMA según ELNet 2022, ICC 2022 y WHO 2022.",
+   "context": "Estudio basal.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.1. DESARROLLO — Evaluación basal (1-14 días antes del inicio del tratamiento)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_44",
+   "statement": "Durante el ramp-up (D1-D5) debe realizarse seguimiento clínico y analítico cada 24 horas durante la primera semana, evaluando toxicidad, necesidad transfusional y SLT mediante hemograma y bioquímica con función hepática, renal y parámetros de SLT. En D6-D22 los controles serán semanales o más frecuentes según la situación individual.",
+   "context": "Seguimiento del C1.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.1. DESARROLLO — Evaluación en el C1 de tratamiento",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_45",
+   "statement": "En el D1 del C2 se recomienda hemograma y bioquímica completa; durante el ciclo se recomiendan controles clínicos y analíticos 1-2 veces por semana según la situación clínica y las necesidades transfusionales. En el día 28 del C2 (+/-7d) debe realizarse aspirado medular con independencia de que Venetoclax se administre 28 días, 21 días ó 14 días; se recomienda un primer estudio de EMR.",
+   "context": "Si no hubo respuesta tras el C1, esta valoración se considera la evaluación post-inducción.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.1. DESARROLLO — Evaluación en el C2 de tratamiento",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_46",
+   "statement": "Desde el C3 y durante el primer año se recomienda hemograma y bioquímica completa en D1, con controles clínicos y analíticos adaptados al estado clínico y a las necesidades transfusionales. Debe realizarse evaluación medular con EMR después de los ciclos 4, 6, 9 y 12.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.1. DESARROLLO — Evaluación en el C3 de tratamiento y posteriores (primer año)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_47",
+   "statement": "Desde el segundo año se recomienda hemograma y bioquímica completa en D1, seguimiento clínico y analítico individualizado desde el C13, y evaluación medular con EMR cada tres meses o según el criterio del investigador y la evolución.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.1. DESARROLLO — Evaluación a partir del segundo año de tratamiento",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_48",
+   "statement": "Las reevaluaciones deben incluir EMR por biología molecular en LMA con mutación en NPM1, t(8;21) o inv(16); en las restantes LMA debe determinarse mediante citometría de flujo multiparamétrica. Durante el tratamiento deben realizarse hemograma y bioquímica básica al menos mensualmente.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "3.1. FASES — Evaluación de la eficacia",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_49",
+   "statement": "Ante recaída o progresión debe realizarse evaluación clínica, analítica y medular, repitiendo el perfil citogenético y molecular para valorar terapia dirigida en ensayos o en asistencia si está disponible. El seguimiento clínico y analítico será como mínimo semanal hasta decidir entre rescate y soporte. Debe ingresarse al paciente cuando la situación clínica lo requiera y evaluarse el contacto con el equipo de soporte paliativo.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.1. DESARROLLO — Evaluación a la recaída o progresión de la enfermedad",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_50",
+   "statement": "Se propone valorar la respuesta conforme a las recomendaciones de la ELN2022.",
+   "context": "La guía remite al Anexo IX.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.2. CRITERIOS DE RESPUESTA",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_51",
+   "statement": "Debe suspenderse el tratamiento por ausencia de respuesta tras 2 ciclos, individualizando según la toxicidad la posibilidad de administrar como máximo 4 ciclos sin respuesta; por respuesta parcial mantenida tras 6 ciclos sin beneficio clínico ni mejoría o ausencia de requerimiento transfusional; o por recaída o progresión en cualquier momento.",
+   "context": "Criterios de ineficacia.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.3. CRITERIOS PARA SUSPENDER EL TRATAMIENTO — Ineficacia",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_52",
+   "statement": "Se consideran motivos de suspensión por toxicidad inaceptable las infecciones graves con ingresos persistentes pese a alcanzar respuesta completa tras el 2o ó 3er ciclo, y las citopenias graves prolongadas durante más de 42 días en pacientes en respuesta pese a ajustar Venetoclax hasta un mínimo de 7 días consecutivos, ajustar Azacitidina, utilizar G-CSF y ampliar los descansos entre ciclos.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.3. CRITERIOS PARA SUSPENDER EL TRATAMIENTO — Toxicidad inaceptable",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_53",
+   "statement": "Ante toxicidad hematológica o extra-hematológica mayor a grado 3 según CTCAE v5.0, 2017, que persista más allá de 42 días de tratamiento pese a los ajustes de ambos fármacos y las medidas habituales de soporte, debe considerarse la suspensión dentro de una valoración individual del riesgo y el beneficio.",
+   "context": "Criterio de toxicidad inaceptable.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "LMA",
+   "source_heading": "6.3. CRITERIOS PARA SUSPENDER EL TRATAMIENTO — Toxicidad inaceptable",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "1.2. DESCRIPCIÓN DE LOS FÁRMACOS ADMINISTRADOS",
+   "content": "Venetoclax (Venclyxto®) se presenta para uso oral en comprimidos recubiertos con película de 10 mg, 50 mg y 100 mg. Azacitidina (Vidaza®) dispone de viales de 100 mg para administración subcutánea."
+  },
+  {
+   "heading": "Administración",
+   "content": "Venetoclax (Venclyxto®) se administra por vía oral, preferentemente por la noche, sin necesidad de ayuno. Requiere un escalado de dosis (ramp up) de tres días. La dosis debe individualizarse según las interacciones con la medicación concomitante, conforme a los apartados 5.2. y 5.5. En el ciclo 1 (C1) se recomienda administrarlo durante 28 días, con adaptación de esta duración a la toxicidad hematológica y a la respuesta, evaluada precozmente a C1D22+/-4 días de tratamiento. Se utiliza junto con un agente hipometilante (HMA), manteniendo el tratamiento hasta progresión de la enfermedad o toxicidad inaceptable. Azacitidina (Vidaza®) se administra por vía subcutánea durante 7 días de cada ciclo de 28 días; puede emplearse la vía intravenosa cuando sea necesario. Se admiten pautas de 5-2-2 de acuerdo con la práctica de cada Centro. También debe mantenerse hasta progresión o toxicidad inaceptable."
+  },
+  {
+   "heading": "2.1. JUSTIFICACIÓN DE LA GUÍA",
+   "content": "La frecuencia de LMA se incrementa con la edad; en nuestro entorno, la mediana de edad al diagnóstico es de 68 años. La tolerancia al tratamiento estándar intensivo, basado en antraciclinas y citarabina (3+7), disminuye al aumentar la edad. La peor tolerabilidad y las respuestas insatisfactorias llevan a utilizar tratamientos atenuados. Los pacientes con LMA de riesgo favorable según la estratificación molecular y citogenética de European LeukemiaNet (ELNet) 2022 constituyen una excepción a la falta de beneficio en supervivencia global (SG) del tratamiento intensivo: podrían alcanzar la curación con probabilidades aceptables de SG y supervivencia libre de evento (SLE). Estas alteraciones favorables son muy poco frecuentes en personas de edad avanzada. Un análisis del grupo CETLAM evaluó la respuesta y la SG al año en pacientes con LMA de riesgo favorable tratados con estrategias intensivas o no intensivas (n=34): CETLAM2012, n=17, y CETLAM2016, n=17, respectivamente. La SG al año fue del 32% (IC95% 8-56%) con tratamiento no-intensivo y del 94% (IC95% 83-100%) con tratamiento intensivo (p<0,001). Por estos resultados, CETLAM mantiene la recomendación de tratamiento intensivo en estos pacientes, con evaluación individual de su elegibilidad mediante criterios y escalas objetivas, como HCT-CI y Criterios de Ferrara. En pacientes con LMA por encima de los 70 años, el pronóstico es muy desfavorable. Son frecuentes las comorbilidades, la peor tolerancia a la quimioterapia y los períodos prolongados de neutropenia. Además, la LMA de las personas de edad avanzada presenta con mayor frecuencia displasia trilineal, anomalías citogenéticas y moleculares desfavorables, enfermedad secundaria a tratamientos u otras neoplasias mieloides y resistencia a citostáticos. El tratamiento de quienes no pueden recibir quimioterapia intensiva sigue siendo un reto y un área de investigación constante; debe tenerse siempre presente que son una población ideal para ensayos clínicos. La supervivencia breve sin tratamiento intensivo y las mejoras del soporte, incluidos factores de crecimiento, antibióticos y antifúngicos, han impulsado la búsqueda de estrategias algo más intensivas. Desde el año 2010, estudios con agentes hipometilantes (HMA) de baja intensidad mostraron toxicidad reducida, con mortalidad en inducción < 10% y medianas de SG entre 8 y 9 meses en los distintos estudios. Su acción requiere varios ciclos y presentan buena seguridad y tolerabilidad. En FLUGAZA, Azacitidina superó al esquema atenuado FLUGA en SG: la probabilidad de SG al año fue del 47% frente al 27%, y la mediana de SG de 9,8 meses frente a 4,1 meses, P = 0,005, respectivamente. En la década del 2020 se publicaron VIALE-C y VIALE-A, que combinaron Venetoclax, agente anti-BCL2 oral, con dosis bajas de Ara-C o con Azacitidina, respectivamente, tras un período prolongado de investigación de combinaciones para mejorar los resultados de HMA. El ensayo fase 3 VIALE-A comparó AZA con VENAZA y demostró superioridad de la combinación en tasa de RC y probabilidad de SG. La mediana de SG alcanzó por primera vez 14,7 meses en el brazo experimental con VENAZA, frente a 9,6 meses en el brazo control con AZA (P < 0,001). Estos hallazgos modificaron el abordaje de esta población de pronóstico adverso."
+  },
+  {
+   "heading": "2.2. OBJETIVO",
+   "content": "La guía pretende orientar el manejo asistencial de VENAZA en pacientes con diagnóstico reciente de LMA, de novo o secundaria, que no sean candidatos a quimioterapia intensiva."
+  },
+  {
+   "heading": "3.1. FASES",
+   "content": "El proceso comprende el diagnóstico y la evaluación basal, con estudio citogenético/molecular para clasificar correctamente la LMA según los anexos I-III. Incluye valoración global mediante HCT-CI, VES-13, G8 y GAH, recogidas en los Anexos V-VIII, y adaptación terapéutica a la evaluación integral. La inducción abarca los ciclos necesarios para lograr remisión completa. El tratamiento continúa hasta progresión."
+  },
+  {
+   "heading": "Evaluación de la eficacia",
+   "content": "Durante el C1 se realizará un mielograma en C1D22 +/- 4 días para adaptar la duración de Venetoclax a la respuesta. Si no hay respuesta después del C1, se repetirá la evaluación al terminar el C2 (C2D29). Tras alcanzar RC, se evaluará cada 2 ciclos durante el primer semestre y cada 3 meses posteriormente mientras el paciente permanezca en RC; también podrá evaluarse cuando el Investigador lo considere adecuado por hallazgos clínicos y/o analíticos. Las reevaluaciones incorporarán EMR mediante biología molecular en LMA con mutación en NPM1, t(8;21) o inv(16). En las demás LMA se determinará EMR por citometría de flujo multiparamétrica. Durante el tratamiento se efectuarán hemograma y bioquímica básica al menos mensualmente."
+  },
+  {
+   "heading": "4.1. DEFINICIÓN DE LA POBLACIÓN",
+   "content": "La guía se aplica a pacientes con LMA de novo o secundaria, sin tratamiento previo y no candidatos a quimioterapia intensiva. Quedan excluidos LMA con t(15;17), leucemia aguda (LA) bifenotípica y crisis blástica de leucemia mieloide crónica. Aunque la mayoría serán personas de edad avanzada, la heterogeneidad de su salud impide decidir únicamente por edad cronológica: la estrategia debe individualizarse según la fragilidad. La Valoración Geriátrica Integral (VGI) es el gold standard para esta clasificación. Es una evaluación multidimensional y multidisciplinar que utiliza exploraciones validadas para analizar aspectos del paciente y de su entorno capaces de influir en la tolerancia y respuesta terapéuticas. La VGI ha demostrado predecir toxicidad y pronóstico no cáncer-dependiente, y apoya las decisiones de los equipos multidisciplinares. Además de clasificar las condiciones biológicas y funcionales, establece intervenciones geriátricas para optimizarlas y/o apoyarlas, con seguimiento durante el tratamiento. Los recursos de espacio, tiempo y especialistas en geriatría necesarios para incorporarla a la asistencia habitual resultan difíciles de asumir para la mayoría de los Centros. Se proponen alternativas de mayor aplicabilidad, aunque no sustituyen sus beneficios. Una opción es el cribado de fragilidad para distinguir pacientes en buenas condiciones, susceptibles de manejo habitual, de quienes necesitan evaluación geriátrica para definir su fragilidad. Entre las herramientas más empleadas y validadas en oncología figuran Vulnerable Elderly Survey (VES-13) y Geriátrico 8 (G8), citadas en este apartado con referencia a los Anexos VII y VIII. Otra opción consiste en evaluaciones geriátricas básicas más breves, aplicables de forma sencilla por profesionales no especialistas y dentro de un tiempo asumible en la práctica asistencial."
+  },
+  {
+   "heading": "5.1. INTRODUCCIÓN",
+   "content": "El tratamiento combina Venetoclax y Azacitidina siguiendo el ensayo fase 3 VIALE-A. Un hematólogo con experiencia en leucemia aguda debe iniciar y supervisar Venetoclax. Por el riesgo de síndrome de lisis tumoral (SLT), es importante evaluar el riesgo individual, las medidas preventivas, la necesidad de ingreso los primeros días o de vigilancia diaria estrecha al inicio, el calendario de ajuste de dosis y los controles analíticos. Venetoclax se metaboliza mediante CYP3A; su combinación con inhibidores moderados o potentes exige ajustar la dosis para prevenir y reducir SLT y otras toxicidades hematológicas y no hematológicas. También interacciona con inhibidores de la glucoproteína de Permeabilidad (P-gp). Aunque la ficha técnica desaconseja su uso simultáneo, la guía recomienda, cuando no exista alternativa, ajustar Venetoclax al 50% y vigilar estrechamente la toxicidad. El Anexo XI incluye inhibidores frecuentes de P-gp. Es muy aconsejable revisar la medicación con el Servicio de Farmacia de cada Centro. Se debe aconsejar consultar al médico antes de consumir productos de parafarmacia o herboristería para valorar interacciones. Azacitidina debe administrarse a 75 mg/m² de superficie corporal por vía intravenosa o subcutánea los días 1-7 de cada ciclo de 28 días. También puede utilizarse la pauta ambulatoria habitual de lunes a martes de la semana siguiente, sin administración el sábado ni el domingo (5-2-2). Venetoclax puede suspenderse cuando sea necesario para controlar toxicidad hematológica y permitir la recuperación de citopenias, considerando la respuesta de la enfermedad. El tratamiento debe mantenerse hasta progresión o toxicidad inaceptable. En términos generales, no se recomienda administrarlo en Hospitales Comarcales sin Servicio de Hospitalización de Hematología ni especialista en Hematología Clínica localizable, especialmente durante los primeros ciclos, antes de alcanzar RC y establecer la dosis de Venetoclax."
+  },
+  {
+   "heading": "5.2. POSOLOGÍA AZACITIDINA",
+   "content": "Azacitidina se administra por vía subcutánea (sc) o intravenosa (iv). Con la vía sc deben alternarse muslo, abdomen y parte superior del brazo, dejando al menos 2,5 cm respecto al punto previo. Puede utilizarse la vía iv cuando la sc no sea conveniente. Se requiere premedicación antiemética; se recomienda Ondansetrón 8 mg vo una hora antes de Azacitidina. La pauta es de 75mg/m2 los días 1-7 ó 5-2-2, por vía sc o iv. Tras el 3er ciclo de VENAZA se recomendará reducir Azacitidina según ficha técnica si persisten citopenias prolongadas pese a reducir Venetoclax y añadir G-CSF."
+  },
+  {
+   "heading": "VENETOCLAX",
+   "content": "Durante el C1 se prefiere administrar Venetoclax por la noche (00:00h), de modo que la analítica matinal permita vigilar SLT a las 8 horas de la toma. Los comprimidos de 10 mg, 50 mg y 100 mg se toman una vez al día con comida. Deben ingerirse enteros con un vaso de agua, sin partirlos, triturarlos ni masticarlos."
+  },
+  {
+   "heading": "Con inhibidor moderado de CYP3A:",
+   "content": "La pauta oral de Venetoclax es: Día 1, 50 mg, 1 comprimido al día; Día 2, 100 mg, 1 comprimido al día; Día 3 y posteriores, 100 mg, 2 comprimidos al día."
+  },
+  {
+   "heading": "Con inhibidor potente de CYP3A:",
+   "content": "La pauta oral de Venetoclax es: Día 1, 10 mg, 1 comprimido al día; Día 2, 10mg, 2 comprimidos al día; Día 3, 50 mg, 1 comprimido al día; Día 4 y posteriores, 100 mg, 1 comprimido al día. Se realizará estudio medular el día 22 (+/- 4 días) del ciclo 1 (C1D22) para valorar la respuesta y establecer la duración de Venetoclax. Si existen citopenias grado 4 sin leucemia morfológica en médula ósea (<5% blastos, aplasia medular secundaria), se suspenderá Venetoclax. El C2 se pospondrá hasta alcanzar neutrófilos >0,5x109/L, idealmente > 1,0 x109/L, y plaquetas >50x109/L, idealmente 100x109/L. Pueden utilizarse factores estimulantes de colonias granulocíticas (G-CSF) para acortar la neutropenia. Si no se recuperan los valores hemoperiféricos tras 2-3 semanas de citopenias después de suspender la medicación, se recomienda repetir el estudio medular para reevaluar la enfermedad."
+  },
+  {
+   "heading": "C1 (25)",
+   "content": "Sin inhibidor de CYP3A, la pauta oral de Venetoclax es: Día 1, 100 mg, 1 comprimido al día; Día 2, 100 mg, 2 comprimidos al día; Día 3 y posteriores, 100 mg, 4 comprimidos al día. La Figura 1 presenta el ramp-up de Venetoclax sin inhibidor de CYP3A. Si en C1D22 el estudio medular no muestra al menos respuesta parcial, Venetoclax se mantendrá hasta el día 28."
+  },
+  {
+   "heading": "Estudio medular SIN evidencia morfológica de leucemia tras C1",
+   "content": "En C2 y ciclos posteriores, una vez alcanzada la respuesta, se conservará la pauta de Venetoclax con la que se obtuvo, por ejemplo 28 ó 21 días. Si en ciclos sucesivos las citopenias duran más de una semana y persiste la remisión, se recomienda acortar Venetoclax una semana: 21 días si el ciclo previo fue de 28 días, ó 14 días si fue de 21 días. Se recomienda G-CSF por vía sc para acelerar la recuperación. También puede considerarse reducir el hipometilante si la duración y gravedad de las citopenias lo justifican."
+  },
+  {
+   "heading": "Estudio medular CON evidencia morfológica de leucemia",
+   "content": "Si después del C1 los blastos medulares son ≥ 5%, se iniciará el C2 el día 29 aun sin recuperación hematológica, al atribuir esta falta de recuperación a la leucemia. Si la infiltración blástica no explica la ausencia de recuperación hemoperiférica, puede considerarse individualmente suspender Venetoclax y retrasar el ciclo siguiente."
+  },
+  {
+   "heading": "5.3. PROFILAXIS DEL SÍNDROME DE LISIS TUMORAL (SLT)",
+   "content": "Venetoclax puede causar SLT por la rápida apoptosis de las células leucémicas derivada de la inhibición de BCL-2. En LMA tienen mayor riesgo quienes presentan leucocitos elevados, LDH elevada, blastos circulantes, insuficiencia renal, ácido úrico aumentado o deshidratación. Todos los pacientes deberán recibir prevención y monitorización analítica estrecha. Se recomienda iniciar Venetoclax con leucocitos <25x109/L. Con leucocitos >25x109/L se requiere citorreducción previa con Hidroxiurea o Ara-C. En leucemias con NPM1 o IDH1/2, cuya mayor sensibilidad a la inhibición de BCL2 eleva el riesgo de SLT, se recomienda valorar una citorreducción mayor, hasta <10x109/L, antes de Venetoclax. Todos deben recibir hidratación adecuada, por ejemplo 2-3 L de suero glucosalino o fisiológico 0,9% cada 24 horas, y antihiperuricémicos, Alopurinol o Rasburicasa según el riesgo, antes de C1D1 y durante el ajuste de dosis. En casos seleccionados con riesgo previsto francamente bajo puede valorarse hidratación oral de 2-3L diarios, según las tablas 1-3. Antes del tratamiento debe realizarse bioquímica sanguínea con equilibrio venoso, potasio, lactato deshidrogenasa (LDH), ácido úrico, fósforo, calcio y creatinina, corrigiendo las anomalías previas. El control bioquímico de SLT debe efectuarse antes de la dosis, de 6 a 8 horas tras cada escalada y 24 horas después de alcanzar la dosis final. Ante blastos circulantes, elevada carga medular leucémica, LDH alta antes del tratamiento o deterioro renal, deben considerarse medidas adicionales: más controles analíticos, menor dosis inicial de Venetoclax e incluso ingreso. La Tabla 1 aborda la definición y clasificación del SLT, la Tabla 2 su clasificación de riesgo en LMA y la Tabla 3 la profilaxis según dicho riesgo. Se emplean las abreviaturas SLT para síndrome de lisis tumoral, LMA para leucemia mieloide aguda, LDH para lactato deshidrogenasa y LSN para límite superior de la normalidad. La profilaxis descrita para 0-1 punto consiste en hidratación > 2L/m2 VO o IV, Alopurinol 300 mg/12-24h vo y, de forma opcional, HCO3 1/6M /12h. Para 2-3 puntos se indica hidratación > 2L/m2 IV y Rasburicasa 0,2 mg/Kg en dosis única 4 horas antes del tratamiento. Para 4-6 puntos se indica hidratación > 2L/m2 IV y Rasburicasa 0,2 mg/Kg durante 2-4 días, con la 1ª dosis 4 horas antes del tratamiento."
+  },
+  {
+   "heading": "5.4. RECOMENDACIÓN DE CRITERIOS MÍNIMOS DEL CENTRO ADMINISTRADOR Y CRITERIOS TRATAMIENTO EN RÉGIMEN HOSPITALARIO/AMBULATORIO",
+   "content": "La mayoría de los pacientes pueden recibir VENAZA de forma completamente ambulatoria. A juicio médico, algunos pueden requerir ingreso durante el ramp-up por insuficiencia renal, leucocitosis franca o circunstancias logísticas y de soporte familiar; si no hay incidencias, pueden recibir el alta al finalizarlo. En general, se recomienda el manejo íntegramente ambulatorio si el Centro dispone de Hospital de día de Onco-Hematología capaz de proporcionar hidratación adecuada durante el ramp-up; consultas que permitan valoración cada 24-48h durante el ramp-up, al menos semanal en el C1 y según tolerancia en ciclos posteriores; un circuito de consultas o urgencias hematológicas para vigilancia reglada de efectos adversos, con recursos como analíticas, transfusiones y ECG; y Hematología de guardia presencial o localizable al menos en los primeros ciclos. Si falta alguna condición, el Centro debe valorar derivar al Centro de referencia de leucemias agudas para los primeros ciclos o ingresar durante el primer ciclo para controles analíticos seriados y continuar ambulatoriamente tras comprobar que no aparecen complicaciones."
+  },
+  {
+   "heading": "Otras consideraciones:",
+   "content": "Las citopenias sin repercusión clínica, como fiebre o insuficiencia cardíaca congestiva, no obligan por sí solas al ingreso. Si existe un circuito de Azacitidina s.c. domiciliaria, se recomienda utilizarlo desde el segundo ciclo, después de comprobar buena tolerancia y ausencia de reacciones adversas durante el primer ciclo."
+  },
+  {
+   "heading": "5.5. PROFILAXIS ANTIINFECCIOSA + AJUSTE DE DOSIS EN FUNCIÓN DE USO CONCOMITANTE DE INHIBIDORES MODERADOS/POTENTES DE CYP3A",
+   "content": "En VIALE-A, el 42% de los pacientes presentó neutropenia; las principales complicaciones infecciosas fueron fiebre neutropénica, 39%, y neumonía, 17%. Un meta-análisis de 8 estudios de Venetoclax en LMA o SMD encontró una tasa de neutropenia febril del 47%. No hay consenso sobre el tipo ni la duración de la profilaxis. Las recomendaciones más recientes de ECIL para LMA aconsejan plantear profilaxis semejante a la de la terapia intensiva cuando Venetoclax se combina con HMA. Habitualmente se utiliza profilaxis antifúngica ante neutropenia grave (< 0,5 x 109/L) prevista durante más de 7 días. En VIALE-A sólo el 20% recibió profilaxis antifúngica; la tasa de infección fúngica invasiva fue similar con independencia del empleo de inhibidores de CYP3A. La evidencia tampoco permite recomendar a favor o en contra de profilaxis antibiótica o antivírica, por lo que se sigue el criterio de cada Centro. A diferencia de los azoles, los antibióticos y antivíricos más usados como profilaxis no precisan ajustar Venetoclax. Su metabolismo principalmente por CYP3A obliga a valorar siempre ajustes con cualquier medicación concomitante, especialmente quinolonas, macrólidos y azoles. La ficha técnica recoge la mayoría de las interacciones. Cuando se combina con inhibidores potentes de CYP3A, como Itraconazol, Ketoconazol, Posaconazol, Voriconazol, Claritromicina o Ritonavir, o moderados, como Ciprofloxacino, Diltiazem, Eritromicina, Fluconazol, Isavuconazol o Verapamilo, debe ajustarse según la Tabla 4, dedicada a la reducción de Venetoclax con inhibidores de CYP3A. Se ha demostrado que el uso conjunto con antifúngicos, aplicando las reducciones recomendadas, es seguro y eficaz. Los inhibidores de P-gp también requieren ajustar Venetoclax al 50%. El Anexo XI enumera inhibidores potentes frecuentes de P-gp. Se aconseja especialmente consultar las guías de interacciones en https://cancer-druginteractions.org/checker y revisar la medicación con Farmacia. Debe recomendarse a los pacientes consultar antes de consumir productos de parafarmacia o herboristería."
+  },
+  {
+   "heading": "Recomendaciones CETLAM",
+   "content": "Debe administrarse profilaxis antifúngica con neutrófilos <0,5 x 109/L y retirarse en ciclos sucesivos cuando se estabilicen >0,5 x 109/L. Posaconazol, inhibidor potente del CYP3A, es el único azol con indicación para profilaxis. No obstante, debe considerarse Isavuconazol en algunos pacientes porque es un inhibidor moderado y, respecto a Posaconazol, ofrece mejor seguridad, con menos interacciones y acortamiento del intervalo QTc. La dosis de Venetoclax previa al inhibidor del CYP3A debe recuperarse de 2 a 3 días después de suspender dicho inhibidor. Con neutropenia <0,5 x 109/L debe valorarse profilaxis antibiótica, preferentemente Levofloxacino por ausencia de interacciones. No hay evidencia a favor ni en contra de profilaxis con Aciclovir durante el tratamiento. Debe valorarse en los primeros ciclos según la inmunosupresión y la práctica habitual del Centro."
+  },
+  {
+   "heading": "5.6. MANEJO DE CITOPENIAS (USO DE G-CSF, ESPACIADO CICLOS Y AJUSTE DE DOSIS)",
+   "content": "En el primer ciclo debe realizarse aspirado medular en D22 (+/-4) para evaluar respuesta mediante porcentaje de blastos y celularidad. Es especialmente importante para decidir cuándo iniciar el segundo ciclo y cómo ajustar venetoclax. La neutropenia grado 3 ó 4 es frecuente antes de tratar la LMA y puede aparecer en ciclos posteriores tras obtener respuesta. Deben hacerse hemogramas durante todo el tratamiento. La interrupción o reducción de los fármacos por neutropenia grave depende de la situación de la enfermedad. Se recomienda G-CSF si existe respuesta para acortar la neutropenia. Varios estudios muestran que, en remisión, G-CSF acorta la neutropenia sin afectar a la tasa de respuesta ni a la SG. Ante sospecha de infección en un paciente en respuesta, hay que suspender el tratamiento, iniciar inmediatamente antimicrobiano empírico y emplear factores de crecimiento cuando proceda. El uso profiláctico de G-CSF para evitar o acortar neutropenia grave depende de la situación de la enfermedad. En neutropenia grado 4 sin respuesta todavía evaluada, o sin cumplir después de evaluarla criterios de RC, RCi, RCh, MFLS o médula ósea en aplasia sin blastos, no se recomienda G-CSF profiláctico: debe mantenerse venetoclax, iniciar C2 y reevaluar después. Si se ha alcanzado RC, RCi, RCh, MFLS o médula ósea en aplasia sin blastos y existe neutropenia o trombopenia grado 4, debe interrumpirse Venetoclax hasta recuperar al menos 0,5 x 109/L neutrófilos y 50 x 109/L plaquetas, preferiblemente 1 x 109/L neutrófilos y 100 x 109/L plaquetas. Según VIALE-A, estas reducciones precoces de dosis no perjudican la SG. Si, estando en respuesta, aparece por primera vez neutropenia grado 4 el día 28, se interrumpirá Venetoclax hasta recuperar valores < G2, se controlará el hemograma semanalmente y se añadirá G-CSF diario o a días alternos hasta la recuperación. En remisión, las citopenias persistentes/prolongadas (> de una semana) o de nueva aparición deben llevar a considerar aspirado medular para reevaluar la enfermedad. Tras recuperarse, se reanudará el tratamiento intentando conservar la duración inicial, por ejemplo 28 ó 21 días. Si reaparecen citopenias en ciclos posteriores, se acortará Venetoclax una semana: de 28 días a 21 días, de 21 días a 14 días y de 14 días a 7 días. Si después de reducir Venetoclax vuelven a producirse citopenias grado 4 de duración superior a 7 días, pueden considerarse reducciones de Azacitidina desde el 3er ciclo según ficha técnica. La dosis podría reducirse en un 50% si la celularidad medular está entre el 15% y el 50%, y en un 33% si es <15%. Otra posibilidad es acortar Azacitidina, por ejemplo a 5 días en vez de 7. Si aun así continúan las citopenias grado 4, debe espaciarse la cadencia de los ciclos, por ejemplo cada 5 semanas, y/o añadirse G-CSF profiláctico. La Figura 2 corresponde a la fase de inducción y la Figura 3 a la fase post-inducción."
+  },
+  {
+   "heading": "5.7.TOXICIDADES",
+   "content": "Los acontecimientos adversos (AA) más habituales con Azacitidina y Venetoclax son hematológicos: aparecen en prácticamente todos los pacientes y, en la mayoría, con grado igual o superior a 3, sobre todo en los primeros ciclos. En orden decreciente de frecuencia se describen trombopenia, neutropenia, neutropenia febril y anemia. Entre los AA no hematológicos destacan náuseas, estreñimiento, diarrea y vómitos. Es obligatorio incorporar Ondansetrón u otro antiemético a las pautas con Azacitidina. También pueden aparecer reacciones cutáneas y subcutáneas en el punto de inyección de Azacitidina, hipocalemia, edema periférico, pirexia, fatiga, anorexia, infecciones, principalmente neumonía, y sepsis. Con menor frecuencia, para cada fármaco se han descrito hemorragias, toxicidad renal y hepática, fascitis necrosante, toxicidad cardíaca y pulmonar, síndrome de diferenciación y SLT, entre otros. Se remite a las fichas técnicas de Azacitidina y Venetoclax para información adicional."
+  },
+  {
+   "heading": "5.8.POBLACIONES ESPECIALES Pacientes de edad avanzada",
+   "content": "La edad avanzada no requiere un ajuste específico de dosis. Debe revisarse la polifarmacia para identificar inhibidores de CYP3A o P-gp que obliguen a modificar Venetoclax."
+  },
+  {
+   "heading": "Insuficiencia renal",
+   "content": "Venetoclax no precisa ajuste de dosis por insuficiencia renal, pero se recomienda vigilancia clínica y analítica exhaustiva para reducir el riesgo de SLT, especialmente en los primeros ciclos. En insuficiencia renal grave sólo debe administrarse si el beneficio supera el riesgo. No hay datos con filtrado glomerular < 30ml/min porque estos pacientes fueron excluidos de los ensayos clínicos. Por su volumen de distribución y elevada unión a proteínas, es poco probable que la diálisis elimine Venetoclax de manera significativa. Con Azacitidina, una reducción inexplicada del bicarbonato sérico a menos de 20 mmol/L obliga a disminuir la dosis en un 50% en el ciclo siguiente. Si la creatinina sérica o el ácido úrico sanguíneo aumentan sin explicación hasta valores igual o superior a 2 veces los valores iniciales y al límite superior de la normalidad, debe retrasarse el siguiente ciclo hasta su normalización o retorno a los valores iniciales y reducirse en un 50% la dosis de ese ciclo."
+  },
+  {
+   "heading": "Insuficiencia hepática",
+   "content": "No se recomienda ajustar Venetoclax en insuficiencia hepática leve o moderada. En la moderada se requiere vigilancia más estrecha de toxicidad al inicio y durante el ajuste de dosis. En insuficiencia hepática grave (Child Pugh C) se recomienda reducir la dosis al menos un 50%. Para Azacitidina no se recomienda modificar específicamente la dosis inicial por insuficiencia hepática. Si tras iniciar el tratamiento aparece un aumento ≥ 2 de los enzimas de citolisis y/o colestasis sin otra explicación, debe valorarse individualmente retrasar o modificar la dosis. Azacitidina está contraindicada en tumores hepáticos malignos avanzados."
+  },
+  {
+   "heading": "6.1. DESARROLLO",
+   "content": "La evaluación tras iniciar el tratamiento busca conocer precozmente la eficacia y permitir los ajustes terapéuticos establecidos por la guía."
+  },
+  {
+   "heading": "Evaluación basal (1-14 días antes del inicio del tratamiento)",
+   "content": "Se realizará anamnesis completa para valorar comorbilidades, especialmente complicaciones recientes, <3 meses, y/o descompensadas, estado funcional y medicación habitual. El objetivo es determinar con la mayor objetividad la fragilidad que condiciona la exclusión de protocolos intensivos. Para evaluar comorbilidades se requieren bioquímica sérica con función renal y hepática, uratos, calcio, fosfato y LDH; ECG; fracción de eyección de ventrículo izquierdo mediante MUGA o Ecocardiografía; y radiografía de tórax. Se utilizarán Criterios Ferrara y HCTI-CI, remitidos al Anexo V. El estado funcional se evaluará con ECOG, Anexo IV, y con G8, Anexo VI, VES-13, Anexo VII, y GAH, Anexo VIII. El riesgo biológico requiere estudio medular con caracterización genética y molecular para clasificar la LMA según ELNet 2022, ICC 2022 y WHO 2022, descritas en los anexos I a III. Para el riesgo basal de SLT se realizarán hemograma con fórmula manual para blastos periféricos y bioquímica con función renal, calcio, fosfato, uratos, equilibrio venoso y LDH. El riesgo se calculará con la Tabla 2 y se citorreducirá con hidroxiurea conforme al apartado 5.3."
+  },
+  {
+   "heading": "Evaluación en el C1 de tratamiento",
+   "content": "Durante el ramp-up (D1-D5) se realizará seguimiento clínico y analítico cada 24 horas durante la primera semana. Se evaluarán toxicidades, necesidades transfusionales y aparición de SLT. La analítica incluirá hemograma y bioquímica con función hepática y renal, además de parámetros específicos de SLT. Después del ramp-up (D6-D22), el seguimiento clínico y analítico será semanal o más frecuente si la situación individual lo exige. El Día 22 del C1 (+/-4d) se efectuarán controles clínicos y analíticos junto con aspirado medular para evaluar la enfermedad. Esta valoración precoz es primordial para establecer los días de Venetoclax según el apartado 5.2."
+  },
+  {
+   "heading": "Evaluación en el C2 de tratamiento",
+   "content": "En D1 se recomiendan hemograma y bioquímica sérica completa. Durante C2 se recomienda seguimiento clínico y analítico 1-2 veces por semana, según situación clínica y necesidades transfusionales. El día 28 del C2 (+/-7d) se realizará aspirado medular tanto si Venetoclax se administra 28 días como 21 días ó 14 días. Si no se había obtenido respuesta después del C1, esta valoración se considerará post-inducción y se recomienda un primer estudio de EMR."
+  },
+  {
+   "heading": "Evaluación en el C3 de tratamiento y posteriores (primer año)",
+   "content": "En D1 se recomiendan hemograma y bioquímica sérica completa. Durante C3 y ciclos posteriores, los controles clínicos y analíticos se adaptarán a la situación clínica y a las necesidades transfusionales. Se evaluará la médula ósea con determinación de EMR después de los ciclos 4, 6, 9 y 12."
+  },
+  {
+   "heading": "Evaluación a partir del segundo año de tratamiento",
+   "content": "En D1 se recomiendan hemograma y bioquímica sérica completa. Desde C13, el seguimiento clínico y analítico se individualizará según la situación clínica y las necesidades transfusionales. Se efectuará evaluación medular con EMR cada tres meses o según el criterio del investigador y la evolución del paciente."
+  },
+  {
+   "heading": "Evaluación a la recaída o progresión de la enfermedad",
+   "content": "Se realizarán evaluación clínica, analítica y medular, con nuevo estudio citogenético y molecular para explorar terapias dirigidas en ensayos clínicos o en la asistencia habitual si están disponibles en el Centro. Hasta decidir entre rescate o soporte, el seguimiento clínico y analítico será como mínimo semanal. El ingreso podrá indicarse en cualquier momento si la situación clínica lo requiere, a juicio médico. Debe evaluarse la necesidad de contactar con el equipo de soporte paliativo."
+  },
+  {
+   "heading": "6.2. CRITERIOS DE RESPUESTA",
+   "content": "Se propone valorar la respuesta siguiendo las recomendaciones ELN2022 recogidas en el Anexo IX."
+  },
+  {
+   "heading": "6.3. CRITERIOS PARA SUSPENDER EL TRATAMIENTO Ineficacia",
+   "content": "Se consideran motivos de suspensión por ineficacia la ausencia de respuesta tras 2 ciclos, con individualización según las toxicidades para administrar como máximo 4 ciclos sin respuesta; la persistencia de respuesta parcial tras 6 ciclos cuando no existe beneficio clínico ni mejoría o ausencia de requerimiento transfusional; y la recaída o progresión en cualquier momento."
+  },
+  {
+   "heading": "Toxicidad inaceptable",
+   "content": "Son criterios de suspensión las infecciones graves con ingresos persistentes pese a obtener respuesta completa tras el 2o ó 3er ciclo; las citopenias graves prolongadas, más de 42 días, en pacientes en respuesta pese a los ajustes apropiados de Venetoclax, hasta un mínimo de 7 días consecutivos, y Azacitidina, el uso de G-CSF y la ampliación de los descansos entre ciclos; y la toxicidad hematológica o extra-hematológica mayor a grado 3 [CTCAE v5.0, 2017] que persista más allá de 42 días de tratamiento pese a ajustar ambos fármacos y aplicar el soporte habitual. En este último supuesto debe considerarse individualmente el balance riesgo / beneficio."
+  },
+  {
+   "heading": "ANEXO I Clasificación pronóstica LMA según ELNet 2022",
+   "content": "El anexo corresponde a la clasificación pronóstica de LMA según ELNet 2022."
+  },
+  {
+   "heading": "ANEXO II Clasificación diagnóstica LMA según ICC 2022",
+   "content": "El anexo corresponde a la clasificación diagnóstica de LMA según ICC 2022. La nota * incluye AMLs con t(1;17)(q42.3;q21.2)/IRF2BP2::RARA; t(5;17)(q35.1;q21.2)/NPM1::RARA; t(11;17)(q23.2;q21.2)/ZBTB16::RARA; e inv(17q) críptica o del(17) (q21.2q21.2)/STAT5B::RARA, STAT3::RARA. Como otros genes infrecuentemente reordenados con RARA se enumeran TBL1XR1 (3q26.3), FIP1L1 (4q12) y BCOR (Xp11.4). La nota † incluye AMLs con t(4;11)(q21.3;q23.3)/AFF1::KMT2A#; t(6;11)(q27;q23.3)/AFDN::KMT2A; t(10;11)(p12.3;q23.3)/MLLT10::KMT2A; t(10;11)(q21.3;q23.3)/TET1::KMT2A; t(11;19) (q23.3; p13.1)/KMT2A::ELL; y t(11;19)(q23.3;p13.3)/KMT2A::MLLT1, esta última predominantemente en lactantes y niños. La nota ‡ incluye AMLs con t(2;3)(p11_23;q26.2)/MECOM::?; t(3;8)(q26.2;q24.2)/MYC,MECOM; t(3;12)(q26.2;p13.2)/ETV6::MECOM; y t(3;21)(q26.2;q22.1)/MECOM::RUNX1. La nota § establece que la categoría MDS/AML no se utilizará para AML con BCR::ABL1 por su solapamiento con la progresión de CML, BCR::ABL1-positive."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

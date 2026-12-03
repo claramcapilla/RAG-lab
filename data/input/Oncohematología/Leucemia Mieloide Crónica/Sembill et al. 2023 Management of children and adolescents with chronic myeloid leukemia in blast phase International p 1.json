@@ -1,0 +1,3055 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Management of children and adolescents with chronic myeloid leukemia in blast phase: International pediatric CML expert panel recommendations",
+  "organization": "Pediatric CML working party (pCML-WP) of the International-Berlin-Frankfurt-Münster (BFM) study group",
+  "doi": "10.1038/s41375-023-01822-2",
+  "authors": [
+   {
+    "name": "Stephanie Sembill",
+    "role": null,
+    "affiliation": "Pediatric Oncology and Hematology, Department of Pediatrics and Adolescent Medicine, University Hospital Erlangen, Erlangen, Germany; Comprehensive Cancer Center Erlangen-EMN (CCC ER-EMN), Erlangen, Germany."
+   },
+   {
+    "name": "Maria Ampatzidou",
+    "role": null,
+    "affiliation": "Department of Pediatric Hematology-Oncology, Aghia Sophia Children’s Hospital, Athens, Greece."
+   },
+   {
+    "name": "Sonali Chaudhury",
+    "role": null,
+    "affiliation": "Division of Pediatric Hematology/Oncology/Stem Cell Transplantation, Ann & Robert H. Lurie Children’s Hospital of Chicago, Northwestern University Feinberg School of Medicine, Chicago, IL, USA."
+   },
+   {
+    "name": "Michael Dworzak",
+    "role": null,
+    "affiliation": "St. Anna Kinderspital, Department of Pediatrics, Medical University, Vienna, Austria."
+   },
+   {
+    "name": "Krzysztof Kalwak",
+    "role": null,
+    "affiliation": "Department of Pediatric Hematology, Oncology and BMT, Wroclaw Medical University, Wroclaw, Poland."
+   },
+   {
+    "name": "Axel Karow",
+    "role": null,
+    "affiliation": "Pediatric Oncology and Hematology, Department of Pediatrics and Adolescent Medicine, University Hospital Erlangen, Erlangen, Germany; Comprehensive Cancer Center Erlangen-EMN (CCC ER-EMN), Erlangen, Germany."
+   },
+   {
+    "name": "Alexander Kiani",
+    "role": null,
+    "affiliation": "Medizinische Klinik IV, Klinikum Bayreuth GmbH, Bayreuth, Germany."
+   },
+   {
+    "name": "Manuela Krumbholz",
+    "role": null,
+    "affiliation": "Pediatric Oncology and Hematology, Department of Pediatrics and Adolescent Medicine, University Hospital Erlangen, Erlangen, Germany; Comprehensive Cancer Center Erlangen-EMN (CCC ER-EMN), Erlangen, Germany."
+   },
+   {
+    "name": "Maaike Luesink",
+    "role": null,
+    "affiliation": "Princess Máxima Center for Pediatric Oncology, Utrecht, the Netherlands."
+   },
+   {
+    "name": "Nora Naumann-Bartsch",
+    "role": null,
+    "affiliation": "Pediatric Oncology and Hematology, Department of Pediatrics and Adolescent Medicine, University Hospital Erlangen, Erlangen, Germany; Comprehensive Cancer Center Erlangen-EMN (CCC ER-EMN), Erlangen, Germany."
+   },
+   {
+    "name": "Barbara De Moerloose",
+    "role": null,
+    "affiliation": "Department of Pediatric Hematology-Oncology and Stem Cell Transplantation, Ghent University Hospital, Ghent, Belgium."
+   },
+   {
+    "name": "Michael Osborn",
+    "role": null,
+    "affiliation": "Women’s and Children’s Hospital and Royal Adelaide Hospital, Adelaide, SA, Australia."
+   },
+   {
+    "name": "Kirk R. Schultz",
+    "role": null,
+    "affiliation": "Division of Hematology/Oncology/BMT, British Columbia Children’s Hospital Research Institute, Vancouver, BC, Canada."
+   },
+   {
+    "name": "Petr Sedlacek",
+    "role": null,
+    "affiliation": "Department of Pediatric Hematology and Oncology, University Hospital Motol, Prague, Czech Republic."
+   },
+   {
+    "name": "Fiorina Giona",
+    "role": null,
+    "affiliation": "Department of Translational and Precision Medicine, Sapienza University of Rome, Rome, Italy."
+   },
+   {
+    "name": "Christian Michel Zwaan",
+    "role": null,
+    "affiliation": "Princess Máxima Center for Pediatric Oncology, Utrecht, the Netherlands; Erasmus MC-Sophia Children’s Hospital, Rotterdam, the Netherlands; ITCC Hematological Malignancies Committee, Rotterdam, the Netherlands."
+   },
+   {
+    "name": "Hiroyuki Shimada",
+    "role": null,
+    "affiliation": "Department of Pediatrics, Keio University School of Medicine, Tokyo, Japan."
+   },
+   {
+    "name": "Birgitta Versluijs",
+    "role": null,
+    "affiliation": "Princess Máxima Center for Pediatric Oncology, Utrecht, the Netherlands."
+   },
+   {
+    "name": "Frederic Millot",
+    "role": null,
+    "affiliation": "Departments of Paediatric Oncology/Haematology, Poitiers University Hospital, Poitiers, France."
+   },
+   {
+    "name": "Nobuko Hijiya",
+    "role": null,
+    "affiliation": "Division of Pediatric Hematology/Oncology/Transplant, Columbia University Irving Medical Center, New York, NY, USA."
+   },
+   {
+    "name": "Meinolf Suttorp",
+    "role": null,
+    "affiliation": "Pediatric Hemato-Oncology, Medical Faculty, Technical University Dresden, Dresden, Germany."
+   },
+   {
+    "name": "Markus Metzler",
+    "role": "Corresponding author",
+    "affiliation": "Pediatric Oncology and Hematology, Department of Pediatrics and Adolescent Medicine, University Hospital Erlangen, Erlangen, Germany; Comprehensive Cancer Center Erlangen-EMN (CCC ER-EMN), Erlangen, Germany."
+   }
+  ],
+  "year": 2023,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Pediatric hematology-oncology and hematopoietic stem cell transplantation",
+  "jurisdiction": "International",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This international expert consensus addresses the diagnosis, treatment, and surveillance of children and adolescents with de novo or secondary CML-BP, including differentiation from Ph+ acute leukemia. It describes phenotype-adapted induction chemotherapy, mutation-guided TKI selection, CNS-directed treatment, and the timing and practical aspects of allogeneic HSCT. Recommendations also cover post-transplant molecular monitoring, preemptive TKI treatment, and relapse management, while discussing investigational options and the limitations of the available pediatric evidence.",
+  "extraction_date": "2026-11-27"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Chronic myeloid leukemia (CML) blast phase (CML-BP)",
+   "de novo CML-BP",
+   "secondary CML-BP",
+   "CML-BP lymphoid phenotype",
+   "CML-BP myeloid phenotype",
+   "CML-BP mixed phenotype",
+   "Philadelphia chromosome-positive (Ph+) acute lymphoblastic leukemia (ALL)",
+   "AML with BCR::ABL1",
+   "Molecular relapse",
+   "Post-transplantation relapse"
+  ],
+  "care_settings": [
+   "Pediatric hematology-oncology",
+   "Allogeneic hematopoietic stem cell transplantation",
+   "Post-transplant follow-up"
+  ],
+  "target_population": [
+   "Children and adolescents with suspected or confirmed CML-BP",
+   "Pediatric patients with CML at risk for progression",
+   "Children and adolescents with de novo or secondary CML-BP",
+   "Children and adolescents undergoing allogeneic HSCT for CML-BP",
+   "Children and adolescents with molecular or advanced-phase relapse after allogeneic HSCT"
+  ],
+  "therapeutic_areas": [
+   "Tyrosine kinase inhibitors (TKIs)",
+   "ALL induction therapy",
+   "AML induction",
+   "Lineage-adapted cytoreduction",
+   "Prevention of tumor lysis syndrome",
+   "Intrathecal chemoprophylaxis",
+   "Intrathecal chemotherapy",
+   "Allogeneic hematopoietic stem cell transplantation (HSCT)",
+   "Donor and graft selection",
+   "Myeloablative conditioning",
+   "Reduced-intensity conditioning (RIC)",
+   "Total body irradiation (TBI)",
+   "Cranial boost",
+   "Prophylaxis for graft-versus-host disease",
+   "Post-transplant TKI therapy",
+   "Reduction of immunosuppression",
+   "Donor lymphocyte infusion (DLI)",
+   "Second allogeneic HSCT",
+   "Immunotherapy",
+   "Antibody–drug conjugates",
+   "CAR-T cells",
+   "Clinical trials"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Pancreatitis and hepatotoxicity",
+    "associated_therapies": [
+     "ponatinib",
+     "asparaginase"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Use caution when combining ponatinib with intensive chemotherapy. Its overlapping pancreatic and hepatic toxicities with asparaginase may prevent concurrent administration."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Prolonged aplasia after induction",
+    "associated_therapies": [
+     "Induction chemotherapy combined with a TKI"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Persistent aplasia following induction treatment."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Prolonged aplasia",
+      "actions": "Consider reducing the TKI dose or interrupting TKI treatment."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "Consider TKI dose reduction or discontinuation when aplasia persists after induction."
+   },
+   {
+    "event": "Excessive toxicity and drug interactions during myeloid induction",
+    "associated_therapies": [
+     "AML induction combined with a TKI"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "For CML-BP myeloid phenotype, begin the TKI directly after induction rather than concurrently with chemotherapy to avoid excessive toxicity and interactions. Whether this scheduling actually reduces toxicity remains uncertain.",
+     "Avoid additional chemotherapy given solely to lower MRD before transplantation in patients who have already achieved morphological complete remission."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "TKI toxicity after allogeneic HSCT",
+    "associated_therapies": [
+     "TKI therapy",
+     "imatinib"
+    ],
+    "incidence": "In the randomized study by Pfeifer et al., approximately 70% of patients discontinued imatinib prematurely or required a dose reduction; this was a combined treatment-modification proportion, not a rate for a specific adverse event.",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Before starting prophylactic TKI therapy, require sufficient hematologic recovery, adequate liver and kidney function, and controlled GvHD.",
+     "Account for reciprocal pharmacokinetic interactions between TKIs and immunosuppressive therapy.",
+     "Toxicity may limit post-transplant TKI exposure and could compromise the effectiveness of a prophylactic strategy."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "GvHD",
+    "associated_therapies": [
+     "Allogeneic HSCT",
+     "DLI"
+    ],
+    "incidence": "In a cited series of 46 adults treated for a first CML relapse after HSCT, treatment-induced GvHD occurred in 68% of patients receiving DLI vs. 6% receiving a TKI (P = 0.001).",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Give particular priority to GvHD prevention in children undergoing transplantation.",
+     "For relapse after transplantation, start with a second- or third-generation TKI to minimize GvHD risk; reserve DLI for patients who do not respond to a TKI.",
+     "DLI can cause severe GvHD, particularly when administered early after HSCT. In a cited series of 500 adults receiving DLI for CML relapse, survival in remission without secondary GvHD was highest (>50% at 5 years) when DLI was administered beyond one year after HSCT for molecular and/or cytogenetic relapse in patients without preceding chronic GvHD.",
+     "Individualize the balance of benefits and risks when choosing between TKI treatment and DLI for pediatric post-transplant relapse."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Transplant-related toxicity",
+    "associated_therapies": [
+     "Conditioning for allogeneic HSCT"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Although reduced-intensity conditioning (RIC) is discussed as a possible means of limiting transplant-related toxicity, the panel does not support a general recommendation for RIC in pediatric CML-BP. Myeloablative conditioning is recommended because it offers the best chance of cure."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": "Prevention of tumor lysis syndrome",
+    "recommendation": "While awaiting confirmation of BCR::ABL1 and the blast immunophenotype, provide acute leukemia supportive care, including tumor lysis syndrome prevention according to institutional standards.",
+    "target_population": "Patients with suspected CML-BP before diagnostic confirmation.",
+    "duration": null
+   },
+   {
+    "type": "Intrathecal chemoprophylaxis",
+    "recommendation": "Intrathecal prophylaxis is mandatory for CML-BP lymphoid phenotype. For CNS 1 or 2 status, follow the prophylactic schedule of the induction chemotherapy protocol. No TKI achieves CSF concentrations sufficient to reliably prevent or treat CNS disease, despite better CSF penetration with dasatinib than with imatinib. The optimal intrathecal agents and number of administrations remain uncertain.",
+    "target_population": "Children and adolescents with CML-BP lymphoid phenotype, including patients with CNS 1 or 2 status.",
+    "duration": "Continue prophylactic intrathecal administration monthly as bridging treatment until transplantation."
+   },
+   {
+    "type": "CNS prophylaxis",
+    "recommendation": "Administer the intrathecal CNS prophylaxis specified by the national AML induction protocol.",
+    "target_population": "Children and adolescents with CML-BP myeloid phenotype.",
+    "duration": null
+   },
+   {
+    "type": "GvHD prophylaxis",
+    "recommendation": "Prioritize GvHD prevention in young patients and include anti-thymocyte globulin. When good remission has been achieved before transplantation, the panel recommends anti-thymocyte globulin, methotrexate, and cyclosporine regardless of graft source. Reduce post-transplant immunosuppressive treatment as soon as possible.",
+    "target_population": "Children and adolescents undergoing allogeneic HSCT for CML-BP.",
+    "duration": null
+   },
+   {
+    "type": "Prophylactic post-transplant TKI therapy",
+    "recommendation": "The panel cannot make a clear recommendation for routine prophylactic TKI treatment after HSCT. If close BCR::ABL1 monitoring is available, a preemptive strategy is preferred. A prophylactic strategy requires sufficient engraftment and hematologic recovery, adequate liver and kidney function, and controlled GvHD; toxicity and interactions with immunosuppressive therapy must be considered.",
+    "target_population": "Children and adolescents with CML-BP after allogeneic HSCT.",
+    "duration": null
+   }
+  ],
+  "infection_management": []
+ },
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Children and adolescents meeting the criteria for CML-BP should undergo the comprehensive diagnostic assessment outlined in Table 2. BCR::ABL1 mutation testing by NGS must always be included.",
+   "context": "Initial assessment of pediatric patients who fulfill CML-BP diagnostic criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "Identifying resistance-associated BCR::ABL1 mutations is essential for selecting an active TKI and individualizing treatment.",
+   "condition": "CML-BP",
+   "source_heading": "Diagnosis of CML-BP and patients at risk for progression",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "When de novo CML-BP cannot be distinguished from Ph+ ALL at diagnosis, obtain additional diagnostic parameters after treatment begins. Monitor treatment response using real-time PCR for BCR::ABL1 alongside IgH/TCR markers or flow cytometry markers, where these were identifiable at diagnosis. Reassess the diagnosis during treatment if clonal marker responses diverge from BCR::ABL1 transcript responses. Unequivocal demonstration of BCR::ABL1 in neutrophils by interphase FISH confirms CML-BP.",
+   "context": "No individual diagnostic marker consistently separates these entities at presentation. High leukocyte counts, left-shifted myeloid maturation, increased basophils or eosinophils, and a major transcript type support de novo CML-BP but do not establish it.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "Differences between the treatment responses of the lymphoid blast clone and BCR::ABL1-positive hematopoiesis can help clarify the diagnosis.",
+   "condition": "CML-BP lymphoid phenotype",
+   "source_heading": "Discriminating Ph+ ALL from CML-BP lymphoid phenotype",
+   "condition_ref": "cond_04"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Allogeneic HSCT is strongly recommended for most children with CML-BP. Before transplantation, administer induction treatment appropriate to the blast lineage together with a TKI.",
+   "context": "Curative treatment planning for pediatric CML-BP.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "Chemotherapy without consolidative HSCT has produced brief responses and frequent relapse, while responses to TKI treatment are also usually temporary.",
+   "condition": "CML-BP",
+   "source_heading": "Treatment principles in CML-BP",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Use a 2G-TKI initially for de novo CML-BP and for secondary BP arising after imatinib treatment. Select the TKI according to any resistance-mediating BCR::ABL1 kinase domain mutation. Switch to ponatinib when T315I is detected; also consider ponatinib after failure of second-line treatment even when no BCR::ABL1 kinase domain mutation is identified.",
+   "context": "TKI selection in de novo and secondary CML-BP.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "Rapid attainment of deep remission supports progression to HSCT, and resistance-associated mutations influence which TKI is likely to be effective.",
+   "condition": "CML-BP",
+   "source_heading": "Selection of TKI therapy",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "For initial treatment, follow the institution's ALL induction standard in combination with a TKI. Intrathecal prophylaxis is mandatory.",
+   "context": "The panel did not reach complete agreement on full versus response-adapted reduced induction intensity. Its provisional position was to use an approach consistent with national and individual experience.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "Neither induction approach has established superiority. TKI concentrations in the CSF are insufficient to reliably prevent or treat CNS disease.",
+   "condition": "CML-BP lymphoid phenotype",
+   "source_heading": "Treatment of CML-BP lymphoid phenotype",
+   "condition_ref": "cond_04"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "To obtain hematologic remission, administer a course of AML induction following national and institutional standards. Begin TKI treatment at the end of induction rather than concurrently with chemotherapy, to avoid excessive toxicity and interactions. Include intrathecal prophylaxis as specified by national protocols.",
+   "context": "Induction treatment for pediatric CML-BP myeloid phenotype.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "Separating TKI initiation from chemotherapy is intended to avoid interactions and excessive toxicity; whether this scheduling actually reduces toxicity remains uncertain.",
+   "condition": "CML-BP myeloid phenotype",
+   "source_heading": "Treatment of CML-BP myeloid phenotype",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Combine ALL induction treatment with a TKI unless additional disease characteristics support a different therapeutic approach.",
+   "context": "Treatment of CML-BP with ambiguous lineage.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "Disease-specific evidence is lacking. The proposed approach draws on pediatric acute leukemia data, including a retrospective multinational study reporting better survival with ALL-type treatment in ambiguous lineage acute leukemia.",
+   "condition": "CML-BP mixed phenotype",
+   "source_heading": "Treatment of CML-BP mixed phenotype",
+   "condition_ref": "cond_06"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Proceed to allogeneic HSCT as early as possible once at least hematologic remission, corresponding to second CP, has been attained, ideally within 3 months.",
+   "context": "Transplant timing after initial remission induction in pediatric CML-BP.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "Early relapse is frequent, and delaying transplantation to deepen remission must be balanced against the risk of disease recurrence.",
+   "condition": "CML-BP",
+   "source_heading": "Timing of allogeneic HSCT in pediatric CML-BP",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "For allogeneic HSCT, use a MSD or a MUD matched at at least 9 of 10 HLA loci. If a matched donor is unavailable, consider alternative donors and stem cell sources to prevent transplant delay. Bone marrow from a sibling donor is the preferred stem cell source, as in pediatric high-risk leukemia. The final donor and graft choice should nevertheless be individualized according to transplant-center preferences.",
+   "context": "Selection of a donor and stem cell source for pediatric CML-BP transplantation.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "Early transplantation is important, while direct evidence comparing donor types in pediatric CML-BP remains limited.",
+   "condition": "CML-BP",
+   "source_heading": "Donor and graft selection",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "Use myeloablative conditioning, selecting the regimen according to blast lineage. Prefer TBI-based conditioning for CML-BP lymphoid phenotype and for any patient with CNS3 disease. Give particular priority to GvHD prophylaxis in young patients and include anti-thymocyte globulin. Reduce post-transplant immunosuppression as early as possible.",
+   "context": "Conditioning and GvHD prevention for allogeneic HSCT in pediatric CML-BP.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "The panel considers myeloablative conditioning to offer the best prospect of cure. Its preference for TBI-based conditioning in lymphoid disease draws on pediatric high-risk ALL evidence, while prevention of GvHD is particularly important in children.",
+   "condition": "CML-BP",
+   "source_heading": "Selection of a conditioning regimen and prophylaxis for GvHD",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Add mandatory BCR::ABL1 transcript quantification to routine post-transplant surveillance, with close monitoring particularly throughout the first two years after allogeneic HSCT.",
+   "context": "Surveillance after transplantation for pediatric CML-BP.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "Early post-transplant detection of BCR::ABL1 is associated with significantly poorer relapse-free survival, making timely recognition important for intervention.",
+   "condition": "CML-BP",
+   "source_heading": "Post-transplant BCR::ABL1 transcript monitoring",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Prefer a preemptive post-HSCT TKI strategy when close BCR::ABL1 transcript monitoring is available. Restart TKI treatment after either loss of major molecular remission in one sample or detection of lower-level BCR::ABL1 transcripts in two consecutive samples collected at least two weeks, but no more than 4 weeks, apart. Continue TKI treatment for 2 years after stable deep molecular remission is established. Use the same TKI as before HSCT unless a new resistance mutation is detected.",
+   "context": "The proposed molecular recurrence criteria are loss of MR 3, with a BCR::ABL1/control gene ratio ≥0.1% on the International Scale in a single measurement, or detectable BCR::ABL1 at <0.1% in two consecutive measurements separated by a minimum interval of 2–4 weeks.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "A preemptive strategy permits early intervention while limiting exposure to post-transplant TKI toxicity. Pediatric evidence is insufficient to support a clear recommendation for universal prophylactic treatment.",
+   "condition": "CML-BP",
+   "source_heading": "Post-transplant TKI therapy and definition of molecular relapse",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Begin treatment of post-transplant relapse with a second- or third-generation TKI to minimize GvHD risk. Reserve DLI for second-line use in patients who fail to respond to a TKI. For advanced-phase relapse, induce another hematologic remission and proceed to a second allogeneic HSCT, changing the donor if possible; this remains the only curative option at the time of publication. Seek clinical trial participation whenever feasible.",
+   "context": "Management of relapse after allogeneic HSCT in pediatric CML-BP.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "GRADE (Grading of Recommendations Assessment, Development and Evaluation)",
+   "rationale": "DLI can cause severe GvHD, particularly when administered early after HSCT. Prospective pediatric evidence guiding post-transplant relapse management is lacking.",
+   "condition": "CML-BP",
+   "source_heading": "Treatment options for post-transplantation relapse",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "therapies_index": [
+  {
+   "name": "TKIs",
+   "type": "other",
+   "components": [],
+   "mechanism": "Inhibition of tyrosine kinases.",
+   "approved_indications": [],
+   "administration": "For lymphoid CML-BP, begin treatment as soon as BCR::ABL1 is confirmed. For myeloid CML-BP, begin directly after induction rather than concurrently with chemotherapy. After HSCT, the panel favors preemptive treatment when close BCR::ABL1 monitoring is available: restart for loss of major molecular remission in a single sample or detectable lower-level transcripts in two consecutive samples obtained at least two weeks, but no more than 4 weeks, apart. Continue for 2 years after stable deep molecular remission has been achieved. Use the same agent as before HSCT unless new resistance mutations are detected.",
+   "key_toxicities": [
+    "TKIs and post-transplant immunosuppressive treatment can alter each other's pharmacokinetics."
+   ],
+   "monitoring": [
+    "Use BCR::ABL1 kinase domain mutation findings to select treatment; NGS is preferred.",
+    "Assess response using morphology, cytogenetics, molecular markers, and, where appropriate, flow cytometry and IgH/TCR markers.",
+    "Consider dose reduction or interruption for prolonged aplasia after lymphoid induction.",
+    "Before prophylactic post-transplant treatment, ensure sufficient hematologic recovery, adequate liver and kidney function, and controlled GvHD."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "2G-TKI",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Recommended upfront for de novo CML-BP and for secondary BP arising after imatinib. Selection depends on resistance-mediating BCR::ABL1 kinase domain mutations. No second-generation TKI is approved for pediatric CML-BP; use in this setting is off-label.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess BCR::ABL1 kinase domain mutations and treatment response.",
+    "Consider switching to ponatinib for an inadequate response to a 2G-TKI with induction or failure of second-line treatment."
+   ],
+   "pathway_refs": [
+    "path_02",
+    "path_03"
+   ]
+  },
+  {
+   "name": "imatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Ph+ - ALL"
+   ],
+   "administration": "Used with chemotherapy in Ph+ ALL studies. In the adult randomized study by Pfeifer et al., post-transplant imatinib began either after sufficient engraftment or after a single positive BCR::ABL1 quantitative PCR result. Restart on day +56 after transplantation, in the absence of contraindications, is being investigated in pediatric Ph+ ALL rather than established as a recommendation.",
+   "key_toxicities": [
+    "In the adult post-transplant study by Pfeifer et al., approximately 70% of patients stopped imatinib prematurely or needed a dose reduction."
+   ],
+   "monitoring": [
+    "Post-transplant use requires close BCR::ABL1 transcript surveillance and attention to tolerability."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "dasatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Ph+ - ALL"
+   ],
+   "administration": "Has been combined with standard chemotherapy in pediatric Ph+ ALL studies. Its greater CSF penetration than imatinib does not provide sufficient exposure to reliably prevent or treat CNS disease.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ponatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Selected for T315I and for secondary CML-BP developing after a 2G-TKI. It should also be considered for inadequate response to a 2G-TKI with induction, or persistent or rising post-transplant molecular markers despite 2G-TKI treatment, even without T315I. Pediatric use alone and with chemotherapy is under investigation.",
+   "key_toxicities": [
+    "Toxicity may increase when combined with intensive chemotherapy.",
+    "Overlapping pancreatitis and hepatotoxicity with asparaginase may prevent concurrent administration.",
+    "Pediatric toxicities appear similar to those reported in adults, except for vascular events; additional pediatric safety information is needed."
+   ],
+   "monitoring": [
+    "Use BCR::ABL1 kinase domain mutation findings and molecular response to guide selection.",
+    "Exercise particular caution about toxicity when combining ponatinib with intensive chemotherapy."
+   ],
+   "pathway_refs": [
+    "path_02",
+    "path_03",
+    "path_04",
+    "path_16"
+   ]
+  },
+  {
+   "name": "Hydroxyurea",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "May be considered for clinically stable patients when a definitive diagnosis cannot be established promptly.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "asparaginase",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Concurrent treatment with ponatinib may be precluded by overlapping toxicities.",
+   "key_toxicities": [
+    "Pancreatitis and hepatotoxicity overlap with those of ponatinib."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vincristine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Mentioned with steroid as a reduced-intensity induction approach for adults with CML-BP.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "steroid and vincristine",
+   "type": "regimen",
+   "components": [
+    "steroid",
+    "vincristine"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Described as a reduced induction approach in adults with CML-BP, combined with a TKI. In good responders, induction may omit anthracyclines or stop at day 15. If the blast percentage is sufficiently low, for instance, <5%, chemotherapy may stop while TKI treatment continues. An inadequate day 15 response should prompt the second half of induction with anthracyclines.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Bone marrow aspiration on day 15 may guide continuation or intensification."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Steroids combined with a TKI",
+   "type": "regimen",
+   "components": [
+    "Steroids",
+    "TKI"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Presented as an NCCN recommendation for adults unable to tolerate standard induction chemotherapy.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "anthracyclines",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "May be omitted in reduced lymphoid induction approaches. If the response on day 15 is inadequate, the second half of induction containing anthracyclines should be used for intensification.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Day 15 bone marrow response can inform whether intensification is required."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "hyperCVAD",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Mentioned as an adult lymphoid CML-BP induction approach that can be combined with TKI treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "IdaFLAG",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Mentioned as an adult lymphoid CML-BP induction approach that can be combined with TKI treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ALL induction therapy",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "For lymphoid CML-BP, use the institutional ALL induction standard with a TKI, beginning the TKI immediately after BCR::ABL1 confirmation. Full induction versus a response-adapted reduced approach did not achieve complete panel consensus; national and individual experience should guide selection. For mixed-phenotype CML-BP, combine ALL induction with a TKI unless other characteristics favor another approach.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Follow the selected acute leukemia protocol for morphology, cytogenetics, flow cytometry, and molecular MRD assessment.",
+    "Measure BCR::ABL1 transcripts and identifiable IgH/TCR or flow cytometry markers in parallel.",
+    "Consider TKI dose reduction or interruption if aplasia persists after induction."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "AML induction",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "For de novo or secondary myeloid CML-BP, administer the first induction block according to national and institutional standards. Start the TKI directly after induction rather than concurrently. A further chemotherapy cycle depends on remission status and suitable donor availability. Avoid additional chemotherapy solely to lower MRD when morphological complete remission has already been achieved.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Use response parameters from pediatric de novo AML protocols.",
+    "Assess remission and donor availability when deciding whether another cycle is needed."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "cytarabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Included in adult myeloid CML-BP combinations investigated in AFR01 and MATCHPOINT.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "daunorubicin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Investigated with imatinib and cytarabine in the adult AFR01 study.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "3 + 7",
+   "type": "regimen",
+   "components": [
+    "cytarabine",
+    "daunorubicin"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "The adult AFR01 study investigated this chemotherapy approach with imatinib.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "fludarabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Investigated with ponatinib, cytarabine, and idarubicin in MATCHPOINT.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "idarubicin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Investigated with ponatinib, fludarabine, and cytarabine in MATCHPOINT.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ponatinib with fludarabine, cytarabine, and idarubicin",
+   "type": "regimen",
+   "components": [
+    "ponatinib",
+    "fludarabine",
+    "cytarabine",
+    "idarubicin"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Investigated in the adult MATCHPOINT trial.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "intrathecal chemotherapy",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Prophylaxis is mandatory in lymphoid CML-BP. For CNS 1 or 2, follow the induction protocol and continue prophylactic intrathecal treatment monthly until transplantation. For CNS-positive lymphoid disease, follow institutional standards. In myeloid CML-BP, use the CNS prophylaxis specified by the AML protocol. CNS-status 3 requires individualized management; most clinicians administer intrathecal chemotherapy at least weekly until blasts clear.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess CSF cytology and clearance of blasts in CNS disease."
+   ],
+   "pathway_refs": [
+    "path_13"
+   ]
+  },
+  {
+   "name": "cranial irradiation",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "The benefit in children and adolescents with CNS-involved lymphoid CML-BP remains uncertain. For CNS involvement, the panel recommends a cranial boost as part of TBI-based conditioning, according to institutional standards.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "allogeneic HSCT",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Strongly recommended for most children with CML-BP after lineage-appropriate induction plus a TKI. Proceed as soon as possible after at least hematologic remission, ideally within 3 months. Upfront transplantation without initial chemotherapy has no role. Preferred donors are MSD or MUD compatible in at least 9 of 10 HLA loci; sibling bone marrow is the preferred stem cell source. Consider alternative donors and sources rather than delaying transplantation. For advanced-phase relapse, another hematologic remission followed by a second allogeneic HSCT, with donor change if possible, remains the curative approach.",
+   "key_toxicities": [
+    "GvHD",
+    "Graft failure",
+    "Transplant-related toxicity"
+   ],
+   "monitoring": [
+    "Monitor chimerism, disease-specific molecular markers, and available clone-specific IgH/TCR markers.",
+    "Measure peripheral blood BCR::ABL1 transcripts monthly in the first year and 2–3 monthly in the second year.",
+    "Use accredited laboratories participating in external quality assurance, reporting on the International Scale, with assays able to detect a 4.5 log reduction below baseline.",
+    "Perform bone marrow aspiration on days +30, +60, +100, +180, and +365.",
+    "At the same bone marrow time points, assess IgH/TCR or flow cytometry MRD in lymphoid CML-BP when feasible.",
+    "For persistent or rising BCR::ABL1 after relapse treatment, assess marrow morphology, cytogenetics, and kinase domain mutations."
+   ],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "Haploidentical stem cell transplantation with post-transplant cyclophosphamide",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Should be considered for CML-BP when a suitably matched donor is unavailable. Pediatric high-risk leukemia studies, including small numbers with CML-BP, reported tolerable toxicity; its role continues to be evaluated.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cyclophosphamide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Administered after transplantation in the described haploidentical transplantation approach.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "myeloablative conditioning",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Recommended before allogeneic HSCT in pediatric CML-BP. Conditioning choice depends on lineage and CNS involvement.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "reduced-intensity conditioning (RIC)",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Discussed as an alternative intended to reduce transplant-related toxicity. Although a Japanese study proposed its use in responding AP or BP, the panel does not support a general recommendation for pediatric CML-BP because of limited case numbers.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "TBI-based conditioning",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Preferred for lymphoid CML-BP in patients more than 4 years of age. Children younger than 4 years require individual assessment. Recommended with a CNS boost according to institutional standards for CNS-positive disease regardless of phenotype.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "non-TBI myeloablative conditioning regimen",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Suggested for myeloid CML-BP according to national or institutional protocols, except that CNS positivity favors TBI-based conditioning with a CNS boost.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "busulfan",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Mentioned as a basis for conditioning before pediatric CML transplantation.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "busulfan- or TBI-based conditioning regimen",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Described as the usual conditioning approaches in pediatric CML-CP; comparisons have not shown significant differences between them. These observations do not establish a preferred approach for pediatric CML-BP.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "etoposide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Used with TBI for conditioning in the pediatric high-risk ALL FORUM trial cited by the panel.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "TBI plus etoposide conditioning",
+   "type": "regimen",
+   "components": [
+    "TBI",
+    "etoposide"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Evaluated against chemotherapy conditioning in the multinational randomized ALL SCTped 2012 FORUM trial in children with high-risk ALL. The panel used its results to support a preference for TBI-based conditioning in lymphoid CML-BP.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "anti-thymocyte globulin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Should be included in GvHD prophylaxis for young patients undergoing transplantation. In patients achieving good remission, the panel recommends it with methotrexate and cyclosporine regardless of graft source.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "methotrexate",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Recommended with anti-thymocyte globulin and cyclosporine for GvHD prophylaxis when good remission has been achieved before transplantation, regardless of graft source.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cyclosporine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Recommended with anti-thymocyte globulin and methotrexate for GvHD prophylaxis when good remission has been achieved before transplantation, regardless of graft source.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "anti-thymocyte globulin, methotrexate, and cyclosporine",
+   "type": "regimen",
+   "components": [
+    "anti-thymocyte globulin",
+    "methotrexate",
+    "cyclosporine"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Recommended for GvHD prophylaxis, regardless of graft source, in the favorable setting of good remission before transplantation.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10",
+    "path_12"
+   ]
+  },
+  {
+   "name": "Post-transplant immunosuppressive therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Reduce as soon as possible after transplantation. At molecular recurrence, reduce according to clinical status alongside TKI initiation; relapse management includes discontinuation as soon as possible.",
+   "key_toxicities": [
+    "Pharmacokinetic interactions with TKIs can occur in both directions."
+   ],
+   "monitoring": [
+    "Use clinical status to guide reduction of immunosuppression."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "DLI",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "Uses donor lymphocytes to generate a graft-versus-leukemia effect.",
+   "approved_indications": [],
+   "administration": "For post-transplant relapse, reserve as a second-line approach for patients who do not respond to a second- or third-generation TKI. Evaluate risks and benefits individually. DLI is usually unavailable after transplantation using umbilical cord blood.",
+   "key_toxicities": [
+    "May cause severe GvHD, particularly when administered early after HSCT.",
+    "In an adult first-relapse study comparing DLI with a TKI, treatment-induced GvHD occurred in 68% vs. 6%; P = 0.001."
+   ],
+   "monitoring": [
+    "Evaluate GvHD risk when considering treatment."
+   ],
+   "pathway_refs": [
+    "path_16"
+   ]
+  },
+  {
+   "name": "TKI combined with DLI",
+   "type": "other",
+   "components": [
+    "TKI",
+    "DLI"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Adult studies have examined this combination for relapse after HSCT. A retrospective analysis did not show an OS improvement from adding DLI to a TKI; the panel instead reserves DLI for TKI nonresponse.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "blinatumomab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A bispecific monoclonal antibody directed against CD3 and CD19.",
+   "approved_indications": [],
+   "administration": "Investigational in pediatric CML-BP. Adult lymphoid CML-BP reports describe combinations with ponatinib or dasatinib. Further evaluation is needed before its role in pediatric B-lymphoid CML-BP can be established.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "glucocorticoids",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Mentioned with blinatumomab and dasatinib in a reported treatment approach for BCR::ABL1-positive ALL.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "blinatumomab has been associated with remission in patients with BCR::ABL1-positive ALL when given in combination with dasatinib and glucocorticoids",
+   "type": "regimen",
+   "components": [
+    "blinatumomab",
+    "dasatinib",
+    "glucocorticoids"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Reported in BCR::ABL1-positive ALL as an immunotherapy-containing approach; it is discussed as background for future CML-BP strategies rather than an established pediatric CML-BP regimen.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "blinatumomab (three in combination with ponatinib, one in combination with dasatinib)",
+   "type": "regimen",
+   "components": [
+    "blinatumomab",
+    "ponatinib",
+    "dasatinib"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Four adult lymphoid CML-BP cases were reported: blinatumomab was combined with ponatinib in three cases and with dasatinib in one case. These were separate combinations, not a three-drug regimen.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "inotuzumab ozogamicin",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An antibody–drug conjugate.",
+   "approved_indications": [],
+   "administration": "Mentioned with bosutinib in reported CML-BP treatment. Its role in pediatric B-lymphoid CML-BP requires further investigation.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "bosutinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Mentioned in combination with inotuzumab ozogamicin in two reported patients.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "inotuzumab ozogamicin and bosutinib",
+   "type": "regimen",
+   "components": [
+    "inotuzumab ozogamicin",
+    "bosutinib"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Reported in two patients, with a response in one; this remains a potential future approach rather than established pediatric CML-BP treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CD19-directed chimeric antigen receptor T cells",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "Target B-lymphoblasts through CD19 and are presumed to have little activity against the progenitor population of the BCR::ABL1-positive clone.",
+   "approved_indications": [],
+   "administration": "Discussed as a potential approach for refractory progenitor B lymphoid CML-BP. Pediatric CML-BP data are unavailable. An adult T315I-positive lymphoid BP-CML case achieved complete molecular remission and returned to chronic phase after anti-CD19 CAR-T therapy.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "asciminib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits ABL1 kinase by targeting its myristoyl pocket.",
+   "approved_indications": [],
+   "administration": "Experience in advanced-phase CML is limited and has not been systematically evaluated. The pediatric safety study NCT04925479 includes only chronic-phase disease, so a role in blast phase has not been established.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "lineage-adapted cytoreduction measures",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "For signs and symptoms of leukostasis, use cytoreduction according to the appropriate ALL or AML protocol.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "consolidation therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Any attempt to deepen remission before transplantation must be balanced against the higher relapse risk associated with delaying HSCT.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "prevention of tumor lysis syndrome",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Provide acute leukemia-style supportive care according to institutional standards while awaiting BCR::ABL1 confirmation and determination of the blast immunophenotype.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": []
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "CML-BP",
+   "synonyms": [
+    "Chronic myeloid leukemia (CML) blast phase"
+   ],
+   "description": "An advanced phase of CML with clinical, immunophenotypic, and genetic characteristics resembling acute leukemia. It can be present at initial diagnosis or develop through progression from CP or AP.",
+   "epidemiology": "Pediatric CML occurs at 1–2.2 cases per million per year, with 7–10% being diagnosed with BP. Following the introduction of TKIs, the annual rate of progression from CML-CP to AP or BP decreased to 1–1.5% from more than 20%.",
+   "clinical_presentation": "Presentation may include circulating or marrow blasts and extramedullary blastic disease. High leukocyte counts are frequently reported in pediatric de novo disease. Leukostasis can require urgent lineage-directed cytoreduction.",
+   "subtypes": [
+    {
+     "name": "de novo CML-BP",
+     "distinguishing_features": "BP is the initial presentation of CML."
+    },
+    {
+     "name": "secondary CML-BP",
+     "distinguishing_features": "BP develops after an earlier CP or AP."
+    },
+    {
+     "name": "CML-BP lymphoid phenotype",
+     "distinguishing_features": "Blasts generally have B cell lineage; T cell cases are very uncommon."
+    },
+    {
+     "name": "CML-BP myeloid phenotype",
+     "distinguishing_features": "The blast population has myeloid differentiation."
+    },
+    {
+     "name": "CML-BP mixed phenotype",
+     "distinguishing_features": "The blast population has ambiguous or mixed-lineage differentiation."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Physical examination",
+     "purpose": "Document spleen and liver size in cm below the costal margin and identify extramedullary disease.",
+     "when_indicated": "At diagnosis of suspected BP.",
+     "interpretation": null
+    },
+    {
+     "test": "Complete Blood Count",
+     "purpose": "Measure WBC, Hb, platelets, neutrophils, lymphocytes, monocytes, Basophils %, Eosinophils %, Blasts %, and the sum of Blasts % + Promyelocytes %.",
+     "when_indicated": "At diagnosis of suspected BP.",
+     "interpretation": null
+    },
+    {
+     "test": "Bone Marrow Morphology",
+     "purpose": "Determine Blast % and Promyelocytes %.",
+     "when_indicated": "At initial assessment, during response evaluation, and when relapse requires characterization.",
+     "interpretation": "Blast thresholds differ between ELN, WHO, and ICC."
+    },
+    {
+     "test": "Cytogenetics",
+     "purpose": "Identify t(9;22), Ph-positive cells, and additional chromosomal aberrations, examining a minimum of 15 metaphases.",
+     "when_indicated": "At BP diagnosis and during the diagnostic workup of post-transplant relapse.",
+     "interpretation": "Detection of t(9;22) should be followed by identification of the BCR::ABL1 transcript type."
+    },
+    {
+     "test": "Fluorescent-in-situ-hybridization (FISH)",
+     "purpose": "Assess disease when marrow cytogenetics fails.",
+     "when_indicated": "At diagnosis or relapse if marrow cytogenetics is unsuccessful.",
+     "interpretation": null
+    },
+    {
+     "test": "Trephine biopsy",
+     "purpose": "Evaluate focal blast aggregates and fibrosis.",
+     "when_indicated": "During the baseline diagnostic workup of suspected BP.",
+     "interpretation": null
+    },
+    {
+     "test": "Flow cytometry and/or cytochemistry",
+     "purpose": "Establish blast lineage through cell-surface and cytoplasmic marker expression.",
+     "when_indicated": "Alongside morphologic diagnosis and in the assessment of relapse.",
+     "interpretation": "Distinguishes myeloid, lymphoid, and mixed-lineage blast populations."
+    },
+    {
+     "test": "BCR::ABL1 fusion transcript identification",
+     "purpose": "Identify e13a2, e14a2, e1a2, or a rare transcript type.",
+     "when_indicated": "After cytogenetic detection of t(9;22), as part of baseline molecular assessment.",
+     "interpretation": "Transcript identification supports subsequent quantitative monitoring."
+    },
+    {
+     "test": "BCR::ABL1 transcript level quantitative analysis",
+     "purpose": "Establish and monitor molecular disease burden on the IS scale.",
+     "when_indicated": "At diagnosis, during treatment, and after allogeneic HSCT.",
+     "interpretation": "Post-transplant molecular recurrence is defined as loss of MR 3, with a BCR::ABL1/control gene ratio ≥0.1% on the International Scale in a single measurement, or detectable BCR::ABL1 at <0.1% in two consecutive measurements at a minimum interval of 2–4 weeks."
+    },
+    {
+     "test": "Tyrosine kinase domain mutation analysis",
+     "purpose": "Detect resistance-mediating BCR::ABL1 mutations and guide TKI selection.",
+     "when_indicated": "Always at pediatric BP diagnosis; repeat screening may be needed when resistance develops. At post-transplant relapse, Table 4 specifies testing if BCR::ABL1 transcript level >1%.",
+     "interpretation": "NGS is preferred to Sanger sequencing because its detection threshold is 3% vs. 20%."
+    },
+    {
+     "test": "NGS myeloid or lymphoid panel",
+     "purpose": "Extend molecular characterization of suspected BP.",
+     "when_indicated": "During baseline diagnostic assessment.",
+     "interpretation": "Somatic prognostic markers do not currently determine therapy selection in pediatric CML-BP."
+    },
+    {
+     "test": "Cerebrospinal Fluid Cytology",
+     "purpose": "Assess CNS disease.",
+     "when_indicated": "At baseline and during the diagnostic workup of post-transplant relapse.",
+     "interpretation": null
+    },
+    {
+     "test": "Human leukocyte antigen (HLA)-typing",
+     "purpose": "Initiate donor identification for allogeneic stem cell transplantation.",
+     "when_indicated": "During the baseline workup.",
+     "interpretation": null
+    },
+    {
+     "test": "Reverse transcriptase quantitative PCR",
+     "purpose": "Provide sensitive peripheral blood surveillance of BCR::ABL1 after HSCT.",
+     "when_indicated": "Throughout post-transplant follow-up, particularly early after transplantation.",
+     "interpretation": "Testing should use accredited laboratories participating in external quality assurance, report results on the International Scale with molecular response, and detect disease down to a 4.5 log reduction below baseline."
+    },
+    {
+     "test": "Chimerism quantification",
+     "purpose": "Contribute to routine post-transplant disease surveillance.",
+     "when_indicated": "After allogeneic HSCT.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "t(9;22)",
+     "technique": "Cytogenetics or FISH.",
+     "clinical_significance": "Establishes the Philadelphia-associated rearrangement and prompts identification of the fusion transcript."
+    },
+    {
+     "marker": "BCR::ABL1",
+     "technique": "Transcript identification, quantitative PCR, and NGS mutation analysis.",
+     "clinical_significance": "Defines the fusion target, enables molecular monitoring, and provides resistance information for individualized TKI selection."
+    },
+    {
+     "marker": "e13a2",
+     "technique": "Fusion transcript analysis.",
+     "clinical_significance": "One of the major transcript types; more than 90% of patients with CML harbor e13a2, e14a2, or both through alternative splicing."
+    },
+    {
+     "marker": "e14a2",
+     "technique": "Fusion transcript analysis.",
+     "clinical_significance": "One of the major transcript types; more than 90% of patients with CML harbor e13a2, e14a2, or both through alternative splicing."
+    },
+    {
+     "marker": "e1a2",
+     "technique": "Fusion transcript analysis.",
+     "clinical_significance": "Included among transcript types to identify during baseline assessment."
+    },
+    {
+     "marker": "p210BCR-ABL1",
+     "technique": null,
+     "clinical_significance": "The fusion protein encoded by the major breakpoint region, where most CML breakpoints cluster."
+    },
+    {
+     "marker": "p190BCR-ABL1",
+     "technique": null,
+     "clinical_significance": "A minor-breakpoint fusion protein reported in only a few CML cases."
+    },
+    {
+     "marker": "T315I",
+     "technique": "BCR::ABL1 kinase domain mutation analysis.",
+     "clinical_significance": "Its presence directs TKI selection toward ponatinib."
+    },
+    {
+     "marker": "ACAs",
+     "technique": "Cytogenetics.",
+     "clinical_significance": "Additional chromosomal abnormalities contribute to assessment of progression risk. Adult cytogenetic risk factors cannot be directly applied to children because their cytogenetic profiles differ."
+    },
+    {
+     "marker": "RUNX1",
+     "technique": null,
+     "clinical_significance": "Somatic mutations are prevalent in adult CML-BP and are associated with progression risk when present at CML diagnosis; these markers do not currently guide pediatric CML-BP treatment selection."
+    },
+    {
+     "marker": "TP53",
+     "technique": null,
+     "clinical_significance": "Somatic mutations are prevalent in adult CML-BP and are associated with progression risk when present at CML diagnosis; these markers do not currently guide pediatric CML-BP treatment selection."
+    },
+    {
+     "marker": "ASXL1",
+     "technique": null,
+     "clinical_significance": "Mutations occur in adult CML-BP. A small childhood CML-CP series identified ASXL1 mutations in 6 of 21 patients, but this marker does not currently guide pediatric CML-BP treatment selection."
+    },
+    {
+     "marker": "WT1",
+     "technique": null,
+     "clinical_significance": "Somatic mutations are prevalent in adult CML-BP and are associated with progression risk when present at CML diagnosis; these markers do not currently guide pediatric CML-BP treatment selection."
+    }
+   ],
+   "staging": {
+    "system": "European LeukemiaNet; World Health Organization; International Consensus Classification (ICC)",
+    "definitions": [
+     {
+      "stage": "CML-BP",
+      "description": "European LeukemiaNet defines BP by 30% or more blasts in blood or bone marrow and/or extramedullary blastic infiltrates outside the liver and spleen."
+     },
+     {
+      "stage": "CML-BP",
+      "description": "World Health Organization and ICC use a blast threshold of 20%."
+     },
+     {
+      "stage": "CML-AP",
+      "description": "The current WHO classification no longer retains AP as a diagnostic category."
+     }
+    ],
+    "additional_rules": "Pediatric guidelines recommend ELN classification, supplemented by genetic features relevant to progression. WHO regards lymphoblasts in peripheral blood or marrow, even below 10%, as generally compatible with BP. ICC states that increasing lymphoblasts (>5%) may signal impending lymphoid BP and should trigger further investigation. WHO emphasizes somatic mutations, TKI resistant BCR::ABL1 mutations, and/or ACAs in identifying patients at risk for progression."
+   },
+   "prognostic_tools": [
+    {
+     "name": "EUTOS long-term survival score",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "This score has no role in prognostic assessment after progression to CML-BP in either adults or children."
+    }
+   ],
+   "follow_up": {
+    "schedule": "After HSCT, peripheral blood BCR::ABL1 monitoring is recommended monthly in the first year and 2–3 monthly in the second year. Bone marrow aspiration should be performed on days +30, +60, +100, +180, and +365. Detectable BCR::ABL1 at <0.1% requires repeat assessment in two consecutive measurements at a minimum interval of 2–4 weeks to meet the proposed molecular recurrence definition.",
+    "recommended_tests": [
+     "Peripheral blood reverse transcriptase quantitative PCR for BCR::ABL1, reported on the International Scale.",
+     "Bone marrow aspiration with response and relapse assessment.",
+     "Routine post-transplant chimerism and disease-specific molecular monitoring.",
+     "When post-transplant BCR::ABL1 remains repeatedly detectable at the same or increasing level, marrow morphology, cytogenetics, and tyrosine kinase domain mutation analysis.",
+     "For rare minor transcripts, quantitative testing in experienced laboratories undergoing regular quality assessment.",
+     "Before prophylactic post-transplant TKI initiation, assess hematologic recovery, liver and kidney function, and GvHD control."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Close surveillance is particularly important during the first two years after HSCT. The German pediatric cohort reported relapse 3–52 months after transplantation, with a median of 17 months. For the preemptive strategy, TKI treatment should continue for 2 years after stable deep molecular remission is achieved."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "de novo CML-BP",
+   "synonyms": [],
+   "description": "CML first diagnosed in BP, without a previously recognized CP or AP.",
+   "epidemiology": "In the pediatric study cited for kinase domain mutations, BCR::ABL1 mutations were present at diagnosis in de novo CML-BP 75%.",
+   "clinical_presentation": "Pediatric studies describe frequent high leukocyte counts at diagnosis. Most affected children and adolescents have lymphoid blasts, which can make distinction from Ph+ ALL difficult.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "BCR::ABL1 tyrosine kinase domain mutation analysis by NGS",
+     "purpose": "Detect pre-existing resistance mutations and guide initial TKI choice.",
+     "when_indicated": "At diagnosis; repeat screening may be needed if resistance develops.",
+     "interpretation": "A resistance-mediating mutation can already be present before TKI exposure."
+    },
+    {
+     "test": "Morphology, immunophenotyping, cytogenetics, and molecular genetics",
+     "purpose": "Define the blast lineage and distinguish de novo CML-BP from Ph+ acute leukemia.",
+     "when_indicated": "At initial diagnosis.",
+     "interpretation": "For lymphoid presentations, these findings and transcript type often cannot establish a definitive distinction from Ph+ ALL at diagnosis."
+    },
+    {
+     "test": "Parallel real-time PCR for BCR::ABL1 and IgH/TCR or flow cytometry markers",
+     "purpose": "Reassess the diagnosis through lineage-specific and fusion-based response kinetics.",
+     "when_indicated": "During treatment when the distinction from Ph+ ALL remains uncertain, using clonal markers identifiable at diagnosis.",
+     "interpretation": "Divergence between clonal marker reduction and BCR::ABL1 levels should prompt diagnostic reevaluation."
+    },
+    {
+     "test": "Interphase FISH on neutrophils",
+     "purpose": "Demonstrate BCR::ABL1 in myeloid cells.",
+     "when_indicated": "After major blast reduction.",
+     "interpretation": "Clear detection of BCR::ABL1 in neutrophils confirms CML-BP."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "BCR::ABL1",
+     "technique": "NGS kinase domain mutation analysis and quantitative real-time PCR.",
+     "clinical_significance": "Resistance mutations influence initial TKI selection; molecular kinetics can help resolve diagnostic uncertainty."
+    },
+    {
+     "marker": "p210BCR-ABL1",
+     "technique": "Fusion transcript characterization.",
+     "clinical_significance": "Supports, but does not establish, a diagnosis of de novo CML-BP rather than Ph+ ALL."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Repeat resistance mutation screening when clinically indicated.",
+     "Parallel BCR::ABL1 and lineage-specific MRD monitoring when the distinction from Ph+ ALL is unresolved."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "secondary CML-BP",
+   "synonyms": [],
+   "description": "BP arising through progression from an earlier CP or AP of CML.",
+   "epidemiology": "The cited pediatric study found BCR::ABL1 kinase domain mutations at diagnosis in secondary CML-BP 62%.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "BCR::ABL1 tyrosine kinase domain mutation analysis by NGS",
+     "purpose": "Identify resistance mutations to guide a change in TKI.",
+     "when_indicated": "When secondary BP is diagnosed, including progression during TKI therapy.",
+     "interpretation": "TKI selection must account for the mutation profile and prior TKI exposure."
+    },
+    {
+     "test": "Cytogenetics",
+     "purpose": "Assess additional chromosomal abnormalities and karyotype complexity.",
+     "when_indicated": "At BP diagnosis.",
+     "interpretation": "A pediatric analysis found complex karyotypes more frequently in secondary than de novo CML-BP, but could not establish conclusive risk factors within these subgroups."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "BCR::ABL1",
+     "technique": "NGS kinase domain mutation analysis.",
+     "clinical_significance": "The resistance mutation profile guides TKI selection after progression."
+    },
+    {
+     "marker": "T315I",
+     "technique": "Tyrosine kinase domain mutation analysis.",
+     "clinical_significance": "Supports selection of ponatinib."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "CML-BP lymphoid phenotype",
+   "synonyms": [
+    "lymphoid CML-BP phenotype"
+   ],
+   "description": "CML-BP with lymphoid differentiation, usually of B cell origin; only very rare T cell cases have been reported. Diagnostic overlap with Ph+ ALL can persist despite extensive initial investigation.",
+   "epidemiology": "The lymphoid phenotype accounts for 70–80% of pediatric CML-BP compared with 20–30% in adults.",
+   "clinical_presentation": "Increased basophils or eosinophils when marrow blasts are less than 70%, or leukocytosis with left-shifted myeloid maturation, may favor CML-BP over Ph+ ALL but are not conclusive. CNS involvement is reported in pediatric cases, although CNS-status 3 presentation is particularly rare.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Morphology and differential blood count",
+     "purpose": "Look for features supporting CML-BP rather than Ph+ ALL.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "Basophilia, eosinophilia, and left-shifted myeloid maturation are suggestive rather than definitive."
+    },
+    {
+     "test": "Flow cytometry",
+     "purpose": "Characterize the lymphoid blast population and identify markers for MRD assessment.",
+     "when_indicated": "At diagnosis and during response monitoring.",
+     "interpretation": "Initial immunophenotyping alone generally cannot reliably distinguish this entity from Ph+ ALL."
+    },
+    {
+     "test": "Cytogenetics/FISH",
+     "purpose": "Assess Philadelphia-associated cells and their persistence during treatment.",
+     "when_indicated": "At diagnosis and at the end of induction.",
+     "interpretation": "Persistent cytogenetic or FISH positivity at the end of induction supports CML-BP."
+    },
+    {
+     "test": "Parallel real-time PCR for BCR::ABL1 and IgH/TCR rearrangement markers",
+     "purpose": "Compare the response of the lymphoid blast clone with the broader BCR::ABL1-positive hematopoietic population.",
+     "when_indicated": "During induction and at subsequent response assessments if clonal markers were identified at diagnosis.",
+     "interpretation": "Low lineage-specific MRD with a relatively high residual BCR::ABL1 burden supports involvement beyond the lymphoid clone, although similar discordance can occur in CML-like disease."
+    },
+    {
+     "test": "Interphase FISH on neutrophils",
+     "purpose": "Detect the BCR::ABL1 rearrangement in cells of myeloid origin.",
+     "when_indicated": "After substantial blast reduction, for example after two weeks of ALL-based induction.",
+     "interpretation": "An unequivocally positive result confirms CML-BP. Limited test availability and a remission too deep for FISH detection can restrict its usefulness."
+    },
+    {
+     "test": "PCR analysis of sorted cells",
+     "purpose": "Investigate lineage distribution of the rearrangement.",
+     "when_indicated": null,
+     "interpretation": "The document considers results unreliable because exponential PCR amplification and the purity of clinically sorted populations are unfavorably balanced."
+    },
+    {
+     "test": "Bone marrow aspiration",
+     "purpose": "Assess early response and guide response-adapted induction intensity.",
+     "when_indicated": "Day 15 may be used for assessment; further evaluation follows the applicable ALL protocol.",
+     "interpretation": "With a sufficiently low blast percentage, for instance <5%, chemotherapy may be stopped while TKI continues. A suboptimal day 15 response supports intensification with the second half of induction."
+    },
+    {
+     "test": "Cerebrospinal Fluid Cytology",
+     "purpose": "Determine CNS involvement.",
+     "when_indicated": "During initial assessment.",
+     "interpretation": "The document describes CNS-status 3 as CSF blast infiltration (>5/µl)."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "BCR::ABL1",
+     "technique": "Quantitative real-time PCR and interphase FISH on neutrophils.",
+     "clinical_significance": "The rearrangement can involve both lymphoblasts and an expanded myeloid population, helping distinguish CML-BP from typical Ph+ ALL."
+    },
+    {
+     "marker": "p210BCR-ABL1",
+     "technique": "Transcript characterization.",
+     "clinical_significance": "Favors CML-BP but also occurs in 10–20% of Ph+ ALL cases."
+    },
+    {
+     "marker": "IgH",
+     "technique": "Clone-specific rearrangement analysis.",
+     "clinical_significance": "Provides a lymphoid MRD marker for comparison with BCR::ABL1 kinetics."
+    },
+    {
+     "marker": "TCR",
+     "technique": "Clone-specific rearrangement analysis.",
+     "clinical_significance": "Provides a lymphoid MRD marker for comparison with BCR::ABL1 kinetics."
+    },
+    {
+     "marker": "IZKF1",
+     "technique": null,
+     "clinical_significance": "Deletions are described in both CML-BP and Ph+ ALL and are not specific for Ph+ ALL."
+    },
+    {
+     "marker": "IKZF1",
+     "technique": null,
+     "clinical_significance": "Whether deletions have prognostic or treatment-stratification value in CML-BP has not been investigated."
+    }
+   ],
+   "staging": {
+    "system": "CNS status",
+    "definitions": [
+     {
+      "stage": "CNS-status 3",
+      "description": "CSF involvement with blasts (>5/µl)."
+     }
+    ],
+    "additional_rules": "The document also refers to CNS 1 or 2 status when recommending protocol-based intrathecal prophylaxis."
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Response assessment should follow the relevant acute leukemia protocol. After HSCT, marrow clonal MRD assessment can accompany aspirations on days +30, +60, +100, +180, and +365 when available.",
+    "recommended_tests": [
+     "Morphology.",
+     "Cytogenetics.",
+     "Flow cytometry.",
+     "Parallel real-time PCR for BCR::ABL1 and IgH/TCR markers.",
+     "Post-transplant bone marrow MRD assessment using IgH or TCR rearrangements or flow cytometry."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "The optimal depth of remission at the end of induction, and the ideal pre-transplant MRD depth measured by clonal rearrangements or flow cytometry, have not been systematically established."
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "CML-BP myeloid phenotype",
+   "synonyms": [],
+   "description": "CML-BP with a myeloid blast population, managed using AML-based induction principles. It may occur de novo or as secondary BP.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Morphology, flow cytometry and/or cytochemistry",
+     "purpose": "Establish myeloid differentiation and assess remission.",
+     "when_indicated": "At diagnosis and after AML induction.",
+     "interpretation": "Pediatric de novo AML protocol response parameters are recommended because specific response criteria after the first induction element have not been defined for this entity."
+    },
+    {
+     "test": "Cytogenetic or molecular genetic detection of t(9;22) or BCR::ABL1",
+     "purpose": "Classify an acute myeloid presentation and consider the distinction from AML with BCR::ABL1.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "AML with BCR::ABL1 is rare; clinical, cytogenetic, and molecular features can assist when the distinction remains difficult."
+    },
+    {
+     "test": "Cerebrospinal Fluid Cytology",
+     "purpose": "Assess CNS involvement.",
+     "when_indicated": "During baseline assessment.",
+     "interpretation": "CNS-status 3 requires individualized management."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "t(9;22)",
+     "technique": "Cytogenetics.",
+     "clinical_significance": "Supports identification of a Philadelphia-associated myeloid neoplasm but may also be found in AML with BCR::ABL1."
+    },
+    {
+     "marker": "BCR::ABL1",
+     "technique": "Fusion transcript analysis and kinase domain mutation testing.",
+     "clinical_significance": "Supports disease characterization, provides a molecular monitoring target, and informs TKI selection."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Assess response after the first AML induction element using the response parameters of pediatric de novo AML protocols.",
+    "recommended_tests": [
+     "Bone marrow response assessment according to the applicable pediatric AML protocol."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Adult studies associate myeloid BP with poorer prognosis than lymphoid BP, but pediatric case numbers are too small to establish a prognostic difference by immunophenotype. Additional chemotherapy solely to lower MRD in morphologic complete remission before transplantation should not introduce unnecessary toxicity."
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "CML-BP mixed phenotype",
+   "synonyms": [
+    "CML-BP of ambiguous lineage"
+   ],
+   "description": "CML-BP with ambiguous lineage. Specific evidence is lacking, so the proposed approach draws on pediatric acute leukemia experience.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Flow cytometry and/or cytochemistry",
+     "purpose": "Characterize lineage and identify features relevant to selecting an ALL-based or alternative approach.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "ALL induction with a TKI is recommended unless other characteristics support another option; the discussion identifies CD19 negativity with no other lymphoid features as a setting for alternative strategies."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD19",
+     "expected_result": null,
+     "clinical_significance": "CD19 negativity together with an absence of other lymphoid features is cited as a reason to consider treatment other than the usual ALL-based approach."
+    }
+   ],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "Ph+ ALL",
+   "synonyms": [
+    "Philadelphia chromosome-positive (Ph+) acute lymphoblastic leukemia (ALL)",
+    "Ph-positive ALL"
+   ],
+   "description": "An important differential diagnosis of de novo lymphoid CML-BP. Typical disease is restricted to the lymphoid lineage, whereas a subset described as CML-like disease can show discordant lineage-specific and BCR::ABL1 MRD kinetics.",
+   "epidemiology": "The p210BCR-ABL1 fusion protein has been observed in 10–20% of Ph+ ALL cases.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "CML-like disease",
+     "distinguishing_features": "A subset of Ph+ ALL in which lineage-specific MRD reduction and BCR::ABL1 reduction can diverge."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Morphology, immunophenotyping, molecular genetics, and transcript typing",
+     "purpose": "Differentiate Ph+ ALL from de novo lymphoid CML-BP.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "These investigations often cannot make a definitive distinction at initial presentation."
+    },
+    {
+     "test": "Parallel BCR::ABL1 and IgH/TCR or flow cytometry MRD assessment",
+     "purpose": "Compare treatment response across fusion-based and lymphoid clonal markers.",
+     "when_indicated": "During treatment, particularly after induction.",
+     "interpretation": "Typical Ph+ ALL shows declining lymphoid MRD and BCR::ABL1 levels, but discordance can occur in CML-like disease."
+    },
+    {
+     "test": "Interphase FISH on neutrophils",
+     "purpose": "Determine whether BCR::ABL1 is present in myeloid cells.",
+     "when_indicated": "After major blast reduction when the differential diagnosis remains unresolved.",
+     "interpretation": "Clear BCR::ABL1 detection in neutrophils confirms CML-BP rather than typical Ph+ ALL."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "BCR::ABL1",
+     "technique": "Real-time PCR and FISH.",
+     "clinical_significance": "A shared fusion with CML-BP; its detection alone does not distinguish the two entities."
+    },
+    {
+     "marker": "p210BCR-ABL1",
+     "technique": "Transcript characterization.",
+     "clinical_significance": "Its presence is not exclusive to CML and does not rule out Ph+ ALL."
+    },
+    {
+     "marker": "IZKF1",
+     "technique": null,
+     "clinical_significance": "Deletions can occur in both Ph+ ALL and CML-BP and are not independently discriminating."
+    },
+    {
+     "marker": "IKZF1",
+     "technique": null,
+     "clinical_significance": "Deletions are associated with unfavorable outcomes in BCR::ABL1-positive ALL; whether this applies to CML-BP remains uninvestigated."
+    },
+    {
+     "marker": "IgH",
+     "technique": "Clone-specific rearrangement assessment.",
+     "clinical_significance": "Can provide a lymphoid MRD marker for comparison with BCR::ABL1."
+    },
+    {
+     "marker": "TCR",
+     "technique": "Clone-specific rearrangement assessment.",
+     "clinical_significance": "Can provide a lymphoid MRD marker for comparison with BCR::ABL1."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Parallel fusion-based and lineage-specific MRD monitoring when differentiation from CML-BP remains uncertain."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "AML with BCR::ABL1",
+   "synonyms": [
+    "Ph+ AML",
+    "AML harboring BCR::ABL1"
+   ],
+   "description": "A rare AML entity considered in the differential diagnosis of a de novo myeloid CML-BP presentation. WHO introduced AML harboring BCR::ABL1 as a category in 2016, noting potential benefit from TKI therapy.",
+   "epidemiology": "An AML-BFM database query identified only six children with Ph+ AML among nearly 1500 patients with AML, age range: 1–18 years, over 16 years. The document notes uncertainty about whether some of these cases could instead have represented myeloid BP.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Cytogenetic or molecular genetic detection of t(9;22) or BCR::ABL1",
+     "purpose": "Identify a Philadelphia-associated acute myeloid neoplasm.",
+     "when_indicated": "During evaluation of an acute myeloid presentation.",
+     "interpretation": "Detection requires consideration of both AML with BCR::ABL1 and myeloid CML-BP; clinical, cytogenetic, and molecular features may help distinguish them."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "t(9;22)",
+     "technique": "Cytogenetics.",
+     "clinical_significance": "May identify a Philadelphia-associated myeloid neoplasm but is also present in CML-BP."
+    },
+    {
+     "marker": "BCR::ABL1",
+     "technique": "Molecular genetic detection of the fusion transcript.",
+     "clinical_significance": "Defines the named AML category and indicates a possible role for TKI therapy."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1. Pediatric CML-BP studies conducted during the TKI era",
+   "source_heading": "Discriminating Ph+ ALL from CML-BP lymphoid phenotype",
+   "data": {
+    "columns": [
+     "Outcomes assessed",
+     "OS",
+     "OS EFS",
+     "TRM CHR, CCyR, MMR, OS",
+     "CHR, CCyR, MMR, OS",
+     "CHR, CCyR, MMR, OS",
+     "OS MMR",
+     "TRM OS",
+     "OS TRM LFS",
+     "OS EFS OS",
+     "OS EFS"
+    ],
+    "rows": [
+     [
+      "GvHD",
+      "GvHD (7)",
+      "aGvHD (5) cGvHD (19)",
+      "n.a.",
+      "n.a.",
+      "n.a.",
+      "aGvHD (1) cGvHD (1)",
+      "aGvHD (62) cGvHD (36)",
+      "aGvHD (77) cGvHD (51)",
+      "aGvHD (1) cGvHD (1) aGvHD (6)",
+      "aGvHD (6) cGvHD (3)"
+     ],
+     [
+      "TKI after transplantation",
+      "n.a.",
+      "Y (4)",
+      "Y (8)",
+      "n.a.",
+      "n.a.",
+      "Y",
+      "n.a.",
+      "n.a.",
+      "n.a.",
+      "n.a."
+     ],
+     [
+      "Disease status documented at transplantation",
+      "Y",
+      "Y",
+      "Y",
+      "Y",
+      "n.a.",
+      "Y",
+      "n.a.",
+      "Y",
+      "n.a.",
+      "n.a."
+     ],
+     [
+      "Previous CT during advanced phase",
+      "Y (12) no data (2)",
+      "Y (4)",
+      "Y (13) N (3)",
+      "Y (13) N (4)",
+      "n.a.",
+      "Y (4) N (1)",
+      "Y",
+      "n.a.",
+      "n.a.",
+      "n.a."
+     ],
+     [
+      "Previous TKI treatment",
+      "Y (12) no data (2)",
+      "Y (37) N (6)",
+      "Y (16)",
+      "Y (17)",
+      "n.a.",
+      "Y (5)",
+      "n.a.",
+      "Y (17)",
+      "Y (3) N (11)",
+      "n.a."
+     ],
+     [
+      "Stem cell source",
+      "n.a.",
+      "BM (32) PBSC (11)",
+      "BM (10) PBSC (3) CB (2) No data (1)",
+      "n.a.",
+      "n.a.",
+      "Y (5)",
+      "BM (102) PBSC (64) CB (2)",
+      "Y (17)",
+      "BM (14)",
+      "n.a."
+     ],
+     [
+      "Conditioning",
+      "TBI-based (5) Bu-based (4) others (3) no data (2)",
+      "Bu based (43)",
+      "TBI-based (7) Bu-based (3) no data (6)",
+      "n.a.",
+      "n.a.",
+      "TBI based (5)",
+      "Bu based (79) TBI-based (82) Others (15)",
+      "TBI-based (96) Others (29)",
+      "Bu based (13) Others (1)",
+      "TBI-based (53) Bu based (20) others (3)"
+     ],
+     [
+      "Donor category",
+      "MUD (8) MRD (2) MMD (2) no data (2)",
+      "MRD (43)",
+      "MUD (7) MRD (8) MMD (1)",
+      "MRD (8) MUD (7) MMD (2)",
+      "(2) n.a.",
+      "MRD (1) MUD (4)",
+      "MRD (41) MUD (71) MMD (55)",
+      "UD (125) MRD (41)",
+      "MRD (12) MUD (2)",
+      "MRD (60) UD (16)"
+     ],
+     [
+      "SCT population",
+      "BP (14)",
+      "CML (43) BP (4)",
+      "Adv. P (16)",
+      "HSCT (17) AP (6) BP (11)",
+      "CML (28) AP (1) BP (4)",
+      "Adv. P (5) AP (1) BC (4)",
+      "CML (176) AP (9) BP (9)",
+      "CML (125) Adv. P (37)",
+      "CML (14) AP (3)",
+      "CML (76) Adv. P (29)"
+     ],
+     [
+      "Full study population",
+      "BP (18)",
+      "CML (43) BP (4)",
+      "CML (339) Adv. P (19)",
+      "CML (479) AP (19) BP (17)",
+      "CML (156) AP (3) BP (7)",
+      "Adv. P (5) AP (1) BC (4)",
+      "CML (200) AP (17) BP (14)",
+      "CML (125) Adv. P. (37)",
+      "CML (14) AP (3)",
+      "CML (76) Adv. P (29)"
+     ],
+     [
+      "Study period",
+      "2007 – 2020 BP",
+      "2007-2017",
+      "2001-2016",
+      "2000-2017",
+      "2004-2017",
+      "2010-2013",
+      "1995-2004",
+      "1993-2005",
+      "1997-2006",
+      "1982-1998"
+     ],
+     [
+      "Study design",
+      "r, m",
+      "r, s",
+      "r/p, s",
+      "r/p, m",
+      "p, m",
+      "r, s",
+      "p, m",
+      "r, m",
+      "r, s",
+      "r. m"
+     ],
+     [
+      "Study",
+      "Sembill et al. [6]",
+      "Hafez et al. [60]",
+      "Meyran et al. [5]",
+      "Millot et al. [7]",
+      "Suttorp et al. [24]",
+      "Shulman et al. [67]",
+      "Suttorp et al. [58]",
+      "Muramatsu et al. 2010",
+      "Unal et al. 2007 Millot",
+      "Millot et al. 2003"
+     ]
+    ]
+   },
+   "description": "The study columns describe cohort composition, transplantation, previous treatment, GvHD, and assessed endpoints. The document includes unusual stem cell source entries, Y (5) for Shulman et al. [67] and Y (17) for Muramatsu et al. 2010, and a donor entry of (2) n.a. for Suttorp et al. [24]; these entries do not identify a stem cell source or a donor category. The Unal et al. 2007 study entry also includes Millot, and its GvHD entry includes aGvHD (1) cGvHD (1) aGvHD (6). Table abbreviations identify Adv. P as advanced phase, aGvHD as acute GvHD, AP as accelerated phase, BM as bone marrow, BP as blast-phase, Bu as Busulfan, CB as cord blood, CCyR as complete cytogenetic remission, cGvHD as chronic GvHD, CHR as complete hematologic remission, EFS as event free survival, Y as Yes, LFS as leukemia free survival, m as multicenter, MMD as mismatched donor, MMR as major molecular response, MRD as matched related donor, MUD as matched unrelated donor, n.a. as not available, N as No, OS as overall survival, p as prospective, PBSC as peripheral blood stem cells, r as retrospective, s as single-center, TBI as total body irradiation, TRM as treatment related mortality, and UD as unrelated donor.",
+   "summary": "This table brings together retrospective and prospective studies involving pediatric CML-BP during the TKI era. It outlines the populations, transplantation practices, prior treatments, GvHD observations, and endpoints underlying the panel's evidence review.",
+   "clinical_relevance": "The studies provide the pediatric transplantation evidence used by the panel, while their heterogeneous populations and treatment approaches constrain direct comparisons."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Table 2. Initial investigations for suspected pediatric BP",
+   "source_heading": "Diagnosis of CML-BP and patients at risk for progression",
+   "data": {
+    "columns": [
+     "Investigation at BP diagnosis",
+     null
+    ],
+    "rows": [
+     [
+      "Clinical examination",
+      "Assess spleen and liver size [cm below the costal margin] and identify extramedullary disease."
+     ],
+     [
+      "Complete Blood Count",
+      "Full white blood cell (WBC) count; Hemoglobin (Hb); platelet count; neutrophils, lymphocytes, and monocytes; Basophils %; Eosinophils %; Blasts %; combined Blasts % + Promyelocytes %."
+     ],
+     [
+      "Bone marrow assessment",
+      "Morphological assessment, including Blast % and Promyelocytes %; cytogenetic assessment for Ph-positive and/or additional chromosomal aberrations, analyzing a minimum of 15 metaphases; Fluorescent-in-situ-hybridization (FISH) when marrow cytogenetics fails; trephine biopsy to evaluate focal blast aggregates and fibrosis."
+     ],
+     [
+      "Flow cytometry and/or cytochemistry",
+      "Establish myeloid versus lymphoid phenotype through cell-surface and cytoplasmic marker expression."
+     ],
+     [
+      "Molecular genetic assessment",
+      "Identify the BCR::ABL1 fusion transcript: e13a2, e14a2, e1a2 or any rare type; quantify BCR::ABL1 transcript level on the IS scale; perform tyrosine kinase domain mutation analysis and an NGS myeloid or lymphoid panel."
+     ],
+     [
+      "Cerebrospinal fluid assessment",
+      "Cytological examination; intrathecal administration for CNS prophylaxis, with details addressed in the accompanying recommendations."
+     ],
+     [
+      "Human leukocyte antigen (HLA)-typing",
+      "Identify a donor for allogeneic stem cell transplantation."
+     ]
+    ]
+   },
+   "description": "The baseline assessment combines clinical examination, blood and marrow investigations, phenotype characterization, BCR::ABL1 assessment, cerebrospinal fluid evaluation, and transplantation donor identification.",
+   "summary": "This table specifies the diagnostic workup for children with suspected BP. It supports disease confirmation, lineage assignment, molecular characterization, CNS assessment, and early transplantation planning.",
+   "clinical_relevance": "The findings establish the blast phenotype and resistance profile needed for individualized treatment selection while initiating donor identification."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Table 3. Investigations distinguishing de novo lymphoid BP from Ph-positive ALL",
+   "source_heading": "Discriminating Ph+ ALL from CML-BP lymphoid phenotype",
+   "data": {
+    "columns": [
+     "Investigation",
+     "de-novo lymphoid BP",
+     "Ph-positive ALL",
+     "Interpretive note"
+    ],
+    "rows": [
+     [
+      "Morphological assessment",
+      "=",
+      "=",
+      null
+     ],
+     [
+      "Flow cytometry",
+      "=",
+      "=",
+      null
+     ],
+     [
+      "Cytogenetics/FISH",
+      "=",
+      "=",
+      "Persistent cytogenetic or FISH positivity after induction suggests CML-BP."
+     ],
+     [
+      "BCR::ABL1 assessment in neutrophils using interphase FISH",
+      "+",
+      "-",
+      "Assess after substantial blast reduction."
+     ],
+     [
+      "Comparison of MRD-level (IgG, TCR-rearrangement or flow cytometry) with BCR::ABL1 transcript level",
+      "↓/~",
+      "↓/↓",
+      "Assess after induction has concluded."
+     ]
+    ]
+   },
+   "description": "The symbols denote the following: = indicates no discriminatory difference; + indicates a positive finding; - indicates a negative finding; ↓ indicates a decline; ~ indicates divergent reduction. The MRD comparison row uses IgG, whereas the accompanying discussion describes IgH/TCR markers.",
+   "summary": "This table contrasts diagnostic findings and treatment-associated marker patterns in de novo lymphoid BP and Ph-positive ALL. It highlights neutrophil interphase FISH and discordant MRD versus BCR::ABL1 kinetics as useful discriminators.",
+   "clinical_relevance": "Initial morphology, flow cytometry, and cytogenetics may not separate these entities; findings obtained after blast reduction or induction can clarify the diagnosis."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Table 4. Investigations for relapse following allogeneic HSCT",
+   "source_heading": "Treatment options for post-transplantation relapse",
+   "data": {
+    "columns": [
+     "Investigations",
+     null
+    ],
+    "rows": [
+     [
+      "Bone marrow assessment",
+      "Morphological assessment, including Blast % and promyelocytes %; flow cytometry and/or cytochemistry; cytogenetic assessment for Ph-positive and/or additional chromosomal aberrations, analyzing a minimum of 15 metaphases; Fluorescent-in-situ-hybridization (FISH) when marrow cytogenetics fails."
+     ],
+     [
+      "Molecular genetic assessment",
+      "Perform tyrosine kinase domain mutation analysis if BCR::ABL1 transcript level >1%."
+     ],
+     [
+      "Cerebrospinal fluid assessment",
+      "Cytological examination."
+     ]
+    ]
+   },
+   "description": "The relapse workup assesses marrow disease, phenotype, cytogenetic abnormalities, tyrosine kinase domain mutations under the stated transcript-level condition, and cerebrospinal fluid cytology.",
+   "summary": "This table lists the diagnostic investigations for relapse after allogeneic HSCT. It supports characterization of relapse and assessment of resistance relevant to subsequent treatment.",
+   "clinical_relevance": "Defining the relapse stage and identifying resistance mutations inform TKI selection and further salvage treatment."
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "CML-BP",
+   "setting": "first_line",
+   "patient_population": "Children and adolescents with suspected CML-BP awaiting diagnostic confirmation.",
+   "biomarker_condition": "Confirmation of BCR::ABL1 and determination of lymphoid versus myeloid immunophenotype guide definitive treatment.",
+   "decision_rules": [
+    "Provide acute leukemia supportive treatment while confirming BCR::ABL1 and the blast immunophenotype.",
+    "Hydroxyurea may be used in clinically stable patients when a definitive diagnosis cannot be obtained promptly.",
+    "For symptomatic leukostasis, use lineage-adapted cytoreduction following ALL or AML protocols."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Hydroxyurea",
+     "evidence_level": null,
+     "summary": "May provide temporary cytoreduction while the diagnostic evaluation is completed.",
+     "conditions_for_use": "Clinical stability with an anticipated delay in establishing the definitive diagnosis."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Prevent tumor lysis syndrome according to institutional acute leukemia standards."
+   ],
+   "special_considerations": "Definitive curative treatment generally consists of phenotype-adapted induction with a TKI, followed by allogeneic HSCT.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "de novo CML-BP",
+   "setting": "first_line",
+   "patient_population": "Children and adolescents presenting with de novo CML-BP.",
+   "biomarker_condition": "BCR::ABL1 kinase domain mutation profile.",
+   "decision_rules": [
+    "Select a 2G-TKI upfront to facilitate rapid achievement of a deep remission before HSCT.",
+    "Perform BCR::ABL1 mutation testing by NGS at diagnosis and select a TKI active against any resistance-mediating mutation.",
+    "Use ponatinib when a T315I mutation is present.",
+    "Repeat mutation screening when clinically indicated because resistance may emerge during treatment.",
+    "Consider switching to ponatinib when 2G-TKI plus induction produces an inadequate response, so that HSCT is not delayed."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "2G-TKI",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended upfront together with induction therapy selected for the blast lineage.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "ponatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The appropriate TKI when the leukemia carries T315I.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "TKI monotherapy",
+     "reason": "Despite occasional reported responses, the risk of resistance to TKI monotherapy and high relapse rates in CML-BP make chemotherapy combined with a TKI the treatment cornerstone."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "During induction",
+     "method": "Lineage-specific acute leukemia response assessments and BCR::ABL1 transcript monitoring.",
+     "interpretation": "An inadequate response to induction plus 2G-TKI should prompt consideration of ponatinib."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "No 2G-TKI was approved for pediatric CML-BP at publication; off-label treatment is considered justified by the disease risk. Ponatinib combined with intensive chemotherapy requires caution, particularly because its pancreatitis and hepatotoxicity overlap with those of asparaginase and may prevent concurrent administration.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "secondary CML-BP",
+   "setting": "second_line",
+   "patient_population": "Children and adolescents developing secondary BP during imatinib treatment.",
+   "biomarker_condition": "BCR::ABL1 kinase domain mutations, including T315I.",
+   "decision_rules": [
+    "A change of TKI is strongly recommended when BP develops during TKI treatment.",
+    "Use a 2G-TKI after progression on imatinib, selecting the agent according to its activity against the mutation profile.",
+    "Use ponatinib for T315I.",
+    "Consider ponatinib if second-line treatment fails, including when no BCR::ABL1 kinase domain mutation is detected."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "2G-TKI",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended after secondary BP develops on imatinib, together with lineage-adapted induction.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "ponatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended when T315I determines resistance to other TKI options.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "ponatinib",
+     "evidence_level": null,
+     "summary": "Should also be considered after failure of second-line treatment.",
+     "conditions_for_use": "Second-line failure, even without a detectable BCR::ABL1 kinase domain mutation."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "TKI selection must account for previous treatment and resistance testing. Proceed toward allogeneic HSCT after remission induction.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "secondary CML-BP",
+   "setting": "third_line_plus",
+   "patient_population": "Children and adolescents developing secondary BP after a 2G-TKI.",
+   "biomarker_condition": "BCR::ABL1 kinase domain mutation profile; T315I independently supports ponatinib selection.",
+   "decision_rules": [
+    "Switch the TKI after progression during treatment.",
+    "Ponatinib is the appropriate TKI when secondary CML-BP develops following a 2G-TKI.",
+    "Combine the selected TKI with lineage-adapted induction, accounting for regimen-specific timing and toxicity."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ponatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended TKI after progression to BP following a 2G-TKI.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Exercise caution with intensive chemotherapy because overlapping pancreatitis and hepatotoxicity with asparaginase may prevent concurrent treatment."
+   ],
+   "special_considerations": "Pediatric ponatinib use alone and with chemotherapy was under investigation in NCT03934372 and NCT04501614.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "CML-BP lymphoid phenotype",
+   "setting": "first_line",
+   "patient_population": "Children and adolescents with lymphoid CML-BP.",
+   "biomarker_condition": "Lymphoid blast phenotype with BCR::ABL1.",
+   "decision_rules": [
+    "Use institutional ALL induction standards together with a TKI.",
+    "There was no complete panel consensus on full versus response-adapted reduced induction; select the approach in keeping with national and individual experience.",
+    "Begin the TKI immediately after BCR::ABL1 is confirmed rather than routinely waiting until day 15.",
+    "Consider TKI dose reduction or interruption for prolonged aplasia after induction.",
+    "A response-adapted approach may use day 15 marrow findings: with a sufficiently low blast percentage, for instance <5%, chemotherapy may stop while the TKI continues; with a suboptimal response, intensify using the second half of induction with anthracyclines."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ALL induction therapy with a TKI",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended initial treatment using the institution's ALL induction approach. Full induction offers the rationale of deeper remission and the opportunity for early transplantation with low MRD.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "steroid and vincristine with a TKI",
+     "evidence_level": null,
+     "summary": "A reduced induction approach may be used according to national and individual experience, with subsequent intensity determined by response.",
+     "conditions_for_use": "An experienced national or institutional response-adapted strategy; neither reduced nor full induction has established superiority."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "day 15",
+     "method": "Bone marrow aspiration to assess the blast percentage.",
+     "interpretation": "A sufficiently low blast percentage, for instance <5%, may support stopping chemotherapy and continuing TKI alone; otherwise, the anthracycline-containing second half of induction should provide intensification."
+    },
+    {
+     "timepoint": "During treatment and at the end of induction",
+     "method": "Protocol-defined morphology, cytogenetics, flow cytometry, BCR::ABL1 transcripts by real-time PCR, and identifiable IgH/TCR markers.",
+     "interpretation": "Evaluate clonal MRD and BCR::ABL1 in parallel. Divergent kinetics require reconsideration of the distinction between de novo CML-BP and Ph+ ALL. An ideal end-induction remission depth has not been established."
+    }
+   ],
+   "supportive_care": [
+    "Intrathecal prophylaxis is mandatory.",
+    "For CNS 1 or 2, follow the induction protocol's intrathecal prophylaxis standards."
+   ],
+   "special_considerations": "Reported pediatric Ph+ ALL trials found tolerable toxicity with imatinib or dasatinib plus standard chemotherapy. These findings provide supporting experience rather than direct comparative evidence for pediatric CML-BP.",
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "CML-BP lymphoid phenotype",
+   "setting": "bridging",
+   "patient_population": "Children and adolescents awaiting transplantation after lymphoid CML-BP induction.",
+   "biomarker_condition": "Lymphoid phenotype; CNS 1 or 2 for the prophylactic intrathecal approach.",
+   "decision_rules": [
+    "Continue prophylactic intrathecal treatment while awaiting HSCT.",
+    "Do not rely on a TKI alone to prevent or treat CNS disease, despite better CSF penetration with dasatinib than imatinib."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Prophylactic intrathecal therapy",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Continue the induction protocol's CNS prophylaxis as a bridge to transplantation.",
+     "key_outcomes": null,
+     "duration_cycles": "Monthly until transplantation."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "TKI alone for CNS prophylaxis or treatment",
+     "reason": "No TKI achieves a CSF concentration sufficient to safely prevent and treat CNS disease."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The optimal intrathecal drugs and number of administrations are uncertain.",
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "CML-BP myeloid phenotype",
+   "setting": "first_line",
+   "patient_population": "Children and adolescents with de novo or secondary myeloid CML-BP.",
+   "biomarker_condition": "Myeloid blast immunophenotype; BCR::ABL1 mutation profile guides TKI selection.",
+   "decision_rules": [
+    "Administer the first AML induction block according to national and institutional standards.",
+    "Start the TKI immediately after induction ends rather than concurrently with chemotherapy.",
+    "Decide on a second chemotherapy cycle according to remission status and suitable donor availability.",
+    "Use response parameters from pediatric de novo AML protocols because specific post-induction criteria for myeloid CML-BP have not been defined.",
+    "Avoid additional chemotherapy toxicity solely to reduce MRD further when morphological complete remission has already been achieved before transplantation."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "AML induction followed by a TKI",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use an AML induction course to achieve hematologic remission, then administer the selected TKI at the end of induction to limit interactions and excessive toxicity.",
+     "key_outcomes": null,
+     "duration_cycles": "First AML induction block; a second cycle depends on remission status and donor availability."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Concurrent TKI and AML induction chemotherapy",
+     "reason": "The panel recommends sequential administration to avoid excessive toxicity and drug interactions; whether this timing actually reduces toxicity remains uncertain."
+    },
+    {
+     "name": "Additional chemotherapy solely to lower MRD in morphological complete remission",
+     "reason": "Unnecessary pretransplant chemotherapy toxicity should be avoided."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "After the first induction block",
+     "method": "Response criteria used in pediatric de novo AML protocols.",
+     "interpretation": "Remission status and donor availability determine whether another chemotherapy cycle is needed."
+    }
+   ],
+   "supportive_care": [
+    "Administer intrathecal prophylaxis as prescribed by the national AML induction protocol.",
+    "For CNS-status 3, individualize treatment; most clinicians administer intrathecal chemotherapy at least weekly until blasts clear."
+   ],
+   "special_considerations": "Systematic pediatric tolerability studies are lacking, and the small number of cases prevents establishment of phenotype-specific prognostic differences in children.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "CML-BP mixed phenotype",
+   "setting": "first_line",
+   "patient_population": "Children and adolescents with ambiguous-lineage CML-BP.",
+   "biomarker_condition": "Mixed or ambiguous blast lineage; CD19 and other lymphoid features inform exceptions.",
+   "decision_rules": [
+    "Use ALL induction with a TKI unless other disease characteristics support another therapeutic approach.",
+    "Alternative strategies are reserved for the uncommon cases with CD19 negativity and no other lymphoid features."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ALL induction therapy with a TKI",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended default strategy for mixed-phenotype CML-BP, extrapolated from pediatric ambiguous-lineage acute leukemia experience.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Specific treatment data for ambiguous-lineage CML-BP are unavailable. The cited multinational retrospective study by Hrusak et al. favored ALL-type treatment in ambiguous-lineage acute leukemia, not specifically CML-BP.",
+   "condition_ref": "cond_06"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "CML-BP",
+   "setting": "consolidation",
+   "patient_population": "Most children and adolescents with CML-BP who achieve hematologic remission after induction.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Allogeneic HSCT is strongly recommended for most pediatric patients.",
+    "Proceed as soon as possible after achieving at least hematologic remission, corresponding to second CP, ideally within 3 months.",
+    "Balance any potential benefit of deeper remission through consolidation against relapse risk from delaying transplantation.",
+    "Integrate blast reduction, BCR::ABL1 transcript reduction, and donor availability into timing decisions.",
+    "Prefer a MSD or a MUD matched at least at 9 of 10 HLA loci.",
+    "If no matched donor is available, consider alternative donors or stem cell sources rather than delaying HSCT.",
+    "Bone marrow from a sibling donor is preferred, but final donor and graft selection remains individualized by the transplant center."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Allogeneic HSCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The principal curative intervention for most children with CML-BP, performed promptly after induction establishes hematologic remission.",
+     "key_outcomes": "Pediatric data cited by the panel reported a pre-HSCT relapse rate of 15–27% after a median of 8.5 months (range: 6–15 months). Most pediatric patients in the cited studies achieved complete cytogenetic remission and a BCR::ABL1 transcript level below 1% after acute leukemia induction plus TKI.",
+     "duration_cycles": "Ideally within 3 months after achieving at least hematologic remission."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Haploidentical HSCT",
+     "evidence_level": null,
+     "summary": "Should be considered when no suitably matched donor is available.",
+     "conditions_for_use": "Absence of a suitably matched donor and the need to avoid transplantation delay."
+    },
+    {
+     "name": "Umbilical cord blood transplantation",
+     "evidence_level": null,
+     "summary": "An alternative stem cell source, although the stem cell yield may be limited and subsequent DLI is usually unavailable.",
+     "conditions_for_use": "An alternative graft source is required to permit timely transplantation."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "Upfront HSCT without initial chemotherapy",
+     "reason": "Transplantation during active CML-BP is the strongest identified adverse outcome factor, and upfront transplantation without initial chemotherapy has no role based on current knowledge."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Before HSCT",
+     "method": "Hematologic remission assessment, blast reduction, BCR::ABL1 transcript quantification, and available clonal MRD measurements.",
+     "interpretation": "Hematologic remission is the minimum requirement. The ideal pretransplant depth of remission measured by IgH/TCR or flow cytometry is not established."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Pediatric data do not establish donor-type-specific survival or engraftment advantages in CML-BP. Evidence favoring selected donors and graft sources is partly extrapolated from pediatric ALL and CML-CP.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "CML-BP lymphoid phenotype",
+   "setting": "consolidation",
+   "patient_population": "Children and adolescents more than 4 years of age undergoing allogeneic HSCT for lymphoid CML-BP.",
+   "biomarker_condition": "Lymphoid blast phenotype.",
+   "decision_rules": [
+    "Use myeloablative conditioning.",
+    "Prefer TBI-based conditioning for lymphoid CML-BP.",
+    "Prioritize GvHD prevention and include anti-thymocyte globulin.",
+    "Reduce post-transplant immunosuppression as soon as possible."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "TBI-based myeloablative conditioning",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Preferred conditioning approach for lymphoid CML-BP in patients more than 4 years of age, extrapolating from pediatric high-risk ALL evidence.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "anti-thymocyte globulin, methotrexate, and cyclosporine",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended GvHD prophylaxis regardless of graft source in the favorable setting of good remission before transplantation.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Give particular priority to GvHD prophylaxis in young patients."
+   ],
+   "special_considerations": "The panel does not support a general recommendation for RIC because the relevant pediatric advanced-phase experience is small. Myeloablative conditioning is recommended as offering the best chance of cure.",
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "CML-BP lymphoid phenotype",
+   "setting": "consolidation",
+   "patient_population": "Children younger than 4 years undergoing consideration of transplantation for lymphoid CML-BP.",
+   "biomarker_condition": "Lymphoid blast phenotype.",
+   "decision_rules": [
+    "Assess the conditioning strategy individually because these cases are extremely uncommon."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "No conditioning data are available for this age group; the preference for TBI-based conditioning in patients more than 4 years of age is not presented as an established approach for younger children.",
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "CML-BP myeloid phenotype",
+   "setting": "consolidation",
+   "patient_population": "Children and adolescents undergoing allogeneic HSCT for myeloid CML-BP.",
+   "biomarker_condition": "Myeloid blast phenotype.",
+   "decision_rules": [
+    "Use myeloablative conditioning.",
+    "A non-TBI regimen based on national or institutional protocols is suggested for myeloid CML-BP.",
+    "For CNS-positive disease, use the CNS-specific recommendation for TBI-based conditioning with a boost instead.",
+    "Include anti-thymocyte globulin in GvHD prophylaxis and reduce post-transplant immunosuppression as soon as possible."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Non-TBI myeloablative conditioning",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Suggested conditioning approach for myeloid CML-BP according to national or institutional transplantation protocols.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "anti-thymocyte globulin, methotrexate, and cyclosporine",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended GvHD prophylaxis when good remission has been achieved before transplantation, irrespective of graft source.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Prioritize prevention of GvHD."
+   ],
+   "special_considerations": "RIC cannot be generally recommended from the limited pediatric advanced-phase evidence.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_13",
+   "condition": "CML-BP",
+   "setting": "consolidation",
+   "patient_population": "Children and adolescents with CNS-positive CML-BP undergoing transplantation, regardless of blast phenotype.",
+   "biomarker_condition": "CNS positivity, including CNS3 disease.",
+   "decision_rules": [
+    "Use TBI-based conditioning with a CNS boost according to institutional standards regardless of lineage.",
+    "For lymphoid CML-BP with CNS involvement at diagnosis, administer intrathecal chemotherapy according to institutional practice, with further treatment coordinated around HSCT timing.",
+    "For myeloid CML-BP with CNS-status 3, individualize intrathecal treatment; most clinicians treat at least weekly until blast clearance."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "TBI-based conditioning with CNS boost",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended transplantation conditioning for CNS-positive disease regardless of the CML-BP phenotype.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Intrathecal chemotherapy",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Treat CNS involvement using institutional standards, taking transplantation timing into account.",
+     "key_outcomes": null,
+     "duration_cycles": "For myeloid CNS-status 3, most clinicians administer treatment at least weekly until blasts clear."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "During CNS-directed treatment",
+     "method": "CSF assessment for blast clearance.",
+     "interpretation": "Blast clearance guides the course of intrathecal treatment."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "For lymphoid disease, CNS-status 3 is described as CSF blast infiltration >5/µl. The benefit of cranial irradiation in pediatric lymphoid CML-BP with CNS involvement is uncertain; the panel nevertheless recommends a boost within TBI-based transplantation conditioning.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_14",
+   "condition": "CML-BP",
+   "setting": "maintenance",
+   "patient_population": "Children and adolescents after allogeneic HSCT who can undergo sensitive, close BCR::ABL1 monitoring.",
+   "biomarker_condition": "Post-HSCT BCR::ABL1 transcript status.",
+   "decision_rules": [
+    "Prefer a preemptive TKI strategy when sensitive, close transcript monitoring is available.",
+    "Define molecular recurrence as loss of major molecular remission, MR 3, with a BCR::ABL1/control gene ratio ≥0.1% on the International Scale in a single measurement, or detectable BCR::ABL1 at <0.1% in two consecutive measurements separated by 2–4 weeks.",
+    "Restart TKI when either molecular recurrence criterion is met.",
+    "Use the same TKI as before HSCT unless new resistance mutations are identified.",
+    "Reduce immunosuppression according to clinical status when molecular recurrence prompts treatment.",
+    "Continue TKI for 2 years after stable deep molecular remission has been achieved."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Preemptive TKI therapy",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Preferred post-HSCT strategy under close molecular surveillance, restarting the pretransplant TKI when the proposed molecular recurrence criteria are fulfilled and no new resistance mutation prevents its use.",
+     "key_outcomes": null,
+     "duration_cycles": "2 years after stable deep molecular remission has been achieved."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "First year after HSCT",
+     "method": "Monthly peripheral blood BCR::ABL1 quantification by reverse transcriptase quantitative PCR.",
+     "interpretation": "Use an accredited, externally quality-assured laboratory reporting on the International Scale, with detection down to a 4.5 log reduction below baseline."
+    },
+    {
+     "timepoint": "Second year after HSCT",
+     "method": "BCR::ABL1 transcript monitoring every 2–3 months.",
+     "interpretation": "Apply the proposed molecular recurrence criteria to enable early treatment."
+    },
+    {
+     "timepoint": "days +30, +60, +100, +180, and +365",
+     "method": "Bone marrow aspiration in addition to blood-based surveillance; assess IgH or TCR rearrangements or flow cytometry in lymphoid CML-BP when feasible.",
+     "interpretation": "Complement routine post-transplant monitoring with mandatory BCR::ABL1 quantification."
+    }
+   ],
+   "supportive_care": [
+    "Adjust immunosuppression according to clinical status when initiating preemptive therapy.",
+    "For a minor transcript type, use experienced laboratories with regular quality assessment for transcript quantification."
+   ],
+   "special_considerations": "The optimal post-HSCT TKI duration has not been established. The recommended duration is extrapolated from other settings. Although imatinib has the largest cited post-transplant evidence base, the specific pediatric recommendation is to continue the same TKI used before HSCT, provided resistance does not emerge.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_15",
+   "condition": "CML-BP",
+   "setting": "maintenance",
+   "patient_population": "Children and adolescents being considered for prophylactic TKI after allogeneic HSCT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "No clear recommendation can be made for routine prophylactic TKI in pediatric CML-BP.",
+    "If prophylactic treatment is considered, prerequisites include sufficient hematologic recovery, adequate liver and kidney function, and controlled GvHD.",
+    "Account for bidirectional pharmacokinetic interactions between TKIs and immunosuppressive treatment."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Evaluate hematologic recovery, liver and kidney function, GvHD control, and immunosuppressive drug interactions before any prophylactic TKI."
+   ],
+   "special_considerations": "In Pfeifer et al.'s randomized study of 54 adults with Ph+ ALL or CML-BP lymphoid phenotype, prophylactic imatinib after engraftment reduced molecular recurrence relative to preemptive imatinib, without different long-term outcomes. Approximately 70% discontinued imatinib prematurely or required dose reduction. These findings do not establish a pediatric prophylactic recommendation.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_16",
+   "condition": "CML-BP",
+   "setting": "salvage",
+   "patient_population": "Children and adolescents with molecular relapse or persistent or increasing BCR::ABL1 after allogeneic HSCT.",
+   "biomarker_condition": "Detectable BCR::ABL1 transcripts; mutation profile, particularly T315I, guides salvage TKI selection.",
+   "decision_rules": [
+    "Restart TKI treatment and stop immunosuppression as soon as possible.",
+    "Begin relapse treatment with a second- or third-generation TKI to minimize GvHD risk.",
+    "When transcripts remain repeatedly detectable at the same or a higher level, assess marrow morphology and cytogenetics to determine relapse stage and evaluate kinase domain mutations.",
+    "Use ponatinib when T315I is detected.",
+    "Consider ponatinib without T315I when persistent or increasing molecular markers fail to respond to a 2G-TKI.",
+    "Reserve DLI as a second-line intervention for patients who do not respond to TKI therapy.",
+    "Individualize the balance of TKI and DLI risks and benefits."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Second- or third-generation TKI",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended initial pharmacologic treatment of post-transplant relapse to limit GvHD risk associated with DLI.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "ponatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The TKI of choice when T315I is present.",
+     "key_outcomes": "Published small pediatric series reported molecular responses in the 55–71% range among children with T315I mutations and children whose previous therapy lines had failed; these were not presented as a post-HSCT CML-BP-specific response estimate.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "ponatinib",
+     "evidence_level": null,
+     "summary": "Should also be considered for persistent or increasing molecular disease resistant to a 2G-TKI despite absence of T315I.",
+     "conditions_for_use": "Molecular markers persist or increase during 2G-TKI treatment after HSCT."
+    },
+    {
+     "name": "DLI",
+     "evidence_level": null,
+     "summary": "Use as a second-line approach after failure to respond to a TKI.",
+     "conditions_for_use": "Inadequate TKI response, with individualized assessment of GvHD risk."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Repeated stable or increasing BCR::ABL1 detection",
+     "method": "Bone marrow morphology, blast % and promyelocytes %, flow cytometry and/or cytochemistry, cytogenetics with a minimum of 15 metaphases, and FISH if marrow cytogenetics fails.",
+     "interpretation": "Establish the stage of relapse and detect Ph-positive disease or additional chromosomal aberrations."
+    },
+    {
+     "timepoint": "Relapse evaluation",
+     "method": "Tyrosine kinase domain mutation analysis; Table 4 specifies testing if BCR::ABL1 transcript level >1%. CSF cytology is also included in the relapse workup.",
+     "interpretation": "Detect persistent or newly evolved resistance and use the findings to select the TKI."
+    }
+   ],
+   "supportive_care": [
+    "Reduce or discontinue immunosuppression as rapidly as the clinical situation permits.",
+    "Weigh the risk of severe GvHD before DLI, particularly early after HSCT."
+   ],
+   "special_considerations": "DLI-specific evidence in CML-BP is sparse, and prospective pediatric comparative studies are lacking. Pediatric ponatinib safety experience remains limited.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_17",
+   "condition": "CML-BP",
+   "setting": "salvage",
+   "patient_population": "Children and adolescents with advanced-phase relapse after allogeneic HSCT.",
+   "biomarker_condition": "Use BCR::ABL1 kinase domain mutation findings to guide TKI selection during relapse treatment.",
+   "decision_rules": [
+    "Induce another hematologic remission before considering a second transplantation.",
+    "A second allogeneic HSCT remains the only curative option described for advanced-phase relapse.",
+    "Change the donor for the second HSCT if possible.",
+    "Seek clinical trial participation whenever feasible.",
+    "Consider experimental treatment because an ideal salvage approach has not been established."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Remission induction followed by second allogeneic HSCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Recommended curative strategy for advanced-phase post-transplant relapse, preferably using a different donor when feasible.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Before second allogeneic HSCT",
+     "method": "Hematologic remission assessment.",
+     "interpretation": "Establish another hematologic remission before proceeding to transplantation."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "The document does not define an optimal second induction regimen.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_18",
+   "condition": "CML-BP lymphoid phenotype",
+   "setting": "relapsed_refractory",
+   "patient_population": "Children and adolescents with hematologic non-response at the end of induction or without a suitable allogeneic HSCT donor.",
+   "biomarker_condition": "Lymphoid blast phenotype.",
+   "decision_rules": [
+    "Discuss chemotherapy intensification or alternative treatment concepts individually.",
+    "Consider alternative approaches in the context of limited evidence rather than as an established replacement for induction and HSCT."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "End of induction",
+     "method": "Bone marrow hematologic response assessment with protocol-defined MRD monitoring.",
+     "interpretation": "Hematologic non-response warrants individual consideration of intensification or an alternative strategy."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "No established alternative regimen is specified for this pediatric situation.",
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_19",
+   "condition": "CML-BP B- lymphoid phenotype",
+   "setting": "relapsed_refractory",
+   "patient_population": "Pediatric patients being considered for investigational immunotherapy, particularly refractory cases.",
+   "biomarker_condition": "B-lymphoid phenotype; currently available CD19-directed approaches target B-lymphoblasts.",
+   "decision_rules": [
+    "The role of immunotherapy in pediatric CML-BP requires further investigation.",
+    "CAR-T cells are a conceptual option for refractory progenitor B lymphoid disease, not an established pediatric treatment.",
+    "Account for the likelihood that CD19-directed interventions have little effect on the progenitor population of the BCR::ABL1-positive clone."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Investigational examples include blinatumomab, inotuzumab ozogamicin, and CAR-T cells. Four reported adults with lymphoid CML-BP received blinatumomab, three with ponatinib and one with dasatinib; all achieved rapid deep remission, two proceeded to HSCT, and all were alive at 3–8 months. Of two patients receiving inotuzumab ozogamicin with bosutinib, one responded. These observations do not establish a pediatric recommendation. Asciminib also lacks a defined role in BP; the pediatric NCT04925479 study includes chronic-phase patients only.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_20",
+   "condition": "CML-BP lymphoid phenotype",
+   "setting": "first_line",
+   "patient_population": "Adults with lymphoid CML-BP discussed as contextual evidence for pediatric management.",
+   "biomarker_condition": "Lymphoid blast phenotype with BCR::ABL1.",
+   "decision_rules": [
+    "For adults able to tolerate induction, the preferred curative approach combines lineage-specific chemotherapy with a TKI, followed by allogeneic HSCT.",
+    "For adults unable to tolerate standard induction, NCCN recommends steroids with a TKI.",
+    "Reduced induction may be used to limit toxicity associated with age and comorbidities."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Lineage-specific induction chemotherapy with a TKI",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Preferred adult curative induction approach, presented as background rather than a separate pediatric regimen recommendation.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "hyperCVAD with a TKI",
+     "evidence_level": null,
+     "summary": "An adult approach reported to have tolerable toxicity in combination with TKI treatment.",
+     "conditions_for_use": "Adult induction treatment."
+    },
+    {
+     "name": "IdaFLAG with a TKI",
+     "evidence_level": null,
+     "summary": "An adult approach reported to have tolerable toxicity in combination with TKI treatment.",
+     "conditions_for_use": "Adult induction treatment."
+    },
+    {
+     "name": "Steroids with a TKI",
+     "evidence_level": null,
+     "summary": "Recommended by NCCN for adults unable to tolerate standard induction.",
+     "conditions_for_use": "Inability to tolerate standard induction chemotherapy."
+    },
+    {
+     "name": "steroid and vincristine with a TKI",
+     "evidence_level": null,
+     "summary": "A reduced-intensity adult approach intended to limit age- and comorbidity-related toxicity.",
+     "conditions_for_use": "A need to reduce induction-related toxicity."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "These adult approaches inform the discussion but should not be interpreted as independently established pediatric standards.",
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_21",
+   "condition": "CML-BP myeloid phenotype",
+   "setting": "first_line",
+   "patient_population": "Adults with myeloid CML-BP discussed as evidence informing pediatric treatment.",
+   "biomarker_condition": "Myeloid blast phenotype with BCR::ABL1.",
+   "decision_rules": [
+    "Adult treatment uses intensified induction to achieve a hematologic response before HSCT."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "In AFR01, Deau et al. evaluated imatinib and cytarabine with daunorubicin using the “3 + 7” regimen and reported higher complete hematologic remission rates with daunorubicin addition. MATCHPOINT investigated ponatinib with fludarabine, cytarabine, and idarubicin. These are cited adult study approaches, not specific pediatric regimen recommendations.",
+   "condition_ref": "cond_05"
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Management of children and adolescents with chronic myeloid leukemia in blast phase: International pediatric CML expert panel recommendations",
+   "content": "Tyrosine kinase inhibitors (TKIs) have substantially improved chronic myeloid leukemia treatment, and numerous trials underpin guidance for chronic phase disease. In contrast, CML in blast phase (CML-BP) continues to have an unfavorable prognosis and fewer therapeutic options. Management in children and adolescents has developed largely through empirical practice, drawing on adult CML-BP and pediatric acute leukemia approaches. An international pediatric CML expert panel developed recommendations using published evidence and national standards to reduce this treatment variability. The recommendations address diagnostic assessment, response monitoring, distinction from Philadelphia-positive acute leukemia, phenotype-directed induction, and integration of TKIs. Because allogeneic hematopoietic stem cell transplantation remains the principal potentially curative intervention, the guidance also addresses transplant timing, donor and graft choice, conditioning, graft-versus-host disease prophylaxis, post-transplant TKIs, and molecular relapse. These recommendations are intended to support the development of prospective trials aimed at improving outcomes."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "CML blast phase (CML-BP) has clinical, phenotypic, and genetic characteristics of acute leukemia. It may be the first manifestation of CML, termed de novo CML-BP, or arise through progression from chronic (CP) or accelerated (AP) phases, termed secondary CML-BP. Following the introduction of TKIs, the annual rate of progression from CML-CP to AP or BP fell from more than 20% to 1–1.5%. Nevertheless, adults with either de novo or secondary CML-BP still have a median survival of less than 1 year. Pediatric CML occurs at 1–2.2 cases per million per year, with 7–10% being diagnosed with BP. This rarity and the absence of dedicated trials leave little evidence for optimal pediatric CML-BP management. Children and adolescents show a lymphoid phenotype in 70–80% of cases, compared with 20–30% in adults, and their chromosomal abnormalities differ from the classical major route additional cytogenetic aberrations found in adult advanced phase CML. These features also make it difficult to distinguish pediatric de novo lymphoblastic CML-BP from Philadelphia chromosome-positive (Ph+) acute lymphoblastic leukemia (ALL), adding uncertainty to treatment decisions. CML-BP remains a major management challenge. Although outcomes appear better in children than adults, small pediatric case numbers prevent consistent conclusions about optimal care. Published pediatric cohorts use markedly heterogeneous regimens for both de novo and secondary disease. The recommendations seek to reduce variation in diagnosis, treatment, and monitoring. A standardized approach may generate more consistent evidence and provide a foundation for future clinical studies."
+  },
+  {
+   "heading": "Composition of the expert panel and the consensus-building process",
+   "content": "The panel comprised 22 members of the pediatric CML working party (pCML-WP) of the International-Berlin-Frankfurt-Münster (BFM) study group and additional national representatives with clinical and research expertise in pediatric CML and hematopoietic stem cell transplantation (HSCT). Discussions took place annually at I-BFM plenary meetings and at regular additional online meetings. Unless a disagreement is explicitly reported, recommendations achieved complete panel consensus. The evidence review systematically searched English-language publications in the Cochrane Library, PubMed, and Scopus. The search concerned pediatric advanced phase CML and HSCT, combining the disease terms “chronic myeloid leukemia” or “CML,” the population terms “pediatric,” “children,” “adolescents,” or “childhood,” and the phase terms “advanced phase,” “accelerated phase,” or “blast phase.” Searches were performed on January 18, 2022, for publications dated January 1, 2000, to December 31, 2021. Title and abstract screening covered 104 unique records. Exclusions comprised case reports or series with fewer than 10 patients, adult studies, and studies excluding advanced phase CML. Full-text eligibility assessment of 19 articles identified 10 studies with specific HSCT data in pediatric CML-BP. Table 1 summarizes these retrospective and prospective studies from the TKI era. Recommendations relied on these pediatric studies; where pediatric evidence was unavailable, the panel adapted adult recommendations and experience from pediatric Ph+ ALL. Evidence assessment used GRADE (Grading of Recommendations Assessment, Development and Evaluation). Supplementary Table 1 provides the recommendation grade for each statement."
+  },
+  {
+   "heading": "RECOMMENDATIONS Diagnosis of CML-BP and patients at risk for progression",
+   "content": "Correct identification of suspected CML-BP is essential for subsequent treatment, but international definitions differ. European LeukemiaNet defines BP by 30% or more blasts in blood or bone marrow and/or extramedullary blast infiltration, excluding liver and spleen involvement. World Health Organization and recent International Consensus Classification (ICC) definitions use a blast threshold of 20%. The current WHO classification no longer retains CML-AP as a diagnostic category and places increasing emphasis on progression risk associated with somatic mutations, TKI resistant BCR::ABL1 mutations, and/or additional chromosomal aberrations (ACAs). WHO also considers lymphoblasts in blood or marrow generally compatible with blast phase even below 10%. ICC states that increasing lymphoblasts (>5%) in blood or marrow may signal impending lymphoid BP and should trigger further investigation. A comparison involving the World Health Organization classification and the 20% cut-off used in imatinib trials found significantly better responses in adults with 20–29% blasts than in those with 30% or more. Pediatric guidance currently recommends ELN classification, but the additional genetic features should also inform pediatric diagnostic assessment. Patients fulfilling CML-BP criteria should undergo immunophenotyping alongside morphological evaluation to establish whether blasts are myeloid, lymphoid, or mixed-lineage. Most lymphoid cases arise from the B cell lineage; T cell cases are very rare. After cytogenetic identification of t(9;22), the fusion transcript should be characterized. Most CML breakpoints involve the major breakpoint region and encode p210BCR-ABL1. More than 90% of patients have e13a2 or e14a2, or both through alternative splicing. Rare atypical BCR::ABL1 fusion variants also occur. A minor breakpoint encoding p190BCR-ABL1 has been reported in only a few cases. A recent pediatric study found one or two BCR::ABL1 tyrosine kinase domain mutations at diagnosis in two-thirds of patients, including de novo CML-BP 75% and secondary CML-BP 62%. BCR::ABL1 mutation analysis is therefore strongly recommended because selecting a mutation-sensitive TKI is central to individualized treatment. NGS is preferred to Sanger sequencing because its higher sensitivity, with a 3% vs. 20% threshold, permits earlier identification of resistance-mediating mutations. Another major diagnostic issue is distinguishing de novo CML-BP from Ph+ acute leukemia. When presentation resembles an acute myeloid neoplasm, detecting t(9;22) or BCR::ABL1 facilitates assignment because AML with BCR::ABL1 is rare. Across 16 years of AML-BFM trials, six children with Ph+ AML were identified among nearly 1500 patients with AML, with an age range of 1–18 years, according to Dirk Reinhardt's database query of January 1, 2022. It remains uncertain whether some of those cases could instead have been classified as myeloid BP. In 2016, WHO introduced AML harboring BCR::ABL1 as a category potentially benefiting from TKI therapy. Clinical, cytogenetic, and molecular genetic findings may support CML-BP when diagnostic classification is difficult. The pCML-WP recommends an extended diagnostic evaluation for every pediatric patient meeting CML-BP criteria, as outlined in Table 2, and states that BCR::ABL1 mutation testing by NGS should always be included. Table 2 describes the baseline clinical, hematologic, marrow, immunophenotypic, molecular, cerebrospinal fluid, and transplant-related assessments."
+  },
+  {
+   "heading": "Discriminating Ph+ ALL from CML-BP lymphoid phenotype",
+   "content": "Most children and adolescents with de novo CML-BP have lymphoid blasts, making distinction from Ph+ ALL difficult. Basophilia or eosinophilia when marrow blasts are less than 70% can favor CML-BP, as can leukocytosis with left-shifted myeloid maturation. Recent pediatric studies report high leukocyte counts at de novo CML-BP diagnosis. p210BCR-ABL1 also favors CML-BP but occurs in 10–20% of Ph+ ALL. Other markers, including IZKF1 deletions, occur in both disorders and are not specific to Ph+ ALL. In most cases, morphology, immunophenotyping, molecular genetics, and transcript type cannot reliably distinguish the entities at diagnosis. Treatment may reveal more informative differences. Typical Ph+ ALL involves only the lymphoid lineage, whereas lymphoid CML-BP carries BCR::ABL1 in both lymphoblastic and expanded myeloid clones. At the end of ALL induction, lymphoid CML-BP may therefore show low minimal residual disease (MRD) by immunoglobulin G heavy chain (IgH), T cell receptor gene (TCR) rearrangements, or flow cytometry, while FISH or transcript analysis still shows a relatively high proportion of t(9;22)-positive cells. This reflects preferential clearance of lymphoid blasts with persistence of expanded BCR::ABL1-positive hematopoiesis. Similar discordant MRD kinetics occur in the Ph+ ALL subset termed CML-like disease. PCR of sorted cells is unreliable because exponential amplification interacts unfavorably with the attainable purity of clinical cell populations. Following substantial blast reduction, for example after two weeks of ALL-based induction, interphase FISH on neutrophils may demonstrate BCR::ABL1 in myeloid cells. Limitations include restricted test availability and remission that may already be too deep for FISH detection. For specialized testing elsewhere, dried unstained marrow smears stored frozen at −18 °C can be wrapped in aluminum foil and shipped to specialist laboratories. Even the extended investigations summarized in Table 3 may not resolve every case. The pCML-WP emphasizes that no single marker reliably distinguishes all de novo CML-BP from Ph+ ALL at presentation; unresolved cases require additional information after treatment begins. High leukocyte counts, left-shifted myeloid maturation, increased basophils or eosinophils, and a major transcript type are suggestive rather than definitive. Response should be followed using real-time PCR for BCR::ABL1 alongside IgH/TCR or flow cytometry markers, if these were identifiable at diagnosis. Diagnostic classification should be reconsidered during therapy when clonal markers and BCR::ABL1 transcript levels diverge. Unequivocal BCR::ABL1 detection in neutrophils by interphase FISH confirms CML-BP. Table 3 compares the diagnostic findings and treatment-associated marker patterns used to distinguish de-novo lymphoid BP from Ph-positive ALL."
+  },
+  {
+   "heading": "Treatment principles in CML-BP",
+   "content": "Curative treatment in adults generally aims to reduce blasts sufficiently to restore CP and then proceed to allogeneic HSCT. Individual treatment selection depends on BP phenotype, BCR::ABL1 kinase domain mutations, previous treatment in secondary CML-BP, and suitable donor availability. The rationale for transplantation derives from the pre-TKI experience, when intensive chemotherapy without consolidative HSCT produced brief responses and frequent relapse. Responses to TKI treatment are also usually temporary. Clinical, cytogenetic, and molecular risk factors can in principle inform stratification. In adults, older age, low red cell and platelet counts, elevated lactate dehydrogenase, myeloid immunophenotype, and other adverse features can be evaluated systematically. Their pediatric correlates remain unknown because case numbers are small. EUTOS long-term survival score and similar risk scores have no prognostic role after progression to CML-BP in either adults or children. Adult cytogenetic risk factors cannot be applied to childhood CML because the cytogenetic profiles differ significantly. A recent pediatric CML-BP analysis found complex karyotypes more frequently in secondary than de novo disease, but could not conclusively establish risk factors within either subgroup. RUNX1, TP53, ASXL1, and WT1 somatic mutations, which also occur in other myeloid malignancies, are highly prevalent in adult CML-BP. Their presence at CML diagnosis is associated with a high progression risk. A recent comprehensive genetic analysis found specific genetic lesions more predictive of CML-BP survival than clinical parameters. The only published small series of somatic mutations in childhood CML-CP identified ASXL1 mutations in 6 of 21 patients and no other somatic mutations. These prognostic markers do not currently guide pediatric CML-BP therapy selection. For adults with adequate performance status, current treatment intended to achieve sustained remission combines lineage-specific induction chemotherapy with a high-potency TKI. Most published pediatric cases have used the same principle. Established ALL or AML induction regimens matched to BP immunophenotype are suitable. Although responses to TKI monotherapy have been reported in a few cases, chemotherapy plus a TKI remains the treatment foundation because of monotherapy resistance risk and high CML-BP relapse rates. Until BCR::ABL1 and immunophenotype establish the diagnosis, supportive care should follow acute leukemia practice, including tumor lysis prevention according to institutional standards. Hydroxyurea may have a role in clinically stable patients when diagnosis cannot be established promptly. Signs or symptoms of leukostasis warrant lineage-adapted cytoreduction following ALL or AML protocols. The pCML-WP strongly recommends allogeneic HSCT for most children with CML-BP, preceded by phenotype-appropriate induction chemotherapy combined with a TKI."
+  },
+  {
+   "heading": "Selection of TKI therapy",
+   "content": "Choosing a TKI is difficult because efficacy data in CML-BP are limited. Selection depends on whether BP is de novo or secondary and on BCR::ABL1 kinase domain mutations. No second-generation TKI (2G-TKI) currently has pediatric CML-BP approval, although imatinib and dasatinib are approved for Ph+ - ALL. Treatment will therefore usually require off-label use, which the panel considers justified by the disease risk."
+  },
+  {
+   "heading": "Selection of TKI for secondary CML-BP.",
+   "content": "When secondary CML-BP develops during TKI treatment, changing the TKI is strongly recommended. Approximately 60% of pediatric secondary CML-BP cases in a cited study carried BCR::ABL1 tyrosine kinase domain mutations, so the mutation profile must guide drug selection. Ponatinib is the appropriate choice after progression on a 2G-TKI or when T315I is present. Its combination with intensive chemotherapy requires caution because toxicity may increase. In particular, ponatinib and asparaginase share pancreatitis and hepatotoxicity risks, potentially preventing concurrent administration. Pediatric ponatinib is being investigated as monotherapy in NCT03934372 and with chemotherapy in NCT04501614."
+  },
+  {
+   "heading": "Selection of TKI for de-novo CML-BP.",
+   "content": "Frontline 2G-TKI treatment in de novo CML-BP is intended to produce a deep remission more rapidly before transplantation. Tyrosine kinase domain mutation testing should be performed at diagnosis because resistance-mediating mutations are already present in a large proportion of patients and influence TKI selection. Resistance can also develop subsequently, so repeat screening may be necessary. An inadequate response to a 2G-TKI plus induction should prompt consideration of ponatinib to avoid delaying HSCT. Integration of TKIs into leukemia treatment is detailed in the phenotype-specific sections. The pCML-WP recommends initial 2G-TKI use in de novo CML-BP and in secondary BP arising after imatinib. Resistance-mediating BCR::ABL1 kinase domain mutations should determine the appropriate TKI. T315I requires switching to ponatinib; ponatinib should also be considered when second-line treatment fails even without BCR::ABL1 kinase domain mutations."
+  },
+  {
+   "heading": "Treatment of CML-BP lymphoid phenotype",
+   "content": "For adults, the preferred potentially curative approach combines lineage-specific induction chemotherapy with a TKI. HyperCVAD and IdaFLAG are examples with documented tolerable toxicity when used with TKIs. NCCN recommends steroids plus a TKI for adults unable to tolerate standard induction. In pediatric Ph+ ALL, multiple trials have examined multidrug induction combined with a TKI; imatinib or dasatinib with standard chemotherapy showed tolerable toxicity. Reduced induction, such as steroid and vincristine, is used in adult CML-BP to limit toxicity related to age and comorbidity. Such regimens combined with a TKI can often produce remission by induction completion, including regimens without anthracyclines or shortened treatment, for example only until day 15 in good responders. Marrow aspiration on day 15 may assess response. If blasts are sufficiently low, for instance <5%, chemotherapy may stop while TKI monotherapy continues. A suboptimal day 15 response should lead to intensification with the second half of induction, including anthracyclines. Arguments supporting full ALL induction in children include deeper remission, a greater opportunity for early transplantation with low MRD as observed in ALL, and acceptable toxicity with combined induction and TKI treatment. The panel did not reach complete consensus on pediatric lymphoid CML-BP induction intensity. National study groups favored approaches ranging from complete ALL induction to response-adapted partial multidrug induction. Neither approach has demonstrated superiority through formal evidence. Requiring either without full pCML-WP agreement was considered potentially more hazardous for managing this critical disease. Pending stronger evidence, the preliminary agreement was to recommend regimens consistent with national and individual experience. The panel also considered starting the TKI at induction initiation versus day 15, as in EsPhALL for BCR::ABL1-positive ALL. Consensus favored starting immediately once BCR::ABL1 is confirmed. Prolonged post-induction aplasia should prompt consideration of dose reduction or interruption. Response assessment should follow the relevant acute leukemia protocol, using morphology, cytogenetics, flow cytometry, and molecular MRD markers, including BCR::ABL 1 transcripts by real-time PCR and IgH/TCR markers. Parallel monitoring of clonal MRD and BCR::ABL1 transcripts may clarify blast population responses, but the optimal end-of-induction remission depth has not been systematically studied in this population. Rare cases with marrow hematologic non-response after induction, or without a suitable allogeneic HSCT donor, require individual discussion of intensified chemotherapy or alternative approaches. Intrathecal chemoprophylaxis is as important as in pediatric acute leukemia. Dasatinib enters cerebrospinal fluid (CSF) better than imatinib, but no TKI achieves CSF concentrations sufficient to reliably prevent or treat central nervous system (CNS) leukemia. Isolated CNS relapses have occurred in adults treated for lymphoid CML-BP, and the pediatric CMLpaed II registry includes several lymphoid blast crises with CNS involvement. The optimal intrathecal drug selection and number of administrations remain uncertain. Until better evidence is available, CNS 1 or 2 patients should receive prophylaxis according to their induction protocol. Monthly prophylactic intrathecal treatment should then continue as a bridge to transplantation. CNS-status 3 presentation with CSF blasts (>5/µl) is particularly rare, with only a few adult cases reported. The benefit of cranial irradiation in children and adolescents with CNS-involved lymphoid CML-BP remains uncertain. Radiation has been used in some adults with CNS-status 3, but those reports do not support evidence-based treatment recommendations. The pCML-WP suggests institutional-standard intrathecal chemotherapy for patients with CNS-positive disease at diagnosis; subsequent management depends on HSCT timing.\n\nFor Ph+ ALL with CNS involvement, the EsPhALL protocol advises a cranial boost before total body irradiation (TBI). Whether this strategy benefits CML-BP lymphoid phenotype cannot be determined because patient numbers are too small and supporting data are unavailable. When CNS involvement is present, the panel recommends TBI-based conditioning with a cranial boost. The pCML-WP recommends initial treatment according to the institutional ALL induction standard together with a TKI. Prophylactic intrathecal treatment is mandatory."
+  },
+  {
+   "heading": "Treatment of CML-BP myeloid phenotype",
+   "content": "In adults with CML, myeloid BP has a poorer prognosis than lymphoid BP, prompting the use of intensified treatment to obtain a hematologic response before HSCT. In the AFR01 study, Deau et al. evaluated imatinib and cytarabine with daunorubicin, the “3 + 7” regimen, and reported higher complete hematologic remission rates when daunorubicin was added. MATCHPOINT investigated ponatinib with fludarabine, cytarabine, and idarubicin. Small pediatric case numbers prevent determination of prognostic differences by immunophenotype. Published pediatric CML-BP myeloid studies indicate that most patients receive AML induction combined with a TKI, although tolerability has not been systematically studied in this population. For both de novo and secondary pediatric CML-BP myeloid phenotype, the pCML-WP recommends the first AML induction block according to national standards. Response criteria after this first induction component have not been established. Additional chemotherapy solely to lower MRD before transplantation in patients already in morphological complete remission should not cause unnecessary toxicity. TKIs are also available as additional treatment agents. In the absence of specific data, the panel recommends the response parameters used in pediatric de novo AML protocols. Remission status and suitable donor availability should determine whether another chemotherapy cycle is given. Drawing on adult experience and pediatric AML studies, the panel recommends introducing the TKI immediately after induction rather than concurrently with chemotherapy. This avoids interactions during chemotherapy; whether it also decreases toxicity remains uncertain. Although some adult protocols omit prophylactic intrathecal treatment, the pediatric recommendation is to follow the AML induction protocol and deliver its prescribed CNS prophylaxis. CNS-status 3 requires individualized decisions; most clinicians give intrathecal chemotherapy at least weekly until blasts have cleared. The pCML-WP recommends an AML induction course following national and institutional standards to achieve hematologic remission. TKI treatment should start at the end of induction, not concurrently with chemotherapy, to avoid excessive toxicity and interactions. Intrathecal prophylaxis should follow national protocols."
+  },
+  {
+   "heading": "Fig. 1 Timing of allogeneic hematopoietic stem cell transplantation (HSCT).",
+   "content": "The figure addresses the timing of allogeneic hematopoietic stem cell transplantation (HSCT)."
+  },
+  {
+   "heading": "Treatment of CML-BP mixed phenotype",
+   "content": "Specific evidence for CML-BP with ambiguous lineage is unavailable, so the proposed approach draws on pediatric acute leukemia data. In a retrospective multinational trial, Hrusak et al. found better survival with ALL-type treatment in ambiguous lineage acute leukemia. Other strategies are recommended only for the uncommon cases that are CD19-negative and lack other lymphoid characteristics. The pCML-WP recommends combining ALL induction with a TKI unless additional characteristics support another treatment option."
+  },
+  {
+   "heading": "Timing of allogeneic HSCT in pediatric CML-BP",
+   "content": "For most patients with CML-BP, allogeneic HSCT remains the only curative option. Transplantation during active CML-BP has been identified as the strongest factor associated with poor outcome. On current evidence, upfront HSCT without preceding chemotherapy has no role. Treatment must balance progression risk during therapy against the benefit of achieving the lowest possible MRD before transplantation. In adults, responses to TKI treatment in CML-BP are very brief, and progression is often driven by mechanisms independent of BCR::ABL1. Consequently, the CML-CP strategy of progressively minimizing BCR::ABL1-positive cells over a prolonged period cannot simply be applied after progression to BP. Chen et al. nevertheless found that an acceptable prognosis in CML-BP requires residual disease to fall below the complete cytogenetic remission threshold. In that study, five-year overall survival (OS) also correlated directly with molecular response depth: five-year OS was 12% with complete cytogenetic remission, 34% with major molecular remission, and 72% with undetectable leukemia. Advanced disease at HSCT remains an important determinant of outcome. Radujkovic et al. studied 170 patients with CML-BP transplanted after TKI pretreatment and identified active BP as the factor most strongly associated with reduced OS. Pediatric data showed relapse rates of 15–27% before HSCT could take place, after a median of 8.5 months (range: 6–15 months), supporting early transplantation. The small pediatric population has prevented systematic analysis of pre-HSCT variables associated with better outcomes. Optimal timing depends on blast reduction, the fall in BCR::ABL1 transcripts, and availability of a suitable stem cell donor. Published studies indicate that most pediatric patients attain complete cytogenetic remission and BCR::ABL1 transcript levels below 1% after acute leukemia induction chemotherapy with added TKI treatment. The ideal pretransplant remission depth assessed through clonal IgH/TCR rearrangements or flow cytometry has not been systematically established for CML-BP. Any opportunity to deepen remission with consolidation must be weighed against the greater relapse risk from postponing transplantation. The pCML-WP bases its advice on adult evidence and limited pediatric experience. Because early relapse is frequent, allogeneic HSCT should begin as soon as possible once hematologic remission, or second CP, is achieved. Figure 1 provides practical timing guidance according to treatment response and suitable donor availability. The formal recommendation is to perform allogeneic HSCT as soon as possible after attaining, at minimum, hematologic remission (second CP), ideally within 3 months."
+  },
+  {
+   "heading": "Donor and graft selection",
+   "content": "Evidence specifically establishing how donor type affects engraftment or survival in pediatric CML-BP transplantation is not yet available. In children with ALL, the prospective multicenter ALL-SCT BFM-2003 Trial found no differences in overall or event-free survival between matched sibling donors (MSD) and HLA-matched unrelated donors (MUD) compatible at at least 9 of 10 HLA loci. MSD bone marrow transplantation provided significant engraftment advantages. Most CML-CP studies reported a survival advantage with MSD, but these studies were retrospective and/or preceded major improvements in HLA typing, donor searches, and acute graft-versus-host disease (GvHD) treatment. Most also favored bone marrow as the stem cell source for survival. Umbilical cord blood has been reported as an effective alternative source in adults. A study involving 74 adolescents and young adults, including 16 with CML-BP, found comparable acute GvHD, transplantation-related mortality, relapse, and long-term survival with umbilical cord blood versus peripheral blood stem cells or sibling bone marrow. Umbilical cord blood is therefore an alternative, although stem cell yield is often restricted and donor lymphocyte infusion (DLI) is usually unavailable. In children and adolescents with high-risk leukemia, including a small number with CML-BP, haploidentical transplantation with post-transplant cyclophosphamide produced tolerable toxicity and OS rates in the 40–70% range. Haploidentical HSCT should therefore be considered when no suitably matched donor is available. Trials evaluating this approach were ongoing, with results pending at publication. The pCML-WP recommends MSD or MUD compatible at at least 9 of 10 HLA loci. If no matched donor is available, alternative donor types and stem cell sources should be considered to avoid delaying transplantation. As in pediatric high-risk leukemia, sibling bone marrow is the preferred source. Final donor and graft selection nevertheless remains individualized according to transplant center preferences."
+  },
+  {
+   "heading": "Selection of a conditioning regimen and prophylaxis for GvHD",
+   "content": "For adults with advanced CML, intensive conditioning is generally recommended because it offers the best prospect of leukemia-free survival. Reduced-intensity conditioning (RIC) is a possible alternative to lessen transplant-related toxicity. Pediatric RIC experience mainly concerns CML-CP. A Japanese retrospective study described long-term outcomes in 180 children, adolescents, and young adults transplanted for CML between 2001 and 2014. Among 42 RIC recipients, 4 had CML-BP and 5 had CML-AP. When major cytogenetic remission had been achieved before transplantation in either phase, 5-year OS did not differ between myeloablative conditioning and RIC. Those investigators proposed RIC as an alternative for AP or BP patients responding well before transplantation. However, the pCML-WP considers the case numbers too small to support a general RIC recommendation. Because toxicity carries less weight in children and adolescents, the panel recommends myeloablative conditioning as offering the best chance of cure. Most pediatric CML-CP transplant recipients receive busulfan- or TBI-based conditioning, with no significant differences observed between these regimens. Specific comparative evidence for pediatric CML-BP is unavailable. In children with high-risk ALL, the multinational randomized ALL SCTped 2012 FORUM trial demonstrated better outcomes with TBI plus etoposide than with chemotherapy conditioning. Based on those findings, the panel preferred TBI-based conditioning for CML-BP lymphoid phenotype in patients more than 4 years of age. Children younger than 4 years lack supporting data; these exceptionally rare cases require individual assessment. For myeloid phenotype, a non-TBI myeloablative regimen following national or institutional protocols is suggested. For any CNS-positive patient, irrespective of phenotype, TBI-based conditioning with a CNS boost according to institutional standards is recommended. The graft-versus-leukemia effect observed in CML-CP cannot be extrapolated to CML-BP. Recent adult studies of transplantation in advanced CML found no significant differences in OS or leukemia-free survival between patients with and without chronic GvHD. These patients generally receive less intensive pretreatment, which might increase graft failure risk. In children, GvHD prevention should be prioritized when planning conditioning. In the ideal situation of good pretransplant remission, anti-thymocyte globulin, methotrexate, and cyclosporine are recommended for GvHD prophylaxis regardless of graft source. The pCML-WP recommends myeloablative conditioning, with the regimen selected by lineage. TBI-based conditioning is preferred for lymphoid phenotype and for any patient with CNS3 disease. GvHD prophylaxis is particularly important in young patients and should include anti-thymocyte globulin. Post-transplant immunosuppression should be reduced as early as possible."
+  },
+  {
+   "heading": "Post-transplant BCR::ABL1 transcript monitoring",
+   "content": "Acute leukemia follow-up after transplantation usually quantifies chimerism, disease-specific molecular markers, and/or clone-specific IgH/TCR rearrangements when blasts are lymphoid. This section specifically addresses BCR::ABL1 surveillance. Reverse transcriptase quantitative PCR on peripheral blood enables frequent assessment and is strongly indicated, particularly early after allogeneic HSCT. Studies associate early BCR::ABL1 reappearance with significantly poorer relapse-free survival. In the German pediatric CML-BP cohort, post-transplant relapses occurred within 3–52 months (median: 17 months), reinforcing the importance of early detection and intervention. Monitoring requires accredited laboratories participating in external quality assurance. Reports should use the International Scale and state the molecular response. Assays should detect disease down to a 4.5 log reduction below baseline. When these conditions are satisfied, monthly testing is recommended during the first year after HSCT, followed by 2–3 monthly testing in the second year. As in acute leukemia, peripheral blood assessment should be supplemented by bone marrow aspiration on days +30, +60, +100, +180, and +365. For lymphoid phenotype, bone marrow clonal MRD assessed through IgH or TCR rearrangements or flow cytometry may also be measured at these time points when possible and available. Comparing molecular markers after transplantation could additionally improve understanding of lymphoid CML-BP biology. The pCML-WP states that BCR::ABL1 transcript quantification is mandatory alongside routine post-transplant monitoring and should be performed closely, especially during the first two years after allogeneic HSCT. Subsequent sections describe the actions prompted by transcript detection."
+  },
+  {
+   "heading": "Post-transplant TKI therapy and definition of molecular relapse",
+   "content": "Several retrospective and prospective studies including adults and children transplanted for Ph+ ALL or advanced CML reported a survival benefit from post-HSCT TKI maintenance. However, the largest retrospective adult study restricted to CML found no significant differences in leukemia-free survival or OS. That study, by de Fillip et al., included all CML phases and excluded early molecular relapse before day +100. The pCML-WP considered prevention of early relapse to be the purpose of maintenance in CML-BP. Figure 2 outlines an approach to detectable BCR::ABL1 transcripts after allogeneic HSCT. Frequent pediatric CML-BP relapse after transplantation despite preceding blast reduction indicates that the graft-versus-leukemia effect does not sustain remission in every patient. Post-transplant TKI treatment is therefore recommended under specified conditions. Two approaches are possible: prophylactic treatment after adequate engraftment, or preemptive treatment when BCR::ABL1-positive MRD returns or increases. Pfeifer et al. compared these strategies in a randomized study of 54 adults with Ph+ ALL or CML-BP lymphoid phenotype. All received imatinib either after sufficient engraftment or after a single quantitative PCR detection of BCR::ABL1. Molecular recurrence was significantly less frequent in the prophylactic arm, but long-term outcomes did not differ between arms. Early MRD appearance predicted poor leukemia-free survival in the overall study population. Prophylaxis might therefore be favored because early TKI exposure could suppress residual leukemia until graft-versus-leukemia immune control develops. Toxicity is a major concern with this strategy. TKI initiation should require adequate hematologic recovery, satisfactory liver and kidney function, and controlled GvHD. Approximately 70% of patients in the Pfeifer et al. study stopped imatinib prematurely or needed dose reduction. Toxicity may therefore shorten post-HSCT treatment and potentially reduce prophylactic effectiveness. TKIs and immunosuppressive treatment also affect each other's pharmacokinetics. Evidence confined to pediatric prophylactic treatment is lacking. Whether restarting imatinib on day +56 after transplantation, without contraindications, benefits pediatric Ph+ ALL is an endpoint of EsPhALL2017/Children’s Oncology Group AALL1631 (NCT03007147); results were pending at publication. A clear recommendation for prophylactic treatment therefore cannot be made. A preemptive strategy requires highly sensitive, close BCR::ABL1 monitoring and explicit criteria for restarting the TKI. The panel proposes molecular recurrence as either a single loss of major molecular remission, defined as MR 3 with a BCR::ABL1/control gene ratio ≥0.1% on the International Scale, or detectable BCR::ABL1 at <0.1% on two consecutive measurements at a minimum interval of 2–4 weeks. If all prerequisites are met, the pCML-WP prefers the preemptive approach for pediatric CML-BP on current evidence. Once recurrence criteria are fulfilled, immunosuppression should be reduced according to clinical status, potentially combining enhanced graft-versus-leukemia activity with TKI initiation. Figure 2 provides practical guidance. Minor transcript types present greater methodological heterogeneity in real-time PCR MRD testing. EURO-MRD consortium guidance supports laboratory standardization; standardized primer/probe sets and centrally produced plasmid calibrators reduced assay variability. Quantification is therefore recommended only in experienced laboratories undergoing regular quality assessment. Comprehensive evidence defining the minimum or optimal post-transplant TKI duration is unavailable. In adult Ph+ ALL, treatment for at least one year is assumed, with two years recommended. Studies of imatinib discontinuation for treatment-free remission in adult and pediatric CML used maintenance of deep molecular remission for at least two years as a criterion. A similar approach is considered reasonable after molecular BCR::ABL1 detection following HSCT. Dasatinib appears more effective than imatinib at converting MRD-positive patients to MRD-negative status, but this conclusion rests on small retrospective cohorts and a historical adult CML comparison. The cited imatinib evidence and limited post-transplant toxicity data for other TKIs would favor imatinib as the first choice unless resistance is demonstrated. For pediatric CML-BP, however, the panel recommends the same TKI before and after HSCT. The formal pCML-WP recommendation favors preemptive treatment provided close transcript monitoring is available. Restart criteria are loss of major molecular remission in one sample or lower-level detectable transcripts in two consecutive samples obtained at least two weeks, but no more than 4 weeks, apart. TKI treatment should continue for 2 years after stable deep molecular remission has been achieved. The pre-HSCT TKI should be reused unless new resistance mutations are detected."
+  },
+  {
+   "heading": "Treatment options for post-transplantation relapse",
+   "content": "In adults transplanted for advanced CML, reported relapse rates of 43–51% did not change relevantly after TKIs were introduced. Pediatric CML-BP studies report similar post-HSCT relapse rates of 30–45%. Initial management of molecular relapse is to restart TKI treatment and stop immunosuppression as soon as possible. Repeated detection of stable or increasing BCR::ABL1 transcripts should prompt diagnostic assessment, including bone marrow morphology and cytogenetics to establish relapse stage, together with tyrosine kinase domain mutation analysis. Most adults retain the BCR::ABL1 kinase mutation identified before transplantation, although clonal evolution after allograft has been reported. Table 4 summarizes the diagnostic assessment of post-HSCT relapse. Ponatinib is the preferred TKI when T315I is present. A case report described durable remission with ponatinib after molecular relapse in an adolescent with CML-BP. Pediatric ponatinib experience is otherwise mainly limited to small case series. Molecular responses in the 55–71% range have been associated with ponatinib in children with T315I mutations and children whose multiple previous treatment lines failed. Apart from vascular events, pediatric toxicities appear similar to adult toxicities, but further pediatric safety information is needed. Phase I/II trials are assessing ponatinib with or without chemotherapy in children (NCT04501614, NCT03934372). On the available evidence, ponatinib should also be considered after allogeneic HSCT for pediatric CML-BP without T315I when persistent or rising molecular markers fail to respond to 2G-TKI treatment. DLI has been used in post-HSCT relapse strategies since its first reports in the 1990s. Adult CML provides well-established evidence of a graft-versus-leukemia effect and durable remission after DLI, but evidence specific to CML-BP is sparse, and the impact of post-HSCT immune effects in this phase is uncertain. Adult studies have reported synergy between DLI and TKIs. A retrospective analysis of 215 patients with post-transplant CML relapse compared TKI plus DLI, TKI alone, and DLI alone. Pre-HSCT disease status was significantly associated with OS in multivariate analysis. OS was similar with TKI alone and TKI plus DLI (P = 0.81). The investigators concluded that TKI salvage provides a significant OS benefit after post-HSCT CML relapse despite pretransplant TKI use, whereas adding DLI does not appear to improve OS. Another series included 46 adults treated between 1993 and 2012 for first post-HSCT CML relapse, with CML-CP in 37 and CML-AP in 9; 28 received DLI and 18 received a TKI. Compared with TKI treatment, DLI was associated with inferior OS (hazard ratio, 37.4; 95% confidence interval, 2.2–625.4; P = 0.01), shorter failure-free survival (hazard ratio, 21.15; 95% confidence interval, 1.8–251; P = 0.02), higher cumulative failure incidence (hazard ratio, 19.5; 95% confidence interval, 1.6–236.5; P = 0.02), and more treatment-induced GvHD (68% vs. 6%; P = 0.001). Severe GvHD is a major DLI concern, especially with early post-HSCT administration. In a series of 500 adults receiving DLI for post-HSCT CML relapse, relapse was molecular in 16%, cytogenetic in 30%, and hematologic in 54%. Survival in remission without secondary GvHD was most likely (>50% at 5 years) when DLI was administered beyond one year after HSCT for molecular and/or cytogenetic relapse without preceding chronic GvHD. Because prospective pediatric management studies are unavailable, TKI and DLI benefits and risks require careful individual assessment. For advanced-phase relapse, the curative approach is another remission induction followed by allogeneic HSCT. An ideal strategy has not been established, and experimental treatment must be considered. Alternative strategies are discussed under Future prospects. To minimize GvHD risk, the pCML-WP recommends beginning relapse treatment with a second- or third-generation TKI and reserving DLI as second-line treatment for TKI nonresponders. For advanced-phase relapse, a second allogeneic HSCT after another hematologic remission, with a donor change if possible, remained the only curative option at publication. Clinical trial participation should be attempted when feasible."
+  },
+  {
+   "heading": "Future prospects",
+   "content": "The central CML-BP treatment sequence is to reduce blasts, obtain a second CP, and proceed to allogeneic HSCT as quickly as possible. Most pediatric patients achieve a second remission with immunophenotype-adapted chemotherapy plus a TKI. In lymphoid phenotype, concurrent assessment of clone-specific IgH/TCR rearrangements and BCR::ABL1 transcripts can support individualized induction intensity. Whether genetic risk characteristics such as IKZF1 deletions, associated with unfavorable outcomes in BCR::ABL1-positive ALL, also influence CML-BP prognosis or should guide treatment stratification has not been investigated. Novel immunotherapies are being intensively evaluated to reduce chemotherapy exposure in lymphoid malignancies and are increasingly entering first-line clinical trials. The bi-specific anti-CD3/CD19 monoclonal antibody blinatumomab has been associated with remission in BCR::ABL1-positive ALL when combined with dasatinib and glucocorticoids. Four adult CML-BP lymphoid phenotype cases treated with blinatumomab have been reported: three with ponatinib and one with dasatinib. All four achieved rapid, deep remission; two underwent allogeneic HSCT, and all were alive after 3–8 months of follow-up. Among two patients given inotuzumab ozogamicin with bosutinib, one responded. Only a few children with CML-BP have received blinatumomab in specific circumstances. The role of immunotherapy in pediatric B-lymphoid CML-BP requires further investigation, including bispecific antibodies such as blinatumomab, antibody–drug conjugates such as inotuzumab ozogamicin, and CAR-T cells. Wider use in common childhood ALL is expected to expand experience substantially and could make these approaches valuable chemotherapy alternatives, particularly for young patients. Pediatric CML-BP data on chimeric antigen receptor T cells are not yet available. Conceptually, they are an interesting option for refractory progenitor B lymphoid CML-BP. However, current CD19-directed chimeric antigen receptor T cells and specific antibodies target B-lymphoblasts alone and presumably have little effect on the BCR::ABL1-positive progenitor population. An adult case report described complete molecular remission and return to chronic phase after anti-CD19 CAR-T treatment for lymphoid BP-CML with T315I. Elimination of CD19+ clones appeared to clear T315I and restore dasatinib sensitivity. Although CD26 has been identified as a CML leukemic stem cell marker, expression on healthy stem cells probably prevents its use as a target, at least with current constructs. Asciminib targets the myristoyl pocket of ABL1 kinase and has shown promise after failure of previous treatments. Early-phase trials included only a few patients in AP, so advanced-phase experience is limited and has not been systematically evaluated. A pediatric asciminib safety study has begun (NCT04925479), but eligibility is restricted to chronic phase. Its role in blast phase will therefore become clearer only in the coming years. An important unresolved issue is the prognostic value of pretransplant MRD. Broader collection and registration of molecular characteristics, including driver mutations, should support development of prognostic scores for treatment decisions. Overall, children and adolescents with CML-BP benefit from early diagnosis, detailed disease characterization, and close monitoring. Treatment data for this rare disease should be captured in an international CML-BP registry. Applying these recommendations could improve knowledge and outcomes."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

@@ -1,0 +1,1156 @@
+{
+ "title": "Cardiovascular risk factors in myeloproliferative neoplasms: associations with survival and thrombotic outcomes",
+ "authors": [
+  "Joan How",
+  "Orly Leiva",
+  "Robert Redd",
+  "Anna E. Marneth",
+  "Daniel J. DeAngelo",
+  "Christina M. Dieli-Conwright",
+  "Areej El-Jawahri",
+  "Baransel Kamaz",
+  "Chulwoo Kim",
+  "R. Coleman Lindsley",
+  "Marlise Luskin",
+  "Maximilian Stahl",
+  "Mohammed Wazir",
+  "Lachelle D. Weeks",
+  "Gabriela S. Hobbs"
+ ],
+ "journal": "vessels, thrombosis & hemostasis",
+ "year": 2025,
+ "doi": "10.1016/j.bvth.2025.100051",
+ "trial_registration": null,
+ "article_type": "cohort",
+ "article_subtype": "Retrospective cohort study",
+ "medical_specialty": "Hematology",
+ "keywords": [],
+ "language": "en",
+ "condition_or_topic": "Cardiovascular risk factors (CVRFs) and their associations with survival, thrombosis, and disease progression in Philadelphia chromosome–negative myeloproliferative neoplasms (MPNs).",
+ "clinical_background": "MPNs involve expansion of mature myeloid cells and an elevated thrombotic risk, particularly in polycythemia vera (PV), but also in essential thrombocythemia (ET) and myelofibrosis (MF). Thrombosis reflects interactions between quantitative and qualitative blood-cell abnormalities and increased inflammatory cytokines arising from dysregulated JAK/STAT signaling. Arterial and venous thromboses are frequent complications and represent the leading causes of morbidity and mortality in PV and ET. Reducing thrombotic risk is therefore central to MPN management. Hypertension, hyperlipidemia, type 2 diabetes mellitus (DM2), smoking, and obesity contribute to thrombosis in the general population and are also relevant to MPN care. However, the contributions of individual CVRFs to MPN morbidity and mortality, their associations with progression to MF or acute leukemia, and whether their effects differ between patients with MPNs and the general population remain incompletely understood.",
+ "objectives": [
+  "Evaluate associations between CVRFs and outcomes in a retrospective real-world cohort of 1005 patients with MPNs, with overall survival (OS) as the primary outcome.",
+  "Assess secondary outcomes involving survival free from death and venous, arterial, and all thrombosis, leukemia, and MF.",
+  "Examine associations of individual CVRFs with outcomes across all patients with MPNs and within ET, PV, and MF.",
+  "Determine whether CVRFs have different associations with OS and arterial/venous thrombosis in patients with MPNs compared with non-MPN controls."
+ ],
+ "clinical_question": "In patients with MPNs, including ET, PV, and MF (population), how does the presence of ≥1 CVRF or individual CVRFs (exposure), compared with absence of CVRFs and with age- and sex-matched non-MPN controls (comparators), relate to OS, arterial and venous thrombosis, and progression to MF or leukemia (outcomes)?",
+ "study_design": "Retrospective cohort study using the Dana-Farber Cancer Institute (DFCI) Hematologic Malignancy Data Repository (HMDR) from 2014 to 2023, with comparisons within the MPN cohort and against non-MPN controls. The Dana Farber Harvard Cancer Center Institutional Review Board approved the study and waived informed consent for retrospective record review. The study followed the Declaration of Helsinki.",
+ "population": {
+  "description": "The cohort comprised 1005 patients with MPNs: 415 with ET, 313 with PV, 28 with pre-MF, 215 with MF, and 34 with MPN not otherwise specified. An additional 1543 HMDR participants constituted the non-MPN control pool; the age- and sex-matched comparison included 983 patients in each group.",
+  "inclusion_criteria": [
+   "MPN cohort: a World Health Organization 2016 diagnosis of PV, ET, MF, prefibrotic MF, or MPN not otherwise specified, with inclusion in the DFCI HMDR from 2014 to 2023.",
+   "HMDR enrollment required testing with a custom next-generation sequencing (NGS) panel covering 95 genes recurrently mutated in myeloid and lymphoid malignancies.",
+   "Non-MPN controls: HMDR participants with no pathogenic mutations and no hematologic malignancy diagnosed during follow-up."
+  ],
+  "exclusion_criteria": [],
+  "n_patients": 1005,
+  "mean_age": null,
+  "care_setting": "Institutional clinical care captured through the DFCI HMDR and linked electronic medical records. Follow-up encounters could occur in hematology/oncology, primary care, or another medical specialty, provided the institution shared electronic records with the reference center."
+ },
+ "interventions": [],
+ "comparators": [
+  "Patients with MPNs with ≥1 CVRF versus those without a CVRF, assessed overall and within ET, PV, and MF.",
+  "Patients with multiple CVRFs versus those with only 1 CVRF.",
+  "Patients with versus without individual CVRFs: hypertension, hyperlipidemia, DM2, current smoking, and BMI ≥30 kg/m2. Exposures were identified using ICD-9/10 diagnoses and had to precede MPN diagnosis or occur within 1 year. Because BMI within this interval was missing for n = 529, measurements closest to diagnosis were also used. Among patients with multiple BMI measurements (n = 281), 96% remained within a 20% range, and the mean percent BMI change was –0.7%.",
+  "Patients with MPNs versus age- and sex-matched non-MPN controls, with additional stratification by CVRF status."
+ ],
+ "outcomes": {
+  "primary": [
+   "Overall survival (OS)."
+  ],
+  "secondary": [
+   "Survival free from death and venous, arterial, or all thrombosis. Arterial events comprised myocardial infarction, coronary artery disease, transient ischemic attack, stroke, or peripheral artery disease; venous events comprised pulmonary embolism, deep vein thrombosis, cerebral vein thrombosis, or splanchnic vein thrombosis. Time to thrombosis was measured from MPN diagnosis to the event, while events occurring >2 years before diagnosis were classified as prior thrombosis.",
+   "Leukemia-free survival.",
+   "MF-free survival."
+  ]
+ },
+ "statistical_methods": "Demographic characteristics were summarized descriptively. Comparisons used Wilcoxon rank-sum tests, Kruskal-Wallis tests for ≥3 groups, or Fisher exact tests, as appropriate. Time-to-event outcomes were estimated with the Kaplan and Meier method; 95% CIs used Greenwood variance estimates. Death was treated as a competing risk in all time-to-event analyses. Median follow-up was estimated with reverse Kaplan-Meier analysis. Univariable and multivariable Cox models were reported using HRs, 95% CIs, and Wald P values. Multivariable adjustment included variables significant in univariate analysis and established predictors of OS and thrombosis. Models evaluating individual CVRFs included all CVRFs, age, mutation status, MPN subtype, and prior arterial or venous thrombosis. Missing variables were excluded from univariable and multivariable analyses. Cumulative incidence models accounted for death as a competing risk, with distributions compared using Gray test. A control subcohort was matched 1:1 without replacement on sex and continuous age using nearest-neighbor propensity-score matching. Multivariable Cox models incorporated an interaction between disease status and CVRF presence to assess whether MPN status modified associations with OS or arterial/venous thrombosis. Analyses used R version 4.3.2 (2023-10-31).",
+ "follow_up": "The repository study period was 2014 to 2023. Median follow-up from MPN diagnosis was 8.3 years without a CVRF and 3.1 years with ≥1 CVRF. Corresponding medians were 8.9 and 4.3 years in ET, 11.3 and 3.5 years in PV, and 4 and 2.2 years in MF. In the matched MPN and non-MPN cohorts, median follow-up was 5.9 and 2.7 years, respectively; comparative outcome analyses were restricted to 5 years because follow-up was longer in the MPN cohort.",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "interpretation": "In this retrospective MPN cohort, CVRFs were present in 34% of patients and were associated with poorer OS and thrombosis-free survival, without an association with progression to MF or acute leukemia. Multiple CVRFs had an additional adverse association with outcomes. MF patients had more CVRFs than ET or PV patients, principally because hypertension and hyperlipidemia were more prevalent. The arterial thrombotic association was especially marked in PV, where ≥1 CVRF predicted nearly a sixfold increase in subsequent arterial thromboses. Among individual CVRFs, only DM2 clearly predicted arterial or venous thrombosis across MPNs; this association persisted in PV and MF but not ET. Hyperlipidemia was associated with better OS across MPNs, while both hypertension and hyperlipidemia were associated with better OS in MF. The authors suggest that hypertension might identify a more proliferative MF phenotype and that hyperlipidemia could reflect ruxolitinib exposure, but these explanations require validation. BMI and obesity were not associated with adverse outcomes, although missing BMI information limits interpretation. Patients with CVRFs had lower JAK2 VAFs, mainly within PV, despite tending to be older. CVRFs had approximately half the HR for thrombosis in MPN patients compared with non-MPN controls, and MPN patients without CVRFs had thrombosis-free survival similar to controls with CVRFs. The authors interpret this as evidence that poorer thrombotic outcomes in MPNs predominantly reflect an elevated baseline thrombotic risk rather than a stronger effect of preexisting CVRFs. The interaction was significant in ET but not PV or MF. PV patients had substantially elevated thrombotic risk from diagnosis regardless of CVRF status. The absence of associations with MF or leukemia progression suggests that the relationship between CVRFs and OS is largely mediated by causes other than disease progression.",
+ "comparison_with_prior_evidence": "Reported CVRF prevalence varies across earlier studies because of differences in definitions, assessment timing, retrospective data limitations, and socioeconomic and geographic characteristics. Earlier ET reports described hypertension in ~60%, hyperlipidemia in 20%, DM2 in 15%, obesity in 10%, and smoking exposure in 10%. Prior PV reports described hypertension in up to 70%, hyperlipidemia in 40%, DM2 in 15%, obesity in 10%, and current smoking in 15%. MF reports described hypertension in up to 20%, hyperlipidemia in 10%, obesity in 30%, and current smoking in 30%. The present cohort generally had lower CVRF prevalence than previous reports, while MF patients had more CVRFs than ET or PV patients. Both study cohorts also had lower prevalence than the general adult US population, potentially reflecting institutional referral bias. The original International Prognostic Score of Thrombosis in Essential Thrombocythemia (IPSET)-thrombosis identified arterial hypertension, DM2, and smoking as independent thrombotic predictors. Subsequent revision found that these factors did not significantly separate thrombotic risk within low- and high-risk ET, leading to their removal from the revised (R)-IPSET system. In contrast, this study associated CVRFs with poorer OS and thrombosis-free survival in ET, predominantly through arterial events. Prior PV studies associated arterial hypertension, DM2, and smoking with thrombosis, although commonly used PV thrombotic-risk classifications generally do not formally include CVRFs. Previous evidence concerning CVRFs in MF was less conclusive, whereas this study associated their presence with poorer survival and thrombotic outcomes. Unlike earlier ET studies linking any smoking exposure with thrombosis, the present analysis did not identify adverse associations with current smoking. Previous work identified hypolipidemia as an adverse MF prognostic marker, which provides context for the better OS associated here with hyperlipidemia. The authors also note that ruxolitinib increases cholesterol and improves MF outcomes. Earlier studies described weight loss and cachexia as adverse prognostic indicators, particularly in MF; some reported reduced fibrotic progression in PV with BMI >25, whereas obesity has also been associated with increased ET incidence.",
+ "clinical_implications": [
+  "CVRFs identify MPN patients with poorer survival and thrombotic outcomes, but their association with mortality appears to involve causes other than progression to MF or leukemia.",
+  "The particularly strong arterial thrombotic association in PV raises the possibility that formal inclusion of CVRFs in commonly used PV thrombotic-risk classifications should be reconsidered.",
+  "DM2 appears particularly relevant to subsequent thrombosis in MPNs, with adverse associations in PV and MF but not ET.",
+  "An absence of CVRFs does not imply low thrombotic risk in MPNs; disease-related baseline risk remains elevated.",
+  "The authors consider healthy lifestyle patterns, optimal body composition, and management of cardiovascular comorbidities likely more important than pursuing a specific weight target."
+ ],
+ "practice_implications": [
+  "Maintain CVRF optimization as an essential component of MPN care.",
+  "Address thrombotic risk beyond CVRF management, including blood count optimization and a healthy lifestyle.",
+  "Emphasize healthy lifestyle habits, maintenance of optimal body composition, and treatment of other cardiovascular comorbidities rather than focusing primarily on a particular weight."
+ ],
+ "limitations": [
+  "ICD-9/10-based identification is vulnerable to inaccurate clinical documentation.",
+  "Use of ICD-9 and ICD-10 codes may underrepresent MPN subtypes that are more difficult to diagnose, including prefibrotic MF.",
+  "Because the analysis was retrospective and assessed CVRFs present before or around MPN diagnosis, it cannot definitively establish how modifying these factors changes outcomes.",
+  "Missing BMI data limited evaluation of BMI and obesity; a significant relationship might have emerged with complete information, particularly if missingness was biased.",
+  "Although non-MPN controls had no pathogenic mutations on NGS and no subsequent hematologic malignancy diagnosis during follow-up, an underlying blood disorder at their initial evaluation could not be excluded. They should therefore not be regarded as healthy controls.",
+  "CVRF prevalence below that expected in the general population in both cohorts may reflect institutional referral bias.",
+  "The MF analysis may have lacked sufficient power to detect a significant interaction between MF diagnosis and CVRF status."
+ ],
+ "strengths": [
+  "The authors describe this, to their knowledge, as the largest retrospective real-world analysis of the effects of CVRFs in MPNs, involving 1005 patients.",
+  "Non-MPN comparators were selected from the same institutional repository because they were likely to share more biases with the MPN cohort than controls obtained from a separate database."
+ ],
+ "open_questions": [
+  "Whether the higher CVRF prevalence in MF is explained by older age or whether CVRF-related inflammation might contribute to fibrotic progression remains unresolved.",
+  "How inflammation associated with comorbidities influences expansion of JAK2-mutated stem cells, and why CVRFs were associated with lower JAK2 VAFs, requires further investigation.",
+  "It remains uncertain whether the favorable OS associations of hypertension and hyperlipidemia in MF reflect a more proliferative phenotype, ruxolitinib exposure, or other explanations.",
+  "Whether complete BMI data would reveal an association between BMI or obesity and adverse outcomes remains uncertain.",
+  "The effect of reducing CVRFs on MPN outcomes cannot be established by this retrospective analysis.",
+  "Whether a diagnosis-by-CVRF interaction exists in MF remains uncertain because the analysis may have been underpowered."
+ ],
+ "future_directions": [
+  "Undertake prospective studies and interventional studies of CVRF reduction in MPNs, including investigations of lifestyle modification.",
+  "Investigate the relationship between comorbidity-associated inflammation, JAK2 VAF, and expansion of JAK2-mutated stem cells.",
+  "Validate the observed favorable survival associations of hyperlipidemia across MPNs and of hypertension and hyperlipidemia within MF.",
+  "Reconsider whether commonly used PV thrombotic-risk classification systems should formally incorporate CVRFs."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "Philadelphia chromosome–negative myeloproliferative neoplasms (MPNs)",
+   "context": "Primary disease group examined for associations between CVRFs, survival, thrombosis, and disease progression."
+  },
+  {
+   "name": "essential thrombocythemia (ET)",
+   "context": "MPN subtype evaluated separately for cardiovascular risk and clinical outcomes."
+  },
+  {
+   "name": "polycythemia vera (PV)",
+   "context": "MPN subtype in which CVRFs showed a particularly pronounced association with arterial thrombosis."
+  },
+  {
+   "name": "myelofibrosis (MF)",
+   "context": "Evaluated both as an MPN subtype and as a progression outcome in other MPN subtypes."
+  },
+  {
+   "name": "prefibrotic MF",
+   "context": "Included MPN subtype that the authors note may be underrepresented when diagnoses are identified through ICD codes."
+  },
+  {
+   "name": "MPN not otherwise specified",
+   "context": "Additional MPN diagnostic category included in the cohort."
+  },
+  {
+   "name": "hematologic malignancies",
+   "context": "Controls had no hematologic malignancy diagnosed during follow-up."
+  },
+  {
+   "name": "acute leukemia",
+   "context": "Progression outcome that was not associated with the presence of CVRFs."
+  },
+  {
+   "name": "cardiovascular risk factors (CVRFs)",
+   "context": "Main exposures assessed collectively and individually for associations with survival and thrombotic outcomes."
+  },
+  {
+   "name": "hypertension",
+   "context": "CVRF assessed in the cohort; its association with improved OS in MF requires further validation."
+  },
+  {
+   "name": "hyperlipidemia",
+   "context": "CVRF associated with improved OS in the overall MPN cohort and in MF; the authors consider these findings in need of validation."
+  },
+  {
+   "name": "type 2 diabetes mellitus (DM2)",
+   "context": "Only individual CVRF independently associated with increased arterial or venous thrombosis in the overall MPN analysis, with adverse associations also observed in PV and MF but not ET."
+  },
+  {
+   "name": "obesity",
+   "context": "CVRF defined using BMI; no association with adverse outcomes was found, although missing BMI data limited the analysis."
+  },
+  {
+   "name": "current smoking",
+   "context": "CVRF evaluated at diagnosis; the study found no association with adverse outcomes, whereas cited ET studies linked any smoking exposure to increased thrombotic risk."
+  },
+  {
+   "name": "arterial thrombosis",
+   "context": "Major thrombotic outcome with a stronger association with CVRFs than venous thrombosis."
+  },
+  {
+   "name": "venous thrombosis",
+   "context": "Evaluated as both a previous clinical event and a subsequent thrombotic outcome."
+  },
+  {
+   "name": "myocardial infarction",
+   "context": "Included in the study definition of arterial thrombosis."
+  },
+  {
+   "name": "coronary artery disease",
+   "context": "Included in the study definition of arterial thrombosis."
+  },
+  {
+   "name": "transient ischemic attack",
+   "context": "Included in the study definition of arterial thrombosis."
+  },
+  {
+   "name": "stroke",
+   "context": "Included in the study definition of arterial thrombosis."
+  },
+  {
+   "name": "peripheral artery disease",
+   "context": "Included in the study definition of arterial thrombosis."
+  },
+  {
+   "name": "pulmonary embolism",
+   "context": "Included in the study definition of venous thrombosis."
+  },
+  {
+   "name": "deep vein thrombosis",
+   "context": "Included in the study definition of venous thrombosis."
+  },
+  {
+   "name": "cerebral vein thrombosis",
+   "context": "Included in the study definition of venous thrombosis."
+  },
+  {
+   "name": "splanchnic vein thrombosis",
+   "context": "Included in the study definition of venous thrombosis."
+  },
+  {
+   "name": "hypolipidemia",
+   "context": "Discussed as an adverse prognostic feature in MF reported by earlier research."
+  },
+  {
+   "name": "weight loss",
+   "context": "Discussed as an adverse prognostic feature, particularly in MF, complicating interpretation of weight-related outcomes."
+  },
+  {
+   "name": "cachexia",
+   "context": "Discussed as an adverse prognostic feature, particularly in MF."
+  },
+  {
+   "name": "Leukocytosis",
+   "context": "Named as a thrombotic risk factor in PV in a cited publication."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "ruxolitinib",
+   "mechanism": null,
+   "context": "Discussed as a possible explanation for the association between hyperlipidemia and improved outcomes in MF because its use can increase cholesterol levels and improve MF outcomes."
+  },
+  {
+   "name": "low-dose aspirin",
+   "mechanism": null,
+   "context": "Appears in the cited European collaboration study on thrombotic events in PV, rather than as an intervention evaluated in this cohort."
+  },
+  {
+   "name": "CVRF reduction",
+   "mechanism": null,
+   "context": "The authors emphasize CVRF optimization in MPN care and call for prospective and interventional studies to determine how risk-factor modification affects outcomes."
+  },
+  {
+   "name": "blood count optimization",
+   "mechanism": null,
+   "context": "Identified as an aspect of thrombotic risk management that remains important beyond addressing CVRFs."
+  },
+  {
+   "name": "lifestyle modifications",
+   "mechanism": null,
+   "context": "Proposed for interventional research; the discussion favors healthy lifestyle patterns, optimal body composition, and treatment of cardiovascular comorbidities over targeting a specific weight."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "JAK2",
+   "role": "Molecular characterization and outcome-model covariate",
+   "context": "Driver mutation status was similar across CVRF groups; lower JAK2 VAF in patients with CVRFs was primarily attributable to PV."
+  },
+  {
+   "name": "CALR",
+   "role": "Molecular characterization",
+   "context": "Driver mutation distribution and VAF were compared between patients with and without CVRFs, without significant VAF differences."
+  },
+  {
+   "name": "MPL",
+   "role": "Molecular characterization",
+   "context": "Driver mutation distribution and VAF were compared between CVRF groups; some patients had concurrent JAK2 and MPL mutations."
+  },
+  {
+   "name": "variant allele frequency (VAF)",
+   "role": "Molecular characterization",
+   "context": "Used to characterize driver mutations and investigate differences associated with CVRF status."
+  },
+  {
+   "name": "Nondriver mutations",
+   "role": "Prognostic evaluation",
+   "context": "Their presence and number were compared across CVRF groups, and their presence was associated with worse OS in the overall multivariable analysis."
+  },
+  {
+   "name": "pathogenic mutations",
+   "role": "Control-group selection",
+   "context": "Absence of pathogenic mutations on NGS was required for inclusion in the non-MPN control group."
+  },
+  {
+   "name": "JAK/ STAT",
+   "role": "Pathophysiologic background",
+   "context": "Dysregulated signaling is described as contributing to elevated inflammatory cytokines in the complex pathophysiology of MPN-associated thrombosis."
+  },
+  {
+   "name": "inflammatory cytokines",
+   "role": "Pathophysiologic background",
+   "context": "Discussed as contributors to thrombosis alongside qualitative and quantitative blood-cell abnormalities."
+  },
+  {
+   "name": "body mass index (BMI)",
+   "role": "CVRF ascertainment",
+   "context": "Used to identify obesity and examine weight-related associations; missing measurements limited interpretation."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "World Health Organization 2016",
+   "description": "Diagnostic classification used to establish eligibility for the included MPN categories."
+  },
+  {
+   "name": "International Classification of Diseases (ICD)-9/10",
+   "description": "Diagnostic coding framework used to identify CVRFs in electronic medical records; the authors acknowledge potential documentation errors and underrepresentation of difficult-to-diagnose MPN subtypes."
+  },
+  {
+   "name": "International Prognostic Score of Thrombosis in Essential Thrombocythemia (IPSET)-thrombosis",
+   "description": "ET thrombosis risk score discussed as having identified arterial hypertension, DM2, and smoking as independent thrombotic risk factors."
+  },
+  {
+   "name": "(R)-IPSET",
+   "description": "Revised ET scoring system that omitted CVRFs after they failed to significantly distinguish thrombotic risk in low- and high-risk ET."
+  },
+  {
+   "name": "Triple negative",
+   "description": "Molecular category reported in the comparison of patients with and without CVRFs."
+  }
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Clinical and molecular features by MPN subtype and CVRF status",
+   "data": {
+    "columns": [
+     "Characteristic",
+     "All MPNs: No CVRF (n = 663)",
+     "All MPNs: ≥1 CVRF (n = 342)",
+     "ET: No CVRF (n = 303)",
+     "ET: ≥1 CVRF (n = 112)",
+     "PV: No CVRF (n = 209)",
+     "PV: ≥1 CVRF (n = 104)",
+     "MF: No CVRF (n = 115)",
+     "MF: ≥1 CVRF (n = 100)"
+    ],
+    "rows": [
+     [
+      "Female, n (%)",
+      "365 (55)",
+      "157 (46)",
+      "184 (61)",
+      "60 (54)",
+      "112 (54)",
+      "46 (44)",
+      "53 (46)",
+      "34 (34)"
+     ],
+     [
+      "Age at MPN diagnosis, median (range), y",
+      "56 (9-91)",
+      "65 (18-96)",
+      "53 (9-87)",
+      "61 (18-96)",
+      "54 (18-91)",
+      "64 (21-94)",
+      "63 (21-86)",
+      "68 (31-84)"
+     ],
+     [
+      "Initial MPN diagnosis, n (%)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "ET",
+      "303 (46)",
+      "112 (33)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PV",
+      "209 (32)",
+      "104 (30)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Pre-MF",
+      "15 (2)",
+      "13 (4)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "MF",
+      "115 (17)",
+      "100 (29)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "MPN NOS",
+      "21 (3)",
+      "13 (4)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Race, n (%)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "White",
+      "609 (92)",
+      "304 (89)",
+      "278 (92)",
+      "95 (85)",
+      "192 (92)",
+      "96 (92)",
+      "106 (92)",
+      "89 (89)"
+     ],
+     [
+      "Black",
+      "17 (3)",
+      "14 (4)",
+      "9 (3)",
+      "7 (6)",
+      "4 (2)",
+      "4 (4)",
+      "4 (3)",
+      "3 (3)"
+     ],
+     [
+      "Asian",
+      "21 (3)",
+      "8 (2)",
+      "10 (3)",
+      "5 (4)",
+      "7 (3)",
+      "1 (1)",
+      "3 (3)",
+      "2 (2)"
+     ],
+     [
+      "Unknown",
+      "16 (2)",
+      "16 (5)",
+      "6 (2)",
+      "5 (4)",
+      "6 (3)",
+      "3 (3)",
+      "2 (2)",
+      "6 (6)"
+     ],
+     [
+      "Follow-up, median, y",
+      "8.3",
+      "3.1",
+      "8.9",
+      "4.3",
+      "11.3",
+      "3.5",
+      "4",
+      "2.2"
+     ],
+     [
+      "Driver mutation",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "JAK2",
+      "435 (66)*",
+      "228 (67)",
+      "166 (55)*",
+      "56 (50)",
+      "192 (92)*",
+      "96 (92)",
+      "59 (51)",
+      "61 (61)"
+     ],
+     [
+      "CALR",
+      "119 (18)",
+      "49 (14)",
+      "89 (29)",
+      "28 (25)",
+      null,
+      null,
+      "23 (20)",
+      "20 (20)"
+     ],
+     [
+      "MPL",
+      "32 (5)*",
+      "20 (6)",
+      "14 (5)*",
+      "10 (9)",
+      "1 (0)*",
+      null,
+      "15 (13)*",
+      "8 (8)"
+     ],
+     [
+      "Triple negative",
+      "81 (12)",
+      "45 (13)",
+      "36 (12)",
+      "18 (16)",
+      "17 (8)",
+      "8 (8)",
+      "19 (17)",
+      "11 (11)"
+     ],
+     [
+      "VAF, median (range)",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "JAK2",
+      "50.63 (0.45-99.41)",
+      "37.61 (1.03-97.73)",
+      "30.17 (0.45-96.69)",
+      "24.39 (1.39-91.24)",
+      "70.27 (1.98-99.41)",
+      "40.31 (1.03-96.73)",
+      "51.83 (1.65-97.62)",
+      "44.16 (2.81-95.71)"
+     ],
+     [
+      "CALR",
+      "34.26 (2.52-89.39)",
+      "34.35 (9.01-80.65)",
+      "33.33 (2.52-61.22)",
+      "31.20 (9.01-57.75)",
+      null,
+      null,
+      "39.29 (22.78-82.35)",
+      "36.37 (23.12-80.65)"
+     ],
+     [
+      "MPL",
+      "43.52 (2.75-93.06)",
+      "38.09 (3.27-79.38)",
+      "42.48 (2.75-93.06)",
+      "18.05 (3.27-69.19)",
+      "3.93 (3.93-3.93)",
+      null,
+      "53.23 (32.27-90.83)",
+      "45.66 (32.30-75.37)"
+     ],
+     [
+      "Nondriver mutations",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Present",
+      "354 (53)",
+      "187 (55)",
+      "139 (46)",
+      "35 (31)",
+      "102 (49)",
+      "60 (58)",
+      "81 (70)",
+      "75 (75)"
+     ],
+     [
+      "Number, median (range)",
+      "1 (0-6)",
+      "1 (0-7)",
+      "0 (0-6)",
+      "0 (0-5)",
+      "0 (0-6)",
+      "1 (0-5)",
+      "1 (0-6)",
+      "1 (0-7)"
+     ],
+     [
+      "BMI, median (range)",
+      "24.82 (15.48-52.42)",
+      "27.50 (15.33-58.10)",
+      "24.64 (16.45-47.93)",
+      "27.35 (15.33-58.10)",
+      "24.94 (15.48-41.04)",
+      "26.45 (20.04-47.37)",
+      "24.41 (17.52-40.19)",
+      "27.75 (18.68-54.91)"
+     ],
+     [
+      "Previous venous thrombosis, n (%)",
+      "21 (3)",
+      "21 (6)",
+      "8 (3)",
+      "9 (8)",
+      "7 (3)",
+      "4 (4)",
+      "4 (4)",
+      "6 (6)"
+     ],
+     [
+      "Previous arterial thrombosis, n (%)",
+      "34 (5)",
+      "56 (16)",
+      "13 (4)",
+      "18 (16)",
+      "12 (6)",
+      "19 (17)",
+      "6 (5)",
+      "13 (13)"
+     ]
+    ]
+   },
+   "summary": "The table contrasts demographic, molecular, BMI, follow-up, and previous thrombosis characteristics by CVRF status across all MPNs and the ET, PV, and MF subgroups. Patients with CVRFs were generally older, more frequently male, and had shorter follow-up; previous thrombosis was also more common in the overall CVRF group. Driver mutation distributions were similar, whereas JAK2 VAF was lower with CVRFs, predominantly in PV. The document's prose reports 36% CVRF prevalence in ET, which is inconsistent with the ET group counts in this table. Bold type denotes differences meeting P < .05. NOS denotes not otherwise specified. Asterisks identify groups containing patients with concurrent JAK2 and MPL mutations; this occurred in four patients."
+  },
+  {
+   "title": "Table 2. Baseline features of age- and sex-matched MPN patients and non-MPN comparators",
+   "data": {
+    "columns": [
+     "Characteristic",
+     "MPN (n = 983)",
+     "Non-MPN (n = 983)",
+     "P value"
+    ],
+    "rows": [
+     [
+      "Female, n (%)",
+      "511 (52)",
+      "511 (52)",
+      ">.99"
+     ],
+     [
+      "Age at diagnosis,* median (range), y",
+      "58 (9-96)",
+      "58 (17-95)",
+      ">.99"
+     ],
+     [
+      "Follow-up, median, y",
+      "5.9",
+      "2.7",
+      "<.001"
+     ],
+     [
+      "Race",
+      null,
+      null,
+      null
+     ],
+     [
+      "White",
+      "893 (91)",
+      "100 (10)",
+      "<.001"
+     ],
+     [
+      "Black",
+      "30 (3)",
+      "8 (1)",
+      null
+     ],
+     [
+      "Asian",
+      "28 (3)",
+      "5 (1)",
+      null
+     ],
+     [
+      "Other/unknown",
+      "32 (3)",
+      "870 (89)",
+      null
+     ],
+     [
+      "BMI",
+      null,
+      null,
+      null
+     ],
+     [
+      "Median (range)",
+      "25.7 (15.33-58.10)",
+      "26.85 (12.76-55.28)",
+      "<.001"
+     ],
+     [
+      "≥30, n (%)",
+      "122 (12)",
+      "266 (27)",
+      "<.001"
+     ],
+     [
+      "Hypertension, n (%)",
+      "207 (21)",
+      "16 (6)",
+      null
+     ],
+     [
+      "Hyperlipidemia, n (%)",
+      "159 (16)",
+      "44 (15)",
+      null
+     ],
+     [
+      "DM2, n (%)",
+      "30 (3)",
+      null,
+      null
+     ],
+     [
+      "Smoking status",
+      null,
+      null,
+      "<.001"
+     ],
+     [
+      "Never smoked",
+      "434 (44)",
+      "504 (51)",
+      null
+     ],
+     [
+      "Previously smoked",
+      "299 (30)",
+      "262 (27)",
+      null
+     ],
+     [
+      "Currently smoking",
+      "44 (4)",
+      "93 (9)",
+      null
+     ],
+     [
+      "Unknown",
+      "206 (30)",
+      "124 (13)",
+      null
+     ],
+     [
+      "Previous venous thrombosis, n (%)",
+      "41 (4)",
+      "61 (6)",
+      ".053"
+     ],
+     [
+      "Previous arterial thrombosis, n (%)",
+      "84 (9)",
+      "153 (16)",
+      "<.001"
+     ]
+    ]
+   },
+   "summary": "The matched groups had the same sex distribution and median age, but follow-up was longer in MPN patients. The table presents race, BMI, cardiovascular conditions, smoking, and previous thrombosis. For non-MPN comparators, age refers to database entry rather than disease diagnosis. Several table entries conflict with the narrative: non-MPN hypertension and hyperlipidemia are listed as 16 (6) and 44 (15), whereas the narrative reports 31% and 21%; the table's BMI ≥30 proportions are 12% and 27%, whereas the overall comparison in the narrative describes obesity as 56% and 61%. The narrative also gives the control comparison size as n = 985, rather than the table's n = 983."
+  }
+ ],
+ "main_conclusion": "CVRFs are frequent in MPNs and are associated with poorer overall survival and thrombotic outcomes, but not with progression to MF or leukemia; DM2 was a particular predictor of subsequent thrombosis. Their relative association with thrombosis was smaller in MPN patients than in non-MPN comparators, supporting a higher underlying thrombotic risk from MPN disease itself. CVRF optimization remains essential, alongside measures addressing the thrombotic risk that persists even without CVRFs.",
+ "narrative_summary": "This retrospective cohort study examined CVRFs and outcomes in 1005 patients with MPNs in the Dana-Farber Cancer Institute repository from 2014 to 2023. Investigators also used non-MPN comparators without pathogenic mutations or a subsequent hematologic malignancy diagnosis, including an age- and sex-matched analysis. CVRF ascertainment covered hypertension, hyperlipidemia, DM2, current smoking, and BMI ≥30 kg/m2 before or within 1 year of MPN diagnosis.\n\nCVRFs affected 34% of the MPN cohort. Having ≥1 CVRF was associated with worse overall survival (HR, 2.52; 95% CI, 1.9-3.35) and thrombosis-free survival (HR, 3.05; 95% CI, 2.38-3.92). The association was stronger for arterial than venous thrombosis. Adverse survival and combined thrombotic associations were observed across ET, PV, and MF, while CVRFs were not associated with MF or leukemia progression. DM2 was the only individual CVRF independently associated with increased thrombosis across all MPNs, with adverse associations also present in PV and MF but not ET.\n\nThe CVRF-associated thrombotic hazard was smaller in MPN patients than in controls (interaction HR, 0.51; 95% CI, 0.36-0.86), suggesting that elevated baseline risk, rather than greater susceptibility to CVRFs, underlies poorer MPN thrombotic outcomes. The authors emphasize CVRF management, blood count optimization, and healthy lifestyle practices. Reliance on ICD-9/10 diagnoses, missing BMI measurements, and retrospective ascertainment limit interpretation; the study cannot establish how modifying CVRFs changes outcomes, and prospective interventional studies are needed.",
+ "main_findings": [
+  {
+   "description": "Having ≥1 CVRF was associated with poorer OS than having no CVRF in the MPN cohort.",
+   "metric": "HR",
+   "value": "2.52",
+   "ci_95": "1.9-3.35",
+   "p_value": null,
+   "n_events": null,
+   "context": "OS was the primary endpoint. Figure 1 reports HR 2.52 (1.90, 3.35), P .001. Median OS was 28.4 years without a CVRF and 15.0 years with ≥1 CVRF."
+  },
+  {
+   "description": "Patients with ≥1 CVRF had poorer survival free from arterial or venous thrombosis than patients without a CVRF.",
+   "metric": "HR",
+   "value": "3.05",
+   "ci_95": "2.38-3.92",
+   "p_value": null,
+   "n_events": null,
+   "context": "Figure 1 reports P .001 and median thrombosis-free survival of 28.2 years without a CVRF versus 8.9 years with ≥1 CVRF. The abstract instead gives 95% CI 2.39-3.92."
+  },
+  {
+   "description": "The association between ≥1 CVRF and poorer thrombosis-free survival was stronger for arterial events.",
+   "metric": "HR",
+   "value": "4.43",
+   "ci_95": "3.26-6.01",
+   "p_value": null,
+   "n_events": null,
+   "context": "Arterial thrombosis-free survival in all MPNs, comparing ≥1 CVRF with no CVRF. Figure 1 reports P .001; medians were 39.3 years without a CVRF and 13.0 years with ≥1 CVRF."
+  },
+  {
+   "description": "Having ≥1 CVRF was associated with poorer venous thrombosis-free survival.",
+   "metric": "HR",
+   "value": "1.69",
+   "ci_95": "1.16-2.46",
+   "p_value": "= .0058",
+   "n_events": null,
+   "context": "All MPNs, comparing ≥1 CVRF with no CVRF. Figure 1 also reports a curve-comparison P = .0053. Neither group reached median venous thrombosis-free survival."
+  },
+  {
+   "description": "Having ≥1 CVRF was not associated with MF-free survival.",
+   "metric": "HR",
+   "value": "0.82",
+   "ci_95": "0.53-1.28",
+   "p_value": "= .39",
+   "n_events": null,
+   "context": "All MPNs, comparing ≥1 CVRF with no CVRF. Figure 1 gives median MF-free survival of 19.9 years without a CVRF and 27.8 years with ≥1 CVRF."
+  },
+  {
+   "description": "Having ≥1 CVRF was not associated with leukemia-free survival.",
+   "metric": "HR",
+   "value": "1.22",
+   "ci_95": "0.7-2.13",
+   "p_value": "= .49",
+   "n_events": null,
+   "context": "All MPNs, comparing ≥1 CVRF with no CVRF. Figure 1 reports 95% CI 0.70, 2.13; median leukemia-free survival was not reached without a CVRF and was 37.8 years with ≥1 CVRF."
+  },
+  {
+   "description": "Multiple CVRFs were associated with poorer OS and thrombosis-free survival than a single CVRF.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The association was reported for the overall MPN cohort and separately for ET, PV, and MF."
+  },
+  {
+   "description": "Older age was independently associated with poorer OS.",
+   "metric": "HR",
+   "value": "1.83",
+   "ci_95": "1.58-2.13",
+   "p_value": ".001",
+   "n_events": null,
+   "context": "Multivariable analysis in all MPNs; age was modeled per 10-unit increase."
+  },
+  {
+   "description": "MF was associated with poorer OS than ET after multivariable adjustment.",
+   "metric": "HR",
+   "value": "2.46",
+   "ci_95": "1.69-3.59",
+   "p_value": ".001",
+   "n_events": null,
+   "context": "All-MPN multivariable model; ET was the disease-subtype reference."
+  },
+  {
+   "description": "The presence of nonphenotypic driver mutations was independently associated with poorer OS.",
+   "metric": "HR",
+   "value": "2.33",
+   "ci_95": "1.61-3.38",
+   "p_value": ".001",
+   "n_events": null,
+   "context": "All-MPN multivariable analysis; Figure 3 labels this variable as the presence of a non-driver mutation."
+  },
+  {
+   "description": "Hyperlipidemia was associated with better OS after multivariable adjustment.",
+   "metric": "HR",
+   "value": "0.48",
+   "ci_95": "0.30, 0.76",
+   "p_value": ".0019",
+   "n_events": null,
+   "context": "All-MPN multivariable analysis in Figure 3. No individual CVRF was associated with poorer OS in the overall cohort or in ET, PV, or MF separately."
+  },
+  {
+   "description": "DM2 was the only individual CVRF significantly associated with arterial or venous thrombosis in the overall multivariable analysis.",
+   "metric": "HR",
+   "value": "2.68",
+   "ci_95": "1.23-5.83",
+   "p_value": null,
+   "n_events": null,
+   "context": "The Results narrative reports this estimate, whereas Figure 4 reports HR 2.18 (1.08, 4.41), P .030 for diabetes in all MPNs."
+  },
+  {
+   "description": "Patients with MPNs had poorer 5-year OS than non-MPN controls.",
+   "metric": "HR",
+   "value": "1.72",
+   "ci_95": "1.31-2.26",
+   "p_value": null,
+   "n_events": null,
+   "context": "Comparison with age- and sex-matched non-MPN controls, restricted to 5 years because follow-up was longer for MPNs: 5.9 versus 2.7 years, P < .001."
+  },
+  {
+   "description": "Patients with MPNs had poorer 5-year survival free from arterial or venous thrombosis than non-MPN controls.",
+   "metric": "HR",
+   "value": "1.53",
+   "ci_95": "1.19-1.98",
+   "p_value": null,
+   "n_events": null,
+   "context": "Age- and sex-matched MPN versus non-MPN comparison."
+  },
+  {
+   "description": "CVRFs were not significantly associated with poorer 5-year OS among non-MPN controls.",
+   "metric": "HR",
+   "value": "1.19",
+   "ci_95": "0.83-1.70",
+   "p_value": "= .34",
+   "n_events": null,
+   "context": "Non-MPN controls with ≥1 CVRF versus controls without a CVRF; P value is reported in Figure 5."
+  },
+  {
+   "description": "Non-MPN controls with ≥1 CVRF had more thrombotic events over 5 years than controls without a CVRF.",
+   "metric": "HR",
+   "value": "3.0",
+   "ci_95": "2.08-4.43",
+   "p_value": null,
+   "n_events": null,
+   "context": "The narrative reports HR 3.0; Figure 5 gives HR 3.04 (2.08, 4.43), P .001."
+  },
+  {
+   "description": "The relative association of a CVRF with arterial or venous thrombosis was smaller in MPNs than in non-MPN controls.",
+   "metric": "Interaction HR",
+   "value": "0.51",
+   "ci_95": "0.36-0.86",
+   "p_value": "= .012",
+   "n_events": null,
+   "context": "Interaction between MPN diagnosis and CVRF presence. Patients with MPNs without a CVRF had thrombotic risk similar to controls with a CVRF, with further deterioration in thrombosis-free survival when a CVRF accompanied MPN."
+  },
+  {
+   "description": "At least 1 CVRF was present in 34% of the MPN cohort.",
+   "metric": "Prevalence",
+   "value": "34%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Among 1005 patients, 342 had ≥1 CVRF and 663 had no CVRF. Diagnoses comprised 415 ET, 313 PV, 28 pre-MF, 215 MF, and 34 MPN not otherwise specified."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": null,
+  "notable_adverse_events": []
+ },
+ "subgroup_analyses": [
+  "ET: the narrative associates ≥1 CVRF versus no CVRF with poorer OS, HR 2.02, 95% CI 1.29-3.75. Figure 2 instead reports HR 2.20 (1.29, 3.75), P = .0038, with a curve-comparison P = .0030. Median OS was 31.7 years without a CVRF and 23.3 years with ≥1 CVRF.",
+  "ET: ≥1 CVRF was associated with poorer arterial thrombosis outcomes, HR 3.90, 95% CI 2.40-6.35, and poorer combined arterial or venous thrombosis outcomes, HR 2.96, 95% CI 1.95-4.48.",
+  "ET: ≥1 CVRF was not associated with poorer venous thrombosis-free survival, HR 1.45, 95% CI 0.71-2.98; MF-free survival, HR 1.05, 95% CI 0.58-1.89; or leukemia-free survival, HR 0.80, 95% CI 0.24-2.70.",
+  "PV: ≥1 CVRF versus no CVRF was associated with poorer OS, HR 2.01, 95% CI 1.12-3.64. Figure 2 reports P = .020 and a curve-comparison P = .018; median OS was 28.4 years without a CVRF versus 17.4 years with ≥1 CVRF.",
+  "PV: ≥1 CVRF was associated with poorer arterial thrombosis outcomes, HR 5.72, 95% CI 3.39-9.63, and combined arterial or venous thrombosis outcomes, HR 3.33, 95% CI 2.23-4.98. Figure 2 reports P .001 for both estimates. Median arterial thrombosis-free survival was 41.7 years without a CVRF versus 11.8 years with ≥1 CVRF; median combined thrombosis-free survival was 25.4 versus 8.1 years.",
+  "PV: ≥1 CVRF was associated with poorer venous thrombosis outcomes, HR 1.90, 95% CI 1.09-3.30. Figure 2 reports P = .024 and a curve-comparison P = .022. Median venous thrombosis-free survival was 32.3 years without a CVRF and was not reached with ≥1 CVRF.",
+  "PV: ≥1 CVRF was not associated with MF-free survival, HR 0.69, 95% CI 0.35-1.37, or leukemia-free survival, HR 1.78, 95% CI 0.67-4.71.",
+  "MF: ≥1 CVRF versus no CVRF was associated with poorer OS, HR 1.83, 95% CI 1.14-2.92. Figure 2 reports P = .012 and a curve-comparison P = .011. Median OS was 12.1 years without a CVRF versus 5.7 years with ≥1 CVRF.",
+  "MF: ≥1 CVRF was associated with poorer arterial thrombosis outcomes, HR 2.91, 95% CI 1.43-5.93, P = .0032, and poorer combined arterial or venous thrombosis outcomes, HR 2.33, 95% CI 1.29-4.20, P = .0050. Figure 2 gives curve-comparison P = .0022 and P = .0041, respectively. For both endpoints, the median was not reached without a CVRF and was 8.9 years with ≥1 CVRF.",
+  "MF: ≥1 CVRF was not associated with poorer venous thrombosis-free survival, HR 1.51, 95% CI 0.64-3.57, P = .35, or leukemia-free survival, HR 0.81, 95% CI 0.32-2.05. Median venous thrombosis-free survival was not reached in either group.",
+  "ET multivariable OS model, Figure 3: current versus never/former smoking, HR 2.72 (95% CI 0.88, 8.38), P .081; diabetes, HR 0.67 (0.14, 3.20), P .61; hypertension, HR 2.07 (0.87, 4.93), P .10; obesity, HR 1.24 (0.49, 3.13), P .64; previous arterial thrombosis, HR 0.18 (0.02, 1.38), P .098; previous venous thrombosis, HR 1.65 (0.35, 7.85), P .53; a non-driver mutation, HR 2.30 (1.19, 4.41), P .013; age per 10-unit increase, HR 1.96 (1.47, 2.62), P .001; JAK2 mutation, HR 1.07 (0.62, 1.85), P .82; hyperlipidemia, HR 0.91 (0.37, 2.23), P .84. Binary characteristics other than smoking and age were compared with their absence.",
+  "PV multivariable OS model, Figure 3: current versus never/former smoking, HR 0.79 (95% CI 0.10, 6.47), P .83; diabetes, HR 2.84 (0.83, 9.68), P .095; hypertension, HR 1.11 (0.39, 3.11), P .85; obesity, HR 1.47 (0.60, 3.60), P .40; previous arterial thrombosis, HR 2.28 (0.77, 6.80), P .14; previous venous thrombosis, HR 5.17 (1.45, 18.39), P .011; a non-driver mutation, HR 4.57 (2.06, 10.10), P .001; age per 10-unit increase, HR 1.95 (1.40, 2.72), P .001; JAK2 mutation, HR 0.39 (0.13, 1.15), P .088; hyperlipidemia, HR 0.50 (0.14, 1.78), P .28. Binary characteristics other than smoking and age were compared with their absence.",
+  "MF multivariable OS model, Figure 3: current versus never/former smoking, HR 1.92 (95% CI 0.55, 6.68), P .31; diabetes, HR 0.79 (0.20, 3.09), P .74; hypertension, HR 0.55 (0.32, 0.96), P .034; obesity, HR 1.55 (0.73, 3.26), P .25; previous arterial thrombosis, HR 1.23 (0.47, 3.20), P .67; previous venous thrombosis, HR 0.60 (0.18, 2.05), P .42; a non-driver mutation, HR 1.25 (0.66, 2.37), P .49; age per 10-unit increase, HR 1.98 (1.49, 2.62), P .001; JAK2 mutation, HR 0.82 (0.50, 1.35), P .44; hyperlipidemia, HR 0.37 (0.19, 0.72), P .0035. Hypertension and hyperlipidemia were associated with better OS. Binary characteristics other than smoking and age were compared with their absence.",
+  "ET multivariable arterial/venous thrombosis model, Figure 4: current versus never/former smoking, HR 0.43 (95% CI 0.66, 3.24), P .41; diabetes, HR 0.90 (0.19, 4.34), P .90; hypertension, HR 1.54 (0.66, 3.64), P .32; obesity, HR 0.96 (0.36, 2.54), P .94; previous arterial thrombosis, HR 0.92 (0.32, 2.59), P .87; previous venous thrombosis, HR 1.02 (0.23, 4.42), P .98; a non-driver mutation, HR 0.92 (0.48, 1.78), P .81; age per 10-unit increase, HR 1.33 (1.04, 1.71), P .022; JAK2 mutation, HR 1.43 (0.80, 2.55), P .23; hyperlipidemia, HR 1.69 (0.79, 3.62), P .17. The smoking HR lies outside its reported CI. Binary characteristics other than smoking and age were compared with their absence.",
+  "PV multivariable arterial/venous thrombosis model, Figure 4: current versus never/former smoking, HR 1.10 (95% CI 0.37, 3.29), P .87; diabetes, HR 3.60 (1.11, 11.68), P .033; hypertension, HR 1.35 (0.59, 3.08), P .47; obesity, HR 0.42 (0.14, 1.24), P .11; previous arterial thrombosis, HR 2.92 (1.25, 6.85), P .014; previous venous thrombosis, HR 3.55 (1.09, 11.60), P .036; a non-driver mutation, HR 1.42 (0.74, 2.72), P .29; age per 10-unit increase, HR 1.10 (0.84, 1.44), P .50; JAK2 mutation, HR 0.68 (0.20, 2.36), P .54; hyperlipidemia, HR 0.86 (0.36, 2.04), P .73. Binary characteristics other than smoking and age were compared with their absence.",
+  "MF multivariable arterial/venous thrombosis model, Figure 4: current versus never/former smoking, HR 0.69 (95% CI 0.08, 5.96), P .74; diabetes, HR 4.09 (1.20, 13.95), P .024; hypertension, HR 0.55 (0.25, 1.20), P .13; obesity, HR 1.15 (0.44, 2.96), P .78; previous arterial thrombosis, HR 2.71 (1.09, 6.77), P .032; previous venous thrombosis, HR 1.37 (0.31, 5.99), P .67; a non-driver mutation, HR 0.86 (0.40, 1.86), P .71; age per 10-unit increase, HR 0.95 (0.67, 1.34), P .75; JAK2 mutation, HR 1.06 (0.51, 2.21), P .87; hyperlipidemia, HR 1.50 (0.68, 3.28), P .31. Binary characteristics other than smoking and age were compared with their absence.",
+  "ET versus non-MPN controls: the CVRF-by-diagnosis interaction for arterial or venous thrombosis was negative, HR 0.35, P = .019, indicating a smaller CVRF association in ET. ET thrombotic outcomes more closely resembled those of controls.",
+  "PV and MF versus controls: no significant interaction between diagnosis and CVRF presence was found for thrombosis. No significant diagnosis-by-CVRF interaction was found for OS across all MPNs. PV patients had poorer thrombotic outcomes even when those without a CVRF were compared with controls who had a CVRF.",
+  "Figure 5, all-MPN OS comparisons over 5 years, using non-MPN controls without a CVRF as reference: MPN without a CVRF, HR 1.71 (95% CI 1.13, 2.58), P = .011; MPN with ≥1 CVRF, HR 2.08 (1.42, 3.03), P .001.",
+  "Figure 5, all-MPN arterial/venous thrombosis comparisons over 5 years, using non-MPN controls without a CVRF as reference: MPN without a CVRF, HR 2.60 (95% CI 1.62, 4.17), P .001; MPN with ≥1 CVRF, HR 4.00 (2.64, 6.06), P .001.",
+  "Figure 5, ET OS comparisons over 5 years, using the corresponding non-MPN controls without a CVRF as reference: ET without a CVRF, HR 0.78 (95% CI 0.34, 1.78), P = .55; non-MPN controls with ≥1 CVRF, HR 1.80 (1.02, 3.16), P = .041; ET with ≥1 CVRF, HR 1.01 (0.45, 2.26), P = .98.",
+  "Figure 5, ET arterial/venous thrombosis comparisons over 5 years, using the corresponding non-MPN controls without a CVRF as reference: ET without a CVRF, HR 3.04 (95% CI 1.40, 6.57), P = .0048; non-MPN controls with ≥1 CVRF, HR 3.42 (1.83, 6.41), P .001; ET with ≥1 CVRF, HR 3.44 (1.64, 7.22), P = .0011.",
+  "Figure 5, PV OS comparisons over 5 years, using the corresponding non-MPN controls without a CVRF as reference: PV without a CVRF, HR 0.58 (95% CI 0.23, 1.43), P = .24; non-MPN controls with ≥1 CVRF, HR 1.27 (0.74, 2.20), P = .39; PV with ≥1 CVRF, HR 0.90 (0.41, 1.98), P = .80.",
+  "Figure 5, PV arterial/venous thrombosis comparisons over 5 years, using the corresponding non-MPN controls without a CVRF as reference: PV without a CVRF, HR 4.39 (95% CI 1.73, 11.13), P = .0019; non-MPN controls with ≥1 CVRF, HR 4.40 (2.07, 9.35), P .001; PV with ≥1 CVRF, HR 8.26 (3.71, 18.38), P .001.",
+  "Figure 5, MF OS comparisons over 5 years, using the corresponding non-MPN controls without a CVRF as reference: MF without a CVRF, HR 3.46 (95% CI 1.81, 6.63), P .001; non-MPN controls with ≥1 CVRF, HR 0.96 (0.51, 1.80), P = .90; MF with ≥1 CVRF, HR 2.41 (1.29, 4.48), P = .0055.",
+  "Figure 5, MF arterial/venous thrombosis comparisons over 5 years, using the corresponding non-MPN controls without a CVRF as reference: MF without a CVRF, HR 2.07 (95% CI 0.85, 5.01), P = .11; non-MPN controls with ≥1 CVRF, HR 1.80 (0.90, 3.62), P = .096; MF with ≥1 CVRF, HR 2.31 (1.09, 4.90), P = .028.",
+  "The Results narrative reports ≥1 CVRF in 36% of ET, 33% of PV, and 46% of MF, P < .001, with MF more frequently affected. Table 1 lists ET groups of 303 without a CVRF and 112 with ≥1 CVRF, which is inconsistent with the narrative ET percentage; PV groups were 209 and 104, and MF groups were 115 and 100.",
+  "Individual CVRF prevalence in ET, PV, and MF, respectively, was 13%, 21%, and 31% for hypertension; 15%, 15%, and 22% for hyperlipidemia; 12%, 13%, and 11% for BMI ≥30; 4%, 5%, and 4% for current smoking; and 3%, 3%, and 4% for DM2.",
+  "Previous venous and arterial thrombosis, respectively, occurred in 4% and 8% of ET, 4% and 10% of PV, and 5% and 9% of MF.",
+  "Compared with their non-MPN controls, ET patients had lower hypertension prevalence, 13% versus 27%, P < .001; lower DM2 prevalence, 3% versus 7%, P = .012; and less previous arterial thrombosis, 7% versus 12%, P = .023.",
+  "Compared with their non-MPN controls, PV patients had lower obesity prevalence, 13% versus 25%, P = .015; lower hypertension prevalence, 22% versus 32%, P = .0048; and lower DM2 prevalence, 3% versus 8%, P = .021.",
+  "Compared with their non-MPN controls, MF patients had lower hypertension prevalence, 31% versus 42%, P = .026; lower DM2 prevalence, 4% versus 10%, P = .03; and less previous arterial thrombosis, 9% versus 23%, P < .001.",
+  "Table 1, ET without a CVRF versus ET with ≥1 CVRF: female patients, 184 (61%) versus 60 (54%); median age at diagnosis, 53 (9-87) versus 61 (18-96) years; White, 278 (92%) versus 95 (85%); Black, 9 (3%) versus 7 (6%); Asian, 10 (3%) versus 5 (4%); unknown race, 6 (2%) versus 5 (4%); median follow-up, 8.9 versus 4.3 years.",
+  "Table 1, PV without a CVRF versus PV with ≥1 CVRF: female patients, 112 (54%) versus 46 (44%); median age at diagnosis, 54 (18-91) versus 64 (21-94) years; White, 192 (92%) versus 96 (92%); Black, 4 (2%) versus 4 (4%); Asian, 7 (3%) versus 1 (1%); unknown race, 6 (3%) versus 3 (3%); median follow-up, 11.3 versus 3.5 years.",
+  "Table 1, MF without a CVRF versus MF with ≥1 CVRF: female patients, 53 (46%) versus 34 (34%); median age at diagnosis, 63 (21-86) versus 68 (31-84) years; White, 106 (92%) versus 89 (89%); Black, 4 (3%) versus 3 (3%); Asian, 3 (3%) versus 2 (2%); unknown race, 2 (2%) versus 6 (6%); median follow-up, 4 versus 2.2 years.",
+  "Table 1, ET molecular characteristics without a CVRF versus with ≥1 CVRF: JAK2, 166 (55%) versus 56 (50%); CALR, 89 (29%) versus 28 (25%); MPL, 14 (5%) versus 10 (9%); triple-negative, 36 (12%) versus 18 (16%). Median VAFs were JAK2 30.17 (0.45-96.69) versus 24.39 (1.39-91.24), CALR 33.33 (2.52-61.22) versus 31.20 (9.01-57.75), and MPL 42.48 (2.75-93.06) versus 18.05 (3.27-69.19). Nondriver mutations occurred in 139 (46%) versus 35 (31%), with median counts 0 (0-6) versus 0 (0-5).",
+  "Table 1, PV molecular characteristics without a CVRF versus with ≥1 CVRF: JAK2, 192 (92%) versus 96 (92%); triple-negative, 17 (8%) versus 8 (8%); MPL was present in 1 (0%) without a CVRF. Median JAK2 VAF was 70.27 (1.98-99.41) versus 40.31 (1.03-96.73); median MPL VAF without a CVRF was 3.93 (3.93-3.93). Nondriver mutations occurred in 102 (49%) versus 60 (58%), with median counts 0 (0-6) versus 1 (0-5).",
+  "Table 1, MF molecular characteristics without a CVRF versus with ≥1 CVRF: JAK2, 59 (51%) versus 61 (61%); CALR, 23 (20%) versus 20 (20%); MPL, 15 (13%) versus 8 (8%); triple-negative, 19 (17%) versus 11 (11%). Median VAFs were JAK2 51.83 (1.65-97.62) versus 44.16 (2.81-95.71), CALR 39.29 (22.78-82.35) versus 36.37 (23.12-80.65), and MPL 53.23 (32.27-90.83) versus 45.66 (32.30-75.37). Nondriver mutations occurred in 81 (70%) versus 75 (75%), with median counts 1 (0-6) versus 1 (0-7).",
+  "Table 1, ET without a CVRF versus with ≥1 CVRF: median BMI, 24.64 (16.45-47.93) versus 27.35 (15.33-58.10); previous venous thrombosis, 8 (3%) versus 9 (8%); previous arterial thrombosis, 13 (4%) versus 18 (16%).",
+  "Table 1, PV without a CVRF versus with ≥1 CVRF: median BMI, 24.94 (15.48-41.04) versus 26.45 (20.04-47.37); previous venous thrombosis, 7 (3%) versus 4 (4%); previous arterial thrombosis, 12 (6%) versus 19 (17%).",
+  "Table 1, MF without a CVRF versus with ≥1 CVRF: median BMI, 24.41 (17.52-40.19) versus 27.75 (18.68-54.91); previous venous thrombosis, 4 (4%) versus 6 (6%); previous arterial thrombosis, 6 (5%) versus 13 (13%)."
+ ],
+ "secondary_results": [
+  "Across all MPNs, hypertension prevalence was 21%, hyperlipidemia 16%, BMI ≥30 12%, current smoking 4%, and DM2 3%. Previous venous thrombosis occurred in 4% and previous arterial thrombosis in 9%.",
+  "Patients with ≥1 CVRF were more frequently male than those without a CVRF, 54% versus 45%, P < .001, and older at diagnosis, median 65 versus 56 years, P < .001. MF was more frequent, 29% versus 17%, P < .001. Race did not differ significantly, P = .11, and most patients were White.",
+  "Median follow-up from MPN diagnosis was longer without a CVRF than with ≥1 CVRF: 8.3 versus 3.1 years, P < .001. Similar clinical patterns were reported separately for ET, PV, and MF.",
+  "Driver mutation distribution did not differ significantly by CVRF status in all MPNs or separately in ET, PV, and MF. The narrative reports lower JAK2 VAF with a CVRF, 37% versus 50.63%, P < .001, mainly attributable to PV. Table 1 instead gives median JAK2 VAF 37.61 (1.03-97.73) with ≥1 CVRF versus 50.63 (0.45-99.41) without a CVRF. CALR and MPL VAFs did not differ.",
+  "The overall presence and number of nonphenotypic driver mutations did not differ by CVRF status, although ET patients with a CVRF were less likely to have such a mutation.",
+  "Previous arterial thrombosis was more frequent with ≥1 CVRF than without a CVRF, 16% versus 5%, P < .001, as was previous venous thrombosis, 6% versus 3%, P = .030.",
+  "All-MPN multivariable OS results in Figure 3 not otherwise detailed in main_findings were: current versus never/former smoking, HR 1.85 (95% CI 0.93, 3.66), P .078; diabetes, HR 0.97 (0.47, 1.99), P .93; hypertension, HR 1.08 (0.74, 1.58), P .68; obesity, HR 1.23 (0.78, 1.92), P .37; previous arterial thrombosis, HR 0.87 (0.48, 1.60), P .66; previous venous thrombosis, HR 1.77 (0.95, 3.27), P .071; JAK2 mutation, HR 0.81 (0.58, 1.12), P .20. Relative to ET, pre-MF had HR 1.39 (0.48, 4.01), P .54; PV, HR 0.93 (0.63, 1.39), P .73; and MPN NOS, HR 2.37 (0.97, 5.79), P .058. Binary characteristics other than smoking were compared with their absence.",
+  "All-MPN multivariable arterial/venous thrombosis results in Figure 4 were: current versus never/former smoking, HR 0.85 (95% CI 0.39, 1.88), P .69; diabetes, HR 2.18 (1.08, 4.41), P .030; hypertension, HR 1.13 (0.74, 1.73), P .57; obesity, HR 0.80 (0.48, 1.35), P .41; previous arterial thrombosis, HR 1.80 (1.09, 2.97), P .021; previous venous thrombosis, HR 1.98 (0.98, 3.97), P .055; a non-driver mutation, HR 1.02 (0.71, 1.47), P .90; age per 10-unit increase, HR 1.16 (1.00, 1.34), P .050; JAK2 mutation, HR 1.33 (0.88, 1.99), P .17; hyperlipidemia, HR 1.25 (0.81, 1.92), P .31. Relative to ET, MF had HR 1.51 (0.96, 2.40), P .077; pre-MF, HR 0.29 (0.04, 2.16), P .23; PV, HR 1.30 (0.85, 1.99), P .22; and MPN NOS, HR 2.00 (0.79, 5.07), P .14. Binary characteristics other than smoking and age were compared with their absence. The diabetes estimate differs from HR 2.68, 95% CI 1.23-5.83 in the Results narrative.",
+  "The non-MPN comparison pool comprised 1543 patients with no pathogenic mutations on NGS and no hematologic malignancy diagnosed during follow-up. Table 2 reports age- and sex-matched groups of 983 patients each; the Results narrative also refers to controls as n = 985.",
+  "The narrative reports lower BMI in MPNs than controls, 25.70 versus 26.85, P < .001, and describes lower obesity prevalence as 56% versus 61%, P < .001. Table 2 instead reports BMI ≥30 in 122 (12%) MPN patients versus 266 (27%) controls, P <.001. These obesity percentages are inconsistent within the document.",
+  "Compared with controls, MPN patients were less frequently never smokers, 44% versus 51%, P < .001, and had lower prevalence of DM2, 3% versus 8%, P < .001; hyperlipidemia, 16% versus 21%, P = .0076; and hypertension, 21% versus 31%, P < .001.",
+  "Compared with controls, MPN patients had less previous arterial thrombosis, 9% versus 16%, P < .001, and a nonsignificant trend toward less previous venous thrombosis, 4% versus 6%, P = .053.",
+  "Table 1, all MPNs without a CVRF versus with ≥1 CVRF: female patients, 365 (55%) versus 157 (46%); median age at diagnosis, 56 (9-91) versus 65 (18-96) years. Initial diagnoses were ET, 303 (46%) versus 112 (33%); PV, 209 (32%) versus 104 (30%); Pre-MF, 15 (2%) versus 13 (4%); MF, 115 (17%) versus 100 (29%); and MPN NOS, 21 (3%) versus 13 (4%).",
+  "Table 1, all MPNs without a CVRF versus with ≥1 CVRF: White patients, 609 (92%) versus 304 (89%); Black, 17 (3%) versus 14 (4%); Asian, 21 (3%) versus 8 (2%); unknown race, 16 (2%) versus 16 (5%).",
+  "Table 1, all MPNs without a CVRF versus with ≥1 CVRF: JAK2 mutation, 435 (66%) versus 228 (67%); CALR mutation, 119 (18%) versus 49 (14%); MPL mutation, 32 (5%) versus 20 (6%); triple-negative status, 81 (12%) versus 45 (13%). Four patients had concurrent JAK2 and MPL mutations.",
+  "Table 1, all MPNs without a CVRF versus with ≥1 CVRF: median CALR VAF, 34.26 (2.52-89.39) versus 34.35 (9.01-80.65); median MPL VAF, 43.52 (2.75-93.06) versus 38.09 (3.27-79.38); nondriver mutations, 354 (53%) versus 187 (55%), with median counts 1 (0-6) versus 1 (0-7).",
+  "Table 1, all MPNs without a CVRF versus with ≥1 CVRF: median BMI, 24.82 (15.48-52.42) versus 27.50 (15.33-58.10); previous venous thrombosis, 21 (3%) versus 21 (6%); previous arterial thrombosis, 34 (5%) versus 56 (16%).",
+  "Table 2, matched MPN versus non-MPN groups: female patients, 511 (52%) in each group, P >.99; median age, 58 (9-96) versus 58 (17-95) years, P >.99. For controls, age was measured at database entry.",
+  "Table 2, matched MPN versus non-MPN groups: White patients, 893 (91%) versus 100 (10%), with race P <.001; Black, 30 (3%) versus 8 (1%); Asian, 28 (3%) versus 5 (1%); other/unknown race, 32 (3%) versus 870 (89%).",
+  "Table 2, matched MPN versus non-MPN groups: median BMI, 25.7 (15.33-58.10) versus 26.85 (12.76-55.28), P <.001. The hypertension row lists 207 (21%) versus 16 (6%); hyperlipidemia lists 159 (16%) versus 44 (15%); DM2 lists 30 (3%) for MPNs. The control hypertension and hyperlipidemia values differ from the narrative prevalences of 31% and 21%, respectively.",
+  "Table 2, matched MPN versus non-MPN groups: never smokers, 434 (44%) versus 504 (51%); former smokers, 299 (30%) versus 262 (27%); current smokers, 44 (4%) versus 93 (9%); unknown smoking status, 206 (30%) versus 124 (13%); smoking-status P <.001.",
+  "Table 2, matched MPN versus non-MPN groups: previous venous thrombosis, 41 (4%) versus 61 (6%), P .053; previous arterial thrombosis, 84 (9%) versus 153 (16%), P <.001.",
+  "The model populations in Figures 3 and 4 were identical within each disease group. In all MPNs, never/former and current smoking were represented by 720 (72%) and 44 (4%); diabetes absent/present by 933 (93%) and 29 (3%); hypertension absent/present by 760 (76%) and 202 (20%); nonobese/obese status by 538 (54%) and 119 (12%); previous arterial thrombosis absent/present by 881 (88%) and 81 (8%); previous venous thrombosis absent/present by 922 (92%) and 40 (4%); a non-driver mutation absent/present by 436 (43%) and 526 (52%); JAK2 mutation absent/present by 309 (31%) and 653 (65%); and hyperlipidemia absent/present by 809 (81%) and 153 (15%). Age data were available for 962 (96%). Disease groups were ET 395 (39%), MF 208 (21%), pre-MF 26 (3%), PV 301 (30%), and MPN NOS 30 (3%).",
+  "In the ET models in Figures 3 and 4, never/former and current smoking were represented by 298 (73%) and 15 (4%); diabetes absent/present by 384 (94%) and 11 (3%); hypertension absent/present by 342 (84%) and 53 (13%); nonobese/obese status by 225 (55%) and 45 (11%); previous arterial thrombosis absent/present by 366 (90%) and 29 (7%); previous venous thrombosis absent/present by 379 (93%) and 16 (4%); a non-driver mutation absent/present by 223 (55%) and 172 (42%); JAK2 mutation absent/present by 180 (44%) and 215 (53%); and hyperlipidemia absent/present by 339 (83%) and 56 (14%). Age data were available for 395 (97%).",
+  "In the PV models in Figures 3 and 4, never/former and current smoking were represented by 236 (76%) and 16 (5%); diabetes absent/present by 292 (94%) and 9 (3%); hypertension absent/present by 236 (76%) and 65 (21%); nonobese/obese status by 181 (58%) and 41 (13%); previous arterial thrombosis absent/present by 273 (88%) and 28 (9%); previous venous thrombosis absent/present by 291 (93%) and 10 (3%); a non-driver mutation absent/present by 142 (46%) and 159 (51%); JAK2 mutation absent/present by 17 (5%) and 284 (91%); and hyperlipidemia absent/present by 255 (82%) and 46 (15%). Age data were available for 301 (96%).",
+  "In the MF models in Figures 3 and 4, never/former and current smoking were represented by 154 (73%) and 9 (4%); diabetes absent/present by 200 (95%) and 8 (4%); hypertension absent/present by 143 (68%) and 65 (31%); nonobese/obese status by 112 (53%) and 24 (11%); previous arterial thrombosis absent/present by 189 (90%) and 19 (9%); previous venous thrombosis absent/present by 198 (94%) and 10 (5%); a non-driver mutation absent/present by 52 (25%) and 156 (74%); JAK2 mutation absent/present by 91 (43%) and 117 (56%); and hyperlipidemia absent/present by 162 (77%) and 46 (22%). Age data were available for 208 (99%).",
+  "BMI within 1 year of diagnosis was missing for n = 529. Among patients with repeated BMI measurements, n = 281, 96% had BMI values within a 20% range across measurements, and the mean percentage BMI change was –0.7%.",
+  "The authors found no association of current smoking, BMI, or obesity with adverse outcomes in their analyses."
+ ],
+ "document_sections": [
+  {
+   "heading": "Key Points",
+   "content": "In MPNs, CVRFs predict poorer overall survival and thrombotic outcomes, but not progression-free survival to MF or acute leukemia. The HR associated with CVRFs for thrombosis is lower in patients with MPNs than in non-MPN controls."
+  },
+  {
+   "heading": "Cardiovascular risk factors in myeloproliferative neoplasms: associations with survival and thrombotic outcomes",
+   "content": "CVRFs modify thrombotic risk in ET, PV, and MF. This retrospective cohort analysis examined 1005 patients with MPNs in the Dana-Farber Cancer Institute Hematologic Malignancies Data Repository from 2014 to 2023. A non-MPN comparison group comprised 1543 age- and sex-matched controls without known hematologic malignancies. CVRF identification used International Classification of Diseases codes for hypertension, hyperlipidemia, type 2 diabetes mellitus (DM2), current smoking, or body mass index ≥30 before MPN diagnosis. CVRFs were present in 34% of patients with MPNs. Having ≥1 CVRF was associated with increased mortality (HR, 2.52; 95% CI, 1.9-3.35) and arterial/venous thrombosis (HR, 3.05; 95% CI 2.39-3.92). Associations with poorer overall survival and thrombotic outcomes were also observed separately in ET, PV, and MF. Among individual CVRFs, only DM2 predicted poorer thrombotic outcomes. The CVRF-associated HR for thrombosis was lower in MPNs than in non-MPN controls (HR, 0.51; 95% CI, 0.36-0.86). Within individual diagnoses, CVRFs had a smaller association with thrombotic risk in ET than in controls (HR, 0.35; P = .019); no interactions between diagnosis and CVRFs were identified for PV or MF. The authors emphasize both CVRF management to improve morbidity and mortality and additional approaches to thrombotic risk reduction beyond CVRF management."
+  },
+  {
+   "heading": "Introduction",
+   "content": "Philadelphia chromosome–negative MPNs are chronic neoplasms involving expansion of mature myeloid cells. Elevated thrombotic risk is a distinctive feature, most prominent in PV but also important in ET and MF. Thrombosis reflects interactions between quantitative and qualitative blood-cell abnormalities and increased inflammatory cytokines arising from dysregulated JAK/STAT signaling. Arterial and venous thromboses are common complications; in PV and ET, they represent the leading source of morbidity and mortality. Reducing thrombotic risk is therefore central to MPN care. Hypertension, hyperlipidemia, DM2, smoking status, and obesity influence thrombosis in the general population, making their management relevant in MPNs as well. Additional evidence is needed to establish the relative contributions of individual CVRFs to MPN morbidity and mortality. Their relationships with progression to MF or acute leukemia, and whether their effects differ between MPNs and the general population, remain uncertain. The authors consequently evaluated outcomes in a real-world retrospective cohort of 1005 patients with MPNs, described as the largest such analysis to their knowledge, and compared CVRF–outcome associations with those in non-MPN controls."
+  },
+  {
+   "heading": "Study design and sample",
+   "content": "This retrospective cohort included 1005 patients meeting World Health Organization 2016 diagnostic criteria for PV, ET, MF, prefibrotic MF, or MPN not otherwise specified, entered into the DanaFarber Cancer Institute (DFCI) Hematologic Malignancy Data Repository (HMDR) from 2014 to 2023. HMDR inclusion required testing with a custom next-generation sequencing (NGS) panel covering 95 genes recurrently mutated in myeloid and lymphoid malignancies. The non-MPN control group consisted of 1543 DFCI HMDR participants without pathogenic mutations or a hematologic malignancy diagnosed during follow-up. Follow-up encounters could occur in primary care or another specialty rather than hematology/oncology, provided that the institution shared an electronic medical record connection with the reference center. The Dana Farber Harvard Cancer Center Institutional Review Board approved the study and waived informed consent for retrospective chart review. The research followed the Declaration of Helsinki."
+  },
+  {
+   "heading": "Patient variables and outcomes",
+   "content": "Electronic medical records were searched using International Classification of Diseases (ICD)-9/10 diagnoses to identify hypertension, hyperlipidemia, DM2, current smoking, and BMI ≥30 kg/m2. A CVRF had to be documented before or within 1 year of MPN diagnosis. Because BMI within 1 year was unavailable for n = 529, the BMI measurement nearest to diagnosis was also accepted. Among patients with repeated BMI measurements (n = 281), 96% had measurements remaining within a 20% range across time points; the mean percent BMI change was –0.7%. Arterial thrombosis encompassed myocardial infarction, coronary artery disease, transient ischemic attack, stroke, and peripheral artery disease. Venous thrombosis encompassed pulmonary embolism, deep vein thrombosis, cerebral vein thrombosis, and splanchnic vein thrombosis. Time to thrombosis ran from MPN diagnosis to the thrombotic event. Events occurring >2 years before diagnosis were classified as prior thromboses."
+  },
+  {
+   "heading": "Statistical analysis",
+   "content": "Demographics were summarized descriptively. Clinical features and outcomes were compared between patients with MPNs with and without a CVRF. Differences were assessed using Wilcoxon rank-sum tests, Kruskal-Wallis tests for ≥3 groups, or Fisher exact tests, as appropriate. Overall survival (OS) was the primary outcome. Secondary outcomes included survival free from death and venous, arterial, or all thrombosis; leukemia; and MF. Kaplan and Meier estimation was used for time-to-event endpoints, with 95% CIs derived using Greenwood variance estimates. Death was treated as a competing risk in all time-to-event analyses. Median follow-up was estimated by reverse Kaplan-Meier analysis. Univariable and multivariable Cox models reported HRs, 95% CIs, and Wald P values. Multivariable adjustment included variables significant in univariate analyses and established predictors of OS and thrombosis. Missing variables were excluded from univariable and multivariable analyses. Cumulative incidence models treated death as a competing risk, and Gray tests compared distributions. A control subcohort was matched to patients with MPNs by age and sex. Matching was 1:1 without replacement, using nearest neighbors on propensity scores for sex and continuous age. Multivariable Cox models incorporated an interaction between disease status and CVRF presence to test whether MPN status modified CVRF associations with OS or arterial/venous thrombosis. Analyses used R version 4.3.2 (2023-10-31)."
+  },
+  {
+   "heading": "CVRFs in patients with MPNs",
+   "content": "The 1005 patients included 415 with ET, 313 with PV, 28 with pre-MF, 215 with MF, and 34 with MPN not otherwise specified. Up to 34% had at least 1 CVRF. The reported subtype prevalences were 36% in ET, 33% in PV, and 46% in MF, with CVRFs more frequent in MF than in ET or PV (P < .001). Overall hypertension prevalence was 21%, compared with 13% in ET, 21% in PV, and 31% in MF. Hyperlipidemia affected 16% overall, with 15% in ET, 15% in PV, and 22% in MF. BMI ≥30 occurred in 12% overall, with 12% in ET, 13% in PV, and 11% in MF. Current smoking at diagnosis occurred in 4% overall, with 4% in ET, 5% in PV, and 4% in MF. DM2 occurred in 3% overall, with 3% in ET, 3% in PV, and 4% in MF. Prior venous thrombosis was reported in 4% overall, 4% in ET, 4% in PV, and 5% in MF; prior arterial thrombosis was reported in 9% overall, 8% in ET, 10% in PV, and 9% in MF. Table 1 compares clinical and molecular characteristics by CVRF status across all MPNs and individual subtypes. Patients with ≥1 CVRF were more often male (54% vs 45%; P < .001), older at diagnosis (median age, 65 vs 56 years; P < .001), and more likely to have MF."
+  },
+  {
+   "heading": "Table 1. Clinical characteristics of patients with MPNs with or without a CVRF, as divided by disease subtype",
+   "content": "The table compares patients without a CVRF and those with ≥1 CVRF across all MPNs, ET, PV, and MF. It presents sex, age at diagnosis, initial MPN diagnosis, race, follow-up, driver mutations, VAF, nondriver mutations, BMI, and previous venous and arterial thromboses. Boldface denotes statistically significant differences at P < .05. Four patients carried simultaneous JAK2 and MPL mutations."
+  },
+  {
+   "heading": "CVRFs in patients with MPNs",
+   "content": "MF accounted for 29% of patients with ≥1 CVRF versus 17% of those without a CVRF (P < .001). Race did not differ significantly (P = .11), and most participants were White. Follow-up from diagnosis was significantly longer without a CVRF than with a CVRF (8.3 vs 3.1 years; P < .001). Similar patterns were observed separately in ET, PV, and MF. Driver mutation status did not differ significantly by CVRF status in the overall cohort or these subtypes. JAK2 VAF was lower in patients with a CVRF (37% vs 50.63%; P < .001), mainly because of differences within PV; Table 1 gives 37.61 for the median JAK2 VAF in the overall ≥1 CVRF group. No VAF differences were found for CALR- or MPL-mutated patients. Overall, CVRF status was not associated with the presence or number of nonphenotypic driver mutations, although patients with ET and a CVRF were less likely to have such a mutation. Previous arterial thrombosis was more frequent with ≥1 CVRF (16% vs 5%; P < .001), as was previous venous thrombosis (6% vs 3%; P = .030)."
+  },
+  {
+   "heading": "Association of CVRFs on MPN outcomes",
+   "content": "Compared with patients without a CVRF, those with ≥1 CVRF had poorer OS (HR, 2.52; 95% CI, 1.9-3.35) and thrombosis-free survival (HR, 3.05; 95% CI, 2.38-3.92). The association was stronger for arterial thrombosis–free survival (HR, 4.43; 95% CI, 3.26-6.01) than for venous thrombosis–free survival (HR, 1.69; 95% CI, 1.16-2.46). Patients with multiple CVRFs also had poorer OS and thrombosis-free survival than those with only 1 CVRF, as illustrated in supplemental Figure 1. Supplemental Table 1 details the arterial and venous event types. Having ≥1 CVRF was not associated with MF-free survival (HR, 0.82; 95% CI, 0.53-1.28) or leukemia-free survival (HR, 1.22; 95% CI, 0.7-2.13), also addressed in supplemental Figure 2."
+  },
+  {
+   "heading": "Impact of CVRFs within MPN subtypes",
+   "content": "CVRF presence was associated with poorer outcomes within ET, PV, and MF. In ET, ≥1 CVRF was associated with poorer OS (HR, 2.02; 95% CI, 1.29-3.75), arterial thrombosis outcomes (HR, 3.90; 95% CI, 2.40-6.35), and combined arterial or venous thrombosis outcomes (HR, 2.96; 95% CI, 1.95-4.48). There was no association with poorer survival free from venous thrombosis (HR, 1.45; 95% CI, 0.71-2.98), MF (HR, 1.05; 95% CI, 0.58-1.89), or leukemia (HR, 0.80; 95% CI, 0.24-2.70). In PV, ≥1 CVRF was associated with poorer OS (HR, 2.01; 95% CI, 1.12-3.64), arterial thrombosis outcomes (HR, 5.72; 95% CI, 3.39-9.63), venous thrombosis outcomes (HR, 1.90; 95% CI, 1.09-3.30), and combined arterial or venous thrombosis outcomes (HR, 3.33; 95% CI, 2.23-4.98). There was no association with MF-free survival (HR, 0.69; 95% CI, 0.35-1.37) or leukemia-free survival (HR, 1.78; 95% CI, 0.67-4.71), as also shown in supplemental Figure 2. In MF, ≥1 CVRF predicted poorer OS (HR, 1.83; 95% CI, 1.14-2.92), arterial thrombosis outcomes (HR, 2.91; 95% CI, 1.43-5.93), and combined arterial or venous thrombosis outcomes (HR, 2.33; 95% CI, 1.29-4.20). It was not associated with poorer survival free from venous thrombosis (HR, 1.51; 95% CI, 0.64-3.57) or leukemia (HR, 0.81; 95% CI, 0.32-2.05). Across ET, PV, and MF, multiple CVRFs were associated with poorer OS and thrombosis-free survival than 1 CVRF, as shown in supplemental Figure 1."
+  },
+  {
+   "heading": "Individual CVRFs and MPN outcomes",
+   "content": "Individual CVRF associations were examined with univariable analyses, shown in supplemental Figure 3, and multivariable analyses. Multivariable models included all CVRFs, age, mutation status, MPN subtype, and previous arterial or venous thrombosis because of their established relationships with thrombotic outcomes. Older age (HR, 1.83; 95% CI, 1.58-2.13), MF diagnosis (HR, 2.46; 95% CI, 1.69-3.59), and nonphenotypic driver mutations (HR, 2.33; 95% CI, 1.61-3.38) were associated with poorer OS. No individual CVRF was associated with poorer OS in the overall cohort. Hyperlipidemia was associated with better OS (HR, 0.48; 95% CI, 0.300.76). No individual CVRF predicted poorer OS within ET, PV, or MF. In MF, hypertension and hyperlipidemia were associated with better OS, respectively (HR, 0.55; 95% CI, 0.32-0.96; and HR, 0.37; 95% CI, 0.19-0.72). DM2 was the only CVRF significantly associated with arterial and venous thrombosis in the overall multivariable analysis (HR, 2.68; 95% CI, 1.23-5.83). Its adverse association remained in PV (HR, 3.60; 95% CI, 1.11-11.68) and MF (HR, 4.09; 95% CI, 1.20-13.95), but not ET (HR, 0.90; 95% CI, 0.19-4.34)."
+  },
+  {
+   "heading": "Impact of CVRFs in patients with MPNs compared with non-MPN controls",
+   "content": "To assess whether adverse CVRF associations differed by MPN status, the authors used a matched non-MPN group of 1543 patients evaluated at DFCI who had no pathogenic mutations on NGS and no hematologic malignancy diagnosed during follow-up. Analyses were restricted to 5 years because follow-up was longer in MPNs than in controls (5.9 vs 2.7 years; P < .001). Compared with controls (n = 985), patients with MPNs had lower BMI (25.70 vs 26.85; P < .001) and were reported as less likely to be obese (56% vs 61%; P < .001). These obesity percentages differ from those in Table 2. Patients with MPNs were less likely to be never smokers (44% vs 51%; P < .001) or to have DM2 (3% vs 8%; P < .001), hyperlipidemia (16% vs 21%; P = .0076), or hypertension (21% vs 31%; P < .001). They had fewer previous arterial thromboses (9% vs 16%; P < .001) and a trend toward fewer previous venous thromboses (4% vs 6%; P = .053), with comparisons also presented in Table 2. Relative to their controls, patients with ET had lower prevalences of hypertension (13% vs 27%; P < .001), DM2 (3% vs 7%; P = .012), and previous arterial thrombosis (7% vs 12%; P = .023). Patients with PV had lower prevalences of obesity (13% vs 25%; P = .015), hypertension (22% vs 32%; P = .0048), and DM2 (3% vs 8%; P = .021). Patients with MF had lower prevalences of hypertension (31% vs 42%; P = .026), DM2 (4% vs 10%; P = .03), and previous arterial thrombosis (9% vs 23%; P < .001). Subtype comparisons are also presented in supplemental Table 2."
+  },
+  {
+   "heading": "Figure 1. Outcomes in all MPN patients with or without a cardiovascular risk factor.",
+   "content": "The figure compares OS, thrombosis-free survival, MF-free survival, and leukemia-free survival between patients with 0 CVRF and 1+ CVRF. The displayed follow-up axis is in years from diagnosis, with ticks at 0, 10, 20, 30, 40, and 50. For OS, median survival was 28.4 with 0 CVRF and 15.0 with 1+ CVRF; the HR was 2.52 (1.90, 3.35), with P .001, and the curve comparison also gives P .001. The respective displayed numbers at risk were 641, 266, 83, 25, 5 and 341, 37, 11, 4, 1. For all thrombosis, median thrombosis-free survival was 28.2 and 8.9, respectively; HR 3.05 (2.38, 3.92), P .001, with curve-comparison P .001. The corresponding numbers at risk were 641, 233, 69, 24, 5 and 341, 27, 5, 2, 1. For arterial thrombosis, median event-free survival was 39.3 and 13.0; HR 4.43 (3.26, 6.01), P .001, with curve-comparison P .001. The numbers at risk were 641, 253, 76, 23, 5 and 341, 29, 5, 2, 1. Median venous thrombosis–free survival was not reached in either group; HR 1.69 (1.16, 2.46), P = .0058, with curve-comparison P = .0053. The numbers at risk were 641, 241, 75, 24, 5 and 341, 34, 11, 4, 1. Median MF-free survival was 19.9 and 27.8; HR 0.82 (0.53, 1.28), P = .39, with curve-comparison P = .39. The numbers at risk were 641, 243, 63, 16, 4 and 341, 33, 8, 3, 1. Median leukemia-free survival was not reached with 0 CVRF and was 37.8 with 1+ CVRF; HR 1.22 (0.70, 2.13), P = .49, with curve-comparison P = .49. The numbers at risk were 641, 260, 81, 25, 5 and 341, 36, 11, 4, 1. The reference group for each HR was 0 CVRF."
+  },
+  {
+   "heading": "Impact of CVRFs in patients with MPNs compared with non-MPN controls",
+   "content": "Despite lower prevalences of many CVRFs, patients with MPNs had poorer 5-year OS than controls (HR, 1.72; 95% CI, 1.31-2.26) and poorer 5-year survival free from arterial or venous thrombosis (HR, 1.53; 95% CI, 1.19-1.98). Among controls, CVRFs were not associated with poorer 5-year OS (HR, 1.19; 95% CI, 0.83-1.70), but ≥1 CVRF was associated with more thrombotic events at 5 years (HR, 3.0; 95% CI, 2.08-4.43). MPN diagnosis significantly interacted with CVRF presence for arterial or venous thrombosis (P = .012; supplemental Table 3). The CVRF-associated HR for these events in MPNs was approximately half that in controls (HR, 0.51; 95% CI, 0.36-0.86). Patients with MPNs without a CVRF had a thrombotic event risk similar to controls with a CVRF; thrombosis-free survival declined further when a CVRF was present."
+  },
+  {
+   "heading": "Figure 2. Overall and thrombosis-free survival in MPN subtypes with or without a cardiovascular risk factor.",
+   "content": "The figure presents OS and thrombosis-free survival by CVRF status for ET, PV, and MF. The horizontal axis shows years from diagnosis at 0, 10, 20, 30, 40, and 50. For ET OS, median survival was 31.7 with 0 CVRF and 23.3 with 1+ CVRF. Displayed numbers at risk were 293, 129, 41, 17, 3 and 111, 18, 6, 1, respectively. The figure gives HR 2.20 (1.29, 3.75), P = .0038, and curve-comparison P = .0030; the results narrative instead reports HR 2.02 for ET OS. Additional plots within the displayed ET panel carry estimates also reported for PV, so their assignment to ET is inconsistent with the narrative: combined arterial/venous thrombosis HR 3.33 (2.23, 4.98), P .001, with curve-comparison P .001 and median event-free survival 25.4 versus 8.1; arterial thrombosis HR 5.72 (3.39, 9.63), P .001, with curve-comparison P .001 and medians 41.7 versus 11.8; and venous thrombosis HR 1.90 (1.09, 3.30), P = .024, with curve-comparison P = .022 and medians 32.3 versus not reached. The combined-thrombosis plots display numbers at risk of 204, 101, 33, 8, 2 versus 103, 12, 4, 1, 1; the arterial plots show 204, 112, 36, 8, 2 versus 103, 13, 4, 1, 1; and the venous plots show 204, 103, 36, 8, 2 versus 103, 15, 5, 3, 1. In the PV OS panel, median survival was 28.4 without a CVRF and 17.4 with 1+ CVRF; HR 2.01 (1.12, 3.64), P = .020, with curve-comparison P = .018. Its displayed numbers at risk were 204, 116, 40, 8, 2 versus 103, 16, 5, 3, 1. The PV panel repeats the arterial and venous thrombosis estimates and risk counts described above, including duplicated arterial plots. All HRs use 0 CVRF as the reference."
+  },
+  {
+   "heading": "Figure 2 (continued)",
+   "content": "For MF, the figure compares patients with 0 CVRF against those with 1+ CVRF. Median OS was 12.1 versus 5.7 years; HR 1.83 (1.14, 2.92), P = .012, with curve-comparison P = .011. Displayed numbers at risk were 111, 17, 1 versus 99, 3. Median combined arterial/venous thrombosis–free survival was not reached versus 8.9 years; HR 2.33 (1.29, 4.20), P = .0050, with curve-comparison P = .0041. Numbers at risk were 111, 15, 1 versus 99, 2. Median arterial thrombosis–free survival was not reached versus 8.9 years; HR 2.91 (1.43, 5.93), P = .0032, with curve-comparison P = .0022. Numbers at risk were 111, 16, 1 versus 99, 2. Median venous thrombosis–free survival was not reached in either group; HR 1.51 (0.64, 3.57), P = .35, with curve-comparison P = .35. Numbers at risk were 111, 14, 1 versus 99, 2. The reference group for all HRs was 0 CVRF."
+  },
+  {
+   "heading": "Impact of CVRFs in patients with MPNs compared with non-MPN controls",
+   "content": "Thrombotic outcomes in ET more closely resembled those of controls, but a significant negative interaction persisted (HR, 0.35; P = .019). This indicates a smaller CVRF-associated impact on thrombotic risk in ET than in controls, as reported in supplemental Table 3. In contrast, thrombotic outcomes were poorer throughout the PV group, including patients with PV without a CVRF compared with controls with a CVRF. There were no significant cohort-by-CVRF interactions for thrombosis in PV or MF, or for OS across all MPNs."
+  },
+  {
+   "heading": "Discussion",
+   "content": "The authors describe this as the largest retrospective real-world analysis of CVRF effects in MPNs to their knowledge. CVRFs occurred in 34% of the cohort (n = 1005). Overall prevalences were 21% for hypertension, 16% for hyperlipidemia, 12% for obesity, 4% for current smoking, and 3% for DM2. MF had a higher CVRF prevalence than ET or PV, mainly reflecting more hypertension and hyperlipidemia. Having ≥1 CVRF was associated with poorer OS and thrombosis-free survival in the overall MPN cohort and separately in ET, PV, and MF, but not with progression to MF or acute leukemia. The arterial thrombosis association was especially pronounced in PV, where ≥1 CVRF predicted nearly a sixfold increase in subsequent arterial thrombosis risk. DM2 was the only examined CVRF adversely associated with thrombotic risk across all MPNs; this relationship persisted in PV and MF but not ET. CVRF associations with thrombosis differed between MPNs and non-MPN controls. When diagnoses were examined individually, a significant diagnosis-by-CVRF interaction was present only in ET, not PV or MF.\n\nPublished estimates of CVRF prevalence in MPNs differ substantially because definitions, assessment times, retrospective data limitations, and socioeconomic and geographic characteristics vary. Reports in ET describe hypertension in ~60%, hyperlipidemia in 20%, DM2 in 15%, obesity in 10%, and smoking exposure in 10%. Reports in PV describe hypertension in up to 70%, hyperlipidemia in 40%, DM2 in 15%, obesity in 10%, and current smoking in 15%. Published MF estimates reach up to 20% for hypertension, 10% for hyperlipidemia, 30% for obesity, and 30% for current smoking. The authors' prevalence estimates were generally lower than those previously published, although CVRFs were more prevalent in MF in their cohort. Older age in MF may contribute to this pattern. The authors also cannot exclude the possibility that CVRFs promote an inflammatory environment that predisposes to fibrotic progression. Both the MPN and non-MPN cohorts had apparently lower CVRF prevalence than the general adult US population, potentially reflecting institutional referral biases."
+  },
+  {
+   "heading": "Figure 3. Multivariable analysis of cardiovascular risk factors associated with overall survival.",
+   "content": "The figure presents adjusted associations with OS for all MPNs, ET, PV, and MF. In all MPNs, the smoking reference group comprised 720 (72) never/former smokers; 44 (4) current smokers had HR 1.85 (95% CI, 0.93, 3.66), P .078. For diabetes, 933 (93) without diabetes were the reference; 29 (3) with diabetes had HR 0.97 (95% CI, 0.47, 1.99), P .93. For hypertension, 760 (76) without hypertension were the reference; 202 (20) with hypertension had HR 1.08 (95% CI, 0.74, 1.58), P .68. For obesity, 538 (54) not obese were the reference; 119 (12) obese had HR 1.23 (95% CI, 0.78, 1.92), P .37. For prior arterial thrombosis, 881 (88) without a history were the reference; 81 (8) with a history had HR 0.87 (95% CI, 0.48, 1.60), P .66. For prior venous thrombosis, 922 (92) without a history were the reference; 40 (4) with a history had HR 1.77 (95% CI, 0.95, 3.27), P .071. For a non-driver mutation, 436 (43) without one were the reference; 526 (52) with one had HR 2.33 (95% CI, 1.61, 3.38), P .001. The age analysis included 962 (96); a 10-unit increase had HR 1.83 (95% CI, 1.58, 2.13), P .001. For JAK2, 309 (31) without the mutation were the reference; 653 (65) with the mutation had HR 0.81 (95% CI, 0.58, 1.12), P .20. For first MPN diagnosis, ET, 395 (39), was the reference: MF, 208 (21), had HR 2.46 (95% CI, 1.69, 3.59), P .001; pre-MF, 26 (3), had HR 1.39 (95% CI, 0.48, 4.01), P .54; PV, 301 (30), had HR 0.93 (95% CI, 0.63, 1.39), P .73; and MPN NOS, 30 (3), had HR 2.37 (95% CI, 0.97, 5.79), P .058. For hyperlipidemia, 809 (81) without hyperlipidemia were the reference; 153 (15) with hyperlipidemia had HR 0.48 (95% CI, 0.30, 0.76), P .0019. In ET, the smoking reference group comprised 298 (73) never/former smokers; 15 (4) current smokers had HR 2.72 (95% CI, 0.88, 8.38), P .081. For diabetes, 384 (94) without diabetes were the reference; 11 (3) with diabetes had HR 0.67 (95% CI, 0.14, 3.20), P .61. For hypertension, 342 (84) without hypertension were the reference; 53 (13) with hypertension had HR 2.07 (95% CI, 0.87, 4.93), P .10. For obesity, 225 (55) not obese were the reference; 45 (11) obese had HR 1.24 (95% CI, 0.49, 3.13), P .64. For prior arterial thrombosis, 366 (90) without a history were the reference; 29 (7) with a history had HR 0.18 (95% CI, 0.02, 1.38), P .098. For prior venous thrombosis, 379 (93) without a history were the reference; 16 (4) with a history had HR 1.65 (95% CI, 0.35, 7.85), P .53. For a non-driver mutation, 223 (55) without one were the reference; 172 (42) with one had HR 2.30 (95% CI, 1.19, 4.41), P .013. The age analysis included 395 (97); a 10-unit increase had HR 1.96 (95% CI, 1.47, 2.62), P .001. For JAK2, 180 (44) without the mutation were the reference; 215 (53) with the mutation had HR 1.07 (95% CI, 0.62, 1.85), P .82. For hyperlipidemia, 339 (83) without hyperlipidemia were the reference; 56 (14) with hyperlipidemia had HR 0.91 (95% CI, 0.37, 2.23), P .84. In the MF panel, the smoking reference group comprised 154 (73) never/former smokers; 9 (4) current smokers had HR 1.92 (95% CI, 0.55, 6.68), P .31. For diabetes, 200 (95) without diabetes were the reference; 8 (4) with diabetes had HR 0.79 (95% CI, 0.20, 3.09), P .74. For hypertension, 143 (68) without hypertension were the reference; 65 (31) with hypertension had HR 0.55 (95% CI, 0.32, 0.96), P .034. For obesity, 112 (53) not obese were the reference; 24 (11) obese had HR 1.55 (95% CI, 0.73, 3.26), P .25. For prior arterial thrombosis, 189 (90) without a history were the reference; 19 (9) with a history had HR 1.23 (95% CI, 0.47, 3.20), P .67. For prior venous thrombosis, 198 (94) without a history were the reference; 10 (5) with a history had HR 0.60 (95% CI, 0.18, 2.05), P .42. For a non-driver mutation, 52 (25) without one were the reference; 156 (74) with one had HR 1.25 (95% CI, 0.66, 2.37), P .49. The age analysis included 208 (99); a 10-unit increase had HR 1.98 (95% CI, 1.49, 2.62), P .001. For JAK2, 91 (43) without the mutation were the reference; 117 (56) with the mutation had HR 0.82 (95% CI, 0.50, 1.35), P .44. For hyperlipidemia, 162 (77) without hyperlipidemia were the reference; 46 (22) with hyperlipidemia had HR 0.37 (95% CI, 0.19, 0.72), P .0035. In the PV panel, the smoking reference group comprised 236 (76) never/former smokers; 16 (5) current smokers had HR 0.79 (95% CI, 0.10, 6.47), P .83. For diabetes, 292 (94) without diabetes were the reference; 9 (3) with diabetes had HR 2.84 (95% CI, 0.83, 9.68), P .095. For hypertension, 236 (76) without hypertension were the reference; 65 (21) with hypertension had HR 1.11 (95% CI, 0.39, 3.11), P .85. For obesity, 181 (58) not obese were the reference; 41 (13) obese had HR 1.47 (95% CI, 0.60, 3.60), P .40. For prior arterial thrombosis, 273 (88) without a history were the reference; 28 (9) with a history had HR 2.28 (95% CI, 0.77, 6.80), P .14. For prior venous thrombosis, 291 (93) without a history were the reference; 10 (3) with a history had HR 5.17 (95% CI, 1.45, 18.39), P .011. For a non-driver mutation, 142 (46) without one were the reference; 159 (51) with one had HR 4.57 (95% CI, 2.06, 10.10), P .001. The age analysis included 301 (96); a 10-unit increase had HR 1.95 (95% CI, 1.40, 2.72), P .001. For JAK2, 17 (5) without the mutation were the reference; 284 (91) with the mutation had HR 0.39 (95% CI, 0.13, 1.15), P .088. For hyperlipidemia, 255 (82) without hyperlipidemia were the reference; 46 (15) with hyperlipidemia had HR 0.50 (95% CI, 0.14, 1.78), P .28."
+  },
+  {
+   "heading": "Figure 4. Multivariable analysis of CVRFs associated with arterial and venous thrombosis.",
+   "content": "The figure presents adjusted associations with arterial/venous thrombosis for all MPNs, ET, PV, and MF. In all MPNs, the smoking reference group comprised 720 (72) never/former smokers; 44 (4) current smokers had HR 0.85 (95% CI, 0.39, 1.88), P .69. For diabetes, 933 (93) without diabetes were the reference; 29 (3) with diabetes had HR 2.18 (95% CI, 1.08, 4.41), P .030. For hypertension, 760 (76) without hypertension were the reference; 202 (20) with hypertension had HR 1.13 (95% CI, 0.74, 1.73), P .57. For obesity, 538 (54) not obese were the reference; 119 (12) obese had HR 0.80 (95% CI, 0.48, 1.35), P .41. For prior arterial thrombosis, 881 (88) without a history were the reference; 81 (8) with a history had HR 1.80 (95% CI, 1.09, 2.97), P .021. For prior venous thrombosis, 922 (92) without a history were the reference; 40 (4) with a history had HR 1.98 (95% CI, 0.98, 3.97), P .055. For a non-driver mutation, 436 (43) without one were the reference; 526 (52) with one had HR 1.02 (95% CI, 0.71, 1.47), P .90. The age analysis included 962 (96); a 10-unit increase had HR 1.16 (95% CI, 1.00, 1.34), P .050. For JAK2, 309 (31) without the mutation were the reference; 653 (65) with the mutation had HR 1.33 (95% CI, 0.88, 1.99), P .17. For first MPN diagnosis, ET, 395 (39), was the reference: MF, 208 (21), had HR 1.51 (95% CI, 0.96, 2.40), P .077; pre-MF, 26 (3), had HR 0.29 (95% CI, 0.04, 2.16), P .23; PV, 301 (30), had HR 1.30 (95% CI, 0.85, 1.99), P .22; and MPN NOS, 30 (3), had HR 2.00 (95% CI, 0.79, 5.07), P .14. For hyperlipidemia, 809 (81) without hyperlipidemia were the reference; 153 (15) with hyperlipidemia had HR 1.25 (95% CI, 0.81, 1.92), P .31. In ET, the smoking reference group comprised 298 (73) never/former smokers; 15 (4) current smokers had HR 0.43 (95% CI, 0.66, 3.24), P .41. The document gives a point estimate outside its stated confidence interval for this association. For diabetes, 384 (94) without diabetes were the reference; 11 (3) with diabetes had HR 0.90 (95% CI, 0.19, 4.34), P .90. For hypertension, 342 (84) without hypertension were the reference; 53 (13) with hypertension had HR 1.54 (95% CI, 0.66, 3.64), P .32. For obesity, 225 (55) not obese were the reference; 45 (11) obese had HR 0.96 (95% CI, 0.36, 2.54), P .94. For prior arterial thrombosis, 366 (90) without a history were the reference; 29 (7) with a history had HR 0.92 (95% CI, 0.32, 2.59), P .87. For prior venous thrombosis, 379 (93) without a history were the reference; 16 (4) with a history had HR 1.02 (95% CI, 0.23, 4.42), P .98. For a non-driver mutation, 223 (55) without one were the reference; 172 (42) with one had HR 0.92 (95% CI, 0.48, 1.78), P .81. The age analysis included 395 (97); a 10-unit increase had HR 1.33 (95% CI, 1.04, 1.71), P .022. For JAK2, 180 (44) without the mutation were the reference; 215 (53) with the mutation had HR 1.43 (95% CI, 0.80, 2.55), P .23. For hyperlipidemia, 339 (83) without hyperlipidemia were the reference; 56 (14) with hyperlipidemia had HR 1.69 (95% CI, 0.79, 3.62), P .17. In the MF panel, the smoking reference group comprised 154 (73) never/former smokers; 9 (4) current smokers had HR 0.69 (95% CI, 0.08, 5.96), P .74. For diabetes, 200 (95) without diabetes were the reference; 8 (4) with diabetes had HR 4.09 (95% CI, 1.20, 13.95), P .024. For hypertension, 143 (68) without hypertension were the reference; 65 (31) with hypertension had HR 0.55 (95% CI, 0.25, 1.20), P .13. For obesity, 112 (53) not obese were the reference; 24 (11) obese had HR 1.15 (95% CI, 0.44, 2.96), P .78. For prior arterial thrombosis, 189 (90) without a history were the reference; 19 (9) with a history had HR 2.71 (95% CI, 1.09, 6.77), P .032. For prior venous thrombosis, 198 (94) without a history were the reference; 10 (5) with a history had HR 1.37 (95% CI, 0.31, 5.99), P .67. For a non-driver mutation, 52 (25) without one were the reference; 156 (74) with one had HR 0.86 (95% CI, 0.40, 1.86), P .71. The age analysis included 208 (99); a 10-unit increase had HR 0.95 (95% CI, 0.67, 1.34), P .75. For JAK2, 91 (43) without the mutation were the reference; 117 (56) with the mutation had HR 1.06 (95% CI, 0.51, 2.21), P .87. For hyperlipidemia, 162 (77) without hyperlipidemia were the reference; 46 (22) with hyperlipidemia had HR 1.50 (95% CI, 0.68, 3.28), P .31. In the PV panel, the smoking reference group comprised 236 (76) never/former smokers; 16 (5) current smokers had HR 1.10 (95% CI, 0.37, 3.29), P .87. For diabetes, 292 (94) without diabetes were the reference; 9 (3) with diabetes had HR 3.60 (95% CI, 1.11, 11.68), P .033. For hypertension, 236 (76) without hypertension were the reference; 65 (21) with hypertension had HR 1.35 (95% CI, 0.59, 3.08), P .47. For obesity, 181 (58) not obese were the reference; 41 (13) obese had HR 0.42 (95% CI, 0.14, 1.24), P .11. For prior arterial thrombosis, 273 (88) without a history were the reference; 28 (9) with a history had HR 2.92 (95% CI, 1.25, 6.85), P .014. For prior venous thrombosis, 291 (93) without a history were the reference; 10 (3) with a history had HR 3.55 (95% CI, 1.09, 11.60), P .036. For a non-driver mutation, 142 (46) without one were the reference; 159 (51) with one had HR 1.42 (95% CI, 0.74, 2.72), P .29. The age analysis included 301 (96); a 10-unit increase had HR 1.10 (95% CI, 0.84, 1.44), P .50. For JAK2, 17 (5) without the mutation were the reference; 284 (91) with the mutation had HR 0.68 (95% CI, 0.20, 2.36), P .54. For hyperlipidemia, 255 (82) without hyperlipidemia were the reference; 46 (15) with hyperlipidemia had HR 0.86 (95% CI, 0.36, 2.04), P .73."
+  },
+  {
+   "heading": "Table 2. Clinical characteristics of age- and sex-matched patients with MPNs and non-MPN controls",
+   "content": "The table compares demographic characteristics, follow-up, race, BMI, CVRFs, smoking status, and previous venous and arterial thrombosis between age- and sex-matched MPN patients and non-MPN controls. For controls, age at diagnosis denotes age when entering the database."
+  },
+  {
+   "heading": "Discussion",
+   "content": "Comparing the MPN and non-MPN cohorts did not reveal evidence of significantly greater CVRF prevalence in MPNs, despite poorer overall outcomes in that group. The authors considered whether this reflected greater harm from each CVRF or poorer outcomes in MPN patients without CVRFs; their analysis supported the latter explanation. Across all MPNs and within ET, PV, and MF, patients with ≥1 CVRF were more often male and older. Longer follow-up among those without CVRFs may reflect younger age at diagnosis and consequently more time available for observation. Patients with CVRFs had lower JAK2 VAFs despite tending to be older, mainly because of findings in PV. The authors describe this as a novel observation requiring further investigation into how comorbidity-related inflammation influences expansion of JAK2-mutated stem cells. The distributions of JAK2-, CALR-, and MPL-mutated disease were similar with and without CVRFs in the overall cohort and each subtype. The authors describe worse overall outcomes among patients with ≥1 CVRF, including increased death and arterial, venous, and all-cause thrombosis; multiple CVRFs had an additional adverse association. The International Prognostic Score of Thrombosis in Essential Thrombocythemia (IPSET)-thrombosis originally identified arterial hypertension, DM2, and smoking as independent thrombotic risk factors in ET. A subsequent revision found that these factors did not significantly discriminate thrombotic risk within low- and high-risk ET, so they were removed from the revised (R)-IPSET scoring system. In the present analysis, however, CVRFs were associated with poorer OS and thrombosis-free survival in ET, predominantly through arterial rather than venous thrombosis. Prior PV studies linked arterial hypertension, DM2, and smoking to thrombosis, although commonly used thrombotic-risk classifications generally do not formally incorporate CVRFs. The authors suggest reconsidering this omission because CVRF-associated hazard was particularly marked in PV and also involved increased death and venous thrombosis. Earlier evidence concerning CVRFs in MF was less clear, whereas this analysis associated them with worse survival and thrombotic outcomes. CVRFs did not predict subsequent leukemia or transformation to MF, suggesting that their association with OS is largely mediated by causes of death other than disease progression. Among the individual CVRFs examined, only DM2 clearly emerged as a risk factor for arterial or venous thrombosis. Current smoking was not associated with adverse outcomes in this analysis, whereas other ET studies found increased thrombotic risk when considering any smoking exposure. Hyperlipidemia was associated with better OS across MPNs, and both hyperlipidemia and hypertension were associated with better OS in MF. The authors propose that hypertension could mark a more proliferative MF phenotype; previous work identified hypolipidemia as an adverse MF prognostic marker. Hyperlipidemia could also indicate ruxolitinib exposure, which is known to raise cholesterol and improve MF outcomes. These observations require further validation. Neither BMI nor obesity was associated with adverse outcomes in this study. Weight-outcome relationships are complicated by the negative prognostic implications of weight loss and cachexia, particularly in MF. Some previous studies reported an apparently protective association of obesity, including less fibrotic progression in PV with BMI >25. Conversely, obesity has been associated with greater incidence of ET. The authors consider healthy lifestyle practices, optimal body composition, and treatment of other cardiovascular comorbidities likely more important than attaining a particular weight. Missing BMI measurements limit the analysis. A significant relationship might have emerged with complete measurements, especially if missingness was biased. Although the authors regard the adverse associations between CVRFs and outcomes in MPNs and their subtypes as unequivocal, the effect on thrombosis was smaller than in non-MPN controls. The CVRF-associated HR for thrombosis was approximately half as large in MPNs. MPN patients without CVRFs had thrombosis-free survival similar to non-MPN controls with a CVRF."
+  },
+  {
+   "heading": "Figure 5. Comparison of outcomes in MPN patients and non-MPN controls stratified by cardiovascular risk factors.",
+   "content": "The figure compares OS and freedom from arterial/venous thrombosis over 5 years in all MPNs, ET, PV, and MF versus non-MPN controls, stratified by absence or presence of at least 1 CVRF. Non-MPN controls with 0 CVRF are the reference in each comparison. In the overall MPN panel, OS HRs were 1.71 (95% CI, 1.13, 2.58), P = .011, for MPN with 0 CVRF; 1.19 (95% CI, 0.83, 1.70), P = .34, for non-MPN with 1+ CVRF; and 2.08 (95% CI, 1.42, 3.03), P .001, for MPN with 1+ CVRF. Corresponding arterial/venous thrombosis HRs were 2.60 (95% CI, 1.62, 4.17), P .001; 3.04 (95% CI, 2.08, 4.43), P .001; and 4.00 (95% CI, 2.64, 6.06), P .001. The overall panel measures time from diagnosis. In the ET panel, which measures time from RHP, OS HRs were 0.78 (95% CI, 0.34, 1.78), P = .55, for ET with 0 CVRF; 1.80 (95% CI, 1.02, 3.16), P = .041, for non-MPN with 1+ CVRF; and 1.01 (95% CI, 0.45, 2.26), P = .98, for ET with 1+ CVRF. Corresponding arterial/venous thrombosis HRs were 3.04 (95% CI, 1.40, 6.57), P = .0048; 3.42 (95% CI, 1.83, 6.41), P .001; and 3.44 (95% CI, 1.64, 7.22), P = .0011. In the PV panel, also measured from RHP, OS HRs were 0.58 (95% CI, 0.23, 1.43), P = .24, for PV with 0 CVRF; 1.27 (95% CI, 0.74, 2.20), P = .39, for non-MPN with 1+ CVRF; and 0.90 (95% CI, 0.41, 1.98), P = .80, for PV with 1+ CVRF. Corresponding arterial/venous thrombosis HRs were 4.39 (95% CI, 1.73, 11.13), P = .0019; 4.40 (95% CI, 2.07, 9.35), P .001; and 8.26 (95% CI, 3.71, 18.38), P .001. In the MF panel, measured from RHP, OS HRs were 3.46 (95% CI, 1.81, 6.63), P .001, for MF with 0 CVRF; 0.96 (95% CI, 0.51, 1.80), P = .90, for non-MPN with 1+ CVRF; and 2.41 (95% CI, 1.29, 4.48), P = .0055, for MF with 1+ CVRF. Corresponding arterial/venous thrombosis HRs were 2.07 (95% CI, 0.85, 5.01), P = .11; 1.80 (95% CI, 0.90, 3.62), P = .096; and 2.31 (95% CI, 1.09, 4.90), P = .028."
+  },
+  {
+   "heading": "Discussion",
+   "content": "The negative interaction between MPN diagnosis and CVRFs was also present in ET alone. The authors interpret this as suggesting that the smaller additional effect of CVRFs in ET reflects elevated baseline thrombosis risk even without a CVRF. No interactions were found in PV or MF. All PV patients, regardless of CVRF status, had markedly greater thrombosis risk from diagnosis than controls. The MF analysis may have lacked sufficient power to detect a statistically significant interaction between diagnosis and CVRF status, although its thrombosis-free survival curves appeared more like ET than PV. Overall, the findings suggest that worse thrombotic outcomes in MPNs reflect higher baseline risk, including among patients without CVRFs, rather than greater harm from preexisting CVRFs. Consequently, management must also address other contributors to thrombotic risk, including blood count optimization and healthy lifestyle practices. The study has several limitations. Reliance on ICD-9/10 codes introduces vulnerability to inaccurate documentation. ICD-9 and ICD-10 coding may also underrepresent MPN subtypes that are more difficult to diagnose, such as prefibrotic MF. Because CVRFs were assessed retrospectively before or around MPN diagnosis, the study cannot definitively determine how changing them affects outcomes. Prospective studies and interventional studies of CVRF reduction, including but not restricted to lifestyle modification, are therefore needed despite being more difficult to conduct. Controls lacked pathogenic NGS mutations suggestive of hematologic malignancy and had no subsequently observed hematologic malignancy diagnosis, but an underlying blood disorder at presentation cannot be excluded. The authors therefore describe them as non-MPN rather than healthy controls. These comparators were selected because their biases were likely more similar to those of the MPN cohort than would be expected for controls from a separate database. The unexpectedly low CVRF prevalence in both groups relative to the general population supports that rationale. In conclusion, CVRFs were common in MPNs and associated with poorer OS and thrombotic outcomes, but not progression to MF or leukemia. DM2 was a particular risk factor for subsequent thrombosis. The smaller CVRF-associated thrombotic hazard in MPNs than in non-MPN patients highlights the greater baseline risk intrinsic to MPN disease rather than an amplified effect of CVRFs. Optimizing CVRFs remains essential in MPN care, while recognizing that thrombosis risk remains elevated even when these factors are absent."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

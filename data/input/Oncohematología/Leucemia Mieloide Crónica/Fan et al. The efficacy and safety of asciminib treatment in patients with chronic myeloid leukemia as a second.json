@@ -1,0 +1,981 @@
+{
+ "title": "Efficacy and safety of asciminib as second-line or later treatment for chronic myeloid leukemia: systematic review and meta-analysis",
+ "authors": [
+  "Zixin Fan",
+  "Jiayi Xie",
+  "Pinying Su",
+  "Jingye Tai",
+  "Weiyi Feng",
+  "Rui Xu",
+  "Yun Ouyang"
+ ],
+ "journal": "Therapeutic Advances in Hematology",
+ "year": 2025,
+ "doi": "10.1177/20406207251342203",
+ "trial_registration": null,
+ "article_type": "meta_analysis",
+ "article_subtype": "Systematic review and meta-analysis",
+ "medical_specialty": "Hematology",
+ "keywords": [
+  "adverse event",
+  "asciminib",
+  "chronic myeloid leukemia",
+  "major molecular response"
+ ],
+ "language": "en",
+ "condition_or_topic": "Efficacy and safety of asciminib as second-line or later treatment for chronic myeloid leukemia (CML).",
+ "clinical_background": "CML is a hematopoietic stem-cell malignancy associated with the Philadelphia chromosome and the BCR::ABL1 fusion gene. Although TKIs have substantially improved prognosis, some patients require successive treatments because of intolerance or inadequate efficacy, potentially related to BCR::ABL1 mutations. ponatinib is recommended beyond second-line treatment or after resistance to two or more TKIs, but its cardiovascular toxicity prevents use in patients with pre-existing or concurrent arterial disease and requires caution in those at risk for cardiovascular events. asciminib inhibits BCR::ABL1 kinase activity by binding to the ABL1 myristoyl pocket through STAMP, rather than the site targeted by older TKIs. A cited randomized controlled study reported greater efficacy with asciminib than bosutinib in CP-CML patients previously treated with two or more TKIs. The present review sought to broaden the evidence assessment to all CML phases and a wider geographical population.",
+ "objectives": [
+  "Identify studies evaluating asciminib as second-line or later treatment for CML and synthesize their findings to assess efficacy and safety across a broader patient population.",
+  "Provide evidence to inform asciminib use in CML and identify its most frequent AEs to emphasize their prevention during treatment."
+ ],
+ "clinical_question": "In adults with CML at any phase, what are the efficacy and safety of asciminib monotherapy used as second-line or later treatment, in studies with other TKIs as comparators or without a control group, as assessed primarily by MMR and all-grade or grade 3 or higher AE rates, and secondarily by CCyR, MR2, MR4, MR4.5, and individual AE rates?",
+ "study_design": "Systematic review and meta-analysis following PRISMA 2020. PubMed, Cochrane, Web of Science, and EMBASE were searched independently by two authors from database inception to February 4, 2024; citations in experimental articles and reviews were also examined. Two authors independently screened titles, abstracts, and eligible full texts and extracted data using a predefined form. Disagreements were discussed, with a third author involved when needed. For RCTs with more than two subgroups, extraction was restricted to the asciminib monotherapy subgroup. Included studies were published between 2019 and 2023 and comprised one RCT, one NRCT, and six retrospective studies.",
+ "population": {
+  "description": "Patients with CML receiving asciminib as second-line or later treatment. The included population comprised 660 patients with CP-CML, 29 with AP-CML, 1 with BP-CML, and 1 with an unspecified phase. Ages ranged from 17 to 90years, although eligibility criteria specified adults. Studies were conducted in Australia, Canada, Germany, the Netherlands, Russia, and Spain.",
+  "inclusion_criteria": [
+   "Adults with CML at any disease phase.",
+   "Asciminib monotherapy used as second-line or beyond second-line treatment.",
+   "Studies comparing asciminib with other TKIs or studies without a control group.",
+   "Studies reporting at least one eligible primary or secondary outcome: MMR, all-grade AEs, grade 3 or higher AEs, CCyR, MR2, MR4, MR4.5, or individual AE rates.",
+   "Observational studies, RCTs, or NRCTs."
+  ],
+  "exclusion_criteria": [
+   "Case reports, reviews, letters, editorials, commentaries, basic experiments, experimental registry records, and nonhuman research.",
+   "Patients without CML or with additional tumors.",
+   "Asciminib administered with another drug or used as first-line treatment.",
+   "Studies lacking all eligible primary and secondary outcomes.",
+   "Studies without available original data.",
+   "Repeated publication of findings from the same study population."
+  ],
+  "n_patients": 691,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [
+  "Asciminib monotherapy as second-line or beyond second-line treatment for CML."
+ ],
+ "comparators": [
+  "Other TKIs.",
+  "No control group was required for inclusion."
+ ],
+ "outcomes": {
+  "primary": [
+   "MMR rate, with MMR (MR3) defined by BCR::ABL1 fusion gene transcript levels ⩽0.1%.",
+   "Rate of AEs across all grades.",
+   "Rate of grade 3 or higher AEs."
+  ],
+  "secondary": [
+   "CCyR rate, defined by <1% BCR::ABL1 fusion gene-positive nuclei among at least 200 nuclei.",
+   "MR2 rate, defined by BCR::ABL1 fusion gene transcript levels ⩽1%.",
+   "MR4 rate, defined by BCR::ABL1 fusion gene transcript levels ⩽0.01% or undetectable transcripts in cDNAs containing >10,000 ABL1 gene transcripts.",
+   "MR4.5 rate, defined by BCR::ABL1 fusion gene transcript levels ⩽0.0032% or undetectable transcripts in cDNA containing >32,000 ABL1 gene transcripts within the same volume used for BCR::ABL1 fusion gene detection.",
+   "Rates of individual AEs, graded using Common Terminology Criteria for Adverse Events version 4.03."
+  ]
+ },
+ "statistical_methods": "Analyses used Stata 16 (StataCorp LLC), with independent data entry by two authors. Incidence rates and 95% confidence intervals (CIs) were calculated for dichotomous outcomes. Heterogeneity was assessed with Cochrane’s Q test and the I2 statistic. A random-effects model was specified for I2 ⩾50% or p <0.05, and a fixed-effects model for I2 <50% or p >0.05. Studies with rates of 0% or 100% were analyzed using metaprop; otherwise, metan was used. Statistical significance was defined as p < 0.05. Sensitivity analyses omitted one study at a time to evaluate the statistical significance of the remaining studies. Funnel plots and Egger’s regression asymmetry test assessed publication bias. Subgroup analyses separated patients starting asciminib because of resistance to the last prior TKI from those starting it because of intolerance to the last prior TKI.",
+ "follow_up": "Median follow-up across the included studies ranged from 11.2 to 28months.",
+ "n_studies_included": 8,
+ "quality_assessment_tool": "Risk of Bias 2 (RoB2) for RCTs; Newcastle-Ottawa Scale (NOS) for retrospective studies; Methodological Index of Non-Randomized Studies (MINORS) for NRCTs, with only the first eight items applied to single-arm studies. Two authors assessed quality independently, and disagreements were resolved with a third author.",
+ "interpretation": "Across 8 studies involving 691 patients, the authors interpret asciminib as effective for CML in the second-line or later setting, including patients with resistance or intolerance to previous TKIs. The overall MMR rate was 46.9%, while all-grade AEs and grade 3 or higher AEs occurred at pooled rates of 79.2% and 39.5%, respectively. Thrombocytopenia was the most frequent AE overall and among grade 3 or higher events. The authors state that the reason for initiating asciminib did not explain heterogeneity. They attribute its activity after previous TKIs to its distinct binding mechanism through STAMP rather than the ATP site, but emphasize that larger populations and longer follow-up are necessary to establish efficacy and safety more reliably.",
+ "comparison_with_prior_evidence": "A cited randomized controlled study found asciminib more effective than bosutinib in CP-CML after treatment with two or more TKIs; this review broadened the population to all CML phases and a wider geographical range. The authors cite three studies reporting good efficacy in patients with the T315I mutation, although higher doses are required and evidence in this population remains insufficient. In ASC4FIRST, Hochhaus et al. reported superior efficacy and safety for asciminib compared with investigator-selected TKIs in newly diagnosed CML. However, Hochhaus et al. and Abruzzese emphasized the need for longer follow-up, and Gambacorti-Passerini and Piazza considered the ASC4FIRST median follow-up of less than 18months insufficient for a full safety assessment. Another cited study reported excellent therapeutic activity when asciminib was combined with previous TKIs; this combination evidence is separate from the monotherapy evidence assessed in this meta-analysis.",
+ "clinical_implications": [
+  "Asciminib expands treatment possibilities for CML, particularly when previous TKIs have produced resistance or intolerance.",
+  "Thrombocytopenia generally develops during the first week of treatment, and severe cases may prevent administration of an adequate asciminib dose.",
+  "Patients harboring the T315I mutation require higher asciminib doses because of strong drug resistance; this may affect efficacy and increase AEs, but available data do not support reliable conclusions about efficacy and safety in this population.",
+  "Asciminib may eventually have a first-line role in CML, as envisioned by Hochhaus et al., but more reliable evidence and clarification of long-term efficacy and safety are needed before that possibility can be established."
+ ],
+ "practice_implications": [
+  "Closely monitor patients receiving asciminib and manage AEs promptly according to their clinical condition.",
+  "Give particular attention to early prevention of thrombocytopenia and timely intervention during asciminib treatment.",
+  "When thrombocytopenia disrupts normal treatment, the authors recommend growth factors and platelet transfusions when necessary, citing prior guidance."
+ ],
+ "limitations": [
+  "Only one RCT was included, and the authors identify a lack of prospective studies as a potential constraint on the reliability of the findings.",
+  "The patient population was small, with limited numbers exposed to asciminib for sufficient durations since its introduction into clinical trials.",
+  "Insufficient data restrict the reliability of efficacy and safety conclusions for patients with the T315I mutation receiving higher asciminib doses.",
+  "Substantial heterogeneity affected the pooled MMR rate, with I2 of 65.8%. The authors suggest that geographical region, age, previous treatment, and asciminib regimen may explain this variation.",
+  "Heterogeneity was also substantial for all-grade AEs, with I2 of 97.8%, and grade 3 or higher AEs, with I2 of 95.7%; differences in treatment regimens and patient regions were proposed as possible explanations.",
+  "Available data were insufficient for additional subgroup analyses, preventing confirmation of the proposed sources of heterogeneity.",
+  "Limited follow-up prevented adequate clarification of asciminib safety, particularly its long-term AEs."
+ ],
+ "strengths": [
+  "The authors describe this as the first meta-analysis to consolidate available asciminib data and evaluate efficacy and safety in second-line or later CML treatment.",
+  "The review expanded eligibility to all CML phases and broadened geographical coverage compared with studies involving more restricted populations.",
+  "Excluding individual studies did not materially change the MMR findings, which the authors interpret as evidence of stability."
+ ],
+ "open_questions": [
+  "What are the long-term efficacy and safety of asciminib, including delayed AEs?",
+  "How effective and safe is high-dose asciminib in patients harboring the T315I mutation?",
+  "Which patient characteristics identify CML populations most likely to benefit from asciminib?",
+  "Which differences in patient populations and treatment regimens account for the observed heterogeneity?",
+  "Can further evidence establish asciminib as a first-line treatment for CML?"
+ ],
+ "future_directions": [
+  "Include more RCTs and prospective studies to improve evidence quality and reliability.",
+  "Conduct larger clinical studies with longer follow-up to clarify efficacy, safety, and long-term AEs.",
+  "Investigate high-dose asciminib in patients with the T315I mutation using sufficiently extensive efficacy and safety data.",
+  "Expand the number of patients available for subgroup analyses and undertake additional subgroup comparisons when sufficient data become available to investigate heterogeneity.",
+  "Study CML populations with different characteristics in greater depth to identify those most suitable for asciminib treatment."
+ ],
+ "main_findings": [
+  {
+   "description": "Across the included studies, asciminib produced a pooled MMR rate of 46.9% in patients with CML receiving second-line or later treatment.",
+   "metric": "Pooled MMR rate",
+   "value": "46.9%",
+   "ci_95": "39.8–54.0",
+   "p_value": "< 0.05",
+   "n_events": null,
+   "context": "Random-effects analysis of 8 studies involving 691 patients; I2 =65.8%. Outcome-specific assessment denominators differed between studies."
+  },
+  {
+   "description": "The pooled proportion of asciminib-treated patients experiencing AEs of any grade was 79.2%.",
+   "metric": "Pooled all-grade AE rate",
+   "value": "79.2%",
+   "ci_95": "46.6–98.7",
+   "p_value": "< 0.05",
+   "n_events": null,
+   "context": "I2 =97.8%. Five studies reported individual AEs; Table 2 provides overall all-grade AE counts for Hochhaus, Turkina, Pérez-Lamas, and Hughes."
+  },
+  {
+   "description": "The pooled proportion of patients experiencing grade ⩾3 AEs during asciminib treatment was 39.5%.",
+   "metric": "Pooled grade ⩾3 AE rate",
+   "value": "39.5%",
+   "ci_95": "17.6–61.3",
+   "p_value": "< 0.05",
+   "n_events": null,
+   "context": "I2 =95.7%. The reported category includes grade ⩾3 events, rather than only grades 3–4."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": "Pooled all-grade AE rate during asciminib treatment: 79.2% (95% CI: 46.6–98.7, I2 =97.8%, p < 0.05).",
+  "grade_3_4_events": "The reported severity category was grade ⩾3, with a pooled AE rate of 39.5% (95% CI: 17.6–61.3, I2 =95.7%, p < 0.05).",
+  "discontinuations": null,
+  "related_deaths": null,
+  "notable_adverse_events": [
+   "Thrombocytopenia was the most frequent AE overall: pooled all-grade incidence 22.5% (95% CI: 18.8–26.3, I2 =39.1%, p < 0.05).",
+   "Thrombocytopenia was also the most frequent grade ⩾3 AE: pooled incidence 10.4% (95% CI: 4.0–16.9, I2 =82.6%, p < 0.05).",
+   "Anemia: pooled all-grade incidence 11.2% (95% CI: 8.2–14.1, I2 =0.0%, p < 0.05).",
+   "Grade ⩾3 anemia: pooled incidence 2.4% (95% CI: 0.1–6.7, I2 =76.5%, p < 0.05).",
+   "Neutropenia: pooled all-grade incidence 10.9% (95% CI: 4.9–16.8, I2 =77.2%, p < 0.05).",
+   "Grade ⩾3 neutropenia: pooled incidence 7.0% (95% CI: 1.8–12.2, I2 =83.8%, p < 0.05).",
+   "Headache: pooled all-grade incidence 14% (95% CI: 2.0–33.0, I2 =97.1%, p < 0.05). The document describes headache as the most frequent nonhematologic AE, although its reported pooled rates for arthralgia and fatigue are higher.",
+   "Grade ⩾3 headache: pooled incidence 0.8% (95% CI: 0.1–2.2, I2 =0.0%, p < 0.05).",
+   "Arthralgia: pooled all-grade incidence 16.1% (95% CI: 8.7–23.5, I2 =75.1%, p < 0.05).",
+   "Grade ⩾3 arthralgia: pooled incidence 0.6% (95% CI: 0.0–1.9, I2 =0.0%, p < 0.05).",
+   "Fatigue: pooled all-grade incidence 15.8% (95% CI: 3.5–28.0, I2 =94.2%, p < 0.05).",
+   "Grade ⩾3 fatigue: pooled incidence 1.0% (95% CI: 0.1–1.9, I2 =0.0%, p < 0.05).",
+   "Hochhaus, 2023: all-grade AEs 142/156; grade ⩾3 AEs 88/156; all-grade thrombocytopenia 46/156; grade ⩾3 thrombocytopenia 35/156; all-grade neutropenia 36/156; grade ⩾3 neutropenia 29/156; all-grade headache 31/156; grade ⩾3 headache 3/156; all-grade fatigue 23/156; grade ⩾3 fatigue 1/156; all-grade arthralgia 20/156; grade ⩾3 arthralgia 1/156; all-grade anemia 16/156; grade ⩾3 anemia 2/156. Each fraction gives patients experiencing the event divided by patients assessed for AEs.",
+   "Kockerols, 2023: all-grade thrombocytopenia 12/53; grade ⩾3 thrombocytopenia 3/53; all-grade neutropenia 4/53; grade ⩾3 neutropenia 1/53; all-grade fatigue 1/53; grade ⩾3 fatigue 0; all-grade anemia 7/53; grade ⩾3 anemia 2/53. Fractions give patients experiencing the event divided by patients assessed for AEs.",
+   "Turkina, 2021: all-grade AEs 14/32; grade ⩾3 AEs 7/32; all-grade thrombocytopenia 5/32; grade ⩾3 thrombocytopenia 4/32; all-grade neutropenia 2/32; grade ⩾3 neutropenia 2/32. Each fraction gives patients experiencing the event divided by patients assessed for AEs.",
+   "Pérez-Lamas, 2023: all-grade AEs 42/77; grade ⩾3 AEs 14/77; all-grade thrombocytopenia 13/77; grade ⩾3 thrombocytopenia 3/77; all-grade neutropenia 5/77; grade ⩾3 neutropenia 2/77; all-grade headache 1/77; grade ⩾3 headache 0; all-grade fatigue 14/77; grade ⩾3 fatigue 2/77; all-grade arthralgia 9/77; grade ⩾3 arthralgia 0; all-grade anemia 9/77; grade ⩾3 anemia 0. Fractions give patients experiencing the event divided by patients assessed for AEs.",
+   "Hughes, 2019: all-grade AEs 150/150; grade ⩾3 AEs 90/150; all-grade thrombocytopenia 33/150; grade ⩾3 thrombocytopenia 14/150; all-grade neutropenia 16/150; grade ⩾3 neutropenia 11/150; all-grade headache 42/150; grade ⩾3 headache 1/150; all-grade fatigue 44/150; grade ⩾3 fatigue 2/150; all-grade arthralgia 36/150; grade ⩾3 arthralgia 2/150; all-grade anemia 17/150; grade ⩾3 anemia 11/150. Each fraction gives patients experiencing the event divided by patients assessed for AEs.",
+   "In the discussion, the authors state that thrombocytopenia generally develops during the first week of asciminib treatment and that severe thrombocytopenia can prevent delivery of an adequate treatment dose."
+  ]
+ },
+ "subgroup_analyses": [
+  "Among patients starting asciminib because of resistance to the last prior TKI, the pooled MMR rate was 31.0% (95% CI: 24.4–37.6, I2 =0.0%, p > 0.05).",
+  "Among patients starting asciminib because of intolerance to the last prior TKI, the pooled MMR rate was 66.2% (95% CI: 48.7–83.8, I2 =80.7%, p < 0.05).",
+  "Combining patients represented in the resistance and intolerance subgroup analysis yielded an MMR rate of 47.9% (95% CI: 31.1–64.8, I2 =91.0%, p < 0.05).",
+  "The authors interpreted the subgroup analysis as suggesting that the reason for initiating asciminib did not explain the heterogeneity."
+ ],
+ "secondary_results": [
+  "Random-effects pooling of six studies yielded an MR2 rate of 61.7% (95% CI: 52.0–71.4, I2 =78.3%, p < 0.05).",
+  "Random-effects pooling of six studies yielded an MR4 rate of 26.7% (95% CI: 19.0–34.5, I2 =72.7%, p < 0.05).",
+  "Pooling two studies yielded an MR4.5 rate of 20.4% (95% CI: 0.6–40.2, I2 =91.4%, p < 0.05).",
+  "Pooling four studies yielded a CCyR rate of 52.6% (95% CI: 35.7–69.5, I2 =90.2%, p < 0.05).",
+  "Hochhaus, 2023: MMR 59/157 at 22.4 months; MR2 64/142 at 22.4 months; MR4 27/157 at 22.4 months; MR4.5 17/157 at 22.4 months; CCyR 41/103 at 22.4 months. Each fraction represents responders divided by patients assessed for that response.",
+  "Chee, 2022: MMR 14/20; MR2 15/20 at 7.8 months; MR4 10/20. Each fraction represents responders divided by patients assessed for that response.",
+  "Khadadah, 2023: MMR 11/28 at 6 months; MR2 15/28 at 6 months. Each fraction represents responders divided by patients assessed for that response.",
+  "Kockerols, 2023: MMR 23/44 at 18 months; MR2 28/44 at 18 months; MR4 16/44 at 18 months. Each fraction represents responders divided by patients assessed for that response.",
+  "Turkina, 2021: MMR 10/29; MR4 5/30; CCyR 8/25. Each fraction represents responders divided by patients assessed for that response.",
+  "Pérez-Lamas, 2023: MMR 45/74 at 14 months; MR4.5 23/74 at 14 months; CCyR 54/74 at 14 months. Each fraction represents responders divided by patients assessed for that response.",
+  "Perusini, 2023: MMR 74/161 at 12 months; MR2 106/161 at 12 months; MR4 50/161 at 12 months. Each fraction represents responders divided by patients assessed for that response.",
+  "Hughes, 2019: MMR 50/118 at 12 months; MR2 76/109 at 12 months; MR4 26/109 at 12 months; CCyR 89/144. Each fraction represents responders divided by patients assessed for that response.",
+  "Sequential exclusion of individual studies did not materially alter the MMR result; the authors considered the finding stable.",
+  "The MMR funnel plot showed no visually apparent asymmetry. Egger’s test gave p =0.364, which the authors interpreted as indicating no significant publication bias.",
+  "The search identified 414 articles. Removing 106 duplicates left 308 for title and abstract screening; 134 underwent full-text assessment, and 8 studies were included.",
+  "The included studies were published between 2019 and 2023 and comprised one RCT, one NRCT, and six retrospective studies. Australia and Canada each contributed two studies; Germany, the Netherlands, Russia, and Spain each contributed one. Reported median follow-up ranged from 11.2 to 28 months.",
+  "Among 691 patients, 660 had CP-CML, 29 had AP-CML, 1 had BP-CML, and 1 had CML of unknown phase.",
+  "Across six studies, 19.1% of included patients carried the T315I mutation.",
+  "Seven studies reported 264 patients starting asciminib because of resistance to the last prior TKI and 279 because of intolerance to the last prior TKI.",
+  "The pooled population included 327 female patients and 363 male patients; sex was unspecified for one patient. Patient ages ranged from 17 to 90 years.",
+  "Prior exposure to no more than two other TKIs was reported for 35.0% of patients, and exposure to no fewer than three other TKIs for 63.2%; prior TKI exposure was unspecified for 12 patients.",
+  "Hochhaus, 2023, Germany: 157 patients with CML-CP; resistance/intolerance to the last prior TKI 95/59; median age 52.0 (24–83) years; female patients 75 (47.8); median follow-up 28 months.",
+  "Chee, 2022, Australia: 20 patients with CML-CP/AP; resistance/intolerance to the last prior TKI 5/11; median age 60.1 (20.4–76.9) years; female patients 6 (30).",
+  "Khadadah, 2023, Canada: 41 patients with CML-CP/AP/BP; T315I mutation in 7 patients; resistance/intolerance to the last prior TKI 21/7; median age 60 (17–90) years; female patients 23 (56); median follow-up 12 months.",
+  "Kockerols, 2023, Netherlands: 53 patients with CML-CP/AP; T315I mutation in 15 patients; resistance/intolerance to the last prior TKI 23/9; female patients 23 (43).",
+  "Turkina, 2021, Russia: 32 patients with CML-CP; T315I mutation in 10 patients; median age 54 (26–81) years; female patients 19 (59).",
+  "Pérez-Lamas, 2023, Spain: 77 patients with CML-CP/AP; T315I mutation in 4 patients; resistance/intolerance to the last prior TKI 27/47; median age 52 (20–87) years; female patients 38 (49); median follow-up 13.7 months.",
+  "Perusini, 2023, Canada: 161 patients with CML-CP/AP; T315I mutation in 29 patients; resistance/intolerance to the last prior TKI 50/110; median age 53 (40–65) years; female patients 77 (48); median follow-up 11.2 (5.9–20.3) months.",
+  "Hughes, 2019, Australia: 150 patients with CML-CP/AP; T315I mutation in 33 patients; resistance/intolerance to the last prior TKI 43/36; female patients 66(44); median follow-up 13.8 (0.02–39) months.",
+  "The introduction cites a randomized controlled study in previously treated CP-CML patients as finding asciminib more effective than bosutinib after exposure to two or more TKIs; this is a cited comparison rather than a pooled comparative result.",
+  "The discussion cites three studies as reporting good asciminib efficacy in patients with the T315I mutation, while emphasizing that insufficient data limit conclusions about efficacy and safety in this population.",
+  "The discussion describes the ASC4FIRST trial by Hochhaus et al. as finding superior efficacy and safety with asciminib versus investigator-selected TKIs in newly diagnosed CML. This first-line comparison was not a pooled result of the present analysis.",
+  "The discussion cites a separate study as reporting strong therapeutic activity when asciminib was combined with prior TKIs; this combination-treatment observation was not a result of the monotherapy meta-analysis."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "chronic myeloid leukemia (CML)",
+   "context": "Disease evaluated for the efficacy and safety of second-line or later asciminib monotherapy."
+  },
+  {
+   "name": "myeloproliferative neoplasms",
+   "context": "Disease category encompassing CML, which arises in hematopoietic stem cells and predominantly affects the myeloid lineage."
+  },
+  {
+   "name": "leukemia",
+   "context": "Broader disease category discussed in the epidemiological background."
+  },
+  {
+   "name": "CP-CML",
+   "context": "CML subtype accounting for 660 patients in the meta-analysis."
+  },
+  {
+   "name": "AP-CML",
+   "context": "CML subtype accounting for 29 patients in the meta-analysis."
+  },
+  {
+   "name": "BP-CML",
+   "context": "CML subtype represented by 1 patient in the meta-analysis."
+  },
+  {
+   "name": "resistance to the last prior TKI",
+   "context": "Reason for initiating asciminib and a criterion used to define an efficacy subgroup."
+  },
+  {
+   "name": "intolerance to the last prior TKI",
+   "context": "Reason for initiating asciminib and a criterion used to define an efficacy subgroup."
+  },
+  {
+   "name": "arterial disease",
+   "context": "Pre-existing or concurrent disease described as preventing ponatinib use because of its cardiovascular toxicity."
+  },
+  {
+   "name": "cardiovascular toxicity",
+   "context": "Toxicity attributed to ponatinib that restricts its use."
+  },
+  {
+   "name": "cardiovascular events",
+   "context": "Risk requiring caution when using ponatinib."
+  },
+  {
+   "name": "thrombocytopenia",
+   "context": "Most frequent AE overall and at grade ⩾3 during asciminib treatment; the authors emphasize early prevention, close monitoring, and timely intervention."
+  },
+  {
+   "name": "anemia",
+   "context": "Hematologic AE evaluated during asciminib treatment."
+  },
+  {
+   "name": "neutropenia",
+   "context": "Hematologic AE evaluated during asciminib treatment."
+  },
+  {
+   "name": "headache",
+   "context": "Nonhematologic AE evaluated during asciminib treatment."
+  },
+  {
+   "name": "arthralgia",
+   "context": "Nonhematologic AE evaluated during asciminib treatment."
+  },
+  {
+   "name": "fatigue",
+   "context": "Nonhematologic AE evaluated during asciminib treatment."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "asciminib",
+   "mechanism": "Binds the myristoyl pocket of ABL1 kinase rather than the ATP site, mimicking the myristoylated N-terminus of ABL1 and negatively regulating kinase activity to inhibit BCR::ABL1 protein.",
+   "context": "Principal therapy assessed as second-line or later monotherapy for CML; higher doses are required in patients harboring the T315I mutation."
+  },
+  {
+   "name": "tyrosine kinase inhibitors (TKIs)",
+   "mechanism": "Earlier TKIs inhibit abnormal kinase activity by binding the ATP site on the BCR::ABL1 protein.",
+   "context": "Predominant first-line and second-line treatments for CML; resistance or intolerance to prior agents motivates asciminib use."
+  },
+  {
+   "name": "imatinib",
+   "mechanism": null,
+   "context": "Listed among TKIs approved for CML."
+  },
+  {
+   "name": "dasatinib",
+   "mechanism": null,
+   "context": "Listed among TKIs approved for CML."
+  },
+  {
+   "name": "nilotinib",
+   "mechanism": null,
+   "context": "Listed among TKIs approved for CML."
+  },
+  {
+   "name": "bosutinib",
+   "mechanism": null,
+   "context": "Approved CML therapy used as the comparator in a cited randomized study that favored asciminib in CP-CML after two or more prior TKIs."
+  },
+  {
+   "name": "ponatinib",
+   "mechanism": null,
+   "context": "Described as recommended beyond second-line treatment or after resistance to two or more TKIs, but unsuitable with pre-existing or concurrent arterial disease and requiring caution in patients at risk for cardiovascular events."
+  },
+  {
+   "name": "interferon alpha",
+   "mechanism": null,
+   "context": "Mentioned as a therapeutic option for CML."
+  },
+  {
+   "name": "allogeneic stem cell transplantation",
+   "mechanism": null,
+   "context": "Mentioned as a therapeutic approach for CML."
+  },
+  {
+   "name": "growth factors",
+   "mechanism": null,
+   "context": "Recommended for thrombocytopenia that interferes with normal treatment."
+  },
+  {
+   "name": "platelet transfusions",
+   "mechanism": null,
+   "context": "Recommended when necessary for thrombocytopenia that interferes with normal treatment."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "Philadelphia chromosome (Ph)",
+   "role": "Disease-defining cytogenetic feature",
+   "context": "Associated with CML and produced by reciprocal translocation between chromosomes 9 and 22."
+  },
+  {
+   "name": "ABL1 gene",
+   "role": "Fusion partner and molecular response measurement component",
+   "context": "Located on chromosome 9; participates in BCR::ABL1 formation, and its transcript counts contribute to the definitions of undetectable MR4 and MR4.5."
+  },
+  {
+   "name": "BCR gene",
+   "role": "Fusion partner",
+   "context": "Located on chromosome 22 and combines with ABL1 to form BCR::ABL1."
+  },
+  {
+   "name": "BCR::ABL1 fusion gene",
+   "role": "Disease pathogenesis and molecular response assessment",
+   "context": "Produces the protein implicated in CML development; transcript levels define molecular response categories, and mutations may contribute to prior TKI failure."
+  },
+  {
+   "name": "BCR::ABL1 protein",
+   "role": "Therapeutic target",
+   "context": "Its abnormal kinase activity is inhibited by TKIs, with asciminib acting through a site distinct from the ATP-binding site used by earlier agents."
+  },
+  {
+   "name": "ABL1 kinase",
+   "role": "Therapeutic target",
+   "context": "Its myristoyl pocket binds asciminib, leading to negative regulation of kinase activity."
+  },
+  {
+   "name": "ABL myristoyl pocket (STAMP)",
+   "role": "Asciminib-binding target",
+   "context": "Binding at this site enables asciminib to inhibit kinase activity without occupying the ATP site."
+  },
+  {
+   "name": "T315I mutation",
+   "role": "Treatment resistance and dosing consideration",
+   "context": "Associated with strong drug resistance and a requirement for higher asciminib doses; insufficient data limit conclusions about efficacy and safety in this population."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "chronic phase (CP)",
+   "description": "Phase in the natural course of CML in which the majority of patients are."
+  },
+  {
+   "name": "accelerated phase (AP)",
+   "description": "One of the phases used to classify the natural course of CML."
+  },
+  {
+   "name": "blast phase (BP)",
+   "description": "One of the phases used to classify the natural course of CML."
+  },
+  {
+   "name": "major molecular response (MMR)",
+   "description": "Primary efficacy response category, also designated MR3, defined by BCR::ABL1 fusion gene transcript levels ⩽0.1%."
+  },
+  {
+   "name": "MR2",
+   "description": "Molecular response category defined by BCR::ABL1 fusion gene transcript levels ⩽1%."
+  },
+  {
+   "name": "MR4",
+   "description": "Molecular response category defined by BCR::ABL1 fusion gene transcript levels ⩽0.01% or undetectable transcripts in cDNAs with >10,000 ABL1 gene transcripts."
+  },
+  {
+   "name": "MR4.5",
+   "description": "Molecular response category defined by BCR::ABL1 fusion gene transcript levels ⩽0.0032% or undetectable transcripts in cDNA with >32,000 ABL1 gene transcripts in the same volume used to detect BCR::ABL1."
+  },
+  {
+   "name": "complete cytogenetic response (CCyR)",
+   "description": "Cytogenetic response defined as <1% BCR::ABL1 fusion gene-positive nuclei among at least 200 nuclei."
+  },
+  {
+   "name": "Common Terminology Criteria for Adverse Events version 4.03",
+   "description": "System used to grade AEs; safety outcomes included all grades and grade ⩾3."
+  },
+  {
+   "name": "Risk of Bias 2 (RoB2)",
+   "description": "Tool used to assess risk of bias in the included RCT."
+  },
+  {
+   "name": "Newcastle-Ottawa Scale (NOS)",
+   "description": "Tool used to assess the quality of the included retrospective studies."
+  },
+  {
+   "name": "Methodological Index of Non-Randomized Studies (MINORS)",
+   "description": "Tool used to assess the included NRCT; only the first eight items were used for single-arm studies."
+  }
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Patient profiles and efficacy measurements across the included studies",
+   "data": {
+    "columns": [
+     "Characteristic",
+     "Hochhaus",
+     "Chee",
+     "Khadadah",
+     "Kockerols",
+     "Turkina",
+     "Pérez-Lamas",
+     "Perusini",
+     "Hughes"
+    ],
+    "rows": [
+     [
+      "Publication year",
+      "2023",
+      "2022",
+      "2023",
+      "2023",
+      "2021",
+      "2023",
+      "2023",
+      "2019"
+     ],
+     [
+      "Study country",
+      "Germany",
+      "Australia",
+      "Canada",
+      "Netherlands",
+      "Russia",
+      "Spain",
+      "Canada",
+      "Australia"
+     ],
+     [
+      "CML population",
+      "CML-CP",
+      "CML-CP/AP",
+      "CML-CP/AP/BP",
+      "CML-CP/AP",
+      "CML-CP",
+      "CML-CP/AP",
+      "CML-CP/AP",
+      "CML-CP/AP"
+     ],
+     [
+      "Study reference",
+      "Hochhaus et al.19",
+      "Chee et al.20",
+      "Khadadah et al.21",
+      "Kockerols et al.22",
+      "Turkina et al.25",
+      "Pérez-Lamas et al.23",
+      "Perusini et al.24",
+      "Hughes et al.29"
+     ],
+     [
+      "Sample size",
+      "157",
+      "20",
+      "41",
+      "53",
+      "32",
+      "77",
+      "161",
+      "150"
+     ],
+     [
+      "Number carrying the T315I mutation",
+      null,
+      null,
+      "7",
+      "15",
+      "10",
+      "4",
+      "29",
+      "33"
+     ],
+     [
+      "Patients resistant/intolerant to the last prior TKI",
+      "95/59",
+      "5/11",
+      "21/7",
+      "23/9",
+      null,
+      "27/47",
+      "50/110",
+      "43/36"
+     ],
+     [
+      "Age median (range), years",
+      "52.0 (24–83)",
+      "60.1 (20.4–76.9)",
+      "60 (17–90)",
+      null,
+      "54 (26–81)",
+      "52 (20–87)",
+      "53 (40–65)",
+      null
+     ],
+     [
+      "Female participants, n (%)",
+      "75 (47.8)",
+      "6 (30)",
+      "23 (56)",
+      "23 (43)",
+      "19 (59)",
+      "38 (49)",
+      "77 (48)",
+      "66(44)"
+     ],
+     [
+      "Follow-up median (range), month",
+      "28",
+      null,
+      "12",
+      null,
+      null,
+      "13.7",
+      "11.2 (5.9–20.3)",
+      "13.8 (0.02–39)"
+     ],
+     [
+      "MMR assessment time, month",
+      "22.4",
+      null,
+      "6",
+      "18",
+      null,
+      "14",
+      "12",
+      "12"
+     ],
+     [
+      "MMR, n/N",
+      "59/157",
+      "14/20",
+      "11/28",
+      "23/44",
+      "10/29",
+      "45/74",
+      "74/161",
+      "50/118"
+     ],
+     [
+      "MR2 assessment time, month",
+      "22.4",
+      "7.8",
+      "6",
+      "18",
+      null,
+      null,
+      "12",
+      "12"
+     ],
+     [
+      "MR2, n/N",
+      "64/142",
+      "15/20",
+      "15/28",
+      "28/44",
+      null,
+      null,
+      "106/161",
+      "76/109"
+     ],
+     [
+      "MR4 assessment time, month",
+      "22.4",
+      null,
+      null,
+      "18",
+      null,
+      null,
+      "12",
+      "12"
+     ],
+     [
+      "MR4, n/N",
+      "27/157",
+      "10/20",
+      null,
+      "16/44",
+      "5/30",
+      null,
+      "50/161",
+      "26/109"
+     ],
+     [
+      "MR4.5 assessment time, month",
+      "22.4",
+      null,
+      null,
+      null,
+      null,
+      "14",
+      null,
+      null
+     ],
+     [
+      "MR4.5, n/N",
+      "17/157",
+      null,
+      null,
+      null,
+      null,
+      "23/74",
+      null,
+      null
+     ],
+     [
+      "CCyR assessment time, month",
+      "22.4",
+      null,
+      null,
+      null,
+      null,
+      "14",
+      null,
+      null
+     ],
+     [
+      "CCyR, n/N",
+      "41/103",
+      null,
+      null,
+      null,
+      "8/25",
+      "54/74",
+      null,
+      "89/144"
+     ]
+    ]
+   },
+   "summary": "The studies describe asciminib use after earlier treatment, with patient characteristics, T315I status, reasons for switching, follow-up, and response counts at study-specific assessment times. For response fractions, n represents participants achieving the specified response and N represents those assessed for that response. The resistant/intolerant entries refer specifically to the last prior TKI. MMR, MR2, MR4, and MR4.5 correspond to BCR::ABL1 fusion gene transcript thresholds of ⩽0.1%, ⩽1%, ⩽0.01%, and ⩽0.0032%, respectively. CP, AP, and BP identify chronic, accelerated, and blast phases; CCyR denotes complete cytogenetic response."
+  },
+  {
+   "title": "Table 2. Study-level adverse-event counts during asciminib treatment",
+   "data": {
+    "columns": [
+     "Safety measurement",
+     "Hochhaus",
+     "Chee",
+     "Khadadah",
+     "Kockerols",
+     "Turkina",
+     "Pérez-Lamas",
+     "Perusini",
+     "Hughes"
+    ],
+    "rows": [
+     [
+      "Publication year",
+      "2023",
+      "2022",
+      "2023",
+      "2023",
+      "2021",
+      "2023",
+      "2023",
+      "2019"
+     ],
+     [
+      "AEs of any grade, n/Nt",
+      "142/156",
+      null,
+      null,
+      null,
+      "14/32",
+      "42/77",
+      null,
+      "150/150"
+     ],
+     [
+      "AEs of grade ⩾3, n/Nt",
+      "88/156",
+      null,
+      null,
+      null,
+      "7/32",
+      "14/77",
+      null,
+      "90/150"
+     ],
+     [
+      "Study reference",
+      "Hochhaus et al.19",
+      "Chee et al.20",
+      "Khadadah et al.21",
+      "Kockerols et al.22",
+      "Turkina et al.25",
+      "Pérez-Lamas et al.23",
+      "Perusini et al.24",
+      "Hughes et al.29"
+     ],
+     [
+      "Thrombocytopenia of any grade, n/Nt",
+      "46/156",
+      null,
+      null,
+      "12/53",
+      "5/32",
+      "13/77",
+      null,
+      "33/150"
+     ],
+     [
+      "Thrombocytopenia of grade ⩾3, n/Nt",
+      "35/156",
+      null,
+      null,
+      "3/53",
+      "4/32",
+      "3/77",
+      null,
+      "14/150"
+     ],
+     [
+      "Neutropenia of any grade, n/Nt",
+      "36/156",
+      null,
+      null,
+      "4/53",
+      "2/32",
+      "5/77",
+      null,
+      "16/150"
+     ],
+     [
+      "Neutropenia of grade ⩾3, n/Nt",
+      "29/156",
+      null,
+      null,
+      "1/53",
+      "2/32",
+      "2/77",
+      null,
+      "11/150"
+     ],
+     [
+      "Headache of any grade, n/Nt",
+      "31/156",
+      null,
+      null,
+      null,
+      null,
+      "1/77",
+      null,
+      "42/150"
+     ],
+     [
+      "Headache of grade ⩾3, n/Nt",
+      "3/156",
+      null,
+      null,
+      null,
+      null,
+      "0",
+      null,
+      "1/150"
+     ],
+     [
+      "Fatigue of any grade, n/Nt",
+      "23/156",
+      null,
+      null,
+      "1/53",
+      null,
+      "14/77",
+      null,
+      "44/150"
+     ],
+     [
+      "Fatigue of grade ⩾3, n/Nt",
+      "1/156",
+      null,
+      null,
+      "0",
+      null,
+      "2/77",
+      null,
+      "2/150"
+     ],
+     [
+      "Arthralgia of any grade, n/Nt",
+      "20/156",
+      null,
+      null,
+      null,
+      null,
+      "9/77",
+      null,
+      "36/150"
+     ],
+     [
+      "Arthralgia of grade ⩾3, n/Nt",
+      "1/156",
+      null,
+      null,
+      null,
+      null,
+      "0",
+      null,
+      "2/150"
+     ],
+     [
+      "Anemia of any grade, n/Nt",
+      "16/156",
+      null,
+      null,
+      "7/53",
+      null,
+      "9/77",
+      null,
+      "17/150"
+     ],
+     [
+      "Anemia of grade ⩾3, n/Nt",
+      "2/156",
+      null,
+      null,
+      "2/53",
+      null,
+      "0",
+      null,
+      "11/150"
+     ]
+    ]
+   },
+   "summary": "Safety results cover overall AEs and individual hematologic and nonhematologic events, separated into any-grade and grade ⩾3 categories. Each fraction gives the number experiencing the event, n, relative to the population evaluated for adverse events, Nt. Individual-event results include thrombocytopenia, neutropenia, headache, fatigue, arthralgia, and anemia."
+  }
+ ],
+ "main_conclusion": "The authors conclude that asciminib is effective for CML as second-line or later therapy, with thrombocytopenia the most frequent AE overall and at grade ⩾3. They emphasize close monitoring, early prevention of thrombocytopenia, and prompt management of adverse events according to the patient's condition. Larger studies with longer follow-up are required to establish long-term efficacy and safety more reliably, clarify suitable patient subgroups, and support any future first-line role.",
+ "narrative_summary": "This systematic review and meta-analysis evaluated asciminib monotherapy as second-line or later treatment for CML. Searches of PubMed, Cochrane, Web of Science, and EMBASE through February 4, 2024 identified 8 studies involving 691 patients: one RCT, one NRCT, and six retrospective studies. Most participants had CP-CML, although other disease phases were represented.\n\nThe pooled MMR rate was 46.9% (95% CI: 39.8–54.0, I2 =65.8%; p < 0.05). In subgroups defined by the reason for starting asciminib, MMR rates were 31.0% (95% CI: 24.4–37.6, I2 =0.0%, p > 0.05) after resistance to the last prior TKI and 66.2% (95% CI: 48.7–83.8, I2 =80.7%, p < 0.05) after intolerance.\n\nPooled AE rates were 79.2% for all grades (95% CI: 46.6–98.7, I2 =97.8%, p < 0.05) and 39.5% for grade ⩾3 (95% CI: 17.6–61.3, I2 =95.7%, p < 0.05). Thrombocytopenia was the most frequent AE, occurring in 22.5% overall (95% CI: 18.8–26.3, I2 =39.1%, p < 0.05). The authors advise close monitoring and early intervention; thrombocytopenia disrupting treatment should receive growth factors and, when necessary, platelet transfusions.\n\nInterpretation is limited by the small patient population, predominantly retrospective evidence, heterogeneity, and restricted follow-up. Larger studies with longer observation are needed, particularly to characterize long-term safety and outcomes with higher doses in patients carrying T315I.",
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "Background: Patients with chronic myeloid leukemia (CML) who cannot tolerate previous tyrosine kinase inhibitors (TKIs), or whose disease responds inadequately, benefit from the newer TKI asciminib. Objectives: This meta-analysis examined the efficacy and safety of asciminib as second-line or beyond second-line treatment for CML. Design: The investigation was a systematic review and meta-analysis. Data sources and methods: PubMed, Cochrane, Web of Science, and EMBASE were searched from database inception to February 4, 2024. Two authors independently extracted data. Efficacy was evaluated using measures including major molecular response (MMR), while safety was assessed through adverse event (AE) rates. Subgroups were defined by the reason for initiating asciminib. Fixed-effects or random-effects models were used to pool MMR and AE rates. Study quality was evaluated with tools selected for each study design. Results: The analysis comprised 8 studies and 691 patients. The pooled MMR rate was 46.9% (95% CI: 39.8–54.0, p < 0.05). Five studies reported AEs. The pooled all-grade AE rate was 79.2% (95% CI: 46.6–98.7, p < 0.05), and the pooled grade ⩾3 AE rate was 39.5% (95% CI: 17.6–61.3, p < 0.05). Thrombocytopenia was the most frequent AE, with an all-grade pooled rate of 22.5% (95% CI: 18.8–26.3, p < 0.05). Conclusion: The findings support the efficacy of asciminib in CML and identify thrombocytopenia as its most frequent treatment-associated AE."
+  },
+  {
+   "heading": "Introduction",
+   "content": "CML is a malignant myeloproliferative neoplasm arising in hematopoietic stem cells, predominantly affecting the myeloid lineage, and characterized by the Philadelphia chromosome (Ph). The Global Observatory of Cancer Trends (GLOBOCAN) estimates 474,500 leukemia cases and 311,600 leukemia deaths worldwide. CML has an annual incidence of 1.0–1.5 cases per 100,000 people and represents 15% of adult leukemia. The estimated number of CML diagnoses in the United States was higher for 2024 than for 2023. The Ph chromosome results from a reciprocal DNA translocation between chromosomes 9 and 22. This joins ABL1 on chromosome 9 with BCR on chromosome 22, creating BCR::ABL1. The resulting BCR::ABL1 protein contributes to CML development. The disease progresses through the chronic phase (CP), accelerated phase (AP), and blast phase (BP), although the majority of patients have CP disease. Treatment options include TKIs, interferon alpha, and allogeneic stem cell transplantation. TKIs predominate in first- and second-line treatment. Approved TKIs include imatinib, dasatinib, nilotinib, bosutinib, and ponatinib. A cited study reported that 5-year overall survival in United States patients with CML increased from less than 50% before TKIs to more than 80% after their introduction. TKIs substantially improved prognosis, bringing life expectancy close to normal. Nevertheless, first-line treatment can fail or become intolerable, requiring a switch to second-line treatment. Some patients improve after switching, whereas others continue to respond inadequately despite multiple TKI changes, potentially because of BCR::ABL1 mutations. Treatment with ponatinib is recommended beyond the second line or after resistance to two or more TKIs. Its cardiovascular toxicity, however, precludes use in patients with pre-existing or concurrent arterial disease and requires caution in those at risk for cardiovascular events. Available TKIs do not resolve this therapeutic difficulty. Asciminib was developed to act at a different target. It inhibits BCR::ABL1 kinase activity by binding the myristoyl pocket of ABL1 kinase, described as specifically targeting the ABL myristoyl pocket (STAMP). This binding site differs from those targeted by older TKIs and allows treatment of patients with inadequate response or intolerance to previous TKIs. Several clinical trials have investigated its efficacy. A cited randomized controlled study found asciminib more effective than bosutinib in CP-CML after two or more previous TKIs. The present review instead considered all CML phases and expanded the geographical coverage beyond that of studies conducted in more restricted regions. Its purpose was to identify studies of asciminib as second-line or later treatment, synthesize their findings, and comprehensively evaluate efficacy and safety in a broader patient population. The authors intended to provide reference information for clinical use and identify the most common AEs, emphasizing the importance of preventing these events during treatment."
+  },
+  {
+   "heading": "Methods Study design",
+   "content": "The systematic review and meta-analysis followed the PRISMA 2020 statement, with related material provided in the supplement."
+  },
+  {
+   "heading": "Inclusion criteria.",
+   "content": "Eligible participants were adults with CML in any phase. The intervention had to be asciminib monotherapy used as second-line or beyond second-line treatment. Studies could compare asciminib with other TKIs or have no control group. Eligible outcome reporting included a primary outcome of MMR rate, all-grade AE incidence, or grade 3 or higher AE incidence, and/or a secondary outcome of complete cytogenetic response (CCyR), MR2 (BCR::ABL1 fusion gene transcript levels ⩽1%), MR4 (BCR::ABL1 fusion gene transcript levels ⩽0.01%), MR4.5 (BCR::ABL1 fusion gene transcript levels ⩽0.0032%), or individual AE rates. Observational studies, randomized controlled trials (RCTs), and non-randomized controlled trials (NRCTs) were eligible."
+  },
+  {
+   "heading": "Exclusion criteria.",
+   "content": "Excluded publication and study types were case reports, reviews, letters, editorials, commentaries, basic experiments, experimental registry records, and nonhuman studies. Other exclusions were patients without CML or with additional tumors; asciminib combined with another drug or administered as first-line treatment; absence of any eligible primary or secondary outcome; unavailable original data; and duplicate publication of results from the same study population."
+  },
+  {
+   "heading": "Ethics approval and consent to participate",
+   "content": "The original studies had obtained ethics approval and participant consent. Because the present investigation was a systematic review and meta-analysis, no additional ethics approval or consent to participate was required."
+  },
+  {
+   "heading": "Data sources and literature search strategy",
+   "content": "Z.F. and J.X. independently searched PubMed, Cochrane, Web of Science, and EMBASE for relevant publications through February 4, 2024. Search terms covered chronic myeloid leukemia, chronic myeloid leukaemia, leukemia, myeloid, chronic, BCR::ABL1 fusion gene positive, asciminib, and scemblix. References in published experimental articles and reviews were also examined to broaden retrieval."
+  },
+  {
+   "heading": "Study selection",
+   "content": "Duplicate publications were removed before Z.F. and J.X. independently screened titles and abstracts. Potentially eligible articles then underwent independent full-text assessment by the same reviewers. Differences were addressed through discussion, with W.F. involved when needed."
+  },
+  {
+   "heading": "Data collection process",
+   "content": "Z.F. and J.X. independently collected study data using a form prepared in advance. For RCTs containing more than two subgroups, extraction was restricted to the subgroup treated with asciminib monotherapy. W.F. helped resolve disagreements."
+  },
+  {
+   "heading": "Outcomes",
+   "content": "Efficacy was assessed through MMR, MR2, MR4, MR4.5, and CCyR rates; safety was assessed through adverse reaction rates. Primary outcomes were MMR, all-grade AEs, and grade 3 or higher AEs. MMR (MR3) required BCR::ABL1 fusion gene transcript levels ⩽0.1%. Secondary outcomes were CCyR, MR2, MR4, MR4.5, and individual AE rates. CCyR required <1% BCR::ABL1 fusion gene-positive nuclei among at least 200 nuclei. MR2 required BCR::ABL1 fusion gene transcript levels ⩽1%. MR4 required BCR::ABL1 fusion gene transcript levels ⩽0.01% or undetectable levels in cDNAs containing >10,000 ABL1 gene transcripts. MR4.5 required BCR::ABL1 fusion gene transcript levels ⩽0.0032% or undetectable levels in cDNA containing >32,000 ABL1 gene transcripts within the same volume used for BCR::ABL1 fusion gene detection. AEs were graded with the Common Terminology Criteria for Adverse Events version 4.03, associated with the National Cancer Institute, National Institutes of Health, U.S. Department of Health and Human Services."
+  },
+  {
+   "heading": "Quality assessment",
+   "content": "RCT risk of bias was evaluated using Risk of Bias 2 (RoB2), retrospective studies using the Newcastle-Ottawa Scale (NOS), and NRCTs using the Methodological Index of Non-Randomized Studies (MINORS). Z.F. and P.S. assessed studies independently. Disagreements were settled by agreement with the involvement of W.F."
+  },
+  {
+   "heading": "Statistical analysis",
+   "content": "All analyses used Stata 16 (StataCorp LLC). Z.F. and J.T. independently entered data. Rates and 95% confidence intervals (CIs) were calculated for every dichotomous outcome. Heterogeneity was evaluated with Cochrane’s Q test and the I2 statistic. A random-effects model was specified when I2 was ⩾50% or p was <0.05, indicating significant heterogeneity. A fixed-effects model was specified when I2 was <50% or p was >0.05, indicating low heterogeneity. The metaprop procedure was used when an individual study rate was 0% or 100%; otherwise, metan was used. Statistical differences were defined by p < 0.05. Sensitivity analysis omitted each study in turn to examine the statistical significance of the remaining evidence. Funnel plots and Egger’s regression asymmetry test were used to investigate publication bias. Subgroup analysis separated patients starting asciminib because of resistance to their last prior TKI from those starting it because of intolerance to their last prior TKI."
+  },
+  {
+   "heading": "Results Literature search results",
+   "content": "The four databases yielded 414 articles. EndNote 20 (Clarivate Analytics) was used to remove 106 duplicates. Title and abstract screening of the remaining 308 articles left 134 for full-text review. Ultimately, 8 studies fulfilled the eligibility criteria and entered the meta-analysis. Figure 1 presents the study selection pathway."
+  },
+  {
+   "heading": "Characteristics and qualitative analysis of included studies",
+   "content": "The eight included studies were published between 2019 and 2023. Their designs comprised one RCT, one NRCT, and six retrospective studies. Two studies were conducted in Australia, two in Canada, and one each in Germany, the Netherlands, Russia, and Spain. Every study administered asciminib as second-line or beyond second-line treatment for CML. Median follow-up ranged from 11.2 to 28months. All studies reported MMR, and five described different AEs. Tables 1 and 2 present study characteristics and efficacy and safety information. RoB2 was used for the RCT, MINORS for the NRCT, and NOS for retrospective studies. For single-arm studies, only the first eight MINORS items were applied. Quality assessment findings are presented in Tables S1 to S3."
+  },
+  {
+   "heading": "Clinical characteristics of included patients",
+   "content": "The analysis included 691 patients, whose characteristics are summarized in Table 1. Disease phases were CP-CML in 660 patients, AP-CML in 29, BP-CML in 1, and an unknown CML phase in 1. Six studies reported that 19.1% of included patients carried the T315I mutation, described as a threonineisoleucine substitution at position 315. Seven studies reported asciminib initiation because of resistance to the last prior TKI in 264 patients and intolerance to the last prior TKI in 279 patients. There were 327 female patients and 363 male patients; gender was unspecified for one patient. Patient ages ranged from 17 to 90years. Previous exposure to no more than two other TKIs was reported for 35.0%, and exposure to no fewer than three other TKIs for 63.2%. Prior TKI exposure was unknown for 12 patients."
+  },
+  {
+   "heading": "Efficacy",
+   "content": "Asciminib efficacy across all CML patients was evaluated using MMR as the primary outcome and MR2, MR4, MR4.5, and CCyR as secondary outcomes. Random-effects pooling of the eight studies produced an overall MMR rate of 46.9% (95% CI: 39.8–54.0, I2 =65.8%; p < 0.05), illustrated in Figure 2(a). Random-effects analyses of six studies yielded an overall MR2 rate of 61.7% (95% CI: 52.0–71.4, I2 =78.3%, p < 0.05) and an overall MR4 rate of 26.7% (95% CI: 19.0–34.5, I2 =72.7%, p < 0.05). Two studies yielded an overall MR4.5 rate of 20.4% (95% CI: 0.6–40.2, I2 =91.4%, p < 0.05). Four studies yielded an overall CCyR rate of 52.6% (95% CI: 35.7–69.5, I2 =90.2%, p < 0.05)."
+  },
+  {
+   "heading": "Safety",
+   "content": "Primary safety outcomes were all-grade AE rates and grade ⩾3 AE rates; individual AEs were secondary outcomes. The pooled all-grade AE rate was 79.2% (95% CI: 46.6–98.7, I2 =97.8%, p < 0.05), shown in Figure 3(a). The pooled grade ⩾3 AE rate was 39.5% (95% CI: 17.6–61.3, I2 =95.7%, p < 0.05), shown in Figure 3(b). Thrombocytopenia was the most frequent hematologic AE: its all-grade rate was 22.5% (95% CI: 18.8–26.3, I2 =39.1%, p < 0.05), and its grade ⩾3 rate was 10.4% (95% CI: 4.0–16.9, I2 =82.6%, p < 0.05). The anemia rate was 11.2% (95% CI: 8.2–14.1, I2 =0.0%, p < 0.05), with a grade ⩾3 rate of 2.4% (95% CI: 0.1–6.7, I2 =76.5%, p < 0.05). The neutropenia rate was 10.9% (95% CI: 4.9–16.8, I2 =77.2%, p < 0.05), with a grade ⩾3 rate of 7.0% (95% CI: 1.8–12.2, I2 =83.8%, p < 0.05). The authors identified headache as the most frequent nonhematologic AE, reporting a rate of 14% (95% CI: 2.0–33.0, I2 =97.1%, p < 0.05) and a grade ⩾3 rate of 0.8% (95% CI: 0.1–2.2, I2 =0.0%, p < 0.05). Arthralgia was described as the next most frequent, with a rate of 16.1% (95% CI: 8.7–23.5, I2 =75.1%, p < 0.05) and a grade ⩾3 rate of 0.6% (95% CI: 0.0–1.9, I2 =0.0%, p < 0.05). Thus, the stated ranking of headache and arthralgia does not match their reported rates. Fatigue occurred at a rate of 15.8% (95% CI: 3.5–28.0, I2 =94.2%, p < 0.05), with a grade ⩾3 rate of 1.0% (95% CI: 0.1–1.9, I2 =0.0%, p < 0.05)."
+  },
+  {
+   "heading": "Table 1. Characteristics of included patients and data of indicators to assess efficacy.",
+   "content": "The table presents study authors, publication years, countries, CML populations, references, sample sizes, T315I mutation counts, resistance or intolerance to the last prior TKI, age, sex, follow-up, and the assessment times and response counts for MMR, MR2, MR4, MR4.5, and CCyR."
+  },
+  {
+   "heading": "Table 2. Data of indicators to assess safety.",
+   "content": "The table presents study-level safety data, including all-grade and grade ⩾3 AEs and the corresponding categories for thrombocytopenia, neutropenia, headache, fatigue, arthralgia, and anemia. Counts of affected patients and the populations evaluated are provided alongside study identifiers."
+  },
+  {
+   "heading": "Subgroup analysis",
+   "content": "Patients were grouped according to whether asciminib was initiated for resistance or intolerance to their last prior TKI. The resistance subgroup had an MMR rate of 31.0% (95% CI: 24.4–37.6, I2 =0.0%, p > 0.05). The intolerance subgroup had an MMR rate of 66.2% (95% CI: 48.7–83.8, I2 =80.7%, p < 0.05). Across patients included in these two subgroups, the overall MMR rate was 47.9% (95% CI: 31.1–64.8, I2 =91.0%, p < 0.05). Figure 2(b) depicts the subgroup MMR findings."
+  },
+  {
+   "heading": "Sensitivity analysis",
+   "content": "Sequential omission of individual studies from the MMR analysis did not change the MMR rate in a way attributable to any single study. The authors interpreted this as evidence that the findings were stable. Figure 4 displays the sensitivity analysis."
+  },
+  {
+   "heading": "Publication bias",
+   "content": "Visual assessment of the funnel plot for MMR from the eight studies did not reveal asymmetry. Egger’s test gave p =0.364, which the authors interpreted as supporting significant funnel-plot symmetry and suggesting no significant publication bias. Figure 5 presents the MMR funnel plot."
+  },
+  {
+   "heading": "Discussion",
+   "content": "This meta-analysis combined 8 studies involving 691 patients to assess asciminib efficacy and AEs in CML. The overall MMR rate was 46.9%. The authors interpreted the subgroup analysis as suggesting that the reason for starting asciminib did not account for heterogeneity. Pooled AE rates were 79.2% for all grades and 39.5% for grade 3 or higher. Thrombocytopenia was the most common AE overall and the most common grade 3 or higher AE. It usually develops during the first week of treatment. Severe thrombocytopenia may prevent administration of an adequate asciminib dose, making close monitoring necessary. Patients whose thrombocytopenia disrupts normal treatment should receive growth factors and, when necessary, platelet transfusions. The authors describe this as the first meta-analysis to synthesize available asciminib-related treatment data and evaluate asciminib efficacy and safety as second-line or later treatment in CML. They characterize asciminib as having excellent efficacy and safety in this setting because it can retain activity in patients resistant or intolerant to previous TKIs. They attribute this to its different mechanism of action. Earlier TKIs inhibit abnormal kinase activity by binding the adenosine triphosphate (ATP) site of BCR::ABL1. Mutations at this site can impair TKI binding and inhibition, contributing to inadequate efficacy and intolerance in some patients. Asciminib instead inhibits BCR::ABL1 kinase activity through STAMP. In some patients with CML mutations, kinase activity is not suppressed because the myristoylated N-terminus of ABL1 that normally binds STAMP is absent. Asciminib imitates this N-terminal action, binding STAMP and negatively regulating ABL1 kinase activity. Because asciminib does not bind the ATP site, mutations there do not impair its inhibitory action, allowing it to address inadequate efficacy and intolerance in some patients. T315I is a common mutation. Patients carrying T315I require higher asciminib doses because of strong drug resistance, which may affect efficacy. Nevertheless, three cited studies reported good asciminib efficacy in patients with T315I. Several limitations were acknowledged. First, the evidence included only one RCT and lacked prospective studies, potentially reducing reliability. The authors call for additional RCTs and prospective studies to improve evidence quality and reliability. Second, the patient population was small, and relatively few patients had been exposed to asciminib for the available period since its introduction in clinical trials. In ASC4FIRST, Hochhaus et al. compared asciminib with investigator-selected TKIs in newly diagnosed CML and reported superior efficacy and safety with asciminib. Both Hochhaus et al. and Abruzzese, in a related editorial, nevertheless emphasized the need for longer follow-up to establish long-term efficacy and safety. The authors therefore seek larger trials with longer follow-up and further investigations to identify populations deriving greater efficacy from asciminib. Third, the higher doses required for T315I may increase AE incidence. Insufficient data limit the reliability of efficacy and safety conclusions for these patients. Further studies with adequate data should examine high-dose asciminib in T315I-positive patients. The overall MMR analysis had I2 of 65.8%. The authors considered differences in geographical region, age, previous treatment, and asciminib regimen possible explanations. Heterogeneity was also high for all-grade AEs, with I2 of 97.8%, and grade 3 or higher AEs, with I2 of 95.7%; differences in treatment regimens and patient regions were proposed as possible sources. Data were insufficient for additional subgroup analyses, preventing confirmation of these explanations. The authors recommend larger subgroup populations and more subgroup analyses when sufficient data become available. Finally, limited follow-up prevented adequate clarification of asciminib safety, particularly conclusions about long-term AEs. Gambacorti-Passerini and Piazza noted that the median ASC4FIRST follow-up was less than 18months, insufficient for a full safety assessment. More rigorous clinical studies with sufficiently long follow-up are needed to clarify safety, observe long-term AEs, and support more credible conclusions. Longer follow-up and results from more patients are required to further establish efficacy and safety. The authors consider asciminib’s current therapeutic efficacy excellent and suggest that it may have wider applications in CML, especially in patients resistant or intolerant to earlier TKIs. A cited study also reported excellent efficacy when asciminib was combined with prior TKIs. Asciminib therefore expands the potential treatment options for CML."
+  },
+  {
+   "heading": "Conclusion",
+   "content": "The meta-analysis supports asciminib efficacy as second-line or beyond treatment for CML. Thrombocytopenia was the most common AE overall and the most common grade ⩾3 AE. The findings are intended to guide clinical asciminib use. Clinicians should attend to post-treatment patient management, monitor closely, and manage AEs correctly and promptly according to the patient’s condition. Particular emphasis should be placed on early thrombocytopenia prevention and timely intervention to improve treatment safety. As proposed by Hochhaus et al., asciminib could become a first-line CML treatment in the future. Before that possibility can be established, the reliability of the evidence and the understanding of long-term efficacy and safety must improve. Additional studies with larger samples and longer follow-up are needed. Increasing data availability should also permit further analyses of CML subgroups with different characteristics to determine which patients are best suited to asciminib."
+  },
+  {
+   "heading": "Declarations Ethics approval and consent to participate",
+   "content": "The declarations classify ethics approval and consent to participate as not applicable."
+  },
+  {
+   "heading": "Availability of data and materials",
+   "content": "The corresponding author can provide the datasets upon reasonable request."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

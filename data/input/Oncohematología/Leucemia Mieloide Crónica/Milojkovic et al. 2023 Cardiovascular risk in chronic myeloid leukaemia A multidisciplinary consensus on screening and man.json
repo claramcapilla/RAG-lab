@@ -1,0 +1,2673 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Screening and management of cardiovascular risk in chronic myeloid leukaemia: Multidisciplinary consensus",
+  "organization": null,
+  "doi": "10.1111/ejh.13983",
+  "authors": [
+   {
+    "name": "Dragana Milojkovic",
+    "role": "Corresponding author",
+    "affiliation": "Hammersmith Hospital, London, UK"
+   },
+   {
+    "name": "Alexander R. Lyon",
+    "role": null,
+    "affiliation": "The Royal Brompton Hospital, London, UK"
+   },
+   {
+    "name": "Priyanka Mehta",
+    "role": null,
+    "affiliation": "University Hospital Bristol, Bristol, UK"
+   },
+   {
+    "name": "Evangelia Dimitriadou",
+    "role": null,
+    "affiliation": "Maidstone & Tunbridge Wells, Tunbridge Wells, UK"
+   },
+   {
+    "name": "Satarupa Choudhuri",
+    "role": null,
+    "affiliation": "Northern Care Alliance, Manchester, UK"
+   },
+   {
+    "name": "Charlotte Manisty",
+    "role": null,
+    "affiliation": "Barts Health NHS Trust and University College London, London, UK"
+   },
+   {
+    "name": "Nick Cheshire",
+    "role": null,
+    "affiliation": "The Royal Brompton Hospital, London, UK"
+   },
+   {
+    "name": "Kirsty Crozier",
+    "role": null,
+    "affiliation": "Churchill Hospital, Oxford, UK"
+   },
+   {
+    "name": "Nanda Basker",
+    "role": null,
+    "affiliation": "Southampton General Hospital, Southampton, UK"
+   },
+   {
+    "name": "Karim Amer",
+    "role": null,
+    "affiliation": "Pfizer Ltd., London, UK"
+   },
+   {
+    "name": "Simon Purcell",
+    "role": null,
+    "affiliation": "Pfizer Ltd., London, UK"
+   },
+   {
+    "name": "Susan Tan",
+    "role": "Medical writing support",
+    "affiliation": "Envision Pharma Group, Sydney, Australia"
+   },
+   {
+    "name": "Richard E. Clark",
+    "role": null,
+    "affiliation": "Department of Molecular and Clinical Cancer Medicine, University of Liverpool, Liverpool, UK"
+   }
+  ],
+  "year": 2023,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Haematology, cardio-oncology and vascular surgery",
+  "jurisdiction": "United Kingdom (UK)",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This multidisciplinary consensus provides practical guidance on cardiovascular risk assessment, surveillance and comorbidity management for patients receiving TKIs for chronic myeloid leukaemia. It addresses baseline investigations, risk-informed treatment selection, ongoing monitoring and referral to cardiology or vascular services. For cardiovascular adverse events, it recommends multidisciplinary decisions about treatment interruption, discontinuation or switching that balance cardiovascular and haematological risks.",
+  "extraction_date": "2026-11-27"
+ },
+ "scope": {
+  "conditions_covered": [
+   "chronic myeloid leukaemia (CML)",
+   "hypertension",
+   "hypercholesterolaemia",
+   "diabetes mellitus",
+   "QT prolongation",
+   "arrhythmia",
+   "angina",
+   "coronary artery disease",
+   "arterial occlusive events (AOEs)",
+   "peripheral arterial occlusive disease (PAOD)",
+   "myocardial infarction",
+   "stroke",
+   "transient ischaemic attack",
+   "heart failure",
+   "LV dysfunction",
+   "pulmonary disease",
+   "pulmonary arterial hypertension",
+   "pleural effusion",
+   "cardiomyopathy",
+   "carotid stenosis",
+   "carotid or lower limb arterial occlusion"
+  ],
+  "care_settings": [
+   "Primary care",
+   "Specialist CML services",
+   "Cardiology services",
+   "Cardio-oncology services",
+   "Vascular surgery services",
+   "Multidisciplinary team care"
+  ],
+  "target_population": [
+   "Patients with CML starting or receiving TKI therapy, irrespective of treatment line",
+   "Patients with CML and high CV risk or pre-existing CV or peripheral vascular disease",
+   "Patients experiencing CV adverse events during TKI therapy"
+  ],
+  "therapeutic_areas": [
+   "Tyrosine kinase inhibitors (TKIs)",
+   "imatinib",
+   "dasatinib",
+   "nilotinib",
+   "bosutinib",
+   "ponatinib",
+   "statin therapy",
+   "CV risk factor management",
+   "TKI dose modification, interruption, discontinuation or switching"
+  ]
+ },
+ "therapies_index": [
+  {
+   "name": "imatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "First-generation tyrosine kinase inhibition.",
+   "approved_indications": [
+    "CML; included among the TKIs licensed in the United Kingdom."
+   ],
+   "administration": "The ENESTnd comparator arm received 400 mg once-daily.",
+   "key_toxicities": [
+    "CV AEs occurred at a low incidence during the 10-year follow-ups of IRIS and CML study-IV.",
+    "In the 10-year IRIS follow-up, cardiac serious AEs of any cause occurred in 7.1% of patients receiving imatinib (n = 39/551)."
+   ],
+   "monitoring": [
+    "The panel recommends measuring electrolytes before treatment and subsequently quarterly to 6-monthly.",
+    "The panel does not necessarily require formal baseline CV risk screening before imatinib.",
+    "BSH recommends baseline assessment using QRISK3 or an equivalent algorithm, lipid profile, fasting glucose and/or HbA1c, blood pressure and electrolytes, with ECG when clinically indicated.",
+    "During treatment, BSH recommends blood pressure assessment for imatinib only when clinically indicated; lipid profile, BNP, HbA1c, echocardiogram, chest X-ray and ECG are also conditional on clinical indications.",
+    "Renal impairment is identified as a consideration that would preclude imatinib."
+   ],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "dasatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Second-generation tyrosine kinase inhibition.",
+   "approved_indications": [
+    "CML; included among the TKIs licensed in the United Kingdom."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "In DASISION, pleural effusion occurred in 28% of dasatinib recipients versus 0.8% of imatinib recipients at 5-year follow-up.",
+    "In DASISION, pulmonary hypertension occurred in 5% of dasatinib recipients versus 0.4% of imatinib recipients at 5-year follow-up."
+   ],
+   "monitoring": [
+    "Assess baseline CV risk regardless of treatment line; involve a multidisciplinary team for high-risk patients.",
+    "Before treatment, assess blood pressure and obtain an electrocardiogram. Measure electrolytes in patients with medium or high CV risk. Obtain cholesterol/lipid measurements in high-risk patients; this lipid-testing recommendation was included through group discussion rather than the survey consensus threshold.",
+    "During treatment, check blood pressure and electrolytes monthly to 6-monthly. In patients with high CV risk, check cholesterol/lipids quarterly to 6-monthly; the lipid recommendation was included through group discussion.",
+    "Perform a risk/benefit assessment and/or additional monitoring for heart failure or LV dysfunction, pulmonary disease/PAH and pleural effusion. QT prolongation/arrhythmia was additionally included through group discussion.",
+    "BSH recommends BNP monitoring, and NCCN recommends assessment for cardiopulmonary disease.",
+    "ESC recommends baseline echocardiography. The panel majority did not endorse routine baseline echocardiography, although its cardiologists supported it.",
+    "For patients with CV disease, the panel recommends a non-HDL cholesterol target of <2.2 mmol/L. Home blood pressure targets are systolic <135 mmHg and diastolic <85 mmHg.",
+    "Pleural effusion on chest X-ray, significant atheroma/stenosis or symptomatic disease on angiography, and new or significant echocardiographic abnormalities may warrant treatment interruption, discontinuation or switching and specialist assessment."
+   ],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "nilotinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Second-generation tyrosine kinase inhibition.",
+   "approved_indications": [
+    "CML; included among the TKIs licensed in the United Kingdom."
+   ],
+   "administration": "ENESTnd evaluated 300 mg twice-daily and 400 mg twice-daily. ELN advises caution with dosage >300 mg twice daily.",
+   "key_toxicities": [
+    "At 3-year ENESTnd follow-up, AOEs occurred in 7/556 nilotinib recipients versus 0/280 imatinib recipients.",
+    "ENESTnd reported numerically more CV events and increases in blood cholesterol and glucose with nilotinib than with imatinib at 5- and 10-year follow-up.",
+    "At 5-year ENESTnd follow-up, CV events occurred in 21 (7.5%) patients receiving nilotinib 300 mg twice-daily, 37 (13.4%) receiving nilotinib 400 mg twice-daily and 6 (2.1%) receiving imatinib 400 mg once-daily. Events included ischaemic heart disease, ischaemic cerebrovascular events and/or peripheral artery disease.",
+    "At 10-year ENESTnd follow-up, CV events occurred in 46 (16.5%) patients receiving nilotinib 300 mg twice-daily, 65 (23.5%) receiving nilotinib 400 mg twice-daily and 10 (3.6%) receiving imatinib 400 mg once-daily.",
+    "The cited hypertension incidences were 10.4% with nilotinib 300 mg and 8.3% with nilotinib 400 mg.",
+    "QT prolongation is identified as a toxicity requiring ECG surveillance and possible dose reduction."
+   ],
+   "monitoring": [
+    "Assess baseline CV risk regardless of treatment line; involve a multidisciplinary team for high-risk patients.",
+    "Before treatment, assess blood pressure, HbA1c/fasting glucose, cholesterol/lipids and electrolytes, and obtain an electrocardiogram.",
+    "During treatment, check blood pressure and electrolytes monthly to 6-monthly, and HbA1c/fasting glucose and cholesterol/lipids quarterly to 6-monthly. Obtain an electrocardiogram quarterly to 6-monthly in patients with medium or high CV risk.",
+    "Undertake risk/benefit assessment and/or monitoring for poorly controlled hypertension, QT prolongation/arrhythmia, angina/coronary artery disease, arterial thrombotic events including MI, POAD, stroke/TIA and PCI/stent, and QRISK ≥20%.",
+    "NCCN recommends evaluating pre-existing PAOD, correcting electrolyte abnormalities and controlling CV risk factors before treatment, avoiding drugs that prolong the QT interval, and referring patients with CV risk factors to cardiology.",
+    "NCCN recommends ECG monitoring of the QT interval, dose reduction to manage QT prolongation and permanent discontinuation if PAOD is confirmed.",
+    "For patients with CV disease, the panel recommends a non-HDL cholesterol target of <2.2 mmol/L. Home blood pressure targets are systolic <135 mmHg and diastolic <85 mmHg.",
+    "Atheroma/stenosis on Doppler imaging may warrant interruption, discontinuation or switching. Significant angiographic atheroma/stenosis or symptomatic disease warrants cardiology referral and consideration of treatment modification."
+   ],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "bosutinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Second-generation tyrosine kinase inhibition.",
+   "approved_indications": [
+    "CML; included among the TKIs licensed in the United Kingdom."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "At 5-year BFORE follow-up, CV treatment-emergent AEs occurred in 4.9% of bosutinib recipients versus 0.4% of imatinib recipients; the document characterises the incidence as low despite being marginally higher with bosutinib.",
+    "The cited hypertension incidence was 9.7%."
+   ],
+   "monitoring": [
+    "Assess baseline CV risk regardless of treatment line; involve a multidisciplinary team for high-risk patients.",
+    "Before treatment, assess blood pressure and electrolytes and obtain an electrocardiogram. Measure cholesterol/lipids in patients with high CV risk.",
+    "During treatment, check blood pressure and electrolytes monthly to 6-monthly. In patients with high CV risk, check cholesterol/lipids quarterly to 6-monthly.",
+    "QT prolongation/arrhythmia and pleural effusion were included through group discussion as conditions requiring risk/benefit assessment and/or monitoring.",
+    "For patients with CV disease, the panel recommends a non-HDL cholesterol target of <2.2 mmol/L. Home blood pressure targets are systolic <135 mmHg and diastolic <85 mmHg.",
+    "Adjust surveillance to medical history, CV risk and symptoms; additional investigations and specialist involvement are recommended for high CV risk or pre-existing CV or peripheral vascular disease."
+   ],
+   "pathway_refs": [
+    "path_04"
+   ]
+  },
+  {
+   "name": "ponatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Third-generation tyrosine kinase inhibition.",
+   "approved_indications": [
+    "CML; included among the TKIs licensed in the United Kingdom.",
+    "The document identifies ponatinib as the only efficacious TKI for patients with the T315I mutation."
+   ],
+   "administration": "ELN recommends considering a starting dose <45 mg daily, except in patients with T315I mutation, compound mutations or advanced phase CML. The document notes that lower starting doses were being evaluated in the ongoing phase 2 OPTIC study.",
+   "key_toxicities": [
+    "In previously treated patients with CML, the 5-year PACE follow-up reported a 31% cumulative incidence of AOEs. Exposure-adjusted incidences of new AOEs were 15.8 and 4.9 per 100 patient-years in Years 1 and 5, respectively.",
+    "The cited hypertension incidence was 14%.",
+    "NCCN identifies arterial occlusive or thromboembolic events, reduced cardiac function, and new or worsening heart failure as concerns requiring surveillance or treatment interruption."
+   ],
+   "monitoring": [
+    "Assess baseline CV risk regardless of treatment line; involve a multidisciplinary team for high-risk patients.",
+    "Before treatment, assess blood pressure, HbA1c/fasting glucose, cholesterol/lipids and electrolytes, and obtain an electrocardiogram.",
+    "During treatment, check blood pressure monthly to quarterly, cholesterol/lipids and electrolytes monthly to 6-monthly, and HbA1c/fasting glucose quarterly to 6-monthly in patients with medium or high CV risk.",
+    "Undertake risk/benefit assessment and/or monitoring for poorly controlled hypertension, QT prolongation/arrhythmia, angina/coronary artery disease, arterial thrombotic events including MI, POAD, stroke/TIA and PCI/stent, heart failure or LV dysfunction, and QRISK ≥20%. QRISK ≥10% applies to first-line treatment only. Pulmonary disease/PAH was additionally included through group discussion.",
+    "NCCN recommends controlling CV risk factors before treatment, referring patients with CV risk factors to cardiology, and monitoring for hypertension, arterial occlusive or thromboembolic events and reduced cardiac function.",
+    "NCCN recommends immediate interruption or cessation for vascular occlusion and for new or worsening heart failure.",
+    "For patients with CV disease, the panel recommends a non-HDL cholesterol target of <2.2 mmol/L. Home blood pressure targets are systolic <135 mmHg and diastolic <85 mmHg.",
+    "Atheroma/stenosis on Doppler imaging may warrant interruption, discontinuation or switching. Significant angiographic atheroma/stenosis or symptomatic disease warrants cardiology referral and consideration of treatment modification."
+   ],
+   "pathway_refs": [
+    "path_05",
+    "path_07"
+   ]
+  },
+  {
+   "name": "statin therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Check for interactions between the statin and the specific TKI regimen."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "potassium",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "ESMO recommends replacement to achieve an appropriate serum level before starting TKI treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "magnesium",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "ESMO recommends replacement to achieve an appropriate serum level before starting TKI treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "PCI/stent",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CABG",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Cardiovascular adverse events",
+    "associated_therapies": [
+     "imatinib",
+     "dasatinib",
+     "nilotinib",
+     "bosutinib",
+     "ponatinib"
+    ],
+    "incidence": "In the IRIS study, cardiac serious AEs of any cause occurred in 7.1% of patients receiving imatinib (n = 39/551) during 10-year follow-up. In ENESTnd, CV events comprising ischaemic heart disease, ischaemic cerebrovascular events and/or peripheral artery disease occurred at 5-year follow-up in 21 (7.5%), 37 (13.4%) and 6 (2.1%) patients receiving nilotinib 300 mg twice-daily, nilotinib 400 mg twice-daily and imatinib 400 mg once-daily, respectively; at 10-year follow-up, the corresponding figures were 46 (16.5%), 65 (23.5%) and 10 (3.6%). In BFORE, CV treatment-emergent AEs at 5 years occurred in 4.9% of the bosutinib arm versus 0.4% of the imatinib arm, a marginal difference with a low incidence overall. The document cautions that these pivotal trials were not powered to evaluate CV AEs robustly and that comparisons require caution.",
+    "recognition": [
+     "New CV symptoms.",
+     "Increased cardiac biomarkers.",
+     "New electrocardiogram or echocardiographic abnormalities.",
+     "Significant progression of atheroma or newly detected arterial stenosis on angiogram or Doppler ultrasonography."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "CV monitoring findings of concern",
+      "actions": "Consider TKI interruption, discontinuation or switching. Refer to cardiology for new symptoms, increased cardiac biomarkers, or new electrocardiogram or echocardiographic abnormalities; obtain a vascular surgical opinion for abnormal Doppler ultrasonography."
+     },
+     {
+      "severity": "CV event",
+      "actions": "Use multidisciplinary discussion involving the haematologist, cardiologist and vascular surgeon. Decisions about dose modification, interruption, discontinuation or switching should reflect the event's nature and severity, the particular TKI and the CML disease state, balancing CV and haematological risks. Cardio-oncology services should support patients with CV comorbidities or a CV event."
+     }
+    ],
+    "prevention": [
+     "Assess baseline CV risk using comorbidities and the selected TKI's safety profile.",
+     "Perform formal baseline CV assessment before second- or third-generation TKIs; the panel did not require this routinely before imatinib.",
+     "Arrange additional investigations and cardiology or vascular involvement for high CV risk or established CV or peripheral vascular disease.",
+     "Provide intermittent surveillance during second- or third-generation TKI treatment, adapting investigations and frequency to the TKI, baseline risk, symptoms and medical history.",
+     "Optimise identified hypercholesterolaemia, diabetes mellitus and hypertension."
+    ],
+    "dose_modifications": "Consider interruption, discontinuation or switching when CV surveillance identifies concerning results. Following a CV AE, individualise dose changes according to event severity and type, the TKI and the CML disease state rather than applying a uniform dose-reduction protocol."
+   },
+   {
+    "event": "Arterial occlusive events and peripheral arterial occlusive disease",
+    "associated_therapies": [
+     "dasatinib",
+     "nilotinib",
+     "bosutinib",
+     "ponatinib"
+    ],
+    "incidence": "ENESTnd reported an AOE in 7/556 patients receiving nilotinib versus 0/280 receiving imatinib at 3-year follow-up. In previously treated patients with CML in PACE, ponatinib was associated with a 31% cumulative incidence of AOEs at 5-year follow-up; exposure-adjusted rates of new AOEs were 15.8 and 4.9 per 100 patient-years in Years 1 and 5, respectively. The document cautions that the pivotal TKI trials were not powered to evaluate CV AEs robustly.",
+    "recognition": [
+     "Significant atheroma or stenosis, or symptomatic disease on angiogram, particularly during dasatinib, nilotinib or ponatinib treatment.",
+     "Atheroma or stenosis on Doppler imaging during nilotinib or ponatinib treatment.",
+     "Carotid or lower limb arterial occlusion.",
+     "ABPI findings described as mild <0.9 or severe <0.4.",
+     "Evidence of arterial occlusive or thromboembolic events during ponatinib treatment."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Significant atheroma/stenosis or symptomatic disease on angiogram",
+      "actions": "Refer to cardiology and consider TKI interruption, discontinuation or switching."
+     },
+     {
+      "severity": "Atheroma/stenosis on Doppler imaging during nilotinib or ponatinib",
+      "actions": "Interrupt, discontinue or switch the TKI. For carotid stenosis, obtain a vascular surgical opinion and manage the stenosis; TKI dose adjustment is not necessarily required."
+     },
+     {
+      "severity": "ABPI mild <0.9 or severe <0.4",
+      "actions": "Obtain a vascular surgical opinion."
+     },
+     {
+      "severity": "AOE during treatment with a pro-atherogenic TKI",
+      "actions": "An alternative TKI would most likely be sought. If no alternative is available, for example because of the mutational profile, cardiology referral is required for assessment, risk management and monitoring."
+     },
+     {
+      "severity": "Carotid or lower limb arterial occlusion",
+      "actions": "Refer urgently to a vascular surgeon."
+     },
+     {
+      "severity": "Confirmed PAOD during nilotinib treatment",
+      "actions": "The cited NCCN recommendations advise permanent discontinuation."
+     },
+     {
+      "severity": "Vascular occlusion during ponatinib treatment",
+      "actions": "The cited NCCN recommendations advise immediate interruption or cessation of ponatinib."
+     }
+    ],
+    "prevention": [
+     "Undertake risk/benefit assessment and/or monitoring for nilotinib or ponatinib when there is a history of angina/coronary artery disease or arterial thrombotic events, including MI, POAD, stroke/TIA and PCI/stent.",
+     "Table 2 identifies QRISK ≥20% as a reason for risk/benefit assessment and/or monitoring with nilotinib or ponatinib, and QRISK ≥10% for first-line ponatinib.",
+     "The cited NCCN recommendations advise assessment for pre-existing PAOD before nilotinib.",
+     "The cited ELN recommendations advise controlling AOE risk factors with ponatinib."
+    ],
+    "dose_modifications": "Consider interruption, discontinuation or switching for significant arterial abnormalities. The cited NCCN recommendations specify permanent nilotinib discontinuation for confirmed PAOD and immediate ponatinib interruption or cessation for vascular occlusion."
+   },
+   {
+    "event": "Pleural effusion",
+    "associated_therapies": [
+     "dasatinib"
+    ],
+    "incidence": "At 5-year follow-up in DASISION, pleural effusion occurred in 28% of patients receiving dasatinib versus 0.8% receiving imatinib.",
+    "recognition": [
+     "Pleural effusion detected on chest X-ray, particularly during dasatinib treatment.",
+     "Respiratory symptoms or comorbidities are indications for chest X-ray."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Pleural effusion on chest X-ray",
+      "actions": "Treat this as a concerning surveillance finding for which TKI interruption, discontinuation or switching may be required, particularly with dasatinib."
+     }
+    ],
+    "prevention": [
+     "A history of pleural effusion warrants risk/benefit assessment and/or monitoring before dasatinib or bosutinib; inclusion of bosutinib was agreed through group discussion rather than the survey consensus threshold."
+    ],
+    "dose_modifications": "Pleural effusion is listed among findings that may require TKI interruption, discontinuation or switching; no specific dose-reduction schedule is given."
+   },
+   {
+    "event": "Pulmonary hypertension and PAH",
+    "associated_therapies": [
+     "dasatinib"
+    ],
+    "incidence": "At 5-year follow-up in DASISION, pulmonary hypertension occurred in 5% of patients receiving dasatinib versus 0.4% receiving imatinib.",
+    "recognition": [
+     "PAH on echocardiography, with peak systolic TR velocity >2.8 m/s, corresponding to an estimated PASP of 35 mmHg.",
+     "CV or respiratory symptoms or comorbidities warrant cardiac biomarker assessment; CV symptoms or comorbidities warrant echocardiography."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "New or significant echocardiographic abnormality including PAH",
+      "actions": "Refer to cardiology and consider TKI interruption, discontinuation or switching."
+     }
+    ],
+    "prevention": [
+     "Pulmonary disease/PAH warrants risk/benefit assessment and/or monitoring with dasatinib and ponatinib; the ponatinib recommendation was added through group discussion.",
+     "The cited NCCN recommendations advise evaluating cardiopulmonary disease before and during dasatinib.",
+     "The cited ESC guidelines recommend baseline echocardiography before dasatinib. Most panellists did not recommend this routinely, although the cardiologists supported it."
+    ],
+    "dose_modifications": "PAH is included among echocardiographic findings for which interruption, discontinuation or switching may be required."
+   },
+   {
+    "event": "Hypertension",
+    "associated_therapies": [
+     "nilotinib",
+     "bosutinib",
+     "ponatinib"
+    ],
+    "incidence": "The cited trial incidences of hypertension were 10.4% with nilotinib 300 mg, 8.3% with nilotinib 400 mg, 9.7% with bosutinib and 14% with ponatinib.",
+    "recognition": [
+     "Elevated blood pressure on baseline assessment or treatment surveillance.",
+     "Poorly controlled hypertension is a factor requiring risk/benefit assessment and/or monitoring for nilotinib and ponatinib."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Identified hypertension",
+      "actions": "Optimise blood pressure control, aiming for home systolic <135 mmHg and home diastolic <85 mmHg."
+     }
+    ],
+    "prevention": [
+     "Check blood pressure before dasatinib, nilotinib, bosutinib or ponatinib.",
+     "Table 2 recommends blood pressure checks Monthly to 6-monthly with dasatinib, nilotinib and bosutinib, and Monthly to quarterly with ponatinib, with frequency determined by CV risk.",
+     "The cited BSH recommendations advise blood pressure surveillance with all TKIs, but for imatinib only when clinically indicated."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "QT prolongation and arrhythmia",
+    "associated_therapies": [
+     "nilotinib"
+    ],
+    "incidence": null,
+    "recognition": [
+     "QT interval prolongation detected on ECG.",
+     "A history of QT prolongation/arrhythmia warrants risk/benefit assessment and/or monitoring for dasatinib, nilotinib, bosutinib and ponatinib; the dasatinib and bosutinib recommendations were included through group discussion."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "QT prolongation during nilotinib",
+      "actions": "The cited NCCN recommendations advise ECG monitoring of the QT interval and dose reduction to manage prolongation."
+     }
+    ],
+    "prevention": [
+     "The cited NCCN recommendations advise avoiding drugs that prolong QT and correcting electrolyte abnormalities before nilotinib.",
+     "The cited ESMO recommendations advise restoring potassium and magnesium to appropriate serum levels before TKI initiation.",
+     "Perform baseline electrocardiography before dasatinib, nilotinib, bosutinib or ponatinib.",
+     "For nilotinib, Table 2 recommends electrocardiography Quarterly to 6-monthly in patients with medium or high CV risk."
+    ],
+    "dose_modifications": "The cited NCCN recommendations advise nilotinib dose reduction for QT prolongation, without specifying a reduction amount."
+   },
+   {
+    "event": "Heart failure, LV dysfunction and cardiomyopathy",
+    "associated_therapies": [
+     "ponatinib"
+    ],
+    "incidence": null,
+    "recognition": [
+     "New or significant echocardiographic abnormalities.",
+     "Reduced LV function, for example LVEF <50% or reduction >10%.",
+     "Cardiomyopathy.",
+     "Reduced cardiac function or new or worsening heart failure during ponatinib treatment."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "New or significant echocardiographic abnormality, including reduced LV function or cardiomyopathy",
+      "actions": "Refer to cardiology and consider TKI interruption, discontinuation or switching."
+     },
+     {
+      "severity": "New or worsening heart failure during ponatinib",
+      "actions": "The cited NCCN recommendations advise immediate interruption or cessation of ponatinib."
+     }
+    ],
+    "prevention": [
+     "Pre-existing heart failure or LV dysfunction warrants risk/benefit assessment and/or monitoring with dasatinib or ponatinib.",
+     "The cited ESMO recommendations advise caution when using TKIs in patients with heart failure.",
+     "The cited NCCN recommendations advise monitoring cardiac function during ponatinib."
+    ],
+    "dose_modifications": "Consider TKI interruption, discontinuation or switching for concerning echocardiographic findings. The cited NCCN recommendations specify immediate ponatinib interruption or cessation for new or worsening heart failure."
+   },
+   {
+    "event": "Elevated blood cholesterol and glucose",
+    "associated_therapies": [
+     "nilotinib"
+    ],
+    "incidence": "ENESTnd follow-up at 5 and 10 years found numerically more elevations in blood cholesterol and glucose with nilotinib than with imatinib; event-specific percentages were not provided.",
+    "recognition": [
+     "Abnormal cholesterol/lipid measurements.",
+     "Elevated HbA1c/fasting glucose."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Identified hypercholesterolaemia or diabetes mellitus",
+      "actions": "Optimise control. For patients with CV disease receiving dasatinib, nilotinib, bosutinib or ponatinib, the panel advised keeping cholesterol as low as possible, with a non-HDL cholesterol target of <2.2 mmol/L. Avoid interactions between statins and the specific TKI."
+     }
+    ],
+    "prevention": [
+     "Before nilotinib or ponatinib, measure HbA1c/fasting glucose and cholesterol/lipids.",
+     "During nilotinib, check HbA1c/fasting glucose and cholesterol/lipids Quarterly to 6-monthly.",
+     "During ponatinib, check HbA1c/fasting glucose Quarterly to 6-monthly in patients with medium or high CV risk, and cholesterol/lipids Monthly to 6-monthly.",
+     "For dasatinib and bosutinib, check cholesterol/lipids at baseline and Quarterly to 6-monthly in high CV risk patients; the dasatinib recommendation was included through group discussion."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Elevated cardiac biomarkers",
+    "associated_therapies": [],
+    "incidence": null,
+    "recognition": [
+     "Any increase in natriuretic peptides or troponins is concerning.",
+     "NT-proBNP >400 pg/mL, BNP >100 ng/L or troponins >ULN are specified triggers for considering TKI interruption, discontinuation or switching."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Elevated cardiac biomarkers",
+      "actions": "Refer to cardiology. Consider interruption, discontinuation or switching when the specified concerning thresholds are reached."
+     }
+    ],
+    "prevention": [
+     "Check BNP, NT-proBNP and/or troponins when CV/respiratory symptoms or comorbidities are present."
+    ],
+    "dose_modifications": "NT-proBNP >400 pg/mL, BNP >100 ng/L or troponins >ULN are listed as triggers for TKI interruption, discontinuation or switching."
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": "CV risk screening and stratification",
+    "recommendation": "Assess CV risk before treatment in relation to comorbidities and the intended TKI. The panel recommends formal baseline assessment before dasatinib, nilotinib, bosutinib or ponatinib, irrespective of treatment line, but not necessarily before imatinib. Use a consistent, reproducible assessment approach and account for relevant risk factors that are absent from the selected risk tool.",
+    "target_population": "Patients with CML starting TKI treatment, particularly second- or third-generation TKIs.",
+    "duration": "At baseline."
+   },
+   {
+    "type": "Multidisciplinary CV risk management",
+    "recommendation": "For high CV risk, involve a multidisciplinary team including the haematologist, cardiologist and vascular surgeon. Additional investigations and specialist involvement are also recommended for pre-existing CV or peripheral vascular disease.",
+    "target_population": "Patients with high CV risk receiving dasatinib, nilotinib, bosutinib or ponatinib, and patients with pre-existing CV or peripheral vascular disease.",
+    "duration": null
+   },
+   {
+    "type": "CV monitoring",
+    "recommendation": "Use structured, regular follow-up with primary care involvement in screening for CV risks and symptoms. Adapt investigations and their frequency to the TKI, medical history, CV risk and symptoms. Consider additional tests, including peripheral vascular Doppler ultrasonography, according to risk and treatment.",
+    "target_population": "Patients receiving TKIs for CML, particularly second- or third-generation TKIs.",
+    "duration": "During TKI treatment."
+   },
+   {
+    "type": "Electrolyte monitoring",
+    "recommendation": "Check electrolytes before all listed TKIs; for dasatinib, baseline testing in Table 2 applies to medium or high CV risk. During treatment, check electrolytes Quarterly to 6-monthly with imatinib and Monthly to 6-monthly with dasatinib, nilotinib, bosutinib or ponatinib, with frequency dependent on CV risk.",
+    "target_population": "Patients receiving imatinib, dasatinib, nilotinib, bosutinib or ponatinib, with the stated risk restriction for baseline dasatinib testing.",
+    "duration": "Before and during treatment."
+   },
+   {
+    "type": "Symptom-directed CV investigations",
+    "recommendation": "Measure BNP, NT-proBNP and/or troponins for CV/respiratory symptoms or comorbidities; use Doppler ultrasonography and echocardiography for CV symptoms or comorbidities, chest X-ray for respiratory symptoms or comorbidities, and coronary angiography when advised by cardiology.",
+    "target_population": "Patients with relevant symptoms or comorbidities undergoing TKI assessment or surveillance.",
+    "duration": null
+   },
+   {
+    "type": "CV risk factor control",
+    "recommendation": "Optimise hypercholesterolaemia, diabetes mellitus and hypertension. For patients with CV disease receiving dasatinib, nilotinib, bosutinib or ponatinib, the panel recommends a non-HDL cholesterol target of <2.2 mmol/L and cholesterol levels as low as possible. Home blood pressure targets are systolic <135 mmHg and diastolic <85 mmHg. The cited JBS3 guidance gives a non-HDL cholesterol target of <2.5 mmol/L for patients with CV disease.",
+    "target_population": "Patients with identified CV risk factors; the panel's lipid target applies to patients with CV disease receiving dasatinib, nilotinib, bosutinib or ponatinib.",
+    "duration": null
+   },
+   {
+    "type": "Secondary prevention",
+    "recommendation": "The cited BSH recommendations advise secondary prevention for patients with previous CV events receiving any TKI.",
+    "target_population": "Patients receiving TKIs who have a history of CV events.",
+    "duration": null
+   },
+   {
+    "type": "Medication interaction assessment",
+    "recommendation": "Consider both beneficial and harmful effects of concomitant medications. A concomitant CYP450 inhibitor may slow TKI metabolism, increase exposure and potentially increase adverse-effect likelihood and/or severity; alternative treatments may need consideration. When prescribing statins, avoid interactions with the specific TKI regimen.",
+    "target_population": "Patients receiving TKIs together with concomitant medications, particularly CYP450 inhibitors or statins.",
+    "duration": null
+   },
+   {
+    "type": "TKI selection",
+    "recommendation": "Choose treatment using CV risk, non-CV comorbidities and mutational status. The panel identified no particular CV condition or CV disease history that would lead it to advise against imatinib. For other TKIs, assess risks and benefits in the context of relevant CV disease and competing CML treatment requirements.",
+    "target_population": "Patients with CML undergoing TKI selection or a treatment change.",
+    "duration": null
+   },
+   {
+    "type": "Dose-related CV precautions",
+    "recommendation": "The cited ELN recommendations advise caution with nilotinib dosage >300 mg twice daily. For ponatinib, they advise considering a starting dose <45 mg daily, except with T315I mutation, compound mutations or advanced phase CML, and controlling AOE risk factors.",
+    "target_population": "Patients considered for nilotinib or ponatinib, subject to the stated ponatinib exceptions.",
+    "duration": null
+   },
+   {
+    "type": "Electrolyte and QT precautions",
+    "recommendation": "The cited ESMO recommendations advise restoring potassium and magnesium to appropriate serum levels before TKIs. The cited NCCN recommendations advise correcting electrolyte abnormalities and avoiding QT-prolonging drugs before nilotinib.",
+    "target_population": "Patients starting TKIs; the QT-related NCCN precautions specifically concern nilotinib.",
+    "duration": "Before treatment initiation."
+   },
+   {
+    "type": "Baseline CV risk communication",
+    "recommendation": "The cited HFA-ICOS position statement recommends documenting baseline CV risk, having it reviewed by the treating oncologist or haemato-oncologist, and communicating it to the patient and primary care physician so that modifiable risks can be addressed.",
+    "target_population": "Patients scheduled for potentially cardiotoxic oncology treatments, including TKIs.",
+    "duration": "At baseline."
+   }
+  ],
+  "infection_management": []
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Patients being considered for or receiving imatinib, irrespective of treatment line.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider the patient's CV risk, non-CV comorbidities, mutational status and concomitant medicines when selecting treatment.",
+    "The panel identified no particular CV condition or history of CV disease that would itself lead them to advise against imatinib.",
+    "Formal baseline CV risk assessment is not necessarily required before imatinib, unlike the panel's approach to second- and third-generation TKIs."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "imatinib",
+     "evidence_level": null,
+     "summary": "An available TKI option for which the panel did not identify a CV-specific reason to avoid treatment.",
+     "conditions_for_use": "Treatment selection must still account for non-CV comorbidities and other individual considerations."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "imatinib",
+     "reason": "The document identifies renal impairment as a condition that would preclude its use."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Before treatment",
+     "method": "Electrolytes.",
+     "interpretation": null
+    },
+    {
+     "timepoint": "Quarterly to 6-monthly",
+     "method": "Electrolytes.",
+     "interpretation": "Adjust monitoring to the patient's medical history and clinical circumstances."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "The absence of a CV-specific restriction does not establish imatinib as the preferred treatment for every patient. The BSH recommendations summarised in the document advise blood pressure monitoring with imatinib only when clinically indicated.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Patients being considered for or receiving dasatinib, irrespective of treatment line.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Perform baseline CV screening and interpret risk factors together rather than in isolation.",
+    "Undertake an individual risk/benefit assessment and/or additional monitoring for heart failure or LV dysfunction, pulmonary disease/PAH, pleural effusion, or QT prolongation/arrhythmia.",
+    "For high CV risk, involve a multidisciplinary team including the haematologist, cardiologist and vascular surgeon.",
+    "Check cardiac biomarkers for CV/respiratory symptoms or comorbidities, obtain Doppler ultrasonography for CV symptoms or comorbidities, chest X-ray for respiratory symptoms or comorbidities, and echocardiography for CV symptoms or comorbidities. Perform coronary angiography if cardiology advises it."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "dasatinib",
+     "evidence_level": null,
+     "summary": "A TKI option requiring baseline CV assessment and subsequent monitoring tailored to its safety profile and the patient's risk.",
+     "conditions_for_use": "Account for relevant cardiac, pulmonary and pleural comorbidities when weighing treatment benefits and risks."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Before treatment",
+     "method": "Blood pressure and electrocardiogram; cholesterol/lipids for high CV risk; electrolytes for medium or high CV risk.",
+     "interpretation": "Use findings to establish baseline risk and determine whether specialist assessment or additional investigations are needed."
+    },
+    {
+     "timepoint": "Monthly to 6-monthly",
+     "method": "Blood pressure and electrolytes.",
+     "interpretation": "Choose the approximate frequency according to CV risk, medical history and symptoms."
+    },
+    {
+     "timepoint": "Quarterly to 6-monthly",
+     "method": "Cholesterol/lipids in patients with high CV risk.",
+     "interpretation": "The panel included this monitoring after group discussion despite the survey consensus threshold not being reached."
+    }
+   ],
+   "supportive_care": [
+    "Optimise identified hypercholesterolaemia, diabetes mellitus and hypertension.",
+    "For patients with CV disease, aim for non-HDL cholesterol <2.2 mmol/L and keep cholesterol as low as possible.",
+    "Use home blood pressure targets of systolic <135 mmHg and diastolic <85 mmHg.",
+    "Check for interactions between statins and the specific TKI.",
+    "Provide structured, regular follow-up with primary care participation."
+   ],
+   "special_considerations": "The panel's inclusion of QT prolongation/arrhythmia and baseline cholesterol/lipid testing in high-risk patients followed group discussion rather than achievement of the survey consensus threshold. The ESC guidance cited in the document recommends baseline echocardiography before dasatinib; most panellists did not support routine use, although the cardiologists did.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Patients being considered for or receiving nilotinib, irrespective of treatment line.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Perform formal baseline CV assessment and tailor investigations and follow-up to baseline risk.",
+    "Undertake risk/benefit assessment and/or monitoring for poorly controlled hypertension, QT prolongation/arrhythmia, angina/coronary artery disease, previous arterial thrombotic events including MI, POAD, stroke/TIA and PCI/stent, or QRISK ≥20%.",
+    "Involve a multidisciplinary team for patients with high CV risk.",
+    "The cited ELN recommendations call for caution with nilotinib dosage >300 mg twice daily.",
+    "The cited NCCN recommendations advise avoiding drugs that prolong the QT interval, correcting electrolyte abnormalities before treatment, identifying and controlling CV risk factors, assessing pre-existing PAOD and referring patients with CV risk factors to cardiology."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "nilotinib",
+     "evidence_level": null,
+     "summary": "A TKI option whose use should be informed by CV risk, vascular history, QT-related risk and other treatment considerations.",
+     "conditions_for_use": "Use an individual risk/benefit assessment in patients with the specified CV conditions or disease history."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "nilotinib",
+     "reason": "The NCCN recommendations summarised in the document advise permanent discontinuation if PAOD is confirmed."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Before treatment",
+     "method": "Blood pressure, HbA1c/fasting glucose, cholesterol/lipids, electrolytes and electrocardiogram.",
+     "interpretation": "Establish baseline CV risk and address detected abnormalities."
+    },
+    {
+     "timepoint": "Monthly to 6-monthly",
+     "method": "Blood pressure and electrolytes.",
+     "interpretation": "Individualise frequency according to CV risk, medical history and symptoms."
+    },
+    {
+     "timepoint": "Quarterly to 6-monthly",
+     "method": "HbA1c/fasting glucose and cholesterol/lipids; electrocardiogram for medium or high CV risk.",
+     "interpretation": "Use results to identify emerging metabolic or cardiac abnormalities. The cited NCCN guidance includes dose reduction to manage QT prolongation."
+    }
+   ],
+   "supportive_care": [
+    "Optimise hypercholesterolaemia, diabetes mellitus and hypertension.",
+    "For patients with CV disease, aim for non-HDL cholesterol <2.2 mmol/L and keep cholesterol as low as possible.",
+    "Use home blood pressure targets of systolic <135 mmHg and diastolic <85 mmHg.",
+    "Avoid clinically relevant statin–TKI interactions.",
+    "Arrange structured, regular follow-up involving primary care."
+   ],
+   "special_considerations": "The cited ESMO recommendations advise caution in patients with CV risk factors and thorough intervention to address those factors.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Patients being considered for or receiving bosutinib, irrespective of treatment line.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Perform formal baseline CV assessment and adjust investigations and monitoring to the patient's risk and symptoms.",
+    "Consider risk/benefit assessment and/or monitoring for QT prolongation/arrhythmia and pleural effusion.",
+    "Use multidisciplinary assessment involving haematology, cardiology and vascular surgery for high CV risk."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "bosutinib",
+     "evidence_level": null,
+     "summary": "A TKI option requiring baseline CV screening and risk-adapted surveillance.",
+     "conditions_for_use": "Consider the patient's CV and non-CV comorbidities, mutation profile and concomitant treatment."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Before treatment",
+     "method": "Blood pressure, electrolytes and electrocardiogram; cholesterol/lipids for high CV risk.",
+     "interpretation": "Use abnormalities to guide risk management and additional assessment."
+    },
+    {
+     "timepoint": "Monthly to 6-monthly",
+     "method": "Blood pressure and electrolytes.",
+     "interpretation": "Tailor approximate intervals to CV risk, medical history and symptoms."
+    },
+    {
+     "timepoint": "Quarterly to 6-monthly",
+     "method": "Cholesterol/lipids for high CV risk.",
+     "interpretation": "Monitor for abnormalities requiring risk-factor management."
+    }
+   ],
+   "supportive_care": [
+    "Optimise hypercholesterolaemia, diabetes mellitus and hypertension.",
+    "For patients with CV disease, aim for non-HDL cholesterol <2.2 mmol/L and keep cholesterol as low as possible.",
+    "Use home blood pressure targets of systolic <135 mmHg and diastolic <85 mmHg.",
+    "Check for statin–TKI interactions.",
+    "Maintain structured, regular follow-up with primary care involvement."
+   ],
+   "special_considerations": "The inclusion of QT prolongation/arrhythmia and pleural effusion as considerations followed group discussion despite the survey consensus threshold not being reached.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Patients being considered for or receiving ponatinib.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Perform formal baseline CV assessment and control modifiable CV risk factors.",
+    "Undertake risk/benefit assessment and/or monitoring for poorly controlled hypertension, QT prolongation/arrhythmia, angina/coronary artery disease, arterial thrombotic events including MI, POAD, stroke/TIA and PCI/stent, heart failure or LV dysfunction, pulmonary disease/PAH, or QRISK ≥20%.",
+    "For first-line treatment, the panel also identified QRISK ≥10% as requiring risk/benefit assessment and/or monitoring.",
+    "Involve haematology, cardiology and vascular surgery for high CV risk.",
+    "The ELN recommendations cited in the document advise considering a starting dose <45 mg daily except in patients with T315I mutation, compound mutations or advanced phase CML.",
+    "The cited NCCN recommendations advise immediate interruption or cessation for vascular occlusion and for new or worsening heart failure."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "ponatinib",
+     "evidence_level": null,
+     "summary": "A TKI option requiring careful assessment of vascular and cardiac risk, with ongoing surveillance.",
+     "conditions_for_use": "Balance CV risk against CML disease status, mutation-related treatment constraints and other comorbidities."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Before treatment",
+     "method": "Blood pressure, HbA1c/fasting glucose, cholesterol/lipids, electrolytes and electrocardiogram.",
+     "interpretation": "Identify abnormalities and determine the need for additional investigations and specialist input."
+    },
+    {
+     "timepoint": "Monthly to quarterly",
+     "method": "Blood pressure.",
+     "interpretation": "Adjust approximate frequency according to CV risk."
+    },
+    {
+     "timepoint": "Quarterly to 6-monthly",
+     "method": "HbA1c/fasting glucose for medium or high CV risk.",
+     "interpretation": "Identify metabolic abnormalities requiring management."
+    },
+    {
+     "timepoint": "Monthly to 6-monthly",
+     "method": "Cholesterol/lipids and electrolytes.",
+     "interpretation": "Individualise surveillance to CV risk, medical history and symptoms."
+    },
+    {
+     "timepoint": "During treatment",
+     "method": "Surveillance for hypertension, arterial occlusive or thromboembolic events and reduced cardiac function, as advised by the cited NCCN recommendations.",
+     "interpretation": "Vascular occlusion or new or worsening heart failure requires immediate interruption or cessation under the cited NCCN guidance."
+    }
+   ],
+   "supportive_care": [
+    "Control risk factors for arterial occlusive events.",
+    "Optimise hypercholesterolaemia, diabetes mellitus and hypertension.",
+    "For patients with CV disease, aim for non-HDL cholesterol <2.2 mmol/L and keep cholesterol as low as possible.",
+    "Use home blood pressure targets of systolic <135 mmHg and diastolic <85 mmHg.",
+    "Check statin–TKI interactions and provide structured follow-up with primary care involvement."
+   ],
+   "special_considerations": "The panel included pulmonary disease/PAH after group discussion rather than achievement of the survey consensus threshold. The cited ELN lower-dose starting strategy was described as being evaluated in the ongoing phase 2 OPTIC study.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Women who wish to conceive.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "A second-generation TKI may be preferred to imatinib to obtain a faster and deeper remission, potentially allowing treatment to be stopped earlier.",
+    "Retain an individual assessment of CV risk, other comorbidities and mutation-related treatment constraints."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "second-generation TKI",
+     "evidence_level": null,
+     "summary": "May be favoured over imatinib when the goal is a faster and deeper remission before a planned conception.",
+     "conditions_for_use": "Women wishing to conceive, with the potential aim of earlier treatment cessation."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document presents earlier cessation as a potential consequence of a faster and deeper remission, not as a guaranteed outcome.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "chronic myeloid leukaemia",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients with resistance and the T315I mutation.",
+   "biomarker_condition": "T315I",
+   "decision_rules": [
+    "Use mutation status to determine the available treatment options.",
+    "The document identifies ponatinib as the only efficacious TKI for patients with T315I.",
+    "Balance the mutation-driven treatment requirement against CV risk and arrange appropriate specialist risk management and surveillance."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ponatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The document identifies this as the only efficacious TKI option for T315I-mutated disease.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Address modifiable CV risk factors and involve cardiology when CV risk or events require specialist management."
+   ],
+   "special_considerations": "Mutation-related restrictions may prevent switching to another TKI after a CV event.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Patients without notable mutations who require sequential TKI treatment.",
+   "biomarker_condition": "No notable mutations.",
+   "decision_rules": [
+    "A first-generation TKI may be followed, as needed, by a second-generation TKI and then a third-generation TKI.",
+    "Maintain close assessment of both treatment efficacy and safety during the sequence.",
+    "Reassess CV risk, non-CV comorbidities and concomitant medications when choosing each treatment."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "first-generation TKI",
+     "evidence_level": null,
+     "summary": "May be used as the initial component of the treatment sequence described for patients without notable mutations.",
+     "conditions_for_use": "Select according to individual disease and comorbidity considerations."
+    },
+    {
+     "name": "second-generation TKI",
+     "evidence_level": null,
+     "summary": "May follow a first-generation TKI when further treatment is needed.",
+     "conditions_for_use": "Use as needed, with close efficacy and safety monitoring."
+    },
+    {
+     "name": "third-generation TKI",
+     "evidence_level": null,
+     "summary": "May follow a second-generation TKI when further treatment is needed.",
+     "conditions_for_use": "Use as needed, with close efficacy and safety monitoring."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Throughout sequential treatment",
+     "method": "Close monitoring of efficacy and safety.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Patients with high-risk disease, including an additional chromosomal abnormality at diagnosis, or patients starting later treatment lines.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "CML disease status may outweigh CV risk and alter the treatment risk/benefit balance.",
+    "Consider mutation-related limitations alongside CV and non-CV comorbidities rather than selecting treatment on CV risk alone."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document does not designate a particular TKI as preferred for this entire population.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Patients receiving a TKI who develop concerning CV monitoring findings or a CV adverse event.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider dose interruption, discontinuation or switching when CV monitoring identifies concerning findings.",
+    "Determine treatment changes through multidisciplinary discussion, considering event type and severity, the particular TKI and CML disease status.",
+    "Refer to cardiology for new symptoms, increased cardiac biomarkers, or new electrocardiogram or echocardiographic abnormalities.",
+    "Seek a vascular surgical opinion for abnormal Doppler ultrasonography.",
+    "Provide access to cardio-oncology services for patients with CV comorbidities or a CV event."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "When cardiac biomarkers are elevated",
+     "method": "Natriuretic peptides and troponins.",
+     "interpretation": "Any elevation is concerning. NT-proBNP >400 pg/mL, BNP >100 ng/L or troponins >ULN are triggers to consider TKI interruption, discontinuation or switching, with cardiology referral."
+    },
+    {
+     "timepoint": "When angiography identifies vascular disease",
+     "method": "Angiogram.",
+     "interpretation": "Significant atheroma/stenosis or symptomatic disease is concerning, particularly with dasatinib, nilotinib or ponatinib, and warrants cardiology referral."
+    },
+    {
+     "timepoint": "When Doppler imaging is abnormal",
+     "method": "Doppler imaging.",
+     "interpretation": "Atheroma/stenosis during nilotinib or ponatinib may require interruption, discontinuation or switching. Carotid stenosis requires management and a vascular surgical opinion but does not necessarily require TKI dose adjustment."
+    },
+    {
+     "timepoint": "When chest imaging identifies an abnormality",
+     "method": "Chest X-ray.",
+     "interpretation": "Pleural effusion is concerning, especially during dasatinib."
+    },
+    {
+     "timepoint": "When echocardiography identifies an abnormality",
+     "method": "Echocardiogram.",
+     "interpretation": "Refer to cardiology for new or significant abnormalities, including reduced LV function such as LVEF <50% or reduction >10%, PAH with peak systolic TR velocity >2.8 m/s corresponding to estimated PASP of 35 mmHg, or cardiomyopathy."
+    },
+    {
+     "timepoint": "When peripheral arterial assessment is concerning",
+     "method": "ABPI.",
+     "interpretation": "The document lists mild <0.9 and severe <0.4; obtain a vascular surgical opinion when these findings are present."
+    }
+   ],
+   "supportive_care": [
+    "Convene multidisciplinary review involving the haematologist, cardiologist and vascular surgeon.",
+    "Continue individualised CV risk-factor management."
+   ],
+   "special_considerations": "Concerning findings prompt consideration of treatment changes rather than an automatic requirement to discontinue every TKI.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Patients who experience an AOE while receiving a pro-atherogenic TKI.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "An alternative TKI would most likely be sought after an AOE during a pro-atherogenic TKI.",
+    "If no alternative is available, for example because of a specific mutation profile, cardiology referral is required for assessment, risk management and monitoring.",
+    "Refer urgently to a vascular surgeon for carotid or lower limb arterial occlusion.",
+    "Balance CV and haematological risks through multidisciplinary decision-making."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "alternative TKI",
+     "evidence_level": null,
+     "summary": "A change of TKI would most likely be pursued after an AOE associated with treatment using a pro-atherogenic TKI.",
+     "conditions_for_use": "An alternative must be compatible with the patient's mutation profile and CML treatment requirements."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After an AOE when no alternative TKI is available",
+     "method": "Cardiology assessment and ongoing monitoring.",
+     "interpretation": "Use specialist findings to guide risk management and individualised treatment decisions."
+    }
+   ],
+   "supportive_care": [
+    "Arrange urgent vascular surgical assessment for carotid or lower limb arterial occlusion."
+   ],
+   "special_considerations": "The panel does not require universal discontinuation after an AOE; decisions depend on event severity, the TKI and the CML disease state.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "chronic myeloid leukaemia",
+   "setting": null,
+   "patient_population": "Patients receiving concomitant medicines that may interact with a TKI.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider both beneficial and harmful effects of concomitant medicines during TKI selection.",
+    "A concomitant CYP450 inhibitor may slow TKI metabolism, increase exposure and potentially increase the likelihood and/or severity of adverse effects; alternative treatment may need to be considered.",
+    "Check for interactions between statins and the particular TKI regimen."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The cited observation that statin therapy combined with TKIs may increase deep molecular response does not constitute a recommendation to add statins for that purpose.",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": [
+   "cardiovascular",
+   "chronic myeloid leukaemia",
+   "consensus",
+   "tyrosine kinase inhibitor"
+  ]
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "chronic myeloid leukaemia",
+   "synonyms": [
+    "CML"
+   ],
+   "description": "TKIs are the principal treatment for CML. This consensus addresses cardiovascular risk assessment, surveillance and management during treatment, with decisions balancing cardiovascular safety against control of CML.",
+   "epidemiology": "CML incidence peaks at 70–74 years of age. Comorbidities are present in 56% of newly diagnosed patients, most commonly hypertension, other CV disorders and diabetes. Comorbidities at diagnosis correlate strongly with poorer overall survival. A US real-world analysis of 1639 patients reported CV conditions in 33.0% and CV risk factors in 77.7% at 5 years after diagnosis. At 1 year, standardized prevalence rates were significantly higher than in the general US adult population by factors of 1.3–3.5 times for CV conditions and by 20%–40% for hypertension, diabetes and obesity (p < .001).",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "CV history and lifestyle assessment",
+     "purpose": "Establish baseline CV risk in conjunction with comorbidities and the selected TKI's safety profile.",
+     "when_indicated": "Before dasatinib, nilotinib, bosutinib or ponatinib, regardless of treatment line; formal assessment is not necessarily required before imatinib.",
+     "interpretation": "Assess risk factors together, including age, atherogenic factors, previous CV disease and family history. Incorporate relevant factors omitted from a risk calculator."
+    },
+    {
+     "test": "Blood pressure",
+     "purpose": "Identify hypertension and establish a baseline for surveillance.",
+     "when_indicated": "Before dasatinib, nilotinib, bosutinib or ponatinib.",
+     "interpretation": "Poorly controlled hypertension warrants risk/benefit assessment and/or monitoring with nilotinib or ponatinib."
+    },
+    {
+     "test": "HbA1c/fasting glucose",
+     "purpose": "Evaluate glycaemic risk.",
+     "when_indicated": "Before nilotinib or ponatinib.",
+     "interpretation": "Consider results alongside other CV risk factors."
+    },
+    {
+     "test": "Cholesterol/lipids",
+     "purpose": "Assess lipid-related CV risk.",
+     "when_indicated": "Before nilotinib or ponatinib; before dasatinib or bosutinib in patients with high CV risk. The dasatinib recommendation was added through group discussion.",
+     "interpretation": "Abnormal results contribute to CV risk assessment and require appropriate risk-factor control."
+    },
+    {
+     "test": "Electrolytes",
+     "purpose": "Identify electrolyte abnormalities relevant to treatment safety.",
+     "when_indicated": "Before imatinib, nilotinib, bosutinib or ponatinib; before dasatinib in patients with medium or high CV risk.",
+     "interpretation": "The cited ESMO recommendations advise potassium and magnesium repletion before treatment; the cited NCCN recommendations advise correcting electrolyte abnormalities before nilotinib."
+    },
+    {
+     "test": "Electrocardiogram",
+     "purpose": "Assess cardiac electrical abnormalities, including QT-related risk.",
+     "when_indicated": "Before dasatinib, nilotinib, bosutinib or ponatinib.",
+     "interpretation": "New abnormalities during treatment warrant cardiology referral."
+    },
+    {
+     "test": "BNP, NT-proBNP and/or troponins",
+     "purpose": "Investigate possible cardiac involvement.",
+     "when_indicated": "In patients with CV/respiratory symptoms or comorbidities.",
+     "interpretation": "Any increase is concerning. NT-proBNP >400 pg/mL, BNP >100 ng/L or troponins >ULN are triggers to consider TKI interruption, discontinuation or switching and to refer to cardiology."
+    },
+    {
+     "test": "Doppler ultrasonography",
+     "purpose": "Assess vascular disease.",
+     "when_indicated": "With CV symptoms or comorbidities; additional peripheral vascular assessment may be appropriate according to CV risk and drug administration.",
+     "interpretation": "Atheroma/stenosis during nilotinib or ponatinib may require interruption, discontinuation or switching. Abnormal findings warrant vascular surgical assessment."
+    },
+    {
+     "test": "Chest X-ray",
+     "purpose": "Investigate respiratory disease, including pleural effusion.",
+     "when_indicated": "With respiratory symptoms or comorbidities.",
+     "interpretation": "Pleural effusion is a concerning finding, particularly during dasatinib treatment."
+    },
+    {
+     "test": "Echocardiography",
+     "purpose": "Assess cardiac structure and function.",
+     "when_indicated": "With CV symptoms or comorbidities. The cited ESC guidance recommends baseline testing before dasatinib, although this was not supported by a majority of the panel.",
+     "interpretation": "New or significant abnormalities warrant cardiology referral, including LVEF <50% or reduction >10%, PAH with peak systolic TR velocity >2.8 m/s corresponding to an estimated PASP of 35 mmHg, or cardiomyopathy."
+    },
+    {
+     "test": "Coronary angiography",
+     "purpose": "Evaluate coronary vascular disease.",
+     "when_indicated": "When advised by cardiology.",
+     "interpretation": "Significant atheroma/stenosis or symptomatic disease is concerning, particularly with dasatinib/nilotinib/ponatinib, and warrants cardiology referral."
+    },
+    {
+     "test": "ABPI",
+     "purpose": "Assess peripheral arterial disease.",
+     "when_indicated": null,
+     "interpretation": "The document lists mild <0.9 and severe <0.4 as concerning findings requiring vascular surgical opinion."
+    },
+    {
+     "test": "Physical examination",
+     "purpose": "Provide baseline CV assessment.",
+     "when_indicated": "The cited ESC recommendations include examination before dasatinib, nilotinib, bosutinib and ponatinib and during monitoring.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "T315I",
+     "technique": null,
+     "clinical_significance": "The document identifies ponatinib as the only efficacious TKI for patients with this mutation. The cited ELN advice exempts these patients from consideration of a starting dose <45 mg daily."
+    },
+    {
+     "marker": "compound mutations",
+     "technique": null,
+     "clinical_significance": "The cited ELN advice exempts patients with compound mutations from consideration of a ponatinib starting dose <45 mg daily."
+    },
+    {
+     "marker": "additional chromosomal abnormality",
+     "technique": null,
+     "clinical_significance": "An abnormality at diagnosis is given as an example of high-risk disease in which CML-related risk may outweigh CV risk when selecting treatment."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": "The cited ELN recommendation exempts advanced phase CML from consideration of a ponatinib starting dose <45 mg daily."
+   },
+   "prognostic_tools": [
+    {
+     "name": "HFA-ICOS risk proforma",
+     "components": [
+      "Weighted combinations of CV risk parameters"
+     ],
+     "risk_groups": [
+      {
+       "group": "Low CV risk",
+       "criteria": "No medium-high risk parameters or risk score 0–1.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Medium CV risk",
+       "criteria": "Any medium risk parameters without high/very high parameters, or risk score 2–4.",
+       "expected_outcome": null
+      },
+      {
+       "group": "High CV risk",
+       "criteria": "Any high/very high risk parameters or risk score ≥5.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "The TKI proforma was developed using CML patient data and may provide an accurate estimate of CV risk in this population. The cited HFA-ICOS statement recommends recording the risk category, obtaining review by the treating oncologist or haemato-oncologist, and communicating it to the patient and primary care physician."
+    },
+    {
+     "name": "QRISK3",
+     "components": [
+      "Weighted combinations of CV risk factors"
+     ],
+     "risk_groups": [
+      {
+       "group": "Low CV risk",
+       "criteria": "QRISK3 <10%.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Medium CV risk",
+       "criteria": "QRISK3 10%–20%.",
+       "expected_outcome": null
+      },
+      {
+       "group": "High CV risk",
+       "criteria": "QRISK3 >20%.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Most panellists used these thresholds. QRISK3 was developed from more than 7 million general practice patients and is likely to be broadly representative. Risk estimates should be adjusted for relevant factors absent from the tool, and assessment should be consistent and reproducible between clinicians."
+    },
+    {
+     "name": "Techniques and definitions used by panellists to define CV risk level",
+     "components": [
+      "Previous CV history and family history",
+      "Active atherogenic risk factors",
+      "HbA1c and lipid profile/cholesterol",
+      "Coronary or peripheral arterial symptoms or abnormalities",
+      "HFA-ICOS risk proforma",
+      "QRISK3"
+     ],
+     "risk_groups": [
+      {
+       "group": "Low CV risk",
+       "criteria": "Features listed include no previous CV history, no active atherogenic risk factors, normal HbA1c (e.g., <4.5%), normal lipid profile/cholesterol (e.g., Total-C/HDL-C <4), and no coronary or peripheral arterial symptoms or abnormalities.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Medium CV risk",
+       "criteria": "Features listed include some CV or family history, a single active atherogenic risk factor such as poorly controlled hypertension, diabetes or smoking, normal or moderately elevated biochemistry (e.g., HbA1c 4.5–6%, Total-C/HDL-C 4–6), or mild/asymptomatic CV disease or primary prevention medication.",
+       "expected_outcome": null
+      },
+      {
+       "group": "High CV risk",
+       "criteria": "Features listed include previous CV disease, more than one active atherogenic risk factor such as diabetes (e.g., HbA1c >6%) or poorly controlled hypertension, abnormal lipid profile/cholesterol (e.g., TotalC/HDL-C >6), or coronary or peripheral arterial symptoms or abnormalities.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Each technique was selected by ≥1 panellist. Panellists assigned medium or high risk when ≥1 relevant factors applied; these are reported approaches rather than a separately validated score."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Use structured, regular follow-up and adapt surveillance to TKI, baseline CV risk, medical history and symptoms. Approximate Table 2 intervals are: imatinib, electrolytes Quarterly to 6-monthly; dasatinib, blood pressure and electrolytes Monthly to 6-monthly and cholesterol/lipids Quarterly to 6-monthly in high-risk patients, with lipid testing agreed through group discussion; nilotinib, blood pressure and electrolytes Monthly to 6-monthly, HbA1c/fasting glucose and cholesterol/lipids Quarterly to 6-monthly, and Electrocardiogram Quarterly to 6-monthly in medium- or high-risk patients; bosutinib, blood pressure and electrolytes Monthly to 6-monthly and cholesterol/lipids Quarterly to 6-monthly in high-risk patients; ponatinib, blood pressure Monthly to quarterly, cholesterol/lipids and electrolytes Monthly to 6-monthly, and HbA1c/fasting glucose Quarterly to 6-monthly in medium- or high-risk patients.",
+    "recommended_tests": [
+     "Blood pressure",
+     "HbA1c/fasting glucose",
+     "Cholesterol/lipids",
+     "Electrolytes",
+     "Electrocardiogram",
+     "Cardiac biomarkers when clinically indicated",
+     "Doppler ultrasonography when clinically indicated",
+     "Chest X-ray when clinically indicated",
+     "Echocardiography when clinically indicated",
+     "Coronary angiography when advised by cardiology"
+    ],
+    "long_term_effects": [
+     "CV adverse events, including arterial occlusive events and/or peripheral arterial occlusive disease, associated with second- or third-generation TKIs",
+     "Pleural effusion and pulmonary hypertension associated with dasatinib",
+     "CV events and elevations in blood cholesterol and glucose reported with nilotinib"
+    ],
+    "survivorship_notes": "Most patients can now have life expectancy approaching that of the general population. Prolonged treatment makes management of underlying CV comorbidities and treatment-related adverse events important. Primary care should contribute to surveillance and risk-factor control. High-risk patients and those experiencing CV events should receive multidisciplinary assessment, with TKI decisions balancing CV and haematological risks."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "hypertension",
+   "synonyms": [],
+   "description": "Hypertension is a common comorbidity in newly diagnosed CML and a modifiable CV risk factor during TKI treatment.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Blood pressure",
+     "purpose": "Identify and monitor elevated blood pressure.",
+     "when_indicated": "Before and during second- or third-generation TKI treatment, with frequency tailored to CV risk.",
+     "interpretation": "Poorly controlled hypertension warrants risk/benefit analysis and/or monitoring with nilotinib or ponatinib."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Table 2 lists blood pressure monitoring Monthly to 6-monthly for dasatinib, nilotinib and bosutinib and Monthly to quarterly for ponatinib, with frequency dependent on CV risk.",
+    "recommended_tests": [
+     "Blood pressure"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Optimal control is recommended. Home blood pressure targets are systolic <135 mmHg and diastolic <85 mmHg."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "hypercholesterolaemia",
+   "synonyms": [],
+   "description": "Elevated cholesterol is a modifiable CV risk factor requiring control during CML treatment.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Cholesterol/lipids",
+     "purpose": "Assess lipid-related CV risk and guide its management.",
+     "when_indicated": "Before nilotinib or ponatinib and in high-CV-risk patients before dasatinib or bosutinib.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Table 2 lists cholesterol/lipid monitoring Quarterly to 6-monthly with nilotinib, Quarterly to 6-monthly in high-risk patients receiving dasatinib or bosutinib, and Monthly to 6-monthly with ponatinib. The dasatinib recommendation was agreed through group discussion.",
+    "recommended_tests": [
+     "Cholesterol/lipids"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Optimal control is recommended. For patients with CV disease receiving dasatinib, nilotinib, bosutinib or ponatinib, the panel recommends keeping cholesterol as low as possible with a non-HDL cholesterol target of <2.2 mmol/L. The cited JBS3 target for patients with CV disease is <2.5 mmol/L. Avoid interactions between statins and the specific TKI regimen."
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "diabetes mellitus",
+   "synonyms": [
+    "diabetes"
+   ],
+   "description": "Diabetes is among the common comorbidities at CML diagnosis and contributes to CV risk.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "HbA1c/fasting glucose",
+     "purpose": "Assess glycaemic status as part of CV risk evaluation.",
+     "when_indicated": "Before nilotinib or ponatinib.",
+     "interpretation": "The panel's CV risk classification uses HbA1c results as risk indicators; these are not presented as diagnostic criteria for diabetes."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Table 2 lists HbA1c/fasting glucose monitoring Quarterly to 6-monthly with nilotinib and Quarterly to 6-monthly in medium- or high-CV-risk patients receiving ponatinib.",
+    "recommended_tests": [
+     "HbA1c/fasting glucose"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Optimal control is recommended when diabetes mellitus is identified."
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "Angina/coronary artery disease",
+   "synonyms": [],
+   "description": "Pre-existing angina or coronary artery disease requires risk/benefit analysis and/or monitoring when nilotinib or ponatinib is considered.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Coronary angiography",
+     "purpose": "Evaluate coronary disease when advised by cardiology.",
+     "when_indicated": "On cardiology advice.",
+     "interpretation": "Significant atheroma/stenosis or symptomatic disease is concerning, particularly during dasatinib/nilotinib/ponatinib, and warrants cardiology referral and consideration of TKI interruption, discontinuation or switching."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Patients with pre-existing CV disease should receive additional investigations and cardiology or vascular specialist involvement to support treatment decisions and reduce ongoing risk."
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "arterial occlusive events",
+   "synonyms": [
+    "AOEs"
+   ],
+   "description": "AOEs are among the CV complications associated with second- or third-generation TKIs. An event during a pro-atherogenic TKI would usually prompt a search for an alternative TKI.",
+   "epidemiology": "At 3-year follow-up in ENESTnd, AOEs occurred in 7/556 patients receiving nilotinib and 0/280 receiving imatinib. At 5-year follow-up in the ponatinib PACE study of previously treated CML, cumulative AOE incidence was 31%; exposure-adjusted incidence of new AOEs was 15.8 and 4.9 per 100 patient-years in Years 1 and 5, respectively. The document cautions that the pivotal TKI trials were not powered to assess CV adverse events adequately.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Angiogram",
+     "purpose": "Identify significant atheroma progression or new arterial stenosis.",
+     "when_indicated": "When advised by cardiology.",
+     "interpretation": "Significant atheroma/stenosis or symptomatic disease may prompt consideration of TKI interruption, discontinuation or switching."
+    },
+    {
+     "test": "Doppler ultrasonography",
+     "purpose": "Evaluate arterial atheroma or stenosis.",
+     "when_indicated": "With CV symptoms or comorbidities.",
+     "interpretation": "Atheroma/stenosis with nilotinib or ponatinib may require TKI interruption, discontinuation or switching. Carotid stenosis requires management and vascular surgical opinion but does not necessarily require TKI dose adjustment."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Management should involve haematology, cardiology and vascular surgery. TKI decisions depend on event severity, the specific drug and CML status. If no alternative TKI is available, cardiology assessment, risk management and monitoring are required. Carotid or lower limb arterial occlusion requires urgent vascular surgical referral."
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "peripheral arterial occlusive disease",
+   "synonyms": [
+    "PAOD",
+    "peripheral occlusive arterial disease",
+    "POAD"
+   ],
+   "description": "Peripheral arterial occlusive disease is a vascular complication discussed in relation to second- and third-generation TKIs.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "ABPI",
+     "purpose": "Assess peripheral arterial disease.",
+     "when_indicated": null,
+     "interpretation": "The document identifies mild <0.9 and severe <0.4 as concerning results and recommends vascular surgical opinion."
+    },
+    {
+     "test": "Doppler ultrasonography",
+     "purpose": "Assess arterial atheroma and stenosis.",
+     "when_indicated": "With CV symptoms or comorbidities, or as additional monitoring according to CV risk and drug administration.",
+     "interpretation": "Atheroma/stenosis during nilotinib or ponatinib may require interruption, discontinuation or switching; abnormal Doppler findings warrant vascular surgical assessment."
+    },
+    {
+     "test": "Evaluation for pre-existing PAOD",
+     "purpose": "Identify vascular disease before nilotinib.",
+     "when_indicated": "Before nilotinib according to the cited NCCN recommendations.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "The cited NCCN guidance recommends permanent nilotinib discontinuation if PAOD is confirmed. Pre-existing peripheral vascular disease warrants additional investigation and specialist involvement."
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "Heart failure or LV dysfunction",
+   "synonyms": [],
+   "description": "Heart failure or LV dysfunction warrants risk/benefit analysis and/or monitoring with dasatinib or ponatinib. The cited ESMO guidance advises caution with TKIs in patients with heart failure.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "BNP, NT-proBNP and/or troponins",
+     "purpose": "Assess cardiac abnormalities.",
+     "when_indicated": "With CV/respiratory symptoms or comorbidities.",
+     "interpretation": "Any elevation is concerning; NT-proBNP >400 pg/mL, BNP >100 ng/L or troponins >ULN warrant cardiology referral and consideration of TKI interruption, discontinuation or switching."
+    },
+    {
+     "test": "Echocardiography",
+     "purpose": "Assess LV function and other cardiac abnormalities.",
+     "when_indicated": "With CV symptoms or comorbidities.",
+     "interpretation": "New or significant abnormalities, including LVEF <50% or reduction >10% or cardiomyopathy, warrant cardiology referral and may require TKI modification."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Cardiac biomarkers when clinically indicated",
+     "Echocardiography when clinically indicated"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "The cited NCCN recommendations call for immediate interruption or stopping of ponatinib for new or worsening heart failure. Decisions after a CV event should be multidisciplinary and account for the event, TKI and CML status."
+   }
+  },
+  {
+   "condition_id": "cond_09",
+   "name": "pulmonary arterial hypertension",
+   "synonyms": [
+    "PAH"
+   ],
+   "description": "PAH is a pulmonary vascular condition considered in TKI selection and surveillance. Pulmonary disease/PAH warrants risk/benefit analysis and/or monitoring with dasatinib; the panel also included ponatinib through group discussion.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Echocardiography",
+     "purpose": "Identify pulmonary pressure abnormalities.",
+     "when_indicated": "With CV symptoms or comorbidities. The cited ESC guidance recommends baseline echocardiography before dasatinib, although a majority of the panel did not recommend routine baseline testing.",
+     "interpretation": "Peak systolic TR velocity >2.8 m/s, corresponding to an estimated PASP of 35 mmHg, is listed as a concerning PAH finding requiring cardiology referral and possible TKI interruption, discontinuation or switching."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Echocardiography when clinically indicated"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "New echocardiographic abnormalities warrant cardiology referral. TKI changes should reflect the abnormality's severity and the balance between CV and CML risk."
+   }
+  },
+  {
+   "condition_id": "cond_10",
+   "name": "Pleural effusion",
+   "synonyms": [],
+   "description": "Pleural effusion is a treatment-related complication of particular concern during dasatinib therapy. A history of pleural effusion warrants risk/benefit analysis and/or monitoring with dasatinib; bosutinib was also included through group discussion.",
+   "epidemiology": "At 5-year follow-up in DASISION, pleural effusion occurred in 28% of patients receiving dasatinib versus 0.8% receiving imatinib.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Chest X-ray",
+     "purpose": "Investigate respiratory symptoms or comorbidities and identify pleural effusion.",
+     "when_indicated": "With respiratory symptoms or comorbidities.",
+     "interpretation": "Pleural effusion is a concerning monitoring result, especially during dasatinib, and may require TKI interruption, discontinuation or switching."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Chest X-ray when clinically indicated"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_11",
+   "name": "QT prolongation/ arrhythmia",
+   "synonyms": [],
+   "description": "QT prolongation or arrhythmia warrants risk/benefit analysis and/or monitoring with nilotinib or ponatinib. Dasatinib and bosutinib were included for this consideration through group discussion.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Electrocardiogram",
+     "purpose": "Assess QT interval and cardiac electrical abnormalities.",
+     "when_indicated": "Before dasatinib, nilotinib, bosutinib or ponatinib. The cited NCCN recommendations specifically include QT interval monitoring with nilotinib.",
+     "interpretation": "New abnormalities warrant cardiology referral. The cited NCCN recommendations include nilotinib dose reduction to manage QT prolongation."
+    },
+    {
+     "test": "Electrolytes",
+     "purpose": "Identify abnormalities requiring correction before treatment.",
+     "when_indicated": "Before nilotinib according to the cited NCCN recommendations.",
+     "interpretation": "Correct electrolyte abnormalities before nilotinib. The cited ESMO recommendations advise restoring potassium and magnesium to appropriate serum levels before TKI treatment."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Table 2 recommends Electrocardiogram monitoring Quarterly to 6-monthly in medium- or high-CV-risk patients receiving nilotinib.",
+    "recommended_tests": [
+     "Electrocardiogram",
+     "Electrolytes"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "The cited NCCN recommendations advise avoiding QT-prolonging drugs with nilotinib."
+   }
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Assess baseline CV risk using the patient's comorbidities together with the safety profile of the intended TKI.",
+   "context": "Before TKI treatment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The different TKIs have distinct CV adverse-event profiles.",
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.1 | CV screening and risk stratification",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Use multidisciplinary management for patients at high risk of CV events during TKI therapy. For high-risk patients receiving dasatinib, nilotinib, bosutinib or ponatinib, the recommended MDT includes a haematologist, cardiologist and vascular surgeon.",
+   "context": "The panel acknowledged that arranging MDT meetings for every eligible patient may be difficult.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.1 | CV screening and risk stratification",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Undertake baseline CV screening before dasatinib, nilotinib, bosutinib or ponatinib, regardless of treatment line; such screening is not necessarily required before imatinib. Select the investigations according to the TKI and baseline CV risk.",
+   "context": "This reflects the majority panel recommendation.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Screening requirements reflect the adverse events associated with each TKI.",
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.1 | CV screening and risk stratification",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Choose additional baseline investigations according to symptoms and comorbidities: check BNP, NT-proBNP and/or troponins for CV/respiratory symptoms or comorbidities; use Doppler ultrasonography for CV symptoms or comorbidities, chest X-ray for respiratory symptoms or comorbidities, and echocardiography for CV symptoms or comorbidities. Perform coronary angiography when cardiology advises it.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.1 | CV screening and risk stratification",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Adjust estimated CV risk when relevant risk factors are not captured by the selected tool, and apply a risk-assessment approach that is consistent and reproducible across clinicians.",
+   "context": "A family history of early-onset CV disease is given as an example of a factor requiring consideration beyond the calculated profile.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Risk-estimation tools may not include every clinically relevant risk factor.",
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.1 | CV screening and risk stratification",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Base TKI selection on CV risk, non-CV comorbidities and mutational status, while considering both beneficial and harmful effects of concomitant medicines.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Disease characteristics, comorbidities and drug interactions can alter the treatment risk–benefit balance.",
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.2 | CV risk and TKI treatment decisions",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Use ECGs and appropriate combinations of blood pressure, HbA1c/fasting glucose, cholesterol/lipids and electrolyte testing before treatment and during CV surveillance, according to the selected TKI's safety profile. Adjust monitoring frequency for the patient's CV conditions and disease history.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.3 | CV monitoring",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "For imatinib, measure electrolytes before treatment and repeat electrolyte testing quarterly to 6-monthly.",
+   "context": "Table 2 gives general recommendations reflecting ≥70% agreement unless otherwise marked; monitoring frequency depends on CV risk and may require adjustment for medical history.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Before dasatinib, assess blood pressure and obtain an electrocardiogram. Check electrolytes in patients with medium or high CV risk, and cholesterol/lipids in those with high CV risk.",
+   "context": "The cholesterol/lipid recommendation was included after group discussion despite not reaching the survey consensus threshold.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "During dasatinib treatment, monitor blood pressure and electrolytes monthly to 6-monthly. In patients with high CV risk, monitor cholesterol/lipids quarterly to 6-monthly.",
+   "context": "Frequency depends on CV risk. The cholesterol/lipid recommendation was included through group discussion rather than survey consensus.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Before nilotinib, measure blood pressure, HbA1c/fasting glucose, cholesterol/lipids and electrolytes, and obtain an electrocardiogram.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "During nilotinib treatment, monitor blood pressure and electrolytes monthly to 6-monthly, and HbA1c/fasting glucose and cholesterol/lipids quarterly to 6-monthly. Obtain an electrocardiogram quarterly to 6-monthly in patients with medium or high CV risk.",
+   "context": "Testing frequency depends on CV risk and may require adjustment for medical history.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Before bosutinib, measure blood pressure and electrolytes and obtain an electrocardiogram. Check cholesterol/lipids in patients with high CV risk.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "During bosutinib treatment, monitor blood pressure and electrolytes monthly to 6-monthly. In patients with high CV risk, check cholesterol/lipids quarterly to 6-monthly.",
+   "context": "Testing frequency depends on CV risk and may require adjustment for medical history.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Before ponatinib, measure blood pressure, HbA1c/fasting glucose, cholesterol/lipids and electrolytes, and obtain an electrocardiogram.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "During ponatinib treatment, monitor blood pressure monthly to quarterly, and cholesterol/lipids and electrolytes monthly to 6-monthly. In patients with medium or high CV risk, monitor HbA1c/fasting glucose quarterly to 6-monthly.",
+   "context": "Testing frequency depends on CV risk and may require adjustment for medical history.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "For dasatinib, undertake risk–benefit analysis and/or monitoring in patients with heart failure or LV dysfunction, pulmonary disease/PAH, or pleural effusion. Apply the same consideration to QT prolongation/arrhythmia.",
+   "context": "The QT prolongation/arrhythmia recommendation was added through group discussion despite not meeting the survey consensus threshold.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "For nilotinib, undertake risk–benefit analysis and/or monitoring when there is poorly controlled hypertension, QT prolongation/arrhythmia, angina/coronary artery disease, arterial thrombotic events including MI, POAD, stroke/TIA and PCI/stent, or QRISK ≥20%.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "For bosutinib, undertake risk–benefit analysis and/or monitoring in patients with QT prolongation/arrhythmia or pleural effusion.",
+   "context": "Both recommendations were included through group discussion despite not reaching the survey consensus threshold.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "For ponatinib, undertake risk–benefit analysis and/or monitoring in patients with poorly controlled hypertension, QT prolongation/arrhythmia, angina/coronary artery disease, arterial thrombotic events including MI, POAD, stroke/TIA and PCI/stent, heart failure or LV dysfunction, or QRISK ≥20%. For first-line treatment, also apply this consideration at QRISK ≥10%. Include pulmonary disease/PAH among conditions requiring this consideration.",
+   "context": "The pulmonary disease/PAH recommendation was included through group discussion despite not reaching the survey consensus threshold.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Maintain structured systems for regular follow-up, with primary care contributing to surveillance for CV risk and symptoms. Tailor tests and their frequency to medical history, CV risk and symptoms, adding investigations such as peripheral vascular Doppler ultrasonography when required.",
+   "context": "Patient burden, cost effectiveness, test availability, waiting and turnaround times, and adherence may influence implementation.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Structured follow-up may help sustain patient adherence.",
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.3 | CV monitoring",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "Optimise identified hypercholesterolaemia, diabetes mellitus and hypertension. For patients with CV disease receiving dasatinib, nilotinib, bosutinib or ponatinib, keep cholesterol as low as possible, targeting non-HDL cholesterol <2.2 mmol/L. Use home blood pressure targets of systolic <135 mmHg and diastolic <85 mmHg, and take care to avoid interactions between statins and the specific TKI regimen.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.3 | CV monitoring",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "Consider TKI dose interruption, discontinuation or switching when CV surveillance identifies concerning findings.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.4 | CV event management",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Treat any elevation in cardiac biomarkers as concerning. NT-proBNP >400 pg/mL, BNP >100 ng/L or troponins >ULN are triggers to consider TKI interruption, discontinuation or switching, with cardiology referral recommended.",
+   "context": "Recommendations are based on panel surveys and group discussion.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 4 Monitoring test results and parameters where TKI dose interruption, discontinuation or switching may be required.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "When angiography identifies significant atheroma/stenosis or symptomatic disease, particularly during dasatinib, nilotinib or ponatinib, consider TKI interruption, discontinuation or switching and refer to cardiology.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 4 Monitoring test results and parameters where TKI dose interruption, discontinuation or switching may be required.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "Atheroma/stenosis on Doppler imaging during nilotinib or ponatinib warrants TKI interruption, discontinuation or switching. Manage carotid stenosis and obtain a vascular surgical opinion, although TKI dose adjustment is not necessarily required for carotid stenosis.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 4 Monitoring test results and parameters where TKI dose interruption, discontinuation or switching may be required.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "Consider whether TKI interruption, discontinuation or switching is required when chest X-ray shows pleural effusion, especially during dasatinib treatment.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 4 Monitoring test results and parameters where TKI dose interruption, discontinuation or switching may be required.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "For a new or significant echocardiographic abnormality, obtain cardiology input and consider whether TKI interruption, discontinuation or switching is required. Concerning findings include reduced LV function, such as LVEF <50% or reduction >10%; PAH with peak systolic TR velocity >2.8 m/s, corresponding to an estimated PASP of 35 mmHg; or cardiomyopathy.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 4 Monitoring test results and parameters where TKI dose interruption, discontinuation or switching may be required.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_29",
+   "statement": "Obtain a vascular surgical opinion for an abnormal ABPI, with mild abnormality specified as <0.9 and severe abnormality as <0.4, and consider whether TKI interruption, discontinuation or switching is required.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 4 Monitoring test results and parameters where TKI dose interruption, discontinuation or switching may be required.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_30",
+   "statement": "Refer to cardiology for new symptoms, elevated cardiac biomarkers, or new electrocardiographic or echocardiographic abnormalities. Seek a vascular surgery opinion when Doppler ultrasonography is abnormal.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.4 | CV event management",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_31",
+   "statement": "Make cardio-oncology support available for patients with CV comorbidities or a CV event. After a CV event, arrange multidisciplinary review involving a haematologist, cardiologist and vascular surgeon, and base dose modification, interruption or discontinuation on event type and severity, the TKI and the CML disease state.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Treatment decisions require an individual balance between CV and haematological risk.",
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.4 | CV event management",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_32",
+   "statement": "After an AOE during a pro-atherogenic TKI, an alternative TKI would usually be sought. If no alternative is available, refer to cardiology for assessment, risk management and monitoring. Arrange urgent vascular surgical referral for carotid or lower limb arterial occlusion.",
+   "context": "A specific mutational profile may prevent use of an alternative TKI.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "3.4 | CV event management",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_33",
+   "statement": "BSH recommends baseline assessment with QRISK3 or an equivalent risk algorithm, lipid profile, fasting glucose and/or HbA1c, blood pressure and electrolytes for all TKIs, with ECG when clinically indicated.",
+   "context": "Published BSH guidance summarised by the document; not a separate recommendation generated by the panel.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 1 Key published recommendations for CV considerations in CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_34",
+   "statement": "BSH recommends blood pressure monitoring for all TKIs, although for imatinib only when clinically indicated, and secondary prevention after previous CV events. Obtain lipid profile, BNP, HbA1c, echocardiogram, chest X-ray and ECG when clinically indicated. Monitor BNP with dasatinib, and lipid profile, HbA1c and BNP with nilotinib or ponatinib.",
+   "context": "Published BSH monitoring and treatment guidance summarised by the document.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 1 Key published recommendations for CV considerations in CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_35",
+   "statement": "ELN recommends a standard biochemical profile including cholesterol and HbA1c, together with ECG, for all TKIs. Control arterial occlusive event risk factors when using ponatinib. Exercise caution with nilotinib dosage >300 mg twice daily. Consider a ponatinib starting dose <45 mg daily, except with T315I mutation, compound mutations or advanced phase CML.",
+   "context": "Published ELN guidance summarised by the document. The table notes that lower ponatinib starting doses were being evaluated in the phase 2 OPTIC study.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 1 Key published recommendations for CV considerations in CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_36",
+   "statement": "ESMO recommends restoring potassium and magnesium to appropriate serum levels before TKI initiation, using TKIs cautiously in heart failure, and continuing clinical surveillance for cardiotoxicity. Prescribe nilotinib cautiously in patients with CV risk factors and intervene thoroughly to address those factors.",
+   "context": "Published ESMO guidance summarised by the document.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 1 Key published recommendations for CV considerations in CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_37",
+   "statement": "NCCN recommends evaluation for cardiopulmonary disease before and during dasatinib treatment.",
+   "context": "Published NCCN guidance summarised by the document.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 1 Key published recommendations for CV considerations in CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_38",
+   "statement": "For nilotinib, NCCN recommends baseline ECG, avoidance of QT-prolonging drugs, correction of electrolyte abnormalities, identification and control of CV risk factors, cardiology referral for patients with CV risk factors, and assessment for pre-existing PAOD. During treatment, monitor the QT interval by ECG, use dose reduction to manage QT prolongation, and monitor electrolytes and CV risk factors. Permanently discontinue nilotinib if PAOD is confirmed.",
+   "context": "Published NCCN guidance summarised by the document.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 1 Key published recommendations for CV considerations in CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_39",
+   "statement": "For ponatinib, NCCN recommends identifying and controlling CV risk factors before treatment and referring patients with such factors to cardiology. Monitor for hypertension, arterial occlusive or thromboembolic events and reduced cardiac function. Immediately interrupt or stop ponatinib for vascular occlusion or new or worsening heart failure.",
+   "context": "Published NCCN guidance summarised by the document.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 1 Key published recommendations for CV considerations in CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_40",
+   "statement": "ESC recommends baseline physical examination, blood pressure, ECG, lipid profile and HbA1c assessment before dasatinib, nilotinib, bosutinib or ponatinib. Before dasatinib, also perform echocardiography.",
+   "context": "Published ESC guidance summarised by the document. The table includes Class 1 recommendations. Most panellists did not support routine baseline echocardiography before dasatinib, although cardiologists supported it.",
+   "strength": "Class 1",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 1 Key published recommendations for CV considerations in CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_41",
+   "statement": "ESC recommends physical examination and blood pressure monitoring during dasatinib, nilotinib, bosutinib or ponatinib. During nilotinib or ponatinib, also monitor ECG, lipid profile and HbA1c.",
+   "context": "Published ESC guidance summarised by the document; the table includes Class 1 recommendations.",
+   "strength": "Class 1",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukaemia",
+   "source_heading": "TABLE 1 Key published recommendations for CV considerations in CML.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_42",
+   "statement": "HFA-ICOS recommends completing baseline CV risk-stratification proformas for all patients scheduled to receive one of seven potentially cardiotoxic oncology drug classes, including TKIs. Record the risk category in the medical record, have the treating oncologist or haemato-oncologist review it, and communicate it to the patient and primary care physician so that modifiable risk factors can be addressed.",
+   "context": "Recommendation attributed to the 2020 HFA-ICOS position statement.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Risk stratification is intended to support personalised measures that minimise cardiovascular toxicity from cancer treatment.",
+   "condition": null,
+   "source_heading": "1 | INTRODUCTION",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_43",
+   "statement": "JBS3 recommends non-HDL cholesterol <2.5 mmol/L for patients with CV disease.",
+   "context": "External prevention guidance cited as an example; the panel separately recommends a non-HDL cholesterol target of <2.2 mmol/L for patients with CV disease receiving dasatinib, nilotinib, bosutinib or ponatinib.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "CV disease",
+   "source_heading": "3.3 | CV monitoring",
+   "condition_ref": null
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Published guidance on cardiovascular assessment and management in CML",
+   "source_heading": "1 | INTRODUCTION — TABLE 1",
+   "data": {
+    "columns": [
+     "Organisation",
+     "Screening recommendations",
+     "Monitoring/treatment considerations"
+    ],
+    "rows": [
+     [
+      "BSH",
+      "All TKIs: assess risk using QRISK3 or an equivalent algorithm; obtain ECG when clinically indicated; assess lipid profile, fasting glucose and/or HbA1c, blood pressure and electrolytes.",
+      "All TKIs: monitor blood pressure, although for imatinib this is needed only when clinically indicated; provide secondary prevention after previous CV events; obtain lipid profile, BNP, HbA1c, echocardiogram, chest X-ray and ECG when clinically indicated. Dasatinib: assess BNP. Nilotinib and Ponatinib: assess lipid profile, HbA1c and BNP."
+     ],
+     [
+      "ELN",
+      "All TKIs: obtain a standard biochemical profile that includes cholesterol and HbA1c, together with ECG. Ponatinib: manage risk factors for arterial occlusive events.",
+      "Nilotinib: exercise caution with dosage >300 mg twice daily. Ponatinib: consider an initial dose <45 mg daily, except in patients with T315I mutation, compound mutations or advanced phase CML; manage risk factors for arterial occlusive events."
+     ],
+     [
+      "ESMO",
+      "All TKIs: correct potassium and magnesium to appropriate serum concentrations before treatment; exercise caution in patients with heart failure. Nilotinib: prescribe cautiously when CV risk factors are present and undertake comprehensive intervention targeting these factors.",
+      "All TKIs: maintain clinical surveillance for cardiotoxicity."
+     ],
+     [
+      "NCCN",
+      "Dasatinib: assess for cardiopulmonary disease. Nilotinib: obtain ECG; avoid medications that prolong the QT interval; correct electrolyte abnormalities before treatment; identify and manage CV risk factors before treatment; refer patients with CV risk factors to cardiology; assess for existing PAOD. Ponatinib: identify and manage CV risk factors before treatment and refer patients with these factors to cardiology.",
+      "Dasatinib: assess for cardiopulmonary disease. Nilotinib: use ECG to monitor the QT interval and reduce the dose to manage QT prolongation; monitor electrolytes and CV risk factors; permanently discontinue treatment if PAOD is confirmed. Ponatinib: monitor for hypertension, arterial occlusive or thromboembolic events and impaired cardiac function; immediately interrupt or stop treatment for vascular occlusion or new or worsening heart failure."
+     ],
+     [
+      "ESC",
+      "Dasatinib, Nilotinib, Bosutinib and Ponatinib: perform physical examination and assess blood pressure, ECG, lipid profile and HbA1c. Dasatinib: obtain echocardiography.",
+      "Dasatinib, Nilotinib, Bosutinib and Ponatinib: perform physical examination and monitor blood pressure. Nilotinib and Ponatinib: monitor ECG, lipid profile and HbA1c."
+     ]
+    ]
+   },
+   "description": "The table contrasts screening and monitoring guidance attributed to BSH, ELN, ESMO, NCCN and ESC, rather than presenting these statements as new panel recommendations. The ESC entries are limited to Class 1 recommendations. The footnote concerning lower initial ponatinib doses states that these doses are being evaluated in the ongoing phase 2 OPTIC study. Abbreviations: BNP refers to B-type natriuretic peptide; BSH to British Society for Haematology; CML to chronic myeloid leukaemia; CV to cardiovascular; ECG to electrocardiogram; ELN to European LeukemiaNet; ESC to European Society of Cardiology; ESMO to European Society for Medical Oncology; HbA1c to glycated haemoglobin; NCCN to National Comprehensive Cancer Network; and PAOD to peripheral occlusive arterial disease.",
+   "summary": "This table compares society recommendations for CV screening, surveillance and treatment precautions during TKI therapy for CML. It distinguishes broadly applicable assessments from drug-specific precautions and actions.",
+   "clinical_relevance": "It identifies the assessments, referral indications and treatment precautions already recommended by professional organisations, including circumstances requiring dose reduction or treatment cessation."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Panel recommendations for cardiovascular screening and surveillance by TKI",
+   "source_heading": "3.3 | CV monitoring — TABLE 2",
+   "data": {
+    "columns": [
+     "Parameter",
+     "Imatinib",
+     "Dasatinib",
+     "Nilotinib",
+     "Bosutinib",
+     "Ponatinib"
+    ],
+    "rows": [
+     [
+      "CV screening assessments before treatment initiation",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Blood pressure",
+      null,
+      "✓",
+      "✓",
+      "✓",
+      "✓"
+     ],
+     [
+      "HbA1c/fasting glucose",
+      null,
+      null,
+      "✓",
+      null,
+      "✓"
+     ],
+     [
+      "Cholesterol/lipids",
+      null,
+      "✓ a,b",
+      "✓",
+      "✓ b",
+      "✓"
+     ],
+     [
+      "Electrolytes",
+      "✓",
+      "✓ e",
+      "✓",
+      "✓",
+      "✓"
+     ],
+     [
+      "Electrocardiogram",
+      null,
+      "✓",
+      "✓",
+      "✓",
+      "✓"
+     ],
+     [
+      "CV conditions or history warranting risk–benefit assessment and/or surveillance",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Hypertension with inadequate control",
+      null,
+      null,
+      "✓",
+      null,
+      "✓"
+     ],
+     [
+      "QT prolongation/arrhythmia",
+      null,
+      "✓ a",
+      "✓",
+      "✓ a",
+      "✓"
+     ],
+     [
+      "Angina/coronary artery disease",
+      null,
+      null,
+      "✓",
+      null,
+      "✓"
+     ],
+     [
+      "Arterial thrombotic events, including MI, POAD, stroke/TIA and PCI/stent",
+      null,
+      null,
+      "✓",
+      null,
+      "✓"
+     ],
+     [
+      "Heart failure or impaired LV function",
+      null,
+      "✓",
+      null,
+      null,
+      "✓"
+     ],
+     [
+      "Pulmonary disease/PAH",
+      null,
+      "✓",
+      null,
+      null,
+      "✓ a"
+     ],
+     [
+      "Pleural effusion",
+      null,
+      "✓",
+      null,
+      "✓ a",
+      null
+     ],
+     [
+      "QRISK ≥20%",
+      null,
+      null,
+      "✓",
+      null,
+      "✓"
+     ],
+     [
+      "QRISK ≥10%",
+      null,
+      null,
+      null,
+      null,
+      "✓ c"
+     ],
+     [
+      "CV surveillance assessments and approximate testing intervals during treatment d",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Blood pressure",
+      null,
+      "Monthly to 6-monthly",
+      "Monthly to 6-monthly",
+      "Monthly to 6-monthly",
+      "Monthly to quarterly"
+     ],
+     [
+      "HbA1c/fasting glucose",
+      null,
+      null,
+      "Quarterly to 6-monthly",
+      null,
+      "Quarterly to 6-monthly e"
+     ],
+     [
+      "Cholesterol/lipids",
+      null,
+      "Quarterly to 6-monthly a,b",
+      "Quarterly to 6-monthly",
+      "Quarterly to 6-monthly b",
+      "Monthly to 6-monthly"
+     ],
+     [
+      "Electrolytes",
+      "Quarterly to 6-monthly",
+      "Monthly to 6-monthly",
+      "Monthly to 6-monthly",
+      "Monthly to 6-monthly",
+      "Monthly to 6-monthly"
+     ],
+     [
+      "Electrocardiogram",
+      null,
+      null,
+      "Quarterly to 6-monthly e",
+      null,
+      null
+     ]
+    ]
+   },
+   "description": "The recommendations generally reflect agreement from ≥70% of panel members in the consensus surveys and may require modification according to previous medical history. Footnote a identifies entries included following author-group discussion despite not reaching the survey consensus threshold. Footnote b restricts the entry to patients at high CV risk. Footnote c applies only to first-line treatment. Footnote d indicates that testing frequency depends on CV risk. Footnote e restricts the entry to patients at medium or high CV risk. Abbreviations: CABG refers to coronary artery bypass graft; CML to chronic myeloid leukaemia; CV to cardiovascular; HbA1c to glycated haemoglobin; LV to left ventricular; MI to myocardial infarction; PAH to pulmonary arterial hypertension; PCI to percutaneous coronary intervention; POAD to peripheral occlusive arterial disease; TIA to transient ischaemic attack; and TKI to tyrosine kinase inhibitor.",
+   "summary": "This table organises baseline CV assessments, conditions requiring particular risk–benefit consideration and approximate surveillance intervals for imatinib, dasatinib, nilotinib, bosutinib and ponatinib. Footnotes distinguish risk-restricted recommendations and discussion-based additions.",
+   "clinical_relevance": "It supports selection of TKI-specific CV assessments and follow-up intervals while identifying pre-existing conditions that warrant additional risk–benefit analysis or monitoring."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Methods and criteria used by panellists to classify cardiovascular risk",
+   "source_heading": "3.3 | CV monitoring — TABLE 3",
+   "data": {
+    "columns": [
+     "Low CV risk",
+     "Medium CV risk",
+     "High CV risk"
+    ],
+    "rows": [
+     [
+      "HFA-ICOS risk proforma: no medium-high risk parameters, or a risk score of 0–1.",
+      "HFA-ICOS risk proforma: medium risk parameters without high/very high parameters, or a risk score of 2–4.",
+      "HFA-ICOS risk proforma: any high/very high risk parameters, or a risk score of 5+."
+     ],
+     [
+      "QRISK3 score <10%.",
+      "QRISK3 score 10%–20%.",
+      "QRISK3 score >20%."
+     ],
+     [
+      "No prior CV history.",
+      "Some CV history or a family history of CV disease may be present.",
+      "A prior CV history is present."
+     ],
+     [
+      "No active atherogenic risk factors are present.",
+      "One active atherogenic risk factor is present, such as inadequately controlled hypertension, diabetes or smoking.",
+      "More than one active atherogenic risk factor is present, such as diabetes with HbA1c >6% or inadequately controlled hypertension."
+     ],
+     [
+      "HbA1c is normal, for example <4.5%, and lipid profile/cholesterol is normal, for example Total-C/HDL-C <4.",
+      "Biochemical measurements may be normal or moderately increased, for example HbA1c 4.5–6% and Total-C/HDL-C 4–6.",
+      "Lipid profile/cholesterol is abnormal, for example Total-C/HDL-C >6."
+     ],
+     [
+      "No coronary or peripheral arterial symptoms or abnormalities are present.",
+      "Mild or asymptomatic CV disease may be present, or the patient may be receiving primary prevention medication.",
+      "Coronary or peripheral arterial symptoms or abnormalities are present."
+     ]
+    ]
+   },
+   "description": "Each listed method was selected by ≥1 panellist during the consensus surveys. Panellists assigned medium or high CV risk when ≥1 of the corresponding risk factors applied. Abbreviations: CV refers to cardiovascular; HbA1c to glycated haemoglobin; HDL-C to high-density lipoprotein cholesterol; HFA-ICOS to Heart Failure Association/International Cardio-Oncology Society; QRISK3 to QRESEARCH Cardiovascular Risk Algorithm3; and Total-C to total cholesterol.",
+   "summary": "This table presents the tools, clinical histories, atherogenic factors, biochemical findings and arterial findings used by panellists to distinguish low, medium and high CV risk. It includes HFA-ICOS risk proforma and QRISK3 thresholds.",
+   "clinical_relevance": "Risk classification informs the extent of baseline investigation, surveillance intensity and need for specialist or multidisciplinary involvement during TKI treatment."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Cardiovascular surveillance findings that may warrant TKI interruption, discontinuation or switching",
+   "source_heading": "3.3 | CV monitoring — TABLE 4",
+   "data": {
+    "columns": [
+     "Monitoring test",
+     "Concerning findings or outcomes"
+    ],
+    "rows": [
+     [
+      "Cardiac biomarkers: natriuretic peptides and troponins",
+      "Any increase is concerning. NT-proBNP >400 pg/mL, BNP >100 ng/L or troponins >ULN are specific triggers for considering TKI dose interruption, discontinuation or switching. Cardiology referral is recommended when these findings are present."
+     ],
+     [
+      "Angiogram",
+      "Significant atheroma/stenosis or symptomatic disease is concerning, particularly during dasatinib/nilotinib/ponatinib treatment. Cardiology referral is recommended when present."
+     ],
+     [
+      "Doppler imaging",
+      "Atheroma/stenosis during nilotinib or ponatinib treatment warrants interruption, discontinuation or switching. Carotid stenosis requires management but does not necessarily require TKI dose adjustment; a vascular surgical opinion is recommended."
+     ],
+     [
+      "Chest X-ray",
+      "Pleural effusion is concerning, particularly during dasatinib treatment."
+     ],
+     [
+      "Echocardiogram",
+      "Any new or significant abnormality is concerning, including impaired LV function, for example LVEF <50% or reduction >10%; PAH with peak systolic TR velocity >2.8 m/s, corresponding to an estimated PASP of 35 mmHg; or cardiomyopathy. Cardiology referral is recommended."
+     ],
+     [
+      "ABPI",
+      "Mild abnormality: <0.9; severe abnormality: <0.4. A vascular surgical opinion is recommended when present."
+     ]
+    ]
+   },
+   "description": "These general recommendations derive from panel survey responses and group discussion. Abbreviations: ABPI refers to ankle-brachial pressure index; BNP to B-type natriuretic peptide; LV to left ventricle; LVEF to left ventricular ejection fraction; NT-proBNP to N-terminal pro-B-type natriuretic peptide; PAH to pulmonary arterial hypertension; PASP to pulmonary artery systolic pressure; TKI to tyrosine kinase inhibitor; TR to tricuspid regurgitation; and ULN to upper limit of normal.",
+   "summary": "This table links abnormal cardiac biomarkers, vascular imaging, chest X-ray, echocardiography and ABPI findings to possible TKI treatment changes and specialist referral. It supplies specific biomarker, ventricular function, pulmonary pressure and ABPI thresholds.",
+   "clinical_relevance": "It identifies surveillance findings that should prompt consideration of TKI modification and cardiology or vascular surgical assessment, while distinguishing carotid stenosis management from an automatic requirement for TKI dose adjustment."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "Introduction: Tyrosine kinase inhibitors (TKIs) are central to chronic myeloid leukaemia (CML) treatment, although their cardiovascular (CV) risks and potential to worsen existing risk factors remain subjects of substantial debate. Real-world findings indicate limited use of CV risk-factor screening and ongoing monitoring in UK CML care. This consensus offers practical advice for healthcare professionals undertaking CV screening and managing comorbidities in patients receiving TKIs. Methods: Recommendations were developed through a multidisciplinary panel meeting and two iterative surveys involving 10 CML specialists: five haematologists, two cardio-oncologists, one vascular surgeon, one haemato-oncology pharmacist and one specialist nurse practitioner. Results: The panel advised formal baseline CV risk assessment before second-/third-generation TKIs, with further investigations and cardiology/vascular surgery involvement for patients at high CV risk. CV monitoring should continue during treatment, with the tests and their frequency determined by the TKI and baseline risk. When CV adverse events occur, decisions about interrupting, stopping or changing a TKI should involve multiple disciplines and weigh both CV and haematological risks. Conclusion: The panel expects these recommendations to encourage widespread, consistent CV screening and monitoring and thereby help optimise TKI treatment for CML."
+  },
+  {
+   "heading": "What is the new aspect of your work?",
+   "content": "This emerging multidisciplinary consensus draws on United Kingdom (UK) expertise in haematology, cardiology, nursing, pharmacy and vascular care to guide implementation of cardiovascular (CV) risk screening and monitoring in patients receiving tyrosine kinase inhibitor (TKI) treatment for chronic myeloid leukaemia (CML)."
+  },
+  {
+   "heading": "What is the central finding of your work?",
+   "content": "Formal CV risk screening at baseline is initially advised for all patients with CML receiving TKIs. The consensus also specifies repeat routine follow-up investigations involving primary care physicians, specialist nurses, pharmacists and haematologists, together with referral to cardiology and/or vascular services for patients at high CV risk."
+  },
+  {
+   "heading": "What is (or could be) the specific clinical relevance of your work?",
+   "content": "Real-world studies indicate inadequate CV risk-factor screening and monitoring in UK CML management. By giving multidisciplinary team members TKI-specific guidance on screening, monitoring, escalation and referral, this consensus could improve treatment outcomes."
+  },
+  {
+   "heading": "1 | INTRODUCTION",
+   "content": "TKIs have allowed most patients with CML to achieve life expectancy approaching that of the general population. CML incidence is highest at 70–74 years of age. Comorbidities are present in 56% of newly diagnosed patients, most commonly hypertension, other CV disorders and diabetes. Comorbidities at diagnosis, including CV comorbidities, correlate strongly with poorer overall survival. Patients with CML also face greater CV-event risk than the general population. A United States (US) real-world analysis involving 1639 patients found that, 5 years after CML diagnosis, CV conditions and CV risk factors were present in 33.0% and 77.7%, respectively. At 1 year, standardised prevalence rates in patients with CML were significantly higher than those in the general US adult population: CV conditions were higher by factors of 1.3–3.5 times, while hypertension, diabetes and obesity were 20%–40% significantly higher (p < .001).\n\nLonger survival with TKIs makes screening for underlying CV comorbidities important. Prolonged treatment also increases the importance of managing treatment-related adverse events (AEs). The distinct AE profile of each TKI should inform initial selection and subsequent treatment adjustments. The first-generation TKI imatinib had a low incidence of CV AEs in 10-year follow-ups of IRIS and CML study-IV. In contrast, second-generation TKIs (dasatinib, nilotinib, bosutinib) and the third-generation TKI ponatinib have been associated with greater CV AE risk, including arterial occlusive events (AOEs) and/or peripheral arterial occlusive disease (PAOD).\n\nAt 5-year follow-up in DASISION, pleural effusion occurred in 28% with dasatinib versus 0.8% with imatinib, and pulmonary hypertension occurred in 5% versus 0.4%, respectively. In ENESTnd, 3-year follow-up identified an AOE in 7/556 patients receiving nilotinib and 0/280 receiving imatinib. Its 5- and 10-year findings also showed numerically more CV events and elevations in blood cholesterol and glucose with nilotinib than with imatinib. At 5 years, CV events comprising ischaemic heart disease, ischaemic cerebrovascular events and/or peripheral artery disease occurred in 21 (7.5%) patients receiving nilotinib 300 mg twice-daily, 37 (13.4%) receiving nilotinib 400 mg twice-daily and 6 (2.1%) receiving imatinib 400 mg once-daily. At 10 years, the corresponding numbers were 46 (16.5%), 65 (23.5%) and 10 (3.6%). At 5 years in BFORE, CV treatment-emergent AEs were marginally more frequent with bosutinib than imatinib, at 4.9% versus 0.4%, although incidence remained low. In previously treated patients with CML in PACE, 5-year follow-up with ponatinib showed a 31% cumulative incidence of AOEs. Exposure-adjusted incidence of new AOEs was 15.8 per 100 patient-years in Year 1 and 4.9 per 100 patient-years in Year 5. Because CML is an orphan disease, none of these pivotal trials had sufficient power to collect CV AE data in a meaningfully impactful manner. Their findings are useful for comparison but require cautious interpretation.\n\nCV risk-factor screening in UK CML care has been reported to be poor. UK TARGET CML was a retrospective observational study of 257 patients with chronic phase CML prescribed a first-line TKI between 2013 and 2017. It found little indication that CV risk factors influenced TKI management. CV screening, monitoring and comorbidity management have consequently been incorporated into recommendations from the British Society for Haematology (BSH), European LeukemiaNet (ELN), European Society for Medical Oncology (ESMO) and National Comprehensive Cancer Network (NCCN), summarised in Table 1.\n\nIn 2020, the Heart Failure Association of the European Society of Cardiology Cardio-Oncology Study Group, working with the International Cardio-Oncology Society (HFA-ICOS), issued a position statement to support management of oncology-related CV AEs. It included baseline CV risk proformas for patients beginning potentially cardiotoxic treatments, including TKIs. The group advises baseline CV risk-stratification proformas for all patients scheduled to receive one of seven oncology drug classes with potential cardiotoxicity. These proformas classify patients as low, medium or high/very high risk to support personalised prevention of cancer treatment-related CV toxicity. The risk category should also be entered in medical records, reviewed by the treating oncologist or haemato-oncologist, and shared with the patient and primary care physician so that modifiable risk factors can be addressed. Although CV comorbidity screening and monitoring are entering clinical practice, implementation remains limited and inconsistent. Practical multidisciplinary guidance could help healthcare professionals apply the major groups' recommendations consistently.\n\nGenerating multidisciplinary recommendations requires agreement among experts from different allied health professions. Possible approaches include face-to-face panel meetings or the Nominal Group Technique, which combines structured small-group discussion with voting. Iterative surveys using the Delphi method provide another option. This study combined a panel meeting with iterative surveys to develop UK expert recommendations on CV screening, repeated assessment and escalation to appropriate allied services for patients receiving TKIs for CML. Drawing on the group's clinical experience, the consensus covers comprehensive CV assessment before and during TKI treatment. It addresses specialist-recommended investigations and referral pathways, with particular emphasis on multidisciplinary decision-making for holistic CML care."
+  },
+  {
+   "heading": "TABLE 1 Key published recommendations for CV considerations in CML.",
+   "content": "The table compares published CV screening, monitoring and treatment considerations for CML across BSH, ELN, ESMO, NCCN and ESC recommendations. Its ESC entries represent Class 1 recommendations."
+  },
+  {
+   "heading": "2 | METHODS",
+   "content": "The multidisciplinary UK expert panel comprised five haematologists, two cardio-oncologists, one vascular surgeon, one haemato-oncology pharmacist and one specialist nurse practitioner, all with a particular interest in CML management. To formulate TKI-specific CV advice, the panel examined pivotal trial evidence for all TKIs licensed in the United Kingdom: imatinib, dasatinib, nilotinib, bosutinib and ponatinib. It also reviewed current CV comorbidity screening practices and investigations undertaken after CV events. Panel members completed two iterative surveys inspired by the Delphi method to support consensus formation. Reported majority positions required ≥70% agreement in these surveys. Recommendations arising from group discussions were also included."
+  },
+  {
+   "heading": "3.1 | CV screening and risk stratification",
+   "content": "Baseline CV risk should be evaluated using the patient's comorbidities and the safety characteristics of the selected TKI. Multidisciplinary management is recommended when TKI treatment places a patient at high risk of CV events.\n\nRisk factors should be considered together rather than separately. For example, age combined with atherogenic risk factors indicates increased CV risk. Regardless of treatment line, most panellists supported baseline CV screening before dasatinib, nilotinib, bosutinib or ponatinib, but not necessarily before imatinib. The number and type of investigations should reflect the TKI and the patient's baseline risk, as summarised in Table 2. TKI-specific screening relates to each drug's AE incidence. For example, blood pressure screening is advised with second- and third-generation TKIs, consistent with reported hypertension incidences of 5% for dasatinib [pulmonary hypertension], 10.4% for nilotinib 300 mg, 8.3% for nilotinib 400 mg, 9.7% for bosutinib and 14% for ponatinib.\n\nSpecific investigations should be selected according to symptoms and comorbidities. CV/respiratory symptoms or comorbidities should prompt cardiac biomarker testing with B-type natriuretic peptide [BNP], N-terminal pro-BNP [NT-proBNP] and/or troponins. CV symptoms or comorbidities indicate Doppler ultrasonography and echocardiography. Respiratory symptoms or comorbidities indicate chest X-ray. Coronary angiography should be performed when advised by cardiology.\n\nIn the surveys, the most frequently chosen approach to defining CV risk combined previous and current medical history with relevant lifestyle risk factors. Other approaches included QRISK3, blood metabolic markers and the HFA-ICOS risk proforma, as outlined in Table 3. The TKI-specific HFA-ICOS proforma was developed from patients with CML, whose CV disease incidence exceeds that of the general population. It may therefore offer an accurate CV risk estimate for CML patients. In this proforma, low risk means no medium-high risk parameters or a score of 0–1; moderate risk means any medium risk parameters or a score of 2–4; high risk means any high/very high risk parameters or a score of ≥5.\n\nHFA-ICOS and other tools, including QRISK3, weight combinations of risk factors. This can be useful because several moderately raised factors could potentially confer more risk than one markedly raised factor. Most panellists used QRISK3 <10%, 10%–20% and >20% to identify low, moderate and high CV risk, respectively. QRISK3 was developed from more than 7 million general practice patients, making broad representativeness likely. However, risk tools can also be more accurate when applied to populations similar to those from which they were derived. Risk estimates should be adjusted for relevant factors absent from the chosen tool. For example, early-onset CV disease in the family would likely raise risk relative to an otherwise identical profile without that history. Whatever assessment method is chosen, its application should be consistent and reproducible across clinicians.\n\nFor patients classified as high CV risk while receiving dasatinib, nilotinib, bosutinib or ponatinib, the panel recommended multidisciplinary team (MDT) meetings involving a haematologist, cardiologist and vascular surgeon. The panel acknowledged that providing this for every such patient may be difficult in practice."
+  },
+  {
+   "heading": "FIGURE 1 Method for obtaining recommendations.",
+   "content": "The figure outlines how the recommendations were developed. The vascular surgeon and CML specialist nurse practitioner did not attend the initial advisory board meeting, but received a full briefing on its outcomes and participated in the subsequent surveys and recommendation review. All 10 panellists answered Surveys 1 and 2. Some questions applied only to particular professions; for those questions, the 70% threshold was calculated from the respondents to that question."
+  },
+  {
+   "heading": "3.2 | CV risk and TKI treatment decisions",
+   "content": "TKI selection should account for CV risk, non-CV comorbidities and mutational status. Potential beneficial and harmful effects of concomitant medicines should also inform decisions.\n\nAcross treatment lines, the panel identified no particular CV condition or CV disease history for which it would advise against imatinib. This accords with its low reported CV AE rate. For example, at 10-year follow-up in IRIS, 7.1% of imatinib-treated patients (n = 39/551) had experienced an all-cause cardiac serious AE.\n\nFor other TKIs, the panel advised an individual risk/benefit assessment in patients with particular CV conditions or disease histories, as outlined in Table 2. This assessment should also account for non-CV comorbidities and other clinical priorities. Renal impairment, for example, would preclude imatinib. For women wishing to conceive, a second-generation TKI may be favoured over imatinib to achieve faster, deeper remission and potentially permit earlier treatment cessation.\n\nIn patients with high-risk CML, such as an additional chromosomal abnormality at diagnosis, or those starting later treatment lines, the CML disease state may outweigh CV risk and change the risk/benefit balance. Resistance-associated mutations may further restrict available options. Ponatinib, for example, is the only efficacious TKI for patients with the T315I mutation. If no notable mutations are present, sequential use of a first-, second- and then third-generation TKI may be possible as needed, with close efficacy and safety monitoring.\n\nPotential interactions with concomitant medicines also require consideration. Combining TKIs with statin therapy may increase the rate of deep molecular response. Conversely, a concomitant CYP450 inhibitor may slow TKI metabolism, increase exposure and potentially increase the likelihood and/or severity of adverse effects. Alternative treatments may need consideration in that situation."
+  },
+  {
+   "heading": "3.3 | CV monitoring",
+   "content": "According to the selected TKI's safety profile, electrocardiograms and combinations of blood pressure, HbA1c/fasting glucose, cholesterol/lipid and electrolyte testing should be performed before treatment and during CV monitoring. The patient's specific CV conditions and disease history may justify changes to monitoring frequency.\n\nThe panel's general TKI-specific investigations and approximate monitoring intervals are summarised in Table 2. These may require adjustment for personal medical history, CV risk and symptoms. Additional investigations, including peripheral vascular Doppler ultrasonography, may be needed according to CV risk and drug administration. Patient and clinic burden should also be considered because extensive screening can inconvenience patients and may not be cost effective. Test availability, waiting times, turnaround times and adherence are additional considerations.\n\nSystems supporting structured, regular follow-up should be routine and may help maintain patient adherence. Primary care should have an important role in screening and monitoring CV risks and symptoms. Identified hypercholesterolaemia, diabetes mellitus and hypertension should be optimally controlled. As an example, the Joint British Societies for the prevention of cardiovascular disease (JBS3) recommends a non-HDL cholesterol target of <2.5 mmol/L in patients with CV disease. For patients receiving dasatinib, nilotinib, bosutinib or ponatinib, panellists advised keeping cholesterol as low as possible, with a non-HDL cholesterol target of <2.2 mmol/L in those with CV disease. Home blood pressure targets would be systolic <135 mmHg and diastolic <85 mmHg. In patients taking statins, care is needed to avoid interactions between the statin and the particular TKI regimen."
+  },
+  {
+   "heading": "TABLE 2 General recommendations from the majority of panel members for CV screening and monitoring for patients receiving TKIs for CML.",
+   "content": "The table presents TKI-specific baseline CV screening parameters, CV conditions and disease histories requiring risk/benefit assessment and/or monitoring, and approximate monitoring intervals during treatment. It also identifies recommendations limited to particular risk groups or treatment settings and items included through group discussion rather than survey consensus."
+  },
+  {
+   "heading": "TABLE 3 Techniques and definitions used by panellists to define CV risk level.",
+   "content": "The table summarises the panellists' approaches to low, medium and high CV risk classification, covering HFA-ICOS, QRISK3, medical and family history, atherogenic factors, biochemical findings, and coronary or peripheral arterial findings."
+  },
+  {
+   "heading": "TABLE 4 Monitoring test results and parameters where TKI dose interruption, discontinuation or switching may be required.",
+   "content": "The table identifies concerning cardiac biomarker, angiographic, Doppler, chest X-ray, echocardiographic and ABPI findings that may require TKI interruption, discontinuation or switching. It also indicates circumstances warranting cardiology referral or vascular surgical assessment."
+  },
+  {
+   "heading": "3.4 | CV event management",
+   "content": "TKI dose interruption, discontinuation or switching should be considered when CV monitoring reveals concerning findings.\n\nResults that would lead panellists to consider interrupting or discontinuing treatment include significant increases in BNP, NT-proBNP or troponins, substantial progression of atheroma, or new arterial stenosis on angiography or Doppler ultrasonography, as summarised in Table 4. The panel recommended cardiology referral for new symptoms, raised cardiac biomarkers, or new electrocardiogram or echocardiographic abnormalities. Abnormal Doppler ultrasonography should prompt a vascular surgical opinion.\n\nCardio-oncology services should be available for patients with CV comorbidities or a CV event. Patients experiencing a CV event should be discussed at MDT meetings involving a haematologist, cardiologist and vascular surgeon. Following a CV AE, decisions about dose modification, interruption or discontinuation should reflect the event's nature and severity, the specific TKI and the CML disease state. If an AOE occurs during a pro-atherogenic TKI, an alternative TKI would most likely be sought. If no alternative exists, for example because of a particular mutational profile, cardiology referral is required for assessment, risk management and monitoring. Carotid or lower limb arterial occlusion requires urgent vascular surgical referral."
+  },
+  {
+   "heading": "4 | DISCUSSION",
+   "content": "This consensus provides multidisciplinary recommendations from clinicians specialising in CML for CV comorbidity screening, monitoring and management during TKI treatment. To the authors' knowledge, it is the first UK multidisciplinary initiative offering CV-related recommendations in this area. The recommendations may help healthcare professionals apply CV risk screening and management more widely and consistently.\n\nNo studies have evaluated the effectiveness of CV risk-factor management in patients receiving TKIs for CML. Nevertheless, patients with CML often have more comorbidities and greater CV disease risk than the general population. Effective management of these factors and comorbidities could therefore bring their risk closer to that of the general population.\n\nThe expert consensus supports formal baseline CV risk assessment for all patients except those starting imatinib, including specific screening investigations and management of detected risks or abnormalities. This aligns with BSH guidance, which recommends similar testing and a risk-assessment algorithm before TKI initiation. For high-risk patients and those with pre-existing CV or peripheral vascular disease, the panel advised additional investigations and cardiology or vascular surgical involvement to support decisions and reduce ongoing risk. This extends NCCN guidance recommending cardiology referral for patients with CV risk factors starting nilotinib or ponatinib.\n\nStudies have documented the potential for cardiac and/or vascular AEs during TKI treatment. Differences in CV-event reporting between trials limit quantitative comparison of risk, but additional monitoring has been recommended for bosutinib, dasatinib, nilotinib and ponatinib. Recently published ESC guidance recommends baseline echocardiography before dasatinib. Most panellists did not endorse this investigation, although cardiologists supported it and differed from haematologists on this point.\n\nThe complexity of these comorbidities and adverse effects may encourage haematologists to collaborate with allied specialties. BSH and ELN guidance also supports specialist involvement in ongoing CML care, particularly for treatment-related adverse effects. The panel additionally advised intermittent surveillance during second- or third-generation TKI therapy, with approximate test frequencies tailored to the TKI and baseline CV risk. The proposed investigations accord with BSH recommendations and provide parameters and detail beyond those in NCCN and ESMO guidance.\n\nFor patients developing CV events, decisions about interrupting, stopping or changing TKIs should be multidisciplinary and based on an individual balance of CV and haematological risk. This collaborative emphasis differs from recommendations such as those from ELN, which do not elaborate on the responsibilities of the professionals involved.\n\nThe study combined a panel meeting with iterative surveys inspired by the Delphi method. Conventional Delphi processes repeat surveys until consensus is reached. Consensus definitions are arbitrary and vary, commonly relying on percentage agreement or the proportion of ratings within a specified range. A systematic review of studies using percentage agreement found thresholds from 50% to 97%, with a median of 75%. In this study, the second survey was informed by the first, consistent with a Delphi-inspired approach. However, the questions differed from traditional Delphi studies by combining matrix-style, open-answer and multiple-choice formats. A 70% agreement threshold was selected to reflect this greater question complexity.\n\nAn acknowledged limitation is that potentially important findings may have fallen just below the arbitrary inclusion threshold. Authors could address this by requesting inclusion through a panel meeting and group discussion. A strength is the multidisciplinary expert panel, which supports balanced, practical recommendations. Combining surveys with panel discussion is another strength because it allowed individual contributions while also enabling participants to develop one another's ideas.\n\nThe panel expects the recommendations to support more consistent and optimised CV screening, AE management and collaboration with CV colleagues. The intended outcome is appropriate TKI selection and treatment duration that maintain remission while minimising CV toxicity. Pharmacists and primary care practitioners may also find the recommendations useful because they contribute to treatment-option review, CV monitoring and risk management."
+  },
+  {
+   "heading": "DATA AVAILABILITY STATEMENT",
+   "content": "Data sharing does not apply because the study neither generated nor analysed datasets."
+  }
+ ],
+ "key_numeric_data": [
+  {
+   "parameter": "Timeframe for disclosed honoraria",
+   "value": "3 years",
+   "context": "REC reported receiving honoraria from Pfizer, Novartis and Bristol-Myers Squibb during the preceding period."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

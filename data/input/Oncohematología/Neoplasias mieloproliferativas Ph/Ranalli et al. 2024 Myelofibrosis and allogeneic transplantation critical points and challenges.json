@@ -1,0 +1,1257 @@
+{
+ "title": "Myelofibrosis and allogeneic transplantation: critical points and challenges",
+ "authors": [
+  "Paola Ranalli",
+  "Annalisa Natale",
+  "Francesco Guardalupi",
+  "Stella Santarone",
+  "Chiara Cantò",
+  "Gaetano La Barba",
+  "Mauro Di Ianni"
+ ],
+ "journal": null,
+ "year": 2024,
+ "doi": "10.3389/fonc.2024.1396435",
+ "trial_registration": null,
+ "article_type": "narrative_review",
+ "article_subtype": null,
+ "medical_specialty": "Hematology",
+ "keywords": [
+  "myelofibrosis",
+  "bone marrow transplantation",
+  "JAK inhibitors",
+  "scoring algorithm",
+  "splenomegaly"
+ ],
+ "language": "en",
+ "study_design": "Review of controversial aspects of allogeneic HSCT in MF, covering patient eligibility, prediction of transplant outcomes, timing, donor selection, splenomegaly, splenectomy, and post-transplant complications.",
+ "population": {
+  "description": "Patients with primary or secondary myelofibrosis being considered for or undergoing allogeneic HSCT.",
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Allogeneic hematopoietic stem cell transplantation (HSCT) for primary and secondary myelofibrosis (MF), with emphasis on patient selection, transplant timing, procedural strategies, and spleen-related challenges.",
+ "clinical_background": "MF encompasses primary myelofibrosis (PMF) and secondary myelofibrosis (SMF), including post-essential thrombocythemia (PET) and post-polycythemia vera (PPV) myelofibrosis. Available drugs can improve systemic symptoms and splenomegaly, but HSCT remains the only potentially curative treatment. JAK inhibitors (JAKi) are not curative and do not prevent progression to blast phase or leukemic transformation. Although transplant use has increased, HSCT remains particularly challenging in older patients and those with cytopenias, splenomegaly, or severe bone marrow fibrosis. Determining whether and when to transplant requires an individualized assessment of disease prognosis, comorbidities, transplant-related morbidity and mortality, anticipated outcomes, and patient preferences. Patients with < 5 years of expected survival warrant timely identification as potential transplant candidates. The increasing complexity of patient-, disease-, and transplant-related factors, together with the frequent lack of prospective trials, complicates evidence-based decisions.",
+ "objectives": [
+  "Examine the principal unresolved and controversial aspects of allogeneic transplantation in MF.",
+  "Review increasingly sophisticated prognostic models for identifying patients eligible for HSCT.",
+  "Examine the need for more precise outcome prediction by integrating comorbidity assessment with transplant-related factors.",
+  "Discuss how to determine the most appropriate timing of transplantation.",
+  "Evaluate the choice of transplant platform for curative treatment.",
+  "Assess how splenomegaly and splenectomy influence transplant outcomes."
+ ],
+ "clinical_question": null,
+ "tables": [
+  {
+   "title": "Table 1. Prognostic model components and risk-specific expected survival in myelofibrosis",
+   "data": {
+    "columns": [
+     "Prognostic feature",
+     "Dynamic International Prognostic Scoring System (DIPSS)",
+     "Dynamic International Prognostic Scoring System (DIPSS-Plus)",
+     "Genetically Inspired Prognostic Scoring System (GIPSS)",
+     "Mutation-Enhanced International Prognostic Scoring System Plus Karyotype (MIPSS70 + 2.0)"
+    ],
+    "rows": [
+     [
+      "Patient age",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Constitutional symptom burden",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Blood count measurements",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Peripheral blood blast presence",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Karyotypic findings",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Mutations in driver genes",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Mutations in nondriver genes",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Expected overall survival by risk category",
+      "LR: not reached; Int-1: 14.2 years; Int-2: 4 years; HR: 1.5 years",
+      "LR: 185 months; Int-1: 78 months; Int-2: 35 months; HR: 16 months",
+      "LR: 26.4 years; Int-1: 10.3 years; Int-2: 4.6 years; HR: 2.6 years",
+      "VLR: not reached; LR: 7 years; HR: 3.5 years; VHR: 1.8 years"
+     ]
+    ]
+   },
+   "summary": "The table compares prognostic domains and expected overall survival across myelofibrosis risk models. For DIPSS, DIPSS-Plus, and GIPSS, LR denotes low risk, Int-1 intermediate 1, Int-2 intermediate 2, and HR high risk. For MIPSS70 + 2.0, VLR denotes very low risk, LR low risk, HR high risk, and VHR very high risk."
+  },
+  {
+   "title": "Table 2. Reported transplantation outcomes in myelofibrosis cohorts",
+   "data": {
+    "columns": [
+     "Study design and reference",
+     "Population and follow-up",
+     "Reported outcomes",
+     "TRM/NRM estimates"
+    ],
+    "rows": [
+     [
+      "Multicenter retrospective study; Maze D et al., BMT 2024 (95)",
+      "302 patients: upfront HSCT, 89; JAKi, 213. Median follow-up: 49 months",
+      "At 36 months, OS was 69% with prior JAKi and 42% with upfront HSCT",
+      "At 12 months, TRM was 27% in the HSCT group versus 3% in the JAKi group"
+     ],
+     [
+      "Multicenter retrospective study; HernandezBoluda et al., BMT 2024 (120)",
+      "346 patients with CALR mutations. Median follow-up: 40 months",
+      "OS at 1, 3, and 5 years was 81%, 71%, and 63%, respectively",
+      "TRM at 1, 3, and 5 years was 16%, 22%, and 26%, respectively"
+     ],
+     [
+      "Multicenter retrospective study; Kunte et al., Leukemia 2022 (69)",
+      "69 patients receiving haplo donor transplantation with PTCy for GvHD prophylaxis. Median follow-up: 23 months",
+      "OS was 72% at 3 years and 74% at 1 year; RFS was 44% at 3 years",
+      "TRM was 21% at 1 year and 23% at 3 years"
+     ],
+     [
+      "Multicenter retrospective study; HernandezBoluda et al., American J Hematol 2021 (20)",
+      "556 patients aged ≥65 years. Median follow-up: 3.4 years",
+      "At 5 years, OS was 40% and relapse was 25%",
+      "NRM was 37% at 5 years"
+     ],
+     [
+      "Multicenter retrospective study; Kroger et al., Leukemia 2021 (121)",
+      "551 patients: 277 received JAKi before HSCT and 274 did not receive JAKi",
+      "At 2 years, EFS was 68.9% with JAKi before HSCT versus 53.7% without JAKi",
+      "NRM was 22% at 1 year"
+     ],
+     [
+      "Multicenter retrospective study; McLornan et al., BMT 2021 (122)",
+      "4142 patients. Median follow-up: 48 months",
+      "OS was 58% at 3 years; relapse was 22% at 36 months",
+      "NRM was 23% at 36 months"
+     ],
+     [
+      "Multicenter prospective study; Robin M et al., BMT 2021 (103)",
+      "64 patients. Median follow-up: 31 months",
+      "OS was 68% at 12 months and 55% at 24 months; DFS was 52% at 12 months and 46% at 24 months",
+      "NRM was 42% at 12 months and 46% at 24 months"
+     ],
+     [
+      "Multicenter retrospective study; Lwin Y et al., BBMT 2020 (123)",
+      "142 patients. Median follow-up: 51.8 months",
+      "OS was 67% at 1 year and 57% at 5 years",
+      "NRM was 16% at 100 days and 25% at 1 year"
+     ]
+    ]
+   },
+   "summary": "The cited cohorts describe survival, relapse, and transplantation-associated mortality across different patient populations, donor settings, and JAKi treatment strategies. HSCT denotes hematopoietic stem cell transplantation; OS, overall survival; JAKi, JAK inhibitors; TRM, transplant related mortality; PTCy, post-transplant cyclophosphamide; GvHD, graft versus host disease; RFS, relapse-free survival; NRM, non-relapse mortality; EFS, event-free survival; and DFS, disease-free survival."
+  }
+ ],
+ "main_conclusion": "HSCT remains the only available curative treatment for MF, but its use continues to involve substantial challenges and unresolved questions. Decisions about whether and how to proceed should be individualized using disease characteristics alongside the recipient’s health and preferences.",
+ "narrative_summary": "This narrative review examines disputed aspects of allogeneic HSCT in MF, including eligibility, prognostic assessment, timing during JAKi therapy, splenic management, donor selection, graft dysfunction, and relapse. The evidence discussed is largely retrospective, with prospective trials frequently lacking.\n\nHSCT remains the only curative option. Selection should integrate disease risk, comorbidities, anticipated transplantation outcomes, and patient preferences. Upfront HSCT remains recommended for DIPSS intermediate-2/high-risk disease with expected survival of fewer than 5 years. Chronological age should not be an absolute contraindication when comorbidities are absent or well controlled. Molecular models refine disease assessment, although MTSS did not retain predictive performance in other series and does not replace comorbidity evaluation.\n\nJAKi can improve splenomegaly and symptoms but do not prevent blast-phase progression or leukemic transformation. For eligible patients receiving JAKi as a bridge, transplantation should occur at the best response. Response to ruxolitinib should be assessed after 6 months; high-risk RR6 warrants prompt HSCT evaluation. Splenectomy is not routinely recommended but remains useful for residual massive splenomegaly after inadequate JAKi benefit.\n\nIn the retrospective McLornan et al. cohort of 4142 patients, OS at 3 years was 58%, relapse at 36 months was 22%, and NRM at 36 months was 23%. Post-HSCT molecular surveillance supports early intervention for relapse. The authors emphasize further investigation of transplantation platforms, GvHD prophylaxis, infection management, and thrombosis prophylaxis.",
+ "interpretation": "HSCT remains the only potentially curative treatment for primary and secondary MF, but its benefits and risks require individualized assessment of disease characteristics, recipient health, transplant factors, and patient preferences. JAKi improve splenomegaly and systemic symptoms but are not curative and do not prevent blast-phase progression or leukemic transformation. Their availability complicates transplant timing: postponement may preserve symptom control but can allow disease progression, increasing age, or acquisition of unfavorable mutations to compromise transplantation. Better outcomes in selected older recipients indicate that chronological age alone should not exclude HSCT when comorbidities are absent or well controlled. The effects of splenomegaly and splenectomy on transplant outcomes remain incompletely resolved.",
+ "comparison_with_prior_evidence": "The review describes retrospective evidence supporting a survival advantage from HSCT over conventional treatment in DIPSS intermediate-2 and high-risk disease before the ruxolitinib era. By contrast, a multicenter retrospective comparison published in 2024 found greater early mortality with upfront HSCT than upfront JAKi and no significant overall benefit from the upfront transplant strategy. Reports of comparable transplant outcomes in selected older and younger recipients challenge the historical reluctance to transplant older patients. Evidence concerning splenectomy is inconsistent: some studies suggest faster hematopoietic recovery, whereas others do not confirm this benefit; the EBMT analysis found no overall OS difference but suggested benefit in patients with a palpable spleen length ≥ 15 cm. Findings on GvHD after splenectomy also conflict. Studies of pretransplant ruxolitinib generally support feasibility and safety, although JAK ALLO reported worse mortality and GvHD outcomes with unrelated donors than matched sibling donors, without establishing a direct adverse effect of ruxolitinib. Other retrospective data found comparable outcomes with and without ruxolitinib pretreatment. Although MTSS was validated for transplant risk assessment, its predictive performance was not reproduced in other patient series.",
+ "clinical_implications": [
+  "Disease-risk assessment alone does not adequately characterize transplant suitability; comorbidity burden and procedure-related risks also influence expected NRM and OS.",
+  "Selected older patients may retain access to curative transplantation, particularly with RIC and absent or minimal comorbidities, rather than being excluded solely because of age.",
+  "Cytopenic MF responds less frequently to ruxolitinib than non-cytopenic MF, making earlier HSCT consideration particularly relevant in this population.",
+  "Clinical-only and molecular prognostic systems can assign different risk estimates; patients classified as higher risk genomically may have worse outcomes than those classified through clinical features alone.",
+  "JAKi can provide a bridge to transplantation through spleen reduction, but continued response does not remove the potential need for HSCT when cure is the therapeutic objective.",
+  "Delaying transplantation can expose patients to advanced disease, leukemic transformation, and increasing age, while effective disease-modifying treatment other than HSCT remains unavailable.",
+  "Splenectomy may offer disease debulking and faster hematopoietic recovery, but thrombosis, bleeding, infection, transformation, and peri-operative death can delay or prevent HSCT.",
+  "Splenic irradiation offers an alternative means of reducing spleen size and discomfort, although benefit is generally temporary and severe cytopenias may occur.",
+  "Donor selection materially influences transplant outcomes; alternative donors expand access when a suitable sibling or unrelated donor is unavailable.",
+  "Primary graft failure carries a poor prognosis, while PGF can require several months for tri-lineage hematologic recovery.",
+  "Detecting molecular relapse before overt hematological recurrence creates an opportunity for immunosuppression reduction and DLI to achieve molecular remission in responders."
+ ],
+ "practice_implications": [
+  "Assess MF-related prognosis promptly to identify patients with < 5 years of expected survival who may be transplant candidates, and discuss disease risk, transplant morbidity and mortality, and expected post-HSCT outcomes with patients and families before an individualized decision.",
+  "Consider HSCT case by case in older patients, incorporating comorbidities, disease characteristics, and recipient preferences; age alone should not be an absolute contraindication when comorbidities are absent or well controlled.",
+  "Integrate comorbidity assessment into transplant selection and counseling. MTSS does not replace a separate comorbidity-index evaluation.",
+  "For PMF, simultaneous assessment with several prognostic systems can support a fuller disease-risk evaluation; the review notes that current EBMT/ELN transplant indications are based on DIPSS, MIPSS70, and MIPSS70 plus.",
+  "Use MYSEC-PM for disease-specific prognostic assessment in MF secondary to PV and ET.",
+  "The review reports expert consensus supporting transplantation for intermediate-2/high-risk DIPSS, high-risk MIPSS70 or MIPSS70-plus, and high-risk or intermediate-2 MYSECPM when MTSS indicates low to intermediate transplant risk.",
+  "Also offer allogeneic HSCT to DIPSS intermediate 1 patients and MIPSS70 or MIPSS intermediate patients with low-risk MTSS, giving substantial weight to preferences, treatment response, clinical-trial availability, and additional relevant information.",
+  "In patients without high-risk MF, consider transfusion-dependent anemia, peripheral blood blasts > 2%, adverse cytogenetics, and high-risk mutations when evaluating transplant eligibility.",
+  "Upfront HSCT remains recommended for intermediate 2 and high-risk DIPSS disease with expected survival of fewer than 5 years. Intermediate-risk disease warrants a more individualized approach, and transplantation can generally be deferred while additional prognostic factors are evaluated.",
+  "For patients whose treatment goal is cure, the review cites authors who support proceeding to HSCT even during a response to JAKi. When JAKi are used as a bridge, eligible patients should undergo transplantation at their best response.",
+  "European guidance cited in the review recommends starting ruxolitinib ≥2 months before HSCT, tapering carefully 5–7 days before conditioning, and completing withdrawal on the day before conditioning.",
+  "Consider HSCT in any patient following JAKi failure, recognizing that the supporting survival evidence is limited and retrospective.",
+  "Systematically assess response to ruxolitinib 6 months after treatment initiation. Patients classified as high risk by RR6 require prompt HSCT evaluation.",
+  "Do not use splenectomy routinely. It remains an option for patients without benefit from JAKi who have residual massive splenomegaly.",
+  "Consider splenic irradiation for patients who are unsuitable for surgery or no longer respond to JAKi.",
+  "Prefer HLA-matched sibling donors over matched unrelated donors and mismatched unrelated donors.",
+  "For graft failure, a second allo-HSCT using the original or an alternative donor is warranted, although therapeutic management lacks consensus.",
+  "For PGF-associated anemia or neutropenia, the cited EBMT/ELN expert panel recommends erythropoietin or granulocyte colony-stimulating factor, respectively. A fresh or cryopreserved CD34+ stem-cell boost from the original donor without further conditioning is the most definitive approach in patients without active GvHD.",
+  "Splenectomy can be an option for selected patients with persistent splenomegaly and PGF after HSCT, but its risks must be considered.",
+  "After HSCT, the cited expert panel recommends sensitive PCR monitoring for JAK2, CALR, or MPL, or highly sensitive chimerism testing in triple-negative MF, at 1 month, subsequently at 3month intervals for up to 1 year, and annually thereafter.",
+  "When molecular relapse is detected, early immunosuppression reduction and DLI can be used to pursue molecular remission and prevent overt hematological relapse in responders.",
+  "A second HSCT is a rescue option for selected fit patients with relapse.",
+  "Evidence is insufficient to recommend JAKi as post-HSCT maintenance to prevent relapse or as treatment of molecular relapse to prevent overt hematological recurrence. In hematological relapse, JAKi remain an option for constitutional symptoms and/or splenomegaly.",
+  "For patients ineligible for HSCT after failure of conventional therapy, enrollment in a clinical trial is an alternative when available."
+ ],
+ "limitations": [
+  "Prospective trials are frequently unavailable in this setting, making evidence-based transplant decisions difficult.",
+  "The review states that comparative studies of upfront HSCT and non-transplant strategies in the JAKi era are still lacking, contributing to variation in clinical practice.",
+  "The ability of existing disease prognostic systems to predict post-HSCT outcomes remains uncertain.",
+  "MTSS omits comorbidity information and several established prognostic variables, including anemia and transfusion dependence, constitutional symptoms, cytogenetic risk, and the presence of two or more HMR mutations; its predictive value was not maintained in other series.",
+  "Patients with MF were not included in the validation cohort for the Sorror index, despite its use in MF transplant assessment.",
+  "Evidence on splenectomy, including its effects on relapse, survival, hematopoietic recovery, and GvHD, is conflicting and largely retrospective.",
+  "Support for HSCT after JAKi failure comes from limited retrospective data.",
+  "Information on fedratinib and other novel agents as alternatives to ruxolitinib before HSCT is still lacking.",
+  "Data on thrombopoietin analogs after allogeneic HSCT for MF are scarce.",
+  "JAK2 inhibitors have not been tested for post-transplant PGF.",
+  "Available evidence is insufficient to recommend post-HSCT JAKi for relapse prevention or prevention of overt hematological relapse after molecular recurrence."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "What is the optimal timing of HSCT relative to JAKi initiation, response, and treatment failure?",
+  "How should patient characteristics, molecular disease risk, comorbidities, and transplant-specific factors be combined to predict the individual benefit of HSCT more accurately?",
+  "What are the effects of marked splenomegaly and pretransplant splenectomy on OS, relapse, NRM, and GvHD?",
+  "What effect does splenic irradiation have on leukemic transformation?",
+  "Can JAKi treatment before HSCT reduce the incidence of PGF?",
+  "How should fedratinib and other novel agents be used before HSCT?",
+  "What is the optimal therapeutic approach to primary graft failure?",
+  "Which donor and transplant platforms offer the best outcomes as alternative-donor transplantation develops?",
+  "What are the most appropriate strategies for GvHD prophylaxis, infection management, and thrombosis prophylaxis in MF transplantation?"
+ ],
+ "future_directions": [
+  "Conduct prospective randomized studies to clarify how splenectomy affects post-HSCT relapse and survival.",
+  "Investigate whether pretransplant JAKi reduce PGF.",
+  "Further define patient and donor selection, splenomegaly management, and HSCT timing as new drugs become available.",
+  "Study approaches to improve HSCT outcomes, including transplant platforms, GvHD prophylaxis, infection management, and thrombosis prophylaxis."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "myelofibrosis (MF)",
+   "context": "Central disease reviewed; HSCT remains its only available curative treatment."
+  },
+  {
+   "name": "primary myelofibrosis (PMF)",
+   "context": "MF subtype considered in transplant selection and disease-specific prognostic assessment."
+  },
+  {
+   "name": "secondary myelofibrosis (SMF)",
+   "context": "MF arising after PV or ET requires a distinct prognostic approach."
+  },
+  {
+   "name": "essential thrombocythemia",
+   "context": "Antecedent disorder that can evolve into secondary MF."
+  },
+  {
+   "name": "polycythemia vera",
+   "context": "Antecedent disorder that can progress to secondary MF."
+  },
+  {
+   "name": "post-essential thrombocythemia (PET)",
+   "context": "Secondary MF subtype described as having inferior OS compared with PMF."
+  },
+  {
+   "name": "post-polycythemia vera (PPV) myelofibrosis",
+   "context": "Secondary MF subtype associated with inferior OS and greater concern about leukemic transformation."
+  },
+  {
+   "name": "prefibrotic or early myelofibrosis (pre-PMF)",
+   "context": "PMF presentation distinguished from overt disease principally by marrow fibrosis grade."
+  },
+  {
+   "name": "overt myelofibrosis",
+   "context": "PMF presentation differentiated from pre-PMF by the extent of marrow fibrosis."
+  },
+  {
+   "name": "myeloproliferative neoplasms (MPN)",
+   "context": "Broader disease group discussed in relation to transplant outcomes and personalized risk prediction."
+  },
+  {
+   "name": "cytopenic myelofibrosis",
+   "context": "Phenotype with poorer responses to ruxolitinib that may prompt earlier consideration of HSCT."
+  },
+  {
+   "name": "leukemic transformation (LT)",
+   "context": "Major adverse disease evolution that JAKi do not prevent and that may occur while transplantation is deferred."
+  },
+  {
+   "name": "blast phase",
+   "context": "Advanced disease state whose development is not prevented by JAKi."
+  },
+  {
+   "name": "acute myeloid leukemia",
+   "context": "Appears in cited transplantation literature concerning transformation of polycythemia vera or essential thrombocythemia."
+  },
+  {
+   "name": "agnogenic myeloid metaplasia",
+   "context": "Disease terminology used in a cited collaborative transplantation study."
+  },
+  {
+   "name": "splenomegaly",
+   "context": "Characteristic MF manifestation that may impair transplantation, contribute to PGF, and influence treatment before HSCT."
+  },
+  {
+   "name": "bone marrow fibrosis",
+   "context": "Disease feature relevant to PMF classification, prognostic assessment, and transplant difficulty."
+  },
+  {
+   "name": "cytopenias",
+   "context": "Complicate MF and transplantation and may also follow splenic irradiation."
+  },
+  {
+   "name": "anemia",
+   "context": "Clinical prognostic variable and manifestation addressed with growth-factor support after HSCT."
+  },
+  {
+   "name": "transfusion-dependent anemia",
+   "context": "Traditional factor supporting transplant eligibility in patients without high-risk MF."
+  },
+  {
+   "name": "thrombocytopenia",
+   "context": "Included in MF prognostic models and identified as a pretransplant risk factor for inferior survival."
+  },
+  {
+   "name": "leukocytosis",
+   "context": "Clinical variable used in disease-risk models and post-transplant survival prediction."
+  },
+  {
+   "name": "neutropenia",
+   "context": "Post-transplant cytopenia for which granulocyte colony-stimulating factor is recommended."
+  },
+  {
+   "name": "constitutional symptoms",
+   "context": "Contribute to MF prognostic assessment and can improve with JAKi."
+  },
+  {
+   "name": "splenic discomfort",
+   "context": "Symptom that splenic irradiation may relieve."
+  },
+  {
+   "name": "graft-vs. -host disease (GvHD)",
+   "context": "Transplant complication evaluated across donor strategies, splenic interventions, and ruxolitinib pretreatment."
+  },
+  {
+   "name": "primary graft failure",
+   "context": "Serious post-HSCT complication with poor survival for which another transplant may be warranted."
+  },
+  {
+   "name": "poor graft function (PGF)",
+   "context": "Persistent post-transplant cytopenias associated with older age and residual splenomegaly; donor CD34+ boosts are a treatment option."
+  },
+  {
+   "name": "MF relapse",
+   "context": "Post-HSCT disease recurrence addressed through monitoring, immunological intervention, or another transplant."
+  },
+  {
+   "name": "molecular relapse",
+   "context": "Early recurrence state in which reduced immunosuppression and DLI may prevent overt hematological recurrence in responders."
+  },
+  {
+   "name": "cytogenetic relapse",
+   "context": "Rarely reported post-HSCT relapse category recognized by the EBMT Chronic Malignancies Working Party."
+  },
+  {
+   "name": "morphological/clinical relapse",
+   "context": "Category of post-HSCT recurrence in the EBMT relapse framework."
+  },
+  {
+   "name": "hematological relapse",
+   "context": "Overt recurrence for which JAKi may reduce constitutional symptoms or splenomegaly."
+  },
+  {
+   "name": "thrombosis",
+   "context": "Potential splenectomy complication; prevention around transplantation is identified as an area requiring clarification."
+  },
+  {
+   "name": "bleeding",
+   "context": "Risk associated with cytopenic PMF and a possible complication of splenectomy."
+  },
+  {
+   "name": "infections",
+   "context": "Risk in cytopenic PMF and after splenectomy, with transplant-related management requiring further study."
+  },
+  {
+   "name": "multiple organ failure",
+   "context": "Leading cause of death in the cited salvage haplo-HSCT study for graft failure."
+  },
+  {
+   "name": "HLA sensitization",
+   "context": "Graft-failure risk factor in heavily transfused recipients."
+  },
+  {
+   "name": "metabolic or systemic comorbidities",
+   "context": "Contribute to treatment vulnerability in older transplant candidates."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "allogeneic hematopoietic stem cell transplantation (HSCT)",
+   "mechanism": null,
+   "context": "Only available curative treatment for primary and secondary MF; suitability and timing require individualized assessment."
+  },
+  {
+   "name": "JAK inhibitors (JAKi)",
+   "mechanism": null,
+   "context": "Improve spleen size and systemic symptoms and can bridge patients to HSCT, but are not curative or preventive of leukemic transformation."
+  },
+  {
+   "name": "ruxolitinib",
+   "mechanism": null,
+   "context": "Principal JAKi discussed for treatment before HSCT; response should be assessed after 6 months."
+  },
+  {
+   "name": "fedratinib",
+   "mechanism": null,
+   "context": "May improve outcomes after ruxolitinib discontinuation, but information about its use before HSCT is still lacking."
+  },
+  {
+   "name": "momelotinib",
+   "mechanism": null,
+   "context": "Appears in cited literature on treatment of intermediate/high risk MF in JAK inhibitor naïve and previously treated patients."
+  },
+  {
+   "name": "splenectomy",
+   "mechanism": "May reduce disease bulk and facilitate hematopoietic recovery.",
+   "context": "Not routinely recommended, but remains useful for residual massive splenomegaly after inadequate benefit from JAKi."
+  },
+  {
+   "name": "splenic irradiation",
+   "mechanism": null,
+   "context": "May be considered when surgery is unsuitable or JAKi no longer work; benefits can be short-lived and severe cytopenias may occur."
+  },
+  {
+   "name": "reduced intensity conditioned (RIC) HSCT",
+   "mechanism": null,
+   "context": "Transplant approach discussed for selected older patients with absent or minimal comorbidity."
+  },
+  {
+   "name": "conditioning regimens",
+   "mechanism": null,
+   "context": "Their intensity influences transplant outcomes and is an important component of platform selection."
+  },
+  {
+   "name": "cytoreductive",
+   "mechanism": null,
+   "context": "Therapy category discussed when considering whether cytopenic MF can be managed without HSCT."
+  },
+  {
+   "name": "haploidentical HSCT",
+   "mechanism": null,
+   "context": "Alternative-donor strategy with improving results that remains under investigation."
+  },
+  {
+   "name": "cord blood HSCT",
+   "mechanism": null,
+   "context": "Rarely used donor-source strategy in MF because graft failure remains a major concern."
+  },
+  {
+   "name": "cyclophosphamide",
+   "mechanism": null,
+   "context": "Used as PTCy in cited haploidentical transplantation studies."
+  },
+  {
+   "name": "GvHD prophylaxis",
+   "mechanism": null,
+   "context": "Component of transplantation platforms for which the review identifies a need for further clarification."
+  },
+  {
+   "name": "salvage haplo-HSCT with PTCy",
+   "mechanism": null,
+   "context": "Cited retrospective evidence supports its potential to rescue patients with graft failure."
+  },
+  {
+   "name": "second allo-HSCT",
+   "mechanism": null,
+   "context": "Rescue option for graft failure or relapse in selected suitable patients."
+  },
+  {
+   "name": "erythropoietin",
+   "mechanism": null,
+   "context": "Growth factor recommended by the expert panel for anemia associated with poor graft function."
+  },
+  {
+   "name": "granulocyte colony-stimulating factor",
+   "mechanism": null,
+   "context": "Growth factor recommended for neutropenia in the management of poor graft function."
+  },
+  {
+   "name": "thrombopoietin analogs",
+   "mechanism": null,
+   "context": "Evidence for their use after allogeneic HSCT in MF is scarce."
+  },
+  {
+   "name": "CD34+ stem-cell boost",
+   "mechanism": null,
+   "context": "Described as the most definitive PGF treatment, using cells from the original donor without further conditioning in patients without active GvHD."
+  },
+  {
+   "name": "immunosuppressive therapy",
+   "mechanism": null,
+   "context": "Early reduction may be pursued when molecular relapse is detected."
+  },
+  {
+   "name": "donor lymphocyte infusions (DLI)",
+   "mechanism": "Provide adoptive immunotherapy that can produce molecular remission after relapse.",
+   "context": "Early use for molecular recurrence may avert overt hematological relapse in responders."
+  },
+  {
+   "name": "JAK2 inhibitors",
+   "mechanism": null,
+   "context": "Have not been tested for post-procedural poor graft function."
+  },
+  {
+   "name": "thrombosis prophylaxis",
+   "mechanism": null,
+   "context": "Identified as a transplant-care issue needing further investigation."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "JAK2",
+   "role": "Prognostic and molecular monitoring",
+   "context": "Driver mutation assessed in post-HSCT monitoring and included in the adverse triple-negative profile when absent with CALR and MPL."
+  },
+  {
+   "name": "CALR",
+   "role": "Prognostic and molecular monitoring",
+   "context": "Driver mutation associated with a more indolent course and better transplant outcomes; also monitored for post-HSCT recurrence."
+  },
+  {
+   "name": "CALR type-1 mutation",
+   "role": "Prognostic",
+   "context": "Its absence is an adverse variable in MIPSS70."
+  },
+  {
+   "name": "MPL",
+   "role": "Prognostic and molecular monitoring",
+   "context": "Driver gene incorporated into transplant-risk assessment and mutation-based relapse monitoring."
+  },
+  {
+   "name": "JAK2 V617F allele burden",
+   "role": "Disease phenotype association",
+   "context": "Discussed in relation to the cytopenic PMF phenotype."
+  },
+  {
+   "name": "JAK2/CALR/MPL triple-negative profile",
+   "role": "Adverse prognostic",
+   "context": "Associated with the poorest prognosis among driver-mutation profiles."
+  },
+  {
+   "name": "non-CALR/MPL driver mutation genotype",
+   "role": "Adverse transplant prognostic",
+   "context": "Independent factor for inferior post-transplant survival in MTSS."
+  },
+  {
+   "name": "ASXL1",
+   "role": "Adverse disease and transplant prognostic",
+   "context": "HMR gene included in molecular disease-risk models and MTSS."
+  },
+  {
+   "name": "EZH2",
+   "role": "Adverse prognostic",
+   "context": "Non-driver gene whose mutation contributes to high molecular risk."
+  },
+  {
+   "name": "IDH1/2",
+   "role": "Adverse prognostic",
+   "context": "Mutations belong to the HMR group and contribute to molecular risk stratification."
+  },
+  {
+   "name": "SRSF2",
+   "role": "Adverse prognostic",
+   "context": "Non-driver gene included among mutations defining high molecular risk."
+  },
+  {
+   "name": "U2AF1",
+   "role": "Prognostic",
+   "context": "Additional non-driver mutation incorporated into MIPSS70-plus version 2.0."
+  },
+  {
+   "name": "TP53",
+   "role": "Adverse disease and transplant prognostic",
+   "context": "Mutations are associated with inferior survival and adverse transplant outcomes linked to early leukemic transformation."
+  },
+  {
+   "name": "CBL",
+   "role": "Prognostic",
+   "context": "Listed among mutations influencing MF outcomes."
+  },
+  {
+   "name": "N/KRAS",
+   "role": "Prognostic",
+   "context": "Listed among mutations relevant to MF outcomes."
+  },
+  {
+   "name": "high molecular risk (HMR) mutations",
+   "role": "Adverse prognostic",
+   "context": "Mutation group used in molecular risk models; the number of such mutations also contributes to stratification."
+  },
+  {
+   "name": "CD34+ cells",
+   "role": "Prognostic",
+   "context": "Increased circulating levels influence outcomes; a cited study relates peripheral blood CD34 cells to spleen length."
+  },
+  {
+   "name": "circulating blasts",
+   "role": "Prognostic and transplant selection",
+   "context": "Used in MF risk assessment and in identifying patients who may warrant transplantation."
+  },
+  {
+   "name": "bone marrow",
+   "role": "Morphological prognostic assessment",
+   "context": "Marrow blast increase and fibrosis severity contribute to disease assessment."
+  },
+  {
+   "name": "karyotype",
+   "role": "Prognostic",
+   "context": "Unfavorable findings inform DIPSS plus and molecularly enhanced risk systems."
+  },
+  {
+   "name": "hemoglobin",
+   "role": "Prognostic and graft-function assessment",
+   "context": "Severity and sex-adjusted thresholds inform MIPSS70-plus version 2.0, while Hb is also used in graft-function definitions."
+  },
+  {
+   "name": "platelet count",
+   "role": "Prognostic and graft-function assessment",
+   "context": "Low values contribute to MF risk assessment and definitions of post-HSCT graft dysfunction."
+  },
+  {
+   "name": "ANC",
+   "role": "Graft-function assessment",
+   "context": "Used in definitions of primary graft failure and poor graft function."
+  },
+  {
+   "name": "donor chimerism",
+   "role": "Graft-function assessment and relapse monitoring",
+   "context": "Included in PGF criteria; highly sensitive chimerism is recommended for post-HSCT monitoring of triple-negative MF."
+  },
+  {
+   "name": "Human Leukocyte Antigen (HLA)",
+   "role": "Donor compatibility assessment",
+   "context": "Donor matching and recipient sensitization influence transplant outcomes and graft-failure risk."
+  },
+  {
+   "name": "cytomegalovirus serostatus",
+   "role": "Transplant prognostic",
+   "context": "Recipient-related variable influencing outcomes after HSCT."
+  },
+  {
+   "name": "spleen volume",
+   "role": "Prognostic",
+   "context": "Larger baseline values were associated with increased mortality risk in the COMFORT studies."
+  },
+  {
+   "name": "spleen length",
+   "role": "Response assessment",
+   "context": "Correlated with peripheral blood CD34 cells in a cited retrospective study of PMF and SMF."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "WHO",
+   "description": "Diagnostic framework cited for distinguishing pre-PMF from overt myelofibrosis."
+  },
+  {
+   "name": "International Consensus Classification of Myeloid Meoplasms and Acute Leukemias (ICC’s)",
+   "description": "Diagnostic classification recognizing prefibrotic or early and overt PMF presentations."
+  },
+  {
+   "name": "International Prognostic Scoring System or IPSS",
+   "description": "Clinical prognostic system applicable only at initial diagnosis."
+  },
+  {
+   "name": "Dynamic International Prognostic Scoring System (DIPSS)",
+   "description": "Clinical risk model applicable throughout the disease course and used to support HSCT decisions."
+  },
+  {
+   "name": "DIPSS plus",
+   "description": "Extends clinical risk assessment with thrombocytopenia, unfavorable karyotype, and transfusion requirement."
+  },
+  {
+   "name": "Mutation Enhanced International Prognostic Score Systems (MIPSS)",
+   "description": "Molecularly informed systems developed to guide HSCT decisions in patients aged ≤70 years."
+  },
+  {
+   "name": "MIPSS70",
+   "description": "Combines clinical variables, marrow fibrosis, CALR type-1 status, and HMR mutation presence and number."
+  },
+  {
+   "name": "MIPSS70-plus",
+   "description": "Adds cytogenetic information to molecularly enhanced prognostic assessment."
+  },
+  {
+   "name": "MIPSS70-plus version 2.0",
+   "description": "Refines assessment with U2AF1, high-risk mutation number, a three-tiered cytogenetic classification, and severity- and sex-adjusted hemoglobin thresholds."
+  },
+  {
+   "name": "Genetically inspired prognostic scoring system for primary myelofibrosis (GIPSS)",
+   "description": "Uses genetic and molecular factors without incorporating clinical parameters."
+  },
+  {
+   "name": "MYelofibrosis SECondary to PV and ET prognostic Model (MYSEC-PM)",
+   "description": "Specific clinical-molecular prognostic model validated for MF secondary to PV or ET."
+  },
+  {
+   "name": "Karnofsky performance status",
+   "description": "Performance assessment whose unfavorable results contribute to MTSS transplant-risk prediction."
+  },
+  {
+   "name": "hematopoietic cell transplantation-specific comorbidity index",
+   "description": "Also called Sorror index; quantifies pretransplant comorbidity to estimate NRM and OS."
+  },
+  {
+   "name": "Charlson Comorbidity Index (CCI)",
+   "description": "Comparator comorbidity index described as less predictive than the Sorror index in the cited evidence."
+  },
+  {
+   "name": "Myelofibrosis transplant scoring system",
+   "description": "MTSS is a four-level clinical-molecular transplant-risk model incorporating donor type and ASXL1/CALR/MPL status; external predictive performance has been inconsistent."
+  },
+  {
+   "name": "Response to Ruxolitinib After 6 Months (RR6)",
+   "description": "Uses drug dose, spleen response, and transfusion requirement to assign low, intermediate, or high risk after 6 months of ruxolitinib."
+  },
+  {
+   "name": "personalized MPN risk calculator",
+   "description": "Developed by Grinfeld et al. to estimate survival and leukemic transformation using distinct clinical, cytogenetic, and mutational profiles."
+  },
+  {
+   "name": "PMF-specific calculator",
+   "description": "Proposed tool to facilitate simultaneous application of multiple disease-risk scores."
+  },
+  {
+   "name": "EBMT criteria",
+   "description": "Provide definitions of primary graft failure and poor graft function; an additional expert-panel PGF definition is also discussed."
+  },
+  {
+   "name": "HLA-matched sibling donors (MSD)",
+   "description": "Preferred donor category for MF transplantation compared with matched or mismatched unrelated donors."
+  },
+  {
+   "name": "matched unrelated donors (MUD)",
+   "description": "Unrelated donor category used in comparisons of transplant outcomes."
+  },
+  {
+   "name": "mismatched unrelated donors (mMUD)",
+   "description": "Donor category associated with poorer survival than MSD or MUD in the cited Gupta et al. analysis."
+  },
+  {
+   "name": "haploidentical",
+   "description": "Alternative donor setting with improving transplant results that remains under investigation."
+  },
+  {
+   "name": "molecular relapse only",
+   "description": "Post-HSCT recurrence category defined by the EBMT Chronic Malignancies Working Party."
+  },
+  {
+   "name": "cytogenetic relapse only",
+   "description": "Rarely reported post-HSCT recurrence category defined by the EBMT Chronic Malignancies Working Party."
+  },
+  {
+   "name": "molecular and cytogenetic relapse only",
+   "description": "Combined recurrence category in the EBMT framework for relapse after HSCT."
+  },
+  {
+   "name": "morphological/clinical relapse",
+   "description": "Overt disease recurrence category in the EBMT post-HSCT relapse framework."
+  }
+ ],
+ "main_findings": [
+  {
+   "description": "A retrospective multicenter comparison found significantly lower mortality after HSCT than after conventional treatment among patients with DIPSS intermediate-2 or high-risk MF.",
+   "metric": "Risk of death",
+   "value": null,
+   "ci_95": null,
+   "p_value": "0.005 and 0.0007",
+   "n_events": null,
+   "context": "The study included 438 patients with primary or PET and PPV myelofibrosis aged less than 65 years in the pre-ruxolitinib era. The p values correspond to DIPSS intermediate-2 and high-risk disease, respectively."
+  },
+  {
+   "description": "Table 1 summarizes expected survival across DIPSS risk categories.",
+   "metric": "Expected overall survival",
+   "value": "LR: not reached; Int-1: 14.2 years; Int-2: 4 years; HR: 1.5 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These are prognostic estimates associated with DIPSS risk categories, not outcomes generated by the review."
+  },
+  {
+   "description": "Table 1 summarizes expected survival across DIPSS-Plus risk categories.",
+   "metric": "Expected overall survival",
+   "value": "LR: 185 months; Int-1: 78 months; Int-2: 35 months; HR: 16 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These are prognostic estimates associated with DIPSS-Plus risk categories."
+  },
+  {
+   "description": "Table 1 summarizes expected survival across GIPSS risk categories.",
+   "metric": "Expected overall survival",
+   "value": "LR: 26.4 years; Int-1: 10.3 years; Int-2: 4.6 years; HR: 2.6 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These are prognostic estimates associated with GIPSS risk categories."
+  },
+  {
+   "description": "Table 1 reports expected survival for the displayed MIPSS70 + 2.0 risk categories.",
+   "metric": "Expected overall survival",
+   "value": "VLR: not reached; LR: 7 years; HR: 3.5 years; VHR: 1.8 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The values correspond to the categories displayed in Table 1."
+  },
+  {
+   "description": "Within the same risk class, patients designated higher risk by genomic assessment had worse OS and LFS than those designated higher risk using clinical factors.",
+   "metric": "OS and LFS",
+   "value": null,
+   "ci_95": null,
+   "p_value": "p = 0.08 and p = 0.04",
+   "n_events": null,
+   "context": "The p values refer to OS and LFS, respectively, in the cited comparison of genomic and clinical risk classification."
+  },
+  {
+   "description": "An EBMT retrospective comparison found no statistically significant OS difference between splenectomized and non-splenectomized patients, while splenectomy was associated with lower NRM and greater relapse risk.",
+   "metric": "OS; NRM; relapse",
+   "value": null,
+   "ci_95": null,
+   "p_value": "OS: P = 0.274; NRM: P = 0.018; relapse: P = 0.042",
+   "n_events": null,
+   "context": "The review describes an EBMT study of 1,000 MF cases comparing patients with and without splenectomy."
+  },
+  {
+   "description": "A subgroup analysis of the EBMT splenectomy study found better OS and lower NRM after splenectomy among patients with a palpable spleen length ≥ 15 cm; the increase in relapse risk was not statistically significant.",
+   "metric": "OS; NRM; relapse",
+   "value": null,
+   "ci_95": null,
+   "p_value": "OS: P <.001; NRM: P <.001; relapse: P = .147",
+   "n_events": null,
+   "context": "This finding applies to the subgroup with a palpable spleen length ≥ 15 cm, rather than the entire cohort."
+  },
+  {
+   "description": "An RFGM retrospective study found that splenectomy before transplantation did not prevent patients from undergoing allo-HSCT. Transplantation was more frequent during the first 4 months after splenectomy, but not beyond that interval.",
+   "metric": "HR for transplantation in the first 4 months after splenectomy",
+   "value": "7.2",
+   "ci_95": "5.1–10.3",
+   "p_value": null,
+   "n_events": null,
+   "context": "The registry study involved 530 patients with MF during 2008–2017."
+  },
+  {
+   "description": "Maze D et al. reported higher OS at 36 months in the JAKi group than in patients receiving upfront HSCT.",
+   "metric": "OS at 36 months",
+   "value": "prior JAKi: 69%; upfront HSCT: 42%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Retrospective multicenter study, BMT 2024 (95): 302 patients, including 89 upfront HSCT and 213 JAKi patients; median follow-up was 49 months. The narrative describes earlier mortality with upfront HSCT and no significant overall benefit in MF patients not older than 70 years old."
+  },
+  {
+   "description": "Maze D et al. reported greater early TRM in the upfront HSCT group than in the JAKi group.",
+   "metric": "TRM at 12 months",
+   "value": "HSCT group: 27%; JAKi group: 3%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Retrospective multicenter study (95), with 89 upfront HSCT patients and 213 JAKi patients."
+  },
+  {
+   "description": "The CALR-mutated cohort summarized under HernandezBoluda et al. had progressively lower OS and higher TRM over the reported follow-up landmarks.",
+   "metric": "OS and TRM",
+   "value": "OS at 1, 3, and 5 years: 81%, 71%, and 63%; TRM at 1, 3, and 5 years: 16%, 22%, and 26%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 2 labels this retrospective multicenter study as BMT 2024 (120), whereas reference 120 is dated 2023. The cohort comprised 346 CALR-mutated patients, with median follow-up of 40 months."
+  },
+  {
+   "description": "Kunte et al. reported survival and relapse-free survival after haploidentical HSCT with PTCy.",
+   "metric": "OS; RFS",
+   "value": "OS at 1 year: 74%; OS at 3 years: 72%; RFS at 3 years: 44%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Retrospective multicenter study, Leukemia 2022 (69): 69 patients receiving haploidentical donor grafts with PTCy GvHD prophylaxis; median follow-up was 23 months."
+  },
+  {
+   "description": "Kunte et al. reported mortality after haploidentical transplantation.",
+   "metric": "TRM in Table 2; NRM in the narrative",
+   "value": "Table 2 TRM at 1 year: 21%; Table 2 TRM at 3 years: 23%; narrative 3-year non-relapse mortality: 23%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review uses different mortality labels for the 3-year value in its narrative and Table 2; the study included 69 patients."
+  },
+  {
+   "description": "HernandezBoluda et al. reported long-term survival, relapse, and NRM in older patients undergoing transplantation for MF.",
+   "metric": "5-year OS; 5-year relapse; 5-year NRM",
+   "value": "OS: 40%; relapse: 25%; NRM: 37%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Retrospective multicenter study, American J Hematol 2021 (20): 556 patients aged ≥65 years; median follow-up was 3.4 years."
+  },
+  {
+   "description": "Kroger et al. reported higher EFS in patients given JAKi before HSCT than in those without JAKi pretreatment.",
+   "metric": "EFS at 2 years",
+   "value": "JAKi pre HSCT: 68.9%; no JAKi: 53.7%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Retrospective multicenter study, Leukemia 2021 (121): 551 patients, including 277 with JAKi before HSCT and 274 without JAKi."
+  },
+  {
+   "description": "Kroger et al. reported NRM for the transplantation cohort.",
+   "metric": "NRM at 1 year",
+   "value": "22%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 2 reports this value for the 551-patient study (121), without assigning it to either JAKi pretreatment group."
+  },
+  {
+   "description": "McLornan et al. reported survival, relapse, and NRM following transplantation.",
+   "metric": "OS; relapse; NRM",
+   "value": "OS at 3 years: 58%; relapse at 36 months: 22%; NRM at 36 months: 23%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Retrospective multicenter study, BMT 2021 (122): 4142 patients; median follow-up was 48 months."
+  },
+  {
+   "description": "Robin M et al. reported OS and DFS at successive post-transplant landmarks.",
+   "metric": "OS; DFS",
+   "value": "OS at 12 months: 68%; OS at 24 months: 55%; DFS at 12 months: 52%; DFS at 24 months: 46%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Prospective multicenter study, BMT 2021 (103): 64 patients; median follow-up was 31 months."
+  },
+  {
+   "description": "Robin M et al. reported substantial NRM after transplantation.",
+   "metric": "NRM",
+   "value": "At 12 months: 42%; at 24 months: 46%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Prospective multicenter study (103), involving 64 patients."
+  },
+  {
+   "description": "Lwin Y et al. reported OS and NRM after transplantation.",
+   "metric": "OS; NRM",
+   "value": "OS at 1 year: 67%; OS at 5 years: 57%; NRM at 100 days: 16%; NRM at 1 year: 25%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Retrospective multicenter study, BBMT 2020 (123): 142 patients; median follow-up was 51.8 months."
+  },
+  {
+   "description": "Gupta et al. found that donor type was the only independent survival-associated factor in multivariate analysis, with the best survival after MSD transplantation.",
+   "metric": "5-year OS",
+   "value": "MSD: 56%; MUD: 48%; mMUD: 34%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The cited CIMBTR analysis included 233 MF patients (111)."
+  },
+  {
+   "description": "An EBMT registry analysis reported limited survival after cord blood transplantation in MF.",
+   "metric": "2-year OS and EFS",
+   "value": "OS: 44%; EFS: 30%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Retrospective study of 35 cord blood HSCT recipients (112); graft failure remained an important concern."
+  },
+  {
+   "description": "Bregante et al. reported lower transplant-related mortality and relapse, together with higher survival, in the later transplantation period.",
+   "metric": "3-year TRM; relapse rate; OS",
+   "value": "TRM: 16% vs. 32%; relapse: 16% vs. 40%; OS: 70% vs. 39%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Values compare 2011 to 2014 with 2000 to 2010, respectively. The review describes 95 patients allografted between 2001 and 2014 (113), while using 2000 to 2010 for the earlier comparison period."
+  },
+  {
+   "description": "In the Bregante et al. period comparison, survival improvement was most marked among recipients of alternative donor grafts.",
+   "metric": "OS by donor category and transplantation period",
+   "value": "Alternative donors: 69% vs. 21%; MSD: 72% vs. 45%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The values compare the later and earlier periods, respectively, in the study of 95 patients (113)."
+  },
+  {
+   "description": "An EBMT retrospective study found poor long-term survival among patients who developed graft failure.",
+   "metric": "5-year survival among patients with graft failure",
+   "value": "14%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The source cohort contained 2,916 MF patients undergoing allo-HSCT from an HLA-identical sibling or unrelated donor between 2000 and 2016 (115)."
+  },
+  {
+   "description": "A retrospective study from the Francophone Society of Bone Marrow Transplantation and Cellular Therapy found that salvage haplo-HSCT with PTCy could restore engraftment after graft failure.",
+   "metric": "Time to neutrophil engraftment; cumulative engraftment incidence; OS",
+   "value": "Median time to neutrophil engraftment: 18 days; neutrophil engraftment at day 30: 79%; 1-year OS: 56%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Results concern salvage haplo-HSCT with PTCy for graft failure (117)."
+  },
+  {
+   "description": "In the salvage haplo-HSCT study, transplant complications accounted for most deaths, and multiple organ failure was the leading cause.",
+   "metric": "Proportion of causes of death attributed to HSCT complications",
+   "value": "80%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "This percentage describes causes of death, not mortality among all transplant recipients (117)."
+  },
+  {
+   "description": "A reduced-intensity HSCT cohort showed that poor graft function occurred early after transplantation.",
+   "metric": "Cumulative incidence and timing of poor graft function",
+   "value": "17%; median: 49 days; range: 24–99 days; all cases before day 100",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study included 100 patients with primary MF or post-ET/PV MF (17). Older recipient age and splenomegaly at day 30 were associated with greater cumulative incidence in univariate analysis."
+  },
+  {
+   "description": "The review reports that relapse affects a substantial proportion of MF transplant recipients and is followed by limited survival.",
+   "metric": "Relapse proportion; median time to relapse; median OS after relapse",
+   "value": "Relapse: 10%–30%; median time after HSCT: 7 months; median OS from relapse: 2 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These estimates are attributed to cited literature (116, 118)."
+  },
+  {
+   "description": "Ataganduz et al. documented late relapse well beyond the initial post-transplant years.",
+   "metric": "Late relapse proportion and timing",
+   "value": "14%; later than 5 years after HSCT; median: 7.1 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The finding is attributed to the late-relapse study (119)."
+  },
+  {
+   "description": "Gaglemann et al. reported higher complete molecular remission rates when DLI was administered for molecular rather than hematological relapse.",
+   "metric": "Complete molecular remission after DLI",
+   "value": "Molecular relapse: 88%; hematological relapse: 60%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Results are from the cited DLI study (125)."
+  },
+  {
+   "description": "Nabergoj et al. reported durable survival in selected patients receiving a second allo-HSCT.",
+   "metric": "3-year OS and RFS",
+   "value": "OS: 42%; RFS: 39%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The EBMT Chronic Malignancies Working Party analysis included 216 patients receiving a second allo-HSCT for relapse (56%) or graft failure (31%) (126)."
+  },
+  {
+   "description": "A single-center retrospective study linked older male recipient status to a higher incidence of poor graft function, without a corresponding increase in relapse or progression or an effect on OS.",
+   "metric": "Incidence of poor graft function",
+   "value": null,
+   "ci_95": null,
+   "p_value": "P = 0.05",
+   "n_events": null,
+   "context": "The study involved MF patients receiving RIC HSCT (17)."
+  },
+  {
+   "description": "The prospective JAK ALLO phase-2 trial found that a short pretransplant course of ruxolitinib, discontinued either progressively or abruptly before conditioning, was safe and allowed a high probability of proceeding to HSCT in patients with a donor, without increased disease progression.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The result is attributed to JAK ALLO (103)."
+  },
+  {
+   "description": "A German multicenter study found no detrimental transplantation effect from ruxolitinib pretreatment, with outcomes similar to those of patients not pretreated with ruxolitinib.",
+   "metric": "Post-HSCT outcomes",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study included 159 MF patients undergoing RIC HSCT from different donor types between 2000 and 2015 (106). OS, DFS, and GvHD were also similar between ruxolitinib responders and patients who did not respond or lost response."
+  },
+  {
+   "description": "A recent retrospective analysis associated splenic irradiation before HSCT with reduced relapse; irradiation dose was not associated with efficacy.",
+   "metric": "Post-HSCT relapse; dose–efficacy association",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The finding is attributed to the cited pretransplant splenic irradiation study (84)."
+  },
+  {
+   "description": "The Hamburg cohort found similar outcomes at 3 years between patients treated with a CD34+ selected stem cell boost for PGF and patients without PGF.",
+   "metric": "Outcomes at 3 years",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The comparison is attributed to the Hamburg cohort (17); individual outcome rates are not specified."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": "Splenectomy was associated with peri-operative mortality of 5%–10% in the cited literature (75). In the salvage haplo-HSCT with PTCy study, HSCT complications accounted for 80% of causes of death, with multiple organ failure the leading cause (117). Study-specific TRM and NRM estimates are reported in main_findings.",
+  "notable_adverse_events": [
+   "The review describes thrombosis, bleeding, and infections in up to 30% of patients undergoing splenectomy; disease transformation and peri-operative death were also reported (75). Such complications can delay or prevent allo-HSCT.",
+   "Splenic irradiation can cause severe cytopenias that may be difficult to manage; its symptomatic and spleen-size benefits are generally short-lived (83).",
+   "Adverse events were reported among patients stopping a JAK inhibitor ≥ 6 days before conditioning (104), whereas events were infrequent when JAK inhibitor treatment continued until conditioning began (105).",
+   "In JAK ALLO, patients pretreated with ruxolitinib for 6 months had worse mortality and GvHD outcomes with unrelated donors than with matched sibling donors. The review states that advanced disease, loss of response, or insufficient treatment duration could explain the difference and that a direct ruxolitinib effect was not demonstrated (103).",
+   "Ruxolitinib discontinuation because of intolerance or refractoriness was associated with poor OS in retrospective studies (93, 94); the review does not provide discontinuation rates.",
+   "Graft failure remains a major concern with cord blood HSCT in MF (112).",
+   "Cytopenic PMF was associated with greater infection and bleeding risk, as well as higher leukemic transformation rates and worse survival (49, 50)."
+  ]
+ },
+ "subgroup_analyses": [
+  "Selected patients with primary or secondary MF aged 60 to 78 years receiving HLA-identical sibling or unrelated donor HSCT had engraftment, GvHD, PFS, and OS comparable to those reported in younger recipients (21). Encouraging outcomes were also reported in patients >70 (20).",
+  "Studies of RIC regimens reported more favorable survival in patients aged > 65 years old who had no or minimal comorbidities (22).",
+  "In the pre-ruxolitinib comparison of HSCT with conventional treatment, the clearest survival advantage was in DIPSS intermediate-2 and high-risk disease; the corresponding p values were 0.005 and 0.0007 (5).",
+  "Within the EBMT splenectomy study, patients with a palpable spleen length ≥ 15 cm had improved OS and significantly reduced NRM after splenectomy, with no statistically significant increase in relapse risk: P <.001, P <.001, and P = .147, respectively (73).",
+  "In the JAK ALLO phase-2 trial, unrelated donor recipients had poorer mortality and GvHD outcomes than matched sibling donor recipients after 6 months of ruxolitinib pretreatment; the review does not establish ruxolitinib as the cause of these differences (103).",
+  "In the German RIC HSCT study of 159 patients, OS, DFS, and GvHD were similar between ruxolitinib responders and patients who failed to respond or had lost response (106).",
+  "Bregante et al. reported a larger survival improvement over time with alternative donors, 69% vs. 21%, than with MSD, 72% vs. 45%, comparing the later and earlier periods (113).",
+  "Cytopenic MF showed lower response rates to ruxolitinib than non-cytopenic MF in the cited literature (40).",
+  "CALR, particularly type I mutation, was associated with a more indolent disease course and better post-transplant outcomes, including higher 4-year OS and lower 4-year NRM (27–29). The JAK2/CALR/MPL triple-negative profile was associated with the poorest prognosis (30, 31).",
+  "A multicenter cohort linked TP53 mutations to worse transplantation outcomes, with higher mortality resulting from more frequent early leukemic transformation, described as almost a “multi-hit constellation” (63)."
+ ],
+ "secondary_results": [
+  "The review describes PET and PPV myelofibrosis as having lower OS than PMF, often because of a greater risk of leukemic transformation.",
+  "Long-follow-up studies associated recipient age with OS and treatment failure (16). Older age was also identified as an adverse transplantation factor in MPN (17, 18).",
+  "The clinical variables incorporated in IPSS, DIPSS, and DIPSS plus—age, anemia, leukocytosis, circulating blasts, and constitutional symptoms—were independently associated with inferior survival. DIPSS plus additionally incorporates platelets <100 × 109/L, unfavorable karyotyping, and transfusion dependence.",
+  "ASXL1, EZH2, IDH1/2, and SRSF2 were associated with poor prognosis and defined the group of high molecular risk mutations (31–33).",
+  "MIPSS70 identified anemia, leukocytosis, thrombocytopenia, constitutional symptoms, circulating blasts ≥2%, bone marrow fibrosis grade ≥2, absence of CALR type-1 mutation, high-molecular risk mutations, and two or more high-molecular risk mutations as significant OS risk factors.",
+  "MIPSS70-plus version 2.0 treats the number of high-risk mutations and a three-tiered cytogenetic risk classification as independent prognostic factors, adds U2AF1, and incorporates severity- and sex-adjusted hemoglobin thresholds (34–38).",
+  "A retrospective study found a positive relationship between peripheral blood CD34 cells and spleen length in both PMF and SMF (41).",
+  "Standard prognostic scores produced discrepancies when applied to secondary MF (42). MYSEC-PM was validated as a specific clinical and molecular prognostic model for MF secondary to PV and ET (43).",
+  "Modern molecular scores and clinical-only scores frequently assigned different risk categories; GIPSS and clinical-only scores share no variables (34, 44).",
+  "Higher circulating CD34+ cells, increased marrow or peripheral blood blasts, TP53, CBL, N/KRAS mutations, triple negativity, and cytopenic PMF were reported as additional outcome-associated factors (31, 46–49).",
+  "Cytopenic PMF was associated with higher leukemic transformation rates, worse survival, less prominent splenomegaly, greater genomic complexity, and increased infection and bleeding risk (49, 50). The review also links this phenotype with JAK2 V617F allele burden without specifying a direction for that relationship.",
+  "Larger baseline spleen volume was associated with increased mortality risk in the COMFORT studies (51).",
+  "Grinfeld et al. studied an MPN cohort of n = 2,035, not restricted to MF, and identified subgroups with distinct clinical, cytogenetic, and mutational characteristics. Their personalized MPN calculator predicted survival and leukemic transformation, and the study demonstrated an adverse survival effect of mutated TP53 in MF (52).",
+  "DIPSS and DIPSS plus predicted survival after HSCT in cited studies despite lacking transplant-specific variables; MYSEC also predicted post-HSCT survival in SMF (5, 53, 56, 57). The review nevertheless considers the overall post-HSCT predictive role of current prognostic systems uncertain.",
+  "A retrospective EBMT analysis by Polverelli et al. confirmed a substantial adverse association between comorbidities and HSCT outcomes in MF (58).",
+  "The Sorror index was reported to predict NRM and OS more accurately than the Charlson Comorbidity Index, although MF patients were not included in its validation cohort (59).",
+  "Conditioning intensity, recipient age, cytomegalovirus serostatus, performance status, and donor HLA matching were associated with post-HSCT outcomes (19, 60).",
+  "MTSS identified pretransplant thrombocytopenia, leukocytosis, older age, poor Karnofsky performance status, a non-CALR/MPL driver mutation genotype, ASXL1 mutation, and an HLA-mismatched unrelated donor as independent adverse survival factors (61). Its predictive performance was not reproduced in other case series (62).",
+  "Outside MTSS, spleen size, transfusion history, donor type, JAKV617F status, age, and constitutional symptoms were reported to predict 5-year OS (11, 55).",
+  "Several studies linked splenomegaly with poorer transplantation outcomes, potentially through sequestration of hematopoietic progenitors (65, 66). Its effects on OS and relapse were inconsistent across studies, although more recent reports associated it with higher relapse risk (60, 67–70).",
+  "A small retrospective MF study included massive splenomegaly, transfusion of > 20 red blood cell units before transplantation, and alternative donor type among adverse factors in a transplantation decision score (11).",
+  "Some studies suggested that splenectomy could reduce disease burden and accelerate hematopoietic recovery, while others did not confirm these benefits (12, 66, 71, 72). Retrospective findings concerning GvHD after splenectomy were also inconsistent (65, 67, 74).",
+  "Studies reported similar engraftment and GvHD incidence with or without prior splenic irradiation, while its relationship with leukemic transformation remained unclear (74).",
+  "JAKi improved splenomegaly and constitutional symptoms and were associated with survival benefits, but were not curative and did not prevent progression to blast phase or leukemic transformation (23, 89–92).",
+  "Earlier use during the disease course was associated with better responses to both HSCT and JAKi in cited studies (56, 89, 90).",
+  "A decision analysis supported the greatest gain in life expectancy from upfront HSCT in DIPSS intermediate 2 and high-risk patients with expected survival of fewer than 5 years (87).",
+  "The review presents a possible role for fedratinib or other JAKi in improving the poor prognosis following ruxolitinib discontinuation, based on recent cited data (96, 97).",
+  "Non-randomized and retrospective studies described pre-HSCT ruxolitinib as well tolerated and associated with improved post-transplant outcomes and survival (101, 102).",
+  "The review describes rapid spleen responses to JAKi as supporting their use as a bridge to transplant, with a possible shortening of engraftment time (99, 100). A reduction in poor graft function remains a hypothesis requiring further study (17).",
+  "Limited retrospective evidence suggested improved survival with HSCT after JAKi failure (109).",
+  "RR6 was validated to identify patients needing second-line strategies, including HSCT, after 6 months of ruxolitinib. It uses drug dose, spleen response, and transfusion requirement to classify low, intermediate, and high risk, and was reported to outperform conventional risk stratification in ruxolitinib-treated MF (110).",
+  "Recognized graft-failure risk factors included donor characteristics, conditioning, cell dose, and HLA sensitization in heavily transfused recipients (116).",
+  "In most patients with PGF, recovery of all hematopoietic lineages can be achieved, although it may take several months. Splenectomy was described as an option in selected patients with persistent splenomegaly, while JAK2 inhibitors had not been tested for post-procedural PGF (17).",
+  "Early reduction of immunosuppression and DLI after molecular relapse can produce molecular remission and prevent progression to overt hematological relapse in responding patients (116, 124, 125).",
+  "Evidence was insufficient to support JAKi as post-HSCT maintenance to prevent relapse or as treatment of molecular relapse to prevent overt hematological relapse. In established hematological relapse, JAKi can reduce constitutional symptoms and/or splenomegaly (6, 116, 127)."
+ ],
+ "document_sections": [
+  {
+   "heading": "Myelofibrosis and allogeneic transplantation: critical points and challenges",
+   "content": "New drugs improve control of systemic symptoms and splenomegaly in myelofibrosis (MF), but do not change the natural course of this progressive disease with an unfavorable prognosis. Hematopoietic stem cell transplantation (HSCT) therefore remains the only available treatment with curative potential. Although procedures have become more frequent worldwide, transplantation in MF remains difficult. Decisions require consideration of interacting patient-, disease-, and transplant-related factors to assess both the need for transplantation and its potential benefit. Prospective trials are frequently unavailable, complicating evidence-based decisions. This review examines disputed aspects of allogeneic transplantation in MF: increasingly detailed models for identifying eligible patients; tools that combine comorbidity assessment with procedure-related factors to predict outcomes more accurately; selection of transplant timing and platform; and the effects of splenomegaly and splenectomy."
+  },
+  {
+   "heading": "1 Introduction",
+   "content": "MF comprises primary myelofibrosis (PMF) and secondary myelofibrosis (SMF), including post-essential thrombocythemia (PET) and post-polycythemia vera (PPV) myelofibrosis. PET and PPV have poorer overall survival (OS) than PMF, often because of a greater risk of leukemic transformation (LT). Under current WHO and International Consensus Classification of Myeloid Meoplasms and Acute Leukemias (ICC’s) diagnostic criteria, PMF includes prefibrotic or early myelofibrosis (pre-PMF) and overt myelofibrosis, distinguished mainly by the degree of bone marrow fibrosis. Treatment choices remain limited. Management of low-risk MF generally depends on symptom severity, whereas high-risk disease may be treated with JAK inhibitors (JAKi) or allogeneic HSCT. HSCT is the only possibility for definitive cure in both primary and secondary disease. Patients who cannot undergo HSCT and whose conventional treatment has failed may enter clinical trials when these are available. Guidelines recommend upfront allogeneic bone marrow transplantation for high-risk disease. This recommendation draws on retrospective evidence that patients classified as intermediate-2 or high-risk by the Dynamic International Prognostic Scoring System (DIPSS) obtain greater benefit from transplantation than from conventional treatment alone. Clinicians should assess disease risk accurately to recognize potential transplant candidates with < 5 years of expected survival. Patients and families should receive information about disease risk, transplant-related morbidity and mortality, and anticipated post-HSCT outcomes. Combining these considerations supports counseling about overall transplant prognosis, but the final decision must be individualized. Recent improvements in patient and donor selection, conditioning, and post-transplant care are described as reducing relapse incidence, 5-year nonrelapse mortality, and survival in related and unrelated donor transplantation for myeloproliferative neoplasms. These developments support considering allo-HSCT as a curative approach for younger patients across risk categories, rather than restricting it to high-risk disease or carriers of high-risk non-driver mutations. EZH2, ASXL1, IDH1/2, and SRSF2 predict poorer OS and diseasefree survival (DFS). Transplantation remains particularly challenging in older patients and those with cytopenias, splenomegaly, or severe marrow fibrosis. The recent worldwide rise in MF transplantation reflects greater interest in its only available curative treatment. The review addresses the principal controversies surrounding allogeneic bone marrow transplantation in MF."
+  },
+  {
+   "heading": "2 Age at transplant",
+   "content": "Older patients frequently have metabolic or systemic comorbidities that increase susceptibility to treatment toxicity. Studies with prolonged follow-up have linked recipient age to OS and treatment failure. In a single-center retrospective study of MF patients receiving reduced intensity conditioned (RIC) HSCT, older men had more poor graft function (P = 0.05), without an accompanying increase in relapse/progression or an effect on OS. Age has consequently been regarded as the main adverse determinant of transplant outcomes in myeloproliferative neoplasms (MPN), contributing to reluctance to transplant older patients. European Society for Blood and Marrow Transplantation (EBMT)/Europena Leukemia Net (ELN) recommendations established 70 as the upper age limit for allogeneic transplantation in intermediate-2 or high-risk disease. More recent studies of MF transplantation in patients >70 have produced encouraging findings. Selected patients aged 60 to 78 years old with primary or secondary disease who received grafts from Human Leukocyte Antigen (HLA)-identical siblings or unrelated donors had engraftment, graft-vs. -host disease (GvHD), progression-free survival (PFS), and OS comparable to younger recipients. Age should therefore not be an absolute contraindication when comorbidities are absent or well controlled. RIC regimens permit more favorable survival in patients aged > 65 years old with absent or minimal comorbidities. EBMT/ELN recommendations advise evaluating HSCT individually, incorporating patient characteristics, disease features, and recipient preferences."
+  },
+  {
+   "heading": "3.1 Stratification of the risk associated with MF",
+   "content": "Traditional prognostic approaches comprise the International Prognostic Scoring System or IPSS, which applies only at diagnosis; the dynamic IPSS or DIPSS, which can be used at any subsequent disease time point; and DIPSS plus. Their shared variables are clinical: age, anemia, leukocytosis, circulating blasts, and constitutional symptoms, each independently associated with shorter survival. DIPSS plus additionally incorporates thrombocytopenia with platelets <100 × 109/L, traditionally defined unfavorable karyotyping, and transfusion requirements. Before ruxolitinib became available, the largest transplant survival advantage appeared confined to high-risk disease. A retrospective multicenter study of 438 patients with primary, PET, or PPV myelofibrosis aged less than 65 years found significantly lower mortality after HSCT than after conventional treatment alone in DIPSS intermediate-2 and high-risk groups, respectively p: 0.005 and 0.0007 vs. conventional therapies. Later prognostic systems added further variables, especially molecular information. Table 1 compares variables considered by MF prognostic scores and the expected OS of their risk categories. Among driver mutations, CALR, particularly type I, is associated with a less aggressive course, protection against progression, and better transplant outcomes, including higher 4-year OS and lower 4-year non-relapse mortality (NRM). Conversely, the JAK2/CALR/MPL triple-negative profile carries the poorest prognosis. ASXL1, EZH2, IDH1/2, and SRSF2 constitute high molecular risk (HMR) mutations associated with adverse prognosis. The Mutation Enhanced International Prognostic Score Systems (MIPSS) were developed to guide transplant decisions in patients aged ≤70 years. MIPSS70 identifies anemia, leukocytosis, thrombocytopenia, constitutional symptoms, and circulating blasts ≥2% as clinical OS risk factors. Additional factors absent from older clinical models include bone marrow fibrosis grade ≥2, absence of CALR type-1 mutation, a high-molecular risk mutation involving ASXL1, EZH2, SRSF2, or IDH1/2, and the presence of two or more high-molecular risk mutations. MIPSS70-plus adds cytogenetic information and a more detailed cytogenetic risk definition with three categories. MIPSS70-plus version 2.0 additionally incorporates U2AF1, the number of high-risk mutations, a three-tiered cytogenetic risk classification as an independent prognostic factor, and hemoglobin thresholds adjusted for severity and sex. Genetically inspired prognostic scoring system for primary myelofibrosis (GIPSS) relies entirely on genetic and molecular features, particularly a limited set of non-driver lesions, rather than clinical parameters. Selection for transplantation may also depend on the best response to bridge treatment, usually JAKi. Cytopenic MF responds less frequently to ruxolitinib than non-cytopenic disease, making earlier HSCT more commonly considered in the cytopenic group. A recent retrospective study found a positive correlation between peripheral blood CD34 cells and spleen length in both PMF and SMF, suggesting a potentially more objective means of assessing splenic response than deep abdominal palpation. Standard prognostic scores have shown discrepancies in secondary MF. MYelofibrosis SECondary to PV and ET prognostic Model (MYSEC-PM), combining clinical and molecular variables, is the only validated disease-specific prognostic tool for MF secondary to PV and ET. Modern and purely clinical prognostic systems may disagree. GIPSS and clinical-only models frequently yield different classifications because they have no variables in common. Within the same risk category, genomically defined higher-risk patients had poorer OS and leukemia-free survival (LFS) than clinically defined higher-risk patients, with p = 0.08 and p = 0.04, respectively. A PMF-specific calculator may facilitate simultaneous application of as many scores as possible for a more complete disease-risk assessment. Nevertheless, recent EBMT/ELN recommendations base allogeneic HSCT indications exclusively on DIPSS, MIPSS70, and MIPSS70 plus. Additional disease-related prognostic factors include increased circulating CD34+ cells, increased marrow or circulating blasts, TP53, CBL, N/KRAS mutations, triple negativity, and cytopenic PMF. Cytopenic PMF is associated with more leukemic transformation and shorter survival, and generally accompanies JAK2 V617F allele burden, less marked splenomegaly, greater genomic complexity, and increased infection and bleeding risks. Splenomegaly is not a component of the relevant MF prognostic scores, although greater baseline spleen volume correlated with increased mortality in the COntrolled MyeloFibrosis study with ORal jak inhibitor Treatment (COMFORT) studies. In an MPN cohort of n = 2,035, not restricted to MF, Grinfeld et al. identified MF subgroups with different clinical, cytogenetic, and mutational characteristics. They developed a personalized MPN calculator for survival and leukemic transformation and first demonstrated the adverse survival effect of mutated TP53 in MF."
+  },
+  {
+   "heading": "3.2 Prediction of post-HSCT outcomes",
+   "content": "The ability of current prognostic systems to predict post-HSCT outcomes remains uncertain. DIPSS and DIPSS plus have nevertheless predicted survival after transplantation despite lacking transplant-specific variables. A recent study also found MYSEC predictive of post-allogeneic HSCT survival in SMF. A retrospective study published this year by Polverelli et al. for the Chronic Malignancies Working Party of EBMT confirmed the important adverse effect of comorbidities on MF transplant outcomes and emphasized incorporating them into candidate selection. The hematopoietic cell transplantation-specific comorbidity index, also called Sorror index, reliably scores pretransplant comorbidities to refine estimates of NRM and OS and has greater predictive power than the Charlson Comorbidity Index (CCI). It is commonly used across hematological diagnoses, including MF, although MF patients were not included in its validation cohort. Conditioning intensity, recipient age, cytomegalovirus serostatus, performance status, and donor HLA matching influence post-HSCT outcomes. The Myelofibrosis transplant scoring system or MTSS is a validated four-level clinical-molecular model that combines clinical findings, donor type, and ASXL1/CALR/MPL mutation status to support objective pretransplant risk-benefit counseling. Its independent predictors of inferior post-transplant survival are pretransplantation thrombocytopenia, leukocytosis, older age, poor Karnofsky performance status, a non-CALR/MPL driver mutation genotype, ASXL1 mutation, and an HLA-mismatched unrelated donor. MTSS omits several important variables used in other systems, including anemia, transfusion dependence, constitutional symptoms, cytogenetic risk, and two or more HMR mutations. Its predictive performance was not maintained in other case series. It also lacks comorbidity information, so its use does not replace assessment with a comorbidity index. Other predictors of 5-year OS outside MTSS include spleen size, transfusion history, donor type, JAKV617F status, age, and constitutional symptoms. A large multicenter cohort recently showed worse transplant outcomes in TP53 mutation carriers, with increased mortality resulting from more early leukemic transformation, almost a multi-hit constellation."
+  },
+  {
+   "heading": "3.3 Final decision about HSCT",
+   "content": "Experts agree that transplantation is appropriate for patients with intermediate-2/high-risk DIPSS, high-risk MIPSS70 or MIPSS70-plus, or high-risk or intermediate-2 MYSECPM, provided their MTSS profile is low to intermediate risk. Allogeneic HSCT should also be offered to DIPSS intermediate 1 patients and MIPSS70 or MIPSS intermediate patients with low-risk MTSS, giving substantial weight to patient preferences, treatment response, clinical-trial availability, and additional information. Traditionally, features supporting transplant eligibility in patients without high-risk MF have included transfusion-dependent anemia, peripheral blood blasts > 2%, adverse cytogenetics, and high-risk mutations."
+  },
+  {
+   "heading": "4 Splenomegaly and splenectomy",
+   "content": "Splenomegaly is characteristic of primary, PET, and PPV myelofibrosis and reflects expansion of the malignant clone outside the marrow. Its effect, and that of splenectomy, on HSCT outcomes remains disputed. Several studies suggest that splenomegaly can worsen transplant outcomes through sequestration of hematopoietic progenitors. A small retrospective MF study identified massive splenomegaly as an adverse HSCT variable and included it in a decision score alongside a pretransplant transfusion history of > 20 red blood cell units and alternative donor type. Other studies have yielded conflicting results concerning the effects of a very large spleen on OS and relapse. Recent studies have associated splenomegaly with increased post-transplant relapse. Pre-HSCT splenectomy might reduce disease burden and accelerate hematopoietic recovery, but other evidence has not confirmed these benefits. A retrospective EBMT comparison involving 1,000 MF cases found no OS difference between splenectomized and non-splenectomized patients (P = 0.274), while suggesting lower NRM (P = 0.018) and greater relapse risk (P = 0.042) after splenectomy. In subgroup analysis, patients with palpable spleen length ≥ 15 cm had better outcomes after splenectomy: improved OS, significantly reduced NRM, and no significant increase in relapse risk, with P <.001, P <.001, and P = .147, respectively. The effects of splenectomy on relapse and survival remain unresolved, requiring further prospective randomized trials. Retrospective GvHD findings after previous splenectomy also conflict. Splenectomy may cause thrombosis, bleeding, and infections in up to 30% of patients, as well as disease transformation and death; peri-operative mortality ranges from 5%–10%. Such complications may prevent or delay allo-HSCT. A multicenter retrospective study from the French bone marrow transplantation registry (RFGM), involving 530 patients diagnosed with MF who underwent splenectomy during 2008–2017, provided reassuring evidence that pretransplant splenectomy did not prevent allo-HSCT. Transplantation was more frequent during the first 4 months following splenectomy, with HR (95% CI) = 7.2 (5.1–10.3), but not thereafter. Because JAKi substantially improve spleen size, splenectomy now requires discussion only rarely. It is neither routinely performed nor routinely recommended, but remains useful for residual massive splenomegaly in patients without benefit from JAKi. Splenic irradiation is another option for reducing spleen size and splenic discomfort. Its effects are generally brief, and severe cytopenias can occur and be difficult to manage. Conversely, a recent retrospective study of splenic irradiation before MF transplantation reported encouraging results, with less post-HSCT relapse and no association between total radiation dose and efficacy. Irradiation may therefore be considered for patients unsuitable for surgery or no longer responding to JAKi. Its effect on LT remains uncertain. Reported engraftment rates and GvHD incidence were similar with and without splenic irradiation."
+  },
+  {
+   "heading": "5 JAKi and timing",
+   "content": "Upfront HSCT remains recommended for DIPSS intermediate 2 and high-risk patients with expected survival of fewer than 5 years, because it provides the largest gain in life expectancy. A recently published decision analysis reinforced this indication. Intermediate-risk disease requires a more individualized decision, and transplantation can generally be postponed. Additional prognostic features, including those outside traditional scores, should identify patients unlikely to sustain a response to non-transplant treatment. JAKi have complicated transplant timing by improving spleen size, constitutional symptoms, and survival outcomes. Earlier treatment during the disease course has been associated with better responses to both HSCT and JAKi. Nevertheless, JAKi are not curative and do not prevent blast-phase progression or leukemic transformation, a principal cause of MF mortality. Despite frontline efficacy of ruxolitinib, intolerance or refractoriness may necessitate JAKi discontinuation, which retrospective studies associate with poor OS. Comparative evidence for upfront HSCT versus non-transplant treatment in the JAKi era remains limited, contributing to wide variation in practice. In 2024, a large multicenter retrospective study compared upfront JAKi with upfront HSCT in MF patients not older than 70 years old. Upfront HSCT was associated with earlier mortality and generally no significant benefit. One possible approach in the JAKi era would restrict HSCT to cytopenic MF not controllable with cytoreductive treatment or JAKi, or postpone it until JAKi response is lost. Availability of more than one JAKi could extend this delay. Recent findings suggest that fedratinib or other JAKi may improve the otherwise poor prognosis after ruxolitinib discontinuation. However, postponement may lead to advanced disease, increasing age, or leukemic transformation, often accompanied by newly acquired unfavorable mutations. No other effective disease-modifying treatment currently replaces HSCT. Many authors therefore emphasize that patients pursuing cure should still receive HSCT despite responding to JAKi. Rapid spleen improvement makes JAKi attractive as bridge treatment and may shorten engraftment time. Pre-HSCT JAKi use is increasing, with encouraging results; eligible patients using this strategy should undergo transplantation at their best JAKi response. Non-randomized and retrospective studies describe pre-HSCT ruxolitinib as well tolerated and associated with improved transplant outcomes and survival. The prospective phase-2 JAK ALLO study found that a short pre-HSCT ruxolitinib course, discontinued progressively or abruptly before conditioning, was safe, allowed a high probability of transplantation for patients with a donor, and did not increase progression risk. European primary MF guidelines recommend starting ruxolitinib ≥2 months before HSCT, tapering carefully 5–7 days before conditioning, and stopping completely on the day before conditioning. Adverse events occurred in patients stopping JAK inhibitor ≥ 6 days before conditioning, whereas events were uncommon when treatment continued until conditioning began. Whether JAKi pretreatment reduces poor graft function requires future study. Among MF patients receiving ruxolitinib for 6 months before transplantation in JAK ALLO, unrelated donor recipients had worse mortality and GvHD outcomes than matched sibling donor recipients. Advanced disease, loss of ruxolitinib response at HSCT, or insufficient treatment duration could explain these differences, which do not establish a direct effect of ruxolitinib on transplant outcomes. A multicenter German study included 159 MF patients receiving RIC HSCT from different donor types between 2000 and 2015. Ruxolitinib pretreatment did not worsen outcomes compared with no pretreatment. OS, DFS, and GvHD were also similar between ruxolitinib responders and patients who failed to respond or lost response. After JAKi failure, HSCT should be considered in any patient, although supporting evidence for improved survival comes from limited retrospective data. Fedratinib availability and investigational ruxolitinib combinations have made treatment choices more complex, but HSCT remains an option for eligible patients. Despite fedratinib activity against splenomegaly, information is lacking on its use, or that of other novel agents, as alternatives to ruxolitinib before HSCT. EBMT/ELN therefore recommend systematic response assessment 6 months after ruxolitinib initiation. Response to Ruxolitinib After 6 Months (RR6) is a validated prognostic model for patients already treated for 6 months that identifies those needing second-line strategies, including HSCT. It assesses drug dose, spleen response, and transfusion requirement, assigning low, intermediate, or high risk. Its predictive performance exceeds conventional MF risk stratification in ruxolitinib-treated patients. High-risk RR6 patients require prompt HSCT evaluation."
+  },
+  {
+   "heading": "6 Identification of stem cells donors",
+   "content": "Donor type importantly predicts transplant outcomes in MF. HLA-matched sibling donors (MSD) are preferred to matched unrelated donors (MUD) and mismatched unrelated donors (mMUD). Gupta et al. reported CIMBTR outcomes in 233 MF patients. Donor type was the only independent survival factor in multivariate analysis, with 5-year OS of 56%, 48%, and 34% for MSD, MUD, and mMUD, respectively. Alternative donors expand access for patients lacking a suitable sibling or unrelated donor. Unrelated cord blood is rarely used because graft failure remains a major concern. An EBMT registry retrospective study of 35 cord blood recipients reported 2 years of OS and EFS of 44% and 30%, respectively. Haploidentical transplantation remains under investigation, with outcomes improving over time. Bregante et al. evaluated 95 patients allografted between 2001 and 2014. Comparing 2011 to 2014 with 2000 to 2010, 3-year HSCT-related mortality (TRM) was 16% vs. 32%, relapse was 16% vs. 40%, and OS was 70% vs. 39%. Survival improvement was greater with alternative donors, 69% vs. 21%, than with MSD, 72% vs. 45%. In a multicenter retrospective study, Kunte et al. reported 69 haploidentical HSCT recipients treated with post-procedural cyclophosphamide (PTCy). Their 3-year OS was 72%, 3-year relapse-free survival was 44%, and non-relapse mortality was 23%."
+  },
+  {
+   "heading": "7 Primary graft failure and poor graft function",
+   "content": "Primary graft failure and poor graft function are major challenges after HSCT. EBMT criteria define primary graft failure by ANC < 0.5 × 109/L by day +28 after stem cell infusion, Hb <8.0 g/L, and platelets <20 × 109. A retrospective EBMT study included 2,916 MF patients receiving allo-HSCT from HLA-identical sibling or unrelated donors during 2000 and 2016. Patients developing graft failure had 5-year survival of 14%. Recognized risk factors involve the donor, conditioning, cell dose, and HLA sensitization in heavily transfused recipients. There is no therapeutic consensus for graft failure, but a second allo-HSCT from the same or another donor is warranted. A retrospective Francophone Society of Bone Marrow Transplantation and Cellular Therapy study demonstrated the rescue potential of salvage haplo-HSCT with PTCy. Median neutrophil engraftment time was 18 days, and cumulative neutrophil engraftment at day 30 was 79%. One-year OS was 56%. HSCT complications accounted for 80% of deaths, with multiple organ failure the leading cause. EBMT criteria define poor graft function (PGF) as bi- or tri-lineage cytopenia persisting for more than 2 weeks after day +28 with donor chimerism >5%. A more recent EBMT Chronic Malignancies Working Party expert definition uses mild/moderate cytopenias in at least two hematopoietic lines, with ANC < 1.5 × 109/L, platelet count < 30 × 109/L, and Hb < 8.5 g/dL, persisting for more than 2 consecutive weeks after engraftment beyond day +14. This definition was introduced because it is easier to use clinically. In a cohort of 100 primary MF or post-ET/PV MF patients receiving reduced-intensity HSCT, cumulative PGF incidence was 17%. Every case occurred before day 100, with median onset at 49 days and range: 24–99 days. Older recipient age and splenomegaly at day 30 were associated with increased cumulative PGF incidence in univariate analysis. An EBMT/ELN International Working Group expert panel recommends erythropoietin for anemia and granulocyte colony-stimulating factor for neutropenia. Evidence for thrombopoietin analogs after MF allogeneic HSCT is scarce. The most definitive PGF treatment is a fresh or cryopreserved CD34+ stem-cell boost from the original donor without further conditioning in patients without active GvHD. In the Hamburg cohort, patients receiving a CD34+ selected boost for PGF achieved 3 years outcomes similar to patients without PGF. Persistent splenomegaly complicates PGF management after HSCT. Splenectomy has been described as an option for selected patients, but carries risks. JAK2 inhibitors have not been tested for post-procedural poor graft function. Most patients can recover all three hematopoietic lineages, although recovery takes several months."
+  },
+  {
+   "heading": "8 Relapse after HSCT",
+   "content": "MF relapse affects 10%–30% of transplant recipients, occurring at a median of 7 months after HSCT. Median OS after relapse is 2 years. Ataganduz et al. also reported late relapse in 14% of patients later than 5 years after transplantation, with a median of 7.1 years. Table 2 summarizes MF transplant studies, their populations and follow-up, survival and relapse outcomes, and transplant-related or non-relapse mortality. The EBMT Chronic Malignancies Working Party classifies post-HSCT MF relapse as molecular only, cytogenetic only, combined molecular and cytogenetic only, or morphological/clinical. Cytogenetic-only relapse is rarely reported. An EBMT/ELN International Working Group expert panel recommends sensitive PCR monitoring for JAK2, CALR, or MPL driver mutations, or highly sensitive chimerism testing for triple-negative MF. Testing should occur at 1 month after HSCT, then at 3month intervals for up to 1 year, followed by annual assessment. When molecular relapse is detected, early reduction of immunosuppression and adoptive immunotherapy with donor lymphocyte infusions (DLI) can produce molecular remission and prevent progression to overt hematological relapse in responding patients. Gaglemann et al. found higher complete molecular remission rates after DLI for molecular than hematological relapse, 88% and 60%, respectively. A second HSCT is a valid rescue option for selected fit patients. Nabergoj et al., for the Chronic Malignancies Working Party of EBMT, examined 216 second allo-HSCT recipients treated for relapse (56%) or graft failure (31%). They reported 42% 3-year OS and 39% relapse-free survival (RFS). Evidence is insufficient to recommend JAKi as post-HSCT maintenance to prevent relapse or during molecular relapse to prevent overt hematological recurrence. In established hematological relapse, JAKi are a valid option for reducing constitutional symptoms and/or splenomegaly. As HSCT use rises rapidly, further clarification is needed regarding patient and donor selection, splenomegaly management, and transplant timing in the era of new drugs. Additional studies must establish how to improve outcomes and urgently address transplant platforms, GvHD prophylaxis, infection management, and thrombosis prophylaxis."
+  },
+  {
+   "heading": "9 Conclusions",
+   "content": "HSCT in MF remains difficult and controversial. Whether and how to transplant should be decided individually, considering disease-specific features together with the recipient’s condition and preferences."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

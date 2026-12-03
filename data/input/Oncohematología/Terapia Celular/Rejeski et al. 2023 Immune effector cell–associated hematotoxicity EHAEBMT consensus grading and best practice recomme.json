@@ -1,0 +1,3451 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Immune effector cell–associated hematotoxicity: EHA/EBMT consensus grading and best practice recommendations",
+  "organization": "European Hematology Association (EHA); European Society for Blood and Marrow Transplantation (EBMT)",
+  "doi": "10.1182/blood.2023020578",
+  "authors": [
+   {
+    "name": "Kai Rejeski",
+    "role": "Equal contributor; study conceptualization, investigation, formal analysis, visualization, methodology, original manuscript drafting, review and editing",
+    "affiliation": "Department of Medicine III, LMU University Hospital, LMU Munich, Munich, Germany"
+   },
+   {
+    "name": "Marion Subklewe",
+    "role": "Equal contributor; corresponding author; study conceptualization, investigation, formal analysis, visualization, methodology, original manuscript drafting, review and editing",
+    "affiliation": "Department of Medicine III, LMU University Hospital, LMU Munich, Munich, Germany"
+   },
+   {
+    "name": "Mahmoud Aljurf",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Oncology Center, King Faisal Specialist Hospital and Research Center, Riyadh, Saudi Arabia"
+   },
+   {
+    "name": "Emmanuel Bachy",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Department of Hematology, Hospices Civils de Lyon and Université Claude Bernard Lyon 1, Lyon, France"
+   },
+   {
+    "name": "Adriana Balduzzi",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Pediatric Transplantation Unit, Department of Medicine and Surgery, University of Milan-Bicocca-Fondazione IRCCS San Gerardo dei Tintori, Monza, Italy"
+   },
+   {
+    "name": "Pere Barba",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Department of Hematology, Vall d’Hebron University Hospital, Experimental Hematology, Vall d’Hebron Institute of Oncology, Barcelona, Spain; Department of Medicine, Universitat Autònoma de Barcelona, Bellaterra, Spain"
+   },
+   {
+    "name": "Benedetto Bruno",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Division of Hematology and Cell Therapy Unit, Department of Molecular Biotechnology and Health Sciences, University of Turin, Turin, Italy"
+   },
+   {
+    "name": "Reuben Benjamin",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "School of Cancer & Pharmaceutical Sciences, King’s College London, London, United Kingdom"
+   },
+   {
+    "name": "Matteo G. Carrabba",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Unit of Hematology and Bone Marrow Transplantation, IRCCS San Raffaele Hospital, Milan, Italy"
+   },
+   {
+    "name": "Christian Chabannon",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Institut Paoli-Calmettes Comprehensive Cancer Centre and Module Biothérapies du Centre d’Investigations Cliniques de Marseille, INSERM–Aix-Marseille Université–AP-HM–IPC, CBT-1409, Marseille, France"
+   },
+   {
+    "name": "Fabio Ciceri",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Unit of Hematology and Bone Marrow Transplantation, IRCCS San Raffaele Hospital, Milan, Italy"
+   },
+   {
+    "name": "Paolo Corradini",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Division of Hematology and Stem Cell Transplantation, Fondazione IRCCS Instituto Nazionale dei Tumori, University of Milan, Milan, Italy"
+   },
+   {
+    "name": "Julio Delgado",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Oncoimmunotherapy Unit, Department of Hematology, Hospital Clinic de Barcelona, Barcelona, Spain"
+   },
+   {
+    "name": "Roberta Di Blasi",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Université de Paris, Assistance Publique–Hopitaux de Paris, Service d’Hémato-oncologie, Paris, France"
+   },
+   {
+    "name": "Raffaella Greco",
+    "role": "Investigation, formal analysis and visualization; manuscript review and editing",
+    "affiliation": "Unit of Hematology and Bone Marrow Transplantation, IRCCS San Raffaele Hospital, Milan, Italy"
+   },
+   {
+    "name": "Roch Houot",
+    "role": "Investigation, formal analysis and visualization; manuscript review and editing",
+    "affiliation": "Department of Hematology, CHU Rennes, University of Rennes, INSERM U1236, Rennes, France"
+   },
+   {
+    "name": "Gloria Iacoboni",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Department of Hematology, Vall d’Hebron University Hospital, Experimental Hematology, Vall d’Hebron Institute of Oncology, Barcelona, Spain; Department of Medicine, Universitat Autònoma de Barcelona, Bellaterra, Spain"
+   },
+   {
+    "name": "Ulrich Jäger",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Department of Medicine I, Medical University of Vienna, Vienna, Austria"
+   },
+   {
+    "name": "Marie José Kersten",
+    "role": "Investigation, formal analysis and visualization; manuscript review and editing",
+    "affiliation": "Department of Hematology, Amsterdam University Medical Centers, Amsterdam, The Netherlands"
+   },
+   {
+    "name": "Stephan Mielke",
+    "role": "Investigation, formal analysis and visualization; manuscript review and editing",
+    "affiliation": "Department of Cellular Therapy and Allogeneic Stem Cell Transplantation, Department of Laboratory Medicine and Medicine Huddinge, Karolinska University Hospital and Institute, Stockholm, Sweden"
+   },
+   {
+    "name": "Arnon Nagler",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Division of Hematology, Chaim Sheba Medical Center, Tel Aviv University, Tel-Hashomer, Israel"
+   },
+   {
+    "name": "Francesco Onida",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Hematology and Bone Marrow Transplantation Unit, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, University of Milan, Milan, Italy"
+   },
+   {
+    "name": "Zinaida Peric",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Department of Hematology, University Hospital Centre Zagreb, Zagreb, Croatia"
+   },
+   {
+    "name": "Claire Roddie",
+    "role": "Investigation, formal analysis and visualization; manuscript review and editing",
+    "affiliation": "Department of Hematology, University College London Hospital, London, United Kingdom"
+   },
+   {
+    "name": "Annalisa Ruggeri",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Unit of Hematology and Bone Marrow Transplantation, IRCCS San Raffaele Hospital, Milan, Italy"
+   },
+   {
+    "name": "Fermín Sánchez-Guijo",
+    "role": "Investigation, formal analysis and visualization; manuscript review and editing",
+    "affiliation": "University of Salamanca, IBSAL-University Hospital of Salamanca, Salamanca, Spain"
+   },
+   {
+    "name": "Isabel Sánchez-Ortega",
+    "role": "Investigation and methodology; manuscript review and editing",
+    "affiliation": "Executive Office, European Society for Blood and Marrow Transplantation, Barcelona, Spain"
+   },
+   {
+    "name": "Dominik Schneidawind",
+    "role": "Investigation, formal analysis and visualization; manuscript review and editing",
+    "affiliation": "Department of Medical Oncology and Hematology, University Hospital Zurich, Zurich, Switzerland"
+   },
+   {
+    "name": "Maria-Luisa Schubert",
+    "role": "Investigation, formal analysis and visualization; manuscript review and editing",
+    "affiliation": "Department of Medicine V, University Hospital Heidelberg, Heidelberg, Germany"
+   },
+   {
+    "name": "John A. Snowden",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Department of Haematology, Sheffield Teaching Hospitals NHS Foundation Trust, Sheffield, United Kingdom"
+   },
+   {
+    "name": "Catherine Thieblemont",
+    "role": "Investigation, formal analysis and visualization; manuscript review and editing",
+    "affiliation": "Université de Paris, Assistance Publique–Hopitaux de Paris, Service d’Hémato-oncologie, Paris, France"
+   },
+   {
+    "name": "Max Topp",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Medizinische Klinik und Poliklinik II, Universitätsklinikum Würzburg, Würzburg, Germany"
+   },
+   {
+    "name": "Pier Luigi Zinzani",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "IRCCS Azienda Ospedaliero-Universitaria di Bologna, Istituto di Ematologia “Seragnoli,” Dipartimento di Medicina Specialistica, Diagnostica e Sperimentale, Università di Bologna, Bologna, Italy"
+   },
+   {
+    "name": "John G. Gribben",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Barts Cancer Institute, Queen Mary, University of London, London, United Kingdom"
+   },
+   {
+    "name": "Chiara Bonini",
+    "role": "Investigation; manuscript review and editing",
+    "affiliation": "Division of Immunology, Transplantation and Infectious Disease, Experimental Hematology Unit, IRCCS San Raffaele Hospital, Vita-Salute San Raffaele University, Milan, Italy"
+   },
+   {
+    "name": "Anna Sureda",
+    "role": "Investigation, formal analysis, visualization and methodology; manuscript review and editing",
+    "affiliation": "Clinical Hematology Department, Institut Català d’Oncologia-L’Hospitalet, Barcelona, Spain"
+   },
+   {
+    "name": "Ibrahim Yakoub-Agha",
+    "role": "Corresponding author; investigation, formal analysis, visualization and methodology; manuscript review and editing",
+    "affiliation": "CHU de Lille, University of Lille, INSERM U1286, Infinite, Lille, France"
+   }
+  ],
+  "year": 2023,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Hematology and cellular therapy",
+  "jurisdiction": "Europe",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This EHA/EBMT consensus establishes immune effector cell–associated hematotoxicity (ICAHT) as a distinct toxicity category and proposes neutropenia-based grading for early and late cytopenias after CAR T-cell therapy. It addresses risk factors, preinfusion risk assessment with the CAR-HEMATOTOX score, a tiered diagnostic evaluation, and recognition of associated hemophagocytic syndromes. Management guidance covers transfusions, growth factors, infection prophylaxis, TPO agonists, hematopoietic cell boost, and salvage allogeneic transplantation. The recommendations reflect expert consensus rather than formally graded evidence and are intended for standard-practice CAR T-cell therapies and other T-cell–based immunotherapies across diseases.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "immune effector cell–associated hematotoxicity (ICAHT)",
+   "early ICAHT",
+   "late ICAHT",
+   "neutropenia",
+   "anemia",
+   "thrombocytopenia",
+   "pancytopenia",
+   "hemophagocytic lymphohistiocytosis (HLH)",
+   "CRS/MAS",
+   "immune effector cell–associated hemophagocytic lymphohistiocytosis-like syndrome (IEC-HS)",
+   "post–CAR T-cell therapy hypogammaglobulinemia",
+   "transfusion-associated graft-versus-host disease (ta-GVHD)",
+   "large B-cell lymphoma (LBCL)",
+   "B-cell precursor acute lymphoblastic leukemia (BCP-ALL)",
+   "mantle cell lymphoma (MCL)",
+   "multiple myeloma (MM)",
+   "follicular lymphoma (FL)"
+  ],
+  "care_settings": [
+   "Standard clinical practice involving CAR T-cell therapies or other T-cell–based immunotherapies",
+   "Assessment before apheresis or lymphodepleting chemotherapy",
+   "Early postinfusion care",
+   "Management of persistent, late, or treatment-refractory cytopenias"
+  ],
+  "target_population": [
+   "Adults receiving CAR T-cell therapy or other T-cell–based immunotherapies",
+   "Patients receiving autologous CAR T-cell therapies for hematological malignancies outside clinical trials",
+   "Patients across diseases and CAR T-cell therapy types adopted in standard clinical practice",
+   "Patients with severe, prolonged, or treatment-refractory hematotoxicity after CAR T-cell infusion"
+  ],
+  "therapeutic_areas": [
+   "CAR T-cell therapy",
+   "bispecific antibody constructs",
+   "packed red blood cell concentrates",
+   "platelet concentrates",
+   "irradiated blood products",
+   "G-CSF",
+   "GM-CSF",
+   "TPO agonists",
+   "antibacterial prophylaxis",
+   "antiviral prophylaxis",
+   "antipneumocystis pneumonia prophylaxis",
+   "systemic primary antifungal prophylaxis",
+   "intravenous immunoglobulin substitution",
+   "high-dose corticosteroids",
+   "anticytokine therapies",
+   "cytokine adsorption",
+   "hematopoietic cell boost (HCB)",
+   "allogeneic hematopoietic cell transplantation"
+  ]
+ },
+ "therapies_index": [
+  {
+   "name": "CAR T-cell therapy",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used for refractory B-cell malignancies, including LBCL, BCP-ALL, MCL, MM, and FL."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "CRS, ICANS, and IEC-HS.",
+    "ICAHT, including profound or prolonged cytopenias, recurrent neutrophil declines, and severe BM aplasia that may resist growth factor support.",
+    "B-cell aplasia and subsequent hypogammaglobulinemia.",
+    "Severe infections contributing to morbidity and nonrelapse mortality."
+   ],
+   "monitoring": [
+    "Consider baseline BM assessment before apheresis or lymphodepletion in patients at high risk for ICAHT.",
+    "Determine the CAR-HEMATOTOX score before lymphodepleting chemotherapy.",
+    "Investigate cytopenias persisting beyond expected recovery from lymphodepleting chemotherapy, typically after week 2-3 after infusion.",
+    "Use a staged diagnostic assessment for severe or grade ≥3 ICAHT, with extended investigations for persistent or G-CSF–refractory cytopenias."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "bispecific antibodies",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "High rates of cytopenias have also been reported with this form of T-cell–based immunotherapy."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "lymphodepleting chemotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Conditioning before CAR T-cell infusion."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Early cytopenias requiring distinction from persistent post–CAR T-cell hematotoxicity."
+   ],
+   "monitoring": [
+    "Determine the CAR-HEMATOTOX score before treatment.",
+    "Evaluate persistent cytopenias when recovery extends beyond the expected period, typically after week 2-3 after CAR T-cell infusion."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "fludarabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Identified as a purine analog.",
+   "approved_indications": [
+    "A component of lymphodepletion before CAR T-cell infusion."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Listed among previous treatments that may contribute to poor BM reserve."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cyclophosphamide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Mentioned in the context of lymphodepletion dosing."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "packed red blood cell concentrates",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Supportive treatment for severe anemia after CAR T-cell therapy, according to institutional standards and the patient's risk profile."
+   ],
+   "administration": "Follow institutional transfusion practice. Consider administering 1 product per time to limit iron overload. Irradiate products from 7 days before leukapheresis until at least 90 days after CAR T-cell infusion, with indefinite irradiation when required by conditioning, disease, or previous treatment.",
+   "key_toxicities": [
+    "Iron overload.",
+    "ta-GVHD is a rare complication of cellular blood product transfusion, with mortality >90%."
+   ],
+   "monitoring": [
+    "Report ta-GVHD occurring after CAR T-cell therapy to regulatory authorities."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "platelet concentrates",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Supportive treatment for severe thrombocytopenia after CAR T-cell therapy, according to institutional standards and the patient's risk profile."
+   ],
+   "administration": "Follow institutional transfusion practice. Irradiate products from 7 days before leukapheresis until at least 90 days after CAR T-cell infusion, with indefinite irradiation when required by conditioning, disease, or previous treatment.",
+   "key_toxicities": [
+    "ta-GVHD is a rare complication of cellular blood product transfusion, with mortality >90%."
+   ],
+   "monitoring": [
+    "Report ta-GVHD occurring after CAR T-cell therapy to regulatory authorities."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "irradiation of blood products",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Prevention of ta-GVHD in recipients of cellular blood products."
+   ],
+   "administration": "For CAR T-cell recipients, begin 7 days before leukapheresis and continue until at least 90 days after infusion, unless conditioning, disease, or previous treatment requires an indefinite period. In HCT practice, irradiated products are used from at least 2 weeks before stem cell collection until at least 3 months after auto-HCT, and no later than the start of conditioning until at least 6 months after allo-HCT or until immune reconstitution.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "GM-CSF",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Avoid its use as growth factor support for low blood counts after CAR T-cell therapy."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "May increase inflammatory toxicity and provoke neuroinflammation after CAR T-cell therapy."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_02",
+    "path_03"
+   ]
+  },
+  {
+   "name": "G-CSF",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Early prophylaxis may be considered for patients at high risk for ICAHT; it is probably unnecessary in low-risk patients.",
+    "Therapeutic support may be considered for prolonged severe neutropenia with ANC < 500/μL, with or without infectious complications."
+   ],
+   "administration": "For high-risk patients, prophylaxis may begin on day +2 at 5 μg/kg once daily. For prolonged neutropenia, use 5 μg/kg once daily and consider a dose increase if there is no response. Recurrent neutrophil declines may require intermittent therapeutic administration.",
+   "key_toxicities": [
+    "In the retrospective analysis by Miller et al, prophylaxis before CAR T-cell therapy, predominantly using pegylated G-CSF, was associated with more grade ≥2 CRS, but not more grade ≥3 CRS.",
+    "Recent reports did not show an increase in grade ≥3 CRS/ICANS with early administration."
+   ],
+   "monitoring": [
+    "Assess neutrophil recovery; failure to recover despite ≥5 days of support defines G-CSF refractoriness for the diagnostic pathway.",
+    "Persistent cytopenias with inconclusive initial investigations or G-CSF refractoriness warrant consideration of tier 2 investigations."
+   ],
+   "pathway_refs": [
+    "path_01",
+    "path_03"
+   ]
+  },
+  {
+   "name": "TPO agonists",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Consider primarily for prolonged or late thrombocytopenia after CAR T-cell therapy, following HCT practice because supporting evidence is extremely limited.",
+    "May also be used for G-CSF–refractory ICAHT, particularly when thrombocytopenia accompanies neutropenia."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05",
+    "path_11"
+   ]
+  },
+  {
+   "name": "eltrombopag",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Identified as a TPO agonist.",
+   "approved_indications": [
+    "An example of a TPO agonist considered for prolonged or late thrombocytopenia and G-CSF–refractory ICAHT, especially with associated thrombocytopenia; evidence is extremely limited."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "romiplostim",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Identified as a TPO agonist.",
+   "approved_indications": [
+    "An example of a TPO agonist considered for prolonged or late thrombocytopenia and G-CSF–refractory ICAHT, especially with associated thrombocytopenia; evidence is extremely limited."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "levofloxacin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Antibacterial prophylaxis may be considered in patients at high risk for ICAHT once ANC is <500/μL, following institutional guidance and local resistance patterns.",
+    "Not recommended for patients at low risk of severe ICAHT."
+   ],
+   "administration": "Use according to institutional standards.",
+   "key_toxicities": [
+    "The panel cites fluoroquinolone-specific adverse effects, emergence of resistant strains, and selection for Clostridium difficile and enterococci as reasons to avoid prophylaxis in low-risk patients."
+   ],
+   "monitoring": [
+    "Consider local bacterial epidemiology and resistance patterns.",
+    "Rectal swab surveillance for multidrug-resistant gram-negative bacteria may help assess risk at baseline and during prolonged neutropenia."
+   ],
+   "pathway_refs": [
+    "path_07"
+   ]
+  },
+  {
+   "name": "ciprofloxacin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Antibacterial prophylaxis may be considered in patients at high risk for ICAHT once ANC is <500/μL, following institutional guidance and local resistance patterns.",
+    "Not recommended for patients at low risk of severe ICAHT."
+   ],
+   "administration": "Use according to institutional standards.",
+   "key_toxicities": [
+    "The panel cites fluoroquinolone-specific adverse effects, emergence of resistant strains, and selection for Clostridium difficile and enterococci as reasons to avoid prophylaxis in low-risk patients."
+   ],
+   "monitoring": [
+    "Consider local bacterial epidemiology and resistance patterns.",
+    "Rectal swab surveillance for multidrug-resistant gram-negative bacteria may help assess risk at baseline and during prolonged neutropenia."
+   ],
+   "pathway_refs": [
+    "path_07"
+   ]
+  },
+  {
+   "name": "Valaciclovir",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Antiviral prophylaxis for all CAR T-cell recipients."
+   ],
+   "administration": "500 mg twice a day, starting with LD conditioning and continuing until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L; an alternative to acyclovir.",
+   "key_toxicities": [],
+   "monitoring": [
+    "CD4+ count is used as a criterion for prophylaxis duration."
+   ],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "acyclovir",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Antiviral prophylaxis for all CAR T-cell recipients."
+   ],
+   "administration": "800 mg twice a day, starting with LD conditioning and continuing until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L; an alternative to Valaciclovir.",
+   "key_toxicities": [],
+   "monitoring": [
+    "CD4+ count is used as a criterion for prophylaxis duration."
+   ],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "Co-trimoxazole",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Antipneumocystis prophylaxis for all CAR T-cell recipients."
+   ],
+   "administration": "480 mg once daily or 960 mg 3 times each week. Begin with LD conditioning and continue until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L. A later start may follow center guidance.",
+   "key_toxicities": [
+    "Allergy is identified as a reason to consider an alternative prophylactic agent."
+   ],
+   "monitoring": [
+    "CD4+ count is used as a criterion for prophylaxis duration."
+   ],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "pentamidine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May be considered for antipneumocystis prophylaxis in patients with co-trimoxazole allergy."
+   ],
+   "administration": "Inhalation, 300 mg once every month. The antipneumocystis prophylaxis schedule runs from LD conditioning until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L; center guidance may permit a later start.",
+   "key_toxicities": [],
+   "monitoring": [
+    "CD4+ count is used as a criterion for prophylaxis duration."
+   ],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "dapsone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May be considered for antipneumocystis prophylaxis in patients with co-trimoxazole allergy."
+   ],
+   "administration": "100 mg daily. The antipneumocystis prophylaxis schedule runs from LD conditioning until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L; center guidance may permit a later start.",
+   "key_toxicities": [],
+   "monitoring": [
+    "CD4+ count is used as a criterion for prophylaxis duration."
+   ],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "atovaquone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May be considered for antipneumocystis prophylaxis in patients with co-trimoxazole allergy."
+   ],
+   "administration": "1500 mg once daily. The antipneumocystis prophylaxis schedule runs from LD conditioning until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L; center guidance may permit a later start.",
+   "key_toxicities": [],
+   "monitoring": [
+    "CD4+ count is used as a criterion for prophylaxis duration."
+   ],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "posaconazole",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Mold-active prophylaxis may be considered for patients at high risk for severe ICAHT with ANC <500/μL and/or prolonged neutropenia.",
+    "Antifungal prophylaxis is recommended for patients with previous allo-HCT, previous invasive aspergillosis, or long-term or high-dose corticosteroid treatment."
+   ],
+   "administration": "300 mg/d for 1-3 mo, according to neutropenia duration and steroid exposure. Continue systemic primary antifungal prophylaxis until ANC is >500/μL over 3 days and steroids used for CRS/ICANS have been discontinued.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess sustained neutrophil recovery and ongoing corticosteroid use when determining prophylaxis duration."
+   ],
+   "pathway_refs": [
+    "path_08"
+   ]
+  },
+  {
+   "name": "micafungin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Mold-active prophylaxis may be considered for patients at high risk for severe ICAHT with ANC <500/μL and/or prolonged neutropenia.",
+    "Antifungal prophylaxis is recommended for patients with previous allo-HCT, previous invasive aspergillosis, or long-term or high-dose corticosteroid treatment."
+   ],
+   "administration": "50 mg per day, IV, for 1-3 mo, according to neutropenia duration and steroid exposure. Continue systemic primary antifungal prophylaxis until ANC is >500/μL over 3 days and steroids used for CRS/ICANS have been discontinued.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess sustained neutrophil recovery and ongoing corticosteroid use when determining prophylaxis duration."
+   ],
+   "pathway_refs": [
+    "path_08"
+   ]
+  },
+  {
+   "name": "intravenous immunoglobulin substitution",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Replacement for hypogammaglobulinemia after CAR T-cell therapy, following current EHA/EBMT guidance."
+   ],
+   "administration": "Intravenous.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "neutropenic diet",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Not recommended to prevent infection in neutropenic patients receiving CAR T-cell therapy."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "anakinra",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A recombinant humanized interleukin-1 receptor antagonist.",
+   "approved_indications": [
+    "Use with high-dose corticosteroids when ICAHT presents as HLH.",
+    "An anticytokine option for severe ICAHT when severe CRS/ICANS or CRS/MAS is considered a contributing inflammatory stressor."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09",
+    "path_10"
+   ]
+  },
+  {
+   "name": "corticosteroids",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "High-dose treatment with anakinra for ICAHT manifesting as HLH.",
+    "Pulse-dose treatment and/or anticytokine therapy for severe ICAHT with a contributing inflammatory stressor, such as severe CRS/ICANS or CRS/MAS."
+   ],
+   "administration": "High-dose treatment for HLH-associated ICAHT; pulse-dose treatment may be used for severe ICAHT associated with inflammatory stressors.",
+   "key_toxicities": [
+    "Long-term or high-dose exposure is identified as an additional risk factor for invasive fungal disease."
+   ],
+   "monitoring": [
+    "Consider steroid exposure when selecting and determining the duration of antifungal prophylaxis."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "ruxolitinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May be considered for refractory HLH-associated ICAHT, although supporting data are scarce."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "cytokine adsorption",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May be considered for refractory HLH-associated ICAHT, although supporting data are scarce."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "emapalumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits interferon-γ.",
+   "approved_indications": [
+    "May be considered for refractory HLH-associated ICAHT, although supporting data are scarce."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "tocilizumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "An anticytokine option for severe ICAHT when severe CRS/ICANS or CRS/MAS is considered a contributing inflammatory stressor."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10"
+   ]
+  },
+  {
+   "name": "dexamethasone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "A dose >10 mg of dexamethasone or equivalent is given as an example of high-dose corticosteroid exposure relevant to invasive fungal disease risk and antifungal prophylaxis decisions."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Hematopoietic cell boost (HCB)",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Consider for grade ≥3 ICAHT beyond day +14 when a cryopreserved boost is readily available and G-CSF refractoriness has been established.",
+    "May use previously collected autologous or allogeneic CD34+ hematopoietic cells."
+   ],
+   "administration": "Administer without preceding conditioning chemotherapy. Cells may come from a previous collection associated with auto-HCT or allo-HCT.",
+   "key_toxicities": [
+    "Immune reconstitution inflammatory syndrome may occur in patients with prolonged BM aplasia, including when HCB is administered during active infection."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_11"
+   ]
+  },
+  {
+   "name": "auto-HCT",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "allo-HCT",
+   "type": "transplant",
+   "components": [],
+   "mechanism": "May provide tumor control through conditioning and graft-versus-tumor effects; standard procedures are expected to eliminate CAR T cells no later than establishment of full donor chimerism.",
+   "approved_indications": [
+    "A last-resort option for life-threatening, persistent ICAHT when other measures fail or are unavailable.",
+    "Initiate a donor search if grade 4 ICAHT persists beyond day +30 despite other options; the decision to proceed must be individualized."
+   ],
+   "administration": "Month 3 to 6 after CAR T-cell infusion was considered a reasonable interval for balancing infection risk against possible spontaneous recovery. Individualize donor selection, conditioning, and immunosuppression according to remission status, performance status, comorbidities, prior treatment, expected antitumor activity, and goals of care.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Establish remission status before transplantation to inform conditioning and immunosuppression tapering.",
+    "Consider the possibility of spontaneous blood count recovery before proceeding."
+   ],
+   "pathway_refs": [
+    "path_12"
+   ]
+  },
+  {
+   "name": "prophylactic stem cell collection",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Proposed for high-risk candidates to make a subsequent HCB possible, but the panel calls for further research rather than endorsing routine collection."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "leukapheresis",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Immune effector cell–associated hematotoxicity (ICAHT)",
+    "associated_therapies": [
+     "CAR T-cell therapy"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Cytopenias may be profound, continue for months to years after infusion, and persist after clinical CRS has resolved.",
+     "Blood count recovery may be biphasic, with initial improvement followed by recurrent declines. Severe BM aplasia may fail to respond to growth factors.",
+     "Early ICAHT occurs during day 0-30; late ICAHT occurs after day +30.",
+     "Risk factors include BCP-ALL > B-NHL, substantial disease burden, progressive disease, high LDH, multiple previous treatment lines, previous hematopoietic stem cell transplantation, bridging therapy, BM infiltration, preexisting cytopenias, increased serum CRP, and increased serum ferritin. CHiP is a potential emerging risk factor.",
+     "Product-related and postinfusion risk factors include CD28 > 41BB, tandem > single target constructs, severe CRS, persistent inflammatory marker elevation, oligoclonal T-cell expansion in selected patients, active infection, and CRS/MAS or IEC-HS.",
+     "The CAR-HEMATOTOX score uses ANC, hemoglobin, platelet count, C-reactive protein, and ferritin before lymphodepletion. Its high sensitivity and negative predictive value support identification of patients unlikely to develop severe hematotoxicity, whereas lower specificity limits positive prediction. Prospective validation and validation in adult and pediatric BCP-ALL remain necessary."
+    ],
+    "grading": "ICAHT grading: early ICAHT (day 0-30), ANC ≤500/μL for <7 d defines grade 1, 7-13 d defines grade 2, and ≥14 d defines grade 3; ANC ≤100/μL for ≥7 d also defines grade 3. Grade 4 comprises ANC never above 500/μL or ANC ≤100/μL for ≥14 d. For late ICAHT (after day +30), ANC ≤1500/μL, ≤1000/μL, ≤500/μL, and ≤100/μL define grades 1, 2, 3, and 4, respectively; abnormalities should be measured at ≥2 time points or represent nontransient neutropenia.",
+    "management": [
+     {
+      "severity": "Cytopenia persisting beyond expected lymphodepletion recovery, typically after week 2-3",
+      "actions": "Assess drug effects, vitamin deficiencies, infections, persistent inflammatory stress, relapse, and active BM disease. Review concomitant myelosuppressive medication."
+     },
+     {
+      "severity": "Severe, or grade ≥3, ICAHT",
+      "actions": "Perform tier 1 investigations: CBC, reticulocyte production index (RPI), peripheral blood smear, Vitamin B12 and folic acid levels, blood cultures, CMV PCR, procalcitonin, CD4+ T-cell, IgG and B-cell levels, serum ferritin, and triglycerides. Evaluate for CRS/MAS or IEC-HS."
+     },
+     {
+      "severity": "Persistent cytopenia with inconclusive tier 1 findings and/or G-CSF refractoriness",
+      "actions": "Consider tier 2 investigations, including extended viral testing and BM aspiration and biopsy. G-CSF refractoriness denotes absent count recovery despite ≥5 days of G-CSF support; the treatment algorithm directs tier 2 assessment in refractory cases beyond day +14. Use presentation-directed viral PCR, BM flow cytometry and immunohistochemistry, and investigations for suspected myeloid disease, PNH, or autoimmune processes."
+     },
+     {
+      "severity": "Profound, prolonged marrow aplasia or late, new-onset treatment-refractory pancytopenia",
+      "actions": "Reserve cytogenetics and next-generation sequencing to exclude an underlying myeloid malignancy for these circumstances, including pancytopenia or failure to recover above an ANC of ≥500/μL by day +30."
+     },
+     {
+      "severity": "Prolonged severe neutropenia, ANC <500/μL, with or without infectious complications",
+      "actions": "Therapeutic G-CSF can be considered at 5 μg/kg once daily; consider increasing the dose for nonresponse. Recurrent neutrophil declines may require intermittent treatment. The large majority (>80%) ultimately recover counts with growth factor support, but the aplastic recovery phenotype is frequently unresponsive."
+     },
+     {
+      "severity": "G-CSF–refractory ICAHT",
+      "actions": "TPO agonists can be used. For patients remaining unresponsive beyond day +14, they can be offered particularly when thrombocytopenia coexists; evidence is limited."
+     },
+     {
+      "severity": "Severe ICAHT with a contributory inflammatory stressor",
+      "actions": "When severe CRS/ICANS or CRS/MAS is considered contributory, use anti-inflammatory treatment such as pulse-dose corticosteroids and/or anticytokine therapies, including tocilizumab or anakinra."
+     },
+     {
+      "severity": "Grade ≥3 ICAHT beyond day +14 with established G-CSF refractoriness",
+      "actions": "Consider HCB using previously cryopreserved autologous or allogeneic CD34+ hematopoietic cells, without preceding conditioning chemotherapy, if a boost is readily available. Earlier administration was associated with better survival in cited case-series evidence. Remain alert to immune reconstitution inflammatory syndrome in prolonged BM aplasia."
+     },
+     {
+      "severity": "Grade 4 ICAHT persisting beyond day +30 despite ineffective or unavailable alternatives",
+      "actions": "Initiate a donor search for possible allo-HCT as a last resort. Weigh its benefits and risks against the patient's goals and the possibility of spontaneous recovery. Decide individually on transplantation; Month 3 to 6 was considered a reasonable interval for balancing infection risk against spontaneous recovery. Establish remission status before allo-HCT and account for performance status, comorbidities, previous therapies, and anticipated antitumor activity when selecting the donor, conditioning, and immunosuppression strategy. Standard allo-HCT procedures will most likely eradicate CAR T cells by full donor chimerism."
+     }
+    ],
+    "prevention": [
+     "Consider baseline BM assessment before apheresis or lymphodepletion in high-risk patients to characterize marrow infiltration and hematotoxicity risk. Optional cryopreservation of BM aspirate and/or peripheral blood mononuclear cells may assist subsequent investigation of secondary BM failure.",
+     "Consider prophylactic G-CSF from day +2 in patients at high risk for ICAHT; it is probably unnecessary in low-risk patients.",
+     "Avoid GM-CSF for low blood counts because it may enhance inflammatory toxicity and provoke neuroinflammation.",
+     "Use patient-specific, risk-adapted anti-infectious prophylaxis.",
+     "Routine prophylactic stem cell collection requires further study; collection and storage may impose logistical burdens and costs and may adversely affect vein-to-vein times."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Anemia and thrombocytopenia after CAR T-cell therapy",
+    "associated_therapies": [
+     "CAR T-cell therapy"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Severe anemia and thrombocytopenia frequently require transfusion support, although isolated anemia or thrombocytopenia is uncommon in ICAHT.",
+     "The platelet nadir generally occurs in the second month after CAR T-cell therapy."
+    ],
+    "grading": "Use existing grading systems for anemia and thrombocytopenia and follow institutional guidance.",
+    "management": [
+     {
+      "severity": "Severe anemia or thrombocytopenia",
+      "actions": "Provide packed red blood cell concentrates or platelet concentrates according to institutional thresholds and the patient's risk profile. For pRBC, consider 1 product per time to limit iron overload."
+     },
+     {
+      "severity": "Prolonged or late thrombocytopenia",
+      "actions": "Consider TPO agonists such as eltrombopag and romiplostim, following HCT practice. Supporting evidence is extremely limited and comes from small single-center case series; some reported improvement in platelets, hemoglobin, and ANC and transfusion independence."
+     }
+    ],
+    "prevention": [
+     "Use irradiated cellular blood products according to the CAR T-cell transfusion precautions."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "HLH-like hyperinflammation associated with severe hematotoxicity",
+    "associated_therapies": [
+     "CAR T-cell therapy"
+    ],
+    "incidence": "HLH-like symptoms after CAR T-cell therapy have a reported incidence ranging from 1% to 3.4%.",
+    "recognition": [
+     "Features include high fever, hyperferritinemia, prolonged cytopenia, and possible progression to multiorgan failure.",
+     "Consider HLH in severe ICAHT with aplastic neutrophil recovery and rising serum ferritin.",
+     "Assess for new hepatosplenomegaly, hypertriglyceridemia, coagulopathy, hypofibrinogenemia, and hemophagocytosis in BM or other tissues.",
+     "CRS/MAS and IEC-HS can be distinguished by their onset and whether CRS/ICANS symptoms coexist.",
+     "Diagnostic tools include HLH-2004 criteria, H-score, and optimized HLH inflammatory index. The panel regarded MD Anderson criteria, EBMT/EHA recommendations, and IEC-HS criteria as more specific to CAR T-cell therapy."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "ICAHT presenting as HLH",
+      "actions": "Promptly initiate anti-inflammatory treatment to control cytokine storm and its consequences. Treat with anakinra together with high-dose corticosteroids."
+     },
+     {
+      "severity": "Refractory disease",
+      "actions": "Consider ruxolitinib, cytokine adsorption, or emapalumab, recognizing that evidence remains scarce."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Transfusion-associated graft-versus-host disease (ta-GVHD)",
+    "associated_therapies": [
+     "Cellular blood products"
+    ],
+    "incidence": "A rare transfusion complication with mortality >90%.",
+    "recognition": [
+     "Viable donor T lymphocytes within transfused cellular products can generate an immune response against the recipient."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "ta-GVHD after CAR T-cell therapy",
+      "actions": "Report cases to regulatory authorities."
+     }
+    ],
+    "prevention": [
+     "Irradiate blood products from 7 days before leukapheresis until at least 90 days after CAR T-cell infusion, unless conditioning, the underlying disease, or previous therapy requires indefinite use.",
+     "Account for local irradiated-product guidance related to previous fludarabine exposure."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "CRS, ICANS, and inflammatory toxicity during growth factor support",
+    "associated_therapies": [
+     "CAR T-cell therapy",
+     "GM-CSF",
+     "G-CSF"
+    ],
+    "incidence": null,
+    "recognition": [
+     "GM-CSF is commonly elevated in patients with CRS and ICANS and may promote inflammatory toxicity and neuroinflammation when administered for low blood counts.",
+     "In the retrospective analysis by Miller et al (n = 197), prophylactic G-CSF before CAR T-cell therapy, mostly pegylated G-CSF, was associated with more grade ≥2 CRS, but not more grade ≥3 CRS; severe ICANS rates were similar.",
+     "Recent reports did not identify increased high-grade (grade ≥3) CRS/ICANS with early G-CSF. In the cited Lievin et al study, administration from day +2 reduced febrile neutropenia without increasing severe CRS or ICANS."
+    ],
+    "grading": "CRS/ICANS severity is discussed using grade ≥3; the cited G-CSF analysis also distinguishes grade ≥2 CRS and low-grade (grade 1) CRS.",
+    "management": [],
+    "prevention": [
+     "Avoid GM-CSF as growth factor support after CAR T-cell therapy.",
+     "Early G-CSF from day +2 can be considered in high-risk patients rather than universally postponing it until acute immunotoxicity resolves. Prospective trials are needed to establish its optimal safety and administration protocol."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Immune reconstitution inflammatory syndrome after HCB",
+    "associated_therapies": [
+     "HCB"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Be alert to this complication when administering HCB to patients with prolonged BM aplasia, including those with active infection."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Infectious complications after CAR T-cell therapy",
+    "associated_therapies": [
+     "CAR T-cell therapy"
+    ],
+    "incidence": "In the multicenter retrospective analyses summarized in Figure 1, severe infection rates in low-risk patients (HT 0-1) were 8% for LBCL (n = 235), 5% for MCL (n = 103), and 5% for MM (n = 113); corresponding severe bacterial infection rates were 0.9%, 5%, and 3%. In high-risk patients (HT 2-7), severe infection rates were 40%, 30%, and 40%, respectively, and severe bacterial infection rates were 27%, 28%, and 34%, respectively.",
+    "recognition": [
+     "Profound and prolonged cytopenias compound the immunosuppression associated with B-cell aplasia and hypogammaglobulinemia.",
+     "Severe infections are important contributors to morbidity and nonrelapse mortality.",
+     "Persistent G-CSF–refractory cytopenia beyond day +14 identifies patients at high risk for severe or fatal infection."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Severe ICAHT undergoing diagnostic evaluation",
+      "actions": "Investigate infectious contributors using blood cultures, CMV PCR, procalcitonin, and CD4+ T-cell, IgG, and B-cell measurements, followed by presentation-directed extended viral testing when indicated."
+     }
+    ],
+    "prevention": [
+     "Follow general EHA/EBMT anti-infectious prophylaxis guidance and adapt antibacterial and antifungal prophylaxis to ICAHT risk and local epidemiology.",
+     "Do not use a neutropenic diet to reduce infection risk."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": "G-CSF",
+    "recommendation": "Consider prophylactic G-CSF from day +2 at 5 μg/kg once daily in patients with a high-risk ICAHT profile, including a high CAR-HEMATOTOX score. In low-risk patients, G-CSF is probably unnecessary.",
+    "target_population": "Patients at high risk for ICAHT after CAR T-cell therapy.",
+    "duration": null
+   },
+   {
+    "type": "Irradiation of blood products",
+    "recommendation": "Use irradiated blood products to prevent ta-GVHD. Conditioning, underlying disease, or previous treatment may require indefinite irradiation; account for local guidance concerning fludarabine.",
+    "target_population": "Patients receiving cellular blood products in the setting of CAR T-cell therapy.",
+    "duration": "From 7 days before leukapheresis until at least 90 days after CAR T-cell infusion, unless indefinite use is indicated."
+   },
+   {
+    "type": "Antibacterial prophylaxis",
+    "recommendation": "Do not give fluoroquinolone prophylaxis to patients at low risk of severe (grade ≥3) ICAHT. In high-risk patients, prophylaxis with levofloxacin or ciprofloxacin may be considered once ANC is <500/μL, following institutional standards. Risk assessment should include anticipated profound, prolonged neutropenia, ANC of <100/μL for ≥7 days. Consider local resistance and colonization: a high prevalence of MDR GNB may preclude prophylaxis. Avoid unnecessary fluoroquinolone exposure because of drug-specific adverse effects, resistant strains, and selection for Clostridium difficile and enterococci.",
+    "target_population": "Patients at high risk for severe ICAHT and infectious complications; not recommended for low-risk patients.",
+    "duration": null
+   },
+   {
+    "type": "Antiviral",
+    "recommendation": "Provide Valaciclovir 500 mg twice a day or acyclovir 800 mg twice a day, in accordance with EHA/EBMT guidance.",
+    "target_population": "All patients receiving CAR T-cell therapy.",
+    "duration": "Start with LD conditioning and continue until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L."
+   },
+   {
+    "type": "Antipneumocystis",
+    "recommendation": "Provide Co-trimoxazole 480 mg once daily or 960 mg 3 times each week. For co-trimoxazole allergy, consider pentamidine inhalation (300 mg once every month), dapsone 100 mg daily, or atovaquone 1500 mg once daily. Initiation may be delayed according to center guidance.",
+    "target_population": "All patients receiving CAR T-cell therapy.",
+    "duration": "Start with LD conditioning and continue until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L; center guidance may permit later initiation."
+   },
+   {
+    "type": "Systemic primary antifungal prophylaxis",
+    "recommendation": "Consider mold-active prophylaxis for severe neutropenia (ANC <500/μL) with a high-risk ICAHT profile and/or prolonged neutropenia. Options are posaconazole (300 mg/d) or micafungin (50 mg per day, IV). Prophylaxis is recommended for patients with prior allo-HCT, prior invasive aspergillosis, or corticosteroid exposure described in Table 3 as long-term >72 h or highdose. The accompanying discussion identifies corticosteroid risk as long-term, ≥72 hours, or high-dose, eg, >10 mg of dexamethasone or equivalent.",
+    "target_population": "Patients at high risk for severe ICAHT (grade ≥3) with ANC <500/μL and/or prolonged neutropenia; particularly those with prior allo-HCT, prior invasive aspergillosis, or prolonged or high-dose corticosteroid use.",
+    "duration": "1-3 mo, according to neutropenia duration and steroid use; continue until stable count recovery, ANC of >500/μL over 3 days, and discontinuation of steroids used for CRS/ICANS."
+   },
+   {
+    "type": "Intravenous immunoglobulin substitution",
+    "recommendation": "Follow current EHA/EBMT guidance for intravenous immunoglobulin replacement after CAR T-cell therapy.",
+    "target_population": "Patients with post–CAR T-cell therapy hypogammaglobulinemia.",
+    "duration": null
+   },
+   {
+    "type": "Neutropenic diet",
+    "recommendation": "A neutropenic diet is not recommended for infection prevention.",
+    "target_population": "Patients with neutropenia receiving CAR T-cell therapy.",
+    "duration": null
+   }
+  ],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "Bacterial infections during neutropenia",
+    "prevention": "Use a risk-adapted strategy: consider levofloxacin or ciprofloxacin when high-risk patients develop ANC <500/μL; do not use routine prophylaxis in low-risk patients. Follow institutional guidance incorporating local epidemiology and resistance. Rectal swab culture surveillance for multidrug-resistant gram-negative bacteria may help at baseline and during prolonged neutropenia.",
+    "management": "Obtain blood cultures and procalcitonin as part of the routine severe ICAHT evaluation."
+   },
+   {
+    "pathogen_or_syndrome": "Invasive fungal disease and invasive aspergillosis",
+    "prevention": "Consider micafungin or posaconazole in patients at high risk for severe ICAHT with ANC <500/μL. Prophylaxis is particularly recommended with previous invasive fungal disease, previous allo-HCT, or prolonged or high-dose corticosteroids. Continue until ANC of >500/μL over 3 days and cessation of CRS/ICANS steroids.",
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "Pneumocystis pneumonia",
+    "prevention": "Give Co-trimoxazole 480 mg once daily or 960 mg 3 times each week. If allergic, consider pentamidine inhalation (300 mg once every month), dapsone 100 mg daily, or atovaquone 1500 mg once daily. Continue from LD conditioning until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L, with later initiation permitted by center guidance.",
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "CMV",
+    "prevention": null,
+    "management": "Include CMV PCR in the routine tier 1 investigation of severe ICAHT."
+   },
+   {
+    "pathogen_or_syndrome": "Parvovirus",
+    "prevention": null,
+    "management": "Perform Parvovirus B19 PCR for prolonged anemia during tier 2 evaluation."
+   },
+   {
+    "pathogen_or_syndrome": "HHV6 and JCV",
+    "prevention": null,
+    "management": "For neurologic symptoms, perform HHV6 and JCV PCR in blood/CSF as part of tier 2 evaluation."
+   },
+   {
+    "pathogen_or_syndrome": "EBV, adenovirus, and HSV",
+    "prevention": null,
+    "management": "Perform PCR in patients with HLH during tier 2 evaluation."
+   },
+   {
+    "pathogen_or_syndrome": "Clostridium difficile and enterococci",
+    "prevention": "Avoid fluoroquinolone prophylaxis in patients at low risk for severe ICAHT because it can select for these organisms, among its other risks.",
+    "management": null
+   }
+  ]
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "ICAHT",
+   "setting": "first_line",
+   "patient_population": "Patients receiving CAR T-cell therapy who have a high-risk profile for ICAHT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider early prophylactic G-CSF from day +2 when the individual risk of severe hematotoxicity is high.",
+    "Risk assessment should incorporate the CAR-HEMATOTOX score and factors such as previous hematopoietic stem cell transplantation, baseline cytopenia, high tumor burden, systemic inflammation, and BM infiltration."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "G-CSF",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Early prophylactic administration may be considered to shorten anticipated severe neutropenia. The dose given in Table 3 is 5 μg/kg once daily.",
+     "key_outcomes": "In the retrospective analysis by Miller et al (n = 197), prophylactic G-CSF before CAR T-cell therapy, predominantly pegylated G-CSF, was associated with faster neutrophil recovery, comparable treatment outcomes, and similar severe ICANS rates. An increased rate of grade ≥2 CRS did not extend to grade ≥3 CRS. Lievin et al associated administration from day +2 with less febrile neutropenia without an increase in severe CRS or ICANS.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "GM-CSF",
+     "reason": "Its use for low blood counts should be avoided because it may aggravate inflammatory toxicity and induce neuroinflammation after CAR T-cell therapy."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Select anti-infective prophylaxis according to the individual ICAHT and infection risk profile."
+   ],
+   "special_considerations": "The panel did not retain delayed G-CSF administration until resolution of acute immunotoxicity as a general rule. Prospective, preferably multicenter studies are needed to establish the optimal timing and formulation of G-CSF.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "ICAHT",
+   "setting": "first_line",
+   "patient_population": "Patients receiving CAR T-cell therapy who are at low risk of severe ICAHT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "In patients with a low-risk profile, prophylactic G-CSF is probably unnecessary.",
+    "Do not routinely administer antibacterial prophylaxis to patients at low risk of severe, or grade ≥3, ICAHT."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "levofloxacin or ciprofloxacin",
+     "reason": "Fluoroquinolone prophylaxis is not recommended in this population because of fluoroquinolone-specific adverse effects, possible emergence of resistant strains, and selection for Clostridium difficile and enterococci."
+    },
+    {
+     "name": "GM-CSF",
+     "reason": "Its use as growth factor support should be avoided because it may promote inflammatory toxicity and neuroinflammation after CAR T-cell therapy."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Continue the generally applicable antiviral and antipneumocystis prophylaxis recommended for CAR T-cell recipients."
+   ],
+   "special_considerations": "The recommendation against antibacterial prophylaxis applies to low-risk patients; it does not preclude risk-adapted prophylaxis if the clinical risk profile changes.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "ICAHT",
+   "setting": "first_line",
+   "patient_population": "Patients with severe or prolonged neutropenia after CAR T-cell therapy, with or without infectious complications.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Therapeutic G-CSF can be considered for prolonged severe neutropenia with ANC < 500/μL.",
+    "Use 5 μg/kg once daily; consider increasing the dose if there is no response.",
+    "A biphasic course with recurrent neutrophil declines may require intermittent therapeutic G-CSF.",
+    "Absence of count recovery despite ≥5 days of G-CSF support defines a G-CSF-refractory state.",
+    "When cytopenias persist beyond the expected recovery from lymphodepleting chemotherapy, typically after week 2-3, investigate alternative or contributing causes.",
+    "Perform the initial diagnostic tier in severe, or grade ≥3, ICAHT. If findings are inconclusive and cytopenias persist and/or are G-CSF refractory, proceed to the subsequent diagnostic tier.",
+    "For G-CSF-refractory cases beyond day +14, consider rescue measures according to cytopenia severity, inflammatory contributors, and graft availability."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "G-CSF",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consider therapeutic growth factor support for severe persistent neutropenia, irrespective of whether infectious complications are present. Response can also help distinguish intermittent recovery from the frequently unresponsive aplastic phenotype.",
+     "key_outcomes": "The cited reports indicate that the large majority (>80%) of CAR T-cell recipients eventually achieve count recovery with growth factor support.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "GM-CSF",
+     "reason": "It should be avoided as growth factor support because it may worsen inflammatory toxicity and induce neuroinflammation."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "After ≥5 days of G-CSF support",
+     "method": "Assess blood count recovery.",
+     "interpretation": "Failure to recover indicates G-CSF refractoriness."
+    },
+    {
+     "timepoint": "Persistent cytopenia, typically after week 2-3 after CAR T-cell infusion",
+     "method": "Evaluate medication-related marrow suppression, vitamin deficiencies, infections, sustained inflammation, relapse, and active BM disease.",
+     "interpretation": "Identify reversible causes or competing explanations before attributing persistent cytopenia solely to ICAHT."
+    },
+    {
+     "timepoint": "Persistent and/or G-CSF-refractory cytopenia with inconclusive initial investigations",
+     "method": "Undertake extended viral studies and BM aspiration and biopsy.",
+     "interpretation": "Use the subsequent diagnostic tier to investigate persistent marrow dysfunction."
+    },
+    {
+     "timepoint": "Profound prolonged marrow aplasia, including no count recovery above an ANC of ≥500/μL by day +30, or late new-onset pancytopenia refractory to treatment",
+     "method": "Perform cytogenetics and next-generation sequencing.",
+     "interpretation": "Investigate an underlying myeloid malignancy."
+    }
+   ],
+   "supportive_care": [
+    "Provide risk-adapted anti-infective prophylaxis.",
+    "Provide pRBC or platelet support according to institutional practice and the patient's risk profile."
+   ],
+   "special_considerations": "Patients with intermittent neutrophil recovery commonly respond rapidly to G-CSF, whereas those with an aplastic recovery pattern are often unresponsive.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "ICAHT",
+   "setting": "first_line",
+   "patient_population": "CAR T-cell recipients requiring transfusion support for anemia or thrombocytopenia.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Apply institutional transfusion standards and account for the patient's individual risk profile.",
+    "For anemia and thrombocytopenia grading, use existing grading systems and institutional guidance.",
+    "For pRBC transfusion, consider administering 1 product per time to limit iron overload.",
+    "Irradiate blood products from 7 days before leukapheresis until at least 90 days after CAR T-cell infusion.",
+    "Continue irradiation indefinitely when required by conditioning, the underlying disease, or previous treatment."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "pRBC/platelet transfusions",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use packed red blood cell concentrates or platelet concentrates as supportive treatment for clinically relevant anemia or thrombocytopenia, following institutional criteria.",
+     "key_outcomes": null,
+     "duration_cycles": "Blood product irradiation from 7 days before leukapheresis until at least 90 days after CAR T-cell infusion, with indefinite continuation when required by conditioning, disease, or previous treatment."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Prevent transfusion-associated graft-versus-host disease through irradiation of cellular blood products.",
+    "Report cases of ta-GVHD following CAR T-cell therapy to regulatory authorities."
+   ],
+   "special_considerations": "The use of fludarabine in lymphodepletion may influence local requirements for irradiated blood products. The document notes that there is no internationally agreed duration of irradiation across cellular therapies.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "thrombocytopenia",
+   "setting": "salvage",
+   "patient_population": "Patients with prolonged or late thrombocytopenia after CAR T-cell therapy, including patients with G-CSF-refractory ICAHT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider TPO agonists primarily for prolonged and late thrombocytopenia.",
+    "Their use should follow the approach used in HCT.",
+    "TPO agonists may also be used for G-CSF-refractory ICAHT, particularly when thrombocytopenia accompanies neutropenia."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "TPO agonists",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "These agents can be offered for persistent thrombocytopenia or G-CSF-refractory ICAHT. The document names eltrombopag and romiplostim.",
+     "key_outcomes": "Small single-center case series reported improvements in platelet counts, hemoglobin, and ANC; some patients became independent of both platelet and packed red blood cell transfusions.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Continue transfusion support according to institutional standards when required."
+   ],
+   "special_considerations": "The thrombocytopenic nadir typically occurs in the second month after CAR T-cell therapy. Supporting evidence is extremely limited and comes from small single-center case series.",
+   "condition_ref": "cond_06"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "ICAHT",
+   "setting": "first_line",
+   "patient_population": "All patients receiving CAR T-cell therapy for antiviral and antipneumocystis prophylaxis; patients with post–CAR T-cell therapy hypogammaglobulinemia for intravenous immunoglobulin substitution.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Follow the general EHA/EBMT guidance for antiviral and antipneumocystis prophylaxis and intravenous immunoglobulin substitution.",
+    "Begin antiviral and antipneumocystis prophylaxis with LD conditioning and continue until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L.",
+    "Antipneumocystis prophylaxis may begin later according to center guidance.",
+    "Use the listed antipneumocystis alternatives when co-trimoxazole allergy prevents its use."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Valaciclovir",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "An antiviral prophylaxis option for all patients, at 500 mg twice a day.",
+     "key_outcomes": null,
+     "duration_cycles": "From LD conditioning until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L."
+    },
+    {
+     "name": "acyclovir",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "An antiviral prophylaxis option for all patients, at 800 mg twice a day.",
+     "key_outcomes": null,
+     "duration_cycles": "From LD conditioning until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L."
+    },
+    {
+     "name": "Co-trimoxazole",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Provide antipneumocystis prophylaxis using 480 mg once daily or 960 mg 3 times each week.",
+     "key_outcomes": null,
+     "duration_cycles": "From LD conditioning until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L; initiation may be later under center guidance."
+    },
+    {
+     "name": "intravenous immunoglobulin substitution",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Follow EHA/EBMT guidance for replacement in patients with hypogammaglobulinemia after CAR T-cell therapy.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "pentamidine",
+     "evidence_level": null,
+     "summary": "Consider inhalation at 300 mg once every month for antipneumocystis prophylaxis.",
+     "conditions_for_use": "co-trimoxazole allergy."
+    },
+    {
+     "name": "dapsone",
+     "evidence_level": null,
+     "summary": "Consider 100 mg daily for antipneumocystis prophylaxis.",
+     "conditions_for_use": "co-trimoxazole allergy."
+    },
+    {
+     "name": "atovaquone",
+     "evidence_level": null,
+     "summary": "Consider 1500 mg once daily for antipneumocystis prophylaxis.",
+     "conditions_for_use": "co-trimoxazole allergy."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "neutropenic diet",
+     "reason": "The panel does not recommend it to reduce infection risk in neutropenic CAR T-cell recipients."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "When determining prophylaxis duration",
+     "method": "Assess CD4+ count.",
+     "interpretation": "The duration criterion in Table 3 includes CD4+ count >0.2 × 109/L."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "These measures supplement, rather than replace, risk-adapted antibacterial and antifungal prophylaxis.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "ICAHT",
+   "setting": "first_line",
+   "patient_population": "Patients at high risk of severe ICAHT or infection who develop ANC <500/μL.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Antibacterial prophylaxis can be considered once ANC is <500/μL in patients with a high-risk profile.",
+    "Assess the likelihood of prolonged profound neutropenia, including ANC of <100/μL for ≥7 days.",
+    "The CAR-HEMATOTOX score may help identify patients most likely to benefit.",
+    "Follow institutional recommendations informed by local bacterial epidemiology and resistance patterns.",
+    "Colonization with MDR pathogens warrants caution; a high local prevalence of MDR GNB may preclude antibacterial prophylaxis."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "levofloxacin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "A fluoroquinolone option that may be considered for risk-adapted antibacterial prophylaxis according to institutional practice.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "ciprofloxacin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "A fluoroquinolone option that may be considered for risk-adapted antibacterial prophylaxis according to institutional practice.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "At baseline and during prolonged neutropenia",
+     "method": "Consider active surveillance for multidrug-resistant gram-negative bacteria colonization using rectal swab culture.",
+     "interpretation": "Colonization findings may inform individual infection risk and prophylaxis decisions."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "In a cited retrospective analysis of LBCL patients receiving CD19 CAR T cells, fluoroquinolone prophylaxis was associated with significantly fewer severe bacterial infections in CAR-HEMATOTOXhigh patients, but not in CAR-HEMATOTOXlow patients. Antibiotic exposure before CAR T-cell therapy has also been associated with reduced microbiome diversity and inferior outcomes.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "ICAHT",
+   "setting": "first_line",
+   "patient_population": "Patients with severe neutropenia and a high-risk ICAHT profile and/or prolonged neutropenia, and patients with prior allo-HCT, prior invasive aspergillosis, or relevant corticosteroid exposure.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Mold-active prophylaxis may be considered for high-risk severe ICAHT, or grade ≥3 ICAHT, once ANC is <500/μL.",
+    "Table 3 also permits consideration in prolonged neutropenia.",
+    "Prophylaxis is recommended for patients with prior allo-HCT, prior invasive aspergillosis, or corticosteroid treatment that is long-term >72 h or high-dose.",
+    "The accompanying discussion identifies corticosteroid exposure of ≥72 hours or high-dose treatment, such as >10 mg of dexamethasone or equivalent, as additional risk factors.",
+    "Continue systemic primary antifungal prophylaxis until ANC is >500/μL over 3 days and steroids used for CRS/ICANS have been discontinued."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "posaconazole",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "A mold-active prophylaxis option at 300 mg/d, selected according to the patient's neutropenia and additional fungal risk factors.",
+     "key_outcomes": null,
+     "duration_cycles": "1-3 mo depending on neutropenia duration and steroid use; continue until ANC is >500/μL over 3 days and steroids for CRS/ICANS management have been stopped."
+    },
+    {
+     "name": "micafungin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "A mold-active prophylaxis option at 50 mg per day, IV, selected according to the patient's neutropenia and additional fungal risk factors.",
+     "key_outcomes": null,
+     "duration_cycles": "1-3 mo depending on neutropenia duration and steroid use; continue until ANC is >500/μL over 3 days and steroids for CRS/ICANS management have been stopped."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Before discontinuing systemic primary antifungal prophylaxis",
+     "method": "Confirm stable neutrophil recovery and review steroid treatment.",
+     "interpretation": "The stated stopping conditions are ANC >500/μL over 3 days and discontinuation of steroids used for CRS/ICANS."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Account for the low overall incidence of invasive fungal disease after CAR T-cell therapy while recognizing that fungal infections are a frequent cause of fatal infectious complications.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "HLH",
+   "setting": "first_line",
+   "patient_population": "Patients in whom severe ICAHT after CAR T-cell therapy manifests as HLH.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider HLH when severe ICAHT is accompanied by aplastic neutrophil recovery and rising serum ferritin.",
+    "Investigate additional findings, including new hepatosplenomegaly, hypertriglyceridemia, coagulopathy, hypofibrinogenemia, and hemophagocytosis in BM or other tissues.",
+    "Use the timing of onset and accompanying CRS/ICANS manifestations to distinguish CRS/MAS from IEC-HS.",
+    "When ICAHT presents as HLH, promptly initiate anti-inflammatory treatment to reduce cytokine storm and its consequences.",
+    "For refractory disease, consider the listed rescue interventions, recognizing the scarcity of supporting data."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "anakinra",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Treat HLH-associated ICAHT with anakinra combined with high-dose corticosteroids.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "ruxolitinib",
+     "evidence_level": null,
+     "summary": "May be considered as a rescue option, with limited supporting data.",
+     "conditions_for_use": "Refractory HLH-associated ICAHT."
+    },
+    {
+     "name": "cytokine adsorption",
+     "evidence_level": null,
+     "summary": "May be considered as a rescue intervention, with limited supporting data.",
+     "conditions_for_use": "Refractory HLH-associated ICAHT."
+    },
+    {
+     "name": "emapalumab",
+     "evidence_level": null,
+     "summary": "May be considered as a rescue option, with limited supporting data.",
+     "conditions_for_use": "Refractory HLH-associated ICAHT."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Diagnostic aids include HLH-2004 criteria, H-score, and the optimized HLH inflammatory index. The panel considered MD Anderson criteria, EBMT/EHA recommendations, and IEC-HS criteria more specific to the CAR T-cell context.",
+   "condition_ref": "cond_07"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "ICAHT",
+   "setting": "salvage",
+   "patient_population": "Patients with severe ICAHT in whom severe CRS/ICANS or CRS/MAS is considered a contributing inflammatory stressor.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Use anti-inflammatory treatment when a continuing inflammatory stressor is considered contributory to severe ICAHT.",
+    "Select pulse-dose corticosteroids and/or anticytokine therapy according to this inflammatory context."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "pulse-dose corticosteroids",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use for severe ICAHT linked to an inflammatory stressor, alone and/or with anticytokine treatment.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "tocilizumab",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "A named anticytokine option for severe ICAHT when severe CRS/ICANS or CRS/MAS is considered contributory, with and/or without pulse-dose corticosteroids.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "anakinra",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "A named anticytokine option for severe ICAHT when severe CRS/ICANS or CRS/MAS is considered contributory, with and/or without pulse-dose corticosteroids.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Account for corticosteroid exposure when deciding whether mold-active prophylaxis is required."
+   ],
+   "special_considerations": "The recommendation is specific to severe ICAHT with a contributory inflammatory process, rather than to cytopenia alone.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "ICAHT",
+   "setting": "salvage",
+   "patient_population": "Patients with grade ≥3 ICAHT beyond day +14 after CAR T-cell infusion who are G-CSF refractory and have a readily available cryopreserved hematopoietic cell product.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider HCB without prior conditioning chemotherapy when grade ≥3 ICAHT persists beyond day +14, a boost is readily available, and G-CSF refractoriness has been established.",
+    "The available product may consist of cryopreserved autologous or allogeneic CD34+ hematopoietic cells from a previous collection for auto-HCT or allo-HCT.",
+    "HCB has been used successfully during active infection, but prolonged BM aplasia creates a risk of immune reconstitution inflammatory syndrome.",
+    "If cytopenia remains persistent despite treatment or the patient clinically deteriorates, evaluate further rescue options."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Hematopoietic cell boost (HCB)",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consider infusion of an available cryopreserved autologous or allogeneic hematopoietic cell product without preceding conditioning chemotherapy for established G-CSF-refractory severe ICAHT.",
+     "key_outcomes": "The cited case series reported high rates of sustained neutrophil and platelet engraftment. Earlier administration of an available HCB was associated with superior survival outcomes.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "TPO agonists",
+     "evidence_level": null,
+     "summary": "Can be offered despite limited evidence; the treatment algorithm names romiplostim and eltrombopag.",
+     "conditions_for_use": "G-CSF-unresponsive or refractory ICAHT beyond day +14, particularly with associated thrombocytopenia."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Before selecting HCB",
+     "method": "Establish G-CSF refractoriness and confirm availability of a cryopreserved graft.",
+     "interpretation": "The recommendation requires both established refractoriness and a readily available boost."
+    }
+   ],
+   "supportive_care": [
+    "Continue infection prevention and transfusion support according to individual risk and institutional standards.",
+    "Remain alert to immune reconstitution inflammatory syndrome in patients with prolonged BM aplasia."
+   ],
+   "special_considerations": "Evidence is limited to case series that included pediatric and adult patients. The panel did not establish prophylactic stem cell collection as routine practice: additional apheresis and storage requirements, costs, and possible delays in vein-to-vein time require consideration, and further research is needed.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "ICAHT",
+   "setting": "salvage",
+   "patient_population": "Patients with life-threatening grade 4 ICAHT persisting beyond day +30 when other treatments have failed or are unavailable.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Initiate a donor search for possible allo-HCT when grade 4 ICAHT persists beyond day +30 despite other options, or when those options are unavailable.",
+    "Reserve allo-HCT as a last resort and balance its risks and benefits against the possibility of spontaneous count recovery and the patient's goals of care.",
+    "Determine the final trigger individually; month 3 to 6 after CAR T-cell infusion was considered a reasonable interval for balancing infection risk against possible spontaneous recovery.",
+    "Determine remission status before transplantation because it may influence conditioning and subsequent tapering of immunosuppression.",
+    "Account for performance status, comorbidities, previous therapies, and expected antitumor activity when choosing the donor and transplantation approach."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "allo-HCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consider as ultima ratio for severe persistent ICAHT after individualized assessment. Initiation of donor search is recommended for persistent grade 4 ICAHT beyond day +30 when other options are ineffective or unavailable.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Before allo-HCT",
+     "method": "Determine remission status and assess performance status, comorbidities, and previous therapies.",
+     "interpretation": "Use these findings to guide conditioning, donor selection, transplantation modalities, and immunosuppression tapering."
+    }
+   ],
+   "supportive_care": [
+    "Continue measures addressing infection risk and persistent cytopenias while evaluating transplantation and the possibility of spontaneous recovery."
+   ],
+   "special_considerations": "Experience and evidence are very limited. Salvage allo-HCT may also control the malignancy through conditioning and graft-versus-tumor effects. Standard transplantation procedures will most likely eradicate CAR T cells by the time full donor chimerism is established.",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": []
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "immune effector cell–associated hematotoxicity",
+   "synonyms": [
+    "ICAHT"
+   ],
+   "description": "A distinct hematological toxicity associated with immune effector cell therapy, particularly CAR T-cell therapy. Its classification emphasizes the severity and persistence of neutropenia because these features drive major clinical decisions and complications.",
+   "epidemiology": "Hematological toxicity is described as the most frequent CTCAE grade ≥3 adverse event following CAR T-cell therapy. It occurs across target antigens, including CD19, CD22, and BCMA, and across LBCL, BCP-ALL, MCL, MM, and FL. High cytopenia rates have also been reported with bispecific antibodies.",
+   "clinical_presentation": "Cytopenias may be profound, persist for months to years, and outlast clinical CRS. Recovery can be biphasic, with initial improvement followed by recurrent decreases in counts. Severe BM aplasia may fail to respond to growth factors. Cytopenias increase susceptibility to severe infections and add to immunosuppression associated with B-cell aplasia and hypogammaglobulinemia.",
+   "subtypes": [
+    {
+     "name": "Early ICAHT",
+     "distinguishing_features": "Cytopenia during day 0-30 after CAR T-cell infusion; grading incorporates both the depth and duration of neutropenia."
+    },
+    {
+     "name": "Late ICAHT",
+     "distinguishing_features": "Cytopenia after day +30; grading depends on the depth of neutropenia."
+    },
+    {
+     "name": "aplastic phenotype",
+     "distinguishing_features": "Persistent failure of neutrophil recovery, frequently accompanied by severe BM aplasia and lack of response to G-CSF."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Baseline BM studies",
+     "purpose": "Assess hematotoxicity risk and identify BM infiltration.",
+     "when_indicated": "Consider before apheresis or lymphodepletion in patients with a high-risk profile for ICAHT.",
+     "interpretation": "Marrow infiltration is a relevant risk factor for subsequent hematotoxicity."
+    },
+    {
+     "test": "Cryopreservation of BM aspirate and/or peripheral blood mononuclear cells",
+     "purpose": "Retain material that may help investigate subsequent BM failure, including a CHiP clone.",
+     "when_indicated": "Optional at baseline.",
+     "interpretation": null
+    },
+    {
+     "test": "Complete blood count (CBC), reticulocyte production index (RPI), peripheral blood smear",
+     "purpose": "Assess hematopoietic reserve and cytopenias in the context of previous treatments or marrow infiltration.",
+     "when_indicated": "Routine TIER 1 evaluation; the initial diagnostic tier is recommended for all severe, or grade ≥3, ICAHT.",
+     "interpretation": null
+    },
+    {
+     "test": "Review of concomitant myelosuppressive medications",
+     "purpose": "Identify drug-induced cytopenia.",
+     "when_indicated": "Routine TIER 1 evaluation.",
+     "interpretation": null
+    },
+    {
+     "test": "Vitamin B12 and folic acid serum levels",
+     "purpose": "Investigate vitamin deficiency as a cause of cytopenia.",
+     "when_indicated": "Routine TIER 1 evaluation.",
+     "interpretation": null
+    },
+    {
+     "test": "Blood cultures, CMV PCR, procalcitonin",
+     "purpose": "Investigate infectious contributors to cytopenia.",
+     "when_indicated": "Routine TIER 1 evaluation.",
+     "interpretation": null
+    },
+    {
+     "test": "CD4+ T-cell, IgG, B-cell levels",
+     "purpose": "Assess immune status within the initial evaluation for infectious contributors.",
+     "when_indicated": "Routine TIER 1 evaluation.",
+     "interpretation": null
+    },
+    {
+     "test": "Serum ferritin, triglycerides",
+     "purpose": "Evaluate possible CRS/MAS or IEC-HS.",
+     "when_indicated": "Routine TIER 1 evaluation; elevated ferritin with clinical suspicion of MAS warrants further assessment.",
+     "interpretation": "Increasing ferritin with severe ICAHT and aplastic neutrophil recovery should prompt consideration of HLH."
+    },
+    {
+     "test": "Parvovirus B19 PCR",
+     "purpose": "Investigate Parvovirus as a contributor to cytopenia.",
+     "when_indicated": "TIER 2 evaluation in prolonged anemia.",
+     "interpretation": null
+    },
+    {
+     "test": "HHV6, JCV PCR blood/CSF",
+     "purpose": "Investigate viral causes in the setting of neurological manifestations.",
+     "when_indicated": "TIER 2 evaluation when neurologic symptoms are present.",
+     "interpretation": null
+    },
+    {
+     "test": "EBV, adenovirus, HSV PCR",
+     "purpose": "Investigate viral contributors in patients with HLH.",
+     "when_indicated": "TIER 2 evaluation in HLH.",
+     "interpretation": null
+    },
+    {
+     "test": "BM aspirate, biopsy, flow cytometry, immunohistochemistry",
+     "purpose": "Investigate marrow disease, including MDS/AML/myelofibrosis, or relapse.",
+     "when_indicated": "Prolonged cytopenia; pursue TIER 2 evaluation when initial findings are inconclusive and cytopenias persist and/or are G-CSF refractory.",
+     "interpretation": null
+    },
+    {
+     "test": "Cytogenetics and next-generation sequencing",
+     "purpose": "Exclude an underlying myeloid malignancy.",
+     "when_indicated": "Reserve for profound, prolonged marrow aplasia, such as failure to recover above an ANC of ≥500/μL by day +30 or pancytopenia, or for new-onset pancytopenia late after infusion that is refractory to treatment.",
+     "interpretation": null
+    },
+    {
+     "test": "Flow cytometry peripheral blood / bone marrow, including B-cell panel",
+     "purpose": "Investigate leukemia/lymphoma relapse.",
+     "when_indicated": "Listed as routine within TIER 2.",
+     "interpretation": null
+    },
+    {
+     "test": "Myeloid panel",
+     "purpose": "Investigate other myeloid diseases.",
+     "when_indicated": "TIER 2 evaluation when MPN is suspected.",
+     "interpretation": null
+    },
+    {
+     "test": "GPI-linked structures",
+     "purpose": "Investigate PNH.",
+     "when_indicated": "TIER 2 evaluation when PNH is suspected.",
+     "interpretation": null
+    },
+    {
+     "test": "Direct antiglobulin test (DAT)",
+     "purpose": "Investigate an autoimmune process.",
+     "when_indicated": "TIER 2 evaluation when an autoimmune cause is suspected.",
+     "interpretation": null
+    },
+    {
+     "test": "Response to G-CSF support",
+     "purpose": "Recognize G-CSF refractoriness and help identify aplastic neutrophil recovery.",
+     "when_indicated": "Persistent severe neutropenia.",
+     "interpretation": "Failure of count recovery despite ≥5 days of G-CSF support defines the refractory state used to escalate diagnostic evaluation."
+    },
+    {
+     "test": "Active surveillance through rectal swab culture",
+     "purpose": "Assess colonization with multidrug-resistant gram-negative bacteria.",
+     "when_indicated": "May be useful at baseline and during prolonged neutropenia.",
+     "interpretation": "Results may inform infection risk assessment and decisions about antibacterial prophylaxis alongside local resistance patterns."
+    },
+    {
+     "test": "Remission status assessment",
+     "purpose": "Guide conditioning regimen selection and immunosuppression taper before salvage allo-HCT.",
+     "when_indicated": "Before allo-HCT for severe persistent ICAHT.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "CHiP",
+     "technique": null,
+     "clinical_significance": "Described as a possible emerging risk factor associated with greater inflammation. Archived baseline samples may help establish whether a clone was present before secondary BM failure."
+    }
+   ],
+   "staging": {
+    "system": "EHA/EBMT consensus grading",
+    "definitions": [
+     {
+      "stage": "Early ICAHT",
+      "description": "Cytopenia within day 0-30 after CAR T-cell infusion."
+     },
+     {
+      "stage": "Late ICAHT",
+      "description": "Cytopenia after day +30 following CAR T-cell infusion."
+     }
+    ],
+    "additional_rules": "Neutropenia is the basis of ICAHT grading. Early grading combines depth and duration, whereas late grading uses depth after day +30. Existing grading systems and institutional guidance should be used for anemia and thrombocytopenia."
+   },
+   "prognostic_tools": [
+    {
+     "name": "CAR-HEMATOTOX score",
+     "components": [
+      "Platelet count: > 175.000/μl = 0 Point; 75.000 - 175.000/μl = 1 Point; < 75.000/μl = 2 Points.",
+      "Absolute neutrophil count (ANC): > 1200/μl = 0 Point; ≤ 1200/μl = 1 Point.",
+      "Hemoglobin: > 9.0 g/dl = 0 Point; ≤ 9.0 g/dl = 1 Point.",
+      "C-reactive protein (CRP): < 3.0 mg/dl = 0 Point; ≥ 3.0 mg/dl = 1 Point.",
+      "Ferritin: < 650 ng/ml = 0 Point; 650-2000 ng/ml = 1 Point; > 2000 ng/ml = 2 Points."
+     ],
+     "risk_groups": [
+      {
+       "group": "Low risk (HT 0-1)",
+       "criteria": "Total score 0-1.",
+       "expected_outcome": "Multicenter retrospective analyses reported the following for LBCL (n = 235), MCL (n = 103), and MM (n = 113), respectively: median duration of severe neutropenia (ANC<500/μL, D0-60), 5.5 days (95% CI 5-8 days), 6 days (95% CI 5-7 days), and 3 days (95% CI 2-5 days); aplastic phenotype, 2.6%, 0%, and 3%; severe infection rate, 8%, 5%, and 5%; severe bacterial infection rate, 0.9%, 5%, and 3%."
+      },
+      {
+       "group": "High risk (HT 2-7)",
+       "criteria": "Total score ≥2.",
+       "expected_outcome": "Multicenter retrospective analyses reported the following for LBCL (n = 235), MCL (n = 103), and MM (n = 113), respectively: duration of severe neutropenia (ANC<500/μL, day 0-60), 12 days (95% CI 10-16 days), 14 days (95% CI 9-18 days), and 9 days (95% CI 7-13 days); aplastic phenotype, 36%, 47%, and 32%; severe infection rate, 40%, 30%, and 40%; severe bacterial infection rate, 27%, 28%, and 34%."
+      }
+     ],
+     "interpretation": "Determine before lymphodepleting chemotherapy; Figure 1 specifies day -5 and a laboratory-value allowance of 3 days. The validation endpoint was severe neutropenia (ANC < 500/μL) lasting ≥14 days within the first 60 days after infusion. The score identifies risk of prolonged neutropenia, particularly aplastic recovery, and subsequent studies linked it to severe infections and poor outcomes in LBCL, MCL, and MM. Its high sensitivity but lower specificity limits positive predictive value: not every high-risk patient develops severe hematotoxicity. Its high negative predictive value makes it particularly useful for ruling out risk. Prospective validation and validation in adult and pediatric BCP-ALL remain necessary."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Begin investigation when cytopenia persists beyond expected recovery from lymphodepleting chemotherapy, typically after week 2-3 following infusion. Escalate to TIER 2 for persistent and/or G-CSF-refractory cytopenia after an inconclusive initial evaluation; Figure 3 places this escalation beyond day +14. Persistent grade 4 ICAHT beyond day +30 despite unavailable or ineffective alternatives should prompt a donor search. Month 3 to 6 is considered a reasonable period for case-specific consideration of salvage allo-HCT.",
+    "recommended_tests": [
+     "Serial blood counts to assess neutrophil recovery and recurrent decreases.",
+     "Extended viral studies and BM aspiration/biopsy when escalation criteria are met.",
+     "Cytogenetics and next-generation sequencing for the specified prolonged aplasia or late refractory pancytopenia presentations.",
+     "Consider surveillance for multidrug-resistant gram-negative bacteria colonization during prolonged neutropenia."
+    ],
+    "long_term_effects": [
+     "Cytopenias persisting for months to years.",
+     "Recurrent neutropenic episodes after temporary recovery.",
+     "Severe infectious complications and nonrelapse mortality."
+    ],
+    "survivorship_notes": "Spontaneous count recovery remains possible even in severe persistent cases and should be weighed against the risks of salvage allo-HCT and the patient's goals of care."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "Early ICAHT",
+   "synonyms": [],
+   "description": "The early form of ICAHT encompasses cytopenia during the first 30 days after CAR T-cell infusion.",
+   "epidemiology": null,
+   "clinical_presentation": "Neutropenia may be profound or prolonged, with infectious risk related to its duration.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "ANC measurements",
+     "purpose": "Establish neutropenia severity and duration for grading.",
+     "when_indicated": "During day 0-30 after CAR T-cell infusion.",
+     "interpretation": "Assign grade using both the ANC threshold and the time spent below it."
+    },
+    {
+     "test": "TIER 1 diagnostic workup",
+     "purpose": "Investigate deficient marrow reserve, myelosuppressive medications, vitamin deficiencies, infections, and CRS/MAS or IEC-HS.",
+     "when_indicated": "All severe, or grade ≥3, ICAHT; investigate cytopenia persisting beyond expected lymphodepletion recovery, typically after week 2-3.",
+     "interpretation": null
+    },
+    {
+     "test": "TIER 2 diagnostic workup",
+     "purpose": "Investigate additional viral causes, marrow disease, relapse, and other hematological causes.",
+     "when_indicated": "Persistent cytopenias with inconclusive initial findings and/or no count recovery despite ≥5 days of G-CSF support; Figure 3 specifies escalation beyond day +14.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": "EHA/EBMT consensus grading",
+    "definitions": [
+     {
+      "stage": "1",
+      "description": "During day 0-30, ANC ≤500/μL for <7 d."
+     },
+     {
+      "stage": "2",
+      "description": "During day 0-30, ANC ≤500/μL for 7-13 d."
+     },
+     {
+      "stage": "3",
+      "description": "During day 0-30, ANC ≤500/μL for ≥14 d or ANC ≤100/μL for ≥7 d."
+     },
+     {
+      "stage": "4",
+      "description": "During day 0-30, ANC never above 500/μL or ANC ≤100/μL for ≥14 d."
+     }
+    ],
+    "additional_rules": "These thresholds are those in Table 1. Figure 3 expresses corresponding duration criteria using ANC <500/μL and ANC <100/μL, and describes the absent-recovery criterion as ANC never ≥500/μL by day +30."
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Evaluate the depth and duration of neutropenia throughout day 0-30.",
+    "recommended_tests": [
+     "ANC measurements.",
+     "Escalated diagnostic testing when neutropenia persists or is refractory to G-CSF."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "Late ICAHT",
+   "synonyms": [],
+   "description": "The late form of ICAHT consists of cytopenia observed after day +30 following CAR T-cell infusion.",
+   "epidemiology": null,
+   "clinical_presentation": "Cytopenias may continue well beyond the acute treatment period or appear as new refractory pancytopenia.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "ANC measurements",
+     "purpose": "Grade the depth of late neutropenia.",
+     "when_indicated": "After day +30.",
+     "interpretation": "The grading footnote requires measurement at ≥2 time points or nontransient neutropenia."
+    },
+    {
+     "test": "BM aspiration and biopsy",
+     "purpose": "Investigate persistent cytopenia and underlying marrow disease.",
+     "when_indicated": "Persistent and/or G-CSF-refractory cytopenia with an inconclusive initial evaluation.",
+     "interpretation": null
+    },
+    {
+     "test": "Cytogenetics and next-generation sequencing",
+     "purpose": "Exclude an underlying myeloid malignancy.",
+     "when_indicated": "Profound, long-lasting marrow aplasia or new-onset pancytopenia late after infusion that is refractory to therapeutic measures.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": "EHA/EBMT consensus grading",
+    "definitions": [
+     {
+      "stage": "1",
+      "description": "After day +30, ANC ≤1500/μL."
+     },
+     {
+      "stage": "2",
+      "description": "After day +30, ANC ≤1000/μL."
+     },
+     {
+      "stage": "3",
+      "description": "After day +30, ANC ≤500/μL."
+     },
+     {
+      "stage": "4",
+      "description": "After day +30, ANC ≤100/μL."
+     }
+    ],
+    "additional_rules": "Neutropenia should be measured at ≥2 time points or be nontransient. Figure 3 states that its grade 3 management pathway also applies to late ICAHT when the specified criteria are fulfilled."
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "For grade 4 ICAHT persisting beyond day +30 when other options are ineffective or unavailable, initiate a donor search. Month 3 to 6 after infusion is considered a reasonable period to balance infection risk against possible spontaneous recovery when discussing salvage allo-HCT.",
+    "recommended_tests": [
+     "Repeated ANC measurements.",
+     "Assessment of remission status before salvage allo-HCT."
+    ],
+    "long_term_effects": [
+     "Severe and potentially fatal infectious complications.",
+     "Prolonged marrow aplasia."
+    ],
+    "survivorship_notes": "The decision to proceed to allo-HCT should be individualized, accounting for spontaneous recovery, performance status, comorbidities, previous therapy, expected antitumor activity, and goals of care."
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "aplastic phenotype",
+   "synonyms": [
+    "aplastic neutrophil recovery phenotype"
+   ],
+   "description": "A pattern of post–CAR T-cell hematotoxicity characterized by failure of neutrophil recovery and frequently by severe BM aplasia.",
+   "epidemiology": null,
+   "clinical_presentation": "Counts often fail to recover with G-CSF, and patients with prolonged BM aplasia are at high risk for severe or fatal infections.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Response to G-CSF support",
+     "purpose": "Help distinguish aplastic recovery from intermittent neutropenia that often responds promptly to stimulation.",
+     "when_indicated": "Persistent severe neutropenia.",
+     "interpretation": "No count recovery despite ≥5 days of G-CSF support establishes the refractory state used in the diagnostic algorithm."
+    },
+    {
+     "test": "Extended viral studies, BM aspiration and biopsy",
+     "purpose": "Investigate persistent G-CSF-refractory cytopenia.",
+     "when_indicated": "After an inconclusive initial evaluation; the treatment algorithm specifies TIER 2 evaluation beyond day +14.",
+     "interpretation": null
+    },
+    {
+     "test": "Cytogenetics and next-generation sequencing",
+     "purpose": "Exclude an underlying myeloid malignancy.",
+     "when_indicated": "Profound, prolonged aplasia, including no count recovery above an ANC of ≥500/μL by day +30 or pancytopenia.",
+     "interpretation": null
+    },
+    {
+     "test": "Serum ferritin and evaluation for HLH",
+     "purpose": "Identify an associated hyperinflammatory syndrome.",
+     "when_indicated": "Severe ICAHT with aplastic neutrophil recovery and rising serum ferritin.",
+     "interpretation": "This combination should prompt consideration of HLH."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Severe and potentially fatal infections.",
+     "Possible immune reconstitution inflammatory syndrome following HCB in patients with prolonged BM aplasia."
+    ],
+    "survivorship_notes": "Even persistent severe aplasia may recover spontaneously, which is relevant when considering salvage allo-HCT."
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "anemia",
+   "synonyms": [],
+   "description": "A post–CAR T-cell cytopenia for which transfusion support may be required when severe.",
+   "epidemiology": "Severe anemia is frequent after CAR T-cell therapy, whereas isolated anemia is described as uncommon.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Complete blood count (CBC), reticulocyte production index (RPI), peripheral blood smear",
+     "purpose": "Assess cytopenia and marrow reserve.",
+     "when_indicated": "Routine initial evaluation of post–CAR T-cell cytopenias.",
+     "interpretation": null
+    },
+    {
+     "test": "Vitamin B12 and folic acid serum levels",
+     "purpose": "Investigate vitamin deficiency.",
+     "when_indicated": "Routine initial evaluation of post–CAR T-cell cytopenias.",
+     "interpretation": null
+    },
+    {
+     "test": "Parvovirus B19 PCR",
+     "purpose": "Investigate a viral contributor to prolonged anemia.",
+     "when_indicated": "Prolonged anemia during TIER 2 evaluation.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": "Use existing grading systems and follow institutional guidance rather than the neutropenia-based ICAHT classification."
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Iron overload associated with pRBC transfusion exposure."
+    ],
+    "survivorship_notes": "Transfusion decisions should follow institutional standards and the patient's risk profile. Consider administering 1 pRBC product at a time to limit iron overload."
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "thrombocytopenia",
+   "synonyms": [],
+   "description": "A post–CAR T-cell cytopenia that may require platelet transfusions and, when prolonged or late, consideration of TPO agonists.",
+   "epidemiology": "Severe thrombocytopenia is frequent after CAR T-cell therapy, whereas isolated thrombocytopenia is described as uncommon.",
+   "clinical_presentation": "The platelet nadir generally occurs in the second month after CAR T-cell therapy.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Complete blood count (CBC), peripheral blood smear",
+     "purpose": "Assess cytopenia and marrow reserve.",
+     "when_indicated": "Routine initial evaluation of post–CAR T-cell cytopenias.",
+     "interpretation": "Preexisting thrombocytopenia is highlighted as a baseline risk factor for post–CAR T-cell cytopenias."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": "Use existing grading systems and institutional guidance rather than the neutropenia-based ICAHT classification."
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Evidence for TPO agonists after CAR T-cell therapy is extremely limited and comes from small single-center case series. The panel advises following HCT practice when using these agents."
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "Hemophagocytic lymphohistiocytosis",
+   "synonyms": [
+    "HLH"
+   ],
+   "description": "A hyperinflammatory disorder arising from abnormal immune activation. In the CAR T-cell setting, related presentations include CRS/MAS and IEC-HS.",
+   "epidemiology": "HLH-like symptoms after CAR T-cell therapy have a reported incidence of 1% to 3.4%.",
+   "clinical_presentation": "Manifestations include high fever, hyperferritinemia, prolonged cytopenia, and possible progression to multiorgan failure. Additional findings may include newly developing hepatosplenomegaly, hypertriglyceridemia, coagulopathy, hypofibrinogenemia, and tissue hemophagocytosis.",
+   "subtypes": [
+    {
+     "name": "CRS/MAS",
+     "distinguishing_features": "Distinguished from IEC-HS by onset timing and the presence of concomitant CRS/ICANS symptoms."
+    },
+    {
+     "name": "IEC-HS",
+     "distinguishing_features": "Distinguished from CRS/MAS by onset timing and the presence of concomitant CRS/ICANS symptoms."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Serum ferritin",
+     "purpose": "Assess hyperinflammation and support recognition of possible HLH.",
+     "when_indicated": "Severe ICAHT with aplastic neutrophil recovery, particularly when ferritin is rising.",
+     "interpretation": "Rising ferritin in this setting should prompt consideration of HLH; unique diagnostic biomarkers are lacking or not readily available."
+    },
+    {
+     "test": "Evaluation for new-onset hepatosplenomegaly",
+     "purpose": "Identify additional abnormalities supporting HLH.",
+     "when_indicated": "Suspected HLH associated with severe hematotoxicity.",
+     "interpretation": null
+    },
+    {
+     "test": "Triglycerides, coagulation assessment, fibrinogen",
+     "purpose": "Investigate hypertriglyceridemia, coagulopathy, and hypofibrinogenemia.",
+     "when_indicated": "Comprehensive assessment for suspected HLH.",
+     "interpretation": null
+    },
+    {
+     "test": "BM biopsy or evaluation of other tissues",
+     "purpose": "Identify hemophagocytosis.",
+     "when_indicated": "Suspected HLH associated with severe hematotoxicity.",
+     "interpretation": null
+    },
+    {
+     "test": "EBV, adenovirus, HSV PCR",
+     "purpose": "Investigate viral contributors.",
+     "when_indicated": "HLH during TIER 2 evaluation.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "HLH-2004 criteria",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "May support HLH diagnosis in severe ICAHT."
+    },
+    {
+     "name": "H-score",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "May support HLH diagnosis in severe ICAHT."
+    },
+    {
+     "name": "optimized HLH inflammatory index",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "May support HLH diagnosis in severe ICAHT."
+    },
+    {
+     "name": "MD Anderson criteria",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "The expert panel considered these among the approaches more specific to CAR T-cell therapy."
+    },
+    {
+     "name": "EBMT/EHA recommendations",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "The expert panel considered these among the approaches more specific to CAR T-cell therapy."
+    },
+    {
+     "name": "IEC-HS criteria",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "The expert panel considered these among the approaches more specific to CAR T-cell therapy."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "CRS/MAS",
+   "synonyms": [
+    "cytokine release syndrome with macrophage activation syndrome"
+   ],
+   "description": "An HLH-related presentation after CAR T-cell therapy that is distinguished from IEC-HS using its timing and accompanying CRS/ICANS manifestations.",
+   "epidemiology": null,
+   "clinical_presentation": "Cytopenia overlaps with the syndrome's manifestations, and inflammatory stress may contribute to severe ICAHT.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Serum ferritin, triglycerides",
+     "purpose": "Evaluate possible macrophage activation syndrome during the ICAHT workup.",
+     "when_indicated": "Routine TIER 1 evaluation of severe ICAHT.",
+     "interpretation": "Elevated ferritin with clinical suspicion of MAS warrants additional evaluation."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_09",
+   "name": "immune effector cell–associated hemophagocytic lymphohistiocytosis-like syndrome",
+   "synonyms": [
+    "IEC-HS"
+   ],
+   "description": "An HLH-like toxicity associated with immune effector cell therapy, differentiated from CRS/MAS by onset timing and accompanying CRS/ICANS symptoms.",
+   "epidemiology": null,
+   "clinical_presentation": "Cytopenia is an overlapping manifestation that must be considered when investigating severe ICAHT.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Serum ferritin, triglycerides",
+     "purpose": "Evaluate a possible HLH-like inflammatory contributor to cytopenia.",
+     "when_indicated": "Routine TIER 1 evaluation of severe ICAHT.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "IEC-HS criteria",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Identified by the panel as a more CAR T-cell-specific approach to assessing HLH-related presentations."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_10",
+   "name": "Transfusion-associated graft-versus-host disease",
+   "synonyms": [
+    "ta-GVHD"
+   ],
+   "description": "A transfusion complication caused by viable donor T lymphocytes in cellular blood products mounting an immune response against the recipient.",
+   "epidemiology": "The complication is rare, but its mortality rate is >90%.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "For prevention during CAR T-cell therapy, irradiate blood products from 7 days before leukapheresis until at least 90 days after infusion, unless conditioning, disease, or prior treatment requires indefinite irradiation. Report post–CAR T-cell cases to regulatory authorities."
+   }
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1. Severity classification for ICAHT",
+   "source_heading": "Consensus recommendations — ICAHT grading",
+   "data": {
+    "columns": [
+     "Grading",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "rows": [
+     [
+      "Early ICAHT (day 0-30)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "ANC ≤500/μL",
+      "<7 d",
+      "7-13 d",
+      "≥14 d",
+      "Never above 500/μL"
+     ],
+     [
+      "ANC ≤100/μL",
+      "—",
+      "—",
+      "≥7 d",
+      "≥14 d"
+     ],
+     [
+      "Late ICAHT (after day +30)*",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "ANC",
+      "≤1500/μL",
+      "≤1000/μL",
+      "≤500/μL",
+      "≤100/μL"
+     ]
+    ]
+   },
+   "description": "Early ICAHT severity incorporates both neutropenia depth and duration; late ICAHT severity uses ANC thresholds. *Late neutropenia must be documented at ≥2 time points or be nontransient.",
+   "summary": "Defines grades 1-4 for early and late ICAHT. The early classification captures prolonged neutropenia as well as its depth.",
+   "clinical_relevance": "Provides severity categories that support the diagnostic and management strategies described in the consensus recommendations."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Table 2. Factors linked to greater risk of cytopenias after CAR T-cell therapy",
+   "source_heading": "Risk factors for developing post–CAR T-cell cytopenias",
+   "data": {
+    "columns": [
+     null,
+     "Risk factors",
+     "Comments",
+     "References"
+    ],
+    "rows": [
+     [
+      "Disease characteristics",
+      "Underlying disease (BCP-ALL > B-NHL)\nDisease burden before CAR T-cell infusion, including progressive disease and high LDH",
+      "Evidence about cytopenia rates in MM continues to develop.\nBM disease burden is particularly relevant.",
+      "39\n14,102"
+     ],
+     [
+      "Previous treatments",
+      "Number of previous therapy lines\nPrevious hematopoietic stem cell transplantation\nBridging therapy",
+      "Related to pretreatment hematopoietic function.",
+      "39\n104\n41"
+     ],
+     [
+      "Pretreatment marrow condition",
+      "BM infiltration\nPreexisting cytopenias\nClonal hematopoiesis of indeterminate potential (CHiP)?",
+      "Preexisting thrombocytopenia is particularly relevant.\nCHiP has been associated with greater inflammation and may represent an emerging risk factor.",
+      "42,40\n13,33\n46,47,85"
+     ],
+     [
+      "Pretreatment inflammatory condition",
+      "Elevated serum CRP\nElevated serum ferritin",
+      null,
+      "13\n13"
+     ],
+     [
+      "CAR T-cell product characteristics and postinfusion factors",
+      "Costimulatory molecule (CD28 > 41BB)\nConstruct type (tandem > single target)\nSevere CRS\nPersistently elevated inflammatory markers\nOligoclonal T-cell expansion\nActive infection\nCRS/MAS or IEC-HS",
+      "The costimulatory-molecule association may also reflect differences in lymphodepletion dosing, including cyclophosphamide dosing.\nOligoclonal T-cell expansion occurs in selected patients; successful autologous stem cell boosts argue against a universal mechanism.\nInfections are mainly viral or associated with concomitant sepsis.\nCytopenia overlaps with the manifestations of CRS/MAS or IEC-HS.",
+      "39\n39\n33,34\n33\n35\n105\n10,11,106"
+     ]
+    ]
+   },
+   "description": "Groups disease, treatment, marrow, inflammatory, and product-related factors associated with postinfusion cytopenias. BCP-ALL denotes B-cell precursor acute lymphoblastic leukemia; B-NHL denotes B-cell non-Hodgkin lymphoma; CRP denotes C-reactive protein; LDH denotes lactate dehydrogenase; MAS denotes macrophage activation syndrome.",
+   "summary": "Organizes the reported risk factors for post–CAR T-cell cytopenias and their qualifications. It includes baseline vulnerability and postinfusion inflammatory or infectious contributors.",
+   "clinical_relevance": "Supports individualized ICAHT risk assessment, including decisions about baseline marrow evaluation, growth factor support, and anti-infectious prophylaxis."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Figure 1. CAR-HEMATOTOX scoring components",
+   "source_heading": "What scoring systems to use",
+   "data": {
+    "columns": [
+     "Features",
+     "0 Point",
+     "1 Point",
+     "2 Points"
+    ],
+    "rows": [
+     [
+      "Platelet count",
+      "> 175.000/μl",
+      "75.000 - 175.000/μl",
+      "< 75.000/μl"
+     ],
+     [
+      "Absolute neutrophil count (ANC)",
+      "> 1200/μl",
+      "≤ 1200/μl",
+      "-"
+     ],
+     [
+      "Hemoglobin",
+      "> 9.0 g/dl",
+      "≤ 9.0 g/dl",
+      "-"
+     ],
+     [
+      "C-reactive protein (CRP)",
+      "< 3.0 mg/dl",
+      "≥ 3.0 mg/dl",
+      "-"
+     ],
+     [
+      "Ferritin",
+      "< 650 ng/ml",
+      "650-2000 ng/ml",
+      "> 2000 ng/ml"
+     ],
+     [
+      "Low: 0-1; High: ≥2",
+      null,
+      null,
+      null
+     ]
+    ]
+   },
+   "description": "Determine CAR-HEMATOTOX before lymphodepleting chemotherapy (day -5) to assess individual hematotoxicity and infection risk. Laboratory values have a permitted timing window of 3 days. The figure labels the groups as low risk (HT 0-1) and high risk (HT 2-7).",
+   "summary": "Assigns CAR-HEMATOTOX points using platelet count, ANC, hemoglobin, CRP, and ferritin. The total separates low-risk and high-risk groups.",
+   "clinical_relevance": "Enables preinfusion risk stratification to inform supportive care. The document cautions that prospective validation remains necessary and that high sensitivity is accompanied by lower specificity."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Figure 1. Outcomes in the low-risk CAR-HEMATOTOX group",
+   "source_heading": "What scoring systems to use",
+   "data": {
+    "columns": [
+     "Outcome",
+     "LBCL (n = 235)",
+     "MCL (n = 103)",
+     "MM (n = 113)"
+    ],
+    "rows": [
+     [
+      "Median duration of severe neutropenia (ANC<500/μL, D0-60)",
+      "5.5 days (95% CI 5-8 days)",
+      "6 days (95% CI 5-7 days)",
+      "3 days (95% CI 2-5 days)"
+     ],
+     [
+      "Aplastic phenotype",
+      "2.6%",
+      "0%",
+      "3%"
+     ],
+     [
+      "Severe infection rate",
+      "8%",
+      "5%",
+      "5%"
+     ],
+     [
+      "Severe bacterial infection rate",
+      "0.9%",
+      "5%",
+      "3%"
+     ]
+    ]
+   },
+   "description": "Results correspond to low risk (HT 0-1). The figure attributes these data to multicenter retrospective analyses of CAR-T recipients with relapsed/refractory LBCL, MCL, or MM. Sample sizes are displayed with the disease cohorts in the figure.",
+   "summary": "Presents severe-neutropenia duration, aplastic recovery, and infection rates in patients classified as low risk by CAR-HEMATOTOX. Outcomes are shown separately for LBCL, MCL, and MM.",
+   "clinical_relevance": "Illustrates the lower observed hematotoxicity and infection burden in the low-risk category, supporting the document’s risk-adapted supportive-care approach."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "table",
+   "title": "Figure 1. Outcomes in the high-risk CAR-HEMATOTOX group",
+   "source_heading": "What scoring systems to use",
+   "data": {
+    "columns": [
+     "Outcome",
+     "LBCL (n = 235)",
+     "MCL (n = 103)",
+     "MM (n = 113)"
+    ],
+    "rows": [
+     [
+      "Duration of severe neutropenia (ANC<500/μL, day 0-60)",
+      "12 days (95% CI 10-16 days)",
+      "14 days (95% CI 9-18 days)",
+      "9 days (95% CI 7-13 days)"
+     ],
+     [
+      "Aplastic phenotype",
+      "36%",
+      "47%",
+      "32%"
+     ],
+     [
+      "Severe infection rate",
+      "40%",
+      "30%",
+      "40%"
+     ],
+     [
+      "Severe bacterial infection rate",
+      "27%",
+      "28%",
+      "34%"
+     ]
+    ]
+   },
+   "description": "Results correspond to high risk (HT 2-7). The figure attributes these data to multicenter retrospective analyses of CAR-T recipients with relapsed/refractory LBCL, MCL, or MM. Sample sizes are displayed with the disease cohorts in the figure.",
+   "summary": "Reports neutropenia duration, aplastic recovery, and infection rates for the high-risk CAR-HEMATOTOX category across LBCL, MCL, and MM.",
+   "clinical_relevance": "Illustrates the substantial hematotoxicity and infectious burden observed in high-risk patients and supports consideration of risk-adapted preventive measures."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "table",
+   "title": "Figure 2. Tiered diagnostic evaluation according to ICAHT severity",
+   "source_heading": "Assessment and diagnostic workup of ICAHT",
+   "data": {
+    "columns": [
+     null,
+     "Categories",
+     "Putative causes",
+     "Test",
+     "Time points",
+     "Comments"
+    ],
+    "rows": [
+     [
+      "TIER 1",
+      "Minimum evaluation, with a low threshold for testing",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      "Limited bone marrow reserve",
+      "Previous treatments, including allo-HCT and fludarabine, or marrow infiltration",
+      "Complete blood count (CBC), reticulocyte production index (RPI), peripheral blood smear",
+      "Routine assessment",
+      "Recommended"
+     ],
+     [
+      null,
+      "Medication-related adverse effects",
+      "Review concomitant medications for myelosuppressive effects",
+      null,
+      "Routine assessment",
+      null
+     ],
+     [
+      null,
+      "Vitamin deficiencies",
+      "Vitamin B12, folic acid",
+      "Serum levels",
+      "Routine assessment",
+      "Recommended"
+     ],
+     [
+      null,
+      "Exclude infection",
+      "Bacterial/viral/fungal infections",
+      "Blood cultures, CMV PCR, procalcitonin, CD4+ T-cell, IgG, B-cell levels",
+      "Routine assessment",
+      "Recommended"
+     ],
+     [
+      null,
+      "Exclude macrophage activation syndrome*",
+      "CRS/MAS or IEC-HS",
+      "Serum ferritin, triglycerides",
+      "Routine assessment",
+      "Recommended"
+     ],
+     [
+      "TIER 2",
+      "Further evaluation for G-CSF refractoriness, negative tier 1 findings and/or the presence of risk factors",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      "Viral PCR guided by clinical manifestations",
+      "Parvovirus",
+      "Parvovirus B19 PCR",
+      "Prolonged anemia",
+      "Recommended"
+     ],
+     [
+      null,
+      null,
+      "HHV6, JCV",
+      "HHV6, JCV PCR blood/CSF",
+      "Neurologic symptoms",
+      "Recommended"
+     ],
+     [
+      null,
+      null,
+      "EBV, adenovirus, HSV",
+      "PCR",
+      "HLH",
+      "Recommended"
+     ],
+     [
+      null,
+      "Bone marrow disease",
+      "(MDS/AML/myelofibrosis) or relapse",
+      "BM aspirate, biopsy, flow cytometry, immunohistochemistry, cytogenetics, NGS",
+      "Prolonged cytopenia",
+      "Recommended"
+     ],
+     [
+      null,
+      null,
+      "Relapsed leukemia/lymphoma",
+      "Peripheral blood / bone marrow flow cytometry, including B-cell panel",
+      "Routine assessment",
+      "Recommended"
+     ],
+     [
+      null,
+      "Other etiologies",
+      "Other rare hematologic diseases, myeloid diseases, PNH, autoimmune processes",
+      "Myeloid panel, GPI-linked structures, direct antiglobulin test (DAT)",
+      "Suspected MPN/PNH/autoimmune processes",
+      "Recommended"
+     ]
+    ]
+   },
+   "description": "Step 1: Use the tier 1 minimum evaluation to investigate marrow reserve, medication effects, vitamin deficiencies, infection, and CRS/MAS or IEC-HS. Step 2: If tier 1 testing is unrevealing and/or risk factors are present in a G-CSF-refractory patient, proceed to tier 2 testing tailored to the clinical presentation, including extended viral studies and marrow evaluation. *Elevated ferritin with clinical suspicion of MAS prompts reference to supplemental Table 3 and supplemental Figure 1. The accompanying recommendations reserve cytogenetics and NGS for profound, prolonged marrow aplasia or late new-onset pancytopenia refractory to therapeutic measures.",
+   "summary": "Lists a minimum diagnostic evaluation and a subsequent tier addressing viral, marrow, and less common hematologic causes. Tests are paired with clinical indications.",
+   "clinical_relevance": "Supports a staged search for treatable contributors to persistent ICAHT and for alternative diagnoses such as relapse, myeloid malignancy, infection, and HLH."
+  },
+  {
+   "artifact_id": "art_07",
+   "type": "table",
+   "title": "Table 3. Early supportive management of cytopenias",
+   "source_heading": "Management of cytopenias",
+   "data": {
+    "columns": [
+     null,
+     "When",
+     "How",
+     "Precautions",
+     "Comments"
+    ],
+    "rows": [
+     [
+      "pRBC/platelet transfusions",
+      "Follow institutional standards and the individual patient’s risk profile.",
+      "Follow institutional standards. For pRBC, consider administering 1 product at a time to limit iron overload.",
+      "Use irradiated blood products beginning 7 d before leukapheresis and continuing until at least 90 d after CAR T-cell infusion.",
+      "Relevant because fludarabine is used."
+     ],
+     [
+      "G-CSF",
+      "Prophylaxis: day +2 in patients at high risk for ICAHT, such as those with a high CAR-HEMATOTOX score and the Table 2 risk profile.\nTreatment: severe neutropenia (ANC < 500/μL), whether or not infectious complications are present.",
+      "Consider prophylactic administration from day +2 according to individual ICAHT risk.\nDosing: 5 μg/kg once daily.\nFor prolonged neutropenia with or without infectious complications: 5 μg/kg once daily; consider dose escalation if there is no response.",
+      "Probably unnecessary in patients at low risk for ICAHT.",
+      "Associated with less febrile neutropenia without an increase in severe, or grade ≥3, CRS or ICANS. No detrimental effect on CAR T-cell expansion kinetics or treatment outcomes was reported. Patients with intermittent neutrophil recovery often respond rapidly, whereas patients with aplasia are frequently unresponsive."
+     ],
+     [
+      "Antibacterial prophylaxis",
+      "Not recommended for patients at low ICAHT risk. In high-risk patients, it may be considered once ANC is <500/μL.",
+      "Follow institutional standards; examples include levofloxacin or ciprofloxacin.",
+      "Exercise caution with MDR pathogen colonization.",
+      "Account for local bacterial epidemiology. A high local prevalence of MDR GNB may preclude antibacterial prophylaxis."
+     ],
+     [
+      "Antiviral",
+      "All patients",
+      "Begin with LD conditioning and continue until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L.\nValaciclovir 500 mg twice a day or acyclovir 800 mg twice a day.",
+      null,
+      null
+     ],
+     [
+      "Antipneumocystis",
+      "All patients",
+      "Begin with LD conditioning and continue until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L.\nCo-trimoxazole 480 mg once daily or 960 mg 3 times each week.",
+      "For co-trimoxazole allergy, consider pentamidine inhalation (300 mg once every month), dapsone 100 mg daily or atovaquone 1500 mg once daily.",
+      "Initiation may be delayed according to center guidance."
+     ],
+     [
+      "Systemic primary antifungal prophylaxis",
+      "May be considered for severe neutropenia (ANC < 500/μL) with a high-risk ICAHT profile, such as the CAR-HEMATOTOX score and Table 2 factors, and/or prolonged neutropenia.",
+      "Use mold-active prophylaxis for 1-3 mo according to neutropenia duration and steroid exposure: posaconazole (300 mg/d) or micafungin (50 mg per day, IV).",
+      null,
+      "Recommended after prior alloHCT, prior invasive aspergillosis, or corticosteroid treatment that is long-term >72 h or high-dose."
+     ]
+    ]
+   },
+   "description": "Summarizes timing, administration, precautions, and supporting observations for transfusions, G-CSF, and anti-infectious prophylaxis. LD denotes lymphodepletion; MDR GNB denotes multidrug-resistant gram-negative bacteria; pRBC denotes packed red blood cell.",
+   "summary": "Provides practical early supportive-care measures for ICAHT, including exact growth factor and prophylactic drug doses. Several interventions are conditional on individual risk rather than routinely indicated for every patient.",
+   "clinical_relevance": "Guides prevention of transfusion complications and infections while distinguishing universal prophylaxis from measures reserved for high-risk or persistently neutropenic patients."
+  },
+  {
+   "artifact_id": "art_08",
+   "type": "algorithm",
+   "title": "Figure 3. Severity-adapted treatment pathway for ICAHT",
+   "source_heading": "Management of cytopenias",
+   "data": null,
+   "description": "Step 1: Classify neutropenia severity using the figure’s thresholds: Grade 1, ANC <500/μL for <7 days; Grade 2, ANC <500/μL for ≥7 days; Grade 3, ANC <100/μL for ≥7 days or ANC <500/μL for ≥14 days; Grade 4, ANC <100/μL for ≥14 days or ANC never ≥500/μL by day +30. The figure uses ANC < thresholds, whereas Table 1 uses ANC ≤ thresholds. Step 2: For a high-risk ICAHT profile, such as a high CAR-HEMATOTOX score or the Table 2 factors, consider prophylactic G-CSF from day +2. High-risk features include previous hematopoietic stem cell transplantation, baseline cytopenia, high tumor burden, systemic inflammation, and BM infiltration. Step 3: Consider anti-infective prophylaxis according to individual ICAHT risk. Antifungal prophylaxis is particularly recommended after previous invasive fungal disease or allo-HCT and during corticosteroid treatment that is long-term >72 hour or high dose. Decisions about antibacterial prophylaxis should incorporate local bacterial epidemiology, including multidrug-resistant gram-negative bacteria prevalence; antibacterial prophylaxis is not recommended in low-risk patients. Step 4: For persistent neutropenia, initiate therapeutic G-CSF and undertake tier 1 evaluation, including laboratory chemistry, substrate deficiencies, viral studies, and exclusion of HLH. Step 5: Beyond day +14, if there is no count recovery despite ≥5 days of G-CSF support, perform tier 2 diagnostic evaluation. Step 6: With persistent severe neutropenia or clinical deterioration despite therapeutic measures, consider rescue with an autologous or allogeneic hematopoietic cell boost when a cryopreserved graft is available, and offer TPO agonists such as romiplostim or eltrombopag, particularly with associated thrombocytopenia. The Grade 3 branch also applies to late ICAHT when its criteria are met. Step 7: Escalate to donor search and, as a last resort, allogeneic hematopoietic cell transplantation. The accompanying recommendations specify donor search when grade 4 ICAHT persists beyond day +30 despite ineffective or unavailable preceding options.",
+   "summary": "Links neutropenia severity and persistence to risk-adapted prophylaxis, G-CSF, diagnostic escalation, hematopoietic cell rescue, and last-resort transplantation.",
+   "clinical_relevance": "Provides a structured escalation pathway for patients with persistent or treatment-refractory ICAHT while retaining risk-based restrictions on prophylaxis and rescue interventions."
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "When CAR T-cell therapy is delivered in a clinical trial, follow the applicable trial protocol.",
+   "context": "The consensus recommendations address therapies used in standard clinical practice.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Methodology",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Classify ICAHT occurring during day 0-30 as early ICAHT and cytopenia occurring after day +30 as late ICAHT. Grade early ICAHT using both neutropenia depth and duration, and late ICAHT using neutropenia depth.",
+   "context": "The proposed ICAHT classification focuses on neutropenia.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Profound or prolonged neutropenia constitutes the principal clinical intervention point, and duration contributes to the risk of complications.",
+   "condition": "ICAHT",
+   "source_heading": "ICAHT grading",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "For early ICAHT, assign grade 1 for ANC ≤500/μL lasting <7 d, grade 2 for ANC ≤500/μL lasting 7-13 d, grade 3 for ANC ≤500/μL lasting ≥14 d or ANC ≤100/μL lasting ≥7 d, and grade 4 when ANC is never above 500/μL or ANC ≤100/μL lasts ≥14 d. For late ICAHT, assign grades 1, 2, 3, and 4 at ANC ≤1500/μL, ≤1000/μL, ≤500/μL, and ≤100/μL, respectively; establish late neutropenia at ≥2 time points or as nontransient neutropenia.",
+   "context": "Early grading applies to day 0-30; late grading applies after day +30.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "ICAHT grading; Table 1. ICAHT grading",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Use established grading systems for anemia and thrombocytopenia and follow institutional management guidance.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "ICAHT grading",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Assess individual hematotoxicity and infection risk with the CAR-HEMATOTOX score before lymphodepleting chemotherapy, at day -5, allowing a 3 days window for laboratory measurements.",
+   "context": "The score uses platelet count, ANC, hemoglobin, CRP, and ferritin. Prospective validation and validation in adult and pediatric BCP-ALL remain outstanding; its high sensitivity but lower specificity means that a high-risk result does not establish that severe hematotoxicity will develop.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Preinfusion assessment permits early risk stratification and may inform supportive care.",
+   "condition": "ICAHT",
+   "source_heading": "What scoring systems to use; Figure 1. The CAR-HEMATOTOX score as a risk stratification tool",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Consider baseline BM examination before apheresis or lymphodepletion in patients at high risk for ICAHT.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "BM assessment can support hematotoxicity risk stratification and identify marrow infiltration.",
+   "condition": "ICAHT",
+   "source_heading": "Assessment and diagnostic workup of ICAHT",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Cryopreservation of BM aspirate and/or peripheral blood mononuclear cells may be undertaken as an optional measure.",
+   "context": "Baseline assessment in patients at high risk for ICAHT.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Stored material may help investigate subsequent BM failure, including the presence of a CHiP clone.",
+   "condition": "ICAHT",
+   "source_heading": "Assessment and diagnostic workup of ICAHT",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "If cytopenia continues beyond the anticipated recovery from lymphodepleting chemotherapy, typically after week 2-3 following CAR T-cell infusion, begin by assessing drug effects, vitamin deficiencies, infection, persistent inflammatory triggers, relapse, and active BM disease.",
+   "context": "Investigation of persistent cytopenia.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Assessment and diagnostic workup of ICAHT",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Use a staged diagnostic approach and perform the initial tier 1 investigations in every patient with severe, or grade ≥3, ICAHT.",
+   "context": "Tier 1 is the minimum diagnostic assessment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Assessment and diagnostic workup of ICAHT",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "The routine tier 1 assessment should include CBC, RPI, and a peripheral blood smear; review of concomitant myelosuppressive drugs; serum Vitamin B12 and folic acid; blood cultures, CMV PCR, procalcitonin, CD4+ T-cell, IgG, and B-cell levels; and serum ferritin and triglycerides to investigate CRS/MAS or IEC-HS.",
+   "context": "Minimum assessment of severe ICAHT, addressing marrow reserve, medication effects, deficiencies, infection, and macrophage activation.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Figure 2. Step-by-step diagnostic workup depending on ICAHT severity",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "A tier 2 evaluation can follow inconclusive tier 1 findings when cytopenia persists and/or is refractory to G-CSF, defined as no count recovery despite ≥5 days of support. The treatment algorithm calls for tier 2 investigation in G-CSF-refractory cases beyond day +14.",
+   "context": "Tier 2 includes extended viral investigations and BM aspiration and biopsy; risk factors also inform escalation.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Assessment and diagnostic workup of ICAHT; Figure 3. Treatment algorithm for immune effector cell–associated hematotoxicity",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Select extended viral tests according to the presentation: Parvovirus B19 PCR for prolonged anemia; HHV6 and JCV PCR in blood/CSF for neurologic symptoms; and EBV, adenovirus, and HSV PCR in patients with HLH.",
+   "context": "Tier 2 diagnostic assessment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Figure 2. Step-by-step diagnostic workup depending on ICAHT severity",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Investigate prolonged cytopenia for BM disease or relapse using BM aspirate, biopsy, flow cytometry, and immunohistochemistry. Routinely evaluate possible leukemia/lymphoma relapse with peripheral blood/BM flow cytometry, including a B-cell panel. When MPN, PNH, or an autoimmune process is suspected, use a myeloid panel, GPI-linked structures, and DAT as appropriate.",
+   "context": "Tier 2 assessment; cytogenetics and NGS are subject to the panel's more restrictive indications.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Figure 2. Step-by-step diagnostic workup depending on ICAHT severity",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Reserve cytogenetics and next-generation sequencing to exclude an underlying myeloid malignancy for profound, prolonged marrow aplasia, such as failure to recover to ANC ≥500/μL by day +30 or pancytopenia, or for newly developing pancytopenia late after CAR T-cell infusion that does not respond to treatment.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Assessment and diagnostic workup of ICAHT",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Consider HLH in patients with severe ICAHT, an aplastic neutrophil recovery pattern, and increasing serum ferritin. Perform a comprehensive evaluation for newly developing hepatosplenomegaly, hypertriglyceridemia, coagulopathy, hypofibrinogenemia, and hemophagocytosis in BM or other tissues.",
+   "context": "HLH-2004 criteria, H-score, and the optimized HLH inflammatory index may guide assessment; the panel considered the MD Anderson criteria, EBMT/EHA recommendations, and IEC-HS criteria more specific to CAR T-cell therapy.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Severe ICAHT and HLH can both involve marked immune dysregulation and increased interferon signaling.",
+   "condition": "ICAHT",
+   "source_heading": "Hemophagocytosis associated with severe hematotoxicity after CAR T-cell therapy",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "When ICAHT presents as HLH, promptly start anti-inflammatory treatment with anakinra together with high-dose corticosteroids.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Prompt intervention aims to limit cytokine storm and its clinical consequences.",
+   "condition": "HLH",
+   "source_heading": "Hemophagocytosis associated with severe hematotoxicity after CAR T-cell therapy",
+   "condition_ref": "cond_07"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "For refractory cases, ruxolitinib, cytokine adsorption, or emapalumab may be considered, recognizing that supporting data are scarce.",
+   "context": "HLH presenting in association with severe hematotoxicity after CAR T-cell therapy.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "HLH",
+   "source_heading": "Hemophagocytosis associated with severe hematotoxicity after CAR T-cell therapy",
+   "condition_ref": "cond_07"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Provide pRBC or platelet transfusions according to institutional standards and the patient's risk profile. For pRBC, consider administering 1 product at a time.",
+   "context": "Supportive management of anemia and thrombocytopenia after CAR T-cell therapy.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Giving 1 pRBC product at a time may reduce iron overload.",
+   "condition": "ICAHT",
+   "source_heading": "Transfusions; Table 3. Short-term management of cytopenias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Prevent ta-GVHD by irradiating blood products beginning 7 days before leukapheresis and continuing until at least 90 days after CAR T-cell infusion, unless conditioning, disease, or previous therapy requires indefinite use.",
+   "context": "fludarabine exposure during lymphodepletion may influence local requirements for irradiated products.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Although rare, ta-GVHD has a mortality rate of >90%.",
+   "condition": "ta-GVHD",
+   "source_heading": "Transfusions",
+   "condition_ref": "cond_10"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "Report ta-GVHD occurring after CAR T-cell therapy to regulatory authorities.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "This complication is uncommon.",
+   "condition": "ta-GVHD",
+   "source_heading": "Transfusions",
+   "condition_ref": "cond_10"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Avoid GM-CSF as growth factor treatment for low blood counts after CAR T-cell therapy.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "GM-CSF may aggravate inflammatory toxicity and provoke neuroinflammation.",
+   "condition": "ICAHT",
+   "source_heading": "Growth factor support",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "Consider prophylactic G-CSF from day +2 in patients at high risk for ICAHT, using 5 μg/kg once daily. G-CSF is probably unnecessary in patients with a low-risk profile.",
+   "context": "High-risk assessment includes CAR-HEMATOTOX score and the risk factors summarized in Table 2.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Early treatment can shorten anticipated severe neutropenia. The reviewed evidence supports reduced febrile neutropenia without increased severe CRS or ICANS or detrimental effects on CAR T-cell expansion or treatment outcomes.",
+   "condition": "ICAHT",
+   "source_heading": "Growth factor support; Table 3. Short-term management of cytopenias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "Consider therapeutic G-CSF for prolonged severe neutropenia with ANC <500/μL, whether or not infection is present. Use 5 μg/kg once daily and consider dose escalation if there is no response; recurrent neutrophil declines may require intermittent treatment.",
+   "context": "The treatment algorithm directs therapeutic G-CSF support for persistent neutropenia.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Response to G-CSF can also help distinguish an aplastic recovery phenotype, which is often unresponsive.",
+   "condition": "ICAHT",
+   "source_heading": "Growth factor support; Table 3. Short-term management of cytopenias; Figure 3. Treatment algorithm for immune effector cell–associated hematotoxicity",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Prospective studies, ideally multicenter, are needed to establish G-CSF safety and the optimal administration strategy, including prophylactic versus early use and pegylated versus nonpegylated formulations, across BCP-ALL, B-NHL, and MM.",
+   "context": "The panel reached unanimous agreement on this research need.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The optimal G-CSF protocol after CAR T-cell therapy remains unresolved.",
+   "condition": "ICAHT",
+   "source_heading": "Growth factor support",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "Use TPO agonists in accordance with HCT practice, primarily for prolonged or late thrombocytopenia. They may also be used for G-CSF-refractory ICAHT; in patients unresponsive or refractory to G-CSF beyond day +14, they can be offered, particularly when thrombocytopenia coexists.",
+   "context": "Examples include eltrombopag and romiplostim. Evidence after CAR T-cell therapy is extremely limited.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "TPO agonists; Hematopoietic cell boost (HCB)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "Follow the general EHA/EBMT guidance for anti-infectious prophylaxis during cytopenia, including antiviral prophylaxis, antipneumocystis pneumonia prophylaxis, and intravenous immunoglobulin replacement for hypogammaglobulinemia after CAR T-cell therapy.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Infection prophylaxis",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "Provide antiviral prophylaxis to all patients from LD conditioning until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L, using Valaciclovir 500 mg twice a day or acyclovir 800 mg twice a day.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Table 3. Short-term management of cytopenias",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "Provide antipneumocystis prophylaxis to all patients from LD conditioning until 1 y after CAR T-cell infusion AND/OR until CD4+ count is >0.2 × 109/L. Use Co-trimoxazole 480 mg once daily or 960 mg 3 times each week; initiation may be deferred in accordance with center guidance.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Table 3. Short-term management of cytopenias",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_29",
+   "statement": "For patients allergic to co-trimoxazole, consider pentamidine inhalation at 300 mg once every month, dapsone 100 mg daily, or atovaquone 1500 mg once daily.",
+   "context": "Alternative antipneumocystis prophylaxis.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Table 3. Short-term management of cytopenias",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_30",
+   "statement": "Do not use a neutropenic diet to prevent infection in patients with neutropenia receiving CAR T-cell therapy.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Infection prophylaxis",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_31",
+   "statement": "Individualize antibacterial prophylaxis according to infection risk, including the anticipated likelihood of profound, prolonged neutropenia with ANC <100/μL for ≥7 days.",
+   "context": "The proposed strategy is aligned with ASCO/IDSA recommendations for adults with cancer.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Infection prophylaxis",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_32",
+   "statement": "Do not give fluoroquinolone antibacterial prophylaxis, such as levofloxacin or ciprofloxacin, to patients at low risk for severe, grade ≥3, ICAHT.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Reasons for avoidance include fluoroquinolone adverse effects, resistant strain emergence, and selection of Clostridium difficile and enterococci.",
+   "condition": "ICAHT",
+   "source_heading": "Infection prophylaxis",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_33",
+   "statement": "For patients at high risk, antibacterial prophylaxis may be considered once ANC is <500/μL, using institutional standards such as levofloxacin or ciprofloxacin. The CAR-HEMATOTOX score may help identify candidates.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Risk-adapted prophylaxis aims to reduce severe infections.",
+   "condition": "ICAHT",
+   "source_heading": "Infection prophylaxis; Table 3. Short-term management of cytopenias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_34",
+   "statement": "Follow institutional antibacterial prophylaxis guidance that incorporates local bacterial epidemiology and resistance patterns. Exercise caution with MDR colonization; a high local prevalence of MDR GNB may preclude prophylaxis.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Infection prophylaxis; Table 3. Short-term management of cytopenias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_35",
+   "statement": "Active surveillance for multidrug-resistant gram-negative bacteria colonization with rectal swab culture may be useful at baseline and during prolonged neutropenia.",
+   "context": "Assessment supporting infection-risk stratification and prophylaxis decisions.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Infection prophylaxis",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_36",
+   "statement": "Consider systemic primary mold-active prophylaxis when ANC is <500/μL in patients at high risk for severe, grade ≥3, ICAHT and/or with prolonged neutropenia. Options include posaconazole 300 mg/d or micafungin 50 mg per day, IV, for 1-3 mo according to neutropenia duration and steroid exposure.",
+   "context": "The low overall incidence of invasive fungal disease after CAR T-cell therapy should inform the decision.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Prophylaxis aims to reduce invasive fungal disease, which can cause fatal infectious complications.",
+   "condition": "ICAHT",
+   "source_heading": "Infection prophylaxis; Table 3. Short-term management of cytopenias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_37",
+   "statement": "Antifungal prophylaxis is recommended for patients with prior allo-HCT, prior invasive aspergillosis, or corticosteroid exposure that is prolonged, >72 h, or high-dose. The treatment algorithm particularly recommends it after previous invasive fungal disease.",
+   "context": "The narrative also identifies corticosteroid exposure of ≥72 hours or a high dose, such as >10 mg of dexamethasone or equivalent, as additional risk factors.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Infection prophylaxis; Table 3. Short-term management of cytopenias; Figure 3. Treatment algorithm for immune effector cell–associated hematotoxicity",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_38",
+   "statement": "Continue systemic primary antifungal prophylaxis until ANC remains >500/μL over 3 days and corticosteroids used for CRS/ICANS management have been stopped.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Infection prophylaxis",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_39",
+   "statement": "For severe ICAHT in which severe CRS/ICANS or CRS/MAS is considered an inflammatory contributor, use pulse-dose corticosteroids and/or anticytokine treatment such as tocilizumab or anakinra.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Treatment targets an inflammatory stressor contributing to hematotoxicity.",
+   "condition": "ICAHT",
+   "source_heading": "Hematopoietic cell boost (HCB)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_40",
+   "statement": "Consider HCB without preceding conditioning chemotherapy for grade ≥3 ICAHT beyond day +14 when a boost is readily available and G-CSF refractoriness has been established. Cryopreserved autologous or allogeneic hematopoietic cells from a previous collection may be used.",
+   "context": "The treatment algorithm also applies this approach to late ICAHT meeting the specified severity criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Although evidence is limited, reported series support feasibility and sustained engraftment, and earlier use of an available HCB was associated with better survival.",
+   "condition": "ICAHT",
+   "source_heading": "Hematopoietic cell boost (HCB); Figure 3. Treatment algorithm for immune effector cell–associated hematotoxicity",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_41",
+   "statement": "Be alert to immune reconstitution inflammatory syndrome when administering HCB to patients with prolonged BM aplasia, including those with active infection.",
+   "context": "HCB has been used successfully during active infection.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Hematopoietic cell boost (HCB)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_42",
+   "statement": "Exercise caution when considering prophylactic stem cell collection in high-risk patients. Further research is required to establish the number needed to treat for this strategy.",
+   "context": "Prophylactic collection has been proposed, but the panel did not establish it as routine care.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Collection may increase logistical demands, delay vein-to-vein time in patients with high disease burden, and generate unnecessary collection and storage costs.",
+   "condition": "ICAHT",
+   "source_heading": "Hematopoietic cell boost (HCB)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_43",
+   "statement": "Initiate a donor search for possible salvage allo-HCT when grade 4 ICAHT persists beyond day +30 and preceding treatment options have failed or are unavailable.",
+   "context": "allo-HCT is a last-resort intervention.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Allo-HCT",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_44",
+   "statement": "Determine the trigger for allo-HCT individually, carefully balancing benefits and risks, the patient's goals of care, and the possibility of spontaneous count recovery. Month 3 to 6 after CAR T-cell infusion was considered a reasonable interval for balancing infection risk against potential spontaneous recovery.",
+   "context": "Life-threatening persistent ICAHT; experience and evidence for salvage allo-HCT are very limited.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "ICAHT",
+   "source_heading": "Allo-HCT",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_45",
+   "statement": "Before salvage allo-HCT, establish remission status and use it to inform conditioning selection and immunosuppression tapering. Discuss donor selection, conditioning, and immunosuppression according to usual allo-HCT principles, taking performance status, comorbidities, previous treatment, and expected antitumor activity into account.",
+   "context": "Severe persistent cytopenia is the primary transplant indication, although recipients have underlying malignant lymphoid disorders.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Salvage allo-HCT may provide tumor control, while standard transplantation procedures are likely to eliminate CAR T cells no later than establishment of full donor chimerism.",
+   "condition": "ICAHT",
+   "source_heading": "Allo-HCT",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Immune effector cell–associated hematotoxicity: EHA/EBMT consensus grading and best practice recommendations",
+   "content": "Hematological toxicity is the adverse event encountered most frequently after CAR T-cell therapy. Cytopenias may be deep and persistent, increasing susceptibility to serious infections. A worldwide survey identified substantial variation in clinical practice. To develop agreement on the classification and management of immune effector cell–associated hematotoxicity (ICAHT), the European Society for Blood and Marrow Transplantation (EBMT) and European Hematology Association (EHA) assembled an international group of 36 CAR T-cell specialists. Virtual discussions culminated in a 2-day meeting in Lille, France, and informed best practice recommendations. The proposed classification distinguishes early cytopenia, occurring on day 0-30, from late cytopenia, occurring after day +30; early severity grading uses neutropenia depth and duration, whereas late severity grading uses neutropenia depth. The document addresses risk factors, preinfusion assessment tools such as the CAR-HEMATOTOX score, diagnostic evaluation, and recognition of hemophagocytosis accompanying severe hematotoxicity. Management recommendations cover growth factors, anti-infectious prophylaxis, transfusions, autologous hematopoietic stem cell boost, and allogeneic hematopoietic cell transplantation. ICAHT is proposed as a distinct toxicity category after immune effector cell therapy, with a dedicated grading framework and expert guidance for investigation and short- and long-term care."
+  },
+  {
+   "heading": "Introduction and state of the art",
+   "content": "Over the last decade, CAR T-cell therapy has become a practice-changing immunotherapy for an expanding range of refractory B-cell malignancies. Durable remissions are possible, but treatment introduces distinctive toxicities, including cytokine release syndrome (CRS), immune effector cell–associated neurotoxicity syndrome (ICANS), and immune effector cell–associated hemophagocytic lymphohistiocytosis-like syndrome (IEC-HS). Real-world studies identify hematological toxicity as the most common Common Terminology Criteria for Adverse Events (CTCAE) grade ≥3 adverse event after CAR T-cell therapy. Other T-cell–based treatments, including bispecific antibodies, have produced similarly high cytopenia rates. Deep, frequently prolonged cytopenias can compound the immunosuppression caused by B-cell aplasia and subsequent hypogammaglobulinemia. Serious infections contribute substantially to morbidity and nonrelapse mortality after CAR T-cell treatment. Hematological adverse effects have occurred across target antigens, including CD19, CD22, and B-cell maturation antigen [BCMA], and across large B-cell lymphoma [LBCL], B-cell precursor acute lymphoblastic leukemia [BCP-ALL], mantle cell lymphoma [MCL], multiple myeloma [MM], and follicular lymphoma [FL]. Several characteristics distinguish this toxicity. Cytopenias can outlast clinical CRS resolution by months to years. Blood count recovery is often biphasic, with temporary improvement followed by second, or multiple, declines. Very severe bone marrow (BM) aplasia may develop and frequently fails to respond to interventions such as growth factors. Mechanisms remain incompletely defined, although emerging evidence implicates baseline hematopoietic reserve and the host systemic inflammatory state. Severe CRS and accompanying cytokine changes may also suppress hematopoiesis. An international EHA/EBMT survey documented marked variation in cytopenia grading and treatment. Existing systems such as CTCAE principally classify cytopenias by their depth. They do not provide clinically actionable classification and do not adequately represent delayed or biphasic post–CAR T-cell recovery. The cumulative likelihood of complications such as infection and bleeding increases mainly with cytopenia duration. Systems developed for conventional cytotoxic chemotherapy may therefore be unsuitable for newer T-cell–based immunotherapies. The document introduces ICAHT to describe these distinctive hematological effects in adult recipients and proposes a grading framework to support diagnostic and management recommendations."
+  },
+  {
+   "heading": "Methodology",
+   "content": "The workshop followed the EBMT Practice Harmonization and Guidelines committee method. In September 2022, K.R. and M.S. proposed developing European recommendations for ICAHT classification and care, particularly after autologous CAR T-cell therapy. An initial survey examined practices at >50 global CAR T-cell therapy centers, and its findings were analyzed. Experts from different countries affiliated with EBMT and EHA were invited to participate. Subsequent teleconferences developed and discussed the initial draft. Each subgroup also conducted a comprehensive literature review, which informed deliberations alongside the survey findings. A 2-day in-person meeting took place in Lille, France in March 2023. The recommendations are broad in scope and intended for all diseases and CAR T-cell therapy types, as well as other T-cell–based immunotherapies such as bispecific antibody constructs used in routine practice. They describe current best practice in a rapidly developing field and aim to support consistent, high-quality care by clinicians and other health professionals. Their development reflects the increasing availability of autologous CAR T-cell therapies for hematological malignancies outside trials. Because high-quality randomized evidence was lacking, with expected evidence levels 3-5, Oxford Centre for Evidence Based Medicine, the authors chose not to grade individual recommendations. The guidance represents author consensus. Physicians administering CAR T-cell therapy within a clinical trial are advised to follow that trial's protocol."
+  },
+  {
+   "heading": "ICAHT grading",
+   "content": "Using the international EHA/EBMT survey findings, the panel defined early ICAHT as cytopenia arising within the first 30 days after CAR T-cell infusion and late ICAHT as cytopenia occurring beyond day +30. Profound and/or prolonged neutropenia was identified as the principal determinant of clinical action; isolated anemia or thrombocytopenia was considered uncommon. The proposed grading system consequently centers on neutropenia. For early ICAHT on day 0-30, grading incorporates both its depth and duration because both influence clinical consequences. For late ICAHT after day +30, severity is designated grade 1-4 according to neutropenia depth. Table 1 displays the early and late ICAHT grading criteria. Its late-neutropenia footnote specifies measurement at ≥2 time points or the presence of nontransient neutropenia. For anemia and thrombocytopenia, the panel refers clinicians to established grading systems and recommends following institutional guidance, with further management details provided under transfusions and in Table 3."
+  },
+  {
+   "heading": "Risk factors for developing post–CAR T-cell cytopenias",
+   "content": "Supplemental Table 1 summarizes hematological toxicity incidence in pivotal registration trials of CAR T-cell products endorsed by the European Medicines Agency. Supplemental Table 2 presents an extensive review of major real-world studies, emphasizing correlative findings and possible risk factors. Numerous contributors to post–CAR T-cell cytopenias have been identified, but some remain incompletely understood. Broad categories include the underlying malignancy and its previous treatment, baseline hematopoietic reserve, BM infiltration, systemic inflammation, CAR T-cell product characteristics, and CRS-associated inflammatory patterns. Table 2 and the supplemental Material summarize these factors and associated comments."
+  },
+  {
+   "heading": "What scoring systems to use",
+   "content": "The CAR-HEMATOTOX score was developed from several identified risk factors to recognize patients likely to experience prolonged neutropenia, particularly an aplastic neutrophil recovery pattern. A calculator is available through the German Lymphoma Alliance at https://www.german-lymphoma-alliance.de/Scores.html. Its variables reflect hematopoietic reserve through absolute neutrophil count [ANC], hemoglobin, and platelet count, and baseline inflammation through C-reactive protein and ferritin. Validation used a primary endpoint of severe neutropenia, ANC < 500/μL, lasting ≥14 days within the first 60 days after CAR T-cell infusion. Calculation before lymphodepleting chemotherapy permits early classification into high or low risk of severe hematotoxicity. Subsequent studies also identified associations with severe infection risk and poor treatment outcomes in LBCL, MCL, and MM. Prospective validation is still required, as is validation in adult and pediatric B-cell precursor acute lymphoblastic leukemia. High sensitivity with lower specificity limits the positive predictive value, so not every high-risk patient develops severe hematotoxicity. The high negative predictive value makes the score particularly useful for excluding a high risk of severe hematotoxicity."
+  },
+  {
+   "heading": "Assessment and diagnostic workup of ICAHT",
+   "content": "For patients at high risk of ICAHT, baseline BM evaluation before apheresis or lymphodepletion should be considered to stratify hematological toxicity risk and identify marrow infiltration. Optional cryopreservation of BM aspirate and/or peripheral blood mononuclear cells may later help investigate secondary BM failure, for example by establishing whether a CHiP clone was present. When cytopenia lasts beyond the expected recovery from lymphodepleting chemotherapy, typically after week 2-3 following CAR T-cell infusion, evaluation should first establish the differential diagnosis. Potential explanations include medication toxicity, vitamin deficiencies, infection, persistent inflammatory stress, relapse, and/or active BM disease. The panel recommends a staged investigation. Standard tier 1 tests should be obtained in every case of severe, or grade ≥3, ICAHT. If these results do not explain the findings and cytopenias persist and/or are G-CSF refractory, tier 2 evaluation can follow. G-CSF refractoriness is defined here as failure of count recovery despite ≥5 days of G-CSF support. Tier 2 includes expanded viral testing and BM aspiration and biopsy. The panel would reserve cytogenetics and next-generation sequencing to exclude an underlying myeloid malignancy for profound, persistent marrow aplasia, such as failure to recover above an ANC of ≥500/μL by day +30 or pancytopenia, or for new pancytopenia late after CAR T-cell therapy that remains refractory to treatment."
+  },
+  {
+   "heading": "Hemophagocytosis associated with severe hematotoxicity after CAR T-cell therapy",
+   "content": "Hemophagocytic lymphohistiocytosis (HLH) results from abnormal immune activation and can produce high fever, hyperferritinemia, prolonged cytopenia, and ultimately multiorgan failure. Diagnosis remains difficult because distinctive biomarkers are lacking and/or not readily accessible. HLH-like manifestations occur in 1% to 3.4% of CAR T-cell recipients. CRS/MAS and IEC-HS can be differentiated by onset timing and the coexistence of CRS/ICANS manifestations. HLH should be considered when severe ICAHT presents with aplastic neutrophil recovery and rising serum ferritin, because both conditions can involve profound immune dysregulation and increased interferon signaling. A comprehensive assessment is recommended to detect additional features, including newly developed hepatosplenomegaly, hypertriglyceridemia, coagulopathy, hypofibrinogenemia, and hemophagocytosis in BM or other tissue. Diagnostic tools that may assist in severe ICAHT include HLH-2004 criteria, the H-score, and the optimized HLH inflammatory index. Supplemental Table 3 provides the MD Anderson criteria, EBMT/EHA recommendations, and IEC-HS criteria, which the panel considered more specific to CAR T-cell therapy. If ICAHT presents as HLH, anti-inflammatory treatment should begin promptly to limit cytokine storm and its consequences. Patients should receive anakinra, described as a recombinant humanized interleukin-1 receptor antagonist, together with high-dose corticosteroids. Supplemental Figure 1 provides the associated treatment approach. For refractory disease, ruxolitinib, cytokine adsorption, and emapalumab, an interferon-γ inhibitor, can be considered, although supporting data remain scarce."
+  },
+  {
+   "heading": "Figure 1. The CAR-HEMATOTOX score as a risk stratification tool.",
+   "content": "The figure presents CAR-HEMATOTOX assessment before lymphodepleting chemotherapy on day -5, allowing a 3 days window for laboratory values. Its tables show the score components, risk categories, and hematotoxicity and infection outcomes by risk group in relapsed/refractory LBCL, MCL, and MM. These outcome data originate from multicenter retrospective analyses of CAR-T recipients."
+  },
+  {
+   "heading": "Figure 2. Step-by-step diagnostic workup depending on ICAHT severity.",
+   "content": "The figure organizes diagnostic evaluation into a minimal TIER 1 assessment and subsequent TIER 2 investigation for G-CSF refractoriness, negative initial findings, and/or risk factors. The accompanying table specifies suspected causes, tests, timing, and recommendations for evaluating marrow reserve, medication effects, vitamin deficiency, infection, macrophage activation, viral causes, marrow disease, relapse, and other hematological or autoimmune processes. When ferritin is elevated and MAS is clinically suspected, the figure directs clinicians to supplemental Table 3 and supplemental Figure 1."
+  },
+  {
+   "heading": "Management of cytopenias",
+   "content": "ICAHT management has an initial phase directed at expected early cytopenias and prevention of infection and other complications, followed by a later phase for persistent and/or treatment-refractory cytopenias. Table 3 summarizes expert recommendations for short-term management, including transfusions, growth factors, and antimicrobial prophylaxis."
+  },
+  {
+   "heading": "Transfusions",
+   "content": "Because severe anemia and thrombocytopenia are frequent after CAR T-cell therapy, packed red blood cell concentrates and platelet concentrates are essential components of supportive care. Transfusion-associated graft-versus-host disease (ta-GVHD) is an uncommon complication in which viable donor T lymphocytes from cellular blood products attack the recipient. Prevention is recommended because mortality is >90%, although international agreement on the duration of irradiated blood product use across cellular therapies is lacking. Standard HCT practice uses irradiated products from at least 2 weeks before stem cell collection until at least 3 months after auto-HCT. For allogeneic HCT (allo-HCT), use begins no later than conditioning and continues until at least 6 months after transplantation, or until immune reconstitution. For CAR T-cell therapy, the panel recommends irradiation from 7 days before leukapheresis until at least 90 days after infusion, unless conditioning, the disease, or previous therapy requires indefinite use. Fludarabine, a purine analog commonly included in lymphodepletion, may influence local irradiation guidance. Given the rarity of ta-GVHD, cases occurring after CAR T-cell therapy should be reported to regulatory authorities."
+  },
+  {
+   "heading": "Growth factor support",
+   "content": "Growth factor recommendations distinguish GM-CSF from G-CSF because their potential inflammatory effects and available clinical evidence differ."
+  },
+  {
+   "heading": "GM-CSF",
+   "content": "Granulocyte-macrophage colony-stimulating factor (GM-CSF) is generally elevated in CAR T-cell recipients with CRS and ICANS. Its administration for low blood counts should be avoided because it may aggravate inflammatory toxicity and provoke neuroinflammation after CAR T-cell therapy."
+  },
+  {
+   "heading": "G-CSF",
+   "content": "Concerns arising from GM-CSF and hypothesized, largely undefined risks of toxicity exacerbation initially led to guidance delaying G-CSF until acute CAR T-cell immunotoxicity had resolved, typically week 3. More recent reports challenge a universal delay and suggest acceptable early-use safety without increased high-grade, grade ≥3, CRS/ICANS. In the largest retrospective analysis, Miller et al studied n = 197 and associated prophylactic G-CSF before CAR T-cell treatment, predominantly pegylated G-CSF, with faster neutrophil recovery, comparable treatment outcomes, and similar severe ICANS rates. Prophylaxis was associated with more grade ≥2 CRS, but not more clinically relevant grade ≥3 CRS. Their subgroup analysis found no worsening of CRS severity when G-CSF was given to patients already experiencing low-grade, grade 1, toxicity. Lievin et al associated early G-CSF from day +2 in neutropenic patients with reduced febrile neutropenia risk and no increase in severe CRS or ICANS. Referenced studies also found preservation of CAR T-cell expansion kinetics and antilymphoma activity, with no adverse effect on response quality or outcomes. After weighing these findings, the panel states that early G-CSF on day +2 can be considered in high-risk patients to shorten expected severe neutropenia. Therapeutic G-CSF can also be considered for prolonged severe neutropenia with ANC < 500/μL. Its use may help identify the aplastic recovery phenotype, which is often unresponsive to G-CSF. The large majority, >80%, of CAR T-cell recipients eventually recover counts with growth factor support. Repeated neutrophil declines in a biphasic course may require intermittent therapeutic dosing. The panel unanimously supported prospective, ideally multicenter, trials to establish safety and optimal G-CSF protocols, including prophylactic versus early administration and pegylated versus nonpegylated formulations, across BCP-ALL, B-NHL, and MM."
+  },
+  {
+   "heading": "TPO agonists",
+   "content": "Thrombopoietin (TPO) agonists such as eltrombopag and romiplostim are mainly considered for prolonged or late thrombocytopenia, whose nadir usually occurs in the second month after CAR T-cell therapy. Evidence in this setting is extremely limited and consists of a few small single-center case series. Those reports describe improved platelet counts and also hemoglobin and ANC; some patients became independent of both platelet and packed red blood cell transfusions. These findings resemble hematopoietic improvements reported with TPO agonists in acquired BM failure. Because evidence is limited, the panel advises following HCT practice when using these agents. They can also be used for G-CSF–refractory ICAHT."
+  },
+  {
+   "heading": "Infection prophylaxis",
+   "content": "The panel broadly recommends following the general EHA/EBMT guidance for anti-infectious prophylaxis in cytopenic CAR T-cell recipients. This includes current recommendations for antiviral and antipneumocystis pneumonia prophylaxis and intravenous immunoglobulin replacement for post–CAR T-cell hypogammaglobulinemia. A neutropenic diet is not recommended to prevent infection in neutropenic CAR T-cell recipients. For antibacterial prophylaxis, the panel proposes individualized risk assessment incorporating the expected likelihood of prolonged profound neutropenia, defined as ANC of <100/μL for ≥7 days, consistent with American Society of Clinical Oncology/Infectious Diseases Society of America (ASCO/IDSA) recommendations for adults with cancer. Fluoroquinolone prophylaxis, such as levofloxacin or ciprofloxacin, is not recommended for patients at low risk of severe, grade ≥3, ICAHT and should be avoided in that group because of fluoroquinolone-specific adverse effects, possible emergence of resistance, and selection for Clostridium difficile and enterococci. Recent publications associate antibiotic exposure before CAR T-cell therapy with reduced microbiome diversity and inferior outcomes; the gut microbiome's multifunctional and immunomodulatory roles may contribute. By contrast, prophylaxis can be considered in high-risk patients once ANC is <500/μL to reduce severe infection risk. CAR-HEMATOTOX may help identify appropriate high-risk candidates. A large retrospective analysis of LBCL patients receiving CD19 CAR T cells found a significant reduction in severe bacterial infections with fluoroquinolone prophylaxis among CAR-HEMATOTOXhigh patients, but not CAR-HEMATOTOXlow patients, supporting risk-adapted use. Institutional guidance incorporating local epidemiology and resistance patterns should be followed. Active surveillance for multidrug-resistant gram-negative bacteria colonization through rectal swab culture may assist baseline risk assessment and monitoring during prolonged neutropenia. For fungal prevention, antimold prophylaxis such as micafungin or posaconazole can be considered once ANC is <500/μL in patients at high risk of severe, grade ≥3, ICAHT. Other relevant risk factors include prior allo-HCT, previous invasive aspergillosis, and corticosteroid treatment that is long-term, ≥72 hours, or high-dose, for example >10 mg of dexamethasone or equivalent. The overall low incidence of invasive fungal disease after CAR T-cell therapy should be considered, although fungal infections are a frequent cause of fatal infectious complications. Systemic primary antifungal prophylaxis should continue until stable recovery, defined as ANC of >500/μL over 3 days, and cessation of corticosteroids used for CRS/ICANS."
+  },
+  {
+   "heading": "Figure 3. Treatment algorithm for immune effector cell–associated hematotoxicity.",
+   "content": "The algorithm links neutropenia severity and persistence to investigation and escalating supportive or rescue treatment. It depicts grade 1 as ANC <500/μL for <7 days, grade 2 as ANC <500/μL for ≥7 days, grade 3 as ANC <100/μL for ≥7 days or ANC <500/μL for ≥14 days, and grade 4 as ANC <100/μL for ≥14 days or failure to reach ANC ≥500/μL by day +30. It advises considering early prophylactic G-CSF from day +2 for a high-risk profile, and anti-infective prophylaxis according to individual ICAHT risk. High-risk features include previous hematopoietic stem cell transplantation, baseline cytopenia, high tumor burden, systemic inflammation, and BM infiltration. Persistent neutropenia prompts therapeutic G-CSF. TIER 1 investigation addresses laboratory chemistry, substrate deficiencies, viral studies, and exclusion of HLH. In G-CSF–refractory cases, defined as no count recovery despite ≥5 days of support, beyond day +14 after CAR-T infusion, TIER 2 evaluation should be performed. Rescue options include autologous or allogeneic hematopoietic cell boost when a cryopreserved graft is available and TPO agonists such as romiplostim or eltrombopag, particularly with accompanying thrombocytopenia. The algorithm also includes donor search and allogeneic hematopoietic cell transplantation as an ultima ratio when deterioration or persistent neutropenia continues despite treatment. The grade 3 pathway also applies to late ICAHT when its criteria are fulfilled. Antifungal prophylaxis is particularly recommended after previous invasive fungal disease or allo-HCT and during corticosteroid exposure that is long-term >72 hour or high dose. Decisions about antibacterial prophylaxis should incorporate local bacterial epidemiology, including multidrug-resistant gram-negative bacteria prevalence; prophylaxis is not recommended for a low-risk ICAHT profile."
+  },
+  {
+   "heading": "Hematopoietic cell boost (HCB)",
+   "content": "Patients remaining unresponsive and/or refractory to G-CSF beyond day +14 after CAR T-cell infusion form a difficult-to-treat group at high risk of severe and potentially fatal infection. Despite limited evidence, TPO agonists can be offered, particularly when thrombocytopenia coexists. If severe ICAHT is thought to be driven partly by inflammatory stress from severe CRS/ICANS or CRS/MAS, pulse-dose corticosteroids and/or anticytokine treatment such as tocilizumab or anakinra should be used. Cryopreserved autologous or allogeneic CD34+ hematopoietic cells collected previously for auto- or allo-HCT offer a promising rescue approach. Three recent case series, summarized in supplemental Table 4, describe safety and clinical feasibility in pediatric and adult populations, with high rates of sustained neutrophil and platelet engraftment. HCB has been used successfully during active infection, but clinicians should recognize the possibility of immune reconstitution inflammatory syndrome after prolonged BM aplasia. Earlier use of an available HCB was associated with superior survival. The panel therefore recommends considering HCB without preceding conditioning chemotherapy for grade ≥3 ICAHT beyond day +14 when a boost is readily available and G-CSF refractoriness has been established. Survey findings indicate that cell products were often unavailable even when HCB was considered feasible after previous auto-HCT. Prophylactic collection in high-risk candidates has been proposed, but the panel cautions that apheresis scheduling and storage requirements could add substantially to CAR T-cell logistical demands and adversely affect vein-to-vein times in patients with high disease burden. Collection and storage could also create unnecessary costs. Further research is needed to determine the number needed to treat for prophylactic stem cell collection."
+  },
+  {
+   "heading": "Allo-HCT",
+   "content": "If other options are ineffective or unavailable and grade 4 ICAHT continues beyond day +30, the panel recommends beginning a donor search for possible allo-HCT as a last resort, or ultima ratio. In life-threatening ICAHT, potential benefits and harms must be carefully assessed against the patient's goals of care. Spontaneous blood count recovery remains a serious possibility. The final decision to proceed should therefore be individualized. Month 3 to 6 after CAR T-cell infusion was considered a reasonable interval for balancing infection risk against possible spontaneous recovery. Once transplantation is chosen, donor selection, conditioning, and immunosuppression require discussion. Evidence and experience are very limited, permitting only general guidance. Standard allo-HCT principles should apply, recognizing that the immediate indication is severe persistent cytopenia, although essentially all patients currently receive commercially available CAR T cells for malignant lymphoid disease. Salvage allo-HCT may additionally control malignancy through conditioning and graft-versus-tumor effects. Current standard transplant procedures will most likely eliminate CAR T cells no later than establishment of full donor chimerism. Remission status must therefore be assessed before transplantation and may influence conditioning selection and immunosuppression tapering. Performance status, comorbidities, previous treatment, and anticipated antitumor activity should be carefully considered when determining transplant modalities and donor selection."
+  },
+  {
+   "heading": "Conclusions and outlook",
+   "content": "Recent progress has established hematological toxicity as a distinct complication of CAR T-cell therapy. Its mechanisms remain incompletely understood, but accumulating evidence indicates important interactions between host hematopoiesis and CAR T-cell function and efficacy. Defining ICAHT and a dedicated grading system provides shared terminology for cross-trial comparison and severity-directed management. This international consensus offers a structured framework for diagnosis, grading/staging, and clinical care. Further development will require cooperation among European and non-European CAR T-cell stakeholders. Multicenter structured sample collection is a foundation for mechanistic research using technologies such as multiomics and single-cell approaches. Identifying early determinants through pre–CAR T-cell peripheral blood immune profiles and/or the local BM microenvironment is a particular research priority. Large retrospective real-world studies may clarify management differences identified in the EHA/EBMT survey. Unresolved questions include optimal G-CSF initiation and protocol, including prophylactic versus early use, prophylactic CD34+ cell collection for high-risk candidates, and optimal timing of HCB and allo-HCT. These issues require systematic investigation. Ultimately, prospective clinical trials are needed to establish the potential benefits and evidence base of interventions intended to mitigate ICAHT."
+  }
+ ],
+ "key_numeric_data": [
+  {
+   "parameter": "Period during which travel and accommodation expenses were covered by commercial health care companies",
+   "value": "2 years",
+   "context": "P.C. disclosed travel and accommodation support during the preceding period from Novartis, Janssen, BMS/Celgene, Takeda, Kite/Gilead, and Roche."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

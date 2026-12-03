@@ -1,0 +1,1013 @@
+{
+ "title": "Nivolumab+AVD for Advanced-Stage Classic Hodgkin’s Lymphoma",
+ "authors": [
+  "Alex F. Herrera",
+  "Michael LeBlanc",
+  "Sharon M. Castellino",
+  "Hongli Li",
+  "Sarah C. Rutherford",
+  "Andrew M. Evens",
+  "Kelly Davison",
+  "Angela Punnett",
+  "Susan K. Parsons",
+  "Sairah Ahmed",
+  "Carla Casulo",
+  "Nancy L. Bartlett",
+  "Joseph M. Tuscano",
+  "Matthew G. Mei",
+  "Brian T. Hess",
+  "Ryan Jacobs",
+  "Hayder Saeed",
+  "Pallawi Torka",
+  "Boyu Hu",
+  "Craig Moskowitz",
+  "Supreet Kaur",
+  "Gaurav Goyal",
+  "Christopher Forlenza",
+  "Andrew Doan",
+  "Adam Lamble",
+  "Pankaj Kumar",
+  "Saeeda Chowdhury",
+  "Brett Brinker",
+  "Namita Sharma",
+  "Avina Singh",
+  "Kristie A. Blum",
+  "Anamarija M. Perry",
+  "Alexandra Kovach",
+  "David Hodgson",
+  "Louis S. Constine",
+  "Lale Kostakoglu Shields",
+  "Anca Prica",
+  "Hildy Dillon",
+  "Richard F. Little",
+  "Margaret A. Shipp",
+  "Michael Crump",
+  "Brad Kahl",
+  "John P. Leonard",
+  "Sonali M. Smith",
+  "Joo Y. Song",
+  "Kara M. Kelly",
+  "Jonathan W. Friedberg"
+ ],
+ "journal": "The New England Journal of Medicine",
+ "year": 2024,
+ "doi": "10.1056/NEJMoa2405888",
+ "trial_registration": "NCT03907488",
+ "article_type": "rct",
+ "article_subtype": "Phase 3 international, multicenter randomized trial with an open-label design",
+ "medical_specialty": "Hematology and oncology",
+ "keywords": [],
+ "language": "en",
+ "condition_or_topic": "Previously untreated stage III or IV classic Hodgkin’s lymphoma in adolescents and adults.",
+ "clinical_background": "Combination chemotherapy has long been the main treatment for advanced-stage Hodgkin’s lymphoma, with ABVD and BEACOPP among the most frequently used regimens. Adult and pediatric treatment strategies differ, including their use of PET-guided adaptation and consolidative radiotherapy. Previous studies incorporating brentuximab vedotin reported improved outcomes, but relapse remains a concern. Compared with ABVD, BV+AVD causes greater toxicity in adults and requires more growth factor support; 53% of pediatric patients still receive radiotherapy with brentuximab vedotin-based treatment. Alterations of PD-1 ligand genes on chromosome 9p24.1 underlie widespread PD-1 ligand expression on Hodgkin’s Reed–Sternberg cells. Prior studies found PD-1 blockade safe and effective in relapsed or refractory Hodgkin’s lymphoma and reported high response rates and durable remissions in previously untreated disease. These findings provided the rationale for comparing N+AVD with BV+AVD in the S1826 trial.",
+ "objectives": [
+  "The primary objective was to compare progression-free survival between N+AVD and BV+AVD, measured from randomization until the first observation of progressive disease or death from any cause.",
+  "A key secondary objective was to compare the incidence of adverse events between treatment groups.",
+  "A key secondary objective was to compare overall survival, measured from randomization until death from any cause.",
+  "A key secondary objective was to compare event-free survival, measured from randomization until progression or relapse, death from any cause, or initiation of non–protocol-specified antilymphoma therapy without progression."
+ ],
+ "clinical_question": "In patients at least 12 years of age with previously untreated stage III or IV classic Hodgkin’s lymphoma (Patient), does nivolumab combined with doxorubicin, vinblastine, and dacarbazine (N+AVD; Intervention), compared with brentuximab vedotin combined with doxorubicin, vinblastine, and dacarbazine (BV+AVD; Comparator), improve progression-free survival, with adverse-event incidence, overall survival, and event-free survival as key secondary outcomes (Outcome)?",
+ "study_design": "S1826 was an international, multicenter, open-label, randomized phase 3 trial led by SWOG at 256 sites in the United States and Canada within the National Clinical Trials Network. Participants were allocated in a 1:1 ratio to N+AVD or BV+AVD. Stratification factors were age (12 to 17 years, 18 to 60 years, or ≥61 years), International Prognostic Score (IPS) group (0 to 3 or 4 to 7), and planned radiation use (yes or no). The SWOG data and safety monitoring committee monitored the trial. Participants provided written informed consent, and the trial received central institutional review board approval and followed the Declaration of Helsinki.",
+ "population": {
+  "description": "Adolescents and adults with newly diagnosed stage III or IV classic Hodgkin’s lymphoma were enrolled between July 19, 2019, and October 5, 2022. Of 994 randomized patients, 496 were assigned to N+AVD and 498 to BV+AVD. The modified intention-to-treat efficacy population comprised 970 patients: 487 receiving N+AVD and 483 receiving BV+AVD. Safety analyses included 482 and 476 patients, respectively. Median age was 27.6 years (range, 12.0–83.7) with N+AVD and 26.8 years (range, 12.0–81.7) with BV+AVD.",
+  "inclusion_criteria": [
+   "Age 12 years or older.",
+   "Previously untreated stage III or IV classic Hodgkin’s lymphoma, with pathological findings centrally reviewed by three authors.",
+   "Zubrod performance status of 0 to 2, or Lansky performance status of 50 to 100 for patients 17 years of age or younger.",
+   "Adequate hematologic and organ function.",
+   "Controlled human immunodeficiency virus (HIV) infection was permitted."
+  ],
+  "exclusion_criteria": [
+   "Active autoimmune disease.",
+   "Preexisting interstitial lung disease.",
+   "Peripheral neuropathy of grade 2 or higher.",
+   "Patients lacking pathological confirmation of Hodgkin’s lymphoma or otherwise violating eligibility criteria were considered ineligible and excluded from the modified intention-to-treat analysis."
+  ],
+  "n_patients": 994,
+  "mean_age": null,
+  "care_setting": "256 participating sites across the United States and Canada in the National Clinical Trials Network."
+ },
+ "interventions": [
+  "N+AVD was administered intravenously on days 1 and 15 of each 28-day cycle for six cycles: nivolumab 240 mg in adults or 3 mg per kilogram in children 12 to <18 years of age, capped at 240 mg; doxorubicin 25 mg per square meter of body-surface area; vinblastine 6 mg per square meter; and dacarbazine 375 mg per square meter. Nivolumab dose reduction was not allowed.",
+  "G-CSF prophylaxis in the N+AVD group was optional at the investigator’s discretion.",
+  "Dexrazoxane was permitted to lower the risk of doxorubicin-induced cardiac toxic effects.",
+  "Radiation at 30 Gy could be delivered to residual metabolically active lesions after systemic treatment when protocol-defined criteria were met."
+ ],
+ "comparators": [
+  "BV+AVD was administered intravenously on days 1 and 15 of each 28-day cycle for six cycles: brentuximab vedotin 1.2 mg per kilogram, capped at 100 kg, together with doxorubicin 25 mg per square meter of body-surface area, vinblastine 6 mg per square meter, and dacarbazine 375 mg per square meter. Dose reductions and other modifications followed the protocol.",
+  "G-CSF prophylaxis was mandatory with BV+AVD."
+ ],
+ "outcomes": {
+  "primary": [
+   "Progression-free survival, measured from randomization until the first documented disease progression or death from any cause. Patients last known to be alive without progression were censored at their last contact date.",
+   "Disease status was assessed at baseline and 4 to 8 weeks after systemic treatment ended, with an additional assessment after radiotherapy when given. PET-CT was preferred; CT or MRI could be used if PET-CT was contraindicated. CT assessments were scheduled at 1 year and 2 years after randomization. Investigators evaluated response and progression using the 2014 Lugano classification."
+  ],
+  "secondary": [
+   "Incidence of adverse events.",
+   "Overall survival, measured from randomization until death from any cause.",
+   "Event-free survival, measured from randomization until progression or relapse, death from any cause, or initiation of non–protocol-specified antilymphoma treatment without progression."
+  ]
+ },
+ "statistical_methods": "Randomization used a 1:1 allocation with dynamic balancing across the three stratification factors. Efficacy analyses followed a modified intention-to-treat approach that excluded patients found ineligible through pathology review or eligibility violations. Sample-size planning assumed approximately 84% 2-year progression-free survival with BV+AVD and exponential cure-rate models for both groups, with long-term freedom from progression or death assumed for 70% of the BV+AVD group and 74% of the N+AVD group. Among patients with progression, an assumed between-group hazard ratio for progression of 1.67 was used. Simulations estimated 86% power to detect a 6 percentage points difference in progression-free survival, corresponding to 90% 2-year progression-free survival with N+AVD. Calculations assumed uniform accrual and a one-sided stratified log-rank test at a significance level of 2.5%. The final analysis was planned after 179 progression or death events, using a one-sided significance level of 0.021 to accommodate interim testing. Interim analyses were scheduled at 25% of expected events for futility only, and at 50% and 75% of expected events. At the 50% information-fraction analysis, with the database locked on December 15, 2022, the monitoring committee recommended reporting the primary findings after the protocol-defined efficacy boundary of a one-sided P value of less than 0.005 was crossed. Reported P values were two-sided. An updated analysis used the March 24, 2024 database lock at a 70% information fraction. Secondary analyses and subgroup analyses involving the specified stratification factors were prespecified but lacked adequate statistical power.",
+ "follow_up": "At the primary interim analysis, median follow-up was 12.1 months (range, 0 to 38.6). An updated analysis after an additional 1 year of follow-up had a median follow-up of 2.1 years (range, 0 to 4.2 years).",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "main_findings": [
+  {
+   "description": "At the prespecified second interim analysis, N+AVD significantly prolonged progression-free survival relative to BV+AVD and crossed the efficacy boundary.",
+   "metric": "HR for disease progression or death",
+   "value": "0.48",
+   "ci_95": null,
+   "p_value": "0.001",
+   "n_events": "N+AVD: 30; BV+AVD: 58",
+   "context": "Analysis at the 50% information fraction; median follow-up, 12.1 months (range, 0 to 38.6). The 99% CI was 0.27 to 0.87; P was two-sided."
+  },
+  {
+   "description": "The estimated probability of remaining alive without progression at 1 year was higher with N+AVD.",
+   "metric": "1-year progression-free survival",
+   "value": "N+AVD: 94%; BV+AVD: 86%",
+   "ci_95": "N+AVD: 91 to 96; BV+AVD: 82 to 90",
+   "p_value": null,
+   "n_events": null,
+   "context": "Primary interim analysis with median follow-up of 12.1 months."
+  },
+  {
+   "description": "The progression-free survival advantage with N+AVD persisted at the extended follow-up analysis.",
+   "metric": "HR for disease progression or death",
+   "value": "0.45",
+   "ci_95": "0.30 to 0.65",
+   "p_value": null,
+   "n_events": "N+AVD: 41; BV+AVD: 81",
+   "context": "Median follow-up, 2.1 years (range, 0 to 4.2); information fraction, 70%. The analysis was repeated after an additional 1 year of follow-up."
+  },
+  {
+   "description": "At 2 years, progression-free survival remained higher among patients assigned to N+AVD.",
+   "metric": "2-year progression-free survival",
+   "value": "N+AVD: 92%; BV+AVD: 83%",
+   "ci_95": "N+AVD: 89 to 94; BV+AVD: 79 to 86",
+   "p_value": null,
+   "n_events": null,
+   "context": "Modified intention-to-treat population; median follow-up, 2.1 years (range, 0 to 4.2)."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": "Grade 3 or higher neutropenia affected 232 patients (48%) with N+AVD and 126 patients (26%) with BV+AVD. Apart from neutropenia, high-grade adverse events were more frequent with BV+AVD.",
+  "discontinuations": "Early cessation of all treatment occurred in 37 patients (7.6%) receiving N+AVD and 58 patients (12.0%) receiving BV+AVD; adverse events were the leading reason in both arms. These percentages describe all-cause discontinuation, not exclusively discontinuation for adverse events. Nivolumab was discontinued in 46 patients (9.4%), whereas brentuximab vedotin was discontinued in 107 patients (22.2%). Brentuximab vedotin doses were reduced in 129 patients (26.7%); nivolumab dose reduction was not allowed.",
+  "related_deaths": null,
+  "notable_adverse_events": [
+   "Any-grade nausea affected 312 patients (65%) with N+AVD and 331 patients (70%) with BV+AVD.",
+   "Any-grade fatigue affected 228 patients (47%) with N+AVD and 242 patients (51%) with BV+AVD.",
+   "Any-grade neutropenia affected 272 patients (56%) with N+AVD and 160 patients (34%) with BV+AVD.",
+   "Any-grade anemia affected 190 patients (39%) with N+AVD and 217 patients (46%) with BV+AVD.",
+   "Any-grade peripheral sensory neuropathy affected 139 patients (29%) with N+AVD and 266 patients (56%) with BV+AVD; grade 2 or higher peripheral sensory neuropathy occurred in 3% and 32%, respectively.",
+   "Any-grade constipation affected 193 patients (40%) with N+AVD and 204 patients (43%) with BV+AVD.",
+   "Any-grade ALT elevation affected 160 patients (33%) with N+AVD and 201 patients (42%) with BV+AVD.",
+   "Any-grade white-cell count reduction affected 197 patients (41%) with N+AVD and 128 patients (27%) with BV+AVD.",
+   "Any-grade vomiting affected 134 patients (28%) with N+AVD and 157 patients (33%) with BV+AVD.",
+   "Any-grade AST elevation affected 125 patients (26%) with N+AVD and 160 patients (34%) with BV+AVD.",
+   "Any-grade diarrhea affected 100 patients (21%) with N+AVD and 129 patients (27%) with BV+AVD.",
+   "Any-grade alopecia affected 103 patients (21%) with N+AVD and 124 patients (26%) with BV+AVD.",
+   "Any-grade lymphocyte count reduction affected 103 patients (21%) with N+AVD and 109 patients (23%) with BV+AVD.",
+   "Any-grade oral mucositis affected 107 patients (22%) with N+AVD and 100 patients (21%) with BV+AVD.",
+   "Any-grade anorexia affected 61 patients (13%) with N+AVD and 106 patients (22%) with BV+AVD.",
+   "Any-grade abdominal pain affected 58 patients (12%) with N+AVD and 107 patients (22%) with BV+AVD.",
+   "Any-grade headache affected 69 patients (14%) with N+AVD and 75 patients (16%) with BV+AVD.",
+   "Any-grade platelet count reduction affected 52 patients (11%) with N+AVD and 86 patients (18%) with BV+AVD.",
+   "Any-grade bone pain affected 40 patients (8%) with N+AVD and 96 patients (20%) with BV+AVD.",
+   "Any-grade alkaline phosphatase elevation affected 54 patients (11%) with N+AVD and 81 patients (17%) with BV+AVD.",
+   "Any-grade fever affected 62 patients (13%) with N+AVD and 61 patients (13%) with BV+AVD.",
+   "Any-grade arthralgia affected 64 patients (13%) with N+AVD and 58 patients (12%) with BV+AVD.",
+   "Any-grade hyperglycemia affected 57 patients (12%) with N+AVD and 63 patients (13%) with BV+AVD.",
+   "Any-grade maculopapular rash affected 54 patients (11%) with N+AVD and 58 patients (12%) with BV+AVD.",
+   "Any-grade myalgia affected 52 patients (11%) with N+AVD and 57 patients (12%) with BV+AVD.",
+   "Any-grade dyspnea affected 42 patients (9%) with N+AVD and 58 patients (12%) with BV+AVD.",
+   "Any-grade weight loss affected 25 patients (5%) with N+AVD and 71 patients (15%) with BV+AVD.",
+   "Any-grade dysgeusia affected 35 patients (7%) with N+AVD and 59 patients (12%) with BV+AVD.",
+   "Febrile neutropenia, sepsis, and infection and infestation occurred at similar frequencies in the treatment arms.",
+   "Pneumonitis, gastritis, rash, and colitis occurred at similar frequencies with the two regimens.",
+   "Hypothyroidism after treatment occurred in 7% with N+AVD and <1% with BV+AVD; hyperthyroidism occurred in 3% and 0%, respectively.",
+   "Immune-related adverse events were uncommon among patients receiving N+AVD."
+  ]
+ },
+ "subgroup_analyses": [
+  "The progression-free survival advantage was generally consistent across prespecified age, disease-stage, and IPS subgroups. Secondary and subgroup analyses were preplanned but lacked adequate statistical power.",
+  "For patients aged 12–17 yr, progression or death occurred in 7/118 (5.9) with N+AVD and 21/118 (17.8) with BV+AVD; HR for disease progression or death, 0.31 (95% CI, 0.13–0.74). Event proportions are percentages.",
+  "For patients aged 18–60 yr, progression or death occurred in 27/321 (8.4) with N+AVD and 43/318 (13.5) with BV+AVD; HR for disease progression or death, 0.59 (95% CI, 0.36–0.95). Event proportions are percentages.",
+  "For patients aged >60 yr, progression or death occurred in 7/48 (14.6) with N+AVD and 17/47 (36.2) with BV+AVD; HR for disease progression or death, 0.30 (95% CI, 0.12–0.72). Event proportions are percentages.",
+  "For the IPS 0–3 subgroup, progression or death occurred in 24/332 (7.2) with N+AVD and 48/328 (14.6) with BV+AVD; HR for disease progression or death, 0.46 (95% CI, 0.28–0.76). Event proportions are percentages.",
+  "For the IPS 4–7 subgroup, progression or death occurred in 17/155 (11.0) with N+AVD and 33/155 (21.3) with BV+AVD; HR for disease progression or death, 0.46 (95% CI, 0.26–0.83). Event proportions are percentages.",
+  "For stage III disease, progression or death occurred in 12/185 (6.5) with N+AVD and 22/168 (13.1) with BV+AVD; HR for disease progression or death, 0.45 (95% CI, 0.22–0.92). Event proportions are percentages.",
+  "For stage IV disease, progression or death occurred in 29/302 (9.6) with N+AVD and 59/315 (18.7) with BV+AVD; HR for disease progression or death, 0.48 (95% CI, 0.31–0.74). Event proportions are percentages.",
+  "For symptom category B, progression or death occurred in 29/288 (10.1) with N+AVD and 54/273 (19.8) with BV+AVD; HR for disease progression or death, 0.47 (95% CI, 0.30–0.74). Event proportions are percentages.",
+  "For symptom category A, progression or death occurred in 12/199 (6.0) with N+AVD and 27/210 (12.9) with BV+AVD; HR for disease progression or death, 0.44 (95% CI, 0.22–0.86). Event proportions are percentages.",
+  "Febrile neutropenia, sepsis, and infection and infestation were more frequent at older ages: 18% among patients aged 12 to 17 years, 20% among those aged 18 to 60 years, and 33% among those aged >60 years, particularly with BV+AVD.",
+  "Among older patients receiving BV+AVD, one third stopped all treatment early, and mortality was high. Older patients receiving N+AVD had outcomes similar to those of younger patients without significantly higher morbidity or mortality; unfit and frail older patients were not enrolled.",
+  "Dexrazoxane use was concentrated among adolescents: 188 of 236 patients 12 to <18 years of age (79.7%) received it."
+ ],
+ "secondary_results": [
+  "The 2-year event-free survival estimates were 90% with N+AVD and 81% with BV+AVD. The reported stratified hazard ratio for death was 0.50 (95% CI, 0.36 to 0.71).",
+  "At 2.1 years of follow-up, estimated 2-year overall survival was 99% (95% CI, 97–100) with N+AVD and 98% (95% CI, 96–99) with BV+AVD; HR for death, 0.39 (95% CI, 0.15 to 1.03).",
+  "There were 7 all-cause deaths with N+AVD and 14 with BV+AVD; 3 and 8, respectively, occurred during treatment. Infection or sepsis was the leading cause of death, and only 3 patients died from lymphoma.",
+  "Radiotherapy was administered to 7 patients (0.7%): 3 patients (0.6%) receiving N+AVD and 4 patients (0.8%) receiving BV+AVD.",
+  "G-CSF was administered to 274 patients (56.3%) with N+AVD and 467 patients (96.7%) with BV+AVD. Its use was mandatory with BV+AVD but optional with N+AVD. The authors considered mandatory G-CSF a probable explanation for the lower neutropenia frequency with BV+AVD and attributed less bone pain with N+AVD to reduced G-CSF exposure.",
+  "Dexrazoxane was administered to 273 patients (28.1%), with similar use in the treatment arms.",
+  "Between July 19, 2019, and October 5, 2022, 994 patients were randomized: 496 to N+AVD and 498 to BV+AVD. The modified intention-to-treat efficacy population comprised 970 patients (97.6%): 487 with N+AVD and 483 with BV+AVD. Baseline characteristics were balanced between arms.",
+  "The safety population comprised 482 patients assigned to N+AVD and 476 assigned to BV+AVD. In the N+AVD arm, 5 patients were omitted because they did not receive protocol therapy; in the BV+AVD arm, 6 did not receive protocol therapy and 1 had no assessment of toxic effects."
+ ],
+ "interpretation": "In S1826, N+AVD significantly prolonged progression-free survival compared with BV+AVD in adolescents and adults with advanced-stage classic Hodgkin’s lymphoma, and event-free survival was also longer. The progression-free survival advantage was substantial, persisted with longer follow-up, and was consistent across age, disease-stage, and IPS-score subgroups. The authors considered the improvement clinically meaningful despite the high cure rate achieved with standard treatment. N+AVD also had a more favorable side-effect profile, with fewer early treatment discontinuations, fewer deaths during treatment, and infrequent immune-related toxic effects. End-of-treatment radiotherapy was used in <1% of patients. Although neutropenia occurred more often with N+AVD, febrile neutropenia, sepsis, and infections were not more frequent than with BV+AVD. Mandatory G-CSF with BV+AVD, compared with optional use with N+AVD, probably contributed to the difference in neutropenia; lower G-CSF use with N+AVD also resulted in less bone pain.",
+ "comparison_with_prior_evidence": "The findings align with a randomized trial in relapsed or refractory Hodgkin’s lymphoma in which PD-1 blockade prolonged progression-free survival compared with brentuximab vedotin monotherapy; S1826 similarly favored PD-1 blockade when the treatments were combined with chemotherapy. The greater peripheral neuropathy burden with BV+AVD was consistent with the combined microtubule inhibition produced by vinblastine and vedotin. The occurrence of neutropenia without greater infection risk with N+AVD resembled longstanding experience with ABVD, for which primary G-CSF prophylaxis is not used. Historical COG studies used different chemotherapy backbones, included stage IIB bulky disease, excluded stage IIIA disease, and administered consolidative radiotherapy to 50 to 76% of pediatric patients, contrasting with the <1% radiotherapy use in S1826. Six cycles of ABVD-type therapy with a cumulative doxorubicin dose of 300 mg per square meter are established in adults, but the doxorubicin exposure with six cycles of N+AVD exceeds that of contemporary pediatric regimens and BEACOPP or BrECADD, for which the cited doses were 140 to 200 mg per square meter. In older patients, a previous National Clinical Trials Network study of ABVD reported treatment-related mortality of 9%, largely from bleomycin-induced pulmonary toxicity, and the ECHELON-1 subset analysis continued to show inferior outcomes and substantial toxicity despite avoiding bleomycin. In S1826, older patients receiving N+AVD had outcomes similar to younger patients without significantly greater morbidity or mortality. Preliminary HD21 findings favored BrECADD over escalated BEACOPP for efficacy and tolerability, paralleling the direction of the S1826 findings. The authors regarded BrECADD and N+AVD as having the most favorable efficacy–toxicity balance reported to date within BEACOPP-derived and ABVD-derived regimens, respectively. However, differences in eligibility and population composition prevent direct comparison of S1826 and HD21. End-of-treatment consolidative radiotherapy use was <1% with N+AVD versus 14% with BrECADD.",
+ "clinical_implications": [
+  "The combination of strong disease control and very limited radiotherapy use suggests that end-of-treatment radiotherapy may have limited utility for adolescents treated with N+AVD.",
+  "Reducing radiation exposure is particularly relevant for younger patients because of their susceptibility to late effects, including secondary cancers and delayed cardiopulmonary disease.",
+  "Concomitant dexrazoxane may protect against late cardiac disease, particularly when radiotherapy is avoided.",
+  "Although higher cumulative doxorubicin exposure is associated with greater breast-cancer risk, the substantial reduction in radiotherapy is expected to help mitigate future breast-cancer risk after N+AVD.",
+  "The collaboration between pediatric and adult trial groups enabled earlier incorporation of new agents into pediatric protocols and accelerated alignment of treatment guidance for adolescents and young adults.",
+  "N+AVD avoids brentuximab vedotin, which has produced toxic effects in chemotherapy combinations, particularly among older adults."
+ ],
+ "practice_implications": [
+  "N+AVD should be strongly considered as primary treatment for adolescent and adult patients with stage III or IV Hodgkin’s lymphoma, given its clinically meaningful progression-free survival advantage, favorable side-effect profile, opportunity to avoid potentially toxic consolidative radiotherapy, and lower drug-acquisition and supportive-care costs.",
+  "BV+AVD should probably be avoided in older patients because of its particularly unfavorable side-effect profile in this group, including early discontinuation of all treatment in one third and high mortality.",
+  "The authors consider N+AVD an important new treatment option for fit older patients."
+ ],
+ "limitations": [
+  "Follow-up was short.",
+  "Although secondary analyses and subgroup analyses involving the specified stratification factors were planned in advance, they lacked adequate statistical power.",
+  "Unfit and frail older patients were not included."
+ ],
+ "strengths": [
+  "The trial population was inclusive and representative of advanced-stage classic Hodgkin’s lymphoma: approximately one quarter were younger than 18 years, 10% were older than 60 years, one quarter came from underrepresented backgrounds, and one third had IPS scores greater than 3.",
+  "Inclusive eligibility enabled enrollment of almost 100 patients over 60 years of age, a population historically underrepresented in Hodgkin’s lymphoma trials.",
+  "The study brought together COG and adult groups within the National Clinical Trials Network."
+ ],
+ "open_questions": [
+  "The relative long-term contributions of doxorubicin exposure and reduced radiotherapy to breast-cancer risk remain to be clarified.",
+  "Whether modifying N+AVD or reducing anthracycline exposure can preserve its efficacy remains an issue for future study.",
+  "The relative efficacy and safety of N+AVD and BrECADD cannot be established by directly comparing S1826 and HD21 because their populations differed.",
+  "Whether biomarkers can identify patients more likely to benefit from a particular regimen remains unresolved."
+ ],
+ "future_directions": [
+  "Continue long-term follow-up to assess the relative effects of doxorubicin dose and radiotherapy exposure on breast-cancer risk.",
+  "Evaluate modifications of N+AVD and anthracycline dose levels, potentially using biomarkers to support treatment de-escalation while maintaining efficacy.",
+  "Conduct comparative studies to establish the relative efficacy and safety of the regimens evaluated in S1826 and HD21, potentially incorporating biomarkers to guide treatment selection."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "Advanced-stage classic Hodgkin’s lymphoma",
+   "context": "The trial evaluated initial treatment in adolescents and adults with newly diagnosed stage III or IV disease."
+  },
+  {
+   "name": "Relapsed or refractory Hodgkin’s lymphoma",
+   "context": "Cited evidence supports the safety and activity of PD-1 blockade in this setting."
+  },
+  {
+   "name": "Human immunodeficiency virus (HIV) infection",
+   "context": "Patients with controlled infection could participate."
+  },
+  {
+   "name": "Active autoimmune disease",
+   "context": "This condition excluded patients from enrollment."
+  },
+  {
+   "name": "Preexisting interstitial lung disease",
+   "context": "This condition excluded patients from enrollment."
+  },
+  {
+   "name": "Peripheral sensory neuropathy",
+   "context": "Preexisting peripheral neuropathy of grade 2 or higher excluded enrollment; treatment-emergent sensory neuropathy was more frequent with BV+AVD."
+  },
+  {
+   "name": "Bulky disease",
+   "context": "A baseline disease feature defined by a tumor mass larger than 10 cm in its greatest dimension."
+  },
+  {
+   "name": "B symptoms",
+   "context": "Baseline symptoms comprised fever without infection, drenching night sweats, and unintentional weight loss of at least 10% of body weight over 6 months."
+  },
+  {
+   "name": "Neutropenia",
+   "context": "Any-grade and grade 3 or higher events were more frequent with N+AVD, without a corresponding increase in febrile neutropenia or infections."
+  },
+  {
+   "name": "Febrile neutropenia",
+   "context": "Frequency was similar between treatment groups."
+  },
+  {
+   "name": "Sepsis",
+   "context": "Frequency was similar between treatment groups; infection or sepsis was the leading cause of death."
+  },
+  {
+   "name": "Infection and infestation",
+   "context": "Events occurred at similar frequencies between groups and were more frequent in older patients."
+  },
+  {
+   "name": "Pneumonitis",
+   "context": "Occurrence was similar between treatment groups."
+  },
+  {
+   "name": "Gastritis",
+   "context": "Occurrence was similar between treatment groups."
+  },
+  {
+   "name": "Rash",
+   "context": "Overall occurrence was similar between treatment groups, and maculopapular rash was also tabulated."
+  },
+  {
+   "name": "Colitis",
+   "context": "Occurrence was similar between treatment groups."
+  },
+  {
+   "name": "Hypothyroidism",
+   "context": "Occurred more frequently after treatment with N+AVD."
+  },
+  {
+   "name": "Hyperthyroidism",
+   "context": "Occurred more frequently after treatment with N+AVD."
+  },
+  {
+   "name": "Nausea",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Fatigue",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Anemia",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Constipation",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "ALT increased",
+   "context": "An adverse laboratory finding reported more frequently with BV+AVD."
+  },
+  {
+   "name": "White-cells decreased",
+   "context": "An adverse laboratory finding tabulated for both treatment groups."
+  },
+  {
+   "name": "Vomiting",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "AST increased",
+   "context": "An adverse laboratory finding tabulated for both treatment groups."
+  },
+  {
+   "name": "Diarrhea",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Alopecia",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Lymphocyte count decreased",
+   "context": "An adverse laboratory finding tabulated for both treatment groups."
+  },
+  {
+   "name": "Mucositis, oral",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Anorexia",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Abdominal pain",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Headache",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Platelet count decreased",
+   "context": "An adverse laboratory finding tabulated for both treatment groups."
+  },
+  {
+   "name": "Bone pain",
+   "context": "Less frequent with N+AVD, which the authors attributed to reduced G-CSF use."
+  },
+  {
+   "name": "Alkaline phosphatase increased",
+   "context": "An adverse laboratory finding tabulated for both treatment groups."
+  },
+  {
+   "name": "Fever",
+   "context": "Reported as an adverse event and, when occurring without infection, as a component of B symptoms."
+  },
+  {
+   "name": "Arthralgia",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Hyperglycemia",
+   "context": "An adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Myalgia",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Dyspnea",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Weight loss",
+   "context": "Reported as an adverse event and, with specified magnitude and duration, as a component of B symptoms."
+  },
+  {
+   "name": "Dysgeusia",
+   "context": "An any-grade adverse event reported in both treatment groups."
+  },
+  {
+   "name": "Immune-related adverse events",
+   "context": "These events were infrequent among patients receiving nivolumab."
+  },
+  {
+   "name": "Doxorubicin-induced cardiac toxic effects",
+   "context": "Dexrazoxane was permitted to reduce this risk."
+  },
+  {
+   "name": "Late-onset cardiac disease",
+   "context": "The authors suggest that concomitant dexrazoxane may offer protection, particularly without radiotherapy."
+  },
+  {
+   "name": "Secondary cancers",
+   "context": "Discussed as potential late toxic effects of radiation, to which younger patients are particularly vulnerable."
+  },
+  {
+   "name": "Latent cardiopulmonary disease",
+   "context": "Discussed as a potential late toxic effect of radiation."
+  },
+  {
+   "name": "Breast cancer",
+   "context": "Higher cumulative doxorubicin exposure is associated with increased risk; the authors expect reduced radiation use to help mitigate future risk."
+  },
+  {
+   "name": "Bleomycin-induced pulmonary toxic effects",
+   "context": "In a cited National Clinical Trials Network study, these effects accounted for much of the treatment-related mortality among older patients receiving ABVD."
+  },
+  {
+   "name": "Inadequate hepatic function",
+   "context": "A documented reason for exclusion from the efficacy population."
+  },
+  {
+   "name": "Previous cancer",
+   "context": "A documented reason for exclusion from the efficacy population."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "nivolumab",
+   "mechanism": "PD-1 blockade.",
+   "context": "Combined with AVD in the experimental group; N+AVD improved progression-free survival and had a better adverse-event profile than BV+AVD."
+  },
+  {
+   "name": "brentuximab vedotin",
+   "mechanism": "CD30-directed antibody drug conjugate.",
+   "context": "Combined with AVD in the comparator group; treatment discontinuation was more frequent than with nivolumab."
+  },
+  {
+   "name": "doxorubicin",
+   "mechanism": null,
+   "context": "A shared chemotherapy component; cumulative exposure and potential late cardiac and breast-cancer risks were discussed."
+  },
+  {
+   "name": "vinblastine",
+   "mechanism": "Microtubule inhibition.",
+   "context": "A shared chemotherapy component; the authors link combined microtubule inhibition with vinblastine and vedotin to neuropathy with BV+AVD."
+  },
+  {
+   "name": "dacarbazine",
+   "mechanism": null,
+   "context": "A shared component of the chemotherapy backbone in both trial groups."
+  },
+  {
+   "name": "N+AVD",
+   "mechanism": "Combines PD-1 blockade with AVD chemotherapy.",
+   "context": "The authors consider this regimen a strong candidate for primary treatment of adolescents and adults with stage III or IV Hodgkin’s lymphoma and an important option for fit older patients."
+  },
+  {
+   "name": "BV+AVD",
+   "mechanism": "Combines a CD30-directed antibody drug conjugate with AVD chemotherapy.",
+   "context": "The randomized comparator; the authors state that it should probably be avoided in older patients because of its particularly unacceptable adverse-event profile."
+  },
+  {
+   "name": "AVD",
+   "mechanism": null,
+   "context": "The doxorubicin, vinblastine, and dacarbazine backbone used in both randomized groups."
+  },
+  {
+   "name": "ABVD",
+   "mechanism": null,
+   "context": "An established regimen discussed as background and as a comparator in earlier studies."
+  },
+  {
+   "name": "bleomycin",
+   "mechanism": null,
+   "context": "A component of ABVD and BEACOPP; pulmonary toxicity contributed substantially to mortality among older patients in a cited ABVD trial."
+  },
+  {
+   "name": "BEACOPP",
+   "mechanism": null,
+   "context": "A commonly used chemotherapy backbone discussed as background."
+  },
+  {
+   "name": "etoposide",
+   "mechanism": null,
+   "context": "Named as a component of BEACOPP."
+  },
+  {
+   "name": "cyclophosphamide",
+   "mechanism": null,
+   "context": "Named as a component of BEACOPP."
+  },
+  {
+   "name": "vincristine",
+   "mechanism": null,
+   "context": "Named as a component of BEACOPP."
+  },
+  {
+   "name": "procarbazine",
+   "mechanism": null,
+   "context": "Named as a component of BEACOPP."
+  },
+  {
+   "name": "prednisone",
+   "mechanism": null,
+   "context": "Named as a component of BEACOPP."
+  },
+  {
+   "name": "escalated BEACOPP",
+   "mechanism": null,
+   "context": "The comparator to BrECADD in the cited HD21 trial."
+  },
+  {
+   "name": "BrECADD",
+   "mechanism": null,
+   "context": "The cited HD21 trial showed superior efficacy and a better adverse-event profile than escalated BEACOPP; population differences prevent direct comparison with S1826."
+  },
+  {
+   "name": "Granulocyte colony-stimulating factor (G-CSF)",
+   "mechanism": null,
+   "context": "Prophylaxis was required with BV+AVD but optional with N+AVD; this difference probably reduced observed neutropenia with BV+AVD."
+  },
+  {
+   "name": "Dexrazoxane",
+   "mechanism": null,
+   "context": "Permitted to reduce doxorubicin-associated cardiac toxicity and used predominantly in adolescent patients."
+  },
+  {
+   "name": "Radiation therapy",
+   "mechanism": null,
+   "context": "Protocol-defined treatment of residual metabolically active lesions was allowed at 30 Gy; very low use and favorable outcomes suggest limited utility after N+AVD in adolescents."
+  },
+  {
+   "name": "PD-1 blockade",
+   "mechanism": "Targets a therapeutic vulnerability associated with alteration of 9p24.1 in Hodgkin’s Reed–Sternberg cells.",
+   "context": "Established activity in relapsed or refractory disease and encouraging initial-treatment studies provided the rationale for S1826."
+  },
+  {
+   "name": "vedotin",
+   "mechanism": "Microtubule inhibition.",
+   "context": "Discussed alongside vinblastine as contributing to dual microtubule inhibition with BV+AVD."
+  },
+  {
+   "name": "pembrolizumab",
+   "mechanism": null,
+   "context": "Named in cited studies of concurrent treatment with AVD and comparison with brentuximab vedotin in relapsed or refractory disease."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "CD30",
+   "role": "Therapeutic target.",
+   "context": "The target of brentuximab vedotin."
+  },
+  {
+   "name": "Programmed death receptor 1 (PD-1)",
+   "role": "Therapeutic target.",
+   "context": "Blockade is active in Hodgkin’s lymphoma and underpins the nivolumab-based treatment strategy."
+  },
+  {
+   "name": "PD-1 ligand",
+   "role": "Biological rationale for targeted treatment.",
+   "context": "Expression is widespread on Hodgkin’s Reed–Sternberg cells because of alterations in ligand genes."
+  },
+  {
+   "name": "PD-1 ligand genes",
+   "role": "Disease-associated genetic alterations.",
+   "context": "Alterations on chromosome 9p24.1 explain widespread ligand expression."
+  },
+  {
+   "name": "9p24.1",
+   "role": "Genetic locus associated with therapeutic vulnerability.",
+   "context": "Alteration in Hodgkin’s Reed–Sternberg cells provides a rationale for PD-1 blockade."
+  },
+  {
+   "name": "ALT",
+   "role": "Laboratory safety assessment.",
+   "context": "Increased values were tabulated as adverse events and were more frequent with BV+AVD."
+  },
+  {
+   "name": "AST",
+   "role": "Laboratory safety assessment.",
+   "context": "Increased values were tabulated as adverse events in both groups."
+  },
+  {
+   "name": "Alkaline phosphatase",
+   "role": "Laboratory safety assessment.",
+   "context": "Elevations were included among reported adverse events."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "International Prognostic Score",
+   "description": "A 7-point prognostic system assigning 1 point per adverse prognostic factor, with higher scores indicating greater risk; groups of 0 to 3 and 4 to 7 were used for stratification."
+  },
+  {
+   "name": "Zubrod performance status",
+   "description": "A 5-point functional scale in which higher values indicate greater disability; eligible patients required a score of 0 to 2."
+  },
+  {
+   "name": "Lansky performance status",
+   "description": "A scale ranging from 0 to 100 in which higher values indicate better play and activity performance; patients 17 years of age or younger required a score of 50 to 100."
+  },
+  {
+   "name": "2014 Lugano classification",
+   "description": "Used by investigators to assess treatment response and disease progression."
+  }
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Baseline profile of the modified intention-to-treat population",
+   "data": {
+    "columns": [
+     "Baseline variable",
+     "N+AVD (N=487)",
+     "BV+AVD (N=483)"
+    ],
+    "rows": [
+     [
+      "Age",
+      null,
+      null
+     ],
+     [
+      "Median age (range) — yr",
+      "27.6 (12.0–83.7)",
+      "26.8 (12.0–81.7)"
+     ],
+     [
+      "Age categories — no. (%)",
+      null,
+      null
+     ],
+     [
+      "12–17 yr",
+      "118 (24)",
+      "118 (24)"
+     ],
+     [
+      "18–60 yr",
+      "321 (66)",
+      "318 (66)"
+     ],
+     [
+      ">60 yr",
+      "48 (10)",
+      "47 (10)"
+     ],
+     [
+      "Female participants — no. (%)",
+      "216 (44)",
+      "210 (43)"
+     ],
+     [
+      "Race or ethnicity — no. (%)",
+      null,
+      null
+     ],
+     [
+      "White",
+      "372 (76)",
+      "361 (75)"
+     ],
+     [
+      "Black",
+      "58 (12)",
+      "56 (12)"
+     ],
+     [
+      "Asian",
+      "11 (2)",
+      "17 (4)"
+     ],
+     [
+      "Other or unspecified",
+      "46 (9)",
+      "49 (10)"
+     ],
+     [
+      "Hispanic",
+      "66 (14)",
+      "58 (12)"
+     ],
+     [
+      "Disease stage — no. (%)",
+      null,
+      null
+     ],
+     [
+      "III",
+      "185 (38)",
+      "168 (35)"
+     ],
+     [
+      "IV",
+      "302 (62)",
+      "315 (65)"
+     ],
+     [
+      "Presence of B symptoms — no. (%)",
+      "288 (59)",
+      "273 (57)"
+     ],
+     [
+      "IPS — no. (%)",
+      null,
+      null
+     ],
+     [
+      "0–3",
+      "332 (68)",
+      "328 (68)"
+     ],
+     [
+      "4–7",
+      "155 (32)",
+      "155 (32)"
+     ],
+     [
+      "Presence of bulky disease — no. (%)",
+      "156 (32)",
+      "127 (26)"
+     ],
+     [
+      "Positive HIV status — no. (%)",
+      "11 (2)",
+      "5 (1)"
+     ]
+    ]
+   },
+   "summary": "The treatment groups had comparable baseline profiles. These data correspond to an information fraction of 70%; percentages may not sum to 100 because of rounding. The modified intention-to-treat population excluded randomized participants found ineligible through pathology review or eligibility violations. Race and ethnicity were self-reported. B symptoms comprised fever unrelated to infection, drenching nocturnal sweating, and unintended loss of at least 10% of body weight over 6 months. The International Prognostic Score (IPS) assigns 1 point for each adverse prognostic factor on a 7-point scale, with higher values reflecting worse prognosis. Bulky disease required a tumor measuring larger than 10 cm in its greatest dimension."
+  },
+  {
+   "title": "Table 2. Any-grade adverse events by treatment group",
+   "data": {
+    "columns": [
+     "Adverse event",
+     "N+AVD (N=482), number (percent)",
+     "BV+AVD (N=476), number (percent)"
+    ],
+    "rows": [
+     [
+      "Nausea",
+      "312 (65)",
+      "331 (70)"
+     ],
+     [
+      "Fatigue",
+      "228 (47)",
+      "242 (51)"
+     ],
+     [
+      "Reduced neutrophil count",
+      "272 (56)",
+      "160 (34)"
+     ],
+     [
+      "Anemia",
+      "190 (39)",
+      "217 (46)"
+     ],
+     [
+      "Sensory peripheral neuropathy",
+      "139 (29)",
+      "266 (56)"
+     ],
+     [
+      "Constipation",
+      "193 (40)",
+      "204 (43)"
+     ],
+     [
+      "Elevated ALT",
+      "160 (33)",
+      "201 (42)"
+     ],
+     [
+      "Reduced white-cell count",
+      "197 (41)",
+      "128 (27)"
+     ],
+     [
+      "Vomiting",
+      "134 (28)",
+      "157 (33)"
+     ],
+     [
+      "Elevated AST",
+      "125 (26)",
+      "160 (34)"
+     ],
+     [
+      "Diarrhea",
+      "100 (21)",
+      "129 (27)"
+     ],
+     [
+      "Alopecia",
+      "103 (21)",
+      "124 (26)"
+     ],
+     [
+      "Reduced lymphocyte count",
+      "103 (21)",
+      "109 (23)"
+     ],
+     [
+      "Oral mucositis",
+      "107 (22)",
+      "100 (21)"
+     ],
+     [
+      "Anorexia",
+      "61 (13)",
+      "106 (22)"
+     ],
+     [
+      "Abdominal pain",
+      "58 (12)",
+      "107 (22)"
+     ],
+     [
+      "Headache",
+      "69 (14)",
+      "75 (16)"
+     ],
+     [
+      "Reduced platelet count",
+      "52 (11)",
+      "86 (18)"
+     ],
+     [
+      "Bone pain",
+      "40 (8)",
+      "96 (20)"
+     ],
+     [
+      "Elevated alkaline phosphatase",
+      "54 (11)",
+      "81 (17)"
+     ],
+     [
+      "Fever",
+      "62 (13)",
+      "61 (13)"
+     ],
+     [
+      "Arthralgia",
+      "64 (13)",
+      "58 (12)"
+     ],
+     [
+      "Hyperglycemia",
+      "57 (12)",
+      "63 (13)"
+     ],
+     [
+      "Maculopapular eruption",
+      "54 (11)",
+      "58 (12)"
+     ],
+     [
+      "Myalgia",
+      "52 (11)",
+      "57 (12)"
+     ],
+     [
+      "Dyspnea",
+      "42 (9)",
+      "58 (12)"
+     ],
+     [
+      "Weight reduction",
+      "25 (5)",
+      "71 (15)"
+     ],
+     [
+      "Altered taste",
+      "35 (7)",
+      "59 (12)"
+     ]
+    ]
+   },
+   "summary": "The table includes any-grade events affecting more than 10% of participants in either group and reflects an information fraction of 70%. Many adverse events were less frequent with N+AVD, notably sensory peripheral neuropathy, whereas reduced neutrophil counts were more frequent. ALT refers to alanine aminotransferase and AST to aspartate aminotransferase."
+  }
+ ],
+ "main_conclusion": "Among adolescents and adults with newly diagnosed stage III or IV classic Hodgkin’s lymphoma, N+AVD prolonged progression-free survival and provided a more favorable adverse-effect profile than BV+AVD. The authors regard N+AVD as a strong candidate for initial treatment, citing its clinically meaningful efficacy advantage, the opportunity to avoid potentially toxic consolidative radiation, and lower drug-acquisition and supportive-care costs.",
+ "narrative_summary": "S1826 was a phase 3, multicenter, open-label randomized trial comparing N+AVD with BV+AVD in previously untreated stage III or IV classic Hodgkin’s lymphoma among patients at least 12 years old. Of 994 randomized participants, 970 entered the modified intention-to-treat efficacy population. Both groups received six treatment cycles; radiation for residual metabolically active lesions was permitted under protocol criteria.\n\nThe prespecified second interim analysis established significantly better progression-free survival with N+AVD: hazard ratio for progression or death, 0.48; 99% CI, 0.27 to 0.87; two-sided P=0.001. At a median follow-up of 2.1 years (range, 0 to 4.2), progression-free survival at 2 years was 92% (95% CI, 89 to 94) with N+AVD versus 83% (95% CI, 79 to 86) with BV+AVD; the hazard ratio was 0.45 (95% CI, 0.30 to 0.65). Benefits were generally consistent across prespecified subgroups.\n\nSensory peripheral neuropathy occurred in 29% with N+AVD versus 56% with BV+AVD. Although neutropenia was more frequent with N+AVD, febrile neutropenia, sepsis, and infections were not more frequent. Immune-related toxicity was uncommon, and only 7 patients received radiation.\n\nThe authors favor N+AVD as a strong initial-treatment candidate and an important option for fit older patients; BV+AVD should probably be avoided in older patients because of toxicity and mortality. Follow-up remained short, secondary and subgroup analyses lacked adequate statistical power, and unfit or frail older patients were excluded.",
+ "document_sections": [
+  {
+   "heading": "BACKGROUND",
+   "content": "Adding brentuximab vedotin to therapy for advanced-stage classic Hodgkin’s lymphoma improves outcomes in adults and children. Its use nevertheless increases treatment toxicity in adults, more than half of treated pediatric patients receive consolidative radiation, and relapse remains problematic. Programmed death 1 blockade has activity in Hodgkin’s lymphoma, including in preliminary investigations of previously untreated disease."
+  },
+  {
+   "heading": "METHODS",
+   "content": "This multicenter, open-label, randomized phase 3 trial enrolled patients at least 12 years of age with newly diagnosed stage III or IV Hodgkin’s lymphoma. Participants received either brentuximab vedotin plus doxorubicin, vinblastine, and dacarbazine (BV+AVD) or nivolumab plus doxorubicin, vinblastine, and dacarbazine (N+AVD). Radiation to residual metabolically active lesions was permitted for patients meeting prespecified criteria. The primary outcome was progression-free survival, measured from randomization until the first documented disease progression or death from any cause."
+  },
+  {
+   "heading": "RESULTS",
+   "content": "Randomization involved 994 patients, of whom 970 entered the intention-to-treat efficacy population. At the second scheduled interim analysis, median follow-up was 12.1 months and the prespecified efficacy boundary was crossed. N+AVD significantly improved progression-free survival relative to BV+AVD: hazard ratio for disease progression or death, 0.48; 99% confidence interval [CI], 0.27 to 0.87; two-sided P=0.001. Because follow-up was short, the analysis was repeated with additional observation. At a median follow-up of 2.1 years (range, 0 to 4.2 years), progression-free survival at 2 years was 92% (95% CI, 89 to 94) with N+AVD and 83% (95% CI, 79 to 86) with BV+AVD; the hazard ratio for disease progression or death was 0.45 (95% CI, 0.30 to 0.65). Radiation was given to 7 patients. Immune-related adverse events with nivolumab were uncommon, whereas treatment discontinuation was more frequent with brentuximab vedotin."
+  },
+  {
+   "heading": "CONCLUSIONS",
+   "content": "Among adolescents and adults with stage III or IV advanced-stage classic Hodgkin’s lymphoma, N+AVD produced longer progression-free survival and a more favorable adverse-effect profile than BV+AVD. The trial identifier was S1826, with ClinicalTrials.gov registration NCT03907488."
+  },
+  {
+   "heading": "Nivolumab+AVD in Advanced-Stage Classic Hodgkin’s Lymphoma",
+   "content": "Combination chemotherapy has served as the standard approach to advanced-stage Hodgkin’s lymphoma for decades. Common backbones vary internationally and include doxorubicin, bleomycin, vinblastine, and dacarbazine (ABVD) and bleomycin, etoposide, doxorubicin, cyclophosphamide, vincristine, procarbazine, and prednisone (BEACOPP). Adult and pediatric approaches differ through backbone modifications, positron emission tomography (PET)–guided response adaptation, and consolidative radiotherapy after chemotherapy, which is used in 55 to 76% of pediatric patients. Incorporating the CD30-directed antibody drug conjugate brentuximab vedotin has improved outcomes in advanced-stage disease. In adults, BV+AVD improves modified progression-free survival and overall survival compared with standard ABVD. Incorporation of brentuximab vedotin into escalated BEACOPP (BrECADD) has reduced toxicity and improved efficacy. Adding brentuximab vedotin to a pediatric chemotherapy backbone improves event-free survival. Nevertheless, relapse remains a challenge, brentuximab vedotin requires more growth factor support than earlier regimens, BV+AVD is more toxic than ABVD in adults, and 53% of pediatric patients receiving brentuximab vedotin-based therapy still undergo radiotherapy. Programmed death receptor 1 (PD-1) ligand expression is ubiquitous on Hodgkin’s Reed–Sternberg cells because of alterations involving PD-1 ligand genes on chromosome 9p24.1. PD-1 blockade is safe and effective in relapsed or refractory Hodgkin’s lymphoma, and studies in untreated disease have shown high response rates and durable remissions. The SWOG Cancer Research Network and the pediatric and adult groups of the National Clinical Trials Network therefore undertook S1826, an international, open-label, randomized phase 3 comparison of nivolumab plus AVD (N+AVD) against BV+AVD in adolescents and adults with newly diagnosed stage III or IV classic Hodgkin’s lymphoma."
+  },
+  {
+   "heading": "Trial Oversight",
+   "content": "SWOG led S1826 at 256 sites in the United States and Canada within the National Clinical Trials Network. The authors designed the study, collected and analyzed its data, interpreted the findings, and took responsibility for data accuracy, completeness, and adherence to the protocol. The SWOG Statistical Center maintained the data, and the SWOG data and safety monitoring committee oversaw the trial. Every patient provided written informed consent. A central institutional review board in Rockville, MD, approved the study, which followed the principles of the Declaration of Helsinki."
+  },
+  {
+   "heading": "Trial Design",
+   "content": "Participants were randomly allocated to intravenous N+AVD or BV+AVD. N+AVD consisted of nivolumab 240 mg in adults or 3 mg per kilogram of body weight in children 12 to <18 years of age, capped at 240 mg; doxorubicin 25 mg per square meter of body-surface area; vinblastine 6 mg per square meter; and dacarbazine 375 mg per square meter. BV+AVD used brentuximab vedotin 1.2 mg per kilogram, capped at 100 kg, together with the same AVD doses. Treatment was administered on days 1 and 15 of each 28-day cycle for six cycles. The protocol specified dose reductions and other modifications. Granulocyte colony-stimulating factor (G-CSF) prophylaxis was required with BV+AVD but was optional with N+AVD at the investigator’s discretion. Dexrazoxane was permitted to lower the risk of doxorubicin-related cardiac toxicity. Radiation at 30 Gy could be delivered to residual metabolically active lesions after treatment when protocol criteria were satisfied, although it was rarely used. Stratification factors were age, categorized as 12 to 17 years, 18 to 60 years, or ≥61 years; International Prognostic Score (IPS) group, categorized as 0 to 3 or 4 to 7; and planned radiation use, categorized as yes or no. IPS is a 7-point scale in which higher scores signify a worse prognosis."
+  },
+  {
+   "heading": "Patients",
+   "content": "Eligibility required age 12 years or older, previously untreated stage III or IV classic Hodgkin’s lymphoma, adequate hematologic and organ function, and a Zubrod performance status of 0 to 2 or, for patients 17 years of age or younger, a Lansky performance status of 50 to 100. Zubrod performance status uses a 5-point scale, with higher values indicating greater disability. Lansky performance status ranges from 0 to 100, with higher scores indicating better play and activity performance. Three authors centrally reviewed pathological findings. Under SWOG policy, absence of pathological confirmation of Hodgkin’s lymphoma made a patient ineligible. Controlled human immunodeficiency virus (HIV) infection did not prevent enrollment. Exclusion criteria included active autoimmune disease, preexisting interstitial lung disease, and peripheral neuropathy of grade 2 or higher. The protocol contained the complete eligibility criteria."
+  },
+  {
+   "heading": "End Points",
+   "content": "Progression-free survival was the primary outcome and extended from randomization to the first observation of progressive disease or death from any cause. Patients last known to be alive without reported progression were censored on their last contact date. Important secondary outcomes were adverse-event incidence, overall survival, and event-free survival. Overall survival extended from randomization to death from any cause. Event-free survival extended from randomization to progression or relapse, death from any cause, or initiation of non–protocol-specified antilymphoma treatment without progression."
+  },
+  {
+   "heading": "Response Assessment",
+   "content": "Disease evaluations occurred at baseline and at treatment completion, 4 to 8 weeks after systemic therapy ended. Patients receiving radiotherapy had another response assessment afterward. PET–computed tomography (PET-CT) was preferred, but CT or magnetic resonance imaging (MRI) could be used when PET-CT was contraindicated. CT examinations were scheduled at 1 year and 2 years after randomization. Investigators evaluated response and progression using the 2014 Lugano classification."
+  },
+  {
+   "heading": "Statistical Analysis",
+   "content": "The main objective was to compare progression-free survival between N+AVD and BV+AVD. Randomization used a 1:1 ratio with dynamic balancing across the three stratification factors. Prior evidence suggested approximately 84% progression-free survival at 2 years with BV+AVD. An exponential cure-rate model was assumed for each group, with 70% of BV+AVD recipients and 74% of N+AVD recipients expected to remain free from disease progression or death over the long term. Among patients with progression, the assumed between-group hazard ratio for disease progression was 1.67. Simulations indicated 86% power to detect a between-group progression-free survival difference of 6 percentage points, corresponding to 90% progression-free survival at 2 years. Power calculations assumed uniform enrollment and a one-sided stratified log-rank test with a 2.5% significance level. Further statistical details were provided in the Supplementary Appendix. The final analysis was planned after 179 progression or death events across the groups, using a one-sided significance level of 0.021 to accommodate interim testing. Interim analyses were scheduled at 25%, 50%, and 75% of anticipated pooled progression-free survival events; the 25% analysis assessed futility only. Consistent with SWOG policy, efficacy was analyzed in a modified intention-to-treat population excluding patients found ineligible through pathology review or eligibility violations. At the 50% information-fraction interim analysis, with database lock on December 15, 2022, the SWOG data and safety monitoring committee recommended reporting the primary findings because progression-free survival crossed the protocol efficacy boundary of a one-sided P value of less than 0.005. Reported P values were two-sided. The later analysis used a database locked on March 24, 2024, at the 70% information fraction."
+  },
+  {
+   "heading": "Results",
+   "content": "The results address enrollment and treatment delivery, efficacy, and safety."
+  },
+  {
+   "heading": "Patients",
+   "content": "Between July 19, 2019, and October 5, 2022, 994 patients underwent randomization: 496 to N+AVD and 498 to BV+AVD. The modified intention-to-treat population included 970 patients (97.6%), comprising 487 N+AVD recipients and 483 BV+AVD recipients. Baseline characteristics were balanced between groups; Table 1 describes these characteristics. All treatment ended prematurely in 37 patients (7.6%) receiving N+AVD and 58 patients (12.0%) receiving BV+AVD. Table S1 lists discontinuation reasons, with adverse events the leading reason in each group. Nivolumab was discontinued in 46 patients (9.4%), whereas brentuximab vedotin was discontinued in 107 patients (22.2%). Brentuximab vedotin doses were reduced in 129 patients (26.7%); nivolumab dose reduction was prohibited. Dexrazoxane was administered to 273 patients (28.1%), with similar use between groups and use concentrated among adolescents: 188 of 236 patients 12 to <18 years of age (79.7%). G-CSF was given to 274 patients (56.3%) receiving N+AVD and 467 patients (96.7%) receiving BV+AVD. Radiation was delivered to 7 patients (0.7%): 3 patients (0.6%) receiving N+AVD and 4 patients (0.8%) receiving BV+AVD, as detailed in Table S2."
+  },
+  {
+   "heading": "Figure 1. Randomization, Follow-up, and Analysis.",
+   "content": "The participant flow diagram accounts for 994 registered and randomized patients. Of 498 patients allocated to BV+AVD, 15 were excluded: 1 failed staging criteria, 8 failed histologic criteria, 2 had inadequate hepatic function, 1 had previous cancer, and 3 had prior systemic treatment or medication incompatible with eligibility. This left 483 patients in the BV+AVD efficacy analysis. Another 7 were not included in its safety analysis: 6 did not receive protocol therapy and 1 did not undergo toxicity assessment, leaving 476 patients. Of 496 patients allocated to N+AVD, 9 were excluded: 1 failed staging criteria, 4 failed histologic criteria, 3 lacked bidimensionally measurable disease, and 1 had previous cancer. This left 487 patients in the N+AVD efficacy analysis. Another 5 did not receive protocol therapy and were omitted from the safety analysis, leaving 482 patients."
+  },
+  {
+   "heading": "Table 1. Characteristics of the Patients at Baseline (Modified Intention-toTreat Population).*",
+   "content": "The table compares baseline age, sex, patient-reported race and ethnic group, disease stage, B symptoms, IPS, bulky disease, and HIV status between the modified intention-to-treat groups. That population excludes randomized patients found ineligible through pathology review or eligibility violations. Percentages may not total 100 because of rounding, and the data correspond to a 70% information fraction. B symptoms encompass fever without infection, drenching night sweats, and unintentional loss of at least 10% of body weight over 6 months. IPS assigns 1 point for each adverse prognostic factor on a 7-point scale; higher scores indicate poorer prognosis and greater risk. Bulky disease means a tumor mass larger than 10 cm in its greatest dimension."
+  },
+  {
+   "heading": "Efficacy",
+   "content": "At the prespecified second interim analysis, representing the 50% information fraction, N+AVD crossed the efficacy boundary and significantly improved progression-free survival compared with BV+AVD. The hazard ratio for disease progression or death was 0.48 (99% CI, 0.27 to 0.87; two-sided P=0.001). Median follow-up at this primary analysis was 12.1 months (range, 0 to 38.6). Progression or death occurred in 30 N+AVD recipients and 58 BV+AVD recipients. Progression-free survival at 1 year was 94% (95% CI, 91 to 96) with N+AVD and 86% (95% CI, 82 to 90) with BV+AVD. Because the initial observation period was short, the analysis was repeated after an additional 1 year of follow-up to examine persistence of benefit. At a median follow-up of 2.1 years (range, 0 to 4.2), progression-free survival at 2 years was 92% (95% CI, 89 to 94) with N+AVD and 83% (95% CI, 79 to 86) with BV+AVD; the hazard ratio for progression or death was 0.45 (95% CI, 0.30 to 0.65). Findings were generally consistent across prespecified subgroups, including age, stage, and IPS score. Table S3 presents metabolic response at treatment completion. Event-free survival at 2 years was 90% with N+AVD and 81% with BV+AVD; the reported stratified hazard ratio for death was 0.50 (95% CI, 0.36 to 0.71). Table S4 describes event types by group. Death from any cause occurred in 7 N+AVD recipients, including 3 during treatment, and 14 BV+AVD recipients, including 8 during treatment. At 2.1 years of follow-up, overall survival at 2 years was 99% with N+AVD and 98% with BV+AVD; the hazard ratio for death was 0.39 (95% CI, 0.15 to 1.03). Table S5 lists causes of death, and Table S6 reports deaths by age group. Infection or sepsis was the leading cause of death; only 3 patients died from lymphoma."
+  },
+  {
+   "heading": "Safety",
+   "content": "Table 2 presents the most frequent adverse events, and Table S7 lists all adverse events. Nearly every adverse event other than neutropenia and arthralgia was more frequent with BV+AVD. Table S8 presents the most common adverse events of grade 3 or higher; these high-grade events were more frequent with BV+AVD except for neutropenia. Neutropenia of any grade occurred in 272 patients (56%) receiving N+AVD and 160 patients (34%) receiving BV+AVD. Grade 3 or higher neutropenia occurred in 232 patients (48%) receiving N+AVD and 126 patients (26%) receiving BV+AVD. Febrile neutropenia, sepsis, and infection and infestation occurred at similar frequencies between groups. These events were more common in older patients, occurring in 18% of those aged 12 to 17 years, 20% of those aged 18 to 60 years, and 33% of those aged >60 years, particularly with BV+AVD. Peripheral sensory neuropathy of any grade occurred in 139 N+AVD recipients (29%) and 266 BV+AVD recipients (56%); grade 2 or higher peripheral sensory neuropathy affected 3% and 32%, respectively. Pneumonitis, gastritis, rash, and colitis occurred at similar frequencies in the two groups, as shown in Table S9. Abnormal alanine aminotransferase levels occurred in 160 patients (33%) receiving N+AVD and 201 patients (42%) receiving BV+AVD. Hypothyroidism and hyperthyroidism after treatment were more frequent with N+AVD, occurring in 7% and 3%, respectively, compared with <1% and 0%, respectively, with BV+AVD, as detailed in Table S10."
+  },
+  {
+   "heading": "Figure 2. Progression-free Survival and Overall Survival (Modified Intention-to-Treat Population).",
+   "content": "The survival plots concern randomized patients remaining eligible after pathology review and assessment of eligibility criteria. The progression-free survival panel records 41 disease progression or death events with N+AVD and 81 with BV+AVD. Its 2-year estimates are 92% (95% CI, 89–94) and 83% (95% CI, 79–86), respectively, with a hazard ratio of 0.45 (95% CI, 0.30–0.65). At 0, 12, 24, 36, 48, and 60 months after randomization, numbers at risk for progression-free survival are 487, 450, 281, 101, 9, and 0 with N+AVD and 483, 392, 244, 97, 7, and 0 with BV+AVD. The overall survival panel records 7 deaths with N+AVD and 14 with BV+AVD. Overall survival estimates at 2 years are 99% (95% CI, 97–100) and 98% (95% CI, 96–99), respectively; the hazard ratio is 0.39 (95% CI, 0.15–1.03). At 0, 12, 24, 36, 48, and 60 months, overall survival numbers at risk are 487, 467, 300, 110, 9, and 0 with N+AVD and 483, 447, 274, 107, 7, and 0 with BV+AVD."
+  },
+  {
+   "heading": "Discussion",
+   "content": "S1826 demonstrated significantly longer progression-free survival with N+AVD than with BV+AVD in adolescents and adults with advanced-stage classic Hodgkin’s lymphoma. Event-free survival was also longer with N+AVD. Its adverse-effect profile was more favorable, with fewer early treatment discontinuations, fewer deaths during therapy, and a low incidence of immune-related toxicity. End-of-treatment radiation was used in very few patients (<1%), representing a dramatic reduction for adolescents relative to contemporary regimens. The enrolled population was inclusive and representative: approximately one quarter were younger than 18 years of age, 10% were older than 60 years of age, one quarter came from underrepresented backgrounds, and one third had IPS scores greater than 3. The progression-free survival benefit was substantial and consistent across age, stage, and IPS-score subgroups. In a disease with a high cure rate under standard therapy and a high threshold for changing practice, the improvements in efficacy and adverse-event risk were clinically meaningful. The prespecified interim efficacy boundary was crossed after a median follow-up of only 1 year, and longer follow-up showed that the progression-free survival improvement persisted. PD-1 blockade targets a therapeutic vulnerability resulting from genetic alteration of 9p24.1 in Hodgkin’s Reed–Sternberg cells. A cited randomized trial in relapsed or refractory Hodgkin’s lymphoma found better progression-free survival with PD-1 blockade than with brentuximab vedotin monotherapy. S1826 is consistent with that finding, showing greater effectiveness of PD-1 blockade than brentuximab vedotin when each is combined with chemotherapy in advanced-stage disease. More patients discontinued brentuximab vedotin than nivolumab, and most adverse events were less frequent with N+AVD. The substantially greater peripheral neuropathy frequency with BV+AVD was expected with the dual microtubule inhibition produced by vinblastine and vedotin. Checkpoint inhibition–associated immune adverse events were uncommon with N+AVD. Although neutropenia was more frequent with N+AVD, mandatory G-CSF with BV+AVD probably reduced neutropenia in that group relative to the optional G-CSF strategy with N+AVD. Febrile neutropenia, sepsis, and infections were not more frequent with N+AVD, and reduced G-CSF use resulted in less bone pain. Frequent neutropenia without increased infection risk resembles the longstanding experience with ABVD, another regimen without primary G-CSF prophylaxis. Collaboration between the Children’s Oncology Group (COG) and adult groups in the National Clinical Trials Network enabled earlier incorporation of new agents into pediatric protocols and accelerated harmonization of adolescent and young adult treatment guidelines. Historical COG trials in untreated pediatric advanced-stage disease used chemotherapy backbones different from adult trials, included stage IIB bulky disease, defined as a mass larger than 10 cm in greatest dimension, excluded stage IIIA disease, and used consolidative radiation in 50 to 76% of pediatric patients. Reduced radiation is particularly important because younger patients are vulnerable to late radiation effects, including secondary cancers and latent cardiopulmonary disease. The S1826 end-of-treatment radiation criteria substantially changed the approach used in COG studies. The extremely low radiation use (<1%) and excellent N+AVD outcomes suggest limited utility for radiation after N+AVD in adolescents. Six cycles of ABVD-type therapy with a cumulative doxorubicin dose of 300 mg per square meter are an established adult standard. However, six cycles of N+AVD deliver more doxorubicin than contemporary pediatric regimens and BEACOPP or BrECADD, which use 140 to 200 mg per square meter. Concomitant dexrazoxane may protect against late cardiac disease, especially without radiation. Higher cumulative doxorubicin exposure is also associated with greater breast-cancer risk, although the marked reduction in radiation is expected to help mitigate future breast-cancer risk after N+AVD. Longer follow-up will help distinguish the relative effects of doxorubicin exposure and radiation on this risk. Given the excellent efficacy of N+AVD, future studies could investigate changes to the regimen and anthracycline doses, potentially using biomarkers to reduce treatment intensity while preserving efficacy. Inclusive eligibility enabled enrollment of almost 100 patients over 60 years of age, a population historically underrepresented in Hodgkin’s lymphoma trials. Older patients with advanced-stage disease have had markedly poorer outcomes because of unacceptable toxicity from conventional therapy and more treatment-resistant tumor biology. In a prior National Clinical Trials Network study of ABVD, treatment-related mortality in older patients was 9%, largely because of bleomycin-related pulmonary toxicity. An ECHELON-1 subset analysis still found inferior outcomes and substantial toxicity in older patients despite avoiding bleomycin. In S1826, BV+AVD had a particularly unacceptable adverse-effect profile in older patients: one third stopped all treatment early, and mortality was high. BV+AVD should therefore probably be avoided in older patients. Older N+AVD recipients had outcomes similar to younger patients without significantly greater morbidity or mortality. The authors consider N+AVD an important new option for fit older patients, but unfit and frail older patients, for whom alternative approaches are often used, were not enrolled. Limitations include short follow-up. Secondary analyses and subgroup analyses involving specified stratification factors were preplanned but lacked adequate statistical power, although subgroup findings were consistent. Preliminary HD21 findings similarly showed better tolerability and efficacy for BrECADD than for escalated BEACOPP in advanced-stage classic Hodgkin’s lymphoma. BrECADD and N+AVD have shown the most favorable efficacy-to-toxicity balance observed to date among BEACOPP-derived and ABVD-derived regimens, respectively. Important population differences prevent direct comparison of S1826 and HD21: HD21 included stage IIB disease, whereas S1826 enrolled patients younger than 18 years and older than 60 years and included a racially and ethnically diverse population. Consolidative radiation was much less frequent in S1826, at <1% with N+AVD versus 14% with BrECADD. N+AVD also avoids brentuximab vedotin, which has caused toxicity in combination with chemotherapy, particularly in older adults. Comparative studies would be appropriate to establish relative regimen efficacy and safety, potentially incorporating biomarkers to identify patients more likely to benefit from a particular regimen. Overall, S1826 showed longer progression-free survival with N+AVD than BV+AVD in advanced-stage classic Hodgkin’s lymphoma. The clinically meaningful progression-free survival gain, excellent adverse-effect profile, opportunity to avoid potentially toxic consolidative radiation, and lower drug-acquisition and supportive-care costs make N+AVD a strong candidate for primary therapy in adolescents and adults with stage III or IV Hodgkin’s lymphoma."
+  },
+  {
+   "heading": "Figure 3. Subgroup Analysis of Progression-free Survival (Modified Intention-to-Treat Population).",
+   "content": "The figure compares disease progression or death with N+AVD versus BV+AVD within subgroups. For ages 12–17 yr, events occurred in 7/118 (5.9%) versus 21/118 (17.8%), with a hazard ratio of 0.31 (95% CI, 0.13–0.74). For ages 18–60 yr, the corresponding values were 27/321 (8.4%) versus 43/318 (13.5%), with a hazard ratio of 0.59 (95% CI, 0.36–0.95). For ages >60 yr, they were 7/48 (14.6%) versus 17/47 (36.2%), with a hazard ratio of 0.30 (95% CI, 0.12–0.72). For IPS 0–3, events occurred in 24/332 (7.2%) versus 48/328 (14.6%), with a hazard ratio of 0.46 (95% CI, 0.28–0.76). For IPS 4–7, events occurred in 17/155 (11.0%) versus 33/155 (21.3%), with a hazard ratio of 0.46 (95% CI, 0.26–0.83). For stage III, events occurred in 12/185 (6.5%) versus 22/168 (13.1%), with a hazard ratio of 0.45 (95% CI, 0.22–0.92). For stage IV, events occurred in 29/302 (9.6%) versus 59/315 (18.7%), with a hazard ratio of 0.48 (95% CI, 0.31–0.74). In symptom category B, events occurred in 29/288 (10.1%) versus 54/273 (19.8%), with a hazard ratio of 0.47 (95% CI, 0.30–0.74). In symptom category A, events occurred in 12/199 (6.0%) versus 27/210 (12.9%), with a hazard ratio of 0.44 (95% CI, 0.22–0.86). IPS is a 7-point system assigning 1 point to each poor prognostic factor, with higher totals indicating poorer prognosis and higher risk. Category B denotes fever without infection, drenching night sweats, and unintentional loss of at least 10% of body weight over 6 months; category A denotes absence of these symptoms."
+  },
+  {
+   "heading": "Table 2. Adverse Events of Any Grade (Modified Intention-to-Treat Population).*",
+   "content": "The table compares any-grade adverse-event frequencies between treatment groups and includes events affecting more than 10% of patients in either group. Its data correspond to a 70% information fraction."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

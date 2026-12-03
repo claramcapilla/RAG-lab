@@ -1,0 +1,954 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Myeloproliferative Neoplasms",
+  "organization": "National Comprehensive Cancer Network",
+  "doi": null,
+  "authors": [],
+  "year": 2025,
+  "version": "2.2025",
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Oncology",
+  "jurisdiction": null,
+  "source_pages": null,
+  "quality_flags": [
+   "Several footnotes and definitions of evidence and consensus categories are incomplete."
+  ],
+  "summary": "This guideline addresses Myeloproliferative Neoplasms, with the recommendations presented here focusing on low-risk and high-risk Polycythemia Vera. It covers cardiovascular risk management, Aspirin, phlebotomy, selection and modification of cytoreductive therapy, and monitoring for thrombosis, bleeding, treatment response, and disease progression. Progression to Post-PV MF or Accelerated/blast phase MPN is directed to separate management pathways.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Myeloproliferative Neoplasms",
+   "LOW-RISK POLYCYTHEMIA VERA",
+   "HIGH-RISK POLYCYTHEMIA VERA",
+   "Post-PV MF",
+   "Accelerated/blast phase MPN"
+  ],
+  "care_settings": [],
+  "target_population": [
+   "Patients with low-risk Polycythemia Vera",
+   "Patients with high-risk Polycythemia Vera",
+   "Asymptomatic patients without indications for cytoreductive therapy",
+   "Symptomatic patients with potential indications for cytoreductive therapy",
+   "Patients with intolerance or resistance to prior cytoreductive treatment"
+  ],
+  "therapeutic_areas": [
+   "Manage cardiovascular risk factors",
+   "Aspirin",
+   "Phlebotomy",
+   "cytoreductive therapy",
+   "Clinical trial",
+   "Hydroxyurea",
+   "Ropeginterferon alfa-2b-njft",
+   "Peginterferon alfa-2a",
+   "Ruxolitinib"
+  ]
+ },
+ "safety": {
+  "toxicities": [],
+  "prophylaxis": [],
+  "infection_management": []
+ },
+ "therapies_index": [
+  {
+   "name": "Aspirin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in the management of low-risk polycythemia vera."
+   ],
+   "administration": "Twice-daily administration may be considered when symptoms remain refractory.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Phlebotomy",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used in low-risk and high-risk polycythemia vera to keep hematocrit <45%."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Follow hematocrit to maintain <45%.",
+    "Assess whether phlebotomy is needed frequently or is poorly tolerated, as either may prompt initiation or modification of cytoreductive treatment."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Ropeginterferon alfa-2b-njft",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A preferred cytoreductive option for low-risk polycythemia vera when cytoreduction is indicated.",
+    "A preferred initial cytoreductive option for high-risk polycythemia vera.",
+    "An other recommended option when cytoreductive treatment needs to change, provided it has not previously been used.",
+    "An available pegylated interferon that may replace peginterferon alfa-2a when that agent is unavailable."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Monitor for new thrombosis or bleeding and clinically indicated signs or symptoms of disease progression.",
+    "In high-risk polycythemia vera, assess treatment response, including improvement in disease-related symptoms according to clinician judgment."
+   ],
+   "pathway_refs": [
+    "path_02",
+    "path_03",
+    "path_04"
+   ]
+  },
+  {
+   "name": "Hydroxyurea",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "An other recommended cytoreductive option for low-risk polycythemia vera when cytoreduction is indicated.",
+    "A preferred initial cytoreductive option for high-risk polycythemia vera.",
+    "An other recommended option when cytoreductive treatment needs to change, provided it has not previously been used."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Monitor for new thrombosis or bleeding and clinically indicated signs or symptoms of disease progression.",
+    "In high-risk polycythemia vera, assess treatment response, including improvement in disease-related symptoms according to clinician judgment.",
+    "Assess intolerance or resistance when considering a change in cytoreductive therapy."
+   ],
+   "pathway_refs": [
+    "path_02",
+    "path_03",
+    "path_04"
+   ]
+  },
+  {
+   "name": "Peginterferon alfa-2a",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "An other recommended cytoreductive option for low-risk polycythemia vera when cytoreduction is indicated.",
+    "An other recommended initial cytoreductive option for high-risk polycythemia vera.",
+    "An other recommended option when cytoreductive treatment needs to change, provided it has not previously been used."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Monitor for new thrombosis or bleeding and clinically indicated signs or symptoms of disease progression.",
+    "In high-risk polycythemia vera, assess treatment response, including improvement in disease-related symptoms according to clinician judgment."
+   ],
+   "pathway_refs": [
+    "path_03",
+    "path_04"
+   ]
+  },
+  {
+   "name": "Ruxolitinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Useful in certain circumstances as initial cytoreductive treatment for high-risk polycythemia vera.",
+    "A preferred option when cytoreductive treatment needs to change; use in high-risk PV with hydroxyurea resistance or intolerance carries category 1."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Monitor for new thrombosis or bleeding.",
+    "Assess response and clinically indicated signs or symptoms of disease progression.",
+    "Evaluate response using improvement in disease-related symptoms according to clinician judgment."
+   ],
+   "pathway_refs": [
+    "path_03",
+    "path_04"
+   ]
+  },
+  {
+   "name": "Clinical trial",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A preferred option for low-risk polycythemia vera when cytoreduction is indicated.",
+    "A preferred option in high-risk polycythemia vera when cytoreductive treatment needs to change."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_02",
+    "path_04"
+   ]
+  },
+  {
+   "name": "Manage cardiovascular risk factors",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Part of the management of both low-risk and high-risk polycythemia vera."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "LOW-RISK POLYCYTHEMIA VERA",
+   "synonyms": [],
+   "description": "The management pathway distinguishes patients without symptoms or indications for cytoreduction from symptomatic patients who may require cytoreductive treatment.",
+   "epidemiology": null,
+   "clinical_presentation": "Patients may be asymptomatic. Findings that may warrant cytoreduction include new thrombosis, disease-related major bleeding, frequent phlebotomy or intolerance of phlebotomy, splenomegaly, progressive thrombocytosis and/or leukocytosis, and disease-related symptoms such as pruritus, night sweats, or fatigue.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Reassess indications for cytoreduction and signs or symptoms of progression as clinically indicated.",
+    "recommended_tests": [
+     "Monitor for newly occurring thrombosis or bleeding.",
+     "Assess whether indications for cytoreductive treatment have developed.",
+     "Evaluate signs and symptoms of disease progression."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Progression pathways include Post-PV MF and Accelerated/blast phase MPN. Although normalization of blood counts is commonly pursued after treatment begins, it is not associated with long-term clinical benefit, and evidence does not support a target WBC or platelet count during cytoreductive therapy. Normalization may nevertheless be a treatment goal in selected patients with a severe thrombotic event or other disease-related symptoms."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "HIGH-RISK POLYCYTHEMIA VERA",
+   "synonyms": [
+    "high-risk PV"
+   ],
+   "description": "Management includes cytoreductive treatment, with subsequent decisions guided by an adequate response, an inadequate or lost response, or disease progression.",
+   "epidemiology": null,
+   "clinical_presentation": "Findings that may justify changing cytoreductive treatment include new thrombosis, disease-related major bleeding, frequent phlebotomy or intolerance of phlebotomy, splenomegaly, progressive thrombocytosis and/or leukocytosis, and symptoms such as pruritus, night sweats, or fatigue.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Assess response and signs or symptoms of progression as clinically indicated.",
+    "recommended_tests": [
+     "Monitor for newly occurring thrombosis or bleeding.",
+     "Assess treatment response and any subsequent loss of response.",
+     "Evaluate signs and symptoms of disease progression.",
+     "Assess intolerance or resistance to previous cytoreductive treatment and other potential indications for a treatment change."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Response assessment should reflect improvement in disease-related symptoms, using clinical judgment; response criteria were developed primarily for clinical trials. Normalization of blood counts is not associated with long-term clinical benefit, and evidence does not support a target WBC or platelet count during cytoreductive therapy. Normalization may be a goal in selected patients with a severe thrombotic event or other disease-related symptoms. Progression pathways include Post-PV MF and Accelerated/blast phase MPN."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "Post-PV MF",
+   "synonyms": [],
+   "description": "Identified as a disease-progression outcome in the polycythemia vera pathways, with management directed to MPN-2.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "Accelerated/blast phase MPN",
+   "synonyms": [],
+   "description": "Identified as a disease-progression outcome in the polycythemia vera pathways, with management directed to MPN-AP/BP-1.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": []
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "POLYCYTHEMIA VERA",
+   "setting": "first_line",
+   "patient_population": "Low-risk patients without symptoms or indications for cytoreductive treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Begin management without cytoreductive treatment in asymptomatic low-risk patients who have no indication for it.",
+    "Assess whether cytoreduction becomes appropriate if new thrombosis, disease-related major bleeding, frequent phlebotomy, phlebotomy intolerance, splenomegaly, progressive thrombocytosis and/or leukocytosis, or disease-related symptoms develop.",
+    "If progression occurs, follow the Post-PV MF pathway at MPN-2 or the accelerated/blast phase MPN pathway at MPN-AP/BP-1, as applicable."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Cytoreductive therapy",
+     "reason": "The low-risk pathway advises against cytoreduction as initial treatment."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "As clinically indicated",
+     "method": "Assess for new thrombosis or bleeding, emerging indications for cytoreductive treatment, and symptoms or signs of disease progression.",
+     "interpretation": "New indications for cytoreduction lead to consideration of the symptomatic low-risk treatment pathway; disease progression leads to the relevant advanced-disease pathway."
+    }
+   ],
+   "supportive_care": [
+    "Address cardiovascular risk factors.",
+    "Use Aspirin.",
+    "Perform phlebotomy to keep hematocrit <45%."
+   ],
+   "special_considerations": "Recommendations are category 2A unless a different category is specified.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "POLYCYTHEMIA VERA",
+   "setting": "first_line",
+   "patient_population": "Symptomatic low-risk patients with potential indications for cytoreductive treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Initiate cytoreductive treatment in the symptomatic low-risk pathway.",
+    "Potential indications include new thrombosis or disease-related major bleeding, frequent phlebotomy or intolerance of phlebotomy, splenomegaly, progressive thrombocytosis and/or leukocytosis, and disease-related symptoms such as pruritus, night sweats, or fatigue.",
+    "If peginterferon alfa-2a is unavailable, another available pegylated interferon, such as ropeginterferon alfa-2b-njft, is an appropriate option.",
+    "Use PV-2 for subsequent treatment recommendations.",
+    "If progression occurs, follow MPN-2 for Post-PV MF or MPN-AP/BP-1 for accelerated/blast phase MPN."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Clinical trial",
+     "evidence_level": "category 2A",
+     "recommendation_grade": "Preferred regimens",
+     "summary": "Clinical trial participation is a preferred option when cytoreductive treatment is indicated in low-risk disease.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Ropeginterferon alfa-2b-njft",
+     "evidence_level": "category 2A",
+     "recommendation_grade": "Preferred regimens",
+     "summary": "A preferred cytoreductive option for symptomatic low-risk disease with indications for treatment.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Hydroxyurea",
+     "evidence_level": "category 2A",
+     "summary": "Included among the other recommended cytoreductive options for low-risk disease requiring treatment.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "Peginterferon alfa2a",
+     "evidence_level": "category 2A",
+     "summary": "Included among the other recommended cytoreductive options for low-risk disease requiring treatment.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "As clinically indicated",
+     "method": "Monitor for new thrombosis or bleeding and for symptoms or signs of disease progression.",
+     "interpretation": "Progression requires assessment under the corresponding Post-PV MF or accelerated/blast phase MPN pathway."
+    },
+    {
+     "timepoint": "After treatment initiation",
+     "method": "Assess blood counts in the context of disease-related symptoms and thrombotic events.",
+     "interpretation": "Although count normalization is commonly sought in practice, it is not associated with long-term clinical benefit. Evidence does not support a target WBC or platelet count during cytoreductive treatment. Normalization may be a treatment goal in selected patients with a severe thrombotic event or other disease-related symptoms."
+    }
+   ],
+   "supportive_care": [
+    "Address cardiovascular risk factors.",
+    "Use Aspirin.",
+    "Perform phlebotomy to keep hematocrit <45%."
+   ],
+   "special_considerations": "Recommendations are category 2A unless a different category is specified.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "POLYCYTHEMIA VERA",
+   "setting": "first_line",
+   "patient_population": "Patients with high-risk disease requiring initial cytoreductive treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Use a cytoreductive regimen for high-risk disease.",
+    "Monitor patients with an adequate response; an inadequate response or loss of response prompts assessment for a change in cytoreductive treatment.",
+    "Potential reasons to change treatment include intolerance or resistance to prior cytoreduction, new thrombosis or disease-related major bleeding, frequent phlebotomy or phlebotomy intolerance, splenomegaly, progressive thrombocytosis and/or leukocytosis, or disease-related symptoms such as pruritus, night sweats, and fatigue.",
+    "If peginterferon alfa-2a is unavailable, another available pegylated interferon, such as ropeginterferon alfa-2b-njft, is appropriate.",
+    "For progression to Post-PV MF, follow MPN-2; for accelerated/blast phase MPN, follow MPN-AP/BP-1."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Hydroxyurea",
+     "evidence_level": "category 2A",
+     "recommendation_grade": "Preferred regimens",
+     "summary": "A preferred option for initial cytoreduction in high-risk disease.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Ropeginterferon alfa-2b-njft",
+     "evidence_level": "category 2A",
+     "recommendation_grade": "Preferred regimens",
+     "summary": "A preferred option for initial cytoreduction in high-risk disease.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Peginterferon alfa-2a",
+     "evidence_level": "category 2A",
+     "summary": "Listed as another recommended regimen for initial cytoreduction in high-risk disease.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "Ruxolitinib",
+     "evidence_level": "category 2A",
+     "summary": "Listed as useful in certain circumstances for cytoreduction in high-risk disease.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "As clinically indicated",
+     "method": "Monitor treatment response, new thrombosis or bleeding, and symptoms or signs of disease progression.",
+     "interpretation": "An inadequate response or loss of response warrants evaluation of indications for changing cytoreductive treatment."
+    },
+    {
+     "timepoint": "During response assessment",
+     "method": "Use clinician judgment to assess improvement in disease-related symptoms.",
+     "interpretation": "Response criteria were developed primarily for clinical trials, and clinical benefit may occur without meeting their thresholds."
+    },
+    {
+     "timepoint": "After treatment initiation",
+     "method": "Evaluate blood counts together with symptoms and thrombotic events.",
+     "interpretation": "Count normalization is commonly pursued but is not associated with long-term clinical benefit. Evidence does not support a target WBC or platelet count during cytoreductive treatment. Normalization may be a goal for selected patients with a severe thrombotic event or other disease-related symptoms."
+    }
+   ],
+   "supportive_care": [
+    "Address cardiovascular risk factors.",
+    "Perform phlebotomy to keep hematocrit <45%.",
+    "Aspirin twice daily may be considered when symptoms are refractory."
+   ],
+   "special_considerations": "Recommendations are category 2A unless a different category is specified.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "POLYCYTHEMIA VERA",
+   "setting": "second_line",
+   "patient_population": "Patients with high-risk disease and an inadequate response or loss of response to prior cytoreductive treatment, with potential indications for a treatment change.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Assess a change in cytoreductive treatment for intolerance or resistance to prior treatment, new thrombosis or disease-related major bleeding, frequent phlebotomy or phlebotomy intolerance, splenomegaly, progressive thrombocytosis and/or leukocytosis, or disease-related symptoms such as pruritus, night sweats, and fatigue.",
+    "Ropeginterferon alfa-2b-njft, Hydroxyurea, and Peginterferon alfa-2a are listed as other recommended options only when the respective agent has not previously been used.",
+    "If peginterferon alfa-2a is unavailable, another available pegylated interferon, such as ropeginterferon alfa-2b-njft, is appropriate.",
+    "For progression to Post-PV MF, follow MPN-2; for accelerated/blast phase MPN, follow MPN-AP/BP-1."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Clinical trial",
+     "evidence_level": "category 2A",
+     "recommendation_grade": "Preferred regimens",
+     "summary": "Clinical trial participation is a preferred option when high-risk disease requires a change in cytoreductive treatment.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Ruxolitinib",
+     "evidence_level": "category 1 for high-risk PV for hydroxyurea resistance or intolerance",
+     "recommendation_grade": "Preferred regimens",
+     "summary": "A preferred option when changing cytoreductive treatment. The category 1 designation specifically applies to high-risk PV with hydroxyurea resistance or intolerance; the document otherwise assigns category 2A unless specified.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Ropeginterferon alfa-2b-njft",
+     "evidence_level": "category 2A",
+     "summary": "Included among the other recommended options when cytoreductive treatment is changed.",
+     "conditions_for_use": "Use only if not previously administered."
+    },
+    {
+     "name": "Hydroxyurea",
+     "evidence_level": "category 2A",
+     "summary": "Included among the other recommended options when cytoreductive treatment is changed.",
+     "conditions_for_use": "Use only if not previously administered."
+    },
+    {
+     "name": "Peginterferon alfa-2a",
+     "evidence_level": "category 2A",
+     "summary": "Included among the other recommended options when cytoreductive treatment is changed.",
+     "conditions_for_use": "Use only if not previously administered."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "As clinically indicated",
+     "method": "Assess treatment response, new thrombosis or bleeding, and symptoms or signs of disease progression.",
+     "interpretation": "An inadequate response or loss of response prompts reassessment of the need to change cytoreductive treatment."
+    },
+    {
+     "timepoint": "During response assessment",
+     "method": "Assess improvement in disease-related symptoms at the clinician's discretion.",
+     "interpretation": "Clinical-trial response criteria may not capture all clinical benefit."
+    },
+    {
+     "timepoint": "After treatment initiation",
+     "method": "Assess blood counts in conjunction with disease-related symptoms and thrombotic events.",
+     "interpretation": "Count normalization is not associated with long-term clinical benefit, and evidence does not support a target WBC or platelet count during cytoreductive treatment. Normalization may nevertheless be a goal in selected patients with a severe thrombotic event or other disease-related symptoms."
+    }
+   ],
+   "supportive_care": [
+    "Address cardiovascular risk factors.",
+    "Perform phlebotomy to keep hematocrit <45%.",
+    "Aspirin twice daily may be considered when symptoms are refractory."
+   ],
+   "special_considerations": "Recommendations are category 2A unless a different category is specified.",
+   "condition_ref": null
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Address cardiovascular risk factors in patients with low-risk disease.",
+   "context": "Initial management of low-risk disease.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Include Aspirin in the management of low-risk disease.",
+   "context": "Initial management of low-risk disease.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Use phlebotomy to keep hematocrit <45%.",
+   "context": "Management of low-risk disease.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Do not use cytoreductive therapy as the initial treatment for low-risk disease.",
+   "context": "Initial management of low-risk disease.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "For asymptomatic patients without an indication for cytoreduction, monitor for newly occurring thrombosis or bleeding, assess whether indications for cytoreductive therapy emerge, and evaluate signs and symptoms of progression as clinically indicated.",
+   "context": "Low-risk disease without symptoms or indications for cytoreductive treatment; progression assessment refers to MPN-E 1 of 2.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Initiate cytoreductive therapy in the symptomatic low-risk treatment pathway when potential indications are present. These include newly occurring thrombosis or disease-related major bleeding, frequent phlebotomy or intolerance of phlebotomy, splenomegaly, progressive thrombocytosis and/or leukocytosis, or disease-related symptoms such as pruritus, night sweats, and fatigue.",
+   "context": "Symptomatic low-risk disease with potential indications for cytoreductive treatment.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "When cytoreduction is indicated in low-risk disease, the preferred choices are participation in a clinical trial or treatment with Ropeginterferon alfa-2b-njft.",
+   "context": "Low-risk disease requiring cytoreductive treatment.",
+   "strength": "Preferred regimens",
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Hydroxyurea or Peginterferon alfa-2a are additional recommended choices when low-risk disease requires cytoreductive treatment.",
+   "context": "Low-risk disease requiring cytoreductive treatment.",
+   "strength": "Other recommended regimens",
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "If peginterferon alfa-2a cannot be obtained, another available pegylated interferon, such as ropeginterferon alfa-2b-njft, is an appropriate substitute.",
+   "context": "Selection of cytoreductive treatment in the low-risk and high-risk pathways.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA; TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "There are no evidence-based data supporting a recommendation for a specific target WBC or platelet count in patients receiving cytoreductive therapy. Blood count normalization may nevertheless be a treatment objective in selected patients with a severe thrombotic event or other disease-related symptoms.",
+   "context": "Treatment goals during cytoreductive therapy in the low-risk and high-risk pathways.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": "Although blood count normalization is commonly pursued in practice, it is not associated with long-term clinical benefit, and evidence-based data do not support a target WBC or platelet count.",
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA; TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "For progression to Post-PV MF, follow MPN-2; for progression to Accelerated/blast phase MPN, follow MPN-AP/BP-1.",
+   "context": "Disease progression in either the low-risk or high-risk treatment pathway.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA; TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Address cardiovascular risk factors in patients with high-risk disease.",
+   "context": "Management of high-risk disease.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Use phlebotomy to keep hematocrit <45%.",
+   "context": "Management of high-risk disease.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "For high-risk disease requiring cytoreduction, Hydroxyurea or Ropeginterferon alfa-2b-njft are the preferred treatment choices.",
+   "context": "Initial cytoreductive treatment of high-risk disease.",
+   "strength": "Preferred regimens",
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Peginterferon alfa-2a is another recommended cytoreductive treatment for high-risk disease.",
+   "context": "Initial cytoreductive treatment of high-risk disease.",
+   "strength": "Other recommended regimen",
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Ruxolitinib is a cytoreductive option for high-risk disease in certain circumstances.",
+   "context": "Initial cytoreductive treatment options for high-risk disease.",
+   "strength": "Useful in certain circumstances",
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "When response is adequate, monitor for newly occurring thrombosis or bleeding, assess treatment response, and evaluate signs and symptoms of progression as clinically indicated.",
+   "context": "High-risk disease with an adequate response; progression assessment refers to MPN-E 1 of 2.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "For an inadequate response or a lost response, assess potential reasons to change cytoreductive treatment: intolerance or resistance to the previous cytoreductive treatment, newly occurring thrombosis or disease-related major bleeding, frequent phlebotomy or intolerance of phlebotomy, splenomegaly, progressive thrombocytosis and/or leukocytosis, or disease-related symptoms such as pruritus, night sweats, and fatigue.",
+   "context": "High-risk disease with an inadequate response or loss of response.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Participation in a clinical trial is a preferred option when a change in cytoreductive treatment is indicated.",
+   "context": "High-risk disease with an inadequate response or loss of response.",
+   "strength": "Preferred regimens",
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "Ruxolitinib is a preferred option when a change in cytoreductive treatment is indicated; its recommendation is category 1 for high-risk PV with hydroxyurea resistance or intolerance.",
+   "context": "High-risk PV with hydroxyurea resistance or intolerance.",
+   "strength": "Preferred regimens",
+   "evidence_level": "category 1",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Outside the specifically designated category 1 setting of hydroxyurea resistance or intolerance, Ruxolitinib remains a preferred option in the pathway for changing cytoreductive treatment.",
+   "context": "High-risk disease with an inadequate response or loss of response requiring a change of cytoreductive treatment.",
+   "strength": "Preferred regimens",
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "When changing cytoreductive treatment, additional recommended options are Ropeginterferon alfa-2b-njft, Hydroxyurea, or Peginterferon alfa-2a, provided the selected agent has not previously been used.",
+   "context": "High-risk disease with an inadequate response or loss of response.",
+   "strength": "Other recommended regimens",
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "Aspirin twice daily may be considered when symptoms remain refractory.",
+   "context": "Management of refractory symptoms in the high-risk disease pathway.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": null,
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Assess response according to improvement in disease-related symptoms, using clinician judgment.",
+   "context": "Response assessment during treatment of high-risk disease.",
+   "strength": null,
+   "evidence_level": "category 2A",
+   "grading_system": "NCCN Categories of Evidence and Consensus",
+   "rationale": "Response criteria were developed primarily for clinical trials.",
+   "condition": "POLYCYTHEMIA VERA",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "condition_ref": null
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA",
+   "content": "For low-risk disease, initial cytoreductive treatment is not recommended. Management includes addressing cardiovascular risk factors, Aspirin, and phlebotomy to maintain hematocrit <45%. The hematocrit cutoff should be individualized, for example when symptoms progress. Patients who are asymptomatic and have no indication for cytoreduction should be monitored for new thrombosis or bleeding and assessed for emerging indications for cytoreductive therapy and signs or symptoms of disease progression, as clinically indicated; the document refers to MPN-E 1 of 2. Potential indications for cytoreduction in symptomatic patients include new thrombosis or disease-related major bleeding, frequent phlebotomy or intolerance of phlebotomy, splenomegaly, progressive thrombocytosis and/or leukocytosis, and disease-related symptoms such as pruritus, night sweats, or fatigue. When cytoreduction is indicated, initiate treatment. Preferred options are a clinical trial or Ropeginterferon alfa-2b-njft; other recommended options are Hydroxyurea or Peginterferon alfa2a. Subsequent treatment recommendations are provided on PV-2. Although normalizing blood counts after treatment begins is commonly a clinical goal, it is not associated with long-term clinical benefit. Evidence-based data do not support a target white blood cell (WBC) or platelet count during cytoreductive treatment. Blood-count normalization might nevertheless be a treatment goal in selected patients with a severe thrombotic event or other disease-related symptoms. A footnote identifies a cytoreductive option for younger patients or pregnant patients requiring cytoreduction without identifying that option in the statement. If peginterferon alfa-2a is unavailable, another available pegylated interferon, such as ropeginterferon alfa-2b-njft, is appropriate. For progression to Post-PV MF, the document refers to MPN-2; for Accelerated/blast phase MPN, it refers to MPN-AP/BP-1. Recommendations carry category 2A unless a different category is specified."
+  },
+  {
+   "heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "content": "Management includes controlling cardiovascular risk factors and using phlebotomy to maintain hematocrit <45%. The hematocrit cutoff should be individualized, for example when symptoms progress. For cytoreductive treatment, preferred options are Hydroxyurea or Ropeginterferon alfa-2b-njft. Peginterferon alfa-2a is another recommended option, while Ruxolitinib is useful in certain circumstances. With an adequate response, monitor for new thrombosis or bleeding, treatment response, and signs or symptoms of disease progression as clinically indicated; the document refers to MPN-E 1 of 2. An inadequate response or loss of response prompts consideration of a change in cytoreductive therapy. Potential indications for changing treatment include intolerance or resistance to previous cytoreduction, new thrombosis or disease-related major bleeding, frequent phlebotomy or intolerance of phlebotomy, splenomegaly, progressive thrombocytosis and/or leukocytosis, and disease-related symptoms such as pruritus, night sweats, or fatigue. Preferred subsequent options are a clinical trial or Ruxolitinib. Ruxolitinib carries category 1 for high-risk PV with hydroxyurea resistance or intolerance. Other recommended subsequent options are Ropeginterferon alfa-2b-njft, Hydroxyurea, or Peginterferon alfa-2a, each if not previously used. Aspirin twice daily may be considered for refractory symptoms. Although blood-count normalization after treatment initiation is commonly pursued in practice, it is not associated with long-term clinical benefit. Evidence-based data do not support a target WBC or platelet count during cytoreductive therapy. Normalization might be a treatment goal in selected patients with a severe thrombotic event or other disease-related symptoms. If peginterferon alfa-2a is unavailable, another available pegylated interferon, such as ropeginterferon alfa-2b-njft, is appropriate. Response criteria were developed primarily for clinical trials. Clinicians should assess response according to improvement in disease-related symptoms, using their clinical judgment. For progression to Post-PV MF, the document refers to MPN-2; for Accelerated/blast phase MPN, it refers to MPN-AP/BP-1. Recommendations carry category 2A unless another category is specified."
+  },
+  {
+   "heading": "NCCN Categories of Evidence and Consensus",
+   "content": "The table presents NCCN evidence and consensus categories and their relationship to agreement about whether an intervention is appropriate. Recommendations are assigned category 2A unless a different category is explicitly indicated."
+  },
+  {
+   "heading": "NCCN Categories of Preference",
+   "content": "The table presents the NCCN preference classifications for interventions. All recommendations are regarded as appropriate. Recommendations carry category 2A unless another category is explicitly indicated."
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "algorithm",
+   "title": "Management pathway for low-risk polycythemia vera",
+   "source_heading": "TREATMENT FOR LOW-RISK POLYCYTHEMIA VERA",
+   "data": null,
+   "description": "Step 1: For low-risk disease, address cardiovascular risk factors, use Aspirin, and perform phlebotomy to maintain hematocrit <45%. Cytoreductive therapy is not recommended initially. Step 2: If the patient is asymptomatic and has no indication for cytoreduction, monitor for new thrombosis or bleeding and assess for indications for cytoreductive treatment and manifestations of disease progression as clinically indicated. Step 3: In symptomatic patients, assess potential indications for cytoreduction: new thrombosis or disease-related major bleeding; frequent phlebotomy or intolerance of phlebotomy; splenomegaly; progressive thrombocytosis and/or leukocytosis; or disease-related symptoms such as pruritus, night sweats, and fatigue. When indicated, initiate cytoreductive treatment. Preferred options are a clinical trial or Ropeginterferon alfa-2b-njft; other recommended options are Hydroxyurea or Peginterferon alfa-2a. Refer to PV-2 for subsequent management. Step 4: If progression occurs, follow MPN-2 for Post-PV MF or MPN-AP/BP-1 for accelerated/blast phase MPN. Treatment notes: Normalizing blood counts is a common clinical objective but is not associated with long-term clinical benefit; evidence does not support a target WBC or platelet count during cytoreductive treatment. Normalization may nevertheless be an objective in selected patients with a severe thrombotic event or other disease-related symptoms. If peginterferon alfa-2a is unavailable, another available pegylated interferon, such as ropeginterferon alfa-2b-njft, is appropriate. Recommendations carry category 2A unless another category is specified.",
+   "summary": "This pathway distinguishes observation with baseline management from initiation of cytoreduction in low-risk polycythemia vera. It identifies treatment triggers, regimen preferences, monitoring priorities, and referral pathways for progression.",
+   "clinical_relevance": "It supports decisions about when low-risk disease warrants cytoreductive treatment while retaining the recommendation against its routine initial use."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "algorithm",
+   "title": "Management pathway for high-risk polycythemia vera",
+   "source_heading": "TREATMENT FOR HIGH-RISK POLYCYTHEMIA VERA",
+   "data": null,
+   "description": "Step 1: Address cardiovascular risk factors and use phlebotomy to maintain hematocrit <45%. Select cytoreductive treatment: preferred regimens are Hydroxyurea or Ropeginterferon alfa-2b-njft; Peginterferon alfa-2a is another recommended regimen; Ruxolitinib is useful in certain circumstances. Step 2: With an adequate response, monitor for new thrombosis or bleeding, treatment response, and manifestations of progression as clinically indicated. Step 3: With inadequate response or loss of response, assess potential reasons to change cytoreduction: intolerance or resistance to previous cytoreductive treatment; new thrombosis or disease-related major bleeding; frequent phlebotomy or intolerance of phlebotomy; splenomegaly; progressive thrombocytosis and/or leukocytosis; or disease-related symptoms such as pruritus, night sweats, and fatigue. Step 4: For a treatment change, preferred options are a clinical trial or Ruxolitinib. Ruxolitinib carries category 1 for high-risk PV with hydroxyurea resistance or intolerance. Other recommended options are Ropeginterferon alfa-2b-njft, Hydroxyurea, or Peginterferon alfa-2a, each only if not previously used. Step 5: For progression to Post-PV MF, refer to MPN-2; for accelerated/blast phase MPN, refer to MPN-AP/BP-1. Treatment notes: Aspirin twice daily may be considered for refractory symptoms. Normalization of blood counts is not associated with long-term clinical benefit, and evidence does not support a target WBC or platelet count during cytoreduction; normalization may be an objective in selected patients with a severe thrombotic event or other disease-related symptoms. If peginterferon alfa-2a is unavailable, another available pegylated interferon, such as ropeginterferon alfa-2b-njft, is appropriate. Response criteria were developed primarily for clinical trials, and clinical benefit may occur without meeting their threshold; clinicians should assess response through improvement in disease-related symptoms. Recommendations carry category 2A unless another category is specified.",
+   "summary": "This pathway presents initial cytoreduction, response monitoring, and treatment changes for high-risk polycythemia vera. It distinguishes regimen preferences and the category 1 recommendation for Ruxolitinib in hydroxyurea-resistant or intolerant high-risk PV.",
+   "clinical_relevance": "It connects inadequate response, intolerance, thrombotic or bleeding events, and persistent disease manifestations with reassessment of cytoreductive treatment."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "NCCN evidence and consensus categories",
+   "source_heading": "NCCN Categories of Evidence and Consensus",
+   "data": {
+    "columns": [
+     "NCCN Categories of Evidence and Consensus",
+     null
+    ],
+    "rows": [
+     [
+      "Category 1",
+      null
+     ],
+     [
+      "Category 2A",
+      "The intervention is considered appropriate."
+     ],
+     [
+      "Category 2B",
+      "The intervention is considered appropriate."
+     ],
+     [
+      null,
+      "At any evidence level, major disagreement within NCCN concerns whether the intervention is appropriate."
+     ]
+    ]
+   },
+   "description": "The statement concerning major NCCN disagreement has no explicitly associated category label. Recommendations default to category 2A unless an exception is stated.",
+   "summary": "The table presents NCCN evidence and consensus category labels and statements about intervention appropriateness. The accompanying note establishes category 2A as the default recommendation category.",
+   "clinical_relevance": "It provides the category framework used to interpret the polycythemia vera treatment recommendations."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "NCCN intervention preference categories",
+   "source_heading": "NCCN Categories of Preference",
+   "data": {
+    "columns": [
+     "NCCN Categories of Preference"
+    ],
+    "rows": [
+     [
+      "Preferred intervention Other recommended intervention Useful in certain circumstances"
+     ],
+     [
+      "Other recommended intervention"
+     ],
+     [
+      "Useful in certain circumstances"
+     ]
+    ]
+   },
+   "description": "The preference labels distinguish preferred interventions, other recommended interventions, and interventions useful in selected circumstances. The document states that recommendations across these categories are appropriate.",
+   "summary": "This table lists the NCCN preference terminology applied to treatment options. These labels accompany the regimen choices in the polycythemia vera pathways.",
+   "clinical_relevance": "It helps distinguish treatment preference from whether an intervention is considered appropriate."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

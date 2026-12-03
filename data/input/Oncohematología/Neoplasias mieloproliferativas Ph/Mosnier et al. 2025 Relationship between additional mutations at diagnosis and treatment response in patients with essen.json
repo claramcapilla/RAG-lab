@@ -1,0 +1,972 @@
+{
+ "title": "Relationship between additional mutations at diagnosis and treatment response in patients with essential thrombocythemia",
+ "authors": [
+  "Carole Mosnier",
+  "Sarah Bellal",
+  "Laurane Cottin",
+  "Françoise Boyer",
+  "Sandrine Lemoine",
+  "Amélie Bachelot",
+  "Joris Argentin",
+  "Bertille Pawlicki",
+  "Marie-Christine Copin",
+  "Rébecca Jouanneau-Courville",
+  "Anaïs Malinge",
+  "Jérémie Riou",
+  "Mathilde Hunault-Berger",
+  "Valérie Ugo",
+  "Corentin Orvain",
+  "Damien Luque Paz"
+ ],
+ "journal": "Blood Advances",
+ "year": 2025,
+ "doi": "10.1182/bloodadvances.2024014791",
+ "trial_registration": null,
+ "article_type": "cohort",
+ "article_subtype": "Retrospective, single-center observational cohort study",
+ "medical_specialty": "Hematology",
+ "keywords": [],
+ "language": "en",
+ "condition_or_topic": "Additional mutations at diagnosis and response to first-line treatment in essential thrombocythemia (ET).",
+ "clinical_background": "ET is a BCR::ABL1-negative myeloproliferative neoplasm (MPN), with driver mutations involving JAK2 (50%-60% of patients), CALR (20%-30%), or MPL (2%-5%); 10% to 20% of patients lack a driver mutation and are classified as triple negative. Vascular complications are a major source of morbidity. Progression to myelofibrosis (MF) occurs in 9% of cases at 10 years, and progression to acute myeloid leukemia occurs in 2.6% to 7.5% of cases at 20 years; both transformations carry an adverse prognosis. European Leukemia Network and National Comprehensive Cancer Network guidelines recommend cytoreduction for patients at high thrombotic risk, defined as age >60 years or previous thrombosis. Hydroxyurea (HU) is recommended for first-line cytoreduction, while interferon may also be used because its capacity to reduce JAK2 allele burden may limit progression. Twenty percent of patients develop HU resistance or intolerance, which is associated with increased MF transformation and mortality. Additional somatic mutations occur in ~45% of patients with ET, and mutations involving TP53 or spliceosome genes may be associated with progression. Although their prognostic relevance has been investigated, evidence linking additional mutations to treatment response in ET remains limited. Two previous interferon studies involving 39 and 31 patients, respectively, associated additional mutations with poorer responses. Identifying diagnostic markers of treatment response could help individualize treatment selection and follow-up.",
+ "objectives": [
+  "To investigate the association between additional mutations present at diagnosis and response to first-line HU or pegylated interferon in patients with ET."
+ ],
+ "clinical_question": "In patients with ET receiving first-line HU or pegylated interferon (population), is the presence of additional mutations at diagnosis (exposure), compared with their absence (comparator), associated with response to first-line treatment, particularly achievement of complete response (outcome)?",
+ "study_design": "Retrospective, single-center, observational study of patients receiving first-line cytoreductive treatment for ET, examining associations between additional mutations at diagnosis, treatment response, and subsequent outcomes.",
+ "population": {
+  "description": "Adults with ET treated with first-line HU (n = 86 [71%]) or peg-IFN (n = 35 [29%]). Median age at treatment initiation was 67 years (range, 23-90) with HU and 60 years (range, 19-72) with peg-IFN. All patients were initially diagnosed and managed as ET following local multidisciplinary review; subsequent bone marrow biopsy review reclassified 26 patients as preMF.",
+  "inclusion_criteria": [
+   "Age ≥18 years.",
+   "ET diagnosed since 2005 using the diagnostic criteria of the 2016/2022 World Health Organization classification, with mandatory bone marrow biopsy.",
+   "Receipt of first-line HU or peginterferon alfa-2a (peg-IFN)."
+  ],
+  "exclusion_criteria": [],
+  "n_patients": 121,
+  "mean_age": null,
+  "care_setting": "University Hospital of Angers, France."
+ },
+ "interventions": [
+  "First-line peginterferon alfa-2a (peg-IFN), received by 35 patients.",
+  "Diagnostic peripheral blood DNA underwent next-generation sequencing using a panel covering all exons of 52 genes involved in myeloid malignancies. Sensitivity was set at 2%, and analyses retained only pathogenic or likely pathogenic mutations."
+ ],
+ "comparators": [
+  "First-line hydroxyurea (HU), received by 86 patients.",
+  "Comparisons according to driver mutation, presence or absence of ≥1 additional mutation at diagnosis, and number of additional mutations."
+ ],
+ "outcomes": {
+  "primary": [
+   "Association between additional mutations at diagnosis and first-line treatment response, assessed using the 2009 European Leukemia Network (ELN) criteria. CR required platelet count ≤400 × 109/L, no disease-related symptoms, normal spleen size, and white blood cell count ≤10 × 109/L. Spleen size was assessed clinically.",
+   "PR required failure to meet CR criteria together with platelet count ≤600 × 109/L or a decrease >50% from baseline. NR comprised responses not meeting PR criteria. ORR represented the proportion achieving CR or PR.",
+   "Time to CR was assigned to the first platelet count <400 109/L when supported by 2 consecutive results."
+  ],
+  "secondary": [
+   "Treatment interruption, including intolerance defined as discontinuation because of adverse events and ineffectiveness defined as a treatment change because of treatment failure.",
+   "Treatment failure comprised platelet count exceeding 600 × 109/L or progression to MF or acute leukemia after 3 months of treatment at the maximum tolerated dose of peg-IFN, or at least 2 g per day or the maximum tolerated dose of HU.",
+   "Loss of response after CR and partial loss of response, defined as transition from CR to PR.",
+   "Thrombotic events, hematologic transformation to MF or acute leukemia, and overall survival."
+  ]
+ },
+ "statistical_methods": "Analyses used R v4.2. Between-group comparisons employed the t test for normally distributed continuous variables, the Kruskal-Wallis test for nonnormally distributed continuous variables, and Χ2 or Fisher exact tests for categorical variables. Survival was represented using Kaplan-Meir curves. Cox models included variables of interest with backward stepwise selection. A multistate model evaluated transitions involving CR and treatment discontinuation; interruptions because of resistance and other causes were combined. Variables tested for each transition included age >60 years, driver mutation, ≥1 additional mutation, treatment type, previous thrombosis, and leukocyte counts. The hematologic transformation analysis included age (>60 years), gender, thrombocytosis (>700 G/L), leukocytosis (>11 G/L), previous thrombosis, and CR at 12 months. Treatment initiation was the time origin for response and survival analyses. Response follow-up was censored at treatment interruption or hematologic evolution. Sensitivity analyses excluded triple-negative patients, examined preMF reclassification, and compared TET2 mutations with other additional mutations.",
+ "follow_up": "Median follow-up from treatment initiation to last follow-up was 8.4 years for HU and 6.1 years for peg-IFN. Initial response assessment occurred at 12 months (±1 month), or earlier when treatment stopped during the first year, followed by assessments at 24, 36, 48, and 60 months (±3 months).",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "interpretation": "In this real-life cohort, additional mutations at diagnosis were associated with failure to achieve CR during first-line treatment with either HU or peg-IFN. The number of additional mutations was also associated with subsequent transformation to MF or acute myeloid leukemia. Additional mutations were frequent, occurring in 51% of patients. Patients receiving peg-IFN had more CR, fewer treatment interruptions after CR, and an earlier response than those receiving HU. The authors suggest that peg-IFN may attenuate the unfavorable association between additional mutations and hematologic progression, potentially through depletion of some mutated clones. They speculate, without establishing causality, that additional mutations might underlie both treatment resistance and hematologic evolution. Because HU starting doses and dose escalation were not standardized, the authors also speculate that clinicians may have pursued CR less rapidly in older patients receiving HU.",
+ "comparison_with_prior_evidence": "At 1 year, this cohort had CR rates of 57% with HU and 74% with peg-IFN, with a global ORR of 94%. The randomized trial comparing these treatments reported lower CR rates at 12 months: 45% with HU, with ORR of 71%, and 44% with peg-IFN, with ORR of 69%. The authors emphasize that the randomized results came from an intention-to-treat analysis, whereas their cohort included patients who actually received treatment. Their findings were consistent with the UK real-life interferon experience reported by Desterro et al, in which 75% achieved CR and 25% achieved PR; that study defined PR using platelet count <700 ×109/L. In the Spanish registry reported by Alvarez-Larrán et al, 1104 patients received first-line treatment, 88% with HU, and response rates were 69% CR, 26% PR, and 5% no response. The present study's discussion reports a median time to CR of 2.6 months with peg-IFN versus 6.17 months with HU. Desterro et al reported 6.5 months with peg-IFN, although ~50% of their patients were not receiving first-line treatment. In the Spanish cohort, median time to CR with HU was 5.6 months for JAK2, 12.7 months for TN, 14.2 months for MPL, and 27 months for CALR. Earlier molecular-response studies also linked additional mutations with less favorable responses to peg-IFN. Quintas-Cardama et al studied 43 patients with polycythemia vera and 39 with ET; additional mutations were present in 56% of patients without complete molecular response compared with 30% of those achieving it. Verger et al studied 31 patients with CALR-mutated ET and found that all patients achieving complete or partial molecular response lacked additional mutations. The current study extends this association to hematologic CR with both peg-IFN and HU. Earlier studies had also associated additional-mutation burden with hematologic evolution or overall survival. Regarding progression during interferon treatment, Desterro et al reported no hematologic evolution among 53 patients over a median follow-up of 9 years, consistent with the authors' suggestion that peg-IFN may limit progression.",
+ "clinical_implications": [
+  "Additional mutations detected at diagnosis may help identify patients less likely to achieve CR and those with a greater risk of hematologic evolution.",
+  "Identifying patients likely to develop treatment resistance could help individualize treatment selection and follow-up monitoring.",
+  "The results suggest that peg-IFN may lessen the unfavorable impact of additional mutations on hematologic progression, but the observational study does not establish treatment efficacy."
+ ],
+ "practice_implications": [
+  "The authors consider their findings to provide further support for using peg-IFN to limit the risk of progression."
+ ],
+ "limitations": [
+  "The retrospective, single-center, observational study largely reflected standard care and therefore could not establish treatment efficacy.",
+  "Residual bias could remain despite inclusion of variables that differed between the HU and peg-IFN groups in multivariable models.",
+  "Mutations were assessed at diagnosis, whereas some patients began treatment later, including 9% after 18 months of follow-up; additional mutations could have developed before treatment initiation. The authors assumed relative stability of the chronic-phase molecular landscape on the basis of previous studies reporting new mutations in only 2% of patients each year.",
+  "Additional mutations were analyzed together regardless of the affected gene, although individual mutations might differ in their relationship with treatment response. A sensitivity analysis nevertheless found a similar unfavorable association with CR for TET2 mutations and other additional mutations.",
+  "HU starting doses and the timing of dose escalation were not standardized."
+ ],
+ "strengths": [
+  "The study examined a real-life cohort of patients with ET receiving first-line treatment and provided comprehensive mutational characterization using high-throughput sequencing."
+ ],
+ "open_questions": [
+  "Would repeated molecular assessment be useful when making treatment decisions?",
+  "Do specific additional mutations differ in their association with treatment response?",
+  "Are additional mutations causally involved in both treatment resistance and hematologic evolution?",
+  "Does peg-IFN attenuate the unfavorable influence of additional mutations on progression?"
+ ],
+ "future_directions": [
+  "Evaluate whether repeated molecular assessments can inform therapeutic decision-making.",
+  "Confirm the observed associations in larger multicenter cohorts and external validation cohorts."
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Baseline characteristics when treatment began",
+   "data": {
+    "columns": [
+     "Characteristic at treatment start",
+     "peg-IFN n = 35",
+     "HU n = 86",
+     "P value"
+    ],
+    "rows": [
+     [
+      "Clinical characteristics",
+      null,
+      null,
+      null
+     ],
+     [
+      "Age, median (range), y",
+      "60 (19-72)",
+      "67 (23-90)",
+      "<.001"
+     ],
+     [
+      "Male patients, n (%)",
+      "18 (51.4)",
+      "31 (36)",
+      ".17"
+     ],
+     [
+      "Previous thrombosis, n (%)",
+      "8 (23)",
+      "31 (36)",
+      ".23"
+     ],
+     [
+      "Arterial thrombosis, n (%)",
+      "5 (14)",
+      "17 (20)",
+      ".41"
+     ],
+     [
+      "Venous thrombosis, n (%)",
+      "3 (9)",
+      "14 (16)",
+      null
+     ],
+     [
+      "Laboratory characteristics",
+      null,
+      null,
+      null
+     ],
+     [
+      "Hemoglobin, median (range), g/dL",
+      "14.5 (11.9-17.2)",
+      "14.5 (8.8-17.7)",
+      ".83"
+     ],
+     [
+      "Platelet count, median (range), × 109/L",
+      "665 (335-1772)",
+      "729 (435-1963)",
+      ".63"
+     ],
+     [
+      "Leucocyte count, median (range), × 109/L",
+      "7.8 (3.4-12.8)",
+      "8,3 (2.9-17.4)",
+      ".22"
+     ],
+     [
+      "r-IPSET",
+      null,
+      null,
+      ".05"
+     ],
+     [
+      "High-risk category, n (%)",
+      "16 (46)",
+      "56 (65)",
+      null
+     ],
+     [
+      "Intermediate-risk category, n (%)",
+      "8 (23)",
+      "20 (23)",
+      null
+     ],
+     [
+      "Low-risk category, n (%)",
+      "4 (11)",
+      "5 (6)",
+      null
+     ],
+     [
+      "Very-low-risk category, n (%)",
+      "7 (20)",
+      "5 (6)",
+      null
+     ],
+     [
+      "ELN",
+      null,
+      null,
+      ".02"
+     ],
+     [
+      "High-risk category, n (%)",
+      "24 (69)",
+      "76 (88)",
+      null
+     ],
+     [
+      "Low-risk category, n (%)",
+      "11 (31)",
+      "10 (12)",
+      null
+     ],
+     [
+      "Driver mutation status",
+      null,
+      null,
+      ".47"
+     ],
+     [
+      "JAK2 V617F, n (%)",
+      "19 (54)",
+      "51 (59)",
+      null
+     ],
+     [
+      "CALR, n (%)",
+      "9 (26)",
+      "17 (20)",
+      null
+     ],
+     [
+      "MPL, n (%)",
+      "0 (0)",
+      "5 (6)",
+      null
+     ],
+     [
+      "TN, n (%)",
+      "7 (20)",
+      "13 (15)",
+      null
+     ],
+     [
+      "Additional mutation status",
+      null,
+      null,
+      null
+     ],
+     [
+      "No additional mutations, n (%)",
+      "21 (60)",
+      "38 (44.2)",
+      ".17"
+     ],
+     [
+      "≥2 additional mutations, n (%)",
+      "6 (17.1)",
+      "18 (20.9)",
+      ".82"
+     ],
+     [
+      "TET2, n (%)",
+      "3 (8.6)",
+      "16 (18.6)",
+      ".27"
+     ],
+     [
+      "DNMT3A, n (%)",
+      "4 (11.4)",
+      "9 (10.5)",
+      "1"
+     ],
+     [
+      "ASXL1, n (%)",
+      "2 (5.7)",
+      "3 (3.5)",
+      ".63"
+     ],
+     [
+      "MPL (not W515), n (%)",
+      "5 (14.3)",
+      "3 (3.5)",
+      ".04"
+     ],
+     [
+      "Splicing mutations, n (%)",
+      "1 (2.9)",
+      "7 (8.1)",
+      ".43"
+     ]
+    ]
+   },
+   "summary": "Patients receiving peg-IFN were younger than those receiving HU, with median ages of 60 and 67 years, respectively (P <.001). The treatment groups differed in r-IPSET distribution (P = .05) and ELN distribution (P = .02), with more high-risk patients receiving HU. Driver mutation distributions were similar (P = .47). MPL (not W515) mutations occurred in 5 (14.3) patients receiving peg-IFN and 3 (3.5) receiving HU (P = .04). The table defines ELN risk using age ≥60 years and/or previous thrombosis. For r-IPSET, high risk comprises previous thrombosis or age ≥60 years with a JAK2 mutation; intermediate risk comprises no previous thrombosis, age ≥60 years, and unmutated JAK2; low risk comprises no previous thrombosis, age ≤60 years, and mutated JAK2; very low risk comprises no previous thrombosis, age ≤60 years, and unmutated JAK2."
+  }
+ ],
+ "main_conclusion": "The authors conclude that having at least 1 additional mutation at diagnosis, a finding affecting approximately half of patients with ET, is associated with failure to attain CR and a higher risk of hematologic evolution. They hypothesize that additional mutations could underlie both treatment resistance and progression, but emphasize that larger multicenter cohorts and external validation are required to confirm the association.",
+ "narrative_summary": "This retrospective, single-center observational study examined whether additional mutations detected at diagnosis were associated with first-line treatment response in 121 patients with ET receiving HU (n = 86) or peg-IFN (n = 35). Diagnostic peripheral blood samples underwent sequencing of 52 genes, and responses were assessed using the 2009 European Leukemia Network criteria. Patients receiving peg-IFN were younger and had more favorable thrombosis-risk profiles.\n\nAdditional mutations were identified in 62 patients (51%). At 12 months, CR occurred in 57% of patients receiving HU and 74% receiving peg-IFN. In the multistate analysis, ≥1 additional mutation was associated with a lower likelihood of CR (HR, 0.65; 95% confidence interval, 0.43-0.98; P = .038), whereas peg-IFN was associated with a higher likelihood of CR (HR, 2.00; 95% confidence interval, 1.28-3.13; P = .002). Among patients attaining CR, additional mutations were associated with subsequent treatment interruption.\n\nHematologic transformation was associated with 1 additional mutation (HR, 4.56; 95% confidence interval, 1.07-19.4; P = .04) and at least 2 additional mutations (HR, 9.63; 95% confidence interval, 2.20-42.1; P = .003). Secondary MF developed in 16 of 86 patients (19%) receiving HU, whereas none receiving peg-IFN progressed to MF. Additional mutation number was not associated with OS.\n\nThese findings suggest potential relevance of diagnostic mutational profiling to treatment response and progression risk. However, the observational design prevents conclusions about treatment efficacy, residual bias remains possible, and external validation is needed.",
+ "diseases_and_conditions": [
+  {
+   "name": "essential thrombocythemia",
+   "context": "Disease studied for associations between additional mutations at diagnosis, first-line treatment response, and hematologic progression."
+  },
+  {
+   "name": "myeloproliferative neoplasm",
+   "context": "Disease category discussed in relation to driver mutations, molecular profiling, and prognostic assessment."
+  },
+  {
+   "name": "myelofibrosis",
+   "context": "Potential progression outcome of essential thrombocythemia; secondary disease occurred in the HU group."
+  },
+  {
+   "name": "acute myeloid leukemia",
+   "context": "Potential leukemic transformation outcome associated with an unfavorable prognosis."
+  },
+  {
+   "name": "primary myelofibrosis",
+   "context": "Background disease in which cited studies linked molecular abnormalities to treatment failure or loss of response."
+  },
+  {
+   "name": "prefibrotic MF",
+   "context": "Alternative diagnosis assigned to 26 patients after bone marrow review; it was not associated with hematologic transformation in the reported analysis."
+  },
+  {
+   "name": "polycythemia vera",
+   "context": "Disease included alongside essential thrombocythemia in a cited study of molecular response to peg-IFN."
+  },
+  {
+   "name": "myeloid malignancies",
+   "context": "Disease group informing the selection of genes in the diagnostic sequencing panel."
+  },
+  {
+   "name": "thrombosis",
+   "context": "Previous events informed risk stratification and treatment selection; thrombotic events were assessed during follow-up."
+  },
+  {
+   "name": "arterial thrombosis",
+   "context": "Subtype of previous thrombosis documented at treatment initiation."
+  },
+  {
+   "name": "Veinous thrombosis",
+   "context": "Subtype of previous thrombosis documented at treatment initiation."
+  },
+  {
+   "name": "transient ischemic attack",
+   "context": "Suspected events contributed to treatment initiation in some patients classified as low risk."
+  },
+  {
+   "name": "bleeding",
+   "context": "Accompanied extreme thrombocytosis in a patient for whom cytoreductive treatment was initiated."
+  },
+  {
+   "name": "extreme thrombocytosis",
+   "context": "Reason for initiating treatment in patients otherwise classified as low risk."
+  },
+  {
+   "name": "leukocytosis",
+   "context": "Evaluated in transformation analyses and considered a minor criterion prompting review for preMF."
+  },
+  {
+   "name": "anemia",
+   "context": "Minor criterion prompting bone marrow review for possible preMF."
+  },
+  {
+   "name": "splenomegaly",
+   "context": "Minor criterion prompting bone marrow review for possible preMF."
+  },
+  {
+   "name": "resistance",
+   "context": "Treatment-related outcome discussed as being associated with hematologic transformation and mortality."
+  },
+  {
+   "name": "intolerance",
+   "context": "Defined by treatment discontinuation because of adverse events."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "hydroxyurea",
+   "mechanism": null,
+   "context": "First-line cytoreductive treatment evaluated in the retrospective cohort and identified as recommended first-line therapy in the cited guidelines."
+  },
+  {
+   "name": "peginterferon alfa-2a",
+   "mechanism": "The authors suggest that its capacity to exhaust some mutated clones could explain a possible reduction in the adverse impact of additional mutations.",
+   "context": "First-line treatment evaluated against HU; associated with more CR and fewer treatment interruptions after CR."
+  },
+  {
+   "name": "interferon",
+   "mechanism": "Can reduce the JAK2 allele burden.",
+   "context": "Discussed as an alternative cytoreductive treatment whose effect on allele burden may limit progression."
+  },
+  {
+   "name": "ruxolitinib",
+   "mechanism": null,
+   "context": "Background treatment for PMF; cited studies associated high molecular risk mutations with loss of response."
+  },
+  {
+   "name": "cytoreductive therapy",
+   "mechanism": null,
+   "context": "Recommended in the cited guidelines for patients with essential thrombocythemia at high risk of thrombosis."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "BCR::ABL1",
+   "role": "Disease characterization",
+   "context": "Essential thrombocythemia is described as a BCR::ABL1-negative neoplasm."
+  },
+  {
+   "name": "JAK2",
+   "role": "Diagnostic, prognostic, and treatment-response-associated",
+   "context": "Driver gene used in thrombosis risk classification; its V617F mutation was associated with more frequent and faster CR, and its allele burden was discussed as a treatment-related measure."
+  },
+  {
+   "name": "CALR",
+   "role": "Diagnostic and treatment-response-associated",
+   "context": "Driver gene used to characterize the cohort and compare response timing; cited interferon research also examined molecular responses in CALR-mutated disease."
+  },
+  {
+   "name": "MPL",
+   "role": "Diagnostic and molecular characterization",
+   "context": "Driver gene also represented among additional mutations outside W515K/L; driver status was considered in cited response-time comparisons."
+  },
+  {
+   "name": "TET2",
+   "role": "Treatment-response-associated and molecular characterization",
+   "context": "Most frequent additional mutated gene; a sensitivity analysis found an adverse association with CR similar to that of other additional mutations."
+  },
+  {
+   "name": "DNMT3A",
+   "role": "Molecular characterization",
+   "context": "One of the most frequent additional mutated genes; its allele burden distribution was illustrated."
+  },
+  {
+   "name": "ASXL1",
+   "role": "Molecular characterization and background treatment-response-associated",
+   "context": "Additional mutated gene in the cohort; cited PMF studies linked mutations in this gene to shorter time to treatment failure."
+  },
+  {
+   "name": "EZH2",
+   "role": "Molecular characterization and background treatment-response-associated",
+   "context": "Included among the mutated genes illustrated; cited PMF studies linked its mutations to shorter time to treatment failure."
+  },
+  {
+   "name": "TP53",
+   "role": "Prognostic",
+   "context": "Discussed as potentially associated with progression and included among adverse genes in a cited survival prognostic system."
+  },
+  {
+   "name": "SRSF2",
+   "role": "Prognostic and molecular characterization",
+   "context": "Splicing factor mutated in the cohort and included among adverse genes in a cited survival prognostic system."
+  },
+  {
+   "name": "SF3B1",
+   "role": "Prognostic and molecular characterization",
+   "context": "Splicing factor mutated in the cohort and included among adverse genes in a cited survival prognostic system."
+  },
+  {
+   "name": "U2AF1",
+   "role": "Prognostic",
+   "context": "Included among adverse genes in a cited prognostic system for overall survival."
+  },
+  {
+   "name": "CBL",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "NFE2",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "CHEK2",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "ATM",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "KMT2C",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "ZBTB33",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "BCOR",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "KMT2A",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "RAD21",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "SH2B3",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "ABL1",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "BCORL1",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "CUX1",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "ETNK1",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "ETV6",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "IDH2",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "KRAS",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "NF1",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "PDS5B",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "WT1",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "STAG2",
+   "role": "Molecular characterization",
+   "context": "Included in the figure summarizing additional mutations by gene."
+  },
+  {
+   "name": "additional mutations",
+   "role": "Prognostic and treatment-response-associated",
+   "context": "Their presence at diagnosis was associated with failure to achieve CR, and their number was associated with hematologic transformation."
+  },
+  {
+   "name": "spliceosome mutations",
+   "role": "Prognostic",
+   "context": "Discussed as potentially associated with progression to MF or acute leukemia."
+  },
+  {
+   "name": "high molecular risk mutations",
+   "role": "Background treatment-response-associated",
+   "context": "Cited PMF studies associated these mutations with loss of response to ruxolitinib."
+  },
+  {
+   "name": "variant allele frequency (VAF)",
+   "role": "Molecular characterization",
+   "context": "Used to illustrate allele burden distributions for frequently mutated genes."
+  },
+  {
+   "name": "Hemoglobin",
+   "role": "Baseline characterization",
+   "context": "Reported at treatment initiation for both treatment groups."
+  },
+  {
+   "name": "Platelet count",
+   "role": "Response assessment and baseline characterization",
+   "context": "Used in CR, PR, and treatment-failure definitions and reported at treatment initiation."
+  },
+  {
+   "name": "white blood cell count",
+   "role": "Response assessment and risk analysis",
+   "context": "Included in the CR definition; leukocyte measurements were also evaluated in statistical models."
+  },
+  {
+   "name": "LDH",
+   "role": null,
+   "context": "Identified as lactate dehydrogenase in the patient-characteristics table notes."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "2016/2022 World Health Organization classification",
+   "description": "Provided the diagnostic criteria for cohort inclusion, with bone marrow biopsy required."
+  },
+  {
+   "name": "2009 European Leukemia Network (ELN) criteria",
+   "description": "Used to classify treatment response as CR, PR, or NR through blood counts, symptoms, and spleen assessment."
+  },
+  {
+   "name": "ELN",
+   "description": "Thrombosis risk classification used to characterize patients and examine reasons for treatment initiation."
+  },
+  {
+   "name": "r-IPSET",
+   "description": "Thrombosis risk classification separating patients into high, intermediate, low, and very low risk using thrombosis history, age, and JAK2 status."
+  },
+  {
+   "name": "IPSET",
+   "description": "High-risk status was mentioned among factors contributing to treatment initiation in patients considered low risk by ELN."
+  },
+  {
+   "name": "mutationenhanced international prognostic systems",
+   "description": "Cited prognostic system incorporating adverse mutations in SRSF2, SF3B1, U2AF1 and TP53 to predict overall survival in essential thrombocythemia."
+  },
+  {
+   "name": "triple negative",
+   "description": "Molecular category for patients without a driver mutation; these patients were considered in sensitivity analyses and bone marrow review."
+  }
+ ],
+ "main_findings": [
+  {
+   "description": "At 12 months, most patients had achieved CR, with smaller proportions showing PR or NR.",
+   "metric": "Response rate",
+   "value": "CR: 62%; PR: 31%; NR: 6%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "CR: 75; PR: 37; NR: 7",
+   "context": "Overall cohort of 121 patients. These counts are reported in the abstract; Figure 2 instead labels 39 patients with PR at 1 year."
+  },
+  {
+   "description": "The 12-month CR proportion was higher among patients receiving peg-IFN than among those receiving HU.",
+   "metric": "Response rate",
+   "value": "HU: CR 57%, PR 37%, NR 6%; peg-IFN: CR 74%, PR 20%, NR 6%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "First-line treatment; HU n = 86 and peg-IFN n = 35."
+  },
+  {
+   "description": "The overall proportion achieving CR or PR at 1 year was high.",
+   "metric": "ORR",
+   "value": "94%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Associations with ORR were not analyzed because most patients reached this response level and PR frequently fluctuated with loss of response."
+  },
+  {
+   "description": "Having at least 1 additional mutation at diagnosis was associated with a lower likelihood of reaching CR.",
+   "metric": "HR",
+   "value": "0.65",
+   "ci_95": "0.43-0.98",
+   "p_value": ".038",
+   "n_events": null,
+   "context": "Multistate analysis of the transition from treatment initiation to CR."
+  },
+  {
+   "description": "JAK2V617F was associated with a higher likelihood of achieving CR.",
+   "metric": "HR",
+   "value": "1.69",
+   "ci_95": "1.10-2.58",
+   "p_value": ".016",
+   "n_events": null,
+   "context": "Multistate analysis of the transition from treatment initiation to CR."
+  },
+  {
+   "description": "Treatment with peg-IFN was associated with a higher likelihood of reaching CR.",
+   "metric": "HR",
+   "value": "2.00",
+   "ci_95": "1.28-3.13",
+   "p_value": ".002",
+   "n_events": null,
+   "context": "Multistate analysis comparing first-line peg-IFN with HU."
+  },
+  {
+   "description": "Patients receiving peg-IFN reached CR sooner than patients receiving HU.",
+   "metric": "Median time to CR",
+   "value": "peg-IFN: 2.6 months; HU: 6.2 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The Results section gives 6.2 months for HU; the Discussion gives 6.17 months for the same comparison."
+  },
+  {
+   "description": "Among patients who reached CR, at least 1 additional mutation was associated with subsequent treatment interruption.",
+   "metric": "HR",
+   "value": "4.45",
+   "ci_95": "1.23-16.12",
+   "p_value": ".02",
+   "n_events": null,
+   "context": "Multistate analysis of the transition from CR to treatment interruption."
+  },
+  {
+   "description": "Among patients who reached CR, peg-IFN was associated with fewer subsequent treatment interruptions.",
+   "metric": "HR",
+   "value": "0.17",
+   "ci_95": "0.04-0.66",
+   "p_value": ".01",
+   "n_events": null,
+   "context": "Multistate analysis of the transition from CR to treatment interruption."
+  },
+  {
+   "description": "None of the evaluated variables was associated with interruption before achieving CR.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The multistate model evaluated age >60 years, driver mutation, ≥1 additional mutation, treatment type, previous thrombosis, and leukocyte counts, followed by backward selection."
+  },
+  {
+   "description": "A greater number of additional mutations at diagnosis was associated with hematologic progression.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": "< .0001",
+   "n_events": null,
+   "context": "Association reported in the abstract. Figure 4A separately reports P = .00098 for hematologic evolution–free survival according to the number of additional mutations."
+  },
+  {
+   "description": "Having 1 additional mutation was associated with increased hematologic transformation risk compared with having none.",
+   "metric": "HR",
+   "value": "4.56",
+   "ci_95": "1.07-19.4",
+   "p_value": ".04",
+   "n_events": "18",
+   "context": "Multivariable analysis. The Results describe adjustment for age (>60 years), gender, thrombocytosis (>700 G/L), leukocytosis (>11 G/L), previous thrombosis, and CR at 12 months. Figure 4B reports 18 events for the model."
+  },
+  {
+   "description": "Having at least 2 additional mutations was associated with increased hematologic transformation risk compared with having none.",
+   "metric": "HR",
+   "value": "9.63",
+   "ci_95": "2.20-42.1",
+   "p_value": ".003",
+   "n_events": "18",
+   "context": "Multivariable analysis. The Results describe adjustment for age (>60 years), gender, thrombocytosis (>700 G/L), leukocytosis (>11 G/L), previous thrombosis, and CR at 12 months. Figure 4B reports 18 events for the model."
+  },
+  {
+   "description": "Previous thrombosis was not significantly associated with hematologic transformation in the multivariable model.",
+   "metric": "HR",
+   "value": "2.09",
+   "ci_95": "0.71 − 6.1",
+   "p_value": "0.179",
+   "n_events": null,
+   "context": "Figure 4B; previous thrombosis versus no previous thrombosis."
+  },
+  {
+   "description": "The age comparison was not significantly associated with hematologic transformation in the multivariable model.",
+   "metric": "HR",
+   "value": "1.57",
+   "ci_95": "0.46 − 5.4",
+   "p_value": "0.471",
+   "n_events": null,
+   "context": "Figure 4B; the figure legend identifies age >60 years as the modeled age variable."
+  },
+  {
+   "description": "Male sex was not significantly associated with hematologic transformation in the multivariable model.",
+   "metric": "HR",
+   "value": "1.40",
+   "ci_95": "0.49 − 4.0",
+   "p_value": "0.528",
+   "n_events": null,
+   "context": "Figure 4B; male versus female."
+  },
+  {
+   "description": "Leukocytosis was not significantly associated with hematologic transformation in the multivariable model.",
+   "metric": "HR",
+   "value": "0.95",
+   "ci_95": "0.27 − 3.3",
+   "p_value": "0.938",
+   "n_events": null,
+   "context": "Figure 4B; leukocytosis >11 G/L versus no leukocytosis."
+  },
+  {
+   "description": "Not achieving CR at 12 months was not significantly associated with hematologic transformation in the multivariable model.",
+   "metric": "HR",
+   "value": "2.39",
+   "ci_95": "0.88 − 6.5",
+   "p_value": "0.087",
+   "n_events": null,
+   "context": "Figure 4B; absence versus presence of CR at 12 months."
+  },
+  {
+   "description": "No patient receiving peg-IFN developed MF, whereas secondary MF occurred among patients receiving HU.",
+   "metric": "Myelofibrotic progression",
+   "value": "HU: 16 of 86 patients (19%); peg-IFN: none",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "HU: 16",
+   "context": "Median follow-up from treatment initiation was 8.4 years for HU and 6.1 years for peg-IFN."
+  },
+  {
+   "description": "The adverse association between additional mutations and hematologic evolution appeared more prominent with HU than with peg-IFN.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": ".005",
+   "n_events": null,
+   "context": "Figure 4C stratifies hematologic evolution–free survival jointly by additional mutation status and treatment."
+  },
+  {
+   "description": "At least 1 additional mutation was not associated with thrombotic risk during follow-up.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": ".86",
+   "n_events": null,
+   "context": "Analysis of thrombosis during follow-up."
+  },
+  {
+   "description": "The number of additional mutations was not associated with OS.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Survival analysis according to additional mutation burden."
+  },
+  {
+   "description": "Age was the only variable associated with mortality in the multivariable analysis.",
+   "metric": "HR",
+   "value": "1.09",
+   "ci_95": "1.02-1.16",
+   "p_value": ".008",
+   "n_events": null,
+   "context": "Multivariable analysis of death."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": "During the first treatment year, 9 patients stopped therapy because of intolerance: 4/35 (11.4%) receiving peg-IFN and 5/86 (5.8%) receiving HU. Intolerance was defined as treatment cessation because of adverse events.",
+  "related_deaths": null,
+  "notable_adverse_events": []
+ },
+ "subgroup_analyses": [
+  "Excluding triple-negative patients did not remove the association between additional mutations and failure to achieve CR.",
+  "The association between a greater number of additional mutations and hematologic evolution persisted after excluding TN patients.",
+  "JAK2V617F-mutated patients achieved CR more frequently and responded sooner than patients with CALR mutations or triple-negative disease.",
+  "After review of selected bone marrow biopsies, 26 patients initially diagnosed and treated as ET were reclassified as preMF. Additional mutations, rather than preMF status, were associated with hematologic transformation.",
+  "Patients without CR at 12 months experienced more hematologic progression, but OS did not differ.",
+  "A sensitivity analysis found a similarly unfavorable association with CR for TET2 mutations and for other additional mutations.",
+  "The authors report that the multivariable association between additional mutations and failure to achieve CR applied to patients receiving either peg-IFN or HU."
+ ],
+ "secondary_results": [
+  "The cohort comprised 121 patients receiving first-line HU (n = 86 [71%]) or peg-IFN (n = 35 [29%]). Treatment generally began during the first year after diagnosis, with a median interval of 2.3 months overall, 2.1 for HU, and 3.5 for peg-IFN; the between-treatment comparison was not significant (NS). The longest diagnosis-to-treatment interval was 11 years. A small proportion began treatment later, including 9% after 18 months of follow-up.",
+  "Among the 35 patients receiving peg-IFN, treatment selection was attributed to age ≤60 years in 19 patients (54.3%), fitness in 12 patients (34.3%), and physician discretion in 4 patients (11.4%).",
+  "At treatment initiation, median age was 60 (19-72) years with peg-IFN and 67 (23-90) years with HU (P <.001). Male patients numbered 18 (51.4%) and 31 (36%), respectively (P = .17).",
+  "Table 1 reports previous thrombosis in 8 (23%) peg-IFN patients and 31 (36%) HU patients (P = .23). The corresponding narrative reports 22.9% and 36%, with P = .233. Arterial thrombosis was reported in 5 (14%) peg-IFN patients and 17 (20%) HU patients (P = .41); venous thrombosis was reported in 3 (9%) and 14 (16%), respectively.",
+  "Median hemoglobin at treatment initiation was 14.5 (11.9-17.2) g/dL with peg-IFN and 14.5 (8.8-17.7) g/dL with HU (P = .83). Median platelet counts were 665 (335-1772) and 729 (435-1963) × 109/L, respectively (P = .63). Median leucocyte counts were 7.8 (3.4-12.8) and 8,3 (2.9-17.4) × 109/L, respectively (P = .22).",
+  "The r-IPSET distribution differed between treatment groups (P = .05). For peg-IFN and HU, respectively, high risk accounted for 16 (46%) and 56 (65%), intermediate risk for 8 (23%) and 20 (23%), low risk for 4 (11%) and 5 (6%), and very low risk for 7 (20%) and 5 (6%).",
+  "ELN risk distributions differed between treatment groups (P = .02). High risk included 24 (69%) peg-IFN patients and 76 (88%) HU patients; low risk included 11 (31%) and 10 (12%), respectively.",
+  "Among 21 ELN low-risk patients, treatment was prompted by extreme thrombocytosis in 13 (61.9%), including 1 with bleeding; suspected transient ischemic attack in 2 (9.5%); symptoms in 4 (19%); cardiovascular risk factors (IPSET high) and age close to 60 years in 1; and research protocol participation in 1.",
+  "Overall driver findings were JAK2V617F in 70 (58%), CALR in 26 (21.5%), MPL in 5 (4%), and triple-negative status in 20 (16.5%). Figure 1A gives JAK2V617F as 70 (57.9%) and MPL as 5 (4.1%).",
+  "Driver mutation distributions did not differ significantly between treatments (P = .47). For peg-IFN and HU, respectively, JAK2 V617F occurred in 19 (54%) and 51 (59%), CALR in 9 (26%) and 17 (20%), MPL in 0 (0%) and 5 (6%), and TN in 7 (20%) and 13 (15%).",
+  "At diagnosis, 62 patients (51%) had ≥1 additional mutation, with a similar distribution between treatment groups. Most patients with additional mutations had only 1. Figure 1B reports 0 additional mutations in 59 (48.8%), 1 in 38 (31.4%), 2 in 13 (10.7%), and 3+ in 11 (9.1%).",
+  "The most frequent additional mutations involved TET2 in 19/121 (15.7%), DNMT3A in 13/121 (10.7%), nonW515K/L MPL in 8/121 (6.6%), ASXL1 in 5/121 (4.13%), and the splicing factors SRSF2 and SF3B1 in 8/121 (6.6%).",
+  "Table 1 reports no additional mutations in 21 (60%) peg-IFN patients and 38 (44.2%) HU patients (P = .17), and ≥2 additional mutations in 6 (17.1%) and 18 (20.9%), respectively (P = .82).",
+  "Additional mutations by peg-IFN and HU group, respectively, were TET2: 3 (8.6%) and 16 (18.6%), P = .27; DNMT3A: 4 (11.4%) and 9 (10.5%), P = 1; ASXL1: 2 (5.7%) and 3 (3.5%), P = .63; MPL (not W515): 5 (14.3%) and 3 (3.5%), P = .04; and splicing mutations: 1 (2.9%) and 7 (8.1%), P = .43.",
+  "During the first year, 17 patients discontinued first-line treatment. By 5 years, 34 patients (28%) had discontinued, comprising 25 of 86 (29%) receiving HU and 9 of 35 (25.7%) receiving peg-IFN.",
+  "Among patients continuing first-line therapy, most remained in CR: 66% at 2 years, 58% at 3 years, 59% at 4 years, and 65% at 5 years. Figure 2 reports treatment populations of n = 121, n = 97, n = 79, n = 64, and n = 57 at years 1, 2, 3, 4, and 5, respectively.",
+  "Figure 3B labels 98 transitions from treatment initiation to CR, 19 from treatment initiation to interruption, and 18 from CR to interruption.",
+  "Median follow-up from treatment initiation to last follow-up was 8.4 years with HU and 6.1 years with peg-IFN. During follow-up, 22 patients had thrombosis, 6 had leukemic evolution, 16 had myelofibrotic progression, and 15 died; these deaths were not attributed to treatment.",
+  "The hematologic transformation model in Figure 4B reports 18 events, AIC 132.7, and Concordance Index 0.83.",
+  "For comparison, the cited randomized trial of first-line HU versus peg-IFN reported CR at 12 months in 45% with HU and 44% with peg-IFN, with ORR of 71% and 69%, respectively. Those findings used intention-to-treat analysis, whereas the present cohort included patients who received treatment.",
+  "In the cited UK experience reported by Desterro et al, interferon-treated ET patients had CR in 75% and PR in 25%; PR in that study used a platelet threshold <700 ×109/L. Median time to CR with peg-IFN was 6.5 months, and ~50% were not receiving first-line treatment. The same cited experience reported no hematologic evolution among 53 patients over a median follow-up of 9 years.",
+  "In the cited Spanish registry reported by Alvarez-Larrán et al, 1104 patients received first-line treatment, 88% with HU; 69% achieved CR, 26% PR, and 5% had no response. Median time to CR with HU was 5.6 months for JAK2, 12.7 months for TN, 14.2 months for MPL, and 27 months for CALR.",
+  "In the cited Quintas-Cardama et al cohort of 43 patients with polycythemia vera and 39 with ET receiving pegIFN, additional mutations were more frequent among patients without complete molecular response (56%) than among those achieving it (30%).",
+  "In the cited Verger et al cohort of 31 patients with CALR-mutated ET receiving peg-IFN, every patient achieving complete or partial molecular response lacked additional mutations."
+ ],
+ "document_sections": [
+  {
+   "heading": "Key Points",
+   "content": "In ET, additional mutations are associated with failure to attain CR during first-line therapy. The number of additional mutations present at diagnosis was associated with subsequent hematologic progression."
+  },
+  {
+   "heading": null,
+   "content": "Essential thrombocythemia (ET) follows a chronic course but can undergo hematologic transformation, which carries a poor outcome. Resistance or intolerance to treatment is associated with an unfavorable prognosis, making prediction of first-line response important. This retrospective study investigated the relationship between additional mutations and first-line treatment response in 121 patients with ET receiving hydroxyurea (HU; n = 86) or pegylated interferon (peg-IFN; n = 35). Patients receiving peg-IFN were younger and more frequently had low or very low risk of recurrent thrombosis. At diagnosis, 62 patients (51%) carried ≥1 additional mutations. At 12 months, 75 patients (62%) had complete response (CR), 37 (31%) had partial response, and 7 (6%) had no response. Having at least 1 additional mutation at diagnosis was associated with failure to achieve CR (hazard ratio [HR], 0.65; P = .038), whereas peg-IFN treatment was associated with a greater likelihood of CR (HR, 2.00; P = .002). The number of additional mutations at diagnosis was associated with hematologic progression (P < .0001). No patient receiving peg-IFN progressed to myelofibrosis, compared with 16 of 86 patients (19%) receiving HU who developed secondary myelofibrosis. The findings suggest that at least 1 additional mutation at diagnosis is associated with both failure to achieve CR and greater risk of hematologic evolution."
+  },
+  {
+   "heading": "Introduction",
+   "content": "ET is a BCR::ABL1-negative myeloproliferative neoplasm (MPN) driven by mutations in JAK2 (50%-60% of patients), CALR (20%-30%), or MPL (2%-5%). No driver mutation is identified in 10% to 20% of patients, who are described as triple negative. Thrombosis occurs at or before diagnosis in ~20% to 40% of cases. Vascular events account for the main morbidity during follow-up, with recurrent thrombosis occurring at an incidence of 1.9% patient-years. Progression to myelofibrosis (MF) occurs in 9% of cases at 10 years, and progression to acute myeloid leukemia occurs in 2.6% to 7.5% at 20 years; both transformations have unfavorable outcomes. European Leukemia Network and National Comprehensive Cancer Network guidelines recommend cytoreduction for patients at high thrombosis risk, defined as age >60 years or previous thrombosis. Hydroxyurea (HU) is recommended for first-line cytoreduction. Interferon may also be used because it reduces JAK2 allele burden and may thereby limit progression. Twenty percent of patients develop HU resistance or intolerance, which is associated with more frequent MF transformation and a high risk of death. High-throughput sequencing, also termed next-generation sequencing, has improved understanding of the MPN mutational landscape. Additional somatic mutations beyond the driver mutation occur in ~45% of patients with ET. Some, including TP53 or spliceosome mutations, may be associated with progression to MF or acute leukemia. These observations supported development of the mutationenhanced international prognostic systems, which predicts overall survival in ET using adverse mutations in SRSF2, SF3B1, U2AF1 and TP53. Although additional mutations appear related to ET prognosis, their association with treatment response has received little study compared with primary myelofibrosis (PMF). In primary PMF, ASXL1 and EZH2 mutations are associated with shorter time to treatment failure, and high molecular risk mutations are associated with loss of response to ruxolitinib. In ET, 2 studies linked additional mutation frequency to poorer interferon response, but their cohorts were small, with 39 and 31 patients, respectively. The present study therefore sought to characterize the association between additional mutations at diagnosis and response to first-line HU or pegylated interferon in ET."
+  },
+  {
+   "heading": "Patient selection",
+   "content": "This retrospective study was conducted at the University Hospital of Angers. Eligible patients were aged ≥18 years, had ET diagnosed since 2005 using the 2016/2022 World Health Organization classification criteria, underwent mandatory bone marrow biopsy, and received first-line HU or peginterferon alfa-2a (peg-IFN). All patients participated in the hospital of Angers collection “Hémopathies Malignes,” approved by the Comité de Protection des Personnes of Angers (France) Ouest II. Written informed consent for use of clinical and biological information, including DNA sequencing, was obtained in accordance with French law. Registration with the Commission nationale de l’informatique et des libertés (French Data Protection Authority) was under authorization ar23-0018v0."
+  },
+  {
+   "heading": "Definitions for risk stratification and response",
+   "content": "Treatment responses were classified as complete response (CR), partial response (PR), or no response (NR) using the 2009 European Leukemia Network (ELN) criteria. CR required platelet count ≤400 × 109/L, no disease-related symptoms, normal spleen size, and white blood cell count ≤10 × 109/L. PR applied when CR criteria were not met but platelet count was ≤600 × 109/L or had decreased >50% from baseline. NR comprised responses not meeting PR criteria. Spleen size was assessed clinically. CR timing was assigned to the first platelet count <400 109/L when 2 consecutive results were obtained. Loss of response meant response was lost after CR; partial loss of response meant a transition from CR to PR. Overall response rate (ORR) represented the proportion achieving CR or PR. Intolerance meant stopping treatment because of adverse events. Ineffectiveness meant changing therapy because of treatment failure. Treatment failure was defined as platelet count exceeding 600 × 109/L or progression to MF or acute leukemia after 3 months of peg-IFN at the maximum tolerated dose, or HU at at least 2 g per day or the maximum tolerated dose. Initial response assessment occurred at 12 months (±1 month), or earlier when treatment stopped during the first year. Subsequent assessments occurred at 24, 36, 48, and 60 months (±3 months). Response follow-up was censored at treatment interruption or hematologic evolution."
+  },
+  {
+   "heading": "Molecular analysis",
+   "content": "For every patient, next-generation sequencing used peripheral blood DNA collected at diagnosis. The panel encompassed all exons of 52 genes implicated in myeloid malignancies, detailed in supplemental Table 1. Assay sensitivity was 2%. Analyses included only pathogenic or likely pathogenic mutations."
+  },
+  {
+   "heading": "Statistical analysis",
+   "content": "Analyses used R v4.2 (R: A Language and Environment for Statistical Computing, Vienna, Austria). Between-group comparisons used the t test for normally distributed continuous variables and the Kruskal-Wallis test for nonnormally distributed continuous variables. Categorical variables were assessed using Х2 or Fisher exact test. Survival was displayed with Kaplan-Meir curves. Cox models initially included all variables of interest and then applied stepwise downward selection. A multistate model evaluated variables associated with CR or treatment discontinuation. Treatment initiation served as the starting point for response and survival analyses."
+  },
+  {
+   "heading": "Patient characteristics",
+   "content": "The cohort comprised 121 patients receiving first-line HU (n = 86 [71%]) or peg-IFN (n = 35 [29%]); patient selection is shown in supplemental Figure 1, and dosing is described in the supplemental Data. Most began treatment within the first year after diagnosis. Median time to initiation was 2.3 months, with 2.1 for HU and 3.5 for peg-IFN, a difference that was not significant [NS]. Some started several years after diagnosis, with a maximum interval of 11 years, as illustrated in supplemental Figure 2. Among the 35 peg-IFN recipients, treatment was selected over HU because of age ≤60 years in 19 patients (54.3%), fitness in 12 patients (34.3%), and physician discretion in 4 patients (11.4%). At initiation, peg-IFN recipients were younger, with median age 60 years [range, 19-72], compared with 67 years [range, 23-90] in HU recipients. Consequently, the HU group contained more high-risk patients according to ELN and revised International Prognostic Score of Thrombosis (IPSET) classifications. Table 1 presents clinical, laboratory, thrombosis-risk, driver-mutation, and additional-mutation characteristics by treatment group. Among 21 patients classified as ELN low risk, reasons for treatment included extreme thrombocytosis in 13 patients (61.9%; including 1 patient with bleeding), suspected transient ischemic attack in 2 patients (9.5%), symptoms in 4 patients (19%), cardiovascular risk factors (IPSET high) and age close to 60 years in 1 patient, and research-protocol participation in 1 patient. Previous thrombosis was present at treatment initiation in 36% of HU recipients and 22.9% of peg-IFN recipients (P = .233). Of the 121 patients, 70 (58%) carried JAK2V617F, 26 (21.5%) carried CALR, 5 (4%) carried MPL, and 20 (16.5%) were triple negative. At least 1 additional mutation was present at diagnosis in 62 patients (51%), with similar distribution between treatment groups. Most affected patients had only 1 additional mutation. The most frequent additional mutations involved TET2 (19/121 [15.7%]), DNMT3A (13/121 [10.7%]), nonW515K/L MPL (8/121 [6.6%]), ASXL1 (5/121 [4.13%]), and the splicing-factor genes SRSF2 and SF3B1 (8/121 [6.6%]). Figure 1D displays variant allele frequency distributions for the common genes JAK2V617F, CALR, TET2, and DMNT3A."
+  },
+  {
+   "heading": "Figure 1. Molecular characteristics of 121 patients at diagnosis.",
+   "content": "Panel A depicts driver-mutation distribution in the full cohort: JAK2V617F n = 70, 57.9%; CALR n = 26, 21.5%; TN n = 20, 16.5%; and MPL n = 5, 4.1%. Panel B displays the number of additional clonal mutations per patient: 0 in n = 59, 48.8%; 1 in n = 38, 31.4%; 2 in n = 13, 10.7%; and 3+ in n = 11, 9.1%. Panel C shows additional mutations per gene, with total detected mutations on the y-axis and the 32 mutated genes ordered by frequency on the x-axis. Panel D uses violin plots to display variant allele frequency (VAF) distributions for the most frequent mutations in JAK2V617F, CALR, TET2, and DNMT3A."
+  },
+  {
+   "heading": "Response to treatment",
+   "content": "After 12 months of HU, 57% of patients achieved CR, 37% PR, and 6% no response. With peg-IFN, the corresponding proportions were 74%, 20%, and 6%. JAK2V617F was associated with more frequent CR, and JAK2V617F-mutated patients responded faster than CALR-mutated or triple negative patients, as shown in supplemental Figure 3. During the first treatment year, 17 patients discontinued therapy, including 9 because of intolerance: 4/35 [11.4%] receiving peg-IFN and 5/86 [5.8%] receiving HU. Supplemental Table 2 presents discontinuation reasons and responses to second-line treatment. Figure 2 follows annual response transitions during the first 5 years. Most patients continuing first-line treatment remained in CR, with proportions of 66%, 58%, 59%, and 65% at 2, 3, 4 and 5 years, respectively. By 5 years, 34 patients (28%) had discontinued first-line therapy: 25 of 86 patients (29%) receiving HU and 9 of 35 patients (25.7%) receiving peg-IFN, as shown in supplemental Figure 4. A multistate model assessed transitions involving CR and treatment discontinuation. At least 1 additional mutation at diagnosis was associated with failure to attain CR (HR and 95% confidence interval, 0.65, 0.43-0.98; P = .038). JAK2V617F and peg-IFN were associated with a greater likelihood of CR (HR, 1.69, 1.10-2.58; P = .016; and HR, 2.00, 1.28-3.13; P = .002, respectively). Association analyses focused on CR rather than ORR because most patients (94%) attained ORR, while PR was usually unstable and frequently alternated with loss of response. Excluding triple-negative patients in a sensitivity analysis did not remove the association between additional mutations and failure to achieve CR, as shown in supplemental Figure 5. Available molecular follow-up of driver mutations, separated by treatment and presence of at least 1 additional mutation, is presented in supplemental Figure 6. Median time to CR was 2.6 months with peg-IFN and 6.2 months with HU, indicating earlier response with peg-IFN. Among patients who achieved CR, at least 1 additional mutation was associated with treatment interruption (HR, 4.45, 1.23-16.12; P = .02), whereas peg-IFN was associated with fewer interruptions (HR, 0.17, 0.04-0.66; P = .01). No evaluated variable was associated with moving from treatment initiation to interruption without first achieving CR."
+  },
+  {
+   "heading": "Additional mutations and outcomes",
+   "content": "Median follow-up from treatment initiation to last follow-up was 8.4 years for HU recipients and 6.1 years for peg-IFN recipients. During follow-up, 22 patients experienced thrombosis, 6 had leukemic evolution, 16 developed myelofibrotic progression, and 15 died. At least 1 additional mutation was not associated with thrombosis risk during follow-up (P = .86; data not shown). Patients without CR at 12 months had more hematologic progression, but overall survival (OS) did not differ, as shown in supplemental Figure 7. Increasing numbers of additional mutations at diagnosis were associated with greater risk of hematologic evolution, including after exclusion of TN patients in supplemental Figure 8. This association persisted in a multivariable analysis including age (>60 years), gender, thrombocytosis (>700 G/L), leukocytosis (>11 G/L), previous thrombosis, and CR at 12 months. Having 1 additional mutation was associated with hematologic transformation (HR, 4.56, 1.07-19.4; P = .04), as was having at least 2 additional mutations (HR, 9.63, 2.20-42.1; P = .003). All patients had initially been diagnosed with ET at the local multidisciplinary meeting and were subsequently managed as ET. To assess a possible contribution from prefibrotic MF (preMF), bone marrow biopsies from triple negative patients and patients with a minor preMF criterion—anemia, splenomegaly, or leukocytosis—were reviewed by the French Bone Marrow Biopsy Study Group or local pathologists. Review led to reclassification of 26 patients as preMF. Additional mutations, but not preMF, were associated with hematologic transformation, as presented in supplemental Figure 9. No peg-IFN recipient progressed to MF, whereas secondary MF developed in 16 of 86 patients (19%) receiving HU. Analyses stratified by additional mutations and treatment suggested that the unfavorable association between additional mutations and hematologic evolution was predominantly present in HU-treated patients rather than peg-IFN-treated patients (P = .005; Figure 4C). The number of additional mutations was not associated with OS, as shown in supplemental Figure 10. In multivariate analysis, only age was associated with mortality risk (HR, 1.09, 1.02-1.16; P = .008; data not shown)."
+  },
+  {
+   "heading": "Figure 2. Evolution of response to treatment.",
+   "content": "The Sankey diagram follows response assessments at 1, 2, 3, 4, and 5 years and transitions between assessments. Column height reflects sample size, and the number receiving treatment appears beneath each column: n = 121, n = 97, n = 79, n = 64, and n = 57, respectively. It distinguishes 8 states: CR, PR, no response, partial loss of response, loss of response, missing data, treatment interruption, and end of follow-up. At 1 year, the diagram shows 75 patients with complete response, 39 with partial response, and 7 with no response; its partial-response count differs from the 37 (31%) reported in the abstract."
+  },
+  {
+   "heading": "Discussion",
+   "content": "Patients with ET who are at risk of thrombosis need cytoreductive therapy to prevent thrombotic complications. Previous work has associated first-line resistance or intolerance with worse outcomes, specifically more frequent MF transformation and higher mortality. No diagnostic marker had yet been identified to predict treatment response. Identifying patients likely to develop resistance could help personalize initial treatment and follow-up monitoring. This study examined a real-life cohort receiving first-line ET treatment, with extensive high-throughput sequencing characterization of the mutational landscape. Response rates were high: CR occurred in 57% with HU and 74% with peg-IFN, and global ORR was 94% at 1 year. The only randomized trial comparing HU and peg-IFN as first-line ET therapy reported lower 12-month CR rates of 45% with HU (ORR, 71%) and 44% with peg-IFN (ORR, 69%). That trial used intention-to-treat analysis, whereas this study included only patients who actually received treatment. The present findings were consistent with the United Kingdom real-life interferon experience reported by Desterro et al, who observed CR in 75% and PR in 25%; their PR definition used platelet count <700 ×109/L. In a Spanish national registry, Alvarez-Larrán et al described 1104 first-line-treated patients with ET, 88% receiving HU, with 69% achieving CR, 26% PR, and 5% no response."
+  },
+  {
+   "heading": "Figure 3. Variables associated with CR and treatment interruption.",
+   "content": "A multistate model estimated outcomes during first-line treatment. Panel A presents KaplanMeier curves for 4 states and their transitions: treatment interruption for resistance, interruption for other reasons, complete response, and continued first-line therapy without reaching any of those 3 states. Panel B presents proportional Cox model estimates for individual transitions, with significant adverse and protective factors distinguished. Discontinuations for resistance and other reasons were combined for analysis. HRs include 95% confidence intervals. Each transition analysis tested age >60 years, driver mutation, ≥1 additional mutation, treatment type, previous thrombosis, and leukocyte counts before backward stepwise selection. The diagram records n = 98 for the transition to complete response, n = 19 for interruption without achieving complete response, and n = 18 for interruption after complete response. For attaining CR, the estimates were HR 0.65 [0.43-0.98], P = .038 for additional mutation status; HR 1.69 [1.10-2.58], P = .016 for JAK2V617F; and HR 2.00 [1.28-3.13], P = .002 for Interferon. For interruption after CR, additional mutation status had HR 4.45 [1.23-16.12], P = .02, and Interferon had HR 0.17 [0.04-0.66], P = .01. Factors for interruption without CR were NS."
+  },
+  {
+   "heading": null,
+   "content": "In this study, peg-IFN recipients had more favorable outcomes, with more CR and fewer interruptions after CR. Time to response was shorter with peg-IFN than HU (2.6 vs 6.17 months). In the UK cohort, median time to CR with peg-IFN was 6.5 months, and ~50% of patients were not receiving first-line therapy. In the Spanish cohort, median time to CR with HU differed by driver status: 5.6 months for JAK2, 12.7 months for TN, 14.2 months for MPL, and 27 months for CALR. HU starting doses and escalation timing were not standardized in the present study. The authors therefore speculate that physicians may have pursued CR less urgently in older HU recipients. Additional mutations in MPN have mainly been investigated for prognostic stratification, with very few ET studies addressing treatment response. Quintas-Cardama et al studied pegIFN in 43 patients with polycythemia vera and 39 with ET. Additional mutations were more frequent in those failing to achieve complete molecular response (56%) than in those achieving it (30%). In the study by Verger et al of 31 CALR-mutated patients with ET receiving peg-IFN, none of those achieving complete or partial molecular response carried additional mutations. The present multivariate analysis identified additional mutations as a risk factor for failure to achieve CR with both peg-IFN and HU. The number of additional mutations was also associated with transformation to MF or acute myeloid leukemia. Although the prognostic role of additional mutations in MPN has primarily been described in MF, earlier studies also linked mutation count to hematologic evolution or overall survival. Additional mutations were common in ET, affecting 51% in this study. The results further suggested that peg-IFN may reduce the unfavorable impact of additional mutations, potentially reflecting its ability to exhaust some mutated clones. Desterro et al similarly observed no hematologic evolution among 53 patients followed for a median of 9 years. These findings provide further support for using peg-IFN to limit progression risk. The study has several limitations. Its retrospective, monocentric, observational design, involving patients largely treated as standard care, prevents conclusions about treatment efficacy."
+  },
+  {
+   "heading": "Figure 4. Hematologic-free survival according to mutational status.",
+   "content": "Panel A shows Kaplan-Meier hematologic evolution–free survival by number of additional mutations at diagnosis, with numbers at risk beneath the curves; the displayed comparison has P = .00098. Panel B presents a multivariable forest plot considering age >60 years, gender, previous thrombosis, leukocytosis >11 G/L, response at 12 months, and number of additional mutations. For previous thrombosis, Yes (N = 39) versus No (N = 82) had HR 2.09 [0.71 − 6.1], P = 0.179. For age, the groups contained N = 77 and N = 44, with HR 1.57 [0.46 − 5.4], P = 0.471 for the older group relative to the reference group. Male (N = 49) versus Female (N = 72) had HR 1.40 [0.49 − 4.0], P = 0.528. Leukocytosis Yes (N = 19) versus No (N = 101) had HR 0.95 [0.27 − 3.3], P = 0.938. No CR at 12 months (N = 46) versus CR (N = 75) had HR 2.39 [0.88 − 6.5], P = 0.087. Relative to no additional mutations (N = 59), at least 2 additional mutations (N = 24) had HR 9.63 [2.20 − 42.1], P = 0.003**, and 1 additional mutation (N = 38) had HR 4.56 [1.07 − 19.4], P = 0.04*. The model reports 18 events, AIC: 132.7, and Concordance Index: 0.83. Panel C shows hematologic evolution–free survival jointly classified by additional mutation status and treatment, comparing HU with additional mutation, peg-IFN with additional mutation, HU without additional mutation, and peg-IFN without additional mutation; the displayed comparison has P = .005."
+  },
+  {
+   "heading": null,
+   "content": "Although multivariate models incorporated all variables that were imbalanced between the HU and peg-INF groups, residual bias cannot be excluded. Molecular testing was performed at diagnosis, but a small proportion started therapy later, with 9% beginning after 18 months of follow-up. Some may therefore have acquired additional mutations before treatment. Drawing on previous studies, the authors assumed a stable chronic-phase MPN molecular landscape, with only 2% acquiring new mutations each year. Future studies are needed to determine whether repeated molecular assessment could inform therapeutic decisions. All additional mutations were considered together regardless of gene, although particular mutations may differ in their association with response. A sensitivity analysis found a similarly unfavorable effect on CR for TET2 mutations and other additional mutations, as shown in supplemental Figure 11. In conclusion, the findings suggest that at least 1 additional mutation at diagnosis, present in approximately half of patients with ET, is associated with failure to achieve CR and increased risk of hematologic evolution. Because resistance has previously been associated with hematologic evolution, the authors speculate that additional mutations may be causal factors underlying both events. Confirmation requires larger multicenter cohorts and external validation cohorts."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

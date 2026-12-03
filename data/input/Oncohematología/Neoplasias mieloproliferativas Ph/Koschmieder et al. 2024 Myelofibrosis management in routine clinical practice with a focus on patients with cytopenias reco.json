@@ -1,0 +1,2079 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Myelofibrosis management in routine clinical practice with a focus on patients with cytopenias: recommendations from a global consensus group",
+  "organization": "global consensus group",
+  "doi": "10.1038/s41375-024-02330-7",
+  "authors": [
+   {
+    "name": "Steffen Koschmieder",
+    "role": "Steering Committee member",
+    "affiliation": "Department of Hematology, Oncology, Hemostaseology, and Stem Cell Transplantation, Faculty of Medicine, RWTH Aachen University, and Center for Integrated Oncology Aachen Bonn Cologne Düsseldorf (CIO ABCD), Aachen, Germany."
+   },
+   {
+    "name": "Prithviraj Bose",
+    "role": "Steering Committee member",
+    "affiliation": "The University of Texas MD Anderson Cancer Center, Houston, TX, USA."
+   },
+   {
+    "name": "Martin H. Ellis",
+    "role": "Steering Committee member",
+    "affiliation": "Hematology Institute and Blood Bank, Meir Medical Center and Faculty of Medicine, Tel Aviv University, Tel Aviv, Israel."
+   },
+   {
+    "name": "Vikas Gupta",
+    "role": "Steering Committee member",
+    "affiliation": "Princess Margaret Cancer Centre, University of Toronto, Toronto, ON, Canada."
+   },
+   {
+    "name": "Jean-Jacques Kiladjian",
+    "role": "Steering Committee member",
+    "affiliation": "Hôpital SaintLouis, Université Paris Cité, Inserm CIC-1427, Paris, France."
+   },
+   {
+    "name": "John Mascarenhas",
+    "role": "Steering Committee member",
+    "affiliation": "Tisch Cancer Institute, Icahn School of Medicine at Mount Sinai, New York, NY, USA."
+   },
+   {
+    "name": "Vikram Mathews",
+    "role": "Steering Committee member",
+    "affiliation": "Department of Haematology, Christian Medical College, Vellore, Tamil Nadu, India."
+   },
+   {
+    "name": "Francesco Passamonti",
+    "role": "Steering Committee member",
+    "affiliation": "Università degli Studi di Milano, Fondazione IRCCS Ca’ Granda Ospedale Maggiore Policlinico, Milano, Italy."
+   },
+   {
+    "name": "Claire Harrison",
+    "role": "Steering Committee member and corresponding author",
+    "affiliation": "Department of Haematology, Guy’s and St Thomas’ NHS Foundation Trust, London, UK."
+   }
+  ],
+  "year": 2024,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Hematology",
+  "jurisdiction": "International",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This international consensus offers practical recommendations for routine myelofibrosis care, particularly for patients with anemia, thrombocytopenia, or possible failure of ongoing treatment. Developed through a modified Delphi process incorporating hematologist and patient perspectives, its 15 recommendations address cytopenia evaluation and treatment, JAK inhibitor selection and switching, response monitoring, prognostic assessment, and unmet needs in clinical trial eligibility and endpoints. The recommendations supplement existing guidelines rather than replace or update them.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Myelofibrosis (MF)",
+   "primary MF (PMF)",
+   "post-polycythemia vera/-essential thrombocytopenia (PV/-ET) MF",
+   "pre-PMF",
+   "MF-related anemia",
+   "Treatment-related anemia",
+   "thrombocytopenia",
+   "accelerated-phase myeloproliferative neoplasm (MPN)"
+  ],
+  "care_settings": [
+   "Routine clinical practice",
+   "Clinical trials"
+  ],
+  "target_population": [
+   "Patients with MF, particularly those with cytopenias",
+   "Patients with disease-related or treatment-related anemia",
+   "Patients with thrombocytopenia, including severe thrombocytopenia",
+   "Patients with possible JAK inhibitor failure, intolerance, relapse, refractory disease, or suboptimal response",
+   "Patients with pre-PMF, PMF, or post-polycythemia vera/-essential thrombocytopenia (PV/-ET) MF undergoing prognostic assessment",
+   "Patients of transplant-eligible age",
+   "Underserved clinical trial populations, including young and elderly patients, patients with low-risk disease, patients with accelerated-phase myeloproliferative neoplasm (MPN), patients relapsing after allogeneic stem cell transplantation (allo-SCT), and patients with well-controlled human immunodeficiency virus (HIV)/viral hepatitis"
+  ],
+  "therapeutic_areas": [
+   "RBC transfusion",
+   "erythropoietin-stimulating agents (ESAs)",
+   "Androgens",
+   "Splenectomy",
+   "IMiD® agents",
+   "JAK inhibitors",
+   "JAK inhibition plus ESAs, danazol, luspatercept, or IMiD®",
+   "low-dose corticosteroids",
+   "antifibrinolytics",
+   "TGF-β ligand traps",
+   "Epigenetic modulators",
+   "Antifibrotic agents",
+   "Telomerase inhibitors",
+   "BCL-2/BCL-xL inhibitors",
+   "allogeneic stem cell transplantation (allo-SCT)"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Anemia",
+    "associated_therapies": [
+     "ruxolitinib",
+     "fedratinib"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Anemia in MF often has several contributing causes; assess treatment effects alongside disease progression, comorbidities, iron/vitamin B12/folate levels, active bleeding, and hemolysis.",
+     "Initial investigations include CBC, reticulocytes, differential (blood film), EPO level, iron/vitamin B12/folate levels, and renal profile. Hb, MCV, RDW, and blood-film findings guide further investigation.",
+     "Circulating blasts may warrant repeat karyotype, genetic testing, and BM biopsy to assess disease progression.",
+     "Investigate active bleeding using stool and urine testing, imaging, endoscopy, or gynecologic examination as appropriate.",
+     "For suspected hemolysis, assess peripheral blood film, reticulocyte count, serum bilirubin, haptoglobin, and ALT. RBC morphological changes can suggest hemolysis but may be difficult to interpret with concurrent MF; consider PNH.",
+     "Raised indirect bilirubin with normal ALT supports assessment for hemolysis. LDH cannot be interpreted reliably in MF.",
+     "Perform direct and indirect Coombs testing, including C3d. Following transfusion within the last 3 months, a positive result may also reflect alloantibodies against transfused RBCs.",
+     "Use Hb electrophoresis to investigate hemoglobinopathies when indicated."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Hb <10 g/dl, or higher Hb levels in selected cases",
+      "actions": "Consider anemia treatment other than transfusion. Anticipate anemia after treatment initiation, including JAK inhibitor therapy, and optimize the treatment dose."
+     },
+     {
+      "severity": "Persistent anemia",
+      "actions": "Consider adding erythropoietin-stimulating agents (ESAs) when EPO levels are <500 IU. When EPO levels are >500IU or the patient is refractory to ESAs, consider an anemia-directed agent such as danazol or luspatercept. These agents are used off-label in this setting."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "For treatment-related anemia, consider reducing the current treatment dose for 4–6 weeks. Combining JAK inhibition with ESAs, danazol, luspatercept, or IMiD® may avoid dose adjustments or interruptions associated with ruxolitinib or fedratinib."
+   },
+   {
+    "event": "Thrombocytopenia",
+    "associated_therapies": [
+     "ruxolitinib",
+     "fedratinib"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Assess the degree of thrombocytopenia, baseline Hb, MF-related symptoms, and bleeding risk, including concomitant anticoagulation/antiplatelet therapy.",
+     "For platelet counts of 50–100 × 109/l, weigh JAKi dose optimization/intensity, anemia severity, tolerance of further platelet decline, and concomitant medications against the treatment objective."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Platelet count 50–100 × 109/l",
+      "actions": "Management of splenomegaly, symptoms, and anemia with pacritinib, fedratinib, momelotinib, or low-dose ruxolitinib is feasible."
+     },
+     {
+      "severity": "Platelet count <50 × 109/l",
+      "actions": "Management is complex. Pacritinib is approved for this population; reports also suggest that fedratinib, momelotinib, or low-dose ruxolitinib may be feasible. The document notes that momelotinib can be used with platelet counts <50 × 109/l and separately describes its approved use at platelet counts ≥25 × 109/l."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "Consider JAKi dose optimization/intensity in patients with platelet counts of 50–100 × 109/l; low-dose ruxolitinib is among the feasible treatment options."
+   },
+   {
+    "event": "Bleeding associated with thrombocytopenia",
+    "associated_therapies": [],
+    "incidence": null,
+    "recognition": [
+     "Evaluate bleeding risk in patients with MF and thrombocytopenia, particularly when anticoagulation/antiplatelet therapy is also being used."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Possibly consider prophylaxis with antifibrinolytics."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Discontinuation syndrome",
+    "associated_therapies": [
+     "ruxolitinib"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Exercise caution about discontinuation syndrome when switching treatment; this syndrome is best characterized with ruxolitinib."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": null,
+    "recommendation": "Possibly consider antifibrinolytics for bleeding prophylaxis after assessing thrombocytopenia-associated bleeding risk and concomitant anticoagulation/antiplatelet therapy.",
+    "target_population": "Patients with MF and thrombocytopenia",
+    "duration": null
+   }
+  ],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "human immunodeficiency virus (HIV)",
+    "prevention": null,
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "viral hepatitis",
+    "prevention": null,
+    "management": null
+   }
+  ]
+ },
+ "therapies_index": [
+  {
+   "name": "ruxolitinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits JAK1/2, counteracting mutation-associated overactivation of JAK/STAT signaling.",
+   "approved_indications": [
+    "Approved for MF."
+   ],
+   "administration": "Low-dose treatment may be feasible in patients with thrombocytopenia.",
+   "key_toxicities": [
+    "Treatment-related anemia",
+    "Treatment-related thrombocytopenia",
+    "Discontinuation syndrome"
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "fedratinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits JAK2, counteracting mutation-associated overactivation of JAK/STAT signaling.",
+   "approved_indications": [
+    "Approved for MF."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Treatment-related anemia",
+    "Treatment-related thrombocytopenia"
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06",
+    "path_07"
+   ]
+  },
+  {
+   "name": "pacritinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits JAK2, IRAK1 and ACVR1.",
+   "approved_indications": [
+    "FDA-approved in 2022 for MF with severe thrombocytopenia, defined as a platelet count <50 × 109/l."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_06",
+    "path_07"
+   ]
+  },
+  {
+   "name": "momelotinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits JAK1/2 and ACVR1.",
+   "approved_indications": [
+    "FDA and EMA approval in 2023/2024, respectively, for MF with anemia.",
+    "Approved for adults with intermediate- or high-risk MF and anemia.",
+    "Described as specifically approved for severe thrombocytopenia at platelet counts ≥25 × 109/l."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_06",
+    "path_07"
+   ]
+  },
+  {
+   "name": "RBC transfusion",
+   "type": "procedure",
+   "components": [],
+   "mechanism": "Provides mature RBCs to replace or supplement circulating cells and raise Hb.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "erythropoietin-stimulating agents (ESAs)",
+   "type": "other",
+   "components": [],
+   "mechanism": "Activate pro-erythroid signaling to increase erythropoiesis.",
+   "approved_indications": [],
+   "administration": "For persistent anemia, consider adding treatment when EPO levels are <500 IU. Use in this setting is off-label.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_02"
+   ]
+  },
+  {
+   "name": "Recombinant ESA",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Promotes erythropoiesis through activation of pro-erythroid signaling.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Androgens",
+   "type": "other",
+   "components": [],
+   "mechanism": "Have erythropoiesis-promoting properties that can alleviate MF-associated anemia.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "danazol",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Has androgen-associated pro-erythroid effects that can mitigate MF-related anemia.",
+   "approved_indications": [],
+   "administration": "May be considered for persistent anemia when EPO levels are >500IU or the patient is refractory to ESAs; use for anemia in this setting is off-label.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_03",
+    "path_08"
+   ]
+  },
+  {
+   "name": "Splenectomy",
+   "type": "procedure",
+   "components": [],
+   "mechanism": "Removes the spleen to address splenomegaly and the associated destruction of mature RBCs.",
+   "approved_indications": [],
+   "administration": "May be considered as a last resort in selected patients with refractory disease-related anemia or thrombocytopenia.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05",
+    "path_08"
+   ]
+  },
+  {
+   "name": "IMiD® agents",
+   "type": "other",
+   "components": [],
+   "mechanism": "Produce multiple immunomodulatory effects, including enhancement of erythropoiesis.",
+   "approved_indications": [],
+   "administration": "Low-dose treatment could be considered to increase platelet counts, although such treatments are rarely effective.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Thalidomide",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An immunomodulatory treatment with multiple effects, including promotion of erythropoiesis.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Lenalidomide",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An immunomodulatory treatment with multiple effects, including promotion of erythropoiesis.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Pomalidomide",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An immunomodulatory treatment with multiple effects, including promotion of erythropoiesis.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "JAK inhibitors",
+   "type": "other",
+   "components": [],
+   "mechanism": "Selectively inhibit JAK activity to oppose excessive JAK/STAT signaling arising from mutation.",
+   "approved_indications": [
+    "FDA-approved treatments for MF that reduce splenomegaly."
+   ],
+   "administration": "Use the maximum tolerated dose for 3–6 months to establish the best response; intolerance or toxicity may justify an earlier switch.",
+   "key_toxicities": [
+    "May worsen MF-related anemia."
+   ],
+   "monitoring": [
+    "Repeat response assessment every 3–6 months according to MF risk and clinical stability.",
+    "Assess spleen size accurately and quantify symptoms using Myeloproliferative Neoplasm Symptom Assessment Form Total Symptom Score (MPN-SAF TSS) or Myelofibrosis Symptom Assessment Form (MFSAF).",
+    "Check full blood count, circulating blast percentage, control of elevated blood counts, and severity of anemia and/or thrombocytopenia.",
+    "Perform formal prognostic risk assessment in patients of transplant-eligible age.",
+    "Consider next-generation sequencing (NGS), karyotyping and repeat bone marrow biopsy when suspected progression could lead to stopping or changing treatment.",
+    "Routine monitoring of driver mutation variant allele frequency (VAF) is not currently recommended."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "JAK inhibition plus ESAs",
+   "type": "regimen",
+   "components": [
+    "JAK inhibitors",
+    "erythropoietin-stimulating agents (ESAs)"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "JAK inhibition plus danazol",
+   "type": "regimen",
+   "components": [
+    "JAK inhibitors",
+    "danazol"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "JAK inhibition plus luspatercept",
+   "type": "regimen",
+   "components": [
+    "JAK inhibitors",
+    "luspatercept"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "JAK inhibition plus IMiD®",
+   "type": "regimen",
+   "components": [
+    "JAK inhibitors",
+    "IMiD®"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "TGF-β ligand traps",
+   "type": "other",
+   "components": [],
+   "mechanism": "Interfere with activated TGF-β/Smad signaling, limiting erythroblast apoptosis and supporting erythroblast maturation.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "luspatercept",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Acts as a TGF-β ligand trap, disrupting activated TGF-β/Smad signaling to limit erythroblast apoptosis and promote maturation.",
+   "approved_indications": [],
+   "administration": "May be considered for persistent anemia when EPO levels are >500IU or the patient is refractory to ESAs; use in this setting is off-label.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_03"
+   ]
+  },
+  {
+   "name": "KER-050",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Acts as a TGF-β ligand trap, disrupting activated TGF-β/Smad signaling to limit erythroblast apoptosis and promote maturation.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Epigenetic modulators",
+   "type": "other",
+   "components": [],
+   "mechanism": "BET inhibition can attenuate inflammatory processes that impair the bone marrow microenvironment and contribute to anemia.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Pelabresib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "BET inhibition can attenuate inflammatory processes that impair the bone marrow microenvironment and contribute to anemia.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "Antifibrotic agents",
+   "type": "other",
+   "components": [],
+   "mechanism": "Target marrow fibrosis to restore the marrow microenvironment, support effective erythropoiesis and prevent further displacement of erythropoietic tissue.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "PRM-151",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Targets marrow fibrosis to restore the marrow microenvironment, support effective erythropoiesis and prevent further displacement of erythropoietic tissue.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "Telomerase inhibitors",
+   "type": "other",
+   "components": [],
+   "mechanism": "Telomerase inhibition in malignant HSPCs supports their selective elimination, allowing normal RBC production.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Imetelstat",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits telomerase in malignant HSPCs, supporting their selective elimination and permitting normal RBC production.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "BCL-2/BCL-xL inhibitors",
+   "type": "other",
+   "components": [],
+   "mechanism": "The document describes inhibition of BCL-2/BCL-xL, characterized there as pro-apoptotic factors, as reducing apoptosis in maturing RBCs.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Navitoclax",
+   "type": "drug",
+   "components": [],
+   "mechanism": "The document describes BCL-2/BCL-xL inhibition as reducing apoptosis in maturing RBCs and characterizes the targets as pro-apoptotic factors.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "corticosteroids",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Low-dose treatment could be considered to increase platelet counts, although platelet-raising treatments are rarely effective.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "thrombopoietin (TPO) mimetics",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "No data support safety or benefit in MF-associated thrombocytopenia.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_08"
+   ]
+  },
+  {
+   "name": "antifibrinolytics",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Prophylaxis may possibly be considered in the context of thrombocytopenia-associated bleeding risk and concomitant anticoagulation/antiplatelet therapy.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "anticoagulation/antiplatelet therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Concomitant use requires consideration of bleeding risk in patients with thrombocytopenia."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "allogeneic stem cell transplantation (allo-SCT)",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Myelofibrosis (MF)",
+   "synonyms": [
+    "MF"
+   ],
+   "description": "A Philadelphia chromosome (BCR::ABL1)-negative myeloproliferative neoplasm characterized by progressive accumulation of fibrotic tissue in the bone marrow.",
+   "epidemiology": "MF is a rare disease.",
+   "clinical_presentation": "Common manifestations include splenic enlargement, cytopenias, including severe anemia, and hematopoiesis outside the bone marrow.",
+   "subtypes": [
+    {
+     "name": "primary MF (PMF)",
+     "distinguishing_features": null
+    },
+    {
+     "name": "post-polycythemia vera/-essential thrombocytopenia (PV/-ET) MF",
+     "distinguishing_features": null
+    },
+    {
+     "name": "pre-PMF",
+     "distinguishing_features": null
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Full blood count, including circulating blast percentage",
+     "purpose": "Assess blood counts, circulating blasts, anemia, and thrombocytopenia.",
+     "when_indicated": "During response assessments every 3–6 months, according to disease risk and stability.",
+     "interpretation": null
+    },
+    {
+     "test": "Spleen size measurement",
+     "purpose": "Evaluate splenic response.",
+     "when_indicated": "During response assessments every 3–6 months.",
+     "interpretation": "Spleen size should be measured accurately, for example with a measuring tape."
+    },
+    {
+     "test": "Myeloproliferative Neoplasm Symptom Assessment Form Total Symptom Score (MPN-SAF TSS)",
+     "purpose": "Quantify symptoms using a validated assessment tool.",
+     "when_indicated": "During response assessments every 3–6 months.",
+     "interpretation": null
+    },
+    {
+     "test": "Myelofibrosis Symptom Assessment Form (MFSAF)",
+     "purpose": "Quantify symptoms using a validated assessment tool.",
+     "when_indicated": "As an alternative validated symptom tool during response assessments every 3–6 months.",
+     "interpretation": null
+    },
+    {
+     "test": "next-generation sequencing (NGS)",
+     "purpose": "Investigate suspected disease progression that could warrant treatment discontinuation or a change in therapy.",
+     "when_indicated": "Consider together with a repeat bone marrow biopsy when progression is suspected.",
+     "interpretation": "The appropriate interval for repeat testing has not been established."
+    },
+    {
+     "test": "Karyotyping",
+     "purpose": "Investigate suspected disease progression that could warrant treatment discontinuation or a change in therapy.",
+     "when_indicated": "Consider together with a repeat bone marrow biopsy when progression is suspected.",
+     "interpretation": "The appropriate interval for repeat testing has not been established."
+    },
+    {
+     "test": "Bone marrow biopsy",
+     "purpose": "Reassess the disease when progression is suspected.",
+     "when_indicated": "Consider repeating alongside NGS or karyotyping if suspected progression could require stopping or changing therapy.",
+     "interpretation": "Changes in bone marrow fibrosis grade remain investigational as response biomarkers."
+    },
+    {
+     "test": "Cytokine levels",
+     "purpose": "Investigational evaluation of treatment response.",
+     "when_indicated": null,
+     "interpretation": "These measurements remain investigational biomarkers."
+    },
+    {
+     "test": "Variant allele burden assessment",
+     "purpose": "Investigational evaluation of treatment response.",
+     "when_indicated": null,
+     "interpretation": "Routine monitoring of driver mutation variant allele frequency (VAF) is not currently recommended, although it may become relevant in the future."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "BCR::ABL1",
+     "technique": null,
+     "clinical_significance": "MF is described as a Philadelphia chromosome (BCR::ABL1)-negative myeloproliferative neoplasm."
+    },
+    {
+     "marker": "RAS",
+     "technique": null,
+     "clinical_significance": "Emergence of clonal progression after ruxolitinib discontinuation, particularly involving clones such as RAS, may help predict outcome. The survival evidence has limitations, and these variables have not yet been validated in large datasets."
+    },
+    {
+     "marker": "TP53",
+     "technique": null,
+     "clinical_significance": "Emergence of clonal progression after ruxolitinib discontinuation, particularly involving clones such as TP53, may help predict outcome. The survival evidence has limitations, and these variables have not yet been validated in large datasets."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "RR6 prognostic score",
+     "components": [
+      "Requirement for transfusion",
+      "Dose of ruxolitinib <20 mg BID in patients who have received RUX for ≥6 months"
+     ],
+     "risk_groups": [],
+     "interpretation": "The document identifies these variables in relation to RR6 as potentially useful for predicting outcomes during JAK inhibitor therapy. It cautions that survival data are limited and that the listed predictive variables require validation in large datasets."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Repeat response evaluations every 3–6 months, adjusting the interval to MF risk category and clinical stability. Assess best response after 3–6 months at the maximum tolerated treatment dose; intolerance or toxicity may warrant an earlier change.",
+    "recommended_tests": [
+     "Accurate spleen size measurement, for example with a measuring tape",
+     "Validated symptom assessment with MPN-SAF TSS or MFSAF",
+     "Full blood count with circulating blast percentage",
+     "Assessment of control of elevated blood counts",
+     "Assessment of anemia and/or thrombocytopenia severity",
+     "Formal prognostic risk assessment in patients of transplant-eligible age",
+     "Consider repeat bone marrow biopsy with NGS or karyotyping when disease progression is suspected"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "A suboptimal JAK inhibitor response may involve continued benefit in some disease domains despite residual splenomegaly, symptoms, or failure to achieve an intended anemia response. Definitions of relapse, refractory disease, and suboptimal response should guide rather than rigidly determine treatment switching. Clinicians should remain alert to discontinuation syndrome, which is best characterized with ruxolitinib. Spleen reduction with ruxolitinib, pacritinib, momelotinib, or fedratinib; mutational complexity with ruxolitinib; and transfusion independence with momelotinib may have prognostic value, subject to limitations in survival data and the need for validation in large datasets."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "primary MF (PMF)",
+   "synonyms": [
+    "PMF"
+   ],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Prognostic scores validated for assessment at diagnosis, during the disease course, and for transplantation risk are referenced in Supplementary Table S11. Their limitations and intended applications should inform their use."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "post-polycythemia vera/-essential thrombocytopenia (PV/-ET) MF",
+   "synonyms": [
+    "(PV/-ET) MF"
+   ],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Prognostic scores validated for assessment at diagnosis, during the disease course, and for transplantation risk are referenced in Supplementary Table S11. Their limitations and intended applications should inform their use."
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "pre-PMF",
+   "synonyms": [],
+   "description": null,
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "International Prognostic Scoring System (IPSS)",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "IPSS has been validated in pre-PMF, although development of prognostic scores for this population remains an unmet need."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "MF-related anemia",
+   "synonyms": [],
+   "description": "Anemia in MF commonly has several contributing causes. Evaluation should distinguish disease-related anemia from treatment effects, nutritional deficiencies, bleeding, hemolysis, progression, and other comorbid conditions.",
+   "epidemiology": null,
+   "clinical_presentation": "Anemia associated with MF may be severe.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "CBC, reticulocytes, differential (blood film)",
+     "purpose": "Establish the initial anemia assessment and guide subsequent investigations.",
+     "when_indicated": "Required during the initial anemia workup.",
+     "interpretation": "Hb, MCV, and RDW inform further investigation. Assess for progression, including blasts; detection of blasts may warrant repeat karyotype, genetic testing, and BM biopsy."
+    },
+    {
+     "test": "EPO level",
+     "purpose": "Inform selection of treatment for persistent anemia.",
+     "when_indicated": "During the initial anemia workup.",
+     "interpretation": "For persistent anemia, consider ESAs when EPO levels are <500 IU. Agents such as danazol or luspatercept may be considered when EPO levels are >500IU or the patient is refractory to ESAs; these uses are off-label in this setting."
+    },
+    {
+     "test": "Iron/vitamin B12/folate levels",
+     "purpose": "Identify nutritional deficiencies contributing to anemia.",
+     "when_indicated": "During the initial anemia workup.",
+     "interpretation": null
+    },
+    {
+     "test": "Renal profile",
+     "purpose": "Evaluate renal function as part of the anemia workup.",
+     "when_indicated": "During the initial anemia workup.",
+     "interpretation": null
+    },
+    {
+     "test": "Stool and urine testing",
+     "purpose": "Exclude active bleeding.",
+     "when_indicated": "During investigation of anemia.",
+     "interpretation": null
+    },
+    {
+     "test": "Imaging",
+     "purpose": "Exclude active bleeding.",
+     "when_indicated": "During investigation of anemia.",
+     "interpretation": null
+    },
+    {
+     "test": "Endoscopy",
+     "purpose": "Exclude active bleeding.",
+     "when_indicated": "During investigation of anemia.",
+     "interpretation": null
+    },
+    {
+     "test": "Gynecologic examination",
+     "purpose": "Exclude active bleeding.",
+     "when_indicated": "During investigation of anemia.",
+     "interpretation": null
+    },
+    {
+     "test": "Peripheral blood film and reticulocyte count",
+     "purpose": "Investigate hemolytic anemia.",
+     "when_indicated": "During evaluation for hemolysis.",
+     "interpretation": "RBC morphological abnormalities often suggest hemolysis but can be difficult to interpret in concurrent MF. PNH should be considered."
+    },
+    {
+     "test": "Serum bilirubin, haptoglobin, and ALT levels",
+     "purpose": "Investigate hemolytic anemia.",
+     "when_indicated": "During evaluation for hemolysis.",
+     "interpretation": "Elevated indirect bilirubin with normal ALT supports the hemolysis assessment. LDH cannot be interpreted in the setting of MF."
+    },
+    {
+     "test": "Direct and indirect Coombs testing, including C3d",
+     "purpose": "Investigate hemolytic anemia.",
+     "when_indicated": "Both direct and indirect testing should be performed during the hemolysis workup.",
+     "interpretation": "A positive result after transfusion within the last 3 months may also reflect alloantibodies directed against transfused RBCs."
+    },
+    {
+     "test": "Hb electrophoresis",
+     "purpose": "Exclude hemoglobinopathies.",
+     "when_indicated": "When clinically indicated.",
+     "interpretation": null
+    },
+    {
+     "test": "Repeat karyotype",
+     "purpose": "Assess possible disease progression.",
+     "when_indicated": "May be needed if blasts are detected during the initial workup.",
+     "interpretation": null
+    },
+    {
+     "test": "Genetic testing",
+     "purpose": "Assess possible disease progression.",
+     "when_indicated": "May be needed if blasts are detected during the initial workup.",
+     "interpretation": null
+    },
+    {
+     "test": "BM biopsy",
+     "purpose": "Assess possible disease progression.",
+     "when_indicated": "May be needed if blasts are detected during the initial workup.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Assess anemia severity as part of MF response evaluation every 3–6 months, according to risk category and disease stability.",
+    "recommended_tests": [
+     "Full blood count",
+     "Assessment of anemia severity",
+     "Assessment of transfusion independence when evaluating outcome during momelotinib therapy"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Non-transfusion treatment should be considered when Hb is <10 g/dl, and in some circumstances at higher Hb levels. Alternative causes, including disease progression, should be excluded before attributing anemia to MF."
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "Treatment-related anemia",
+   "synonyms": [],
+   "description": "Anemia may develop as a consequence of MF treatment. ruxolitinib and fedratinib can induce treatment-related anemia.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Evaluation for other causes of anemia",
+     "purpose": "Distinguish treatment-related anemia from other contributors, including disease progression.",
+     "when_indicated": "Before selecting an approach to treatment-related anemia.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Consider reducing the current treatment dose for 4–6 weeks when anemia is treatment related.",
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Anemia after treatment initiation, including JAK inhibitor therapy, should be anticipated and dosing optimized. In selected circumstances, anemia-directed treatment should be considered even at Hb levels above the usual <10 g/dl treatment threshold."
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "thrombocytopenia",
+   "synonyms": [],
+   "description": "Thrombocytopenia is a cytopenia encountered in MF and may also be induced by ruxolitinib or fedratinib.",
+   "epidemiology": null,
+   "clinical_presentation": "Thrombocytopenia contributes to bleeding risk, particularly in patients also receiving anticoagulation or antiplatelet therapy.",
+   "subtypes": [
+    {
+     "name": "severe thrombocytopenia",
+     "distinguishing_features": "The document describes severe thrombocytopenia as a platelet count <50 × 109/l."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Full blood count",
+     "purpose": "Determine the degree of thrombocytopenia and support treatment selection and response assessment.",
+     "when_indicated": "At baseline and during MF response assessments every 3–6 months.",
+     "interpretation": "The consensus distinguishes patients with platelet counts of 50–100 × 109/l from those with platelet counts <50 × 109/l, for whom management is more complex."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Reassess the degree of thrombocytopenia during MF response evaluations every 3–6 months, according to disease risk and stability.",
+    "recommended_tests": [
+     "Full blood count",
+     "Assessment of thrombocytopenia severity"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Treatment decisions should balance JAKi dose optimization or intensity, anemia severity, tolerance of worsening thrombocytopenia, concomitant medications, and the reason for treatment. Bleeding risk should be considered alongside anticoagulation or antiplatelet use."
+   }
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Evaluate anemia in MF for iron/vitamin B12/folate deficiency, hemolysis, active bleeding, disease progression, other comorbidities, and treatment-related causes. Initial investigations should include CBC, reticulocytes, differential (blood film), EPO level, iron/vitamin B12/folate levels, and renal profile. Use Hb, MCV, and RDW to guide further investigation and assess for progression; detection of blasts may require repeat karyotype, genetics, and BM biopsy. Investigate bleeding with stool and urine testing, imaging or endoscopy, and gynecologic examination. To assess hemolysis, examine the peripheral blood film and reticulocyte count, consider PNH, and measure serum bilirubin, haptoglobin, and ALT. Perform both direct and indirect Coombs testing, including C3d testing. Undertake additional investigations when hemolysis is present. Use Hb electrophoresis to exclude hemoglobinopathies when indicated.",
+   "context": "CR1: Diagnostic evaluation of anemia in MF. Consensus: 95.65%; n/N = 23/38. RBC morphological abnormalities can suggest hemolysis but are difficult to interpret with concurrent MF. Elevated indirect bilirubin with normal ALT supports the hemolysis assessment; LDH cannot be interpreted reliably in MF. A positive Coombs result after a transfusion within the last 3 months may also reflect alloantibodies against transfused RBCs.",
+   "strength": "8 (8.22)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Anemia in MF commonly has multiple contributing causes.",
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 1: Defining the Thresholds for Anemia, and When to Initiate/Modify Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Consider treatment for anemia other than transfusion when Hb is <10 g/dl, and in selected circumstances at higher Hb levels. Anticipate anemia after treatment initiation, including a JAK inhibitor, and optimize the treatment dose. For persistent anemia, consider adding erythropoietin-stimulating agents (ESAs) when EPO levels are <500 IU. When EPO levels are >500IU or anemia is refractory to ESAs, consider an anemia-directed agent such as danazol or luspatercept. These agents are currently used off-label in this setting.",
+   "context": "CR2: When to initiate or modify non-transfusion treatment for anemia. Consensus: 91.30%; n/N = 23/38.",
+   "strength": "8 (8.04)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 1: Defining the Thresholds for Anemia, and When to Initiate/Modify Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "After excluding other causes, including disease progression, consider the following for MF-related anemia: JAK inhibition with momelotinib or pacritinib, danazol, luspatercept, erythropoietin-stimulating agents (ESAs), immunomodulatory drugs (IMiD®), or conventional combinations of JAK inhibition with ESAs, danazol, luspatercept, or IMiD®. Such approaches may avoid dose adjustments or interruptions associated with ruxolitinib or fedratinib. Splenectomy may be considered as a last resort in selected patients with refractory disease-related anemia. For treatment-related anemia, consider reducing the current treatment dose for 4–6 weeks.",
+   "context": "CR3: Management of MF-related and treatment-related anemia. Consensus: 100%; n/N = 23/38. Only ruxolitinib, fedratinib, pacritinib, and momelotinib are approved treatments for MF. Novel combination treatments may provide similar benefits in the future.",
+   "strength": "8 (8.22)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Anemia-directed treatment or combination treatment may permit continued therapy without dose adjustment or interruption.",
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 1: Defining the Thresholds for Anemia, and When to Initiate/Modify Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "When choosing JAK inhibitor monotherapy for a patient with MF and anemia, consider baseline Hb, the patient's likely tolerance of anemia, baseline thrombocytopenia, and MF-related symptoms. For individual agents, also consider drug-specific adverse events, including immunosuppression, skin cancer, infection risk, nutritional status, tolerance of gastrointestinal [GI] toxicity, neurotoxicity, and cardiovascular adverse events.",
+   "context": "CR4: Factors guiding JAK inhibitor selection apart from access and reimbursement. Consensus: 91.67%; n/N = 24/38.",
+   "strength": "8.5 (8.17)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 1: Defining the Thresholds for Anemia, and When to Initiate/Modify Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Pacritinib, fedratinib, momelotinib, or low-dose ruxolitinib can feasibly be used to manage spleen enlargement, symptoms, and anemia in patients with MF and platelet counts of 50–100×10⁹/l. Management at platelet counts <50×10⁹/l is complex: pacritinib is approved by the US Food and Drug Administration for this population, and reports suggest that fedratinib, momelotinib, or low-dose ruxolitinib may also be feasible. Consider bleeding risk arising from thrombocytopenia and concomitant anticoagulation/antiplatelet therapy, and possibly consider antifibrinolytic prophylaxis.",
+   "context": "CR5: MF treatment in thrombocytopenia. Consensus: 95.65%; n/N = 23/38. The accompanying update states that, after voting concluded, momelotinib received FDA and EMA approval for MF with anemia and can be used at platelet counts <50 × 10⁹/l.",
+   "strength": "8 (8.17)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 2: Defining the Threshold for Thrombocytopenia and When to Initiate/Modify Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Although treatments intended to raise platelet counts are rarely effective, low-dose corticosteroids, danazol, or low-dose immunomodulatory drugs (IMiD®) could be considered. No data support the safety or benefit of thrombopoietin (TPO) mimetics in this setting. Splenectomy may be considered as a last resort in selected cases.",
+   "context": "CR6: Options for increasing platelet counts in patients with MF and thrombocytopenia. Consensus: 91.30%; n/N = 23/38.",
+   "strength": "8 (7.96)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Available platelet-raising treatments are rarely effective, and supporting safety or benefit data are lacking for TPO mimetics.",
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 2: Defining the Threshold for Thrombocytopenia and When to Initiate/Modify Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "When selecting JAK inhibitor monotherapy in MF with thrombocytopenia, consider baseline Hb, the degree of thrombocytopenia, and MF-related symptoms. The recommendation identifies pacritinib as the only currently approved treatment for platelet counts <50×10⁹/l. For individual agents, also consider drug-specific adverse events, including immunosuppression, skin cancer, infection risk, nutritional status, tolerance of gastrointestinal [GI] toxicity, neurotoxicity, and cardiovascular adverse events.",
+   "context": "CR7: Factors guiding JAK inhibitor selection apart from access and reimbursement. Consensus: 91.67%; n/N = 24/38. The accompanying update states that momelotinib subsequently received FDA and EMA approval for MF with anemia and can be used at platelet counts <50 × 10⁹/l.",
+   "strength": "9 (8.25)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 2: Defining the Threshold for Thrombocytopenia and When to Initiate/Modify Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Use the existing clinical-trial criteria for ruxolitinib relapse, refractoriness, or intolerance as a reference, as presented in Supplementary Table S10. Recognize that ruxolitinib intolerance and relapse can coexist and may be difficult to distinguish precisely in routine practice. Criteria for other JAK inhibitors are likely to be similar.",
+   "context": "CR8: Defining relapse, refractoriness, and intolerance to JAK inhibitor treatment. Consensus: 94.12%; n/N = 34/38.",
+   "strength": "8 (8.09)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Relapse and intolerance frequently overlap in clinical practice.",
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 3: Defining JAK Inhibitor Failure and What Would Warrant Switching Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "A suboptimal JAK inhibitor response could be defined as continued benefit in some disease domains but not others. Examples include persistent splenomegaly or symptoms, or failure to obtain an anemia response when anemia is a treatment target with agents such as momelotinib or pacritinib.",
+   "context": "CR9: Defining a suboptimal JAK inhibitor response. Consensus: 85.71%; n/N = 35/38. Supplementary Table S10 provides ruxolitinib failure criteria used in the re-analysis of JAKARTA-2, PAC203, and FREEDOM.",
+   "strength": "8 (7.8)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 3: Defining JAK Inhibitor Failure and What Would Warrant Switching Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "Repeat response assessments every 3–6 months, according to MF risk category and clinical stability. Include accurately measured spleen size, for example with a measuring tape; symptoms assessed with a validated tool such as the Myeloproliferative Neoplasm Symptom Assessment Form Total Symptom Score (MPN-SAF TSS) or Myelofibrosis Symptom Assessment Form (MFSAF); full blood count with circulating blast percentage; control of elevated blood counts; severity of anemia and/or thrombocytopenia; and formal disease prognostic risk assessment in patients of transplant-eligible age. Consider next-generation sequencing (NGS), karyotyping, and repeat bone marrow biopsy when suspected progression could warrant treatment discontinuation or a change of treatment line. Routine monitoring of driver mutation variant allele frequency (VAF) is not currently recommended.",
+   "context": "CR10: Response assessment content and frequency. Consensus: 88.89%; n/N = 36/38. There are no data establishing how frequently NGS or karyotyping should be performed. Cytokine levels, changes in bone marrow fibrosis grade, and variant allele burden assessment remain investigational. Driver mutation VAF monitoring may become important in the future.",
+   "strength": "8 (8.14)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 3: Defining JAK Inhibitor Failure and What Would Warrant Switching Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Administer treatment at the maximum tolerated dose for 3–6 months to establish the best response. A treatment switch is warranted or should be considered according to the preceding definitions of relapse, refractoriness, suboptimal response, or loss of a maintained response. Intolerance or toxicity may justify meeting switching criteria earlier. Remain alert to discontinuation syndrome, which is best characterized with ruxolitinib.",
+   "context": "CR11: Determining when treatment switching is appropriate. Consensus: 97.22%; n/N = 36/38.",
+   "strength": "9 (8.31)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "An adequate period at the maximum tolerated dose is needed to determine the best response, whereas intolerance or toxicity may require earlier action.",
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 3: Defining JAK Inhibitor Failure and What Would Warrant Switching Treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Refer to the prognostic scores in Supplementary Table S11 that have been validated for PMF or (PV/-ET) MF at diagnosis, during the disease course, and for transplantation risk assessment. Apply each score with attention to its appropriate use and limitations. Developing prognostic scores for pre-PMF remains an unmet need, although the International Prognostic Scoring System (IPSS) has been validated in that setting.",
+   "context": "CR12: Selection of prognostic scoring tools. Consensus: 97.14%; n/N = 35/38.",
+   "strength": "9 (8.26)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Prognostic scores have setting-specific uses and limitations; dedicated score development for pre-PMF remains an unmet need.",
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 4: How and When to Determine Prognosis in Patients With MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "The following variables may help predict outcomes during JAK inhibitor therapy: spleen size reduction with ruxolitinib, pacritinib, momelotinib, or fedratinib; mutational complexity with ruxolitinib; transfusion independence with momelotinib; transfusion requirement and a ruxolitinib dose <20 mg BID after ≥6 months on RUX, in accordance with the RR6 prognostic score; and emerging clonal progression after ruxolitinib discontinuation, particularly clones such as RAS and TP53. Interpret these variables with caution because survival data have limitations and validation in large datasets is still required.",
+   "context": "CR13: Variables potentially predictive of long-term outcomes or survival benefit with JAK inhibitor therapy. Consensus: 100%; n/N = 23/38.",
+   "strength": "8 (8.09)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The proposed predictors have not yet been validated in large datasets, and the available survival data have limitations.",
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 4: How and When to Determine Prognosis in Patients With MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Strive for full clinical-trial inclusivity across diversity and disease-specific criteria, identifying and removing barriers affecting underserved groups. These include young and elderly patients, patients with low-risk disease, patients with accelerated-phase myeloproliferative neoplasm (MPN), patients relapsing after allogeneic stem cell transplantation (allo-SCT), and patients with well-controlled human immunodeficiency virus (HIV)/viral hepatitis.",
+   "context": "CR14: Broadening clinical-trial inclusion. Consensus: 94.44%; n/N = 36/38.",
+   "strength": "8 (8.08)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The listed patient groups are underserved in clinical trials.",
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 5: Unmet Needs in MF Clinical Trials",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Prioritize validation of clinical-trial endpoints beyond spleen volume and symptoms. Potential endpoints include overall survival, leukemia-free survival, progression-free survival, event-free survival, time to treatment failure, transfusion independence, normalization of cytokine levels, improvement in bone marrow fibrosis grade, reduction in driver and/or additional mutation variant allele frequency, and artificial intelligence (AI)-based assessment of marrow morphology response. Given the rarity of MF, also consider developing real-world evidence controls.",
+   "context": "CR15: Improving clinical-trial criteria and endpoints. Consensus: 95.83%; n/N = 24/38.",
+   "strength": "8.5 (8.25)",
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "MF is a rare disease, supporting consideration of real-world evidence controls.",
+   "condition": "MF",
+   "source_heading": "Table 1. Consensus recommendations. Theme 5: Unmet Needs in MF Clinical Trials",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "MF",
+   "setting": null,
+   "patient_population": "Patients with MF-related anemia.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Before selecting anemia therapy, investigate nutritional deficiencies, hemolysis, active bleeding, comorbidities, disease progression, and treatment effects.",
+    "Selection of JAK inhibitor monotherapy should account for baseline Hb, anticipated tolerance of anemia, baseline thrombocytopenia, and MF-related symptoms.",
+    "For individual agents, also consider immunosuppression, skin cancer, infection risk, nutritional status, tolerance of gastrointestinal [GI] toxicity, neurotoxicity, and cardiovascular adverse events.",
+    "Consider the available current and emerging anemia treatments, while distinguishing approved options from off-label and investigational approaches."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "momelotinib",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.22)",
+     "summary": "An option for JAK inhibition when addressing MF-related anemia after other causes have been excluded. The document identifies momelotinib as the only treatment specifically approved for MF-related anemia.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "pacritinib",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.22)",
+     "summary": "An option for JAK inhibition to address MF-related anemia after alternative causes have been excluded.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "danazol",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.22)",
+     "summary": "May be considered for MF-related anemia once other causes have been excluded.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "luspatercept",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.22)",
+     "summary": "May be considered to improve MF-related anemia after excluding other causes.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "erythropoietin-stimulating agents (ESAs)",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.22)",
+     "summary": "An anemia-directed option after other causes have been excluded, with selection informed by EPO levels and prior response.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "immunomodulatory drugs (IMiD®)",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.22)",
+     "summary": "May be considered for MF-related anemia. The current-treatment overview lists Thalidomide, Lenalidomide, and Pomalidomide as examples.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "JAK inhibition plus ESAs, danazol, luspatercept, or IMiD®",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.22)",
+     "summary": "Conventional combinations may help avoid dose changes or interruptions that can accompany ruxolitinib or fedratinib treatment. The document also describes existing evidence supporting RUX-based combinations in MF with anemia.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Luspatercept; KER-050",
+     "evidence_level": null,
+     "summary": "The treatment overview identifies these TGF-β ligand traps as emerging anemia treatments.",
+     "conditions_for_use": "Consider within the emerging-treatment landscape; the document does not establish a preferred sequence."
+    },
+    {
+     "name": "Pelabresib",
+     "evidence_level": null,
+     "summary": "Listed as an emerging epigenetic modulator for anemia in MF.",
+     "conditions_for_use": "An emerging option rather than an established preferred anemia regimen."
+    },
+    {
+     "name": "PRM-151",
+     "evidence_level": null,
+     "summary": "Listed as an emerging antifibrotic approach for anemia in MF.",
+     "conditions_for_use": "An emerging option rather than an established preferred anemia regimen."
+    },
+    {
+     "name": "Imetelstat",
+     "evidence_level": null,
+     "summary": "Listed as an emerging telomerase inhibitor for anemia in MF.",
+     "conditions_for_use": "An emerging option rather than an established preferred anemia regimen."
+    },
+    {
+     "name": "Navitoclax",
+     "evidence_level": null,
+     "summary": "Listed among emerging BCL-2/BCL-xL inhibitors for anemia in MF.",
+     "conditions_for_use": "An emerging option rather than an established preferred anemia regimen."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Every 3–6 months, according to MF risk category and clinical stability.",
+     "method": "Assess spleen size accurately, for example with a measuring tape; use Myeloproliferative Neoplasm Symptom Assessment Form Total Symptom Score (MPN-SAF TSS) or Myelofibrosis Symptom Assessment Form (MFSAF); obtain a full blood count including circulating blast percentage; assess control of elevated counts and the extent of anemia and/or thrombocytopenia.",
+     "interpretation": "Response assessment should cover the separate disease manifestations and the intended treatment targets."
+    },
+    {
+     "timepoint": "During response assessment in patients of transplant-eligible age.",
+     "method": "Perform a formal prognostic risk assessment.",
+     "interpretation": null
+    },
+    {
+     "timepoint": "If disease progression is suspected and could warrant treatment discontinuation or a change in therapy.",
+     "method": "Consider NGS or karyotyping together with a repeat bone marrow biopsy.",
+     "interpretation": "The frequency of routine NGS or karyotyping is not established. Cytokine measurements, changes in marrow fibrosis grade, and variant allele burden assessments remain investigational; routine driver mutation VAF monitoring is not currently recommended."
+    }
+   ],
+   "supportive_care": [
+    "RBC transfusion is included among current anemia treatments to supplement or replace mature RBCs and increase Hb."
+   ],
+   "special_considerations": "The CR3 strength is reported as a median score with the mean in parentheses, not as an evidence grade. Only ruxolitinib, fedratinib, pacritinib, and momelotinib are identified as approved MF treatments. Following completion of voting, momelotinib received FDA and EMA approval for adults with intermediate- or high-risk MF and anemia. Data for some discussed agents in MF are currently lacking.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "MF",
+   "setting": null,
+   "patient_population": "Patients with persistent anemia and EPO levels <500 IU.",
+   "biomarker_condition": "EPO levels <500 IU",
+   "decision_rules": [
+    "Consider non-transfusion treatment when Hb is <10 g/dl; treatment may also be appropriate at higher Hb levels in selected circumstances.",
+    "If anemia persists, consider adding ESAs when EPO levels are <500 IU.",
+    "Anticipate anemia after starting treatment such as a JAK inhibitor and optimize the treatment dose."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "erythropoietin-stimulating agents (ESAs)",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.04)",
+     "summary": "Consider adding ESAs for persistent anemia in patients with EPO levels <500 IU.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document describes this use as off-label. The recommendation strength is a median voting score with the mean in parentheses.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "MF",
+   "setting": null,
+   "patient_population": "Patients with persistent anemia and EPO levels >500IU, or patients refractory to ESAs.",
+   "biomarker_condition": "EPO levels >500IU, or refractoriness to ESAs",
+   "decision_rules": [
+    "Consider non-transfusion anemia treatment for Hb <10 g/dl, and in selected cases at higher Hb levels.",
+    "For persistent anemia with EPO levels >500IU or refractoriness to ESAs, consider an anemia-improving agent such as danazol or luspatercept."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "danazol",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.04)",
+     "summary": "Consider for persistent anemia when EPO levels are >500IU or the patient is refractory to ESAs.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "luspatercept",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.04)",
+     "summary": "Consider for persistent anemia when EPO levels are >500IU or the patient is refractory to ESAs.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "These uses are described as off-label. The recommendation strength is a median voting score with the mean in parentheses.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "MF",
+   "setting": null,
+   "patient_population": "Patients with treatment-related anemia.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Exclude other contributors, including disease progression, before attributing anemia to treatment.",
+    "Anemia after treatment initiation should be anticipated and the treatment dose optimized.",
+    "Consider reducing the current treatment dose for 4–6 weeks."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "JAK inhibition plus ESAs, danazol, luspatercept, or IMiD®",
+     "evidence_level": null,
+     "summary": "Conventional combinations may help avoid dose adjustments or interruptions associated with ruxolitinib or fedratinib.",
+     "conditions_for_use": "Consider when anemia complicates JAK inhibitor treatment, after assessing other causes."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The recommendation to consider dose reduction for 4–6 weeks is part of CR3, whose strength is 8 (8.22), expressed as median and mean voting scores.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "MF",
+   "setting": "relapsed_refractory",
+   "patient_population": "Selected patients with refractory disease-related anemia.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Splenectomy may be considered only as a last-resort approach in selected patients with refractory disease-related anemia."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Splenectomy",
+     "evidence_level": null,
+     "summary": "A possible last-resort intervention for selected cases of refractory MF-related anemia.",
+     "conditions_for_use": "Selected patients with refractory disease-related anemia."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "This option is included in CR3, with strength 8 (8.22), expressed as median and mean voting scores.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "MF",
+   "setting": null,
+   "patient_population": "Patients with platelet counts of 50–100 × 109/l who require management of spleen enlargement, symptoms, or anemia.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "pacritinib, fedratinib, momelotinib, or low-dose ruxolitinib can be feasible for spleen, symptom, and anemia management in this platelet range.",
+    "Balance the reason for treatment against JAKi dose optimization/intensity, anemia severity, tolerance of further thrombocytopenia, and concomitant medications.",
+    "Selection should also account for baseline Hb, the degree of thrombocytopenia, MF-related symptoms, and agent-specific adverse-event considerations."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "pacritinib",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.17)",
+     "summary": "A feasible option for managing spleen enlargement, symptoms, and anemia with platelet counts of 50–100 × 109/l.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "fedratinib",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.17)",
+     "summary": "A feasible option for managing spleen enlargement, symptoms, and anemia with platelet counts of 50–100 × 109/l.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "momelotinib",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.17)",
+     "summary": "A feasible option for managing spleen enlargement, symptoms, and anemia with platelet counts of 50–100 × 109/l.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "low-dose ruxolitinib",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.17)",
+     "summary": "A feasible option for managing spleen enlargement, symptoms, and anemia with platelet counts of 50–100 × 109/l.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Assess bleeding risk in relation to thrombocytopenia and concomitant anticoagulation/antiplatelet therapy.",
+    "Possibly consider prophylactic antifibrinolytics."
+   ],
+   "special_considerations": "The options are not ranked by preference. CR5 strength is reported as median and mean voting scores. Recommendations from the German Society of Hematology and Medical Oncology and the Society of Thrombosis and Hemostasis Research may provide a basis for treatment decisions.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "MF",
+   "setting": null,
+   "patient_population": "Patients with severe thrombocytopenia and platelet counts <50 × 109/l.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Management with platelet counts <50 × 109/l is complex.",
+    "pacritinib has FDA approval for MF with platelet counts <50 × 109/l.",
+    "Reports indicate that fedratinib, momelotinib, or low-dose ruxolitinib may be feasible in this setting.",
+    "Account for baseline Hb, thrombocytopenia severity, MF-related symptoms, concomitant medication, and agent-specific adverse events."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "pacritinib",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.17)",
+     "summary": "An FDA-approved option for MF with platelet counts <50 × 109/l.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "momelotinib",
+     "evidence_level": null,
+     "recommendation_grade": "8 (8.17)",
+     "summary": "The updated recommendation notes that momelotinib can be used with platelet counts <50 × 109/l following its FDA and EMA approval for MF with anemia. The accompanying discussion identifies its approved use in severe thrombocytopenia at platelet counts ≥25 × 109/l.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "fedratinib",
+     "evidence_level": null,
+     "summary": "Reported experience suggests that use may be feasible in severe thrombocytopenia.",
+     "conditions_for_use": "Individualized management of MF with platelet counts <50 × 109/l."
+    },
+    {
+     "name": "low-dose ruxolitinib",
+     "evidence_level": null,
+     "summary": "Reported experience suggests that low-dose use may be feasible in severe thrombocytopenia.",
+     "conditions_for_use": "Individualized management of MF with platelet counts <50 × 109/l."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Assess the bleeding risk associated with thrombocytopenia and concurrent anticoagulation/antiplatelet treatment.",
+    "Possibly consider antifibrinolytic prophylaxis."
+   ],
+   "special_considerations": "The document identifies MMB and PAC as the only JAKis specifically approved for severe thrombocytopenia, at platelet counts ≥25 × 109/l and <50 × 109/l, respectively. CR5 strength is a median voting score with the mean in parentheses.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "MF",
+   "setting": null,
+   "patient_population": "Patients with MF and thrombocytopenia being considered for treatment to increase platelet counts.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Treatments intended to increase platelet counts are rarely effective.",
+    "Low-dose corticosteroids, danazol, or low-dose IMiD® may be considered.",
+    "Splenectomy may be considered as a last resort in selected cases."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "low-dose corticosteroids",
+     "evidence_level": null,
+     "recommendation_grade": "8 (7.96)",
+     "summary": "May be considered to raise platelet counts, recognizing that such treatments are rarely effective.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "danazol",
+     "evidence_level": null,
+     "recommendation_grade": "8 (7.96)",
+     "summary": "May be considered to raise platelet counts, recognizing the limited effectiveness of platelet-increasing treatments.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "low-dose immunomodulatory drugs (IMiD®)",
+     "evidence_level": null,
+     "recommendation_grade": "8 (7.96)",
+     "summary": "May be considered for thrombocytopenia, although platelet-increasing treatments are rarely effective.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Splenectomy",
+     "evidence_level": null,
+     "summary": "May be considered as a last-resort intervention.",
+     "conditions_for_use": "Selected cases of MF with thrombocytopenia."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "thrombopoietin (TPO) mimetics",
+     "reason": "No data support their safety or benefit in this setting."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The recommendation strength is a median voting score with the mean in parentheses.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "MF",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients receiving a JAK inhibitor who have relapse, refractory disease, a suboptimal response, loss of a maintained response, intolerance, or toxicity.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Give treatment at the maximum tolerated dose for 3–6 months to establish the best response.",
+    "A treatment switch is warranted or should be considered for relapse, refractory disease, suboptimal response, or failure to maintain a response.",
+    "Intolerance or toxicity may justify a treatment change before completion of this response-assessment interval.",
+    "A suboptimal response may mean that a JAK inhibitor still benefits some manifestations but does not meet other treatment targets, such as persistent splenomegaly, residual symptoms, or absent anemia improvement when anemia is the target of momelotinib or pacritinib.",
+    "Clinical-trial criteria for ruxolitinib relapse, refractoriness, and intolerance may guide practice, but intolerance and relapse can coexist and may be difficult to separate.",
+    "Definitions should help inform switching decisions rather than constrain the treating physician."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "3–6 months at the maximum tolerated dose.",
+     "method": "Determine the best response across the disease manifestations targeted by treatment.",
+     "interpretation": "Consider changing treatment for relapse, refractory disease, a suboptimal response, or a response that is not maintained; intolerance or toxicity may require earlier action."
+    }
+   ],
+   "supportive_care": [
+    "Exercise caution regarding discontinuation syndrome, which is best characterized with ruxolitinib."
+   ],
+   "special_considerations": "The document does not specify a replacement regimen for this pathway. CR11 has strength 9 (8.31), reported as median and mean voting scores. Criteria developed for ruxolitinib are expected to be broadly similar for other JAK inhibitors, but require refinement to distinguish intolerance from resistance in routine practice.",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "special_populations": [
+  {
+   "population": "Patients with MF and anemia",
+   "considerations": "Anemia often has several contributing causes. Evaluation should assess iron/vitamin B12/folate levels, hemolysis, active bleeding, disease progression, comorbidities, and treatment effects. Selection of JAK inhibitor monotherapy should account for baseline hemoglobin, likely tolerance of anemia, baseline thrombocytopenia, and MF-related symptoms. MMB is the only treatment specifically approved for MF-related anemia.",
+   "treatment_modifications": "Consider non-transfusion treatment when Hb is <10 g/dl, and in selected circumstances at higher levels. For persistent anemia, consider adding ESAs when EPO levels are <500 IU, or agents such as danazol or luspatercept when EPO levels are >500IU or ESAs have failed; these uses are off-label. After excluding other causes, options for MF-related anemia include momelotinib, pacritinib, danazol, luspatercept, ESAs, IMiD®, or conventional combinations with JAK inhibition. Splenectomy may be considered as a last resort in selected patients with refractory disease-related anemia.",
+   "conditions": [
+    "MF"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Patients with treatment-related anemia",
+   "considerations": "Anemia can occur after treatment initiation, including JAK inhibitor therapy, and should be anticipated. Other explanations, including disease progression, should be excluded before attributing anemia to treatment.",
+   "treatment_modifications": "Optimize the treatment dose and consider reducing the current therapy for 4–6 weeks. Adding anemia-directed treatment to JAK inhibition may avoid dose adjustments or interruptions associated with ruxolitinib or fedratinib.",
+   "conditions": [
+    "MF"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Patients with MF and platelet counts of 50–100 × 109/l",
+   "considerations": "Treatment decisions should balance the reason for therapy against JAKi dose optimization/intensity, anemia severity, tolerance of further thrombocytopenia, and concomitant medication. Baseline hemoglobin, MF-related symptoms, and agent-specific adverse effects also inform JAK inhibitor selection.",
+   "treatment_modifications": "Management of spleen enlargement, symptoms, and anemia with pacritinib, fedratinib, momelotinib, or low-dose ruxolitinib is feasible.",
+   "conditions": [
+    "MF"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Patients with MF and platelet counts <50 × 109/l",
+   "considerations": "Management is complex. Pacritinib has FDA approval for this platelet range. The document also identifies MMB as approved for severe thrombocytopenia at platelet counts ≥25 × 109/l. Bleeding risk requires particular attention, including concomitant anticoagulation or antiplatelet treatment.",
+   "treatment_modifications": "Pacritinib is an approved option; use of fedratinib, momelotinib, or low-dose ruxolitinib may also be feasible. Antifibrinolytic prophylaxis may be considered.",
+   "conditions": [
+    "MF"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Patients with MF and thrombocytopenia requiring an increase in platelet count",
+   "considerations": "Interventions intended to raise platelet counts are seldom effective. There are no data supporting the safety or benefit of thrombopoietin (TPO) mimetics in this setting.",
+   "treatment_modifications": "Low-dose corticosteroids, danazol, or low-dose IMiD® may be considered. Splenectomy may be considered as a last resort in selected cases.",
+   "conditions": [
+    "MF"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Patients with pre-PMF",
+   "considerations": "Developing prognostic tools for this population remains an unmet need, although the International Prognostic Scoring System (IPSS) has been validated in this setting.",
+   "treatment_modifications": null,
+   "conditions": [
+    "pre-PMF"
+   ],
+   "condition_refs": [
+    "cond_04"
+   ]
+  },
+  {
+   "population": "Patients with MF of transplant-eligible age",
+   "considerations": "Response evaluation every 3–6 months, according to disease risk and stability, should include a formal assessment of prognostic disease risk in this population.",
+   "treatment_modifications": null,
+   "conditions": [
+    "MF"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Young and elderly patients, patients with low-risk disease, patients with accelerated-phase myeloproliferative neoplasm (MPN), patients relapsing after allogeneic stem cell transplantation (allo-SCT), and patients with well-controlled human immunodeficiency virus (HIV)/viral hepatitis",
+   "considerations": "These populations are underserved in MF clinical trials. Efforts should promote inclusion across demographic and disease-related characteristics, with barriers to participation identified and removed.",
+   "treatment_modifications": null,
+   "conditions": [
+    "MF"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  }
+ ],
+ "keywords": {
+  "from_document": []
+ },
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1. Recommendations agreed by the consensus group",
+   "source_heading": "Table 1. Consensus recommendations.",
+   "data": {
+    "columns": [
+     "Consensus recommendation",
+     "Strength of recommendation, median score (mean score)",
+     "Level of consensus"
+    ],
+    "rows": [
+     [
+      "Theme 1: Anemia thresholds and decisions about starting or modifying treatment",
+      null,
+      null
+     ],
+     [
+      "Q1: How should anemia be investigated in MF? CR1: Multiple factors commonly contribute to anemia in MF. Investigations should assess iron/vitamin B12/folate levels, rule out hemolysis and ongoing bleeding, evaluate disease progression and other comorbidities, and exclude treatment-related causes. Hemolysis warrants further investigation. The embedded diagnostic table provides the individual tests.",
+      "8 (8.22)",
+      "95.65%; n/N = 23/38"
+     ],
+     [
+      "Q2: When should non-transfusion treatment for anemia be started or changed, and which patient characteristics matter? CR2: Consider non-transfusion anemia treatment when hemoglobin (Hb) is <10 g/dl, and sometimes at higher Hb levels. Anticipate anemia after starting treatments such as a Janus kinase (JAK) inhibitor and optimize the treatment dose. For ongoing anemia, consider adding erythropoietin-stimulating agents (ESAs) when erythropoietin (EPO) is <500 IU; when EPO is >500IU or ESAs have failed, consider an anemia-directed agent such as danazol or luspatercept. These agents are used off-label in this setting.",
+      "8 (8.04)",
+      "91.30%; n/N = 23/38"
+     ],
+     [
+      "Q3: Which available or emerging interventions should be considered for MF-related or treatment-related anemia? CR3: First exclude alternative explanations, including disease progression. For MF-related anemia, options include Janus kinase (JAK) inhibition with momelotinib or pacritinib, danazol, luspatercept, erythropoietin-stimulating agents (ESAs), immunomodulatory drugs (IMiD®), or established combinations of JAK inhibition with ESAs, danazol, luspatercept, or IMiD®. Such approaches may avoid dose changes or interruptions associated with ruxolitinib or fedratinib. Future novel combinations may offer similar advantages. In selected patients with refractory disease-related anemia, splenectomy may be considered only as a last resort. For anemia caused by treatment, consider reducing the current treatment dose for 4–6 weeks. Only ruxolitinib, fedratinib, pacritinib, and momelotinib are approved MF treatments.",
+      "8 (8.22)",
+      "100%; n/N = 23/38"
+     ],
+     [
+      "Q4: Beyond access and reimbursement, what should determine JAK inhibitor choice in MF with anemia? CR4: Selection of Janus kinase (JAK) inhibitor monotherapy should account for baseline hemoglobin (Hb), anticipated tolerance of anemia, baseline thrombocytopenia, and MF-related symptoms. Depending on the agent, also consider immunosuppression, skin cancer, infection risk, nutritional status, tolerance of gastrointestinal [GI] toxicity, neurotoxicity, and cardiovascular adverse events.",
+      "8.5 (8.17)",
+      "91.67%; n/N = 24/38"
+     ],
+     [
+      "Theme 2: Thrombocytopenia thresholds and decisions about starting or modifying treatment",
+      null,
+      null
+     ],
+     [
+      "Q5: Which MF treatments can be used safely with thrombocytopenia, and when should treatment be started or modified? CR5: For platelet counts of 50–100×10⁹/l, pacritinib, fedratinib, momelotinib, or low-dose ruxolitinib can be used to address spleen enlargement, symptoms, and anemia. Management at platelet counts <50×10⁹/l is complex. Pacritinib has US Food and Drug Administration approval for platelet counts <50×10⁹/l; reports also suggest that fedratinib, momelotinib, or low-dose ruxolitinib may be feasible. Assess bleeding risk from thrombocytopenia together with anticoagulation/antiplatelet treatment, and possibly consider antifibrinolytic prophylaxis.",
+      "8 (8.17)",
+      "95.65%; n/N = 23/38"
+     ],
+     [
+      "Q6: Which platelet-raising treatments can be used safely in MF with thrombocytopenia, and when should they be started or modified? CR6: Interventions intended to raise platelet counts seldom work. Low-dose corticosteroids, danazol, or low-dose immunomodulatory drugs (IMiD®) could be considered. There are no data supporting the safety or benefit of thrombopoietin (TPO) mimetics in this setting. Selected patients may be considered for splenectomy as a last resort.",
+      "8 (7.96)",
+      "91.30%; n/N = 23/38"
+     ],
+     [
+      "Q7: Beyond access and reimbursement, what should determine JAK inhibitor choice in MF with thrombocytopenia? CR7: Selection of Janus kinase (JAK) inhibitor monotherapy should account for baseline hemoglobin (Hb), thrombocytopenia severity, and MF-related symptoms. At the time of voting, pacritinib was the only approved treatment for platelets <50×10⁹/l. Depending on the agent, also consider immunosuppression, skin cancer, infection risk, nutritional status, tolerance of gastrointestinal [GI] toxicity, neurotoxicity, and cardiovascular adverse events.",
+      "9 (8.25)",
+      "91.67%; n/N = 24/38"
+     ],
+     [
+      "Theme 3: Recognizing JAK inhibitor failure and deciding when to change treatment",
+      null,
+      null
+     ],
+     [
+      "Q8: Which criteria identify relapse, refractoriness, or intolerance during JAK inhibitor treatment? CR8: Clinical trials use established ruxolitinib criteria to identify relapse, refractory disease, and intolerance; these are referenced in Supplementary Table S10. In routine practice, ruxolitinib intolerance and relapse can be difficult to separate because they frequently coexist. Comparable criteria are likely to apply to other Janus kinase (JAK) inhibitors.",
+      "8 (8.09)",
+      "94.12%; n/N = 34/38"
+     ],
+     [
+      "Q9: What constitutes a suboptimal JAK inhibitor response? CR9: A response could be regarded as suboptimal when a Janus kinase (JAK) inhibitor continues to help some disease manifestations but not others. Examples include persistent splenomegaly or symptoms, or absent anemia response when anemia is the treatment target with drugs such as momelotinib or pacritinib. Supplementary Table S10 lists ruxolitinib failure criteria used in re-analyses of JAKARTA-2, PAC203, and FREEDOM.",
+      "8 (7.8)",
+      "85.71%; n/N = 35/38"
+     ],
+     [
+      "Q10: What should response assessments measure, and how frequently should they be repeated? CR10: Reassess every 3–6 months according to MF risk and disease stability. Include accurately measured spleen size, for example with a measuring tape; symptoms quantified using a validated instrument such as the Myeloproliferative Neoplasm Symptom Assessment Form Total Symptom Score (MPN-SAF TSS) or Myelofibrosis Symptom Assessment Form (MFSAF); full blood count with circulating blast percentage; control of elevated blood counts; anemia and/or thrombocytopenia severity; and formal prognostic risk assessment in patients of transplant-eligible age. The frequency of next-generation sequencing (NGS) or karyotyping is not established. Consider these tests together with another bone marrow biopsy when suspected progression could require treatment discontinuation or a different treatment line. Cytokine levels, changes in bone marrow fibrosis grade, and variant allele burden assessments remain investigational. Routine monitoring of driver mutation variant allele frequency (VAF) is not currently recommended, although it may acquire future importance.",
+      "8 (8.14)",
+      "88.89%; n/N = 36/38"
+     ],
+     [
+      "Q11: Which clinical findings justify changing treatment? CR11: To establish the best response, administer treatment at the maximum tolerated dose for 3–6 months. A switch is warranted or should be considered for relapse, refractory disease, suboptimal response, or loss of a previously maintained response, using the preceding definitions. Intolerance or toxicity may justify switching sooner. Be alert to discontinuation syndrome, which is most extensively described with ruxolitinib.",
+      "9 (8.31)",
+      "97.22%; n/N = 36/38"
+     ],
+     [
+      "Theme 4: Timing and methods for MF prognostication",
+      null,
+      null
+     ],
+     [
+      "Q12: Which prognostic tools should be used in pre-PMF, at diagnosis, during the disease course, and for transplantation risk? CR12: Supplementary Table S11 lists validated prognostic scores for primary MF (PMF) and post-polycythemia vera/-essential thrombocytopenia (PV/-ET) MF for these settings. It is important to be aware of each score's intended application and limitations. Dedicated prognostic score development remains an unmet need in pre-PMF, although the International Prognostic Scoring System (IPSS) has been validated in this setting.",
+      "9 (8.26)",
+      "97.14%; n/N = 35/38"
+     ],
+     [
+      "Q13: Which variables may predict long-term outcomes or survival benefit during JAK inhibitor treatment? CR13: Potentially informative variables include spleen size reduction with ruxolitinib, pacritinib, momelotinib, and fedratinib; mutational complexity with ruxolitinib; transfusion independence with momelotinib; transfusion requirement and ruxolitinib dose <20 mg BID after ≥6 months of RUX, as incorporated in the RR6 prognostic score; and clonal progression after ruxolitinib discontinuation, particularly clones such as RAS and TP53. Survival data have limitations, and these variables still require validation in large datasets.",
+      "8 (8.09)",
+      "100%; n/N = 23/38"
+     ],
+     [
+      "Theme 5: Outstanding needs in MF clinical trials",
+      null,
+      null
+     ],
+     [
+      "Q14: How can clinical trials become more inclusive? CR14: Seek full inclusion across diversity and disease-specific characteristics, identifying and removing participation barriers. Underserved groups include young and elderly patients, patients with low-risk disease, those with well-controlled human immunodeficiency virus (HIV)/viral hepatitis, patients with accelerated-phase myeloproliferative neoplasm (MPN), and those relapsing after allogeneic stem cell transplantation (allo-SCT).",
+      "8 (8.08)",
+      "94.44%; n/N = 36/38"
+     ],
+     [
+      "Q15: How can trial eligibility criteria and endpoints be improved? CR15: Prioritize validation of outcomes beyond spleen volume and symptoms. Candidate outcomes include overall survival, leukemia-free survival, progression-free survival, event-free survival, time to treatment failure, transfusion independence, cytokine normalization, improvement in bone marrow fibrosis grade, reduction in driver and/or additional mutation variant allele frequency, and artificial intelligence (AI)-based evaluation of marrow morphology response. Because MF is rare, consider developing real-world evidence controls.",
+      "8.5 (8.25)",
+      "95.83%; n/N = 24/38"
+     ]
+    ]
+   },
+   "description": "Recommendations span anemia, thrombocytopenia, treatment failure, prognostication, and trial design. Strength is expressed as the median vote on a 1–9 scale, with the mean in parentheses. Consensus denotes the percentage of votes scoring 7–9 on a 9-point scale; participants could select an applicability exemption for recommendations beyond their expertise, which some patients did. The footnote attached to CR5 and CR7 updates the voting-era statements: after voting, momelotinib received FDA and EMA approval for MF with anemia and can be used with platelet counts <50 × 10⁹/l. The anemia diagnostic subtable is presented separately.",
+   "summary": "The table brings together all 15 consensus recommendations with their voting-based strength and agreement results. It supports practical MF management, particularly when cytopenias complicate treatment.",
+   "clinical_relevance": "It provides thresholds, treatment options, monitoring intervals, and switching considerations while distinguishing investigational assessments and limitations of prognostic evidence."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Diagnostic investigations for anemia in MF",
+   "source_heading": "Table 1. Consensus recommendations. CR1: Summary of Diagnostic Tests for Anemia Workup in Patients with MF",
+   "data": {
+    "columns": [
+     "Primary diagnostic workup",
+     "Diagnostic test",
+     "Additional information"
+    ],
+    "rows": [
+     [
+      "Initial investigations",
+      "CBC, reticulocytes, differential (blood film)",
+      "Required to guide further investigations using Hb, MCV, and RDW, and to assess progression, for example through detection of blasts. Blasts may warrant repeat karyotype, genetics, and BM biopsy."
+     ],
+     [
+      null,
+      "EPO level",
+      "–"
+     ],
+     [
+      null,
+      "Iron/vitamin B12/folate levels",
+      "–"
+     ],
+     [
+      null,
+      "Renal profile",
+      "–"
+     ],
+     [
+      "Rule out ongoing bleeding",
+      "Stool and urine testing, imaging, or endoscopy, gynecologic examination",
+      "–"
+     ],
+     [
+      "Rule out hemolytic anemia",
+      "Peripheral blood film and reticulocyte count",
+      "RBC morphological abnormalities frequently suggest hemolysis, although concomitant MF makes interpretation difficult. Consider PNH."
+     ],
+     [
+      null,
+      "Serum bilirubin, haptoglobin, and ALT levels",
+      "Look for elevated indirect bilirubin with normal ALT. LDH cannot be interpreted in the setting of MF."
+     ],
+     [
+      null,
+      "Coombs test",
+      "Perform direct and indirect Coombs testing, including assessment for C3d. Following transfusion within the last 3 months, positivity may instead reflect alloantibodies against transfused RBCs."
+     ],
+     [
+      "Rule out hemoglobinopathies",
+      "Hb electrophoresis",
+      "Perform when indicated."
+     ]
+    ]
+   },
+   "description": "This diagnostic subtable accompanies CR1. Its abbreviations are ALT, alanine transaminase; BM, bone marrow; C3, complement component 3; CBC, complete blood count; EPO, erythropoietin; Hb, hemoglobin; LDH, lactate dehydrogenase; MCV, mean corpuscular volume; MF, myelofibrosis; PNH, paroxysmal nocturnal hemoglobinuria; RBC, red blood cell; and RDW, red cell distribution width.",
+   "summary": "The table organizes initial anemia investigations and tests for bleeding, hemolysis, and hemoglobinopathies in MF. It also gives interpretation cautions and findings that may prompt further assessment for progression.",
+   "clinical_relevance": "It helps identify potentially contributing causes of anemia rather than automatically attributing anemia to MF or its treatment, and highlights limitations of hemolysis testing in this disease."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Table 2. Established and investigational treatments for anemia in myelofibrosis",
+   "source_heading": "Table 2. Current and emerging treatments for anemia in myelofibrosis.",
+   "data": {
+    "columns": [
+     "Treatment",
+     "Description",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "Current treatments",
+      null,
+      null
+     ],
+     [
+      "RBC transfusion",
+      "Transfusion supplies mature RBCs to replace or supplement circulating cells and raise Hb.",
+      null
+     ],
+     [
+      "ESAs",
+      "Activation of pro-erythroid signaling promotes erythropoiesis.",
+      "Recombinant ESA"
+     ],
+     [
+      "Androgens",
+      "Pro-erythroid activity can alleviate anemia associated with MF.",
+      "Danazol"
+     ],
+     [
+      "Splenectomy",
+      "Surgical removal of the spleen addresses splenomegaly and the resulting destruction of mature RBCs.",
+      null
+     ],
+     [
+      "IMiD® agents",
+      "These immunomodulatory therapies have multiple effects, including stimulation of erythropoiesis.",
+      "Thalidomide; Lenalidomide; Pomalidomide"
+     ],
+     [
+      "JAK inhibitors",
+      "Selective JAK inhibition suppresses mutation-associated excessive JAK/STAT signaling. These FDA-approved MF therapies reduce splenomegaly but may also worsen MF-related anemia.",
+      "Ruxolitinib (JAK1/2 inhibitor); Fedratinib (JAK2 inhibitor); Pacritinib (JAK2, IRAK1 and ACVR1 inhibitor); Momelotinib (JAK1/2 and ACVR1 inhibitor)"
+     ],
+     [
+      "Emerging treatments",
+      null,
+      null
+     ],
+     [
+      "TGF-β ligand traps",
+      "Interference with activated TGF-β/Smad signaling limits erythroblast apoptosis and supports erythroblast maturation.",
+      "Luspatercept; KER-050"
+     ],
+     [
+      "Epigenetic modulators",
+      "BET inhibition can attenuate inflammatory responses that disturb the bone marrow microenvironment and contribute to anemia.",
+      "Pelabresib"
+     ],
+     [
+      "Antifibrotic agents",
+      "Targeting marrow fibrosis restores the marrow microenvironment to support effective erythropoiesis and limit further displacement of erythropoietic tissue.",
+      "PRM-151"
+     ],
+     [
+      "Telomerase inhibitors",
+      "Telomerase inhibition in malignant HSPCs contributes to selective removal of these cells, permitting normal RBC production.",
+      "Imetelstat"
+     ],
+     [
+      "BCL-2/BCL-xL inhibitors",
+      "The table describes BCL-2/BCL-xL as pro-apoptotic factors and states that inhibiting them decreases apoptosis in maturing RBCs.",
+      "Navitoclax"
+     ]
+    ]
+   },
+   "description": "Adapted from Passamonti F, et al., Crit Rev Oncol Hematol. 2022; 180:103862 [13]. Abbreviations are ACVR1, activin A receptor type 1; BET, bromodomain and extra-terminal domain; ESA, erythropoiesis-stimulating agent; FDA, US Food and Drug Administration; Hb, hemoglobin; HSPC, hematopoietic stem and progenitor cell; IMiD, immunomodulatory drug; IRAK1, interleukin-1 receptor-associated kinase 1; JAK, Janus kinase; MF, myelofibrosis; RBC, red blood cell; STAT, signal transducer and activator of transcription; and TGF-β, transforming growth factor β.",
+   "summary": "The table distinguishes current anemia interventions from emerging approaches and pairs treatment categories with their stated biological effects and examples. It includes transfusion, drug therapies, and splenectomy.",
+   "clinical_relevance": "It provides an overview of possible anemia-directed strategies while distinguishing established treatments from emerging agents and noting that JAK inhibitors may aggravate anemia despite reducing splenomegaly."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "TO THE EDITOR:",
+   "content": "Myelofibrosis (MF) is a Philadelphia chromosome (BCR::ABL1)-negative myeloproliferative neoplasm characterized by increasing fibrotic tissue deposition in the bone marrow. Common manifestations include splenomegaly, cytopenias, including severe anemia, and extramedullary hematopoiesis. The Janus kinase inhibitor (JAKi) treatments ruxolitinib (RUX) and fedratinib (FED) have shown significant efficacy in reducing spleen volume and improving symptoms, although treatment-related anemia and thrombocytopenia may occur. Additional JAKi options are pacritinib (PAC), approved by the FDA in 2022 for MF with severe thrombocytopenia, defined as a platelet count <50 × 109/l, and momelotinib (MMB), approved for MF with anemia by the FDA and EMA in 2023/2024, respectively. The article directs readers to a cited review for a summary of JAKi clinical trials in MF.\n\nAlthough national and international MF guidelines are available, practical advice remains necessary for routine care, particularly when patients have cytopenias or possible failure of their current treatment. The range of available prognostic instruments can make prognostication difficult and confusing. Trial eligibility should also account for the real-world MF population so that trial findings have maximum clinical applicability. An international expert consensus group therefore developed practical recommendations for healthcare professionals to complement existing guidelines rather than replace them.\n\nThe consensus initiative ran between March and September 2023 under a Steering Committee (SC) comprising nine international hematology experts. A modified Delphi approach was used. The SC reviewed the proposed statements over several rounds before submitting them for a decisive vote to an Extended Faculty (EF) of hematologists and patients nominated by the SC. The SC formulated 25 clinical questions within five themes: anemia thresholds and decisions about starting or modifying treatment; thrombocytopenia thresholds and treatment initiation or modification; JAKi failure and indications for switching; the timing and methods of MF prognostication; and unmet needs in MF trials.\n\nThe EF rated the questions for importance, and the 15 highest scoring questions were retained. Each question was examined through a systematic literature review using the PICO (Population, Intervention, Comparison, Outcome) framework; Supplementary Table S1 describes the supporting evidence. The SC then prepared a clinical recommendation (CR) for each question. Agreement was collected through an online platform from the SC, consisting of nine hematologists, and the EF, consisting of 20 hematologists and nine patients. Consensus required ≥75% of respondents to assign a score within 7–9 on a 9-point scale, where 1=strongly disagree and 9=strongly agree. Recommendation strength was represented by the median and mean voting scores, reported in Table 1. Consensus level was the percentage of all votes within 7–9.\n\nIn the first round, all 15 recommendations achieved consensus among hematologists [n = 29] and patients [n = 9] from Europe, the United States, Canada, Australia, Israel, and India."
+  },
+  {
+   "heading": "Table 1. Consensus recommendations.",
+   "content": "The table presents the consensus questions and recommendations across the five themes, together with their voting-based strength and agreement measures. It includes an anemia investigation table; recommendations concerning anemia and thrombocytopenia treatment; considerations for choosing JAK inhibitor therapy; definitions and assessment of treatment failure or suboptimal response; treatment-switching considerations; prognostic tools and potentially informative clinical variables; and proposals for broader trial eligibility and additional trial endpoints. Notes explain the voting measures and provide an update on momelotinib approval and use in patients with thrombocytopenia."
+  },
+  {
+   "heading": "Table 2. Current and emerging treatments for anemia in myelofibrosis.",
+   "content": "The table outlines established and emerging approaches to anemia in MF, describing their actions and listing examples where applicable. Established approaches include RBC transfusion, ESAs, Androgens, Splenectomy, IMiD® agents, and JAK inhibitors. Emerging approaches comprise TGF-β ligand traps, Epigenetic modulators, Antifibrotic agents, Telomerase inhibitors, and BCL-2/BCL-xL inhibitors. The table is adapted from the cited publication by Passamonti F and colleagues."
+  },
+  {
+   "heading": "TO THE EDITOR:",
+   "content": "After examining comments from voters who assigned scores ≤6, the SC revised nine of the 15 recommendations to improve the final recommendations and submitted them for a second vote. Hematologists [n = 21] and patients [n = 5] reached consensus on eight of the nine resubmitted recommendations. The remaining recommendation was revised and voted on in a third round, achieving consensus among hematologists [n = 20] and patients [n = 4]. Ultimately, 13 recommendations had consensus within 90–100%, while two had consensus within 80–90%. Table 1 contains the CRs, and Supplementary Tables S2–S9 detail feedback from the voting rounds. These recommendations are not intended to replace, modify, or update existing guidelines.\n\nTheme 1 (CR1–CR4) addresses optimization of anemia management in MF. Establishing and treating the cause of anemia is difficult because multiple factors frequently contribute, including the disease and its treatment. Comprehensive investigation, correct diagnosis, and suitable treatment are critically important. All established and emerging options for MF-related and treatment-related anemia should be considered; Table 2 outlines these approaches. MMB alone has an approval specifically for MF-related anemia. In addition to JAKi monotherapy, published evidence supports the efficacy of RUX-based combinations for MF with anemia. The article refers readers to a cited review summarizing trials of these combinations.\n\nTheme 2 (CR5–CR7) concerns MF with thrombocytopenia. Recommendations issued by the German Society of Hematology and Medical Oncology and the Society of Thrombosis and Hemostasis Research may provide a basis for treatment decisions in thrombocytopenic patients. MMB and PAC are the only JAKis specifically approved for severe thrombocytopenia, at platelet counts ≥25 × 109/l and <50 × 109/l, respectively. Treatment choices are less clearly established for platelet counts of 50–100 × 109/l. JAKi dose optimization/intensity, anemia severity, the patient's ability to tolerate further thrombocytopenia, and concomitant medication should be considered against the purpose of treatment.\n\nTheme 3 (CR8–CR11) addresses JAKi failure. The stringent RUX failure criteria in Supplementary Table S10 offer a useful initial framework. Collaborative work should refine these criteria to distinguish intolerance from resistance accurately, account for routine clinical circumstances and the patient's overall condition, and extend their applicability beyond RUX to other JAKis. Defining a suboptimal response proved difficult because disease manifestations and treatment goals vary. The group conceptualized it as a situation in which JAKi treatment provides benefit in some domains but does not achieve specified treatment targets. The group also considered response-assessment parameters and approaches to changing therapy. Definitions of relapse, refractoriness, and suboptimal response should inform the timing of a possible switch, but physicians should not regard them as binding.\n\nTheme 4 (CR12 and CR13) considers how prognostic scoring instruments, listed in Supplementary Table S11, and clinical variables may help predict survival benefits and support treatment decisions. Theme 5 (CR14 and CR15) calls for broader clinical trial inclusion and more useful endpoints to improve relevance and applicability to everyday practice.\n\nPatients' perspectives should have a central role in the development of MF diagnosis and treatment. Patients participating in the EF recognized the value of recommendations supporting consistent, comprehensive care. Their involvement brought attention to issues beyond strictly medical considerations, including disease and treatment burden and quality of life. Patients emphasized effective communication and trust with healthcare professionals. These support active participation in care and shared decisions founded on mutual understanding. Patients also want reassurance that monitoring is frequent and consistent and that their best interests remain central to care.\n\nThe recommendations offer a current overview of MF treatment and supplement, rather than replace, existing guidance. A stated strength is the diverse international membership: an SC of nine expert hematologists and an EF of 20 hematologists and nine patients. This composition supported a robust process and inclusion of patient perspectives. Repeated revision and voting highlighted uncertainty and variation in current clinical practice, reinforcing the importance of recommendations that help guide and standardize care.\n\nA limitation is the relatively small number of experts and patients who participated actively in voting. Declining participation over successive rounds was another weakness of the consensus process, although the authors consider this an expected challenge when accommodating different perspectives and areas of expertise. Data for some agents discussed in MF are currently unavailable, highlighting the need for further research and data collection to support comprehensive clinical decisions.\n\nAfter voting had finished, MMB received FDA and EMA approval as the first treatment for adults with intermediate- or high-risk MF and anemia. The recommendations had initially been developed before this approval and were subsequently revised to acknowledge it.\n\nThe collaboration between an international MF expert panel and a diverse EF achieved high agreement on recommendations addressing important gaps in MF management. The authors conclude that these recommendations provide a useful framework for clinicians seeking to optimize care."
+  },
+  {
+   "heading": "DATA AVAILABILITY",
+   "content": "The authors state that the data underpinning the study findings can be found in the article and/or its supplementary materials."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

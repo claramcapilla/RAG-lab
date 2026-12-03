@@ -1,0 +1,1735 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": null,
+  "organization": null,
+  "doi": null,
+  "authors": [
+   {
+    "name": "Alberto Álvarez-Larrán",
+    "role": null,
+    "affiliation": null
+   },
+   {
+    "name": "Valentín García-Gutiérrez",
+    "role": null,
+    "affiliation": null
+   }
+  ],
+  "year": null,
+  "version": null,
+  "language": "es",
+  "audience": "clinician",
+  "specialty": null,
+  "jurisdiction": null,
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "El documento aborda la epidemiología, las manifestaciones clínicas y el pronóstico de la trombocitemia esencial, así como su evaluación inicial, diagnóstico y diagnóstico diferencial. Describe el papel de los estudios medulares y moleculares y plantea un tratamiento ajustado al riesgo de trombosis y hemorragia. Revisa las opciones de citorreducción, antiagregación y anticoagulación, sus precauciones y las consideraciones relacionadas con el embarazo, la cirugía y los factores de riesgo cardiovascular.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Trombocitemia esencial"
+  ],
+  "care_settings": [],
+  "target_population": [
+   "Pacientes con sospecha o diagnóstico de trombocitemia esencial",
+   "Pacientes de bajo riesgo y de alto riesgo",
+   "Pacientes jóvenes",
+   "Pacientes de edad avanzada",
+   "Pacientes embarazadas",
+   "Pacientes resistentes o intolerantes al tratamiento de primera línea"
+  ],
+  "therapeutic_areas": [
+   "Citorreducción",
+   "Antiagregación",
+   "Anticoagulación",
+   "Control de los factores de riesgo cardiovascular",
+   "Prevención y tratamiento de las complicaciones trombóticas y hemorrágicas",
+   "Control de la sintomatología microvascular"
+  ]
+ },
+ "therapies_index": [
+  {
+   "name": "Hidroxiurea",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Opción de elección para el tratamiento de primera línea de la TE.",
+    "Cuando la indicación de citorreducción sea una trombocitosis extrema (>1500 x109/L), utilizar HU sola y añadir AAS cuando las plaquetas sean <1.000 x109/L."
+   ],
+   "administration": "Comenzar con 15 mg/kg/día. La acción se inicia a los 7 días.",
+   "key_toxicities": [
+    "Macrocitosis.",
+    "Alteraciones cutáneas y úlceras maleolares.",
+    "Manifestaciones intolerables en piel o mucosas.",
+    "Fiebre atribuible a HU."
+   ],
+   "monitoring": [
+    "Según los criterios de resistencia/intolerancia de la European LeukemiaNet (ELN), sustituir por otro tratamiento si las plaquetas permanecen >600 x109/L con la dosis máxima tolerada.",
+    "Cambiar de tratamiento si, con cualquier dosis de HU, las plaquetas son >400 x109/L y los leucocitos <2,5 x109/L o la Hb <100 g/L.",
+    "Sustituir HU si aparecen úlceras en las extremidades, otras manifestaciones cutáneas o mucosas inaceptables, o fiebre relacionada con el fármaco."
+   ],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "Anagrelida",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Alternativa de 2a línea o para pacientes jóvenes.",
+    "Su uso está contraindicado en presencia de arritmia o insuficiencia cardíaca."
+   ],
+   "administration": "Iniciar con 1,0 mg/día. Si continúa la trombocitosis, aumentar 0,5 mg día según la respuesta. Las dosis superiores a 1,5 mg/día suelen presentar mala tolerancia.",
+   "key_toxicities": [
+    "Por frecuencia decreciente: cefalea, palpitaciones, diarrea, retención de líquidos y anemia."
+   ],
+   "monitoring": [
+    "Adaptar la dosis a la respuesta de la trombocitosis."
+   ],
+   "pathway_refs": [
+    "path_08",
+    "path_10"
+   ]
+  },
+  {
+   "name": "Interferónalfa2a pegilado",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento de elección durante el embarazo y/o en pacientes jóvenes.",
+    "Evitar en pacientes >60 años, con enfermedad psiquiátrica grave, como esquizofrenia o depresión mayor, o con trastornos autoinmunes."
+   ],
+   "administration": "Administrar 45-90 mcg/semanal SC y ajustar posteriormente según la respuesta. En pacientes resistentes a tratamientos anteriores, mantener un solapamiento con la citorreducción durante 2-3 meses para prevenir trombocitosis extrema. El tiempo hasta la respuesta es de 3 meses.",
+   "key_toxicities": [
+    "Síntomas seudogripales, menos intensos que con las formulaciones convencionales y fácilmente controlables con paracetamol."
+   ],
+   "monitoring": [
+    "Ajustar la dosis en función de la respuesta."
+   ],
+   "pathway_refs": [
+    "path_08",
+    "path_09",
+    "path_10"
+   ]
+  },
+  {
+   "name": "Busulfán",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento de segunda línea en pacientes ancianos con úlcera maleolar por HU.",
+    "Opción para pacientes de edad avanzada resistentes o intolerantes a HU que no sean candidatos a anagrelida o IFN.",
+    "Debe evitarse en primera línea por su efecto leucemógeno demostrado."
+   ],
+   "administration": "Empezar con 2 mg/día y suspender cuando se normalice el hemograma o se alcance una cifra normal de plaquetas. Puede permitir intervalos prolongados sin tratamiento.",
+   "key_toxicities": [
+    "Aplasia o hipoplasia medular.",
+    "Potencial leucemógeno elevado."
+   ],
+   "monitoring": [
+    "Realizar un seguimiento estrecho del hemograma por el riesgo de aplasia o hipoplasia medular.",
+    "Suspender el tratamiento al normalizarse el hemograma o la cifra de plaquetas."
+   ],
+   "pathway_refs": [
+    "path_01",
+    "path_11"
+   ]
+  },
+  {
+   "name": "Ácido acetilsalicílico",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Indicado para la sintomatología microvascular, incluidos cefalea, parestesia y eritromelalgia; también constituye una opción de elección en pacientes de bajo riesgo con estos síntomas.",
+    "Indicado en pacientes de bajo riesgo JAK2V617F+ y/o con factores de riesgo cardiovascular, así como en pacientes de alto riesgo.",
+    "Puede mejorar los síntomas vinculados con la inflamación y el dolor.",
+    "Está contraindicado si existen antecedentes de sangrado o plaquetas >1000 – 1500 x109/L.",
+    "Usar con precaución cuando las plaquetas sean >1000 x109/L y evitar si FVWCoR <30 %.",
+    "Si existe trombosis venosa, utilizar anticoagulación en vez de AAS."
+   ],
+   "administration": "Administrar 100 mg/día. Cuando se emplee HU sola por trombocitosis extrema (>1500 x109/L), añadir AAS después de que las plaquetas desciendan a <1.000 x109/L.",
+   "key_toxicities": [
+    "Hemorragias asociadas a su uso."
+   ],
+   "monitoring": [
+    "PFA, FVWAg y FVWCoR pueden utilizarse para valorar la indicación de antiagregación y su efecto."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "melfalán",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Debe evitarse en primera línea debido a su efecto leucemógeno demostrado."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Efecto leucemógeno demostrado."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "paracetamol",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Control de los síntomas seudogripales asociados al interferón pegilado."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "AINEs",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Hemorragias asociadas a su uso."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "hierro",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Se menciona su administración en presencia de ferritina sérica disminuida como parte de la valoración diagnóstica para excluir PV."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Anticoagulación oral",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "En caso de trombosis venosa, la anticoagulación sustituye a AAS."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "citorreducción",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "La trombocitosis extrema (>1500 x109/L) constituye un criterio para utilizar citorreducción.",
+    "Existe consenso en evitar la exposición prolongada en pacientes de bajo riesgo sin síntomas atribuibles a la TE."
+   ],
+   "administration": "En pacientes resistentes a tratamientos previos que comiencen interferón, solapar la citorreducción durante 2-3 meses para evitar trombocitosis extrema.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "corrección / control de los factores de riesgo cardiovascular",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Debe acompañar a cualquier tratamiento e incluir el abordaje del tabaquismo, HTA, diabetes e hipercolesterolemia."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Hemorragia",
+    "associated_therapies": [
+     "AAS",
+     "AINEs"
+    ],
+    "incidence": "5 % en pacientes con TE; no se especifica una incidencia atribuible a AAS o AINEs.",
+    "recognition": [
+     "Sangrado gastrointestinal, cutáneo, nasal o en partes blandas.",
+     "La hemorragia puede acompañar a la trombocitosis por Willebrand adquirido."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "AAS está contraindicado cuando existen antecedentes de sangrado o plaquetas >1000 – 1500 x109/L.",
+     "Emplear AAS con precaución si las plaquetas son >1000 x109/L y evitarlo cuando FVWCoR <30 %.",
+     "Cuando la indicación de citorreducción sea una trombocitosis extrema (>1500 x109/L), utilizar HU sola y añadir AAS únicamente cuando las plaquetas sean <1.000 x109/L.",
+     "PFA, FVWAg y FVWCoR pueden utilizarse para valorar la indicación de antiagregación y su efecto."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Macrocitosis",
+    "associated_therapies": [
+     "Hidroxiurea"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Alteraciones cutáneas, úlceras maleolares y manifestaciones mucocutáneas inaceptables",
+    "associated_therapies": [
+     "Hidroxiurea"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Lesiones cutáneas y úlceras en las extremidades, incluidas las maleolares."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Úlceras en extremidades u otras manifestaciones inaceptables de piel o mucosas con cualquier dosis de HU",
+      "actions": "Sustituir HU por otro tratamiento, conforme a los criterios de resistencia/intolerancia de la European LeukemiaNet (ELN)."
+     },
+     {
+      "severity": "Úlcera maleolar por HU en pacientes ancianos",
+      "actions": "Busulfán constituye una opción de segunda línea; su uso se reserva para pacientes de edad avanzada con resistencia o intolerancia a HU que no sean candidatos a anagrelida o IFN."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "Cambiar a una alternativa si aparecen úlceras en extremidades o manifestaciones mucocutáneas inaceptables, independientemente de la dosis de HU."
+   },
+   {
+    "event": "Leucopenia o anemia durante el tratamiento con HU",
+    "associated_therapies": [
+     "HU"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Plaquetas >400 x109/L junto con leucocitos <2,5 x109/L o Hb <100 g/L con cualquier dosis de HU."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Plaquetas >400 x109/L y leucocitos <2,5 x109/L o Hb <100 g/L",
+      "actions": "Cambiar a otro tratamiento según los criterios de resistencia/intolerancia a HU de la European LeukemiaNet (ELN)."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "Sustituir HU cuando se cumplan estos criterios con cualquier dosis."
+   },
+   {
+    "event": "Fiebre relacionada con HU",
+    "associated_therapies": [
+     "HU"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Fiebre atribuida a HU."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Fiebre relacionada con HU",
+      "actions": "Pasar a un tratamiento alternativo conforme a los criterios de resistencia/intolerancia de la European LeukemiaNet (ELN)."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "Cambiar HU por una alternativa si aparece fiebre relacionada con el fármaco."
+   },
+   {
+    "event": "Cefalea, palpitaciones, diarrea, retención de líquidos y anemia",
+    "associated_therapies": [
+     "Anagrelida"
+    ],
+    "incidence": null,
+    "recognition": [
+     "El orden de frecuencia descrito es: cefalea, palpitaciones, diarrea, retención de líquidos y anemia."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Anagrelida está contraindicada en presencia de arritmia o insuficiencia cardíaca."
+    ],
+    "dose_modifications": "Las dosis superiores a 1,5 mg/día suelen presentar mala tolerancia."
+   },
+   {
+    "event": "Síntomas seudogripales",
+    "associated_therapies": [
+     "Interferónalfa2a pegilado"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Síntomas seudogripales",
+      "actions": "Pueden controlarse fácilmente con paracetamol."
+     }
+    ],
+    "prevention": [
+     "La formulación pegilada presenta mejor tolerancia que las convencionales, con síntomas seudogripales de menor intensidad."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Aplasia o hipoplasia medular",
+    "associated_therapies": [
+     "Busulfán"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Vigilar estrechamente el hemograma durante el tratamiento."
+    ],
+    "dose_modifications": "Suspender el tratamiento cuando se normalice el hemograma; la guía también establece la suspensión al alcanzar una cifra normal de plaquetas."
+   },
+   {
+    "event": "Efecto leucemógeno",
+    "associated_therapies": [
+     "melfalán",
+     "busulfán"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Evitar melfalán y busulfán en primera línea por su efecto leucemógeno demostrado.",
+     "Busulfán presenta un potencial leucemógeno elevado y se reserva como segunda línea para pacientes de edad avanzada con resistencia o intolerancia a HU que no puedan recibir anagrelida o IFN."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": null,
+    "recommendation": "Adaptar el tratamiento al riesgo trombótico y hemorrágico para prevenir estas complicaciones, con especial atención al embarazo y a la cirugía como situaciones de riesgo transitorio.",
+    "target_population": "Pacientes con TE, particularmente durante el embarazo o ante una cirugía.",
+    "duration": null
+   },
+   {
+    "type": "Antiagregación",
+    "recommendation": "Utilizar AAS a 100 mg/día en pacientes de bajo riesgo JAK2V617F+ y/o con factores de riesgo cardiovascular, así como en pacientes de alto riesgo, respetando sus contraindicaciones hemorrágicas.",
+    "target_population": "Pacientes con TE de bajo riesgo JAK2V617F+ y/o con factores de riesgo cardiovascular y pacientes de alto riesgo.",
+    "duration": null
+   },
+   {
+    "type": "Anticoagulación",
+    "recommendation": "Si existe trombosis venosa, emplear anticoagulación en vez de AAS.",
+    "target_population": "Pacientes con TE y trombosis venosa.",
+    "duration": null
+   },
+   {
+    "type": null,
+    "recommendation": "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia con independencia del tratamiento utilizado.",
+    "target_population": "Pacientes con TE que reciben cualquier tratamiento.",
+    "duration": null
+   },
+   {
+    "type": null,
+    "recommendation": "Evitar una exposición prolongada a la citorreducción en pacientes de bajo riesgo sin síntomas atribuibles a la TE, de acuerdo con el consenso descrito.",
+    "target_population": "Pacientes con TE de bajo riesgo y sin sintomatología asociada.",
+    "duration": null
+   },
+   {
+    "type": null,
+    "recommendation": "En pacientes resistentes a tratamientos anteriores, mantener un solapamiento del interferón con la citorreducción durante 2-3 meses para prevenir una trombocitosis extrema.",
+    "target_population": "Pacientes resistentes a tratamientos previos que inician Interferónalfa2a pegilado.",
+    "duration": "2-3 meses"
+   },
+   {
+    "type": null,
+    "recommendation": "Evitar Interferónalfa2a pegilado en pacientes >60 años, con enfermedad psiquiátrica grave, como esquizofrenia o depresión mayor, o con trastornos autoinmunes.",
+    "target_population": "Pacientes >60 años, con enfermedad psiquiátrica grave o con trastornos autoinmunes.",
+    "duration": null
+   }
+  ],
+  "infection_management": []
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "Trombocitemia esencial",
+   "setting": "first_line",
+   "patient_population": "Pacientes en quienes se indica citorreducción.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Seleccionar el tratamiento según el riesgo de trombosis y hemorragia, buscando controlar los síntomas microvasculares y prevenir y tratar las complicaciones trombóticas y hemorrágicas.",
+    "Cambiar HU por otro tratamiento si las plaquetas son >600 x109/L con la dosis máxima tolerada.",
+    "Cambiar HU si, con cualquier dosis, las plaquetas son >400 x109/L y los leucocitos <2,5 x109/L o la Hb <100 g/L.",
+    "Sustituir HU ante úlceras en extremidades, otras lesiones cutáneas o mucosas inaceptables con cualquier dosis, o fiebre atribuida a HU."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Hidroxiurea",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Opción de elección para la primera línea. Comenzar con 15 mg/kg/día; la acción se inicia a los 7 días.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "melfalán",
+     "reason": "Debe evitarse como primera línea por su efecto leucemógeno demostrado."
+    },
+    {
+     "name": "busulfán",
+     "reason": "Debe evitarse como primera línea por su efecto leucemógeno demostrado."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia."
+   ],
+   "special_considerations": "Los criterios de resistencia e intolerancia a HU corresponden a la European LeukemiaNet (ELN). Entre los efectos secundarios más frecuentes de Hidroxiurea se describen macrocitosis, alteraciones cutáneas y úlceras maleolares. El embarazo y la cirugía requieren especial atención por el incremento transitorio del riesgo trombótico y hemorrágico.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "Trombocitemia esencial",
+   "setting": "first_line",
+   "patient_population": "Pacientes de bajo riesgo sin síntomas atribuibles a la TE.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Existe consenso en evitar la exposición prolongada a citorreducción cuando el paciente es de bajo riesgo y no presenta síntomas relacionados con la TE."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "citorreducción",
+     "reason": "El consenso aconseja evitar su uso prolongado en pacientes de bajo riesgo sin sintomatología asociada a la TE."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "Trombocitemia esencial",
+   "setting": "first_line",
+   "patient_population": "Pacientes con síntomas microvasculares, incluidos los de bajo riesgo con cefalea, parestesia o eritromelalgia.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "AAS es tratamiento de elección también en pacientes de bajo riesgo con síntomas microvasculares.",
+    "Emplear AAS con precaución cuando las plaquetas sean >1000 x109/L.",
+    "Evitar AAS si FVWCoR <30 %.",
+    "La tabla de agentes terapéuticos contraindica AAS ante antecedentes de sangrado o plaquetas >1000 – 1500 x109/L."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "AAS",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Administrar 100 mg/día para los síntomas microvasculares.",
+     "key_outcomes": "Se describe mejoría de los síntomas vinculados con la inflamación y el dolor.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "AAS",
+     "reason": "Evitar si FVWCoR <30 %. La tabla de agentes terapéuticos lo contraindica con antecedentes de sangrado o plaquetas >1000 – 1500 x109/L."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia."
+   ],
+   "special_considerations": "PFA, FVWAg y FVWCoR pueden ayudar a valorar la indicación y el efecto de la antiagregación. El documento señala tanto precaución con AAS si las plaquetas son >1000 x109/L como contraindicación en la tabla para plaquetas >1000 – 1500 x109/L.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "Trombocitemia esencial",
+   "setting": "first_line",
+   "patient_population": "Pacientes de bajo riesgo JAK2V617F+ y/o con factores de riesgo cardiovascular.",
+   "biomarker_condition": "JAK2V617F+ y/o factores de riesgo cardiovascular.",
+   "decision_rules": [
+    "Indicar AAS a los pacientes de bajo riesgo JAK2V617F+ y/o con factores de riesgo cardiovascular.",
+    "Usar AAS con precaución si las plaquetas son >1000 x109/L y evitarlo si FVWCoR <30 %.",
+    "La tabla de agentes terapéuticos contraindica AAS con antecedentes de sangrado o plaquetas >1000 – 1500 x109/L."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "AAS",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Antiagregación con 100 mg/día en esta población de bajo riesgo.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "AAS",
+     "reason": "Evitar si FVWCoR <30 %. Está contraindicado en la tabla de agentes terapéuticos si existen antecedentes de sangrado o plaquetas >1000 – 1500 x109/L."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia."
+   ],
+   "special_considerations": "PFA, FVWAg y FVWCoR son pruebas opcionales útiles para valorar la indicación y el efecto de la antiagregación.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "Trombocitemia esencial",
+   "setting": "first_line",
+   "patient_population": "Pacientes de alto riesgo.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "AAS está indicado en los pacientes de alto riesgo.",
+    "Si existe trombosis venosa, emplear anticoagulación en vez de AAS.",
+    "Usar AAS con precaución si las plaquetas son >1000 x109/L y evitarlo si FVWCoR <30 %.",
+    "La tabla de agentes terapéuticos contraindica AAS con antecedentes de sangrado o plaquetas >1000 – 1500 x109/L."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "AAS",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Administrar 100 mg/día como antiagregación en pacientes de alto riesgo, respetando las contraindicaciones y la sustitución por anticoagulación si hay trombosis venosa.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "AAS",
+     "reason": "Evitar si FVWCoR <30 %. La tabla de agentes terapéuticos lo contraindica con antecedentes de sangrado o plaquetas >1000 – 1500 x109/L."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia."
+   ],
+   "special_considerations": "PFA, FVWAg y FVWCoR pueden utilizarse para valorar la indicación y el efecto de la antiagregación.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "Trombocitemia esencial",
+   "setting": "first_line",
+   "patient_population": "Pacientes cuya indicación de citorreducción es una trombocitosis extrema (>1500 x109/L).",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Si la citorreducción se indica por trombocitosis extrema (>1500 x109/L), comenzar con HU como único fármaco.",
+    "Incorporar AAS cuando las plaquetas sean <1.000 x109/L."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "HU",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Iniciar en monoterapia. La dosis inicial indicada para Hidroxiurea es 15 mg/kg/día y el inicio de acción ocurre a los 7 días.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "AAS",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Añadir después de que las plaquetas desciendan a <1.000 x109/L. La dosis indicada para AAS es 100 mg/día.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia."
+   ],
+   "special_considerations": "Respetar las restricciones generales de AAS: evitarlo si FVWCoR <30 % y considerar su contraindicación por antecedentes de sangrado.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "Trombocitemia esencial",
+   "setting": "first_line",
+   "patient_population": "Pacientes con trombosis venosa.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Ante trombosis venosa, sustituir AAS por anticoagulación."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "anticoagulación",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Utilizar en lugar de AAS cuando existe trombosis venosa.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "Trombocitemia esencial",
+   "setting": "first_line",
+   "patient_population": "Pacientes jóvenes que requieren tratamiento citorreductor.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Interferónalfa2a pegilado es una opción de elección en pacientes jóvenes.",
+    "Anagrelida también se contempla para pacientes jóvenes.",
+    "Anagrelida está contraindicada ante arritmia o insuficiencia cardíaca.",
+    "Evitar Interferónalfa2a pegilado en enfermedad psiquiátrica grave, como esquizofrenia o depresión mayor, y en trastornos autoinmunes."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Interferónalfa2a pegilado",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Administrar 45-90 mcg/semanal SC y ajustar posteriormente según la respuesta.",
+     "key_outcomes": "El tiempo hasta la respuesta es de 3 meses.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Anagrelida",
+     "evidence_level": null,
+     "summary": "Comenzar con 1,0 mg/día; si continúa la trombocitosis, aumentar 0,5 mg día según la respuesta. Las dosis superiores a 1,5 mg/día suelen tolerarse mal.",
+     "conditions_for_use": "Opción contemplada en pacientes jóvenes; no utilizar ante arritmia o insuficiencia cardíaca."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "Interferónalfa2a pegilado",
+     "reason": "Evitar en enfermedad psiquiátrica grave, incluidos esquizofrenia y depresión mayor, y en trastornos autoinmunes."
+    },
+    {
+     "name": "Anagrelida",
+     "reason": "Está contraindicada si existe arritmia o insuficiencia cardíaca."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia.",
+    "Los síntomas seudogripales del Interferónalfa2a pegilado son menos intensos que con las formulaciones convencionales y pueden manejarse fácilmente con paracetamol."
+   ],
+   "special_considerations": "Los efectos secundarios de Anagrelida se enumeran, de mayor a menor frecuencia, como cefalea, palpitaciones, diarrea, retención de líquidos y anemia.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "Trombocitemia esencial",
+   "setting": "first_line",
+   "patient_population": "Pacientes embarazadas que requieren tratamiento.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Interferónalfa2a pegilado es el tratamiento de elección durante el embarazo.",
+    "Prestar especial atención al riesgo transitorio de trombosis y hemorragia asociado al embarazo."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Interferónalfa2a pegilado",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Administrar 45-90 mcg/semanal SC, con ajustes posteriores según la respuesta.",
+     "key_outcomes": "El tiempo hasta la respuesta es de 3 meses.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Interferónalfa2a pegilado",
+     "reason": "Debe evitarse en pacientes >60 años, con enfermedad psiquiátrica grave, como esquizofrenia o depresión mayor, y con trastornos autoinmunes."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia.",
+    "Los síntomas seudogripales asociados a Interferónalfa2a pegilado pueden manejarse con paracetamol."
+   ],
+   "special_considerations": "Durante el embarazo la cifra de plaquetas puede disminuir espontáneamente.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "Trombocitemia esencial",
+   "setting": "second_line",
+   "patient_population": "Pacientes que precisan segunda línea, incluidos quienes presentan resistencia o intolerancia a HU o resistencia a tratamientos previos.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Cambiar HU si las plaquetas son >600 x109/L con la dosis máxima tolerada.",
+    "Cambiar HU si, con cualquier dosis, las plaquetas son >400 x109/L y los leucocitos <2,5 x109/L o la Hb <100 g/L.",
+    "Cambiar HU ante úlceras en extremidades, otras manifestaciones cutáneas o mucosas inaceptables con cualquier dosis, o fiebre relacionada con HU.",
+    "Anagrelida se indica como tratamiento de 2a línea.",
+    "Si se utiliza interferón en pacientes resistentes a tratamientos previos, mantener un solapamiento con la citorreducción durante 2-3 meses para evitar trombocitosis extrema."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Anagrelida",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Iniciar con 1,0 mg/día. Si persiste la trombocitosis, incrementar 0,5 mg día en función de la respuesta.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Interferónalfa2a pegilado",
+     "evidence_level": null,
+     "summary": "Administrar 45-90 mcg/semanal SC y ajustar según la respuesta. En pacientes resistentes, solapar con la citorreducción durante 2-3 meses para prevenir trombocitosis extrema. El tiempo hasta la respuesta es de 3 meses.",
+     "conditions_for_use": "El documento contempla su uso en pacientes resistentes a tratamientos previos y lo considera de elección en pacientes jóvenes y durante el embarazo."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "Anagrelida",
+     "reason": "Contraindicada en presencia de arritmia o insuficiencia cardíaca."
+    },
+    {
+     "name": "Interferónalfa2a pegilado",
+     "reason": "Evitar en pacientes >60 años, enfermedad psiquiátrica grave, como esquizofrenia o depresión mayor, y trastornos autoinmunes."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia.",
+    "Los síntomas seudogripales asociados a Interferónalfa2a pegilado pueden manejarse con paracetamol."
+   ],
+   "special_considerations": "Las dosis de Anagrelida superiores a 1,5 mg/día suelen tolerarse mal. Sus efectos secundarios, por orden de frecuencia, son cefalea, palpitaciones, diarrea, retención de líquidos y anemia.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "Trombocitemia esencial",
+   "setting": "second_line",
+   "patient_population": "Pacientes ancianos con úlcera maleolar por HU; pacientes de edad avanzada resistentes o intolerantes a HU que no sean candidatos a anagrelida o IFN.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Utilizar Busulfán como segunda línea en el contexto descrito para pacientes ancianos.",
+    "Suspender el tratamiento al normalizarse el hemograma; la nota del fármaco especifica suspenderlo al alcanzar una cifra normal de plaquetas.",
+    "Realizar una vigilancia estrecha del hemograma por el riesgo de aplasia o hipoplasia medular."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Busulfán",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Comenzar con 2 mg/día y suspender cuando se normalice el hemograma. Se contempla como segunda línea en pacientes ancianos con úlcera maleolar por HU y en pacientes de edad avanzada resistentes o intolerantes a HU no candidatos a anagrelida o IFN.",
+     "key_outcomes": "Permite intervalos prolongados sin tratamiento.",
+     "duration_cycles": "Hasta la normalización del hemograma; la nota del fármaco concreta la suspensión al normalizarse las plaquetas."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": null,
+     "method": "Monitorización estrecha del hemograma.",
+     "interpretation": "Suspender al normalizarse el hemograma; la nota del fármaco especifica la normalización de las plaquetas como criterio de suspensión."
+    }
+   ],
+   "supportive_care": [
+    "Corregir o controlar tabaquismo, HTA, diabetes e hipercolesterolemia."
+   ],
+   "special_considerations": "Busulfán tiene un potencial leucemógeno elevado y riesgo de aplasia o hipoplasia medular.",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": []
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Trombocitemia esencial",
+   "synonyms": [
+    "TE"
+   ],
+   "description": "Neoplasia mieloproliferativa Ph-negativa que cursa con elevación persistente de las plaquetas, proliferación megacariocítica medular y predisposición a episodios trombóticos y/o hemorrágicos.",
+   "epidemiology": "La incidencia es de 0,6 – 2,5 casos / 100000 habitantes / año; el documento la identifica como la neoplasia mieloproliferativa Ph-negativa más frecuente en su medio. La edad mediana es de 60 años y el 15 % de los pacientes tiene <40 años. Predomina en mujeres, con una relación M / V 1,6:1.",
+   "clinical_presentation": "En ≈ 50 % no hay síntomas y la trombocitosis se descubre incidentalmente. Las trombosis aparecen en el 11 – 25 % al inicio y en el 11 – 22 % durante el seguimiento; las arteriales predominan sobre las venosas. Pueden producirse accidentes vasculares cerebrales, angina, infarto, claudicación intermitente y afectación arterial renal o femoral. La trombosis venosa puede comprometer las venas profundas de las extremidades, renal, esplénica, porta, mesentérica y senos cerebrales, o manifestarse como síndrome de Budd-Chiari. El accidente vascular cerebral puede asociarse a trombocitosis moderadas (<600 x109/L). Los trastornos microcirculatorios afectan al 23 – 43 % y comprenden eritromelalgia, isquemia digital, cianosis, gangrena, accidente isquémico transitorio, cefaleas, síncope, vértigo, inestabilidad, parestesias, alteraciones visuales e hipertensión pulmonar. Las manifestaciones visuales incluyen escotomas, visión borrosa, ceguera temporal y percepción de destellos. Las hemorragias afectan al 5 % y pueden ser digestivas, cutáneas, nasales o de partes blandas; se relacionan con trombocitosis descrita como >10001500 x109/L por Willebrand adquirido, así como con AAS o AINEs. Los abortos ocurren en el 35 % de los embarazos y se vinculan a infartos vasculares placentarios; las complicaciones maternas son infrecuentes (5 – 6 %). Durante la gestación puede disminuir espontáneamente el recuento plaquetario. Puede existir esplenomegalia moderada (<5 %).",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Anamnesis y exploración física",
+     "purpose": "Identificar antecedentes familiares de trombocitosis, síntomas neurológicos atípicos, factores de riesgo vascular y esplenomegalia.",
+     "when_indicated": "Evaluación inicial; la investigación de antecedentes familiares cobra especial relevancia en pacientes pediátricos.",
+     "interpretation": "Se deben investigar hipercolesterolemia, tabaquismo, HTA y diabetes. La exploración puede mostrar esplenomegalia moderada (<5 %)."
+    },
+    {
+     "test": "Hemograma y frotis SP",
+     "purpose": "Caracterizar la trombocitosis y las restantes series sanguíneas, y orientar el diagnóstico diferencial.",
+     "when_indicated": "Estudio diagnóstico.",
+     "interpretation": "Suele observarse trombocitosis, con hematíes, VCM, hemoglobina y hematocrito normales; los leucocitos pueden ser normales o mostrar leucocitosis moderada (<15 x109/L). El aumento de hematíes o la ferropenia obliga a sospechar policitemia vera. Puede haber descenso de la serie roja con sangrado mucoso. Una leucocitosis marcada requiere descartar PV y LMC."
+    },
+    {
+     "test": "Ferritina, LDH, K+, uricemia y vitamina B12",
+     "purpose": "Completar la valoración analítica inicial.",
+     "when_indicated": "Evaluación inicial.",
+     "interpretation": "La ferropenia puede orientar hacia policitemia vera o constituir una causa de trombocitosis reactiva."
+    },
+    {
+     "test": "AMO",
+     "purpose": "Examinar la morfología medular y estudiar posibles SMD.",
+     "when_indicated": "Ante sospecha de SMD, especialmente con macrocitosis o anemia.",
+     "interpretation": "Puede mostrar hiperplasia megacariocítica, con Fe medular y sideroblastos normales."
+    },
+    {
+     "test": "Tinción del Fe y tinción de Perls",
+     "purpose": "Descartar un SMD/NMP con sideroblastos en anillos y trombocitosis y estudiar el diagnóstico diferencial con AR Sideroblástica.",
+     "when_indicated": "Estudio medular orientado al diagnóstico diferencial.",
+     "interpretation": null
+    },
+    {
+     "test": "Cariotipo medular y citogenética",
+     "purpose": "Investigar SMD y contribuir al diagnóstico diferencial con LMC y Síndrome 5q–.",
+     "when_indicated": "El cariotipo medular está indicado si se sospecha SMD.",
+     "interpretation": "El cariotipo medular suele ser normal. Las alteraciones citogenéticas se describen en <5 % e incluyen del 20q, del 13q y trisomías 8 y 9. En el Síndrome 5q– también se valora la morfología de los megacariocitos."
+    },
+    {
+     "test": "BMO con tinción para reticulina y colágena",
+     "purpose": "Establecer la morfología medular y diferenciar la TE de la mielofibrosis.",
+     "when_indicated": "Evaluación inicial; es imprescindible para el diagnóstico diferencial con mielofibrosis.",
+     "interpretation": "La médula puede ser normocelular o discretamente hipercelular, con tejido adiposo conservado, aumento de megacariocitos gigantes de núcleo hiperlobulado y reticulina normal o ligeramente aumentada. El criterio diagnóstico exige predominio de megacariocitos maduros de gran tamaño, sin aumento significativo ni desviación izquierda de la granulopoyesis o la eritropoyesis."
+    },
+    {
+     "test": "Mutación JAK2V617F en SP",
+     "purpose": "Identificar una alteración molecular asociada a TE.",
+     "when_indicated": "Evaluación inicial.",
+     "interpretation": "Se detecta en el 60 % de los pacientes. La carga mutacional suele ser baja, por lo que se requieren métodos de alta sensibilidad, como PCR aleloespecífica o PCR digital."
+    },
+    {
+     "test": "Mutaciones en CALR y MPL en SP",
+     "purpose": "Identificar alteraciones moleculares asociadas a TE.",
+     "when_indicated": "Evaluación inicial.",
+     "interpretation": "Las mutaciones de CALR se encuentran en el 20 – 25 % de los pacientes y las de MPL (W515) en un 1 – 4 % de los casos."
+    },
+    {
+     "test": "NGS",
+     "purpose": "Detectar alteraciones de baja carga, variantes no canónicas y mutaciones de otros genes driver, y contribuir a estimar el pronóstico y el riesgo de transformación.",
+     "when_indicated": "Está indicado cuando JAK2V617, CALR y MPL son negativos mediante técnicas convencionales. Es aconsejable en pacientes jóvenes y en quienes presentan resistencia o intolerancia al tratamiento de primera línea.",
+     "interpretation": "Permite detectar JAK2V617F y MPL515 con baja carga, mutaciones no canónicas de JAK2 y MPL y alteraciones de otros genes driver."
+    },
+    {
+     "test": "Masa eritrocitaria",
+     "purpose": "Diferenciar la TE de la policitemia vera enmascarada o latente.",
+     "when_indicated": "En la evaluación inicial si el Hcto está entre 48 % y 52 %.",
+     "interpretation": "En TE la masa eritrocitaria es normal."
+    },
+    {
+     "test": "Ecografía abdominal",
+     "purpose": "Evaluar la presencia de esplenomegalia.",
+     "when_indicated": "Evaluación inicial.",
+     "interpretation": "Cuando el bazo no es palpable, detecta esplenomegalia en un 40 % de pacientes."
+    },
+    {
+     "test": "PFA, FVWAg y FVWCoR",
+     "purpose": "Ayudar a valorar la indicación de antiagregación y su efecto.",
+     "when_indicated": "Pruebas opcionales de la evaluación inicial.",
+     "interpretation": "Debe evitarse AAS si FVWCoR <30 %."
+    },
+    {
+     "test": "Reordenamiento BCR::ABL1",
+     "purpose": "Descartar LMC.",
+     "when_indicated": "Diagnóstico diferencial y comprobación de los criterios diagnósticos.",
+     "interpretation": "La ausencia de reordenamiento BCR::ABL1 forma parte de la exclusión de LMC."
+    },
+    {
+     "test": "Criterios diagnósticos de la OMS (2016)",
+     "purpose": "Establecer el diagnóstico de TE.",
+     "when_indicated": "Confirmación diagnóstica.",
+     "interpretation": "Los criterios mayores son trombocitosis persistente >450 x109/L; biopsia medular con predominio de megacariocitos maduros y grandes, sin incremento significativo o desviación izquierda de la granulopoyesis o eritropoyesis; ausencia de criterios de PV, MFP, LMC, SMD u otra neoplasia mieloide; y mutación en JAK2, CALR o MPL. El criterio menor consiste en un marcador clonal o falta de evidencia de trombocitosis reactiva. La regla de combinación del documento menciona el cumplimiento de los cuatro criterios mayores o la ausencia de evidencia de trombocitosis reactiva, sin precisar una combinación adicional de criterios."
+    },
+    {
+     "test": "Evaluación de exclusión de PV, MFP y SMD",
+     "purpose": "Comprobar que la trombocitosis no corresponde a otra neoplasia mieloide.",
+     "when_indicated": "Aplicación de los criterios de la OMS (2016).",
+     "interpretation": "Para excluir PV, el documento indica ausencia de aumento de Hb a >165 g/L (H), >16 g/L (M), tras administrar hierro cuando la ferritina sérica está disminuida. Para MFP señala ausencia de fibrosis reticulínica o colágena marcada, síndrome leucoeritroblástico y médula hipercelular para la edad con displasia megacariocítica. Para SMD exige ausencia de diseritropoyesis y disgranulopoyesis."
+    },
+    {
+     "test": "Evaluación de causas de trombocitosis secundaria o reactiva",
+     "purpose": "Diferenciar la TE de una elevación plaquetaria reactiva.",
+     "when_indicated": "Estudio diagnóstico.",
+     "interpretation": "Se investigan ferropenia, esplenectomía, cirugía, infección, inflamación, cáncer metastásico y síndromes linfoproliferativos. Una causa clínica de trombocitosis reactiva no excluye TE si se cumplen los 3 primeros criterios."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2V617F",
+     "technique": "PCR aleloespecífica, PCR digital o NGS.",
+     "clinical_significance": "Está presente en el 60 % de los pacientes; la baja carga mutacional habitual exige técnicas de alta sensibilidad. La mutación en JAK2 constituye uno de los criterios mayores de la OMS (2016)."
+    },
+    {
+     "marker": "CALR",
+     "technique": "Análisis molecular en SP.",
+     "clinical_significance": "Se encuentran mutaciones en el 20 – 25 % de los pacientes. Su presencia puede satisfacer el criterio molecular mayor de la OMS (2016)."
+    },
+    {
+     "marker": "MPL (W515)",
+     "technique": "Análisis molecular en SP.",
+     "clinical_significance": "Se identifican mutaciones en un 1 – 4 % de los casos. La mutación en MPL puede satisfacer el criterio molecular mayor de la OMS (2016)."
+    },
+    {
+     "marker": "MPL515",
+     "technique": "NGS.",
+     "clinical_significance": "NGS permite identificar esta alteración cuando su carga es baja."
+    },
+    {
+     "marker": "JAK2",
+     "technique": "NGS para mutaciones no canónicas.",
+     "clinical_significance": "NGS puede identificar variantes no canónicas en el estudio de pacientes sin las mutaciones convencionales."
+    },
+    {
+     "marker": "MPL",
+     "technique": "NGS para mutaciones no canónicas.",
+     "clinical_significance": "NGS puede identificar variantes no canónicas en el estudio de pacientes sin las mutaciones convencionales."
+    },
+    {
+     "marker": "TP53",
+     "technique": "NGS.",
+     "clinical_significance": "Sus mutaciones se asocian a peor pronóstico, con mayor riesgo de progresión a mielofibrosis o leucemia aguda y supervivencia acortada."
+    },
+    {
+     "marker": "EZH2",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "IDH1",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "IDH2",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "ASXL1",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "PHF6",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "CUX1",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "ZRSR2",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "SRSF2",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "U2AF1",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "KRAS",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "NRAS",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "GNAS",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "CBL",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "RUNX1",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "STAG2",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "BCOR",
+     "technique": "NGS.",
+     "clinical_significance": "El documento lo incluye entre los genes de regulación de cromatina/splicing cuyas mutaciones se asocian a peor pronóstico."
+    },
+    {
+     "marker": "BCR::ABL1",
+     "technique": "Estudio del reordenamiento.",
+     "clinical_significance": "Su ausencia se utiliza para excluir LMC en el diagnóstico de TE."
+    },
+    {
+     "marker": "del 20q",
+     "technique": "Cariotipo medular.",
+     "clinical_significance": "Es una de las alteraciones citogenéticas citadas; en conjunto, las anomalías citogenéticas aparecen en <5 %."
+    },
+    {
+     "marker": "del 13q",
+     "technique": "Cariotipo medular.",
+     "clinical_significance": "Es una de las alteraciones citogenéticas citadas; en conjunto, las anomalías citogenéticas aparecen en <5 %."
+    },
+    {
+     "marker": "trisomías 8 y 9",
+     "technique": "Cariotipo medular.",
+     "clinical_significance": "Figuran entre las alteraciones citogenéticas citadas; en conjunto, las anomalías citogenéticas aparecen en <5 %."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Clasificación molecular de la TE",
+     "components": [
+      "NGS",
+      "Mutaciones en TP53",
+      "Mutaciones en EZH2, IDH1, IDH2, ASXL1, PHF6, CUX1, ZRSR2, SRSF2, U2AF1, KRAS, NRAS, GNAS, CBL, RUNX1, STAG2 y BCOR"
+     ],
+     "risk_groups": [],
+     "interpretation": "La clasificación molecular mediante NGS ayuda a identificar pacientes con menor supervivencia por un riesgo superior de progresión a mielofibrosis y leucemia aguda. Las mutaciones en TP53 y en los genes de cromatina/splicing enumerados se asocian a peor pronóstico."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Con Busulfán se requiere vigilancia estrecha del hemograma por el riesgo de aplasia o hipoplasia medular; debe suspenderse al normalizarse el hemograma o alcanzarse una cifra plaquetaria normal.",
+     "Durante Hidroxiurea, valorar los recuentos plaquetario y leucocitario y la Hb para detectar resistencia o intolerancia, junto con úlceras, manifestaciones cutaneomucosas inaceptables o fiebre relacionada con HU."
+    ],
+    "long_term_effects": [
+     "La progresión a leucemia aguda mieloblástica se cifra en 2-3 %.",
+     "La progresión a mielofibrosis postrombocitémica se cifra en 3 – 8 % a los 10 años.",
+     "Las causas de mortalidad comprenden enfermedad cardiovascular —trombosis, hemorragia e insuficiencia cardíaca—, infecciones, segundas neoplasias, leucemia aguda y mielofibrosis.",
+     "El documento atribuye a melfalán y busulfán un efecto leucemógeno demostrado y desaconseja su uso en primera línea.",
+     "Busulfán presenta riesgo de aplasia o hipoplasia medular."
+    ],
+    "survivorship_notes": "La esperanza de vida es comparable o ligeramente inferior a la de la población general. Deben corregirse o controlarse tabaquismo, HTA, diabetes e hipercolesterolemia con cualquier tratamiento. Se requiere especial atención al embarazo y la cirugía por el incremento transitorio del riesgo trombótico y hemorrágico. Existe consenso en evitar una exposición prolongada a citorreducción en pacientes de bajo riesgo sin síntomas atribuibles a TE."
+   }
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Para estudiar JAK2V617F deben emplearse técnicas de alta sensibilidad, como PCR aleloespecífica o PCR digital.",
+   "context": "Estudio molecular de la trombocitemia esencial.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La carga mutacional suele ser baja.",
+   "condition": "trombocitemia esencial",
+   "source_heading": "4. Diagnóstico y pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Está indicado realizar NGS cuando el estudio convencional de JAK2V617, CALR y MPL resulte negativo. También es aconsejable en pacientes jóvenes y en quienes presentan resistencia o intolerancia al tratamiento de primera línea.",
+   "context": "Estudio molecular complementario.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Permite identificar mutaciones con baja carga, variantes no canónicas y alteraciones en otros genes driver, y aporta información pronóstica y sobre el riesgo de transformación.",
+   "condition": "trombocitemia esencial",
+   "source_heading": "4. Diagnóstico y pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Ante un aumento de hematíes o ferropenia debe sospecharse policitemia vera; si existe leucocitosis marcada, deben descartarse PV y LMC.",
+   "context": "Interpretación del hemograma en el diagnóstico diferencial.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "4. Diagnóstico y pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Debe realizarse AMO cuando se sospeche SMD, por ejemplo ante macrocitosis o anemia. La tinción del Fe puede utilizarse para descartar un SMD/NMP con sideroblastos en anillos y trombocitosis.",
+   "context": "Evaluación medular ante sospecha de SMD.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "4. Diagnóstico y pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "El estudio del cariotipo medular está indicado si se sospecha SMD.",
+   "context": "Evaluación citogenética.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "4. Diagnóstico y pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "La BMO es imprescindible para diferenciar la trombocitemia esencial de la mielofibrosis.",
+   "context": "Diagnóstico diferencial medular.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "4. Diagnóstico y pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "La evaluación inicial debe incluir anamnesis y exploración física, estudio de JAK2V617F, CALR, MPL y NGS en SP según el algoritmo diagnóstico, analítica con ferritina, LDH, K+, uricemia y vitamina B12, BMO con tinción de reticulina y colágena y ecografía abdominal.",
+   "context": "Exámenes básicos de la evaluación inicial.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "4.2. Evaluación inicial",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "En la anamnesis debe preguntarse específicamente por antecedentes familiares de trombocitosis, sobre todo en pacientes pediátricos, síntomas neurológicos atípicos y factores de riesgo vascular: hipercolesterolemia, tabaquismo, HTA y diabetes.",
+   "context": "Anamnesis dirigida en la evaluación inicial.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "4.2. Evaluación inicial",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Debe determinarse la masa eritrocitaria si el Hcto se encuentra entre 48 % y 52 %.",
+   "context": "Evaluación inicial y diagnóstico diferencial.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Permite descartar formas latentes de policitemia vera.",
+   "condition": "trombocitemia esencial",
+   "source_heading": "4.2. Evaluación inicial",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "PFA, FVWAg y FVWCoR pueden solicitarse como pruebas opcionales para valorar la indicación de antiagregación y su efecto.",
+   "context": "Pruebas opcionales de la evaluación inicial.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "4.2. Evaluación inicial",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "El tratamiento debe orientarse a controlar los síntomas microvasculares y a prevenir y tratar las complicaciones trombóticas y hemorrágicas, con especial atención al embarazo y la cirugía.",
+   "context": "Objetivos generales del tratamiento.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "El embarazo y la cirugía se asocian a un incremento transitorio del riesgo de trombosis y hemorragia.",
+   "condition": "trombocitemia esencial",
+   "source_heading": "5. Tratamiento",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Deben evitarse en primera línea los fármacos con efecto leucemógeno demostrado, como melfalán y busulfán.",
+   "context": "Selección del tratamiento inicial.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Su efecto leucemógeno está demostrado.",
+   "condition": "trombocitemia esencial",
+   "source_heading": "5. Tratamiento",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "La estrategia terapéutica debe ajustarse al riesgo de trombosis y hemorragia.",
+   "context": "Selección del tratamiento según el riesgo.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5. Tratamiento",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "En pacientes de bajo riesgo sin síntomas atribuibles a la TE, el consenso es evitar una exposición prolongada a citorreducción.",
+   "context": "Pacientes de bajo riesgo asintomáticos.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5. Tratamiento",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "AAS también se considera una opción de elección en pacientes de bajo riesgo con síntomas microvasculares, como cefalea, parestesia o eritromelalgia. Debe utilizarse con precaución si las plaquetas son >1000 x109/L y evitarse si FVWCoR es <30 %.",
+   "context": "Tratamiento antiagregante según el riesgo y la sintomatología.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.1. Algoritmo terapéutico en función del riesgo del paciente",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Cuando la indicación de citorreducción sea una trombocitosis extrema (>1500 x109/L), debe emplearse HU en monoterapia y añadir AAS cuando las plaquetas sean <1.000 x109/L.",
+   "context": "Citorreducción por trombocitosis extrema.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.1. Algoritmo terapéutico en función del riesgo del paciente",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Si existe trombosis venosa, debe utilizarse anticoagulación en lugar de AAS.",
+   "context": "Pacientes con trombosis venosa.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.1. Algoritmo terapéutico en función del riesgo del paciente",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Hidroxiurea es el tratamiento de elección en primera línea, con una dosis inicial de 15 mg/kg/día.",
+   "context": "Tratamiento citorreductor de primera línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Debe sustituirse HU por un tratamiento alternativo si las plaquetas permanecen >600 x109/L con la dosis máxima tolerada; si, con cualquier dosis de HU, las plaquetas son >400 x109/L y los leucocitos <2,5 x109/L o la Hb <100 g/L; si aparecen úlceras en extremidades u otras lesiones inaceptables de piel o mucosas con cualquier dosis de HU; o si se presenta fiebre relacionada con HU.",
+   "context": "Criterios de resistencia o intolerancia a HU de la European LeukemiaNet (ELN).",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "Anagrelida se indica en 2a línea o en pacientes jóvenes. La dosis inicial es 1,0 mg/día; si persiste la trombocitosis, se incrementa 0,5 mg día según la respuesta.",
+   "context": "Selección y ajuste del tratamiento con Anagrelida.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Anagrelida está contraindicada en presencia de arritmia o insuficiencia cardíaca.",
+   "context": "Selección de pacientes para Anagrelida.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "Interferónalfa2a pegilado es el tratamiento de elección durante el embarazo y/o en pacientes jóvenes. Se administra a 45-90 mcg/semanal SC, con ajuste posterior según la respuesta.",
+   "context": "Tratamiento durante el embarazo y/o en pacientes jóvenes.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "En pacientes resistentes a tratamientos previos, debe mantenerse un solapamiento del interferón con la citorreducción durante 2-3 meses.",
+   "context": "Transición a interferón tras resistencia a tratamientos previos.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Busca evitar la aparición de trombocitosis extrema.",
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Debe evitarse Interferónalfa2a pegilado en pacientes >60 años, con enfermedad psiquiátrica grave, como esquizofrenia o depresión mayor, o con trastornos autoinmunes.",
+   "context": "Selección de pacientes para Interferónalfa2a pegilado.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "Busulfán se contempla como tratamiento de segunda línea en pacientes ancianos con úlcera maleolar por HU, y en pacientes de edad avanzada resistentes o intolerantes a HU que no sean candidatos a anagrelida o IFN. La dosis inicial es 2 mg/día.",
+   "context": "Tratamiento de segunda línea en pacientes de edad avanzada.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "Durante el tratamiento con Busulfán se requiere vigilancia estrecha del hemograma. Debe suspenderse cuando se normalice el hemograma o se alcance una cifra normal de plaquetas.",
+   "context": "Seguimiento y suspensión de Busulfán.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Existe riesgo de aplasia o hipoplasia medular.",
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "AAS se indica a 100 mg/día ante sintomatología microvascular, en pacientes de bajo riesgo JAK2V617F+ y/o con factores de riesgo cardiovascular y en pacientes de alto riesgo.",
+   "context": "Indicaciones del tratamiento antiagregante.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "AAS está contraindicada si hay antecedentes de sangrado o plaquetas >1000 – 1500 x109/L.",
+   "context": "Contraindicaciones del tratamiento antiagregante.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_29",
+   "statement": "Cualquiera que sea el tratamiento elegido, deben corregirse o controlarse el tabaquismo, la HTA, la diabetes y la hipercolesterolemia.",
+   "context": "Manejo de los factores de riesgo cardiovascular.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "trombocitemia esencial",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Manifestaciones clínicas y frecuencia de presentación",
+   "source_heading": "3. Clínica",
+   "data": {
+    "columns": [
+     "Manifestación y frecuencia",
+     "Descripción clínica"
+    ],
+    "rows": [
+     [
+      "Ausencia de síntomas (≈ 50 %)",
+      "El aumento de plaquetas se descubre incidentalmente."
+     ],
+     [
+      "Trombosis (11 – 25 % al inicio; 11 – 22 % durante el seguimiento)",
+      "Los episodios arteriales predominan sobre los venosos. Afectación arterial: accidente vascular cerebral¹, angina, infarto, claudicación intermitente y trombosis renal o femoral, entre otras localizaciones. Afectación venosa: venas profundas de las extremidades, renal, esplénica, porta, mesentérica y senos cerebrales; también síndrome de Budd-Chiari."
+     ],
+     [
+      "Oclusión microvascular / trastornos de la microcirculación (23 – 43 %)",
+      "Manifestaciones vasculares periféricas: eritromelalgia, isquemia digital, cianosis y gangrena. Manifestaciones neurológicas: accidente isquémico transitorio, cefaleas, síncope, vértigo, inestabilidad, parestesias y alteraciones visuales². También puede presentarse hipertensión pulmonar."
+     ],
+     [
+      "Hemorragias³ (5 %)",
+      "Incluyen sangrado digestivo, cutáneo y de partes blandas, además de epistaxis."
+     ],
+     [
+      "Abortos (35 % de los embarazos)",
+      "Se relacionan con infartos de los vasos placentarios. Las complicaciones maternas son poco frecuentes (5 – 6 %)⁴."
+     ]
+    ]
+   },
+   "description": "Notas: 1. El accidente vascular cerebral puede aparecer con trombocitosis moderadas (<600 x109/L). 2. Las alteraciones visuales comprenden escotomas, visión borrosa, ceguera transitoria y percepción de destellos o relámpagos. 3. La hemorragia se vincula con trombocitosis por Willebrand adquirido y con AAS o AINEs; el umbral plaquetario figura como >10001500 x109/L, cuya delimitación es ambigua en el documento. 4. Durante el embarazo, el recuento plaquetario puede descender espontáneamente.",
+   "summary": "Reúne las manifestaciones asintomáticas, trombóticas, microvasculares, hemorrágicas y obstétricas de la TE, junto con sus frecuencias y localizaciones.",
+   "clinical_relevance": "Permite reconocer las complicaciones de la TE y sus formas de presentación, incluidas las asociadas a trombocitosis moderada y al embarazo."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Hallazgos de exploración y estudios complementarios",
+   "source_heading": "4. Diagnóstico y pruebas complementarias",
+   "data": {
+    "columns": [
+     "Exploración física: esplenomegalia moderada (<5 %)"
+    ],
+    "rows": [
+     [
+      "Exámenes complementarios. Hemograma y frotis SP: trombocitosis; hematíes, VCM, hemoglobina y hematocrito normales¹; leucocitos normales o leucocitosis moderada² (<15 x109/L). Médula ósea: AMO con hiperplasia megacariocítica, Fe medular y sideroblastos N³ y cariotipo medular N⁴. BMO: celularidad normal o ligeramente aumentada, tejido adiposo conservado, aumento de megacariocitos gigantes con núcleos hiperlobulados y reticulina normal o levemente aumentada⁵. Análisis molecular: JAK2V617F en el 60 % de los pacientes, generalmente con baja carga mutacional, por lo que se necesitan técnicas de alta sensibilidad, como PCR aleloespecífica o PCR digital; mutaciones de CALR en el 20 – 25 % de pacientes; mutaciones de MPL (W515) en un 1 – 4 % de casos. Masa eritrocitaria normal⁶. NGS⁷: indicada cuando JAK2V617, CALR y MPL resultan negativas mediante técnicas convencionales; aconsejable en pacientes jóvenes y en quienes presentan resistencia o intolerancia al tratamiento de primera línea."
+     ]
+    ]
+   },
+   "description": "Notas: 1. El aumento de hematíes o la ferropenia deben hacer sospechar policitemia vera; los hematíes pueden disminuir ante sangrado mucoso. 2. Una leucocitosis marcada requiere descartar PV y LMC. 3. Se debe efectuar AMO ante sospecha de SMD por macrocitosis o anemia; la tinción del Fe ayuda a excluir SMD/NMP con sideroblastos en anillos y trombocitosis. 4. El estudio citogenético está indicado si se sospecha SMD; las alteraciones citogenéticas aparecen en <5 % e incluyen del 20q, del 13q y trisomías 8 y 9. 5. La BMO es imprescindible para diferenciar la TE de la mielofibrosis. 6. La masa eritrocitaria permite el diagnóstico diferencial con policitemia vera enmascarada. 7. NGS permite identificar JAK2V617F y MPL515 con baja carga, variantes no canónicas de JAK2 y MPL y mutaciones de otros genes driver; aporta información pronóstica y sobre el riesgo de transformación.",
+   "summary": "Describe los hallazgos hematológicos, medulares y moleculares de la TE y las indicaciones de estudios complementarios.",
+   "clinical_relevance": "Orienta la confirmación diagnóstica y la diferenciación frente a PV, LMC, SMD y mielofibrosis, además de seleccionar los pacientes en quienes está indicada NGS."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Estudios básicos y opcionales de la evaluación inicial",
+   "source_heading": "4.2. Evaluación inicial",
+   "data": {
+    "columns": [
+     "Estudios básicos",
+     "Estudios opcionales"
+    ],
+    "rows": [
+     [
+      "Historia clínica¹ y exploración física. Determinación de JAK2V617F, CALR, MPL y NGS en SP según el algoritmo diagnóstico. Analítica con ferritina, LDH, K+, uricemia y vitamina B12. BMO con tinciones de reticulina y colágena. Medición de masa eritrocitaria si Hcto entre 48 % y 52 %². Ecografía abdominal³.",
+      "PFA, FVWAg y FVWCoR⁴."
+     ]
+    ]
+   },
+   "description": "Notas: 1. La anamnesis debe investigar específicamente antecedentes familiares de trombocitosis, sobre todo en pacientes pediátricos; síntomas neurológicos atípicos; e hipercolesterolemia, tabaquismo, HTA y diabetes como factores de riesgo vascular. 2. La medición de masa eritrocitaria busca descartar policitemia vera latente. 3. Cuando el bazo no es palpable, la ecografía identifica esplenomegalia en un 40 % de pacientes. 4. PFA, FVWAg y FVWCoR ayudan a valorar la indicación y el efecto de la antiagregación.",
+   "summary": "Distingue los estudios de la evaluación inicial de las pruebas opcionales para valorar la antiagregación.",
+   "clinical_relevance": "Facilita una evaluación que incluya el diagnóstico diferencial, los factores de riesgo vascular, la esplenomegalia y la valoración de la antiagregación."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Criterios diagnósticos de TE según OMS (2016)",
+   "source_heading": "4.3. Criterios diagnósticos",
+   "data": {
+    "columns": [
+     "Criterios de diagnóstico de la OMS (2016)"
+    ],
+    "rows": [
+     [
+      "Criterios Mayores: trombocitosis mantenida >450 x109/L; biopsia medular con predominio de megacariocitos maduros de gran tamaño, sin aumento significativo ni desviación a la izquierda de granulopoyesis o eritropoyesis; ausencia de criterios diagnósticos de la OMS para PV¹, MFP², LMC³, SMD⁴ u otra neoplasia mieloide; identificación de una mutación en JAK2, CALR o MPL. Criterios Menores: identificación de un marcador clonal o falta de evidencia de trombocitosis reactiva⁵. La regla diagnóstica del documento plantea cumplir los cuatro criterios mayores o carecer de evidencia de trombocitosis reactiva."
+     ]
+    ]
+   },
+   "description": "La formulación de la regla final de diagnóstico es ambigua en el documento y no aclara la combinación alternativa de criterios. Notas: 1. Ausencia de aumento de Hb a >165 g/L (H), >16 g/L (M), con ferritina sérica disminuida, tras administrar hierro. 2. Ausencia de fibrosis reticulínica o colágena marcada, de síndrome leucoeritroblástico y de médula hipercelular para la edad con displasia megacariocítica. 3. Ausencia de reordenamiento BCR::ABL1. 4. Ausencia de diseritropoyesis y disgranulopoyesis. 5. Deben excluirse causas reactivas: ferropenia, esplenectomía, cirugía, infección, inflamación, cáncer metastásico y síndromes linfoproliferativos. Una causa clínica de trombocitosis reactiva no descarta TE si se cumplen los 3 primeros criterios.",
+   "summary": "Presenta los criterios mayores y menores de la OMS (2016) y las exclusiones diagnósticas asociadas. La regla final de combinación de criterios queda expresada de forma ambigua.",
+   "clinical_relevance": "Organiza los hallazgos necesarios para el diagnóstico y la exclusión de otras neoplasias mieloides o causas reactivas; la ambigüedad de la regla final limita su interpretación."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "table",
+   "title": "Entidades y pruebas para el diagnóstico diferencial",
+   "source_heading": "4.4. Diagnóstico diferencial",
+   "data": {
+    "columns": [
+     "Neoplasias Mieloproliferativas Filadelfia negativas: PV → masa eritrocitaria, según los estudios básicos; LMC → citogenética y reordenamiento BCR::ABL1; MFP → BMO."
+    ],
+    "rows": [
+     [
+      "Síndromes Mielodisplásicos: AR Sideroblástica → tinción de Perls; Síndrome 5q– → valoración de la morfología megacariocítica y citogenética."
+     ],
+     [
+      "Trombocitosis secundaria o reactiva: considerar ferropenia, esplenectomía, infecciones, inflamación crónica, cirugía y neoplasias asociadas, entre otras causas."
+     ]
+    ]
+   },
+   "description": "El documento incluye LMC bajo el rótulo de Neoplasias Mieloproliferativas Filadelfia negativas.",
+   "summary": "Agrupa las entidades que deben distinguirse de la TE y las pruebas vinculadas a cada diagnóstico diferencial.",
+   "clinical_relevance": "Dirige la elección de masa eritrocitaria, citogenética, reordenamiento BCR::ABL1, BMO o tinción de Perls según la entidad considerada."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "algorithm",
+   "title": "Decisiones terapéuticas según riesgo y situaciones específicas",
+   "source_heading": "5.1. Algoritmo terapéutico en función del riesgo del paciente",
+   "data": null,
+   "description": "Paso 1: En pacientes de bajo riesgo con síntomas microvasculares, como cefalea, parestesia o eritromelalgia, AAS también constituye un tratamiento de elección; emplearla con precaución si las plaquetas son >1000 x109/L y evitarla si FVWCoR <30 %. Paso 2: Si la indicación de citorreducción es trombocitosis extrema (>1500 x109/L) → utilizar HU sola; añadir AAS cuando las plaquetas sean <1.000 x109/L. Paso 3: Si existe trombosis venosa → utilizar anticoagulación en vez de AAS. Abreviaturas del elemento: FRCV corresponde a factores de riesgo cardiovascular; AAS, a Ácido acetilsalicílico; HU, a Hidroxiurea; ACO, a anticoagulación oral.",
+   "summary": "Recoge decisiones sobre AAS, HU y anticoagulación en presencia de síntomas microvasculares, trombocitosis extrema o trombosis venosa.",
+   "clinical_relevance": "Establece precauciones para la antiagregación y diferencia cuándo emplear HU sola, añadir AAS o sustituirla por anticoagulación."
+  },
+  {
+   "artifact_id": "art_07",
+   "type": "table",
+   "title": "Agentes terapéuticos: indicaciones, dosis y criterios de cambio",
+   "source_heading": "5.2. Agentes terapéuticos",
+   "data": {
+    "columns": [
+     "Fármaco",
+     "Indicaciones y dosificación"
+    ],
+    "rows": [
+     [
+      "Hidroxiurea¹",
+      "Opción de elección en primera línea. Comenzar con 15 mg/kg/día; la acción se inicia a los 7 días. Cambiar a otra terapia si²: a) plaquetas >600 x109/L con la dosis máxima tolerada; b) plaquetas >400 x109/L junto con leucocitos <2,5 x109/L o Hb <100 g/L, con cualquier dosis de HU; c) úlceras en extremidades u otras lesiones cutáneas o mucosas inaceptables con cualquier dosis de HU; d) fiebre atribuible a HU."
+     ],
+     [
+      "Anagrelida³",
+      "Opción de 2a línea o para pacientes jóvenes. Iniciar con 1,0 mg/día; si continúa la trombocitosis, aumentar 0,5 mg día según la respuesta."
+     ],
+     [
+      "Interferónalfa2a pegilado⁴",
+      "Opción de elección durante el embarazo y/o en pacientes jóvenes. Administrar 45-90 mcg/semanal SC y ajustar posteriormente según la respuesta. Ante resistencia a tratamientos previos, mantener el interferón junto con la citorreducción durante 2-3 meses para prevenir trombocitosis extrema. El tiempo hasta la respuesta es de 3 meses."
+     ],
+     [
+      "Busulfán⁵",
+      "Opción de segunda línea en pacientes ancianos con úlcera maleolar causada por HU. Iniciar con 2 mg/día y suspender al normalizarse el hemograma. Precisa vigilancia estrecha por el riesgo de aplasia y presenta elevado potencial leucemógeno."
+     ],
+     [
+      "Ácido acetilsalicílico",
+      "Administrar 100 mg/día. Indicado ante síntomas microvasculares⁶, en pacientes de bajo riesgo JAK2V617F+ y/o con factores de riesgo cardiovascular, y en pacientes de alto riesgo. Contraindicado con antecedentes de sangrado o plaquetas >1000 – 1500 x109/L."
+     ],
+     [
+      "Con cualquier tratamiento deben corregirse o controlarse los factores de riesgo cardiovascular: tabaquismo, HTA, diabetes e hipercolesterolemia.",
+      null
+     ]
+    ]
+   },
+   "description": "Notas: 1. Los efectos adversos más frecuentes de Hidroxiurea son macrocitosis, alteraciones cutáneas y úlceras maleolares. 2. Los criterios de resistencia/intolerancia a HU corresponden a European LeukemiaNet (ELN). 3. Los efectos adversos de Anagrelida, por frecuencia decreciente, son cefalea, palpitaciones, diarrea, retención de líquidos y anemia; está contraindicada con arritmia o insuficiencia cardíaca, y dosis superiores a 1,5 mg/día suelen tolerarse mal. 4. Interferónalfa2a pegilado se tolera mejor que las formulaciones convencionales, con síntomas seudogripales menos intensos y controlables con paracetamol; debe evitarse en pacientes >60 años, con enfermedad psiquiátrica grave, como esquizofrenia o depresión mayor, o con trastornos autoinmunes. 5. Busulfán se reserva para pacientes de edad avanzada resistentes o intolerantes a HU que no sean candidatos a anagrelida o IFN; exige control estrecho del hemograma por riesgo de aplasia/hipoplasia medular, permite períodos prolongados sin tratamiento y debe suspenderse al normalizarse las plaquetas. 6. Ácido acetilsalicílico mejora los síntomas vinculados con inflamación y dolor.",
+   "summary": "Detalla las indicaciones y dosis de los agentes empleados en TE, los criterios de cambio de HU y las principales precauciones de seguridad. Incluye el control cardiovascular aplicable a cualquier tratamiento.",
+   "clinical_relevance": "Apoya la selección y el ajuste del tratamiento según edad, embarazo, respuesta, intolerancia, riesgo hemorrágico y contraindicaciones."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "1. Concepto y epidemiología",
+   "content": "La trombocitemia esencial (TE) corresponde a una neoplasia mieloproliferativa Ph-negativa con elevación persistente de las plaquetas, proliferación megacariocítica medular y predisposición a complicaciones trombóticas y/o hemorrágicas. Su incidencia es de 0,6 – 2,5 casos / 100000 habitantes / año; en el medio del documento constituye la neoplasia mieloproliferativa Ph-negativa más habitual. La mediana de edad es de 60 años y el 15 % de los pacientes tiene <40 años. Es más frecuente en mujeres, con una relación M / V 1,6:1."
+  },
+  {
+   "heading": "2. Evolución y pronóstico",
+   "content": "La supervivencia esperada se aproxima a la de la población general o está ligeramente disminuida. Mediante NGS puede establecerse una clasificación molecular de la TE que resulta muy útil para reconocer a los pacientes con menor supervivencia por un riesgo superior de transformación a mielofibrosis y leucemia aguda. El peor pronóstico se vincula a mutaciones en TP53 y en genes implicados en la regulación de la cromatina/splicing: EZH2, IDH1, IDH2, ASXL1, PHF6, CUX1, ZRSR2, SRSF2, U2AF1, KRAS, NRAS, GNAS, CBL, RUNX1, STAG2 y BCOR. La progresión a leucemia aguda mieloblástica se sitúa en el 2-3 %; la progresión a mielofibrosis postrombocitémica es del 3 – 8 % a los 10 años. Entre las causas de muerte figuran las cardiovasculares —trombosis, hemorragia e insuficiencia cardíaca—, las infecciones, las segundas neoplasias, la leucemia aguda y la mielofibrosis."
+  },
+  {
+   "heading": "3. Clínica",
+   "content": "La tabla describe la frecuencia y las características de la detección asintomática, las trombosis arteriales y venosas, los trastornos microcirculatorios, las hemorragias y los abortos, junto con sus manifestaciones y localizaciones. El accidente vascular cerebral puede aparecer incluso con trombocitosis moderadas (<600 x109/L). Las alteraciones visuales comprenden escotomas, visión borrosa, pérdida transitoria de visión y percepción de destellos o relámpagos. La hemorragia se relaciona con trombocitosis, cuyo umbral se expresa en el documento como >10001500 x109/L, por Willebrand adquirido, y con AAS o AINEs. Durante el embarazo puede disminuir espontáneamente el recuento plaquetario."
+  },
+  {
+   "heading": "4. Diagnóstico y pruebas complementarias",
+   "content": "La tabla reúne los hallazgos de la exploración física y del hemograma y frotis SP, los estudios de médula ósea, el análisis molecular, la masa eritrocitaria y las indicaciones de NGS. Ante un aumento de hematíes o ferropenia debe sospecharse policitemia vera; los parámetros eritrocitarios pueden disminuir cuando existe sangrado mucoso. Una leucocitosis marcada exige descartar PV y LMC. La AMO se realiza cuando se sospecha SMD por macrocitosis o anemia. La tinción del Fe ayuda a excluir un SMD/NMP con sideroblastos en anillos y trombocitosis. El cariotipo medular está indicado ante sospecha de SMD; las alteraciones citogenéticas aparecen en <5 % e incluyen del 20q, del 13q y trisomías 8 y 9. La BMO es imprescindible para diferenciar la TE de la mielofibrosis. La determinación de masa eritrocitaria permite el diagnóstico diferencial con la policitemia vera enmascarada. La NGS posibilita identificar JAK2V617F y MPL515 con baja carga, mutaciones no canónicas de JAK2 y MPL y alteraciones de otros genes driver; además, aporta información sobre el pronóstico y el riesgo de transformación."
+  },
+  {
+   "heading": "4.2. Evaluación inicial",
+   "content": "La tabla diferencia las exploraciones básicas de las pruebas opcionales de la evaluación inicial. La anamnesis debe investigar específicamente los antecedentes familiares de trombocitosis, sobre todo en pacientes pediátricos, los síntomas neurológicos atípicos y los factores de riesgo vascular: hipercolesterolemia, tabaquismo, HTA y diabetes. La medición de masa eritrocitaria se utiliza para descartar policitemia vera latente. Cuando el bazo no es palpable, la ecografía abdominal identifica esplenomegalia en un 40 % de los pacientes. PFA, FVWAg y FVWCoR son útiles para valorar tanto la indicación de antiagregación como su efecto."
+  },
+  {
+   "heading": "4.3. Criterios diagnósticos",
+   "content": "La tabla presenta los criterios mayores y menores de la OMS (2016), así como la regla diagnóstica indicada en el documento. Para la exclusión de PV se señala que, con ferritina sérica disminuida, la Hb no debe aumentar a >165 g/L (H), >16 g/L (M) después del tratamiento con hierro. Para excluir MFP se requiere ausencia de fibrosis reticulínica o colágena marcada, de síndrome leucoeritroblástico y de médula hipercelular para la edad con displasia megacariocítica. La exclusión de LMC se apoya en que no exista reordenamiento BCR::ABL1, y la de SMD en que no haya diseritropoyesis ni disgranulopoyesis. Deben descartarse causas de trombocitosis reactiva: ferropenia, esplenectomía, cirugía, infección, inflamación, cáncer metastásico y síndromes linfoproliferativos. Una causa clínica de trombocitosis reactiva no descarta TE cuando se cumplen los 3 primeros criterios."
+  },
+  {
+   "heading": "4.4. Diagnóstico diferencial",
+   "content": "La tabla expone el diagnóstico diferencial con PV, LMC y MFP, con los síndromes mielodisplásicos AR Sideroblástica y Síndrome 5q–, y con la trombocitosis secundaria o reactiva. También relaciona estas entidades con las pruebas que permiten diferenciarlas y enumera causas de trombocitosis reactiva."
+  },
+  {
+   "heading": "5. Tratamiento",
+   "content": "El tratamiento busca aliviar los síntomas microvasculares y prevenir y tratar los episodios trombóticos y hemorrágicos. Resulta especialmente importante atender adecuadamente las situaciones de incremento transitorio de ambos riesgos, como el embarazo y la cirugía. En primera línea deben evitarse los fármacos con capacidad leucemógena demostrada, como melfalán o busulfán. La estrategia debe ajustarse al riesgo de trombosis/hemorragia. Existe consenso en evitar una exposición prolongada a la citorreducción en pacientes de bajo riesgo sin síntomas atribuibles a la TE."
+  },
+  {
+   "heading": "5.1. Algoritmo terapéutico en función del riesgo del paciente",
+   "content": "AAS también se considera tratamiento de elección en pacientes de bajo riesgo con manifestaciones microvasculares, como cefalea, parestesia o eritromelalgia. Debe emplearse con precaución si las plaquetas son >1000 x109/L y evitarse cuando FVWCoR sea <30 %. Cuando la indicación de citorreducción es una trombocitosis extrema (>1500 x109/L), se empleará HU sola; se incorporará AAS cuando las plaquetas sean <1.000 x109/L. Si existe trombosis venosa, se utilizará anticoagulación en vez de AAS."
+  },
+  {
+   "heading": "5.2. Agentes terapéuticos",
+   "content": "La tabla detalla las indicaciones, las dosis, los ajustes y las precauciones de los agentes terapéuticos, los criterios para sustituir HU y el control de los factores de riesgo cardiovascular con cualquier tratamiento. Los efectos secundarios más habituales de Hidroxiurea son macrocitosis, alteraciones cutáneas y úlceras maleolares. Los criterios de resistencia/intolerancia a HU corresponden a la European LeukemiaNet (ELN). Para Anagrelida, los efectos adversos se enumeran de mayor a menor frecuencia como cefalea, palpitaciones, diarrea, retención de líquidos y anemia. Está contraindicada en presencia de arritmia o insuficiencia cardíaca; las dosis superiores a 1,5 mg/día suelen tolerarse mal. Interferónalfa2a pegilado se tolera mejor que las formulaciones convencionales: produce síntomas seudogripales de menor intensidad, que se controlan fácilmente con paracetamol. Debe evitarse en pacientes >60 años, con enfermedad psiquiátrica grave —esquizofrenia o depresión mayor— o con trastornos autoinmunes. Busulfán se contempla para pacientes de edad avanzada resistentes o intolerantes a HU que no sean candidatos a anagrelida o IFN. Exige una vigilancia estrecha del hemograma por el riesgo de aplasia/hipoplasia medular, permite periodos prolongados sin tratamiento y debe suspenderse al normalizarse las plaquetas. El beneficio sintomático de AAS incluye la mejoría de las manifestaciones relacionadas con inflamación y dolor."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

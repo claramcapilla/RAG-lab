@@ -1,0 +1,707 @@
+{
+ "title": "3.14. Leucemia neutrofílica crónica",
+ "authors": [
+  "Miguel A. Sanz",
+  "Juan Montoro"
+ ],
+ "journal": null,
+ "year": null,
+ "doi": null,
+ "trial_registration": null,
+ "article_type": "narrative_review",
+ "article_subtype": null,
+ "medical_specialty": null,
+ "keywords": [],
+ "language": "es",
+ "study_design": null,
+ "population": {
+  "description": null,
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Leucemia neutrofílica crónica (LNC)",
+ "clinical_background": "La LNC es una neoplasia mieloproliferativa (NMP) muy infrecuente, definida por expansión clonal de granulocitos maduros en sangre y médula ósea, con infiltración de órganos. Sus manifestaciones características son neutrofilia persistente, hiperplasia granulocítica medular y hepatoesplenomegalia frecuente. Se han comunicado más de 200 casos; su incidencia real se desconoce, aunque en los EEUU se ha estimado en 0,1 casos por millón. Afecta habitualmente a personas mayores, con una mediana de edad de 66,5 años (rango, 15-86), sin predominio general por sexo; se ha sugerido un ligero predominio masculino entre los casos con mutación CSF3R. Las mutaciones de CSF3R son frecuentes, y T618I es la más habitual (88% de los casos). La presentación clínica es heterogénea y suele consistir en una leucocitosis neutrofílica detectada de forma incidental en personas asintomáticas. La evolución es variable y puede incluir fases de aceleración y transformación blástica. No existen pautas terapéuticas basadas en la evidencia; el TPH alogénico constituye la única alternativa curativa.",
+ "objectives": [],
+ "clinical_question": null,
+ "interpretation": "La LNC se describe como una NMP infrecuente, de expresión clínica heterogénea y evolución variable, cuyo conocimiento molecular cambió con la identificación de mutaciones de CSF3R en 2013. Su curso puede pasar por fases crónica, acelerada y de transformación blástica, semejantes a las de la LMC. El tratamiento carece de pautas basadas en la evidencia; el TPH alogénico constituye la única alternativa curativa, mientras que las opciones utilizadas en pacientes no elegibles buscan controlar la mieloproliferación y aliviar los síntomas, sin impacto aparente en la supervivencia.",
+ "comparison_with_prior_evidence": null,
+ "clinical_implications": [
+  "La identificación de clonalidad mediante una mutación CSF3R u otra alteración molecular o citogenética apoya el diagnóstico de LNC frente a una neutrofilia reactiva.",
+  "El empeoramiento de la trombocitopenia acompañado de mayor esplenomegalia suele advertir progresión de la enfermedad o crisis blástica.",
+  "La resistencia terapéutica, la neutrofilia progresiva refractaria, la mayor dependencia de transfusiones, el crecimiento de las organomegalias y la aparición de nuevas anomalías citogenéticas o moleculares suelen anunciar progresión hacia una crisis blástica.",
+  "La transformación blástica se describe en el 20 % y ocurre prácticamente siempre hacia una LMA, con una mediana de 21 meses (3– 94). También se han comunicado ocasionalmente transformaciones a PV, LMMC y LLA.",
+  "En series pequeñas de pacientes con CSF3R mutado, el recuento de plaquetas <160 x109/L, los leucocitos >60 x109/L y la mutación ASXL1 han mostrado valor pronóstico independiente.",
+  "El TPH alogénico es la única alternativa con capacidad curativa; las demás opciones empleadas en pacientes no elegibles se orientan al control de la mieloproliferación y de los síntomas, sin impacto aparente en la supervivencia."
+ ],
+ "practice_implications": [
+  "Ante una posible neutrofilia reactiva, realizar una anamnesis detallada y una exploración clínica minuciosa para excluir infección o malignidad oculta.",
+  "Para establecer el diagnóstico de LNC, excluir LMC, PV, TE, MFP, LMC neutrofílica y trastornos de superposición de NMP y SMD, entre ellos LMC atípica y leucemia mielomonocítica crónica; considerar también la neutrofilia crónica hereditaria asociada a otras mutaciones germinales de CSF3R en el diagnóstico diferencial.",
+  "Aplicar los criterios diagnósticos de la OMS adaptados de Arber 2016, que requieren excluir reordenamientos de PDGFRA, PDGFRB, FGFR1 o PCM1-JAK2 y contemplan la presencia de CSF3RT618I u otras mutaciones activadoras de CSF3R.",
+  "Cuando no se identifica una mutación de CSFR3R, los criterios exigen neutrofilia persistente durante al menos 3 meses, esplenomegalia y ausencia de una causa identificable de neutrofilia reactiva. Debe excluirse una neoplasia de células plasmáticas o, si existe, demostrarse la clonalidad mieloide mediante estudios citogenéticos o moleculares.",
+  "Utilizar TPH alogénico como primera opción en pacientes de alto riesgo, por ejemplo según el modelo de estratificación del riesgo de la Clínica Mayo, y como segunda opción en pacientes de bajo riesgo que comienzan a mostrar signos de fase acelerada o crisis blástica.",
+  "En pacientes no elegibles para TPH, las opciones utilizadas para controlar la mieloproliferación y aliviar síntomas incluyen Hidroxiurea a 500-2000 mg/día por vía oral, Interferón-alfa a 0,5-1 millón de unidades SC 3 x sem, Dasatinib como inhibidor de quinasa SRC y Ruxolitinib como inhibidor de JAK.",
+  "No emplear irradiación esplénica ni esplenectomía, señaladas como actualmente contraindicadas."
+ ],
+ "limitations": [
+  "La valoración de los factores pronósticos independientes en pacientes con CSF3R mutado procede de estudios con series pequeñas.",
+  "No existen pautas terapéuticas para la LNC sustentadas en la evidencia."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "La incidencia real de la LNC continúa sin conocerse."
+ ],
+ "future_directions": [],
+ "main_findings": [
+  {
+   "description": "Se han comunicado más de 200 casos de LNC. Aunque su incidencia real permanece desconocida, se ha estimado una frecuencia muy baja en los EEUU.",
+   "metric": "Incidencia estimada",
+   "value": "0,1 casos por millón",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Datos epidemiológicos recogidos en la revisión, no resultados de una cohorte propia."
+  },
+  {
+   "description": "La LNC afecta habitualmente a personas mayores y no muestra predominio global de un sexo.",
+   "metric": "Mediana de edad",
+   "value": "66,5 años (rango, 15-86)",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "En los casos con mutación CSF3R se ha sugerido un ligero predominio masculino."
+  },
+  {
+   "description": "El hallazgo de mutaciones de CSF3R en la mayoría de los pacientes con LNC supuso un avance importante en la comprensión molecular de la enfermedad.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Hallazgo atribuido a Maxson 2013."
+  },
+  {
+   "description": "La alteración puntual T618I, localizada en el dominio proximal de membrana de CSF3R, es la mutación más frecuente.",
+   "metric": "Frecuencia de la mutación T618I",
+   "value": "88%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "También se han descrito T615A y las alteraciones D771fs, S783fs, Y752X y W791Z, estas últimas asociadas al truncamiento prematuro de la cola citoplasmática de CSF3R."
+  },
+  {
+   "description": "Las mutaciones próximas a la membrana provocan activación constitutiva del receptor sin depender del ligando y activación de la vía de señalización JAK2.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Hallazgo patogénico recogido en la revisión."
+  },
+  {
+   "description": "Los estudios citados describen frecuencias variables de mutaciones adicionales junto con CSF3R. Estas alteraciones también aparecen en la LNC sin mutación de CSF3R, y las más frecuentes afectan a SETBP1 y ASXL1.",
+   "metric": "Proporción de LNC no mutada para CSF3R",
+   "value": "10 – 20 %",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "El porcentaje corresponde a la LNC no mutada para CSF3R, no a la frecuencia individual de SETBP1 o ASXL1."
+  },
+  {
+   "description": "La presentación clínica es variable; lo más habitual es detectar leucocitosis neutrofílica en una evaluación rutinaria de una persona asintomática. Cuando existen síntomas, la fatiga es el más frecuente; también pueden aparecer pérdida de peso, sudoración nocturna, prurito, gota y facilidad para desarrollar hematomas por tendencia hemorrágica.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "La esplenomegalia, la hepatomegalia o su coexistencia son hallazgos relativamente frecuentes."
+  },
+  {
+   "description": "El patrón hematológico habitual consiste en leucocitosis neutrofílica persistente, generalmente superior a 20 x109/L, con más 80 % de neutrófilos maduros.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "No es infrecuente encontrar granulaciones tóxicas y cuerpos de Döhle, aunque son más frecuentes en las reacciones leucemoides de neutrófilos. No hay monocitosis, basofilia ni eosinofilia."
+  },
+  {
+   "description": "La mayoría de los pacientes presenta anemia y trombocitopenia leves. El agravamiento de la trombocitopenia acompañado de mayor esplenomegalia suele anticipar progresión o crisis blástica.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "También suelen elevarse LDH, vitamina B12 y fosfatasa alcalina leucocitaria."
+  },
+  {
+   "description": "La médula ósea muestra hipercelularidad uniforme, con >90 % de celularidad, y una relación mieloide a eritroide que puede exceder 20:1.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Predominan los precursores granulocíticos en fases avanzadas de maduración, desde metamielocito hasta segmentado."
+  },
+  {
+   "description": "En el aspirado medular se describe menos del 5 % de mieloblastos, sin bastones de Auer ni rasgos displásicos. La reticulina suele ser normal, aunque puede existir fibrosis mínima que no debe superar 1+.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Características medulares descritas para la LNC."
+  },
+  {
+   "description": "Las anomalías citogenéticas se observan solo en una minoría de pacientes; destacan trisomía 8, trisomía 21, deleción 11q, deleción 12p y deleción 20q. Ocasionalmente aparecen otras alteraciones inespecíficas.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": null
+  },
+  {
+   "description": "La evolución es heterogénea, aunque suele seguir fases crónica, acelerada y de transformación blástica semejantes a las de la LMC.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "La progresión suele manifestarse mediante resistencia terapéutica, neutrofilia progresiva refractaria, mayor necesidad de transfusiones, crecimiento de las organomegalias o aparición de nuevas alteraciones citogenéticas y moleculares, hasta desembocar en crisis blástica."
+  },
+  {
+   "description": "La transformación blástica se describe en el 20 % y corresponde prácticamente siempre a una LMA.",
+   "metric": "Frecuencia de transformación blástica",
+   "value": "20 %",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "El documento también menciona comunicaciones ocasionales de transformación a PV, LMMC e incluso LLA."
+  },
+  {
+   "description": "La mediana temporal comunicada para la transformación blástica es de 21 meses.",
+   "metric": "Mediana de tiempo hasta la transformación blástica",
+   "value": "21 meses (3– 94)",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "La transformación blástica corresponde prácticamente siempre a una LMA."
+  },
+  {
+   "description": "En pacientes con CSF3R mutado se han identificado como factores pronósticos independientes un recuento de plaquetas <160 x109/L, leucocitos >60 x109/L y la presencia de la mutación ASXL1.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Estos hallazgos proceden de estudios con series pequeñas."
+  },
+  {
+   "description": "El TPH alogénico se presenta como la única alternativa curativa para la LNC.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "El documento señala que no existen pautas terapéuticas basadas en la evidencia para esta enfermedad."
+  },
+  {
+   "description": "En pacientes no elegibles para TPH, Hidroxiurea, Interferón-alfa, Dasatinib y Ruxolitinib se han utilizado para controlar la mieloproliferación y aliviar síntomas, sin impacto aparente en la supervivencia.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "La irradiación esplénica y la esplenectomía figuran como actualmente contraindicadas."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": null,
+  "notable_adverse_events": []
+ },
+ "subgroup_analyses": [],
+ "secondary_results": [],
+ "tables": [
+  {
+   "title": "Manifestaciones clínicas y resultados de las exploraciones en la LNC",
+   "data": {
+    "columns": [],
+    "rows": [
+     [
+      "Clínica",
+      "La expresión clínica de la LNC es heterogénea. Su presentación más habitual es una leucocitosis neutrofílica identificada durante una evaluación rutinaria de una persona asintomática. Una proporción variable presenta fatiga, que constituye el síntoma más frecuente, además de pérdida de peso, sudores nocturnos, prurito, gota o predisposición al sangrado con formación fácil de hematomas."
+     ],
+     [
+      "Exploración física",
+      "Es relativamente habitual encontrar esplenomegalia, hepatomegalia o la combinación de ambas."
+     ],
+     [
+      "Hallazgos de laboratorio",
+      "La leucocitosis neutrofílica se mantiene en el tiempo y suele ser superior a 20 x109/L, con más 80 % de neutrófilos maduros. No es infrecuente observar granulaciones tóxicas y cuerpos de Döhle, aunque estos hallazgos aparecen con mayor frecuencia en las reacciones leucemoides de neutrófilos. No hay monocitosis, basofilia ni eosinofilia. La mayoría de los pacientes presenta anemia y trombocitopenia leves; el agravamiento de la trombocitopenia junto con una esplenomegalia creciente suele anticipar progresión o crisis blástica. Son habituales las elevaciones de LDH, vitamina B12 y fosfatasa alcalina leucocitaria."
+     ],
+     [
+      "Aspirado de médula ósea",
+      "La médula es uniformemente hipercelular, con >90 % de celularidad y una relación mieloide a eritroide que puede superar 20:1. La mayoría de los precursores granulocíticos corresponde a fases avanzadas de maduración, desde metamielocito hasta segmentado. Los mieloblastos representan menos del 5 %; no deben identificarse bastones de Auer ni alteraciones displásicas. La reticulina suele ser normal, aunque puede existir fibrosis mínima, sin superar un grado de 1+."
+     ],
+     [
+      "Estudios genéticos",
+      "Las alteraciones citogenéticas afectan a una minoría e incluyen principalmente trisomía 8, trisomía 21, deleción 11q, deleción 12p y deleción 20q; ocasionalmente aparecen otras anomalías inespecíficas. La variante puntual T618I, situada en el dominio proximal de membrana de CSF3R, es la más habitual y se identifica en el 88 % de los casos. Los aspectos moleculares se amplían en el apartado 3. No se detectan reordenamientos BCR-ABL, PDGFRA, PDGFRB o FGRF1 o PCM1JAK2."
+     ]
+    ]
+   },
+   "summary": "La presentación habitual combina neutrofilia persistente, predominio de granulocitos maduros y médula hipercelular sin displasia. La organomegalia es relativamente frecuente y la mutación T618I de CSF3R constituye el hallazgo molecular predominante. El empeoramiento de la trombocitopenia acompañado de crecimiento esplénico suele anticipar progresión."
+  },
+  {
+   "title": "Requisitos diagnósticos de LNC de la OMS, adaptados de Arber 2016",
+   "data": {
+    "columns": [],
+    "rows": [
+     [
+      "1. Recuento leucocitario periférico ≥25 ×109/L, con neutrófilos segmentados y cayados ≥80 % de los leucocitos; precursores neutrofílicos, incluidos promielocitos, mielocitos y metamielocitos, <10 % de los leucocitos; presencia excepcional de mieloblastos; monocitos <1 ×109/L y ausencia de disgranulopoyesis.\n\n2. Hipercelularidad medular con incremento porcentual y absoluto de granulocitos neutrófilos, maduración neutrofílica conservada y mieloblastos <5 % de células nucleadas.\n\n3. Ausencia de criterios de la OMS para LMC BCR-ABL1+, PV, TE o MFP.\n\n4. Ausencia de reordenamiento de PDGFRA, PDGFRB, FGFR1 o PCM1-JAK2.\n\n5. Identificación de CSF3RT618I o de otras mutaciones activadoras de CSF3R. Como alternativa, si no se identifica una mutación de CSFR3R, se requieren neutrofilia mantenida durante al menos 3 meses, esplenomegalia y ausencia de una causa reconocible de neutrofilia reactiva. Esto incluye descartar una neoplasia de células plasmáticas o, cuando exista, acreditar la clonalidad mieloide mediante pruebas citogenéticas o moleculares."
+     ]
+    ]
+   },
+   "summary": "El diagnóstico integra los hallazgos de sangre periférica y médula ósea, la exclusión de otras neoplasias y reordenamientos, y la demostración de una mutación activadora de CSF3R o el cumplimiento de la alternativa clínica y de clonalidad indicada. LMC corresponde a leucemia mieloide crónica; PV, a policitemia vera; TE, a trombocitemia esencial; y MFP, a mielofibrosis primaria."
+  }
+ ],
+ "main_conclusion": "La LNC es una NMP infrecuente, frecuentemente vinculada a mutaciones de CSF3R, cuyo diagnóstico exige integrar los hallazgos hematológicos y moleculares y excluir otras causas de neutrofilia. No existen pautas terapéuticas basadas en la evidencia: el TPH alogénico constituye la única alternativa curativa, mientras que las opciones para pacientes no elegibles buscan controlar la mieloproliferación y los síntomas, sin impacto aparente en la supervivencia.",
+ "narrative_summary": "El capítulo revisa la definición, las bases moleculares, el diagnóstico, la evolución y el tratamiento de la LNC. Esta NMP presenta una incidencia estimada de 0,1 casos por millón en los EEUU y una mediana de edad de 66,5 años (rango, 15-86). La proliferación clonal de granulocitos maduros produce neutrofilia persistente, hiperplasia granulocítica medular y, frecuentemente, hepatoesplenomegalia. La mutación T618I de CSF3R aparece en el 88% de los casos.\n\nEl diagnóstico requiere integrar sangre periférica, médula ósea y genética. Los criterios de la OMS incluyen leucocitos ≥25 ×109/L, neutrófilos segmentados y cayados ≥80 % y exclusión de otras neoplasias y reordenamientos. Deben descartarse causas reactivas mediante anamnesis y exploración; la demostración de clonalidad respalda la LNC.\n\nLa evolución es variable. La transformación blástica (20 %) ocurre prácticamente siempre hacia LMA, con una mediana de 21 meses (3– 94). En series pequeñas de pacientes con CSF3R mutado, plaquetas <160 x109/L, leucocitos >60 x109/L y mutación ASXL1 tuvieron valor pronóstico independiente.\n\nNo hay pautas terapéuticas basadas en la evidencia. El TPH alogénico, única opción curativa, está indicado de primera intención en pacientes de alto riesgo y de segunda intención en pacientes de bajo riesgo que comienzan a mostrar fase acelerada o crisis blástica. Para quienes no son elegibles, Hidroxiurea, Interferón-alfa, Dasatinib y Ruxolitinib se han utilizado para controlar la mieloproliferación y aliviar síntomas, sin impacto aparente en la supervivencia. La irradiación esplénica y la esplenectomía están actualmente contraindicadas.",
+ "document_sections": [
+  {
+   "heading": "1. Concepto",
+   "content": "La leucemia neutrofílica crónica (LNC) es una neoplasia mieloproliferativa (NMP) infrecuente en la que proliferan clonalmente granulocitos maduros en sangre y médula ósea, con infiltración de órganos. Se caracteriza por leucocitosis neutrofílica persistente, hiperplasia granulocítica medular y, con frecuencia, hepatoesplenomegalia. Las mutaciones del gen CSF3R (colony-stimulating factor 3 receptor) se asocian muy frecuentemente a esta enfermedad."
+  },
+  {
+   "heading": "2. Epidemiología",
+   "content": "La LNC sigue siendo muy infrecuente, pese al aumento de casos descritos, con más de 200 reportados. Su incidencia real se desconoce; en los EEUU se ha estimado en 0,1 casos por millón. Afecta habitualmente a personas mayores, con una mediana de edad de 66,5 años (rango, 15-86), sin predominio de ningún sexo. Para la LNC con mutación CSF3R se ha planteado un ligero predominio masculino."
+  },
+  {
+   "heading": "3. Etiopatogenia",
+   "content": "La identificación en 2013 de mutaciones en CSF3R en la mayoría de los pacientes con LNC supuso un avance decisivo para comprender su patogenia molecular (Maxson 2013). La variante puntual más habitual es T618I, situada en el dominio proximal de membrana de CSF3R, presente en el 88% de los casos. También se han descrito T615A y las mutaciones D771fs, S783fs, Y752X y W791Z, que producen un truncamiento prematuro de la cola citoplasmática de CSF3R. Las mutaciones próximas a la membrana provocan activación constitutiva del receptor sin depender del ligando y activación de la vía de señalización JAK2. Estudios recientes han descrito frecuencias variables de mutaciones que coexisten con la mutación de CSF3R. Estas alteraciones adicionales también se han observado en la LNC sin mutación de CSF3R (10 – 20 %); las más habituales afectan a SETBP1 y ASXL1."
+  },
+  {
+   "heading": "4. Rasgos clínicos y exploraciones complementarias",
+   "content": "La tabla reúne las manifestaciones clínicas de la LNC, los hallazgos de la exploración física y de laboratorio, las características del aspirado de médula ósea y las alteraciones genéticas. Incluye la presentación asintomática y sintomática, las organomegalias, los hallazgos hematológicos y bioquímicos, las características de maduración y fibrosis medular, y las anomalías citogenéticas y moleculares."
+  },
+  {
+   "heading": "5. Criterios para el diagnóstico de LNC según la OMS (adaptado de Arber 2016)",
+   "content": "La tabla presenta los criterios diagnósticos de LNC de la OMS, adaptados de Arber 2016. Detalla los requisitos de sangre periférica y médula ósea, las neoplasias y los reordenamientos que deben excluirse, y las condiciones moleculares exigidas. También especifica las condiciones necesarias para establecer el diagnóstico cuando no se identifica una mutación."
+  },
+  {
+   "heading": "6. Diagnóstico diferencial",
+   "content": "Entre los diagnósticos diferenciales se encuentran las neutrofilias reactivas. Para descartar una neoplasia maligna oculta o una infección son esenciales una anamnesis detallada y una exploración clínica minuciosa. La identificación de clonalidad, mediante una mutación CSF3R u otra alteración molecular o citogenética, apoya el diagnóstico de LNC. También deben excluirse las NMP LMC, PV, TE y MFP, cuyas características moleculares y morfológicas están definidas en la clasificación de neoplasias mieloides de la OMS de 2016 (Arber 2016). La exclusión comprende además otras NMP, como la LMC neutrofílica, y entidades de superposición de NMP y SMD, como la LMC atípica y la leucemia mielomonocítica crónica. Debe diferenciarse asimismo de la neutrofilia crónica hereditaria asociada a otras mutaciones de línea germinal de CSF3R."
+  },
+  {
+   "heading": "7. Evolución y pronóstico",
+   "content": "La evolución es muy heterogénea, aunque suele seguir fases crónica, acelerada y de transformación blástica similares a las de la LMC. La resistencia al tratamiento, la neutrofilia progresiva refractaria, el incremento de las necesidades transfusionales, el aumento de las organomegalias y la aparición de nuevas anomalías citogenéticas y moleculares suelen anunciar progresión hacia una crisis blástica. La transformación blástica (20 %) corresponde prácticamente siempre a una LMA y aparece con una mediana de 21 meses (3– 94). Ocasionalmente se han descrito transformaciones a PV, LMMC e incluso LLA. Aunque la evidencia procede de series pequeñas, en pacientes con CSF3R mutado se han identificado como factores pronósticos independientes las plaquetas <160 x109/L, los leucocitos >60 x109/L y la mutación ASXL1."
+  },
+  {
+   "heading": "8. Tratamiento",
+   "content": "No existen pautas terapéuticas para la LNC sustentadas en la evidencia. El TPH alogénico constituye la única alternativa curativa. Está indicado como primera opción en pacientes de alto riesgo, por ejemplo según el modelo de estratificación del riesgo de la Clínica Mayo. En pacientes de bajo riesgo, está indicado como segunda opción cuando comienzan a mostrar signos de fase acelerada o crisis blástica. Para quienes no son elegibles para TPH se han utilizado tratamientos dirigidos a controlar la mieloproliferación y aliviar los síntomas, sin un efecto aparente sobre la supervivencia: Hidroxiurea, 500-2000 mg/día vía oral; Interferón-alfa, 0,5-1 millón de unidades SC 3 x sem; Dasatinib, entre los inhibidores de quinasa SRC; y Ruxolitinib, entre los inhibidores de JAK. La irradiación esplénica y la esplenectomía están actualmente contraindicadas."
+  }
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "leucemia neutrofílica crónica (LNC)",
+   "context": "NMP infrecuente con expansión clonal de granulocitos maduros, neutrofilia persistente, hiperplasia granulocítica medular y hepatoesplenomegalia frecuente."
+  },
+  {
+   "name": "neoplasia mieloproliferativa (NMP)",
+   "context": "Grupo al que pertenece la LNC; otras NMP deben excluirse en el diagnóstico diferencial."
+  },
+  {
+   "name": "leucocitosis neutrofílica",
+   "context": "Manifestación habitual de la LNC, a menudo identificada de manera incidental en personas asintomáticas."
+  },
+  {
+   "name": "hiperplasia granulocítica",
+   "context": "Componente medular característico de la LNC."
+  },
+  {
+   "name": "esplenomegalia",
+   "context": "Hallazgo frecuente; su aumento junto con el empeoramiento de la trombocitopenia suele anticipar progresión o crisis blástica."
+  },
+  {
+   "name": "hepatomegalia",
+   "context": "Hallazgo físico relativamente frecuente, aislado o acompañado de esplenomegalia."
+  },
+  {
+   "name": "fatiga",
+   "context": "Síntoma más frecuente entre las manifestaciones sintomáticas de la LNC."
+  },
+  {
+   "name": "pérdida de peso",
+   "context": "Posible manifestación clínica de la LNC."
+  },
+  {
+   "name": "sudores nocturnos",
+   "context": "Posible síntoma de presentación de la LNC."
+  },
+  {
+   "name": "prurito",
+   "context": "Manifestación que puede acompañar a la LNC."
+  },
+  {
+   "name": "gota",
+   "context": "Condición descrita entre las manifestaciones clínicas posibles."
+  },
+  {
+   "name": "tendencia hemorragípara",
+   "context": "Puede manifestarse mediante facilidad para desarrollar hematomas."
+  },
+  {
+   "name": "hematomas",
+   "context": "Su aparición fácil puede acompañar a la tendencia hemorrágica de la LNC."
+  },
+  {
+   "name": "reacciones leucemoides de neutrófilos",
+   "context": "Las granulaciones tóxicas y los cuerpos de Döhle son más frecuentes en estas reacciones que en la LNC."
+  },
+  {
+   "name": "monocitosis",
+   "context": "Se describe como ausente entre los hallazgos habituales de la LNC."
+  },
+  {
+   "name": "basofilia",
+   "context": "Su ausencia forma parte del perfil hematológico descrito."
+  },
+  {
+   "name": "eosinofilia",
+   "context": "Se señala su ausencia en el perfil de laboratorio de la LNC."
+  },
+  {
+   "name": "anemia",
+   "context": "La mayoría de los pacientes presentan una forma leve."
+  },
+  {
+   "name": "trombocitopenia",
+   "context": "Suele ser leve; su agravamiento con mayor esplenomegalia suele anunciar progresión o crisis blástica."
+  },
+  {
+   "name": "fibrosis",
+   "context": "La reticulina medular puede revelar fibrosis mínima, que no debe superar un grado de 1+."
+  },
+  {
+   "name": "disgranulopoyesis",
+   "context": "Debe estar ausente según los criterios diagnósticos de LNC."
+  },
+  {
+   "name": "neutrofilias reactivas",
+   "context": "Diagnóstico diferencial que exige investigar causas reactivas y valorar la demostración de clonalidad."
+  },
+  {
+   "name": "malignidad oculta",
+   "context": "Debe excluirse mediante anamnesis detallada y exploración clínica al evaluar una posible neutrofilia reactiva."
+  },
+  {
+   "name": "infección",
+   "context": "Causa que debe descartarse durante la evaluación diferencial de la neutrofilia."
+  },
+  {
+   "name": "neoplasia de células plasmáticas",
+   "context": "En ausencia de mutación de CSF3R, debe estar ausente o, si existe, demostrarse la clonalidad mieloide mediante estudios citogenéticos o moleculares."
+  },
+  {
+   "name": "leucemia mieloide crónica",
+   "context": "NMP que debe excluirse; sus fases evolutivas sirven como referencia para describir el curso de la LNC."
+  },
+  {
+   "name": "policitemia vera",
+   "context": "Debe excluirse para diagnosticar LNC y se menciona como una transformación comunicada ocasionalmente."
+  },
+  {
+   "name": "trombocitemia esencial",
+   "context": "NMP que debe descartarse en el diagnóstico diferencial."
+  },
+  {
+   "name": "mielofibrosis primaria",
+   "context": "NMP cuya exclusión forma parte del diagnóstico de LNC."
+  },
+  {
+   "name": "LMC neutrofílica",
+   "context": "Otra NMP incluida en el diagnóstico diferencial."
+  },
+  {
+   "name": "SMD",
+   "context": "Se mencionan en los trastornos de superposición de NMP y SMD que deben diferenciarse de la LNC."
+  },
+  {
+   "name": "LMC atípica",
+   "context": "Trastorno de superposición de NMP y SMD que debe excluirse."
+  },
+  {
+   "name": "leucemia mielomonocítica crónica",
+   "context": "Forma parte del diagnóstico diferencial y se menciona entre las transformaciones ocasionales."
+  },
+  {
+   "name": "neutrofilia crónica hereditaria",
+   "context": "Diagnóstico diferencial relacionado con otras mutaciones germinales de CSF3R."
+  },
+  {
+   "name": "fase acelerada",
+   "context": "Etapa posible de evolución; su inicio en pacientes de bajo riesgo constituye una indicación de TPH alogénico de segunda intención."
+  },
+  {
+   "name": "crisis blástica",
+   "context": "Manifestación de progresión; su inicio en pacientes de bajo riesgo constituye una indicación de TPH alogénico de segunda intención."
+  },
+  {
+   "name": "LMA",
+   "context": "Destino de prácticamente todas las transformaciones blásticas descritas; la transformación blástica se comunica en el 20 %, con una mediana de 21 meses (3– 94)."
+  },
+  {
+   "name": "LLA",
+   "context": "Se menciona como una transformación comunicada de manera ocasional."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "TPH alogénico",
+   "mechanism": null,
+   "context": "Única alternativa curativa; indicado de primera intención en alto riesgo y de segunda intención en bajo riesgo cuando aparecen signos de fase acelerada o crisis blástica."
+  },
+  {
+   "name": "Hidroxiurea",
+   "mechanism": null,
+   "context": "Utilizada a 500-2000 mg/día vía oral en pacientes no elegibles para TPH para controlar la mieloproliferación y aliviar síntomas, sin impacto aparente en la supervivencia."
+  },
+  {
+   "name": "Interferón-alfa",
+   "mechanism": null,
+   "context": "Utilizado a 0,5-1 millón de unidades SC 3 x sem en pacientes no elegibles para TPH, para control mieloproliferativo y sintomático sin impacto aparente en la supervivencia."
+  },
+  {
+   "name": "Dasatinib",
+   "mechanism": "Inhibición de quinasa SRC.",
+   "context": "Opción utilizada en pacientes no elegibles para TPH para controlar la mieloproliferación y los síntomas, sin impacto aparente en la supervivencia."
+  },
+  {
+   "name": "Ruxolitinib",
+   "mechanism": "Inhibición de JAK.",
+   "context": "Opción utilizada en pacientes no elegibles para TPH con finalidad mieloproliferativa y sintomática, sin impacto aparente en la supervivencia."
+  },
+  {
+   "name": "Irradiación esplénica",
+   "mechanism": null,
+   "context": "Intervención señalada como actualmente contraindicada."
+  },
+  {
+   "name": "esplenectomía",
+   "mechanism": null,
+   "context": "Intervención señalada como actualmente contraindicada."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "CSF3R",
+   "role": "Diagnóstico y patogenia molecular.",
+   "context": "Sus mutaciones son frecuentes en la LNC y respaldan la clonalidad; las variantes proximales a la membrana activan constitutivamente el receptor sin ligando y la vía JAK2."
+  },
+  {
+   "name": "T618I",
+   "role": "Diagnóstico.",
+   "context": "Variante puntual proximal a la membrana de CSF3R, identificada como la más frecuente, con un 88% de los casos."
+  },
+  {
+   "name": "T615A",
+   "role": "Caracterización molecular.",
+   "context": "Otra variante puntual de CSF3R comunicada en la LNC."
+  },
+  {
+   "name": "D771fs",
+   "role": "Caracterización molecular.",
+   "context": "Variante de CSF3R asociada con truncamiento prematuro de su cola citoplasmática."
+  },
+  {
+   "name": "S783fs",
+   "role": "Caracterización molecular.",
+   "context": "Mutación de CSF3R que ocasiona truncamiento prematuro de la cola citoplasmática."
+  },
+  {
+   "name": "Y752X",
+   "role": "Caracterización molecular.",
+   "context": "Variante comunicada entre las mutaciones que truncan prematuramente la cola citoplasmática de CSF3R."
+  },
+  {
+   "name": "W791Z",
+   "role": "Caracterización molecular.",
+   "context": "Mutación descrita entre las variantes de CSF3R con truncamiento prematuro de la cola citoplasmática."
+  },
+  {
+   "name": "JAK2",
+   "role": "Señalización molecular.",
+   "context": "Su vía se activa por las mutaciones de CSF3R proximales a la membrana."
+  },
+  {
+   "name": "SETBP1",
+   "role": "Caracterización molecular.",
+   "context": "Figura entre las mutaciones adicionales más frecuentes, descritas tanto con CSF3R mutado como sin mutación de CSF3R."
+  },
+  {
+   "name": "ASXL1",
+   "role": "Caracterización molecular y pronóstico.",
+   "context": "Mutación adicional frecuente; en series pequeñas, su presencia tuvo valor pronóstico independiente en pacientes con CSF3R mutado."
+  },
+  {
+   "name": "BCR-ABL",
+   "role": "Diagnóstico diferencial.",
+   "context": "Sus reordenamientos se describen como ausentes en los estudios genéticos de LNC."
+  },
+  {
+   "name": "BCR-ABL1+",
+   "role": "Diagnóstico diferencial.",
+   "context": "Los criterios de LNC requieren no cumplir los criterios de la OMS para LMC BCR-ABL1+."
+  },
+  {
+   "name": "PDGFRA",
+   "role": "Diagnóstico diferencial.",
+   "context": "Los criterios de LNC requieren ausencia de su reordenamiento."
+  },
+  {
+   "name": "PDGFRB",
+   "role": "Diagnóstico diferencial.",
+   "context": "Debe excluirse su reordenamiento para establecer LNC."
+  },
+  {
+   "name": "FGFR1",
+   "role": "Diagnóstico diferencial.",
+   "context": "Su reordenamiento debe estar ausente según los criterios diagnósticos."
+  },
+  {
+   "name": "PCM1-JAK2",
+   "role": "Diagnóstico diferencial.",
+   "context": "Los criterios diagnósticos exigen ausencia de este reordenamiento."
+  },
+  {
+   "name": "trisomía 8",
+   "role": "Caracterización citogenética.",
+   "context": "Una de las alteraciones principales descritas en la minoría de pacientes con anomalías citogenéticas."
+  },
+  {
+   "name": "trisomía 21",
+   "role": "Caracterización citogenética.",
+   "context": "Alteración incluida entre las anomalías citogenéticas observadas en una minoría de pacientes."
+  },
+  {
+   "name": "deleción 11q",
+   "role": "Caracterización citogenética.",
+   "context": "Anomalía descrita entre las alteraciones citogenéticas principales."
+  },
+  {
+   "name": "deleción 12p",
+   "role": "Caracterización citogenética.",
+   "context": "Alteración citogenética comunicada en la LNC."
+  },
+  {
+   "name": "deleción 20q",
+   "role": "Caracterización citogenética.",
+   "context": "Figura entre las anomalías citogenéticas principales descritas."
+  },
+  {
+   "name": "LDH",
+   "role": "Hallazgo de laboratorio.",
+   "context": "Sus niveles suelen encontrarse elevados."
+  },
+  {
+   "name": "vitamina B12",
+   "role": "Hallazgo de laboratorio.",
+   "context": "Sus concentraciones suelen estar aumentadas en la LNC."
+  },
+  {
+   "name": "Fosfatasa alcalina leucocitaria",
+   "role": "Hallazgo de laboratorio.",
+   "context": "Se describe elevada en la LNC."
+  },
+  {
+   "name": "recuento de plaquetas",
+   "role": "Pronóstico.",
+   "context": "Un valor <160 x109/L mostró valor pronóstico independiente en series pequeñas de pacientes con CSF3R mutado."
+  },
+  {
+   "name": "leucocitos",
+   "role": "Diagnóstico y pronóstico.",
+   "context": "El criterio diagnóstico periférico es ≥25 ×109/L; un recuento >60 x109/L tuvo valor pronóstico independiente en series pequeñas con CSF3R mutado."
+  },
+  {
+   "name": "neutrófilos segmentados y cayados",
+   "role": "Diagnóstico.",
+   "context": "Deben representar ≥80 % de los leucocitos según los criterios diagnósticos."
+  },
+  {
+   "name": "precursores de neutrófilos",
+   "role": "Diagnóstico.",
+   "context": "Los promielocitos, mielocitos y metamielocitos deben constituir <10 % de los leucocitos periféricos."
+  },
+  {
+   "name": "monocitos",
+   "role": "Diagnóstico.",
+   "context": "El recuento periférico requerido es <1 ×109/L."
+  },
+  {
+   "name": "mieloblastos",
+   "role": "Diagnóstico.",
+   "context": "Son raros en sangre periférica y deben representar <5 % de las células nucleadas medulares."
+  },
+  {
+   "name": "granulaciones tóxicas",
+   "role": "Hallazgo morfológico.",
+   "context": "No es infrecuente observarlas en los neutrófilos de la LNC, aunque son más frecuentes en las reacciones leucemoides de neutrófilos."
+  },
+  {
+   "name": "cuerpos de Döhle",
+   "role": "Hallazgo morfológico.",
+   "context": "No es infrecuente encontrarlos en la LNC, pero se observan con mayor frecuencia en las reacciones leucemoides de neutrófilos."
+  },
+  {
+   "name": "bastones de Auer",
+   "role": "Caracterización morfológica.",
+   "context": "Deben estar ausentes en el aspirado medular descrito para la LNC."
+  },
+  {
+   "name": "reticulina",
+   "role": "Evaluación medular.",
+   "context": "Su tinción suele ser normal; puede mostrar fibrosis mínima, sin superar un grado de 1+."
+  },
+  {
+   "name": "SRC",
+   "role": "Diana terapéutica.",
+   "context": "Se menciona como la quinasa inhibida por Dasatinib."
+  },
+  {
+   "name": "JAK",
+   "role": "Diana terapéutica.",
+   "context": "Se menciona como diana de inhibición de Ruxolitinib."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "Criterios para el diagnóstico de LNC según la OMS",
+   "description": "Adaptados de Arber 2016; integran hallazgos de sangre periférica y médula ósea, exclusión de otras NMP y determinados reordenamientos, y evidencia molecular o condiciones alternativas cuando no se identifica mutación de CSF3R."
+  },
+  {
+   "name": "clasificación de las neoplasias mieloides de la OMS de 2016",
+   "description": "Referencia para distinguir LMC, PV, TE y MFP mediante sus características moleculares y morfológicas."
+  },
+  {
+   "name": "modelo de estratificación del riesgo de la Clínica Mayo",
+   "description": "Se cita como ejemplo para identificar pacientes de alto riesgo en quienes está indicado el TPH alogénico de primera intención."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

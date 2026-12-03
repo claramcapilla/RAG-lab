@@ -1,0 +1,1973 @@
+{
+ "title": "Our approach to treating NK/T-cell lymphomas",
+ "authors": [
+  "Eric Tse",
+  "Wei‑Li Zhao",
+  "Jie Xiong",
+  "Yok‑Lam Kwong"
+ ],
+ "journal": "Journal of Hematology & Oncology",
+ "year": 2022,
+ "doi": "10.1186/s13045-022-01293-5",
+ "trial_registration": null,
+ "article_type": "narrative_review",
+ "article_subtype": null,
+ "medical_specialty": "Hematology and oncology",
+ "keywords": [
+  "NK/T-cell lymphoma",
+  "Nasal",
+  "Non-nasal",
+  "Aggressive leukaemia/lymphoma",
+  "Asparaginase",
+  "Radiotherapy",
+  "Immune checkpoint",
+  "PD1"
+ ],
+ "language": "en",
+ "study_design": "Clinical review discussing diagnostic assessment, prognostic evaluation, and treatment approaches for NK/T-cell lymphomas.",
+ "population": {
+  "description": "The review addresses nasal and non-nasal NK/T-cell lymphomas and aggressive NK-cell leukaemia/lymphoma, covering newly diagnosed and relapsed/refractory disease.",
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Clinical assessment, prognostication, and treatment of NK/T-cell lymphomas.",
+ "clinical_background": "NK/T-cell lymphomas are aggressive, mainly extranodal malignancies occurring preferentially in Asian and South American populations. EBV infection is consistently present in the lymphoma cells. Most cases have an NK-cell phenotype, although a minority arise from T-cells. Approximately 80% present in the nasal cavity or adjacent upper aerodigestive structures and are clinically categorized as nasal disease. Non-nasal presentations account for about 15–20% and can involve the skin, gastrointestinal tract, testicles, and salivary glands. In < 5% of cases, presentation is disseminated, with marrow and multiple-organ involvement, constituting the aggressive lymphoma/leukaemia subtype. Their multidrug resistance phenotype makes anthracycline-containing regimens ineffective. Treatment incorporating asparaginase and radiotherapy has substantially improved the outlook for stage I/II disease, whereas advanced-stage and relapsed/refractory disease remain difficult to manage. Plasma EBV DNA and PET/CT provide measures of disease burden and treatment response, while molecular and immune alterations offer potential targets for newer therapies.",
+ "objectives": [],
+ "clinical_question": null,
+ "tables": [
+  {
+   "title": "Table 1. Molecular abnormalities and possible therapeutic targets",
+   "data": {
+    "columns": [
+     "Functional pathways",
+     "Genes involved (references)",
+     "Potential therapeutic targeting*"
+    ],
+    "rows": [
+     [
+      "Tumour-suppressor activity",
+      "PRDM1, FOXO3, HACE1 (7), CAV1, CAV2, DLC1 (15)",
+      "Gene-specific targeting"
+     ],
+     [
+      "Oncogenic processes",
+      "NOTCH3, KRAS, BRAF, PRKD1, MAP3K5, PTPRK (16, 20, 21); DDX3X (16, 21)",
+      "Gene-specific targeting"
+     ],
+     [
+      "Activation of pathways with multiple functions",
+      "PRKCQ, TNFRSF21, CUL1, FSD1, SGK1 (15, 16)\nAKT3, IL6R, CCL2 (15, 16); JAK3, STAT3, STAT5B (16, 20, 21)",
+      "Targeting NF-κB, WNT signalling\nTargeting JAK/STAT signalling"
+     ],
+     [
+      "Abnormal regulation of tissue proliferation",
+      "CCND3 (15); S100A16, LAMB1, LAMC1, COL1A2, CTSB (15, 16)\nMET, S100A13 (15)",
+      "Targeting the cell cycle\nTargeting angiogenesis"
+     ],
+     [
+      "Disrupted epigenetic regulation",
+      "TP73, RARB, P15, P16, PRDM1, ATG5, AIM1, BCL2L11, DAPK1, TET2, PTPN6, SOCS6, PTPRK, ASNS (25, 26); KMT2D, KMT2C, BCOR, EP300, HDAC9, ARID1A, ASXL3 (16, 20,21); EZH2 (17)",
+      "Agents modifying epigenetic regulation"
+     ],
+     [
+      "Evasion of immune surveillance",
+      "PD-L1, PD-L2 (15, 16)",
+      "Targeting immune checkpoints"
+     ]
+    ]
+   },
+   "summary": "The table connects abnormalities in tumour suppression, oncogenesis, signalling, proliferation, epigenetic regulation and immune surveillance with possible therapeutic approaches. *These proposed approaches do not necessarily have experimental or clinical support."
+  },
+  {
+   "title": "Table 2. Principal NK/T-cell lymphoma regimens arranged alphabetically by acronym",
+   "data": {
+    "columns": [
+     "Regimens",
+     "Drug doses and administration schedules",
+     "References"
+    ],
+    "rows": [
+     [
+      "AspaMetDex",
+      "E. coli L-asparaginase: 6000 U/m2, IM, on days 2, 4, 6, 8\nMethotrexate: 3000 mg/m2, IV, on day 1\nDexamethasone: 40 mg, oral, on days 1–4",
+      "[73]"
+     ],
+     [
+      "DDGP",
+      "Dexamethasone: 15 mg/m2, IV, on days 1–5\nCisplatin: 20 mg/m2, IV, on days 1–4\nGemcitabine: 800 mg/m2, IV, on days 1, 8\nPegaspargase: 2500 IU/m2, IM, on day 1",
+      "[76]"
+     ],
+     [
+      "DeVIC (2/3)",
+      "Dexamethasone: 40 mg, IV, on days 1–3\nEtoposide: 67 mg/m2, IV, on days 1–3\nIfosfamide: 1000 mg/m2, IV, on days 1–3\nCarboplatin: 200 mg/m2, IV, on day 1",
+      "[57]"
+     ],
+     [
+      "DICE-L-asp",
+      "Dexamethasone: 20 mg/m2, on days 1–4\nIfosfamide: 1200 mg/m2, IV, on days 1–3\nCisplatin: 25 mg/m2, IV, on days 1–4\nEtoposide: 60 mg/m2, on days 1–4\nL-asparaginase: 6000 U/m2, on days 6–11",
+      "[69]"
+     ],
+     [
+      "GELAD",
+      "Gemcitabine: 1000 mg/m2, IV, on day 1\nEtoposide: 60 mg/m2, IV, on days 1–3\nPegaspargase: 2000 U/m2, on day 5\nDexamethasone: 40 mg, on days 1–4",
+      "[70]"
+     ],
+     [
+      "GELOX",
+      "Gemcitabine: 1000 mg/m2, IV, on days 1, 8\nE. coli L-asparaginase: 6000 U/m2, IM, on days 1–7\nOxaliplatin: 130 mg/m2, IV, on day 1",
+      "[66]"
+     ],
+     [
+      "LVP",
+      "L-asparaginase: 6000 IU/m2, IV, on days 1–5\nVincristine: 1.4 mg/m2, IV, on day 1\nPrednisolone: 100 mg, oral, on days 1–5",
+      "[63]"
+     ],
+     [
+      "MEDA",
+      "Methotrexate: 3000 mg/m2, IV, on day 1\nEtoposide: 100 mg/m2, IV, on days 2–4\nDexamethasone: 40 mg, IV, on days 2–4\nPegaspargase: 2500 U/m2, on day 4",
+      "[74]"
+     ],
+     [
+      "MESA",
+      "Methotrexate: 1000 mg/m2, IV, on day 1\nEtoposide: 100 mg/m2, on days 2–4\nDexamethasone: 40 mg, IV, on days 2–4\nPegaspargase: 2500 U/m2, IM, on day 4",
+      "[30]"
+     ],
+     [
+      "P-GEMOX",
+      "Pegaspargase: 2500 IU/m2, IM, on day 1\nGemcitabine: 1000 mg/m2, IV, on days 1, 8\nOxaliplatin: 130 mg/m2, IV, on day 1",
+      "[67]"
+     ],
+     [
+      "SMILE",
+      "Dexamethasone: 40 mg, IV or oral, on days 2–4\nMethotrexate: 2000 mg/m2, IV, on day 1\nIfosfamide: 1500 mg/m2, IV, on days 2–4\nE. coli L-asparaginase: 6000 U/m2, IV, on days 8, 10, 12, 14, 16, 18,\nEtoposide: 100 mg/m2, IV, on days 2–4",
+      "[62]"
+     ],
+     [
+      "VIDL",
+      "Etoposide: 100 mg/m2, IV, on days 1–3\nIfosfamide: 1200 mg/m2, IV, on days 1–3\nDexamethasone: 40 mg, IV, on days 1–3\nL-asparaginase: 4000 IU/m2, IM, on days 8, 10, 12, 14, 16, 18, 20",
+      "[60]"
+     ],
+     [
+      "VIPD",
+      "Etoposide: 100 mg/m2, IV, on days 1–3\nIfosfamide: 1200 mg/m2, IV, on days 1–3\nCisplatin: 33 mg/m2, IV, on days 1–3\nDexamethasone: 40 mg, IV or oral, on days 1–4",
+      "[59]"
+     ],
+     [
+      "IV denotes intravenous administration; IM denotes intramuscular administration.",
+      "All listed doses are daily doses.",
+      null
+     ]
+    ]
+   },
+   "summary": "The table provides the components, daily doses, routes and treatment days for the principal regimens discussed in the review. An additional isolated value, 20, appears near the SMILE/VIDL entries and may be the final administration day for SMILE E. coli L-asparaginase; its exact cell assignment is uncertain."
+  },
+  {
+   "title": "Table 3. Reported outcomes with asparaginase-containing treatment for NK/T-cell lymphoma",
+   "data": {
+    "columns": [
+     "Regimens",
+     "Disease status",
+     "Stage",
+     "ORR",
+     "CR (%)",
+     "PFS",
+     "OS",
+     "References"
+    ],
+    "rows": [
+     [
+      "VIDL + RT",
+      "At initial diagnosis",
+      "I/II",
+      "90%",
+      "87",
+      "5 year: 60%",
+      "5 year: 73%",
+      "[61]"
+     ],
+     [
+      "LVP + RT",
+      "At initial diagnosis",
+      "I/II",
+      "89%",
+      "81",
+      "5 year: 64%",
+      "5 year: 64%",
+      "[64]"
+     ],
+     [
+      "GELOX + RT",
+      "At initial diagnosis",
+      "I/II",
+      "96%",
+      "74",
+      "5 year: 74%",
+      "5 year: 85%",
+      "[67]"
+     ],
+     [
+      "P-GEMOX [+ RT for stage I/II]",
+      "At initial diagnosis",
+      "I/II",
+      "94%",
+      "80",
+      "2 year: 77%",
+      "2 year: 83%",
+      "[68]"
+     ],
+     [
+      null,
+      "At initial diagnosis",
+      "I/II",
+      "94%",
+      "64",
+      "3 year: 66%",
+      "3 year: 81%",
+      "[69]"
+     ],
+     [
+      null,
+      "Following relapse or with refractory disease",
+      null,
+      "81%",
+      "52",
+      "3 year: 24%",
+      "3 year: 58%",
+      "[76]"
+     ],
+     [
+      "DICE-L-asp",
+      "At initial diagnosis",
+      "I/II",
+      "100%",
+      "91",
+      "5 year: 82%",
+      "5 year: 89%",
+      "[70]"
+     ],
+     [
+      "MESA",
+      "At initial diagnosis",
+      "I/II",
+      "92%",
+      "89",
+      "2 year: 89%",
+      "2 year: 92%",
+      "[30]"
+     ],
+     [
+      "SMILE [+ RT for stage I/II]",
+      "At initial diagnosis",
+      "I/II",
+      "90%",
+      "69",
+      null,
+      null,
+      "[73]"
+     ],
+     [
+      null,
+      null,
+      "III/IV",
+      null,
+      "54",
+      "4 year: 60%",
+      "5 year: 47%",
+      null
+     ],
+     [
+      null,
+      "Following relapse or with refractory disease",
+      null,
+      "77%",
+      "66",
+      "4 year: 68%",
+      "5 year: 52%",
+      null
+     ],
+     [
+      "DDGP",
+      "At initial diagnosis",
+      "III/IV",
+      "95%",
+      "71",
+      "1 year: 86%",
+      "1 year: 90%",
+      "[77]"
+     ],
+     [
+      "AspaMetDex",
+      "Following relapse or with refractory disease",
+      null,
+      "78%",
+      "61",
+      "2 year: 40%",
+      "2 year: 40%",
+      "[74]"
+     ],
+     [
+      "MEDA",
+      "Following relapse or with refractory disease",
+      null,
+      "77%",
+      "61",
+      "1 year: 62%",
+      "1 year: 69%",
+      "[75]"
+     ],
+     [
+      "GELAD",
+      "At initial diagnosis",
+      "I/II",
+      "94%",
+      "92",
+      "2 year: 90%",
+      "2 year: 94%",
+      "[71]"
+     ]
+    ]
+   },
+   "summary": "The cited studies report response and survival outcomes across treatment regimens, disease stages and prior-treatment settings; these entries are not a direct comparison of regimen efficacy. ORR denotes overall response rate, CR complete remission, PFS progression-free survival, OS overall survival and RT radiotherapy. The SMILE stage I/II PFS and stage III/IV ORR entries are explicitly described as unavailable. The table gives DICE-L-asp 5-year PFS as 82%, whereas the discussion describes a broader 5-year PFS range of 64 to 83% for sequential asparaginase-containing approaches. The authors caution that the claimed superiority of DDGP over SMILE in cited comparisons is probably erroneous because the SMILE cohorts had exceptionally poor outcomes."
+  }
+ ],
+ "main_conclusion": "Asparaginase-based chemotherapy combined with radiotherapy has substantially improved stage I/II NK/T-cell lymphoma outcomes, with most patients now expected to be cured, whereas stage III/IV and relapsed/refractory disease remain difficult to manage. Further genomic investigation and detailed studies of EBV-associated oncogenesis and antitumour immunity may enable treatments directed at both lymphoma cells and their microenvironment. The authors call for multicentre trials to guide mechanism-based precision treatment.",
+ "narrative_summary": "This clinical review integrates published evidence on the diagnosis, prognostication and treatment of NK/T-cell lymphomas. Initial evaluation should include PET/CT, plasma EBV DNA measurement and marrow examination with EBER ISH. Plasma, rather than whole blood, should be used to quantify EBV DNA. PINK / PINK-E is preferred for baseline prognostication, while serial plasma EBV DNA and PET/CT provide dynamic response assessment.\n\nFor stage I/II nasal disease, the recommended approach combines asparaginase-containing chemotherapy with radiotherapy. Radiotherapy alone should generally be avoided because of high systemic relapse rates, although it may be appropriate for elderly patients unable to receive chemotherapy because of poor performance and substantial comorbidity. Anthracycline-containing regimens are ineffective and should not be used. After two to three cycles and at treatment completion, the goals are undetectable plasma EBV DNA and PET/CT Deauville score ≤ 3; unsatisfactory results warrant treatment reassessment or additional therapy. Satisfactory interim findings do not justify shortening the planned six-cycle treatment.\n\nFor stage III/IV nasal disease, SMILE remains the authors’ standard; cited studies reported CR in 40–54% and 5-year OS of 47%. Non-nasal disease generally requires the same approach unless genuinely localized on PET/CT. Autologous HSCT provides no additional benefit, whereas allogeneic HSCT should be considered in suitable advanced-disease patients. Relapsed/refractory disease after modern regimens has poor outcomes. PD1/PD-L1 blockade is promising, but response predictors remain uncertain and clinical-trial investigation is recommended.",
+ "interpretation": "The authors regard asparaginase-containing treatment as the foundation of NK/T-cell lymphoma management because the multidrug resistance phenotype makes anthracycline-containing regimens ineffective. For stage I/II nasal disease, combining effective chemotherapy with radiotherapy has substantially improved outcomes, and the majority of patients can now expect cure. Advanced-stage and relapsed/refractory disease remain difficult to manage. Baseline prognostic models mainly capture disease burden and distribution, whereas serial plasma EBV DNA and PET/CT provide information about treatment response and allow prognosis to be reassessed during therapy. Autologous HSCT does not improve outcomes, while allogeneic HSCT offers a possibility of cure in selected patients but is constrained by treatment-related mortality. The authors consider PD1/PD-L1 blockade a safe and effective option in relapsed/refractory disease, although predictors of benefit remain largely unresolved. Molecular, metabolic, epigenetic, and immune-microenvironment findings suggest additional therapeutic opportunities, but many proposed targets still lack established clinical validation.",
+ "comparison_with_prior_evidence": "The review contrasts poor outcomes with CHOP followed by radiotherapy, for which a cited study reported 5-year PFS and OS of 54% and 65%, with the substantially better results reported for asparaginase-containing chemotherapy followed by radiotherapy. A retrospective study of 303 patients with stage I/II nasal disease found comparable CR, PFS, and OS with sequential treatment and concurrent chemoradiotherapy, supporting the authors' view that radiotherapy timing appears less important when chemotherapy is effective. Although prospective and retrospective DDGP comparisons reported better CR and survival than SMILE, the authors judge these comparisons seriously flawed because the SMILE cohorts had exceptionally poor outcomes; they therefore consider the apparent superiority of DDGP probably erroneous and retain SMILE as the standard for stage III/IV disease. Reported autologous HSCT outcomes did not appear better than those obtained with asparaginase-containing regimens alone, although there were no direct comparisons. Early allogeneic HSCT series reported 2-year survivals of 30–40%, whereas later studies in highly selected patients reported 5-year OS of more than 50%; treatment-related mortality remains a major concern. Anecdotal evidence suggested daratumumab activity, but a subsequent phase 2 study yielded disappointing results, with an ORR of 25% and no CR. Studies of pembrolizumab did not suggest a relationship between lymphoma-cell PD-L1 expression and response, whereas a phase II avelumab study reported such a correlation.",
+ "clinical_implications": [
+  "Occult nasal involvement can make an apparently non-nasal presentation indistinguishable from disseminated nasal lymphoma, with consequences for subtype classification and interpretation of prognosis.",
+  "Plasma EBV DNA provides a surrogate measure of lymphoma burden at diagnosis and reflects response during treatment. Whole-blood measurements are vulnerable to unpredictable interference from EBV-infected circulating memory B-cells.",
+  "PINK-E has particular clinical relevance because it adds EBV DNA, a biologically informative prognostic measure, to presentation-based risk assessment.",
+  "Undetectable plasma EBV DNA together with PET/CT showing Deauville score ≤ 3 at interim assessment identifies patients with significantly better outcomes than those with detectable EBV DNA or Deauville score > 3. Failure to attain these endpoints after treatment indicates a poor prognosis.",
+  "The radiosensitivity of NK/T-cell lymphoma supports radiotherapy in localized nasal disease, but substantial systemic relapse after radiotherapy alone makes local treatment insufficient for most patients.",
+  "When effective chemotherapy is delivered, the available evidence suggests that the timing of radiotherapy is not critical. Initial chemotherapy can improve lymphoma control and performance before radiotherapy, potentially improving tolerance.",
+  "The survival plateau at about 40% with asparaginase-containing regimens in advanced disease indicates a need for additional treatment strategies.",
+  "Allogeneic HSCT may provide cure through a putative graft-versus-lymphoma effect, but its mortality risk prevents universal use in advanced-stage or relapsed/refractory disease.",
+  "Regimens containing intermediate-dose methotrexate, such as SMILE or SMILE-like regimens, significantly reduced the risk of CNS involvement.",
+  "Relapse or refractoriness after anthracycline-containing treatment does not exclude successful salvage with asparaginase-containing regimens. After failure of contemporary non-anthracycline treatment, chemotherapy-based salvage is mostly ineffective.",
+  "Low asparagine synthetase activity renders lymphoma cells susceptible to asparaginase and could serve as a marker of response and prognosis. SLC1A1-mediated glutamine dependence provides a further biological rationale for asparaginase treatment.",
+  "EBV-associated LMP1 expression, JAK/STAT activation, and PD-L1 dysregulation provide a rationale for blocking the PD1/PD-L1 axis.",
+  "The molecular subtypes suggest possible treatment matching: immune checkpoint inhibitors for TSIM, MYC inhibitors for MB, and epigenetic modifiers for HEA. These are potential implications rather than established subtype-directed treatment standards.",
+  "Susceptibility findings involving HLADPB1, IL18RAP, and HLA-DRB1 suggest that EBV-directed treatment could be relevant, while recurrent epigenetic abnormalities suggest possible utility for epigenetic modifiers.",
+  "Preliminary immune-microenvironment classifications may help explain differences in response to PD1 blockade, but their predictive role remains uncertain.",
+  "Autologous EBV-specific CTL has shown activity, but logistical demands, a production failure rate of 32%, and product availability after about 25 days restrict its clinical usefulness."
+ ],
+ "practice_implications": [
+  "Apply WHO diagnostic requirements: in addition to appropriate histopathology, NK/T-cell lymphoma must be EBV+ and express CD56 or cytotoxic molecules. If both CD56 and cytotoxic molecules are absent, classify the disease as EBV+ peripheral T-cell lymphoma.",
+  "Distinguish NK/T-cell lymphoma from plasmacytoid dendritic neoplasms, NK-cell lymphomatoid gastropathy/NK-cell enteropathy, chronic lymphoproliferative disorder of NK-cells, and the exceptionally reported EBV-negative aggressive leukaemia/lymphoma of putative NK-cell origin.",
+  "At diagnosis, assess disease with PET/CT, quantify plasma EBV DNA, and examine bone marrow using EBER ISH. Haemophagocytosis alone should not be interpreted as evidence of marrow infiltration.",
+  "Use PET/CT as the standard and most accurate radiological staging method. Reclassify an apparently non-nasal case as disseminated nasal disease if PET/CT identifies occult nasal involvement.",
+  "Use plasma rather than whole blood for EBV DNA quantification; whole blood should not be used for this purpose.",
+  "Prefer PINK / PINK-E for initial prognostic assessment. Risk stratification may guide assignment to different asparaginase-containing regimens within protocols or trials.",
+  "Monitor plasma EBV DNA serially and perform interim PET/CT after two to three cycles. Aim for undetectable plasma EBV DNA and Deauville score ≤ 3.",
+  "Do not shorten planned therapy solely because interim findings are satisfactory, since supporting data are lacking; continue the conventional six-cycle approach. Unsatisfactory interim findings warrant protocol- or trial-directed treatment alteration or intensification.",
+  "At completion of therapy, aim for undetectable plasma EBV DNA and PET/CT with Deauville score ≤ 3. If these goals are not reached, consider salvage treatment because further treatment is needed to improve outcome.",
+  "Continue plasma EBV DNA monitoring during follow-up. Surveillance PET/CT is unnecessary while EBV DNA remains undetectable.",
+  "For stage I/II nasal disease, combine asparaginase-containing chemotherapy with involved field radiotherapy. Sequential treatment is used in most centres; concurrent treatment is difficult to organize and can cause serious mucosal and systemic toxicity, particularly in elderly patients.",
+  "Do not use radiotherapy alone for stage I/II disease except when an elderly patient's poor performance and substantial comorbidities preclude chemotherapy. Radiotherapy doses below 50 Gy are associated with more locoregional relapse.",
+  "For stage III/IV nasal disease, use asparaginase-containing regimens and avoid CHOP or CHOP-like anthracycline-containing treatment. The authors retain SMILE as the current standard.",
+  "Generally avoid frontline autologous HSCT in nasal NK/T-cell lymphoma because it does not provide additional outcome benefit.",
+  "Treat non-nasal disease using the approach for stage III/IV nasal lymphoma unless PET/CT establishes genuinely localized disease, an uncommon situation.",
+  "In aggressive NK/T-cell leukaemia/lymphoma, provide intensive supportive care and begin an asparaginase-containing regimen as soon as feasible. The authors regard allogeneic HSCT as necessary for a possibility of survival.",
+  "Use SMILE or SMILE-like regimens in patients with high PINK / PINK-E scores or disseminated non-nasal disease because these features increase CNS risk.",
+  "Evaluate patients with stage III/IV nasal disease, non-nasal disease of any stage, or aggressive NK-cell leukaemia/lymphoma for additional treatment even after molecular or radiological remission. Consider allogeneic HSCT in suitable patients.",
+  "Offer asparaginase-containing salvage to patients whose disease relapses after or is refractory to anthracycline-containing treatment.",
+  "Consider patients with relapsed/refractory disease after non-anthracycline treatment for clinical trials of novel therapies.",
+  "Continue evaluating immune checkpoint inhibition in clinical trials because determinants of response remain largely undefined."
+ ],
+ "limitations": [
+  "The evidence for combining and sequencing chemotherapy and radiotherapy in stage I/II nasal disease lacks prospective randomized comparisons.",
+  "The authors consider studies classifying disease as non-nasal without PET/CT unreliable because occult nasal involvement may have been missed.",
+  "CA staging and NRI scoring depend partly on a subjective and insufficiently defined assessment of local invasion, and their development without PET/CT makes non-nasal classification uncertain.",
+  "The prognostic model based on seven single-nucleotide polymorphisms has limited routine applicability because its biological relationship to response and prognosis is unclear and testing is not readily available.",
+  "Presentation-based prognostic models do not assess response and therefore cannot guide treatment dynamically.",
+  "Most studies of alternative asparaginase-containing regimens for newly diagnosed stage III/IV disease provide only short-term follow-up, leaving long-term outcomes unclear. Comparative efficacy is not established.",
+  "The reported DDGP versus SMILE comparisons are seriously compromised by exceptionally poor outcomes in their SMILE cohorts.",
+  "The comparison between autologous HSCT and asparaginase-containing therapy alone is indirect rather than based on a direct comparative study.",
+  "Allogeneic HSCT has not been evaluated in a randomized trial. Published cohorts include heterogeneous prior treatments and HSC sources or highly selected patients, and substantial treatment-related mortality limits broader use.",
+  "Evidence supporting allogeneic HSCT consolidation remains anecdotal, with limited information on HSC source and optimal conditioning.",
+  "The relationship of exceptionally reported EBV-negative aggressive leukaemia/lymphoma of putative NK-cell origin to NK/T-cell lymphoma is uncertain because very few cases have been described.",
+  "Formal studies of brentuximab vedotin in NK/T-cell lymphoma have not been conducted.",
+  "Too few NK/T-cell lymphoma cases have received pralatrexate or romidepsin to establish their efficacy.",
+  "The rarity of NK/T-cell lymphoma, including in higher-prevalence regions, creates a need for multicentre clinical investigation."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "What is the optimal sequencing or combination of chemotherapy and radiotherapy for stage I/II nasal disease?",
+  "Can pre-planned treatment safely be shortened when interim plasma EBV DNA and PET/CT findings are satisfactory?",
+  "How do the available asparaginase-containing regimens compare in efficacy and long-term outcomes in advanced disease?",
+  "Which patients benefit most from allogeneic HSCT, and which HSC sources and conditioning regimens are optimal?",
+  "Which factors reliably predict response to PD1/PD-L1 blockade, and how useful are PD-L1 expression and immune-microenvironment subtypes for this purpose?",
+  "Which recurrent molecular alterations are driver events that can be successfully targeted therapeutically?",
+  "Are the rare EBV-negative aggressive leukaemia/lymphoma cases of putative NK-cell origin related to NK/T-cell lymphoma?",
+  "What is the efficacy of brentuximab vedotin, pralatrexate, and romidepsin in NK/T-cell lymphoma?"
+ ],
+ "future_directions": [
+  "Conduct prospective research to clarify additional treatment and allogeneic HSCT strategies in advanced nasal disease, non-nasal disease, and aggressive NK-cell leukaemia/lymphoma.",
+  "Study immune checkpoint inhibitors in clinical trials and evaluate combinations with chemotherapy or other novel treatments.",
+  "Investigate recurrent mutations and signalling abnormalities to identify therapeutically actionable driver events.",
+  "Explore EBV-directed treatment, epigenetic modifiers, and interventions addressing SLC1A1-mediated glutamine dependence.",
+  "Evaluate whether molecular and immune-microenvironment classifications can guide treatment selection.",
+  "Combine genomic investigation with single-cell studies of EBV-associated oncogenesis and antitumour immunity to develop approaches targeting both lymphoma cells and their microenvironment.",
+  "Establish multicentre clinical trials to support mechanism-based treatment development in precision medicine."
+ ],
+ "main_findings": [
+  {
+   "description": "In a retrospective comparison of stage I/II nasal disease, IMRT with or without chemotherapy produced significantly better survival than 3-dimensional conformal radiotherapy.",
+   "metric": "5-year PFS; 5-year OS",
+   "value": "PFS: 68.9% vs. 58.2%; OS: 75.9% vs. 67.6%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Results from the cited retrospective analysis [55]; values are ordered as IMRT versus 3-dimensional conformal radiotherapy."
+  },
+  {
+   "description": "Studies of concurrent DeVIC and radiotherapy reported high response rates and sustained survival in stage I/II disease.",
+   "metric": "ORR; CR; 5-year PFS; 5-year OS",
+   "value": "ORR: 78–89%; CR: 75–82%; 5-year PFS: 61–67%; 5-year OS: 72–73%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "DeVIC + 50 Gy radiotherapy in cited studies [57, 58]."
+  },
+  {
+   "description": "Concurrent VIPD and radiotherapy achieved substantial response and survival rates in stage I/II disease.",
+   "metric": "ORR; CR; 3-year PFS; 3-year OS",
+   "value": "ORR: 83.3%; CR: 80%; 3-year PFS: 65%; 3-year OS: 86%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "VIPD + 40 Gy radiotherapy in cited study [59]."
+  },
+  {
+   "description": "Concurrent VIDL and radiotherapy yielded outcomes described as comparable to the other concurrent regimens.",
+   "metric": "ORR; CR; 5-year PFS; 5-year OS",
+   "value": "ORR: 90%; CR: 87%; 5-year PFS: 60%; 5-year OS: 73%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "VIDL + 40 Gy radiotherapy for stage I/II disease, attributed to [60] in the narrative; Table 3 lists these outcomes for newly diagnosed stage I/II disease under [61]."
+  },
+  {
+   "description": "CHOP followed by radiotherapy was associated with poor long-term outcomes.",
+   "metric": "5-year PFS; 5-year OS",
+   "value": "PFS: 54%; OS: 65%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Sequential treatment of stage I/II nasal NK/T-cell lymphoma in cited study [61]."
+  },
+  {
+   "description": "The review describes substantially better outcomes when asparaginase-containing chemotherapy is followed by radiotherapy.",
+   "metric": "ORR; CR; 5-year PFS",
+   "value": "ORR: 90–100%; CR: 74–91%; 5-year PFS: 64 to 83%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Narrative summary of cited stage I/II studies using SMILE, LVP, GELOX, P-GEMOX, DICE-L-asp, MESA, or GELAD. The narrative ranges do not encompass every individual result listed in Table 3."
+  },
+  {
+   "description": "Sequential chemotherapy and radiotherapy produced CR, PFS, and OS comparable to concurrent chemoradiotherapy, whether or not subsequent consolidation chemotherapy was given.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Retrospective analysis of 303 patients with stage I/II nasal NK/T-cell lymphoma [71]. The authors interpret this as suggesting that radiotherapy timing is not critical when chemotherapy is effective."
+  },
+  {
+   "description": "LVP with radiotherapy achieved durable disease control in newly diagnosed stage I/II disease.",
+   "metric": "ORR; CR; 5-year PFS; 5-year OS",
+   "value": "ORR: 89%; CR: 81%; 5-year PFS: 64%; 5-year OS: 64%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, LVP + RT, cited study [64]."
+  },
+  {
+   "description": "GELOX with radiotherapy achieved high response and survival rates in newly diagnosed stage I/II disease.",
+   "metric": "ORR; CR; 5-year PFS; 5-year OS",
+   "value": "ORR: 96%; CR: 74%; 5-year PFS: 74%; 5-year OS: 85%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, GELOX + RT, cited study [67]."
+  },
+  {
+   "description": "One P-GEMOX series reported high response rates and favorable survival in newly diagnosed stage I/II disease.",
+   "metric": "ORR; CR; 2-year PFS; 2-year OS",
+   "value": "ORR: 94%; CR: 80%; 2-year PFS: 77%; 2-year OS: 83%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, P-GEMOX with RT for stage I/II, cited study [68]."
+  },
+  {
+   "description": "Another P-GEMOX series reported a lower CR rate despite the same ORR in newly diagnosed stage I/II disease.",
+   "metric": "ORR; CR; 3-year PFS; 3-year OS",
+   "value": "ORR: 94%; CR: 64%; 3-year PFS: 66%; 3-year OS: 81%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, continuation of the P-GEMOX group with RT for stage I/II, cited study [69]."
+  },
+  {
+   "description": "P-GEMOX showed activity in relapsed/refractory disease, although long-term PFS was limited.",
+   "metric": "ORR; CR; 3-year PFS; 3-year OS",
+   "value": "ORR: 81%; CR: 52%; 3-year PFS: 24%; 3-year OS: 58%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, relapsed/refractory row within the P-GEMOX group, cited study [76]."
+  },
+  {
+   "description": "DICE-L-asp achieved responses in all patients in the cited newly diagnosed stage I/II series.",
+   "metric": "ORR; CR; 5-year PFS; 5-year OS",
+   "value": "ORR: 100%; CR: 91%; 5-year PFS: 82%; 5-year OS: 89%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, cited study [70]."
+  },
+  {
+   "description": "MESA produced high response and survival rates in newly diagnosed stage I/II disease.",
+   "metric": "ORR; CR; 2-year PFS; 2-year OS",
+   "value": "ORR: 92%; CR: 89%; 2-year PFS: 89%; 2-year OS: 92%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, cited study [30]."
+  },
+  {
+   "description": "SMILE with radiotherapy was active in newly diagnosed stage I/II disease.",
+   "metric": "ORR; CR",
+   "value": "ORR: 90%; CR: 69%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, SMILE with RT for stage I/II, cited study [73]."
+  },
+  {
+   "description": "The stage III/IV SMILE row reports substantial remission and long-term survival.",
+   "metric": "CR; 4-year PFS; 5-year OS",
+   "value": "CR: 54%; 4-year PFS: 60%; 5-year OS: 47%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, stage III/IV row in the SMILE group."
+  },
+  {
+   "description": "SMILE retained activity in relapsed/refractory disease.",
+   "metric": "ORR; CR; 4-year PFS; 5-year OS",
+   "value": "ORR: 77%; CR: 66%; 4-year PFS: 68%; 5-year OS: 52%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, relapsed/refractory row in the SMILE group."
+  },
+  {
+   "description": "DDGP achieved high response rates and short-term survival in newly diagnosed stage III/IV disease.",
+   "metric": "ORR; CR; 1-year PFS; 1-year OS",
+   "value": "ORR: 95%; CR: 71%; 1-year PFS: 86%; 1-year OS: 90%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, cited study [77]."
+  },
+  {
+   "description": "AspaMetDex demonstrated salvage activity in relapsed/refractory disease.",
+   "metric": "ORR; CR; 2-year PFS; 2-year OS",
+   "value": "ORR: 78%; CR: 61%; 2-year PFS: 40%; 2-year OS: 40%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, cited study [74]."
+  },
+  {
+   "description": "MEDA demonstrated salvage activity in relapsed/refractory disease.",
+   "metric": "ORR; CR; 1-year PFS; 1-year OS",
+   "value": "ORR: 77%; CR: 61%; 1-year PFS: 62%; 1-year OS: 69%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, cited study [75]."
+  },
+  {
+   "description": "GELAD produced high response and survival rates in newly diagnosed stage I/II disease.",
+   "metric": "ORR; CR; 2-year PFS; 2-year OS",
+   "value": "ORR: 94%; CR: 92%; 2-year PFS: 90%; 2-year OS: 94%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3, cited study [71]."
+  },
+  {
+   "description": "The narrative reports that SMILE induced CR in a substantial proportion of newly diagnosed stage III/IV patients, but long-term survival remained limited.",
+   "metric": "CR; 5-year OS",
+   "value": "CR: 40–54%; 5-year OS: 47%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Narrative summary of cited study [72]."
+  },
+  {
+   "description": "AspaMetDex, MEDA, and P-GEMOX produced variable but broadly comparable results in newly diagnosed stage III/IV disease; relative efficacy remained undefined.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review notes mainly short-term follow-up and no comparisons among these regimens."
+  },
+  {
+   "description": "Prospective and retrospective comparisons claimed better CR and survival with DDGP than SMILE, but the review considers the apparent advantage probably erroneous because the SMILE groups had exceptionally poor outcomes.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Critical interpretation by the review authors of cited studies [76, 77], rather than acceptance of DDGP superiority."
+  },
+  {
+   "description": "Despite the activity of asparaginase-containing regimens, survival curves in stage III/IV disease leveled off at a limited proportion of patients.",
+   "metric": "Survival plateau",
+   "value": "about 40%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Narrative synthesis supporting the authors' view that additional treatment is needed."
+  },
+  {
+   "description": "Frontline autologous HSCT increased CR rates in a retrospective analysis, but survival did not appear better than that achieved with asparaginase-containing regimens alone.",
+   "metric": "Post-HSCT CR; 3-year PFS; 3-year OS",
+   "value": "Stage I/II: CR 90%, PFS 65%, OS 68%; stage III/IV: CR 65.5%, PFS 40%, OS 52%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited retrospective analysis [79]. The comparison with chemotherapy alone was indirect."
+  },
+  {
+   "description": "In a phase II study, fewer than half of stage III/IV patients who underwent autologous HSCT after VIDL remained in remission at short follow-up.",
+   "metric": "Proportion remaining in remission",
+   "value": "47%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Median follow-up: 31 months; cited study [80]."
+  },
+  {
+   "description": "An early retrospective allogeneic HSCT series reported limited survival.",
+   "metric": "2-year survival",
+   "value": "30–40%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited study [81], with heterogeneous prior therapies and variable HSC sources."
+  },
+  {
+   "description": "Later allogeneic HSCT studies reported longer survival in highly selected patients with advanced-stage or relapsed/refractory disease.",
+   "metric": "5-year OS",
+   "value": "more than 50%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited studies [82, 83]; the review emphasizes selection and high treatment-related mortality."
+  },
+  {
+   "description": "Cutaneous NK/T-cell lymphoma had poor reported survival and was rarely localized at presentation.",
+   "metric": "5-year OS",
+   "value": "25%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited study [84]. The review cautions that many historical non-nasal cases were not staged with PET/CT and could have represented disseminated nasal disease."
+  },
+  {
+   "description": "Gastrointestinal NK/T-cell lymphoma was associated with very short survival.",
+   "metric": "Median OS",
+   "value": "< 8 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited study [85]; most patients had advanced disease and B-symptoms at presentation."
+  },
+  {
+   "description": "Relapsed/refractory disease in the non-anthracycline treatment era had poor outcomes.",
+   "metric": "Median PFS; median OS",
+   "value": "PFS: 4.1 months; OS: 6.4 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited study [87]; the review describes further chemotherapy as mostly ineffective in this setting."
+  },
+  {
+   "description": "The first pembrolizumab series reported responses in every treated patient, with most achieving CR.",
+   "metric": "ORR; CR count",
+   "value": "ORR: 100%; CR: five patients",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "five patients achieved CR",
+   "context": "Seven patients with relapsed/refractory NK/T-cell lymphoma after failure of asparaginase-based regimens and allogeneic HSCT; CR occurred after a median of seven cycles [88]."
+  },
+  {
+   "description": "A separate pembrolizumab study documented responses in four patients and CR in two.",
+   "metric": "Response count; CR count; remission persistence",
+   "value": "four of seven patients responded; two cases of CR; one patient remained in remission after eighteen cycles",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "four responses; two cases of CR",
+   "context": "Relapsed/refractory disease in cited study [89]."
+  },
+  {
+   "description": "Low-dose nivolumab produced responses in all treated patients in a small report.",
+   "metric": "Response count; continuous CR",
+   "value": "all three treated patients responded; one remained in continuous CR after nine cycles",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "three responses",
+   "context": "Relapsed/refractory NK/T-cell lymphoma, cited study [90]."
+  },
+  {
+   "description": "Sintilimab demonstrated activity and favorable reported survival in relapsed/refractory disease.",
+   "metric": "ORR; 2-year OS",
+   "value": "ORR: 67.9%; 2-year OS: 78.6%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Study of 28 patients [91]."
+  },
+  {
+   "description": "A prospective phase II avelumab study documented responses, including durable responses in a subset.",
+   "metric": "ORR; CR; durable response count",
+   "value": "ORR: 38%; CR: 24%; five patients had a durable response after a median of eighteen cycles",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "five durable responses",
+   "context": "Relapsed/refractory disease; outcomes attributed to [92] in the review."
+  },
+  {
+   "description": "Case reports described efficacy of brentuximab vedotin in relapsed/refractory NK/T-cell lymphoma.",
+   "metric": "Reported patient count",
+   "value": "two patients",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited reports [93, 94]; formal studies of BV in this lymphoma had not been conducted."
+  },
+  {
+   "description": "Although anecdotal evidence suggested daratumumab activity, a formal phase 2 study showed limited responses and no CR.",
+   "metric": "ORR; CR",
+   "value": "ORR: 25%; no CR",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "no CR",
+   "context": "Anecdotal report [95] contrasted with the phase 2 study in relapsed/refractory patients [96]."
+  },
+  {
+   "description": "Autologous EBV-specific CTL therapy showed activity in a phase 2 study, but production and delivery limitations restricted its clinical practicality.",
+   "metric": "Successful product generation; ORR; CR; median PFS; production failure rate; product availability",
+   "value": "Successful generation: 32/47 cases; fifteen patients received treatment; ORR: 50%; CR: 30%; median PFS: 12.3 months; production failure rate: 32%; product availability: about 25 days",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Relapsed NK/T-cell lymphoma, cited study [97]; logistical complexity was an additional limitation."
+  },
+  {
+   "description": "Chidamide showed modest response activity across three studies of relapsed/refractory disease.",
+   "metric": "ORR; CR",
+   "value": "ORR: 38%; CR: 16%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Three cited studies involving 115 cases [98–100]."
+  },
+  {
+   "description": "Alisertib produced a partial response in only one of the treated NK/T-cell lymphoma cases.",
+   "metric": "Partial response",
+   "value": "one case (20%)",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "one partial response",
+   "context": "Five relapsed/refractory cases treated within two studies [101, 102]."
+  },
+  {
+   "description": "The efficacy of pralatrexate and romidepsin in NK/T-cell lymphoma could not be established because too few cases had been treated.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Review assessment of evidence cited under [103]."
+  },
+  {
+   "description": "An illustrated nasal lymphoma case showed rapid disappearance of orbital swelling and scabbing after starting SMILE.",
+   "metric": "Time to illustrated clinical improvement",
+   "value": "about two weeks",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Figure 1: the same patient initially had right orbital invasion and extensive hard-palate necrosis and destruction; improvement followed commencement of the first SMILE cycle."
+  },
+  {
+   "description": "An illustrated case with extensive cutaneous disease had complete healing of skin lesions after initial asparaginase-containing treatment.",
+   "metric": "Treatment exposure before illustrated response",
+   "value": "the first cycle",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Figure 1: no obvious nasopharyngeal lesion was seen on examination, but blind biopsies demonstrated nasopharyngeal involvement, making the case indistinguishable from nasal lymphoma with widespread cutaneous metastases."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": "The cited allogeneic HSCT studies reported high treatment-related mortality, which the review identifies as a barrier to recommending this treatment for every patient with advanced-stage or relapsed/refractory disease.",
+  "notable_adverse_events": [
+   "Concurrent chemoradiotherapy was associated with serious mucosal and systemic toxicity and poor tolerability, particularly in elderly patients.",
+   "IMRT reduced radiation exposure to surrounding normal tissues while maintaining good coverage of the tumour target."
+  ]
+ },
+ "subgroup_analyses": [
+  "A preliminary immune-microenvironment analysis reported responses to PD1 blockade in 1/1 of the immune tolerance group, 3/5 in the immune evasion groups, and 0/5 in the immune-silenced group [29]. The authors describe a possible relationship rather than an established predictive effect.",
+  "At interim assessment after two to three treatment cycles, patients with undetectable plasma EBV DNA and PET/CT Deauville score≤ 3 had significantly better outcomes than those with detectable EBV DNA or Deauville score> 3 [39, 47].",
+  "Detectable circulating EBV DNA and PET/CT Deauville score of > 3 at treatment completion predicted worse long-term prognosis [40].",
+  "Pembrolizumab studies did not appear to show a relationship between lymphoma-cell PD-L1 expression and treatment response [33, 88, 89], whereas the avelumab study reported a correlation between PD-L1 expression and response [92].",
+  "In the retrospective frontline autologous HSCT analysis [79], stage I/II patients had post-transplant CR of 90%, 3-year PFS of 65%, and 3-year OS of 68%; stage III/IV patients had post-transplant CR of 65.5%, 3-year PFS of 40%, and 3-year OS of 52%."
+ ],
+ "secondary_results": [
+  "Cited studies associated radiotherapy doses below 50 Gy with more locoregional relapses [8, 44, 53]. Radiotherapy alone in stage I/II disease was associated with high systemic relapse rates.",
+  "Intermediate-dose methotrexate-containing regimens, including SMILE or SMILE-like regimens, significantly reduced CNS involvement risk [86]. High PINK/PINK-E scores and disseminated non-nasal disease were identified as CNS-risk factors.",
+  "CNS disease was exceptionally uncommon in stage I/II nasal lymphoma but occurred occasionally in stage III/IV nasal, non-nasal, and aggressive NK/T-cell leukaemia/lymphoma [86].",
+  "Before effective treatment became available, survival in aggressive NK/T-cell leukaemia/lymphoma was measured in weeks [5, 7].",
+  "The TSIM molecular subtype represented about 55% of cases and featured TP53 and JAK-STAT pathway mutations, amplification of 9p24.1/JAK2, 17q21.2/STAT3/5B/5A, and 9p24.1/PDL1/2, and 6q21 deletion. It showed predominantly NK-cell gene expression, JAK/STAT activation, PD-L1/2 overexpression, and genomic instability [16].",
+  "The MB subtype represented about 18% of cases and featured MGA mutation and LOH at 1p22.1/BRDT. Its expression pattern lay between NK-cells and T-cells; MGA mutations were linked to MYC overexpression, and the combination with BRDT LOH activated MAPK, NOTCH, and WNT pathways [16].",
+  "The HEA subtype represented about 27% of cases and featured HDAC9, EP300, and ARID1A mutations, a predominantly T-cell expression profile, DAXX overexpression, and NF-κB and TCR pathway activation [16].",
+  "RNA-seq and immunohistochemical studies characterized TSIM, MB, and HEA by overexpression of PD-L1, MYC, and DAXX, respectively. Proposed subtype-directed treatments remained potential implications rather than demonstrated clinical benefits.",
+  "An analysis combining nanostring with FoxP3, PD-L1, and CD68 immunohistochemistry identified immune tolerance, immune evasion-A, immune evasion-B, and immune silenced microenvironment groups [29].",
+  "Genome-wide association studies conducted predominantly in Asian patients identified HLADPB1, IL18RAP, and HLA-DRB1 susceptibility loci. Associated amino-acid changes could alter immune responses to EBV and contribute to lymphoma susceptibility [22, 23].",
+  "Chromosome 6q21–25 deletion was recurrent and caused loss of putative tumour suppressor genes. Genomic studies also found chromosomal gains and losses affecting cellular processes, signalling, and immune functions [7, 13–16].",
+  "Next-generation sequencing identified recurrent mutations affecting RNA helicases, tumour suppressors, JAKSTAT pathway genes, epigenetic modifiers, and other oncogenes [16, 20, 21].",
+  "Non-coding RNA abnormalities were associated with gene deregulation that might produce epigenetic changes, tumour-suppressor downregulation, and abnormal p-STAT3 expression [17–19].",
+  "Studies consistently found promoter hypermethylation in genes related to tumour suppression, apoptosis, inflammation, and metabolism [25, 26].",
+  "Metabolomic profiling frequently showed low asparagine synthetase activity with increased serum alanine, aspartic acid, glutamine, and succinic acid [30]. Low asparagine synthetase rendered lymphoma cells susceptible to asparaginase and was proposed as a possible response and prognostic biomarker [31].",
+  "Combined serum metabolomic and paired tumour RNA-seq analysis identified EAAT3, encoded by SLC1A1, as an extracellular glutamine transporter. Increased uptake and glutathione metabolic flux promoted glutamine addiction; SLC1A1 overexpression also reduced PD-L1 expression [32].",
+  "LMP1 and JAK/STAT activation acted on the PD-L1 enhancer and promoter, increasing expression and impairing immune surveillance through PD1. Structural rearrangements disrupting the PD-L1 3’-UTR appeared to intensify this immune-escape process [33].",
+  "NK-cells expressed high P-glycoprotein levels and exhibited an MDR phenotype, accounting for the ineffectiveness of anthracycline-containing regimens. Asparaginase induced NK-cell apoptosis in vitro and also showed single-agent activity in relapsed/refractory lymphoma [2, 7, 48, 49].",
+  "Baseline plasma EBV DNA reflected lymphoma burden and had prognostic significance; serial measurements during therapy reflected response and could also predict prognosis [36–40]. Whole-blood measurements were vulnerable to unpredictable error from potentially EBV-infected circulating memory B-cells.",
+  "The IPI retained utility with conventional anthracycline-containing treatment, and Korean-IPI was developed in the same treatment setting. Both appeared to retain some prognostic significance with non-anthracycline regimens but were superseded by newer models.",
+  "PINK, developed for non-anthracycline treatment, used age > 60 years, stage III/IV disease, distant lymph-node involvement, and non-nasal subtype as adverse factors. PINK-E additionally included detectable baseline EBV DNA and was considered particularly useful [46].",
+  "A score using seven single nucleotide polymorphisms was reported to predict prognosis, but the review considered its routine clinical value limited because its biological basis was unclear and testing was not readily available [45].",
+  "The authors summarize that the majority of patients with stage I/II disease can expect cure with asparaginase-based chemotherapy plus radiotherapy, while advanced-stage and relapsed/refractory disease remain difficult to treat.",
+  "An illustrated upper aerodigestive tract case had marked subglottic PET/CT hypermetabolism and severe laryngeal narrowing, producing nearly fatal airway obstruction that required emergency tracheostomy."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "NK/T-cell lymphoma",
+   "context": "Aggressive, predominantly extranodal malignancy addressed throughout the review."
+  },
+  {
+   "name": "nasal NK/T-cell lymphoma",
+   "context": "Clinical subtype involving the nasal region and upper aerodigestive tract; treatment depends on stage."
+  },
+  {
+   "name": "non-nasal NK/T-cell lymphoma",
+   "context": "Clinical subtype presenting outside the nasal region; occult nasal disease must be excluded before assigning this designation."
+  },
+  {
+   "name": "aggressive NK-cell leukaemia",
+   "context": "WHO designation for the disseminated presentation discussed clinically as aggressive leukaemia/lymphoma."
+  },
+  {
+   "name": "cutaneous NK/T-cell lymphomas",
+   "context": "Usually present with regional nodal or distant organ spread rather than isolated skin disease."
+  },
+  {
+   "name": "Gastrointestinal NK/T-cell lymphomas",
+   "context": "Often present with advanced disease and B-symptoms; obstruction and perforation can delay treatment."
+  },
+  {
+   "name": "relapsed/refractory NK/T-cell lymphoma",
+   "context": "Setting in which novel immunotherapies, cellular therapies, and targeted drugs are discussed."
+  },
+  {
+   "name": "Epstein–Barr virus (EBV) infection",
+   "context": "Present in lymphoma cells and central to the diagnostic and pathogenetic discussion."
+  },
+  {
+   "name": "EBV+ peripheral T-cell lymphoma",
+   "context": "Diagnostic designation when an EBV-positive lymphoma lacks both CD56 and cytotoxic molecules."
+  },
+  {
+   "name": "Plasmacytoid dendritic neoplasms",
+   "context": "Cutaneous CD56-positive neoplasms distinguished from NK/T-cell lymphoma by absence of CD3, cytotoxic molecules, and EBV."
+  },
+  {
+   "name": "NK-cell lymphomatoid gastropathy/NK-cell enteropathy",
+   "context": "Rare, EBV-negative, self-limiting gastrointestinal NK-cell proliferation considered in the differential diagnosis."
+  },
+  {
+   "name": "Chronic lymphoproliferative disorder of NK-cells",
+   "context": "Uncommon EBV-negative disorder whose reactive or neoplastic nature remains uncertain."
+  },
+  {
+   "name": "EBV-negative aggressive leukaemia/lymphoma",
+   "context": "Exceptionally reported putative NK-cell malignancy with an uncertain relationship to NK/T-cell lymphoma."
+  },
+  {
+   "name": "high-grade B-cell lymphomas",
+   "context": "Diseases for which conventional anthracycline-containing regimens were designed, unlike multidrug-resistant NK/T-cell lymphoma."
+  },
+  {
+   "name": "T-cell lymphomas",
+   "context": "Broader disease group in which pralatrexate and romidepsin are approved, although their efficacy in NK/T-cell lymphoma remains undefined."
+  },
+  {
+   "name": "haemophagocytosis",
+   "context": "May occur in marrow aspirates but does not by itself establish lymphomatous marrow involvement."
+  },
+  {
+   "name": "hepatosplenomegaly",
+   "context": "Possible manifestation of disseminated aggressive leukaemia/lymphoma."
+  },
+  {
+   "name": "lymphadenopathy",
+   "context": "Possible presentation feature of disseminated disease."
+  },
+  {
+   "name": "bone marrow involvement",
+   "context": "Feature of disseminated disease best established by EBER ISH on trephine biopsy."
+  },
+  {
+   "name": "Central nervous system (CNS) involvement",
+   "context": "Exceptionally rare in stage I/II nasal disease but occasionally encountered in advanced nasal, non-nasal, and aggressive leukaemic presentations."
+  },
+  {
+   "name": "B-symptoms",
+   "context": "Frequently accompany advanced gastrointestinal presentations."
+  },
+  {
+   "name": "bowel obstruction",
+   "context": "Complication that may delay treatment of gastrointestinal disease."
+  },
+  {
+   "name": "perforation",
+   "context": "Gastrointestinal complication that may delay lymphoma treatment."
+  },
+  {
+   "name": "airway obstruction",
+   "context": "Nearly fatal complication of subglottic involvement in an illustrated case, requiring emergency tracheostomy."
+  },
+  {
+   "name": "necrosis",
+   "context": "Extensive local tissue destruction is illustrated in nasal disease with hard-palate involvement."
+  },
+  {
+   "name": "lethal midline granuloma",
+   "context": "Historical designation associated with destructive midline disease and communication between the nasal and oral cavities."
+  },
+  {
+   "name": "polymorphic reticulosis",
+   "context": "Historical terminology used for lymphomas now discussed as NK/T-cell lymphoma."
+  },
+  {
+   "name": "angiocentric T-cell lymphoma",
+   "context": "Historical terminology used before the current NK/T-cell lymphoma designation."
+  },
+  {
+   "name": "multidrug resistance (MDR) phenotype",
+   "context": "Explains the ineffectiveness of conventional anthracycline-containing regimens."
+  },
+  {
+   "name": "locoregional relapses",
+   "context": "More frequent after radiotherapy doses below 50 Gy in cited studies."
+  },
+  {
+   "name": "systemic relapse",
+   "context": "Important limitation of radiotherapy used without chemotherapy."
+  },
+  {
+   "name": "mucosal and systemic toxicity",
+   "context": "Serious adverse effects contributing to poor tolerance of concurrent chemoradiotherapy, particularly in elderly patients."
+  },
+  {
+   "name": "treatment-related mortality",
+   "context": "Major barrier to recommending allogeneic HSCT for every patient with advanced or relapsed/refractory disease."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "asparaginase",
+   "mechanism": "Induces NK-cell apoptosis in vitro; low asparagine synthetase activity creates susceptibility, and treatment can target SLC1A1-mediated glutamine addiction.",
+   "context": "Central component of effective regimens across disease stages and a salvage option after anthracycline-containing treatment."
+  },
+  {
+   "name": "L-asparaginase",
+   "mechanism": null,
+   "context": "Asparaginase preparation included in several treatment schedules, including AspaMetDex, GELOX, LVP, SMILE, and VIDL."
+  },
+  {
+   "name": "pegaspargase",
+   "mechanism": null,
+   "context": "Pegylated asparaginase preparation used in several reviewed combination regimens."
+  },
+  {
+   "name": "anthracycline-containing regimens",
+   "mechanism": "Depend on drug susceptibility compromised by the P-glycoprotein-associated MDR phenotype.",
+   "context": "Ineffective in NK/T-cell lymphoma and should not be used for stage III/IV nasal disease."
+  },
+  {
+   "name": "CHOP",
+   "mechanism": null,
+   "context": "Conventional anthracycline-containing regimen considered ineffective for NK/T-cell lymphoma."
+  },
+  {
+   "name": "cyclophosphamide",
+   "mechanism": null,
+   "context": "Component of CHOP."
+  },
+  {
+   "name": "adriamycin",
+   "mechanism": null,
+   "context": "Component of CHOP."
+  },
+  {
+   "name": "vincristine",
+   "mechanism": null,
+   "context": "Component of CHOP and LVP."
+  },
+  {
+   "name": "prednisolone",
+   "mechanism": null,
+   "context": "Component of CHOP and LVP."
+  },
+  {
+   "name": "AspaMetDex",
+   "mechanism": null,
+   "context": "Asparaginase-containing regimen used in relapsed/refractory disease and also discussed for newly diagnosed advanced disease."
+  },
+  {
+   "name": "DDGP",
+   "mechanism": null,
+   "context": "Asparaginase-containing regimen whose reported superiority over SMILE is questioned because the comparative studies were seriously flawed."
+  },
+  {
+   "name": "DeVIC",
+   "mechanism": null,
+   "context": "Regimen evaluated with concurrent radiotherapy for stage I/II disease."
+  },
+  {
+   "name": "DICE-L-asp",
+   "mechanism": null,
+   "context": "Asparaginase-containing regimen used with subsequent radiotherapy in stage I/II nasal disease."
+  },
+  {
+   "name": "GELAD",
+   "mechanism": null,
+   "context": "Asparaginase-containing regimen evaluated in newly diagnosed stage I/II disease."
+  },
+  {
+   "name": "GELOX",
+   "mechanism": null,
+   "context": "Asparaginase-containing regimen used in sequential chemotherapy and radiotherapy for localized nasal disease."
+  },
+  {
+   "name": "LVP",
+   "mechanism": null,
+   "context": "Asparaginase-containing regimen used with radiotherapy in stage I/II disease."
+  },
+  {
+   "name": "MEDA",
+   "mechanism": null,
+   "context": "Asparaginase-containing regimen discussed for advanced and relapsed/refractory disease."
+  },
+  {
+   "name": "MESA",
+   "mechanism": null,
+   "context": "Asparaginase-containing regimen evaluated in newly diagnosed stage I/II disease."
+  },
+  {
+   "name": "P-GEMOX",
+   "mechanism": null,
+   "context": "Asparaginase-containing regimen discussed in localized, advanced, and relapsed/refractory disease."
+  },
+  {
+   "name": "SMILE",
+   "mechanism": null,
+   "context": "Current standard for stage III/IV disease; also favored for high CNS-risk presentations because it includes intermediate-dose methotrexate."
+  },
+  {
+   "name": "VIDL",
+   "mechanism": null,
+   "context": "Regimen evaluated with concurrent radiotherapy in localized disease and before autologous HSCT in advanced disease."
+  },
+  {
+   "name": "VIPD",
+   "mechanism": null,
+   "context": "Regimen evaluated with concurrent radiotherapy for stage I/II disease."
+  },
+  {
+   "name": "dexamethasone",
+   "mechanism": null,
+   "context": "Component of multiple reviewed combination regimens."
+  },
+  {
+   "name": "methotrexate",
+   "mechanism": null,
+   "context": "Component of several regimens; intermediate-dose-containing regimens significantly reduced CNS involvement in a cited study."
+  },
+  {
+   "name": "etoposide",
+   "mechanism": null,
+   "context": "Component of several concurrent and sequential treatment regimens."
+  },
+  {
+   "name": "ifosfamide",
+   "mechanism": null,
+   "context": "Component of DeVIC, DICE-L-asp, SMILE, VIDL, and VIPD."
+  },
+  {
+   "name": "carboplatin",
+   "mechanism": null,
+   "context": "Component of DeVIC."
+  },
+  {
+   "name": "cisplatin",
+   "mechanism": null,
+   "context": "Component of DDGP, DICE-L-asp, and VIPD."
+  },
+  {
+   "name": "gemcitabine",
+   "mechanism": null,
+   "context": "Component of DDGP, GELAD, GELOX, and P-GEMOX."
+  },
+  {
+   "name": "oxaliplatin",
+   "mechanism": null,
+   "context": "Component of GELOX and P-GEMOX."
+  },
+  {
+   "name": "radiotherapy",
+   "mechanism": null,
+   "context": "Recommended with effective chemotherapy for stage I/II nasal disease; use alone is reserved for elderly patients whose poor performance and substantial comorbidities preclude chemotherapy."
+  },
+  {
+   "name": "intensity-modulated radiotherapy (IMRT)",
+   "mechanism": "Reduces irradiation of surrounding normal tissue while maintaining tumour coverage.",
+   "context": "Associated with significantly better survival outcomes than 3-dimensional conformal radiotherapy in a cited retrospective analysis."
+  },
+  {
+   "name": "3-dimensional conformal radiotherapy",
+   "mechanism": null,
+   "context": "Radiotherapy comparator in a retrospective study of localized nasal disease."
+  },
+  {
+   "name": "Concurrent chemoradiotherapy",
+   "mechanism": "Proposed to enhance radiosensitivity through simultaneous chemotherapy.",
+   "context": "Effective localized-disease approach, but logistical demands and serious toxicity limit its practical use."
+  },
+  {
+   "name": "Sequential chemotherapy and radiotherapy",
+   "mechanism": null,
+   "context": "Common approach using effective initial chemotherapy followed by interim or end-of-treatment irradiation."
+  },
+  {
+   "name": "Autologous HSCT",
+   "mechanism": null,
+   "context": "Does not improve outcome in the reviewed settings and is generally not recommended as frontline consolidation."
+  },
+  {
+   "name": "Allogeneic HSCT",
+   "mechanism": "Potential curative activity is attributed to a putative graft-versus-lymphoma effect.",
+   "context": "Should be considered in suitable advanced or relapsed/refractory cases; required for any prospect of survival in aggressive NK-cell leukaemia/lymphoma, although treatment-related mortality is substantial."
+  },
+  {
+   "name": "immune checkpoint blockade",
+   "mechanism": "Inhibits the PD1/PD-L1 axis involved in lymphoma immune escape.",
+   "context": "Considered safe and effective for relapsed/refractory disease, with continued evaluation in clinical trials advised."
+  },
+  {
+   "name": "pembrolizumab",
+   "mechanism": "Anti-PD1 antibody.",
+   "context": "Produced responses in cited small studies of relapsed/refractory disease after prior treatment failure."
+  },
+  {
+   "name": "nivolumab",
+   "mechanism": "Anti-PD1 antibody.",
+   "context": "Low-dose treatment produced responses in all three patients in a cited relapsed/refractory report."
+  },
+  {
+   "name": "Sintilimab",
+   "mechanism": "Anti-PD1 antibody.",
+   "context": "Evaluated in a cited study of relapsed/refractory NK/T-cell lymphoma."
+  },
+  {
+   "name": "avelumab",
+   "mechanism": "Anti-PD-L1 antibody.",
+   "context": "Evaluated prospectively in relapsed/refractory disease; tumour PD-L1 expression correlated with response."
+  },
+  {
+   "name": "brentuximab vedotin (BV)",
+   "mechanism": "Anti-CD30 antibody conjugate.",
+   "context": "Activity was reported in two relapsed/refractory cases, but formal NK/T-cell lymphoma studies had not been conducted."
+  },
+  {
+   "name": "daratumumab",
+   "mechanism": "Anti-CD38 antibody.",
+   "context": "Anecdotal activity was followed by disappointing results in a formal relapsed/refractory phase 2 study."
+  },
+  {
+   "name": "autologous EBV-specific cytotoxic T-cells (CTL)",
+   "mechanism": "Adoptive cellular immunotherapy using autologous EBV-specific CTL.",
+   "context": "Showed activity in a cited phase 2 study, but production failures, logistical complexity, and delayed availability limit usefulness."
+  },
+  {
+   "name": "Chidamide",
+   "mechanism": "Orally active inhibitor of histone deacetylases 1, 2, 3, and 10.",
+   "context": "Studied in relapsed/refractory NK/T-cell lymphoma."
+  },
+  {
+   "name": "Alisertib",
+   "mechanism": "Inhibits aurora kinase A.",
+   "context": "Showed limited activity among the few relapsed/refractory cases included in two cited studies."
+  },
+  {
+   "name": "pralatrexate",
+   "mechanism": null,
+   "context": "Approved for T-cell lymphomas, but tested in too few NK/T-cell lymphoma cases to define efficacy."
+  },
+  {
+   "name": "romidepsin",
+   "mechanism": null,
+   "context": "Approved for T-cell lymphomas, but evidence is insufficient to define efficacy in NK/T-cell lymphoma."
+  },
+  {
+   "name": "epigenetic modifiers",
+   "mechanism": null,
+   "context": "Potential therapeutic approach based on epigenetic derangements, including the HEA molecular subtype."
+  },
+  {
+   "name": "MYC inhibitors",
+   "mechanism": "Target MYC.",
+   "context": "Proposed therapeutic direction for the MB molecular subtype rather than an established treatment."
+  },
+  {
+   "name": "emergency tracheostomy",
+   "mechanism": null,
+   "context": "Required for near-fatal airway obstruction in an illustrated patient with subglottic lymphoma."
+  },
+  {
+   "name": "supportive treatment",
+   "mechanism": null,
+   "context": "Should be vigorous in aggressive NK/T-cell leukaemia/lymphoma while asparaginase-containing therapy is started as soon as feasible."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "EBV",
+   "role": "Diagnostic and pathogenetic marker; potential therapeutic target.",
+   "context": "Lymphoma-cell infection is universal, with viral latency II and LMP1 expression contributing to oncogenesis."
+  },
+  {
+   "name": "EBER",
+   "role": "Diagnostic marker.",
+   "context": "ISH detection establishes EBV in lymphoma cells and is the most reliable method for defining marrow infiltration."
+  },
+  {
+   "name": "plasma EBV DNA",
+   "role": "Tumour-load, prognostic, and treatment-response marker.",
+   "context": "Preferred over whole blood for baseline evaluation, serial monitoring, and follow-up; treatment aims for undetectability."
+  },
+  {
+   "name": "CD3",
+   "role": "Lineage and differential-diagnostic marker.",
+   "context": "Most cases lack surface expression but express cytoplasmic CD3 epsilon; genuine T-cell cases may express surface CD3."
+  },
+  {
+   "name": "CD56",
+   "role": "Diagnostic and differential-diagnostic marker.",
+   "context": "Commonly expressed; WHO diagnosis requires EBV positivity with CD56 or cytotoxic molecules."
+  },
+  {
+   "name": "perforin",
+   "role": "Diagnostic cytotoxic marker.",
+   "context": "One of the cytotoxic molecules characterizing NK/T-cell lymphoma."
+  },
+  {
+   "name": "granzyme B",
+   "role": "Diagnostic cytotoxic marker.",
+   "context": "One of the cytotoxic molecules characterizing NK/T-cell lymphoma."
+  },
+  {
+   "name": "TIA1",
+   "role": "Diagnostic cytotoxic marker.",
+   "context": "One of the cytotoxic molecules characterizing NK/T-cell lymphoma."
+  },
+  {
+   "name": "TCR",
+   "role": "Lineage marker and signalling pathway.",
+   "context": "Genes remain in germline configuration in typical NK-cell cases but show clonal rearrangement in T-cell cases; signalling is activated in HEA."
+  },
+  {
+   "name": "P-glycoprotein",
+   "role": "Drug-resistance marker.",
+   "context": "High NK-cell expression produces the MDR phenotype underlying anthracycline-regimen ineffectiveness."
+  },
+  {
+   "name": "asparagine synthetase",
+   "role": "Potential response and prognostic marker.",
+   "context": "Low activity creates susceptibility to asparaginase."
+  },
+  {
+   "name": "alanine",
+   "role": "Metabolic marker.",
+   "context": "Increased serum levels accompany the metabolic profile associated with low asparagine synthetase activity."
+  },
+  {
+   "name": "aspartic acid",
+   "role": "Metabolic marker.",
+   "context": "Increased serum levels accompany the metabolic profile associated with low asparagine synthetase activity."
+  },
+  {
+   "name": "glutamine",
+   "role": "Metabolic vulnerability.",
+   "context": "Dysregulated metabolism and transporter-mediated dependence provide a rationale for asparaginase treatment."
+  },
+  {
+   "name": "succinic acid",
+   "role": "Metabolic marker.",
+   "context": "Increased serum levels accompany the metabolic profile associated with low asparagine synthetase activity."
+  },
+  {
+   "name": "glutathione",
+   "role": "Metabolic pathway component.",
+   "context": "Enhanced metabolic flux accompanies SLC1A1-mediated glutamine uptake and dependence."
+  },
+  {
+   "name": "EAAT3",
+   "role": "Metabolic transporter and potential therapeutic relevance.",
+   "context": "Extracellular glutamine transporter encoded by SLC1A1 that increases cellular glutamine uptake."
+  },
+  {
+   "name": "SLC1A1",
+   "role": "Pathogenetic and potential therapeutic marker.",
+   "context": "Overexpression promotes glutamine dependence and downregulates PD-L1."
+  },
+  {
+   "name": "LMP1",
+   "role": "Viral oncoprotein.",
+   "context": "Acts with JAK/STAT activation on PD-L1 regulatory regions to increase expression."
+  },
+  {
+   "name": "PD1",
+   "role": "Therapeutic target.",
+   "context": "Interaction with lymphoma-cell PD-L1 impairs cytotoxic-cell immunosurveillance."
+  },
+  {
+   "name": "PD-L1",
+   "role": "Immune-escape marker, therapeutic target, and investigational response marker.",
+   "context": "Overexpressed in TSIM; response associations differ among checkpoint-inhibitor studies, and structural disruption of its 3’-UTR may enhance immune escape."
+  },
+  {
+   "name": "PD-L2",
+   "role": "Immune-escape marker and potential therapeutic target.",
+   "context": "Included among molecular alterations relevant to immune checkpoint targeting."
+  },
+  {
+   "name": "CD30",
+   "role": "Therapeutic target.",
+   "context": "Expressed by lymphoma cells and targeted by brentuximab vedotin."
+  },
+  {
+   "name": "CD38",
+   "role": "Therapeutic target.",
+   "context": "Expressed by lymphoma cells and targeted by daratumumab."
+  },
+  {
+   "name": "FoxP3",
+   "role": "Immune-microenvironment classification marker.",
+   "context": "Used with PD-L1 and CD68 to define immune subtypes."
+  },
+  {
+   "name": "CD68",
+   "role": "Immune-microenvironment classification marker.",
+   "context": "Used with FoxP3 and PD-L1 to define immune subtypes."
+  },
+  {
+   "name": "p-STAT3",
+   "role": "Molecular alteration.",
+   "context": "Aberrant expression is discussed as a possible consequence of non-coding RNA deregulation."
+  },
+  {
+   "name": "HLADPB1",
+   "role": "Susceptibility locus.",
+   "context": "Identified in predominantly Asian genome-wide association studies; associated amino-acid changes may affect responses to EBV."
+  },
+  {
+   "name": "IL18RAP",
+   "role": "Susceptibility locus.",
+   "context": "Identified in predominantly Asian genome-wide association studies as potentially affecting EBV-related immune responses."
+  },
+  {
+   "name": "HLA-DRB1",
+   "role": "Susceptibility locus.",
+   "context": "Identified in predominantly Asian genome-wide association studies as potentially affecting EBV-related immune responses."
+  },
+  {
+   "name": "6q21–25",
+   "role": "Recurrent chromosomal alteration.",
+   "context": "Deletion results in loss of putative tumour suppressor genes."
+  },
+  {
+   "name": "6q21",
+   "role": "Molecular subtype-associated alteration.",
+   "context": "Deletion contributes to the TSIM molecular profile."
+  },
+  {
+   "name": "9p24.1/JAK2",
+   "role": "Molecular subtype-associated locus.",
+   "context": "Amplification is part of the TSIM profile."
+  },
+  {
+   "name": "17q21.2/STAT3/5B/5A",
+   "role": "Molecular subtype-associated locus.",
+   "context": "Amplification is part of the TSIM profile."
+  },
+  {
+   "name": "9p24.1/PDL1/2",
+   "role": "Molecular subtype-associated locus.",
+   "context": "Amplification is part of the TSIM profile."
+  },
+  {
+   "name": "1p22.1/BRDT",
+   "role": "Molecular subtype-associated locus.",
+   "context": "Loss of heterozygosity helps define MB and combines with MGA mutation in pathway activation."
+  },
+  {
+   "name": "TP53",
+   "role": "Molecular subtype marker.",
+   "context": "Mutation is a defining alteration of TSIM."
+  },
+  {
+   "name": "MGA",
+   "role": "Molecular subtype and pathogenetic marker.",
+   "context": "Mutation defines MB and leads to MYC overexpression."
+  },
+  {
+   "name": "MYC",
+   "role": "Molecular subtype marker and potential therapeutic target.",
+   "context": "Overexpression typifies MB and supports investigation of MYC inhibitors."
+  },
+  {
+   "name": "DAXX",
+   "role": "Molecular subtype marker.",
+   "context": "Overexpression of this histone chaperone typifies HEA."
+  },
+  {
+   "name": "PRDM1",
+   "role": "Tumour-suppression and epigenetic alteration.",
+   "context": "Listed in tumour-suppression abnormalities and among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "FOXO3",
+   "role": "Tumour-suppression alteration.",
+   "context": "Listed among molecular findings with potential relevance to gene-directed treatment."
+  },
+  {
+   "name": "HACE1",
+   "role": "Tumour-suppression alteration.",
+   "context": "Listed among molecular findings with potential relevance to gene-directed treatment."
+  },
+  {
+   "name": "CAV1",
+   "role": "Tumour-suppression alteration.",
+   "context": "Listed among molecular findings with potential relevance to gene-directed treatment."
+  },
+  {
+   "name": "CAV2",
+   "role": "Tumour-suppression alteration.",
+   "context": "Listed among molecular findings with potential relevance to gene-directed treatment."
+  },
+  {
+   "name": "DLC1",
+   "role": "Tumour-suppression alteration.",
+   "context": "Listed among molecular findings with potential relevance to gene-directed treatment."
+  },
+  {
+   "name": "NOTCH3",
+   "role": "Oncogenesis-associated alteration.",
+   "context": "Included among genes with potential relevance to gene-directed treatment."
+  },
+  {
+   "name": "KRAS",
+   "role": "Oncogenesis-associated alteration.",
+   "context": "Included among genes with potential relevance to gene-directed treatment."
+  },
+  {
+   "name": "BRAF",
+   "role": "Oncogenesis-associated alteration.",
+   "context": "Included among genes with potential relevance to gene-directed treatment."
+  },
+  {
+   "name": "PRKD1",
+   "role": "Oncogenesis-associated alteration.",
+   "context": "Included among genes with potential relevance to gene-directed treatment."
+  },
+  {
+   "name": "MAP3K5",
+   "role": "Oncogenesis-associated alteration.",
+   "context": "Included among genes with potential relevance to gene-directed treatment."
+  },
+  {
+   "name": "PTPRK",
+   "role": "Oncogenesis-associated and epigenetic alteration.",
+   "context": "Appears in both oncogenesis and epigenetic-dysregulation groups."
+  },
+  {
+   "name": "DDX3X",
+   "role": "Oncogenesis-associated alteration.",
+   "context": "Included among recurrent molecular findings with potential targeting implications."
+  },
+  {
+   "name": "PRKCQ",
+   "role": "Pathway-activation alteration.",
+   "context": "Listed in the multi-function pathway group linked to potential NF-κB and WNT targeting."
+  },
+  {
+   "name": "TNFRSF21",
+   "role": "Pathway-activation alteration.",
+   "context": "Listed in the multi-function pathway group linked to potential NF-κB and WNT targeting."
+  },
+  {
+   "name": "CUL1",
+   "role": "Pathway-activation alteration.",
+   "context": "Listed in the multi-function pathway group linked to potential NF-κB and WNT targeting."
+  },
+  {
+   "name": "FSD1",
+   "role": "Pathway-activation alteration.",
+   "context": "Listed in the multi-function pathway group linked to potential NF-κB and WNT targeting."
+  },
+  {
+   "name": "SGK1",
+   "role": "Pathway-activation alteration.",
+   "context": "Listed in the multi-function pathway group linked to potential NF-κB and WNT targeting."
+  },
+  {
+   "name": "AKT3",
+   "role": "Pathway-activation alteration.",
+   "context": "Listed in the multi-function pathway group linked to potential JAK/STAT targeting."
+  },
+  {
+   "name": "IL6R",
+   "role": "Pathway-activation alteration.",
+   "context": "Listed in the multi-function pathway group linked to potential JAK/STAT targeting."
+  },
+  {
+   "name": "CCL2",
+   "role": "Pathway-activation alteration.",
+   "context": "Listed in the multi-function pathway group linked to potential JAK/STAT targeting."
+  },
+  {
+   "name": "JAK3",
+   "role": "Pathway-activation alteration.",
+   "context": "Included among molecular abnormalities relevant to JAK/STAT signalling."
+  },
+  {
+   "name": "STAT3",
+   "role": "Pathogenetic and molecular subtype-associated alteration.",
+   "context": "Mutations contribute to JAK/STAT activation and associated PD-L1 overexpression."
+  },
+  {
+   "name": "STAT5",
+   "role": "Pathogenetic alteration.",
+   "context": "Mutations are discussed among mechanisms activating JAK/STAT signalling."
+  },
+  {
+   "name": "STAT5B",
+   "role": "Pathway-activation alteration.",
+   "context": "Included among recurrent molecular abnormalities relevant to JAK/STAT signalling."
+  },
+  {
+   "name": "CCND3",
+   "role": "Proliferation-associated alteration.",
+   "context": "Listed among tissue-proliferation abnormalities with potential cell-cycle targeting implications."
+  },
+  {
+   "name": "S100A16",
+   "role": "Proliferation-associated alteration.",
+   "context": "Listed among tissue-proliferation abnormalities with potential cell-cycle targeting implications."
+  },
+  {
+   "name": "LAMB1",
+   "role": "Proliferation-associated alteration.",
+   "context": "Listed among tissue-proliferation abnormalities with potential cell-cycle targeting implications."
+  },
+  {
+   "name": "LAMC1",
+   "role": "Proliferation-associated alteration.",
+   "context": "Listed among tissue-proliferation abnormalities with potential cell-cycle targeting implications."
+  },
+  {
+   "name": "COL1A2",
+   "role": "Proliferation-associated alteration.",
+   "context": "Listed among tissue-proliferation abnormalities with potential cell-cycle targeting implications."
+  },
+  {
+   "name": "CTSB",
+   "role": "Proliferation-associated alteration.",
+   "context": "Listed among tissue-proliferation abnormalities with potential cell-cycle targeting implications."
+  },
+  {
+   "name": "MET",
+   "role": "Proliferation-associated alteration.",
+   "context": "Listed among molecular findings with potential angiogenesis-targeting implications."
+  },
+  {
+   "name": "S100A13",
+   "role": "Proliferation-associated alteration.",
+   "context": "Listed among molecular findings with potential angiogenesis-targeting implications."
+  },
+  {
+   "name": "TP73",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation, supporting investigation of epigenetic modifiers."
+  },
+  {
+   "name": "RARB",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "P15",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "P16",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "ATG5",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "AIM1",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "BCL2L11",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "DAPK1",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "TET2",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "PTPN6",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "SOCS6",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "ASNS",
+   "role": "Epigenetic alteration.",
+   "context": "Included among genes affected by epigenetic dysregulation."
+  },
+  {
+   "name": "KMT2D",
+   "role": "Epigenetic-modifier alteration.",
+   "context": "Listed among molecular alterations with potential epigenetic-treatment implications."
+  },
+  {
+   "name": "KMT2C",
+   "role": "Epigenetic-modifier alteration.",
+   "context": "Listed among molecular alterations with potential epigenetic-treatment implications."
+  },
+  {
+   "name": "BCOR",
+   "role": "Epigenetic-modifier alteration.",
+   "context": "Listed among molecular alterations with potential epigenetic-treatment implications."
+  },
+  {
+   "name": "EP300",
+   "role": "Epigenetic alteration and molecular subtype marker.",
+   "context": "Mutation contributes to the defining HEA profile."
+  },
+  {
+   "name": "HDAC9",
+   "role": "Epigenetic alteration and molecular subtype marker.",
+   "context": "Mutation contributes to the defining HEA profile."
+  },
+  {
+   "name": "ARID1A",
+   "role": "Epigenetic alteration and molecular subtype marker.",
+   "context": "Mutation contributes to the defining HEA profile."
+  },
+  {
+   "name": "ASXL3",
+   "role": "Epigenetic-modifier alteration.",
+   "context": "Listed among molecular alterations with potential epigenetic-treatment implications."
+  },
+  {
+   "name": "EZH2",
+   "role": "Epigenetic alteration.",
+   "context": "Included among molecular findings supporting investigation of epigenetic modifiers."
+  },
+  {
+   "name": "JAK/STAT",
+   "role": "Pathogenetic pathway and potential therapeutic target.",
+   "context": "Activation characterizes TSIM and contributes to PD-L1 overexpression."
+  },
+  {
+   "name": "MAPK",
+   "role": "Molecular subtype-associated pathway.",
+   "context": "Activated in MB through the combination of MGA mutation and BRDT locus loss of heterozygosity."
+  },
+  {
+   "name": "NOTCH",
+   "role": "Molecular subtype-associated pathway.",
+   "context": "Activated in MB through the combination of MGA mutation and BRDT locus loss of heterozygosity."
+  },
+  {
+   "name": "WNT",
+   "role": "Molecular subtype-associated pathway and potential therapeutic target.",
+   "context": "Activated in MB and listed among possible pathway-targeting directions."
+  },
+  {
+   "name": "NF-κB",
+   "role": "Molecular subtype-associated pathway and potential therapeutic target.",
+   "context": "Activated in HEA and listed among possible pathway-targeting directions."
+  },
+  {
+   "name": "histone deacetylases 1, 2, 3, and 10",
+   "role": "Therapeutic targets.",
+   "context": "Enzymes inhibited by Chidamide."
+  },
+  {
+   "name": "aurora kinase A",
+   "role": "Therapeutic target.",
+   "context": "Kinase inhibited by Alisertib."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "World Health Organization (WHO) lymphoma classification",
+   "description": "Uses NK/T-cell lymphoma terminology to accommodate NK-cell or T-cell origin; diagnosis requires standard histopathology, EBV positivity, and expression of CD56 or cytotoxic molecules."
+  },
+  {
+   "name": "nasal",
+   "description": "Clinical subtype involving the nasal cavity, paranasal sinuses, nasopharynx, oropharynx, or upper aerodigestive tract."
+  },
+  {
+   "name": "non-nasal",
+   "description": "Clinical subtype presenting in sites such as skin, gastrointestinal tract, testicles, or salivary glands; occult nasal involvement on PET/CT changes classification."
+  },
+  {
+   "name": "aggressive leukaemia/lymphoma",
+   "description": "Disseminated clinical subtype with marrow and multiple-organ involvement, potentially including a leukaemic phase."
+  },
+  {
+   "name": "stage I/II",
+   "description": "Stage grouping used to guide localized nasal-disease treatment with effective chemotherapy plus radiotherapy."
+  },
+  {
+   "name": "stage III/IV",
+   "description": "Advanced-stage grouping treated with asparaginase-containing regimens, with additional treatment considered in suitable patients."
+  },
+  {
+   "name": "International Prognostic Index (IPI)",
+   "description": "Retained prognostic usefulness with conventional anthracycline-containing treatment but has been superseded for current practice."
+  },
+  {
+   "name": "Korean-IPI",
+   "description": "Prognostic model developed in patients treated with anthracycline-containing regimens; subsequently superseded."
+  },
+  {
+   "name": "CA staging",
+   "description": "Presentation-based model partly using adverse scoring for local invasion and non-nasal disease; limited by subjective invasion definitions and lack of PET/CT evaluation."
+  },
+  {
+   "name": "NRI scoring",
+   "description": "Presentation-based model partly using adverse scoring for local invasion and non-nasal disease; limited by subjective invasion definitions and lack of PET/CT evaluation."
+  },
+  {
+   "name": "PINK",
+   "description": "Preferred initial prognostic model for non-anthracycline-treated patients; adverse factors are age > 60 years, stage III/IV disease, distant lymph node involvement, and non-nasal subtype."
+  },
+  {
+   "name": "PINK-E",
+   "description": "PINK variant adding detectable presentation EBV DNA as an adverse factor; considered particularly useful because it incorporates a biological marker."
+  },
+  {
+   "name": "Deauville score",
+   "description": "PET/CT response score used for dynamic prognostication; ≤ 3 is the interim and end-of-treatment goal, whereas > 3 indicates inferior prognosis."
+  },
+  {
+   "name": "TSIM",
+   "description": "Molecular subtype with predominantly NK-cell expression, TP53 and JAK-STAT pathway mutations, characteristic amplifications, 6q21 deletion, and PD-L1 overexpression; checkpoint inhibition is a proposed treatment direction."
+  },
+  {
+   "name": "MB",
+   "description": "Molecular subtype with intermediate NK-cell/T-cell expression, MGA mutation, BRDT locus loss of heterozygosity, and MYC overexpression; MYC inhibition is a proposed treatment direction."
+  },
+  {
+   "name": "HEA",
+   "description": "Molecular subtype with predominantly T-cell expression, HDAC9, EP300, and ARID1A mutations, DAXX overexpression, and NF-κB and TCR pathway activation; epigenetic modifiers are a proposed treatment direction."
+  },
+  {
+   "name": "immune tolerance",
+   "description": "Immune-microenvironment subtype defined through analysis incorporating FoxP3, PD-L1, and CD68; preliminary findings suggested a relationship to PD1-blockade response."
+  },
+  {
+   "name": "immune evasion-A",
+   "description": "Immune-microenvironment subtype defined through analysis incorporating FoxP3, PD-L1, and CD68; preliminary PD1-response findings were reported collectively for the immune evasion groups."
+  },
+  {
+   "name": "immune evasion-B",
+   "description": "Immune-microenvironment subtype defined through analysis incorporating FoxP3, PD-L1, and CD68; preliminary PD1-response findings were reported collectively for the immune evasion groups."
+  },
+  {
+   "name": "immune silenced",
+   "description": "Immune-microenvironment subtype defined through analysis incorporating FoxP3, PD-L1, and CD68; no responses occurred in this group in the preliminary PD1-blockade findings."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "Natural killer (NK)/T-cell lymphomas behave aggressively and occur preferentially in Asian and South American populations. The lymphoma cells are invariably infected with Epstein–Barr virus (EBV). Disease is mainly extranodal. Clinical categories comprise nasal disease affecting the nose and upper aerodigestive tract; non-nasal disease affecting sites such as skin, gastrointestinal tract, testes, and other organs; and aggressive leukaemia/lymphoma involving marrow and multiple organs. Baseline investigations should comprise positron emission tomography computed tomography (PET/CT), plasma EBV DNA measurement as an indicator of lymphoma burden, and marrow assessment incorporating in situ hybridization for EBV-encoded small RNA. Prognostic assessment can use baseline age, stage, lymph node involvement, clinical subtype, and EBV DNA, which capture patient characteristics and disease burden. Serial plasma EBV DNA and interim/end-of-treatment PET/CT provide dynamic prognostic information about treatment response. Treatment should aim for undetectable plasma EBV DNA and a normal PET/CT, defined by Deauville score≤ 3. The multidrug resistance phenotype makes anthracycline-containing chemotherapy ineffective. Stage I/II nasal disease is managed with non-anthracycline asparaginase-based chemotherapy and sequential or concurrent radiotherapy. Stage III/IV nasal disease, non-nasal disease, and aggressive leukaemia/lymphoma require asparaginase-containing chemotherapy, with allogeneic haematopoietic stem cell transplantation (HSCT) consolidation for suitable patients. Autologous HSCT does not improve outcomes. Options being developed for relapsed/refractory disease include PD1/PD-L1 immune checkpoint blockade, EBV-specific cytotoxic T-cells, monoclonal antibodies, and histone deacetylase inhibitors. Future treatments may target signalling pathways, driver mutations, and immune interactions involving lymphoma cells and their microenvironment."
+  },
+  {
+   "heading": "Introduction",
+   "content": "Lymphomas thought to arise from natural killer (NK) cells were initially described more than seventy years ago. Earlier terms included polymorphic reticulosis, lethal midline granuloma, and angiocentric T-cell lymphoma. Most cases exhibit an NK-cell phenotype: absent surface CD3, expression of cytoplasmic CD3 epsilon (ε), CD56, and cytotoxic molecules such as perforin, granzyme B, or TIA1, and germline configuration of the T-cell receptor (TCR) gene. EBV infection is present in all lymphoma cases and can be demonstrated by in situ hybridization (ISH) for EBV-encoded small RNA (EBER). A minority genuinely derive from T-cells; these express surface CD3, CD56, and cytotoxic molecules and have clonally rearranged TCR genes. The World Health Organization (WHO) designation NK/T-cell lymphoma accommodates either NK-cell or T-cell derivation. Asian and South American populations are particularly affected, although reports from Western populations are increasing. Disease is predominantly extranodal. In about 80% of cases, initial disease affects the nasal cavity, paranasal sinuses, nasopharynx, oropharynx, or upper aerodigestive tract; these constitute the clinical nasal subtype. In about 15–20% of cases, presentation involves sites including skin, gastrointestinal tract, testicles, and salivary glands, collectively termed the non-nasal subtype. These organs are also potential metastatic sites of nasal NK/T-cell lymphoma. In < 5% of cases, presentation is disseminated, with hepatosplenomegaly, lymphadenopathy, marrow disease, and a leukaemia phase. Clinically these are designated aggressive lymphoma/leukaemia; the WHO pathological designation is aggressive NK-cell leukaemia."
+  },
+  {
+   "heading": "Diagnostic evaluation and differential diagnoses",
+   "content": "WHO criteria require the usual histopathological findings together with EBV positivity and expression of CD56 or cytotoxic molecules. When neither CD56 nor cytotoxic molecules are expressed, the appropriate diagnosis is EBV+ peripheral T-cell lymphoma. Four clinicopathological entities require distinction from NK/T-cell lymphoma. Plasmacytoid dendritic neoplasms are CD56+ skin neoplasms formerly misclassified as blastoid NK-cell lymphomas; they lack CD3, cytotoxic molecules, and EBV. NK-cell lymphomatoid gastropathy/NK-cell enteropathy is an uncommon, apparently non-neoplastic NK-cell proliferation affecting the stomach and small and large intestines; it is EBV-negative and self-limiting. Chronic lymphoproliferative disorder of NK-cells is rare, EBV-negative, and of uncertain reactive versus neoplastic origin. Very occasional EBV-negative aggressive leukaemia/lymphoma cases of presumed NK-cell origin have also been described. Their relationship to NK/T-cell lymphoma remains uncertain because so few cases have been reported."
+  },
+  {
+   "heading": "Fig. 1 Clinical subtypes of NK/T‑cell lymphomas.",
+   "content": "Panel a depicts nasal NK/T-cell lymphoma extending superiorly into the right orbit, with marked swelling and scabbing. Panel b shows the same orbital extension and inferior spread producing extensive necrosis and near-total destruction of the hard palate. Subsequent palatal perforation would connect the nasal and oral cavities, producing the classic lesion historically termed lethal midline granuloma. Panel c shows the same patient about two weeks after starting the first SMILE cycle, with rapid and complete disappearance of the orbital swelling and scabbing. Panel d illustrates another upper aerodigestive tract case with extensive, markedly PET/CT-hypermetabolic subglottic disease. The laryngeal lumen was narrowed to a slit, causing almost fatal airway obstruction and requiring emergency tracheostomy. Panel e illustrates apparently non-nasal disease with extensive cutaneous involvement and numerous hypermetabolic skin deposits on PET/CT. Although nasopharyngeal examination found no obvious lesion, blind biopsies demonstrated nasopharyngeal involvement, making the case indistinguishable from nasal lymphoma with widespread skin metastases. Panel f shows the corresponding cutaneous lesions. Panel g demonstrates complete healing of those lesions after the first cycle of an asparaginase-containing regimen."
+  },
+  {
+   "heading": "Molecular alterations and implications on treatment",
+   "content": "Molecular abnormalities in NK/T-cell lymphoma may identify therapeutic opportunities, as outlined in Table 1. Recurrent chromosome 6q21–25 deletion removes putative tumour suppressor genes. Gene expression and genomic investigations have identified chromosomal gains and losses that may deregulate genes governing diverse cellular processes, signal transduction, and immune functions. Abnormal non-coding RNAs have also been linked to gene deregulation, potentially producing epigenetic changes, tumour suppressor downregulation, and abnormal p-STAT3 expression. Next-generation sequencing has identified recurrent mutations involving RNA helicases, tumour suppressors, JAKSTAT pathway genes, epigenetic modifiers, and other oncogenes. These findings may help identify driver events or mutations amenable to treatment. Genome-wide association studies conducted mainly in Asian patients identified susceptibility loci HLADPB1, IL18RAP, and HLA-DRB1. Associated genetic differences produce amino-acid changes that could alter immunity to EBV, contributing to pathogenesis and susceptibility. These observations support EBV targeting as a possible treatment strategy. Epigenetic disruption is another major feature. Studies consistently found promoter hypermethylation in genes involved in tumour suppression, apoptosis, inflammation, and metabolism, suggesting potential usefulness of epigenetic modifiers. Multi-omics investigations have provided additional therapeutic leads. Transcriptomic classification separates three subtypes: TSIM, MB, and HEA. TSIM accounts for about 55% of cases and features TP53 and JAK-STAT pathway gene mutations, amplification of 9p24.1/JAK2, 17q21.2/STAT3/5B/5A, and 9p24.1/PDL1/2, and deletion of 6q21. Its gene expression is predominantly NK-cell-like, with JAK/STAT activation, programmed cell death protein ligand 1/2 (PD-L1/2) overexpression, and genomic instability. MB comprises about 18% of cases, with MGA mutations and loss of heterozygosity (LOH) at 1p22.1/BRDT. Its expression pattern lies between NK-cells and T-cells. MGA mutations cause MYC overexpression; together with BRDT LOH, this activates MAPK, NOTCH, and WNT pathways. HEA comprises about 27% of cases and carries HDAC9, EP300, and ARID1A mutations. Its expression profile is predominantly T-cell-like, with increased histone chaperone DAXX and activation of NF-κB and TCR signalling. RNA-seq and immunohistochemical analyses characterize TSIM, MB, and HEA by PD-L1, MYC, and DAXX overexpression, respectively. Proposed subtype-directed options are immune checkpoint inhibitors for TSIM, MYC inhibitors for MB, and epigenetic modifiers for HEA. A combined nanostring and immunohistochemical study using FoxP3, PD-L1, and CD68 identified four immune microenvironment categories: immune tolerance, immune evasion-A, immune evasion-B, and immune silenced. Preliminary findings suggest that response to programmed cell death protein 1 (PD1) blockade may differ by category: 1/1 in immune tolerance, 3/5 in the immune evasion groups, and 0/5 in immune-silenced disease."
+  },
+  {
+   "heading": "Table 1 Molecular alterations and their potential implications on therapeutic targeting",
+   "content": "The table groups molecular abnormalities by tumour suppression, oncogenesis, multi-function pathway activation, disturbed tissue proliferation, epigenetic dysregulation, and immune escape. It lists the associated genes and potential approaches involving individual gene targets, NF-κB, WNT, JAK/STAT, the cell cycle, angiogenesis, epigenetic modification, and immune checkpoints. These proposed strategies may or may not already have experimental or clinical support."
+  },
+  {
+   "heading": "Pathogenetic mechanisms and implications on treatment",
+   "content": "Abnormal glutamine metabolism creates a potential metabolic vulnerability in NK/T-cell lymphoma. Metabolomic studies frequently found a pattern of low asparagine synthetase activity, accompanied by increased serum alanine, aspartic acid, glutamine, and succinic acid. Low asparagine synthetase makes lymphoma cells susceptible to asparaginase and may serve as a biological indicator of response and prognosis. Integration of targeted serum metabolomics with paired tumour RNA-seq identified excitatory amino acid EAAT3, encoded by SLC1A1, as an extracellular glutamine transporter. It increases glutamine uptake and glutathione metabolic flux, producing glutamine addiction. SLC1A1 overexpression also reduces PD-L1 expression. These findings provide a therapeutic rationale for using asparaginase against SLC1A1-mediated glutamine addiction. EBV persists in latency II in these lymphomas and expresses the viral oncoprotein LMP1. Several mechanisms, including STAT3/STAT5 mutations, activate JAK/STAT signalling. LMP1 and JAK/STAT activation act on the PD-L1 enhancer and promoter, increasing PD-L1 expression. Lymphoma-cell PD-L1 interacts with PD1 on cytotoxic cells, impairing immunosurveillance and enabling immune escape. Structural rearrangements disrupting the PD-L1 3’-UTR appear to augment this mechanism. Blocking the PD1/PD-L1 axis is therefore an attractive therapeutic approach."
+  },
+  {
+   "heading": "Assessment of newly diagnosed patients",
+   "content": "Marrow aspirates may demonstrate haemophagocytosis, but this finding alone does not establish marrow involvement. Lymphoma cells have abundant cytoplasm containing azurophilic granules. EBER ISH on trephine biopsy is the most reliable method for demonstrating lymphomatous infiltration. Because NK/T-cell lymphoma is 18-fluorodeoxyglucose-avid, PET/CT should be regarded as the standard and most accurate radiological staging method. Apparent non-nasal disease with occult nasal involvement demonstrated by PET/CT should be reclassified as disseminated nasal disease. Consequently, studies identifying non-nasal NK/T-cell lymphoma without PET/CT staging should no longer be regarded as reliable. Apoptotic lymphoma cells release EBV DNA fragments into the circulation, allowing circulating EBV DNA measurement to quantify tumour burden molecularly. Whole blood is unsuitable and should not be used, because potentially EBV-infected circulating memory B-cells introduce unpredictable measurement errors. Plasma EBV DNA is accurate and should instead be used as a surrogate of lymphoma burden. Baseline plasma EBV DNA reflects disease load and carries prognostic information. During therapy, it reflects response and may also have prognostic value."
+  },
+  {
+   "heading": "Prognostication of NK/T‑cell lymphomas",
+   "content": "The International Prognostic Index (IPI) retained usefulness in patients receiving conventional anthracycline-containing treatment. Korean-IPI was likewise developed in patients treated with anthracycline-containing regimens. Although these models appear to retain some prognostic significance with non-anthracycline regimens, newer models have superseded them. CA staging and NRI scoring partly penalize local lymphoma invasion and the non-nasal subtype. Their limitations include an unclear, subjective definition of local invasion and patient evaluation without PET/CT, which makes non-nasal classification uncertain. A more recent model based on polymorphism of seven single nucleotides was reported to predict prognosis. Its routine value is limited because a clear biological explanation linking these polymorphisms to response and prognosis is lacking and the test is not readily available. For patients receiving non-anthracycline treatment, the prognostic index for NK/T-cell lymphomas (PINK) is more practical. Adverse variables are age > 60 years, stage III/IV disease, distant lymph node involvement, and non-nasal subtype. PINK-E adds detectable EBV DNA at presentation. PINK-E appears particularly useful because EBV DNA is a biological variable with demonstrated prognostic importance. Baseline models mainly describe initial burden and disease distribution; because they do not assess response, they cannot dynamically guide treatment. Serial plasma EBV DNA and PET/CT may be more useful for that purpose. Studies found that interim testing after two to three treatment cycles predicted final outcomes. Patients with undetectable plasma EBV DNA and PET/CT Deauville score≤ 3 had significantly better outcomes than those with detectable EBV DNA or Deauville score> 3. Detectable circulating EBV DNA and PET/CT Deauville score > 3 at treatment completion also predicted worse long-term prognosis, suggesting a need for additional therapy. In practice, PINK / PINK-E is preferred at diagnosis. Risk stratification can guide protocol/trial-based allocation to different asparaginase-containing regimens. Plasma EBV DNA and PET/CT provide dynamic prognostication during therapy, particularly after two to three cycles. Satisfactory interim findings do not justify shortening planned treatment, because supporting data are currently absent; the conventional six-cycle course should continue. Unsatisfactory interim findings warrant protocol/trial-directed treatment modification or intensification. If undetectable plasma EBV DNA and PET/CT Deauville score ≤ 3 are not achieved at the end of treatment, prognosis is poor and salvage therapy should be considered."
+  },
+  {
+   "heading": "Principles of treatment",
+   "content": "High P-glycoprotein expression in NK-cells produces a multidrug resistance (MDR) phenotype. Anthracycline-containing CHOP, comprising cyclophosphamide, adriamycin, vincristine, and prednisolone, and CHOP-like regimens were designed for conventional high-grade B-cell lymphomas. They are MDR-dependent and ineffective against NK/T-cell lymphoma. Non-anthracycline regimens have therefore been developed. Asparaginase is central to these treatments, induces NK-cell apoptosis in vitro, and has shown single-agent activity in relapsed/refractory disease. Almost all effective regimens currently used contain asparaginase or its pegylated formulation; Table 2 summarizes the major regimens."
+  },
+  {
+   "heading": "Management of stage I/II nasal NK/T‑cell lymphomas",
+   "content": "Current recommendations for stage I/II nasal disease combine involved field radiotherapy and chemotherapy. No prospective randomized study has compared the sequencing or combination of these modalities. Centres therefore commonly choose protocols according to local expertise and access to prompt radiotherapy."
+  },
+  {
+   "heading": "Radiotherapy",
+   "content": "NK/T-cell lymphoma is radiosensitive. Studies in stage I/II disease associated radiotherapy with improved outcomes and survival. Adequate radiation doses and modern delivery methods further improved results. Doses below 50 Gy produced more locoregional recurrences. Intensity-modulated radiotherapy (IMRT) reduces irradiation of surrounding normal tissues while maintaining good tumour coverage. In a retrospective stage I/II nasal disease analysis, IMRT with or without chemotherapy achieved significantly better 5-year progression-free survivals (PFS; 68.9% vs. 58.2%) and overall survivals (OS; 75.9% vs. 67.6%) than 3-dimensional conformal radiotherapy. Radiotherapy alone is associated with frequent systemic relapse and should not be used as the sole modality. The only potential exception is an elderly patient whose poor performance and substantial comorbidities prevent chemotherapy."
+  },
+  {
+   "heading": "Concurrent chemoradiotherapy",
+   "content": "Concurrent treatment has been proposed for stage I/II disease on the premise that chemotherapy may enhance radiosensitivity. Regimens used with radiotherapy include DeVIC, containing dexamethasone, etoposide, ifosfamide, and carboplatin; VIPD, containing etoposide, ifosfamide, cisplatin, and dexamethasone; and VIDL, containing etoposide, ifosfamide, dexamethasone, and L-asparaginase. Published DeVIC + 50 Gy radiotherapy studies reported overall response rates (ORRs) of 78–89%, complete remission (CR) rates of 75–82%, 5-year PFS of 61–67%, and 5-year OS of 72–73%. With VIPD + 40 Gy radiotherapy, ORR was 83.3%, CR was 80%, 3-year PFS was 65%, and 3-year OS was 86%. VIDL + 40 Gy radiotherapy produced comparable results: ORR 90%, CR 87%, 5-year PFS 60%, and 5-year OS 73%."
+  },
+  {
+   "heading": "Sequential chemotherapy and radiotherapy",
+   "content": "Sequential treatment starts with chemotherapy and delivers radiotherapy either during the chemotherapy course or after its completion. Effective chemotherapy is essential. A study of ineffective anthracycline-containing CHOP followed by radiotherapy reported poor outcomes, with 5-year PFS of merely 54% and OS of 65%. Studies using asparaginase-containing chemotherapy followed by radiotherapy achieved substantially better results. Reported ORRs were 90–100% and CRs were 74–91% with regimens including SMILE, comprising dexamethasone, methotrexate, ifosfamide, L-asparaginase, and etoposide; LVP, comprising L-asparaginase, vincristine, and prednisolone; GELOX, comprising gemcitabine, L-asparaginase, and oxaliplatin; P-GEMOX, comprising pegaspargase, gemcitabine, and oxaliplatin; DICE-L-asp, comprising dexamethasone, ifosfamide, cisplatin, etoposide, and L-asparaginase; MESA, comprising methotrexate, etoposide, dexamethasone, and pegaspargase; and GELAD, comprising gemcitabine, etoposide, peg-asparaginase, and dexamethasone. These regimens were followed by interim or end-of-treatment radiotherapy. Reported 5-year PFS ranged from 64 to 83%. In a retrospective study of 303 patients with stage I/II nasal disease, sequential chemotherapy and radiotherapy produced CR, PFS, and OS comparable to concurrent chemoradiotherapy with or without later consolidation chemotherapy. Thus, radiotherapy timing does not appear critical when effective chemotherapy is administered."
+  },
+  {
+   "heading": "Table 2 Major regimens used in NK/T‑cell lymphomas, listed in alphabetical order according to acronyms",
+   "content": "The table presents the principal chemotherapy regimens used for NK/T-cell lymphoma in alphabetical acronym order. It specifies their component drugs, daily doses, administration routes where provided, treatment schedules, and supporting references."
+  },
+  {
+   "heading": "Fig. 2 Treatment algorithm of NK/T‑cell lymphoma.",
+   "content": "The treatment algorithm indicates that non-nasal disease at any stage and aggressive leukaemia/lymphoma should follow the treatment approach for stage III/IV nasal lymphoma. Dotted connections identify possible treatment options."
+  },
+  {
+   "heading": "Table 3 Outcome of patients with NK/T‑cell lymphomas treated with asparaginase‑containing regimens",
+   "content": "The table summarizes outcomes with asparaginase-containing regimens according to treatment status and disease stage. It reports ORR, CR, PFS, OS, and the corresponding references, including regimens combined with radiotherapy."
+  },
+  {
+   "heading": "Practical approach to stage I/II nasal NK/T‑cell lymphomas",
+   "content": "Asparaginase-containing chemotherapy combined with radiotherapy is standard care. Most centres use a sequential approach, reflected in the large number of studies using this strategy. Chemotherapy is easier to arrange for newly diagnosed patients who may require immediate treatment. Initial disease control often improves performance before subsequent radiotherapy and thereby improves its tolerability. Concurrent chemoradiotherapy is rarely used because promptly arranging radiotherapy is logistically difficult and simultaneous chemotherapy causes serious mucosal and systemic toxicity, with particularly poor tolerability in elderly patients. Plasma EBV DNA should be measured serially during therapy, aiming for an undetectable level after two to three chemotherapy cycles. Interim PET/CT should also be obtained, with a target Deauville score ≤ 3. Failure to meet these interim targets suggests that treatment alteration or modification may be required. At treatment completion, undetectable plasma EBV DNA and PET/CT Deauville score ≤ 3 are both required for durable remission. Failure to meet these end-of-treatment targets indicates a need for further treatment to improve outcomes. Plasma EBV DNA should continue to be monitored during follow-up. Surveillance PET/CT is unnecessary when EBV DNA remains undetectable."
+  },
+  {
+   "heading": "Management of stage III/IV nasal NK/T‑cell lymphomas",
+   "content": "Asparaginase-containing chemotherapy is standard care for stage III/IV nasal disease. Anthracycline-containing CHOP or CHOP-like treatment should not be used. SMILE is the most widely used regimen and has the greatest cumulative experience. Studies in newly diagnosed stage III/IV patients treated with SMILE reported CR in 40–54% and 5-year OS of 47%. Other regimens used in this setting include AspaMetDex, containing L-asparaginase, methotrexate, and dexamethasone; MEDA, containing methotrexate, etoposide, dexamethasone, and pegylated asparaginase; and P-GEMOX. Their reported outcomes varied but were broadly comparable. Most reports provided only short-term results, leaving long-term outcomes uncertain. These regimens have not been compared with one another, so their relative efficacy remains undefined. Prospective and retrospective comparisons of DDGP, containing dexamethasone, gemcitabine, cisplatin, and pegylated asparaginase, with SMILE purported to show better CR and survival with DDGP. The authors consider these comparisons seriously flawed because exceptionally poor outcomes in the SMILE groups explained the apparent, probably erroneous, DDGP advantage. SMILE therefore remains the current standard for stage III/IV NK/T-cell lymphoma. Despite the high activity of asparaginase-containing regimens, survival curves plateau at about 40%, suggesting that additional treatment is needed."
+  },
+  {
+   "heading": "Haematopoietic stem cell transplantation (HSCT)",
+   "content": "Frontline autologous HSCT is generally not recommended for nasal NK/T-cell lymphoma because its additional survival benefit is doubtful. A retrospective frontline autologous HSCT study reported post-transplant CR rates of 90% in stage I/II and 65.5% in stage III/IV disease. The corresponding 3-year PFS and OS were 65% and 68% for stage I/II, and 40% and 52% for stage III/IV. In a phase II study of stage III/IV disease, VIDL was followed by autologous HSCT. Among patients who underwent transplantation, only 47% remained in remission after a short median follow-up of 31 months. Although no direct comparison was performed, these outcomes did not appear different from those achieved with asparaginase-containing chemotherapy alone, suggesting that autologous HSCT did not improve outcomes in these settings. Allogeneic HSCT may be curative through a putative graft-versus-lymphoma effect. Its role has not been examined in a randomized trial. An early retrospective analysis, involving heterogeneous preceding treatments and variable HSC sources, reported 2-year survival of merely 30–40%. Later studies in highly selected patients with advanced-stage or relapsed/refractory disease reported 5-year OS of more than 50%. High treatment-related mortality remains an obstacle to recommending allogeneic HSCT for every patient with advanced-stage or relapsed/refractory disease."
+  },
+  {
+   "heading": "Management of non‑nasal NK/T‑cell lymphomas and aggressive NK‑cell leukaemia/lymphoma",
+   "content": "Most previously reported non-nasal cases were not staged with PET/CT. It is therefore uncertain whether some represented disseminated nasal lymphoma, potentially explaining their apparently poorer prognosis. Skin and the gastrointestinal tract are the most frequent primary sites. Cutaneous disease is rarely localized at diagnosis and usually includes regional nodes or distant organs. A cited study reported poor prognosis, with 5-year OS of merely 25%. Gastrointestinal disease usually presents at an advanced stage with B-symptoms. Treatment is often delayed by surgical complications such as bowel obstruction and perforation. A cited study reported a dismal median OS of < 8 months. Unless PET/CT establishes genuinely localized non-nasal disease, which is highly uncommon, treatment should be the same as for stage III/IV nasal lymphoma. Aggressive NK/T-cell leukaemia/lymphoma has an extremely aggressive course; before effective treatments became available, survival was measured merely in weeks. These patients should receive vigorous supportive treatment and begin asparaginase-containing chemotherapy as soon as feasible. Allogeneic HSCT is necessary for any prospect of survival."
+  },
+  {
+   "heading": "Practical approach to stage III/IV‑nasal and non‑nasal NK/T‑cell lymphomas, and aggressive NK‑cell leukaemia/lymphoma",
+   "content": "Asparaginase-containing regimens are standard care. Interim and end-of-treatment targets remain undetectable plasma EBV DNA and PET/CT Deauville score≤ 3. Central nervous system (CNS) disease is exceptionally uncommon in stage I/II nasal lymphoma but occasionally occurs in stage III/IV nasal disease, non-nasal disease, and aggressive NK/-T cell leukaemia/lymphoma. A cited study found that regimens incorporating intermediate-dose methotrexate, such as SMILE or SMILE-like treatment, significantly reduced CNS involvement. Patients with high PINK/ PINK-E scores or disseminated non-nasal disease should therefore receive SMILE or SMILE-like regimens, because these characteristics are risk factors for CNS disease. Given unsatisfactory survival, patients with stage III/IV nasal disease, non-nasal disease of any stage, or aggressive NK-cell leukaemia/lymphoma should be assessed for additional treatment even after molecular remission, defined by undetectable EBV DNA, or radiological remission, defined by PET/CT Deauville score≤ 3. Autologous HSCT provides no additional benefit. Allogeneic HSCT should be considered, although reported experience remains anecdotal and information about HSC source and optimal conditioning is scarce. Further research and prospective studies are required."
+  },
+  {
+   "heading": "Management of relapsed/refractory NK/T‑cell lymphomas",
+   "content": "Patients whose lymphoma relapses after, or is refractory to, anthracycline-containing treatment may still be effectively salvaged with asparaginase-containing regimens. In the non-anthracycline treatment era, however, relapsed/refractory disease has a dismal prognosis. A cited study reported median PFS of 4.1 months and OS of 6.4 months. Chemotherapy-based approaches are largely ineffective in this setting, and patients should be considered for clinical trials of novel treatments."
+  },
+  {
+   "heading": "Immune checkpoint blockade",
+   "content": "Initial clinical evidence for immune checkpoint blockade came from seven patients with relapsed/refractory NK/T-cell lymphoma after failure of asparaginase-based treatment and allogeneic HSCT. The anti-PD1 antibody pembrolizumab produced ORR of 100%; five patients attained CR after a median of seven treatment cycles. In another study, four of seven relapsed/refractory patients responded to pembrolizumab. Of the two patients attaining CR, one remained in remission after eighteen cycles. Lymphoma-cell PD-L1 expression did not appear to correlate with pembrolizumab response. Low-dose nivolumab, another anti-PD1 antibody, was also reported to be effective: all three treated relapsed/refractory patients responded, and one remained in continuous CR after nine cycles. In a study of 28 relapsed/refractory patients, the anti-PD1 antibody Sintilimab achieved ORR of 67.9% and 2-year OS of 78.6%. A prospective phase II study of the anti-PD-L1 antibody avelumab reported ORR of 38% and CR of 24%. Five patients had durable responses after a median of eighteen treatment cycles. In that study, lymphoma-cell PD-L1 expression correlated with response. The authors regard PD1/PD-L1 blockade as a safe and effective approach for relapsed/refractory disease, while emphasizing that predictors of response remain largely undefined. Immune checkpoint inhibition should therefore continue to be studied in clinical trials. Future studies combining it with chemotherapy or other novel treatments are warranted."
+  },
+  {
+   "heading": "Other immunotherapies and cellular therapy",
+   "content": "NK/T-cell lymphoma cells express CD30 and CD38, which have both been investigated as treatment targets. Reports described efficacy of the anti-CD30 antibody conjugate brentuximab vedotin (BV) in two relapsed/refractory patients, but formal studies in NK/T-cell lymphoma have not been conducted. Anecdotal reports suggested activity of the anti-CD38 antibody daratumumab in relapsed disease. However, a formal phase 2 study in relapsed/refractory patients yielded disappointing results: ORR was merely 25%, with no CR. Adoptive therapy using autologous EBV-specific cytotoxic T-cells (CTL) is another immunotherapeutic strategy. In a phase 2 study in relapsed NK/T-cell lymphoma, CTL products were successfully generated in 32/47 cases and subsequently administered to fifteen patients. ORR was 50%, CR was 30%, and median PFS was 12.3 months. Clinical usefulness is constrained by logistical complexity, a high production failure rate of 32%, and the about 25 days required before the product becomes available."
+  },
+  {
+   "heading": "Novel drugs",
+   "content": "Chidamide is an orally active histone deacetylase inhibitor (HDACi) targeting histone deacetylases 1, 2, 3, and 10. Across three studies comprising 115 relapsed/refractory NK/T-cell lymphoma cases, chidamide produced ORR of 38% and CR of 16%. Alisertib, an aurora kinase A inhibitor, was administered to five relapsed/refractory patients within two studies; only one patient, corresponding to 20%, achieved a partial response. Other agents approved for T-cell lymphomas, including pralatrexate and romidepsin, have been evaluated in too few NK/T-cell lymphoma cases to establish their efficacy."
+  },
+  {
+   "heading": "Conclusions and perspectives",
+   "content": "Treatment of stage I/II NK/T-cell lymphoma has improved substantially over the past decade. With asparaginase-based chemotherapy plus radiotherapy, the majority of patients can expect cure. Stage III/IV and relapsed/refractory disease remain difficult to manage. Alongside genomic analyses, detailed single-cell-resolution investigation of EBV-associated oncogenesis and antitumour immunity may reveal new multipronged strategies directed at lymphoma cells and their microenvironment. Because the disease remains relatively uncommon even in higher-prevalence regions, multicentre clinical trials should be established to guide future mechanism-based treatment within precision medicine."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

@@ -1,0 +1,1863 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Appropriate management of polycythaemia vera with cytoreductive drug therapy: European LeukemiaNet 2021 recommendations",
+  "organization": "European LeukemiaNet (ELN)",
+  "doi": null,
+  "authors": [
+   {
+    "name": "Monia Marchetti",
+    "role": "Methodologist",
+    "affiliation": "Hematology and Transplant Unit, Azienda Ospedaliera SS Antonio e Biagio e Cesare Arrigo, University of Eastern Pedemont, Alessandria, Italy"
+   },
+   {
+    "name": "Alessandro Maria Vannucchi",
+    "role": "Expert panel member",
+    "affiliation": "Center for Innovation and Research in Myeloproliferative Neoplasms, Hematology Unit, Azienda Ospedaliera Universitaria Careggi, University of Florence, Florence, Italy"
+   },
+   {
+    "name": "Martin Griesshammer",
+    "role": "Expert panel member",
+    "affiliation": "University Clinic for Hematology, Oncology, Hemostaseology and Palliative Care, Johannes Wesling Medical Center Minden, UKRUB, University of Bochum, Bochum, Germany"
+   },
+   {
+    "name": "Claire Harrison",
+    "role": "Expert panel member",
+    "affiliation": "Department of Haematology, Guy’s and St Thomas’ NHS Foundation Trust, London, UK"
+   },
+   {
+    "name": "Steffen Koschmieder",
+    "role": "Expert panel member",
+    "affiliation": "Department of Hematology, Oncology, Hemostaseology, and Stem Cell Transplantation, Faculty of Medicine, RWTH Aachen University, Aachen, Germany"
+   },
+   {
+    "name": "Heinz Gisslinger",
+    "role": "Expert panel member",
+    "affiliation": "Department of Internal Medicine I, Division of Hematology and Blood Coagulation, Medical University of Vienna, Vienna, Austria"
+   },
+   {
+    "name": "Alberto Álvarez-Larrán",
+    "role": "Expert panel member",
+    "affiliation": "Hematology Department, Hospital Clínic, Institut d’Investigacions Biomèdiques August Pi i Sunyer, Barcelona, Spain"
+   },
+   {
+    "name": "Valerio De Stefano",
+    "role": "Expert panel member",
+    "affiliation": "Section of Hematology, Department of Radiological and Hematological Sciences, Catholic University, Policlinico Universitario ‘A Gemelli’ IRCCS, Rome, Italy"
+   },
+   {
+    "name": "Paola Guglielmelli",
+    "role": "Expert panel member",
+    "affiliation": "Center for Innovation and Research in Myeloproliferative Neoplasms, Hematology Unit, Azienda Ospedaliera Universitaria Careggi, University of Florence, Florence, Italy"
+   },
+   {
+    "name": "Francesca Palandri",
+    "role": "Expert panel member",
+    "affiliation": "Institute of Hematology L and A Seràgnoli, IRCCS Azienda Ospedaliero-Universitaria di Bologna, Bologna, Italy"
+   },
+   {
+    "name": "Francesco Passamonti",
+    "role": "Expert panel member",
+    "affiliation": "Department of Medicine and Surgery, University of Insubria, ASST Sette Laghi, Varese, Italy"
+   },
+   {
+    "name": "Giovanni Barosi",
+    "role": "Expert panel member",
+    "affiliation": "Center for the Study of Myelofibrosis, IRCCS Policlinico San Matteo Foundation, Pavia, Italy"
+   },
+   {
+    "name": "Richard T Silver",
+    "role": "Expert panel member",
+    "affiliation": "Myeloproliferative Neoplasms Center, Division of Hematology and Oncology, Weill Cornell Medicine, New York, NY, USA"
+   },
+   {
+    "name": "Rüdiger Hehlmann",
+    "role": "Expert panel member",
+    "affiliation": "ELN Foundation Weinheim, Heidelberg University, Heidelberg, Germany"
+   },
+   {
+    "name": "Jean-Jacques Kiladjian",
+    "role": "Expert panel member",
+    "affiliation": "Université de Paris, AP-HP, Hôpital Saint-Louis, Centre d’Investigations Cliniques, INSERM, Paris, France"
+   },
+   {
+    "name": "Tiziano Barbui",
+    "role": "Chair and corresponding author",
+    "affiliation": "FROM Research Foundation, Papa Giovanni XXIII Hospital, Bergamo, Italy"
+   }
+  ],
+  "year": 2022,
+  "version": "2021",
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Haematology",
+  "jurisdiction": "International",
+  "source_pages": null,
+  "quality_flags": [
+   "The abstract and Panel 1 give different criteria for persistent leukocytosis: the abstract uses >15×10⁹ white blood cells per L, whereas Panel 1 recommends cytoreduction for >20 × 10⁹ cells per L confirmed at 3 months without therapy and separately considers progressive and persistent leukocytosis."
+  ],
+  "summary": "These European LeukemiaNet recommendations address when to initiate or change cytoreductive drug therapy in polycythaemia vera, using systematic evidence assessment through GRADE alongside expert consensus. They identify selected patients with low-risk disease who may need cytoreduction rather than recommending it universally, and favour ropeginterferon alfa-2b or pegylated interferon alfa-2a as initial cytoreductive therapy in eligible treatment-naive patients younger than 60 years without previous vascular events. They also define circumstances for changing hydroxyurea treatment because of intolerance or insufficient clinical response, with the choice between interferon alfa and ruxolitinib tailored to individual clinical characteristics and preferences.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "polycythaemia vera"
+  ],
+  "care_settings": [
+   "Clinical practice"
+  ],
+  "target_population": [
+   "Patients with polycythaemia vera",
+   "Patients with low-risk polycythaemia vera, defined as younger than 60 years without previous vascular events",
+   "Treatment-naive patients with low-risk polycythaemia vera who require cytoreductive drug therapy",
+   "Patients with polycythaemia vera receiving hydroxyurea who have intolerance or an insufficient clinical response",
+   "Patients older than 60 years with polycythaemia vera"
+  ],
+  "therapeutic_areas": [
+   "Cytoreductive drug therapy",
+   "Phlebotomy",
+   "Antiplatelet therapy",
+   "Primary cardiovascular prevention"
+  ]
+ },
+ "therapies_index": [
+  {
+   "name": "phlebotomy",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "The induction phase aims to bring haematocrit below 45%, followed by maintenance phlebotomies to sustain haematocrit control.",
+   "key_toxicities": [
+    "Repeated post-phlebotomy syncope can occur despite preventive measures."
+   ],
+   "monitoring": [
+    "Assess haematocrit control and the number of phlebotomies required during maintenance.",
+    "Assess tolerance, including recurrent syncope, blood phobia causing avoidance despite counselling, and severe venous-access difficulties."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "aspirin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Low-dose treatment is described as part of usual management alongside phlebotomy in patients with low-risk polycythaemia vera.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "hydroxyurea",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "The second-line recommendations assess insufficient clinical response after treatment at ≥1·5 g per day for at least 4 months without intolerance; this is a response-assessment criterion rather than a starting-dose recommendation.",
+   "key_toxicities": [
+    "Intolerance develops in about 10–15% of treated patients with polycythaemia vera.",
+    "Non-haematological intolerance includes grade 3–4 or prolonged grade 2 toxicity at any dose, such as mucocutaneous manifestations, gastrointestinal symptoms, fever, or pneumonitis.",
+    "Haematological intolerance includes haemoglobin <100 g/L, platelet count <100 × 10⁹ cells per L, or neutrophil count <1 × 10⁹ cells per L at the lowest dose needed to achieve a response.",
+    "Secondary skin malignancies are a concern."
+   ],
+   "monitoring": [
+    "Evaluate haematological and non-haematological intolerance.",
+    "Assess persistent symptoms, platelet and leukocyte counts, microvascular symptoms, spleen enlargement, haematocrit control, and phlebotomy requirements when evaluating an inadequate response.",
+    "Evaluate the development of non-melanoma skin cancers, clinically relevant bleeding, venous thrombosis, or arterial thrombosis when considering a treatment change."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "interferon alfa",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Across meta-analyses and large retrospective studies, Grade 3–4 adverse events occurred in 178 (18%) of 998 patients and were the principal reason for treatment discontinuation.",
+    "Treatment-limiting adverse effects were mainly cytopenias and neuropsychiatric, endocrine, or autoimmune disorders."
+   ],
+   "monitoring": [
+    "Before treatment, screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "pathway_refs": [
+    "path_05",
+    "path_06",
+    "path_07",
+    "path_08",
+    "path_09",
+    "path_10"
+   ]
+  },
+  {
+   "name": "ropeginterferon alfa-2b",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Approved for patients with polycythaemia vera in Europe and the USA."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "In PROUD-CONTI, the reported adverse-event rate was 4·2 per 100 patient years, compared with 6·6 per 100 patient years with hydroxyurea.",
+    "In PROUD-CONTI, treatment discontinuation occurred at 2·2 cases per 100 patient years, compared with 2·8 cases per 100 patient years with hydroxyurea; cumulative discontinuation was 17% among patients receiving ropeginterferon alfa-2b."
+   ],
+   "monitoring": [
+    "As a formulation of interferon alfa, pretreatment screening should assess subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "pathway_refs": [
+    "path_02",
+    "path_03",
+    "path_04"
+   ]
+  },
+  {
+   "name": "pegylated interferon alfa-2a",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "As a formulation of interferon alfa, pretreatment screening should assess subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "pathway_refs": [
+    "path_02",
+    "path_03",
+    "path_04"
+   ]
+  },
+  {
+   "name": "pegylated interferon alfa",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "As a formulation of interferon alfa, pretreatment screening should assess subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "non-pegylated interferon alfa",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "As a formulation of interferon alfa, pretreatment screening should assess subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "ruxolitinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits JAK1/JAK2.",
+   "approved_indications": [
+    "Approved in Europe in 2015 for the treatment of polycythaemia vera."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "In RESPONSE, herpes zoster occurred at 3·8 events per 100 patient years with ruxolitinib, versus no events with best available treatment.",
+    "Propensity-adjusted retrospective studies reported more recurrent infections with ruxolitinib than with best available treatment.",
+    "Secondary malignancy rates were higher with ruxolitinib than with best available treatment in RESPONSE (7·0 per 100 patient years vs 4·1 per 100 patient years) and RESPONSE-2 (2·7 per 100 patient years vs 1·9 per 100 patient years).",
+    "Case-control studies associated ruxolitinib exposure with a higher risk of nonmelanoma skin cancers than phlebotomy or interferon exposure.",
+    "A propensity-matched analysis comparing 31 patients receiving ruxolitinib with 14 patients not receiving it reported an HR for secondary malignancies of 10·8 (95% CI 2·54–45·92).",
+    "Cumulative treatment discontinuation was 15% among patients receiving ruxolitinib in RESPONSE and RESPONSE-2."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06",
+    "path_07",
+    "path_08",
+    "path_09",
+    "path_10"
+   ]
+  },
+  {
+   "name": "alkylating agents",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "antiplatelet therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "antihistamines",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Poor tolerance of phlebotomy",
+    "associated_therapies": [
+     "phlebotomy"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Repeated syncope after phlebotomy despite appropriate preventive measures.",
+     "Blood phobia causing avoidance despite counselling.",
+     "Major difficulty obtaining venous access."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Poor tolerance meeting the specified clinical criteria",
+      "actions": "Cytoreductive drug therapy is recommended for patients with low-risk polycythaemia vera who meet these intolerance criteria (consensus: 100%)."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Intolerance to hydroxyurea",
+    "associated_therapies": [
+     "hydroxyurea"
+    ],
+    "incidence": "Intolerance prompting a treatment change develops in about 10–15% of patients with polycythaemia vera receiving hydroxyurea.",
+    "recognition": [],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Intolerance requiring a treatment change",
+      "actions": "Select either ruxolitinib or interferon alfa according to individual characteristics, particularly age, spleen size, symptoms, previous skin cancers, and patient preferences (consensus: 80%; strength of recommendation: neutral)."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Non-haematological toxicity during hydroxyurea treatment",
+    "associated_therapies": [
+     "hydrourea",
+     "hydroxyurea"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Mucocutaneous manifestations.",
+     "Gastrointestinal symptoms.",
+     "Fever.",
+     "Pneumonitis."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "grade 3–4 or prolonged grade 2 non-haematological toxicity at any dose",
+      "actions": "A change to another cytoreductive drug is recommended (consensus: 100%; strength of the recommendation: strong)."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "Change from hydroxyurea to another cytoreductive drug when grade 3–4 or prolonged grade 2 non-haematological toxicity occurs at any dose."
+   },
+   {
+    "event": "Haematological toxicity during hydroxyurea treatment",
+    "associated_therapies": [
+     "hydroxyurea"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Haemoglobin <100 g/L.",
+     "Platelet count <100 × 10⁹ cells per L.",
+     "Neutrophil count <1 × 10⁹ cells per L."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Haematological toxicity meeting any specified threshold at the lowest hydroxyurea dose needed for a response",
+      "actions": "A change to another cytoreductive drug is recommended (consensus: 100%; strength of the recommendation: strong)."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "Change treatment if haemoglobin <100 g/L, platelet count <100 × 10⁹ cells per L, or neutrophil count <1 × 10⁹ cells per L occurs at the lowest hydroxyurea dose that achieves a response."
+   },
+   {
+    "event": "Adverse events and treatment discontinuation with ropeginterferon alfa-2b, hydroxyurea, or ruxolitinib",
+    "associated_therapies": [
+     "ropeginterferon alfa-2b",
+     "hydroxyurea",
+     "ruxolitinib"
+    ],
+    "incidence": "PROUD-CONTI reported similar adverse-event rates with ropeginterferon alfa-2b (4·2 per 100 patient years) and hydroxyurea (6·6 per 100 patient years). Treatment discontinuation rates were also similar: 2·2 cases per 100 patient years with ropeginterferon alfa-2b vs 2·8 cases per 100 patient years with hydroxyurea. Cumulative discontinuation rates were about 16% across PROUD-CONTI (17% of patients receiving ropeginterferon alfa-2b) and RESPONSE and RESPONSE-2 (15% of patients receiving ruxolitinib).",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Severe adverse events during interferon alfa treatment",
+    "associated_therapies": [
+     "interferon alfa"
+    ],
+    "incidence": "Meta-analyses and large retrospective real-life studies reported Grade 3–4 adverse events in 178 (18%) of 998 patients receiving interferon alfa; these events were the principal reason for treatment discontinuation.",
+    "recognition": [
+     "Cytopenias.",
+     "Neuropsychiatric disorders.",
+     "Endocrine disorders.",
+     "Autoimmune disorders."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Before interferon alfa is selected, screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Herpes zoster infection during ruxolitinib treatment",
+    "associated_therapies": [
+     "ruxolitinib"
+    ],
+    "incidence": "In RESPONSE, an increased herpes zoster risk was documented only in the ruxolitinib group: 3·8 events per 100 patient years vs no events with best available treatment.",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Recurrent infections during ruxolitinib treatment",
+    "associated_therapies": [
+     "ruxolitinib"
+    ],
+    "incidence": "Propensity-adjusted retrospective studies found a greater risk of recurrent infections with ruxolitinib than with best available treatment.",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Secondary malignancies",
+    "associated_therapies": [
+     "hydroxyurea",
+     "ruxolitinib"
+    ],
+    "incidence": "Secondary skin malignancies were reported after hydroxyurea or ruxolitinib, but not after interferon alfa. RESPONSE reported secondary malignancy rates of 7·0 per 100 patient years with ruxolitinib vs 4·1 per 100 patient years with best available treatment; RESPONSE-2 reported 2·7 per 100 patient years vs 1·9 per 100 patient years, respectively. A propensity-matched analysis comparing 31 patients receiving ruxolitinib with 14 patients not receiving ruxolitinib reported an HR for secondary malignancies of 10·8 (95% CI 2·54–45·92) in the ruxolitinib group. A population-based study reported a four-fold lower secondary malignancy risk with interferon alfa than with hydroxyurea. In case-control and randomised studies, secondary malignancy incidence with interferon alfa was similar to or below that of the overall polycythaemia vera population.",
+    "recognition": [
+     "Development of non-melanoma skin cancers.",
+     "Case-control studies associated ruxolitinib exposure with a greater risk of nonmelanoma skin cancers than phlebotomy or interferon exposure."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Non-melanoma skin cancers developing during hydroxyurea treatment",
+      "actions": "A change to another cytoreductive drug is recommended (consensus: 80%; strength of the recommendation: weak)."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "Development of non-melanoma skin cancers is a criterion for changing from hydroxyurea to another cytoreductive drug."
+   },
+   {
+    "event": "Clinically relevant bleeding and acquired von Willebrand factor syndrome",
+    "associated_therapies": [],
+    "incidence": null,
+    "recognition": [
+     "Severe acquired von Willebrand factor syndrome is defined by von Willebrand factor activity of <30% and is reported in myeloproliferative neoplasms, particularly with very high platelet counts.",
+     "Disease-related bleeding can occur irrespective of platelet count."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Symptomatic acquired von Willebrand factor syndrome or bleeding attributable to polycythaemia vera",
+      "actions": "Cytoreductive drug therapy should be considered. The panel acknowledged the absence of direct supporting evidence."
+     },
+     {
+      "severity": "Clinically relevant bleeding developing during hydroxyurea treatment",
+      "actions": "A change to another cytoreductive drug is recommended (consensus: 80%; strength of the recommendation: weak)."
+     }
+    ],
+    "prevention": [
+     "Consider cytoreductive drugs in patients with extremely high platelet counts (>1500×10⁹ platelets per L) to prevent clinically relevant bleeding; this recommendation lacks direct supporting evidence."
+    ],
+    "dose_modifications": "Clinically relevant bleeding during hydroxyurea treatment is a criterion for changing to another cytoreductive drug."
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": null,
+    "recommendation": "Screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders before considering interferon alfa treatment.",
+    "target_population": "Patients being considered for interferon alfa.",
+    "duration": null
+   },
+   {
+    "type": null,
+    "recommendation": "Consider cytoreductive drug therapy to prevent clinically relevant bleeding in patients with extremely high platelet counts (>1500×10⁹ platelets per L), while recognising that direct supporting evidence is lacking.",
+    "target_population": "Patients with polycythaemia vera and extremely high platelet counts (>1500×10⁹ platelets per L).",
+    "duration": null
+   },
+   {
+    "type": "primary prevention",
+    "recommendation": "Primary prevention strategies should already have been implemented before an individual trial of cytoreductive drug therapy is considered for relevant cardiovascular risk (consensus: 85%).",
+    "target_population": "Patients with low-risk polycythaemia vera and relevant cardiovascular risk being considered for a trial of cytoreductive drug therapy.",
+    "duration": null
+   }
+  ],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "Herpes zoster infection",
+    "prevention": null,
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "Recurrent infections",
+    "prevention": null,
+    "management": null
+   }
+  ]
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Polycythaemia vera",
+   "synonyms": [],
+   "description": "A clonal haematopoietic stem-cell disease characterised by JAK2 mutations in exon 14 or exon 12. The disease can impair quality of life and shorten survival, principally through vascular complications and progression to myelofibrosis, myelodysplastic syndrome, or acute myeloid leukaemia.",
+   "epidemiology": "The document describes this as a rare disorder.",
+   "clinical_presentation": "Manifestations can include erythrocytosis, systemic symptoms, major thrombosis, and microvascular symptoms. Additional clinically important features include itching, symptomatic splenomegaly, leukocytosis, thrombocytosis, and disease-related bleeding.",
+   "subtypes": [
+    {
+     "name": "low-risk polycythaemia vera",
+     "distinguishing_features": "Conventionally defined by age younger than 60 years and no previous vascular events."
+    },
+    {
+     "name": "high-risk polycythaemia vera",
+     "distinguishing_features": null
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Haematocrit measurement",
+     "purpose": "Assess erythrocytosis control and identify inadequate response to treatment.",
+     "when_indicated": "During treatment with phlebotomy or cytoreductive drugs.",
+     "interpretation": "In the CytoPV trial, a median haematocrit value of 45% or higher was associated with significantly greater risk of vascular events and death: hazard ratio [HR] 3·91, 95% CI 1·45–10·53, p=0·007."
+    },
+    {
+     "test": "Leukocyte count",
+     "purpose": "Identify persistent or progressive leukocytosis relevant to treatment decisions.",
+     "when_indicated": "When assessing disease control, including response to hydroxyurea.",
+     "interpretation": "For inadequate response to hydroxyurea, progressive leukocytosis means at least 100% increase if baseline count is <10 × 10⁹ cells per L or at least 50% increase if baseline count is >10 × 10⁹ cells per L; persistence requires a leukocyte count >15 × 10⁹ cells per L confirmed at 3 months."
+    },
+    {
+     "test": "Platelet count",
+     "purpose": "Assess thrombocytosis and haematological toxicity.",
+     "when_indicated": "During assessment of disease control and hydroxyurea tolerability.",
+     "interpretation": "In patients receiving hydroxyurea, a platelet count >1000 × 10⁹ cells per L, microvascular symptoms, or both, persisting for more than 3 months can indicate insufficient clinical response. A platelet count <100 × 10⁹ cells per L at the lowest hydroxyurea dose achieving a response meets the panel's haematological intolerance criterion."
+    },
+    {
+     "test": "Haemoglobin",
+     "purpose": "Identify haematological intolerance to hydroxyurea.",
+     "when_indicated": "At the lowest hydroxyurea dose needed to achieve a response.",
+     "interpretation": "Haemoglobin <100 g/L meets the panel's haematological intolerance criterion."
+    },
+    {
+     "test": "Neutrophil count",
+     "purpose": "Identify haematological intolerance to hydroxyurea.",
+     "when_indicated": "At the lowest hydroxyurea dose needed to achieve a response.",
+     "interpretation": "A neutrophil count <1 × 10⁹ cells per L meets the panel's haematological intolerance criterion."
+    },
+    {
+     "test": "von Willebrand factor activity",
+     "purpose": "Characterise acquired von Willebrand factor syndrome associated with bleeding risk.",
+     "when_indicated": null,
+     "interpretation": "Severe acquired von Willebrand factor syndrome is defined by von Willebrand factor activity of <30% and is reported particularly with very high platelet counts."
+    },
+    {
+     "test": "Spleen size assessment",
+     "purpose": "Assess symptomatic or progressive splenomegaly and inform treatment selection.",
+     "when_indicated": "When evaluating insufficient clinical response to hydroxyurea or selecting a subsequent cytoreductive drug.",
+     "interpretation": "The panel's hydroxyurea response criteria include symptomatic or progressive splenomegaly with an increase in spleen size by more than 5 cm from the left costal margin in 1 year. Clinically relevant splenomegaly is uncommon before transformation to myelofibrosis."
+    },
+    {
+     "test": "Total symptom score and itching score",
+     "purpose": "Identify persistent disease-related symptoms despite hydroxyurea.",
+     "when_indicated": "When assessing insufficient clinical response after hydroxyurea at ≥1·5 g per day for at least 4 months without intolerance.",
+     "interpretation": "A total symptom score of at least 20 or an itching score of at least ten for at least 6 months meets the panel's persistent symptom criterion."
+    },
+    {
+     "test": "14-item MPN-SAF total symptom score",
+     "purpose": "Measure treatment-related changes in symptom burden.",
+     "when_indicated": "Used in the RESPONSE and RESPONSE-2 trials.",
+     "interpretation": "These trials reported symptom responses using at least a 50% reduction in total symptom score."
+    },
+    {
+     "test": "MPN-10 total symptom scores",
+     "purpose": "Assess symptom burden during treatment.",
+     "when_indicated": "Used during the first 12 months of the MAJIC trial.",
+     "interpretation": "The trial reported significantly lower mean symptom scores with ruxolitinib than with best available therapy."
+    },
+    {
+     "test": "EQ-5D score",
+     "purpose": "Assess quality of life.",
+     "when_indicated": "Used in the PROUD-CONTI trial.",
+     "interpretation": "The trial suggested a trend towards overall improvement with ropeginterferon alfa-2b compared with hydroxyurea."
+    },
+    {
+     "test": "Screening for subclinical thyroid dysfunction",
+     "purpose": "Assess suitability for interferon alfa treatment.",
+     "when_indicated": "Before interferon alfa treatment is undertaken.",
+     "interpretation": null
+    },
+    {
+     "test": "Screening for autoimmune and psychiatric disorders",
+     "purpose": "Assess suitability for interferon alfa treatment.",
+     "when_indicated": "Before interferon alfa treatment is undertaken.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2",
+     "technique": null,
+     "clinical_significance": "Mutations in exon 14 or exon 12 characterise the disease."
+    },
+    {
+     "marker": "JAK2 V617F",
+     "technique": null,
+     "clinical_significance": "Allele burden was used to evaluate molecular response in treatment studies. In PROUD-CONTI, operational cure required an allele burden lower than 10%, complete haematological response maintained for at least 2 years, and absence of disease progression, thromboembolic events, or worsening symptoms. The document considers the value of molecular response for predicting long-term outcomes insufficiently established."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "European Society of Cardiology",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "The panel adopted this organisation's cardiovascular risk classification as a benchmark for baseline vascular risk assessment because the available evidence did not adequately distinguish the contribution of individual cardiovascular risk factors in polycythaemia vera from that in the general population."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Haematocrit measurement and recording of phlebotomy requirements.",
+     "Leukocyte and platelet counts to assess persistent or progressive blood-count abnormalities.",
+     "Haemoglobin, platelet count, and neutrophil count when evaluating hydroxyurea-related haematological intolerance.",
+     "Assessment of symptom burden, itching, spleen size, vascular events, bleeding, and treatment intolerance."
+    ],
+    "long_term_effects": [
+     "Vascular events and reduced life expectancy.",
+     "Transformation to myelofibrosis, myelodysplastic syndrome, or acute myeloid leukaemia.",
+     "Infections and secondary malignancies.",
+     "Secondary skin malignancies reported with hydroxyurea or ruxolitinib.",
+     "Increased herpes zoster and recurrent infection risk reported with ruxolitinib.",
+     "Cytopenias and neuropsychiatric, endocrine, or autoimmune disorders associated with interferon alfa."
+    ],
+    "survivorship_notes": "Quality of life and avoidance of long-term complications are central treatment goals. The panel highlights the potential cumulative burden of secondary malignancies and myelofibrosis in patients with longer life expectancy."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "low-risk polycythaemia vera",
+   "synonyms": [],
+   "description": "The conventional low-thrombotic-risk subgroup comprises patients younger than 60 years without previous vascular events. This designation does not eliminate clinically important vascular risk or the possibility of inadequate disease control.",
+   "epidemiology": null,
+   "clinical_presentation": "Some patients have impaired quality of life despite adequate haematocrit control with phlebotomy. Clinically relevant presentations include intolerance to phlebotomy, symptomatic progressive splenomegaly, persistent or progressive leukocytosis, extreme thrombocytosis, disease-related bleeding, severe itching, and a high overall symptom burden.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Leukocyte count",
+     "purpose": "Identify low-risk patients who may require cytoreductive treatment.",
+     "when_indicated": "When evaluating persistent or progressive leukocytosis without cytoreductive treatment.",
+     "interpretation": "Panel 1 recommends cytoreduction for a leukocyte count >20 × 10⁹ cells per L confirmed at 3 months without therapy. It advises considering cytoreduction for progressive leukocytosis, defined as at least 100% increase if baseline count is <10 × 10⁹ cells per L or at least 50% increase if baseline count is >10 × 10⁹ cells per L, together with a count >15 × 10⁹ cells per L confirmed at 3 months. The abstract summarises persistent leukocytosis using >15×10⁹ white blood cells per L, whereas Panel 1 distinguishes these criteria."
+    },
+    {
+     "test": "Platelet count",
+     "purpose": "Identify extreme thrombocytosis relevant to bleeding prevention and cytoreductive treatment decisions.",
+     "when_indicated": "When assessing the need for cytoreductive drugs.",
+     "interpretation": "Extreme thrombocytosis is defined as >1500 × 10⁹ platelets per L. Disease-related bleeding can also justify consideration of cytoreduction irrespective of platelet count."
+    },
+    {
+     "test": "Haematocrit measurement and phlebotomy requirement",
+     "purpose": "Assess whether phlebotomy provides adequate haematocrit control.",
+     "when_indicated": "During induction and maintenance treatment with phlebotomy.",
+     "interpretation": "Panel 1 defines inadequate control by a requirement for at least six phlebotomies per year for at least 2 years during maintenance after haematocrit concentrations below 45% have been reached during induction."
+    },
+    {
+     "test": "Spleen size assessment",
+     "purpose": "Identify symptomatic progressive splenomegaly.",
+     "when_indicated": "When considering cytoreductive treatment for splenic symptoms or enlargement.",
+     "interpretation": "Panel 1 uses an increase by >5 cm in the past year and requires transformation to myelofibrosis to have been excluded."
+    },
+    {
+     "test": "Total symptom score and itching score",
+     "purpose": "Identify persistent symptom burden that could justify a trial of cytoreductive drugs.",
+     "when_indicated": "When symptoms are not improved by phlebotomy, antiplatelet therapy, or antihistamines.",
+     "interpretation": "Panel 1 uses a total symptom score ≥20 or an itching score ≥5."
+    },
+    {
+     "test": "Assessment of phlebotomy tolerance",
+     "purpose": "Identify strictly defined intolerance supporting cytoreductive treatment.",
+     "when_indicated": "When patients report difficulty tolerating phlebotomy.",
+     "interpretation": "Qualifying problems are recurrent post-phlebotomy syncope despite appropriate prevention, blood phobia causing avoidance despite counselling, or severe venous-access difficulties."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2 V617F",
+     "technique": null,
+     "clinical_significance": "A high allele burden was considered as a possible indication for cytoreduction but was not retained because the indirect evidence was insufficient to support treatment initiation on this basis in low-risk patients."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": null,
+     "components": [
+      "Age.",
+      "History of vascular events."
+     ],
+     "risk_groups": [
+      {
+       "group": "low risk",
+       "criteria": "Younger than 60 years and no previous vascular events.",
+       "expected_outcome": "Vascular risk remains above the thresholds currently accepted for primary cardiovascular prevention."
+      }
+     ],
+     "interpretation": "The panel retained the conventional definition for practical reasons. Low-risk status alone does not establish that phlebotomy and antiplatelet therapy will be sufficient."
+    },
+    {
+     "name": "European Society of Cardiology",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "The panel used this cardiovascular risk classification as a baseline vascular risk benchmark. Relevant cardiovascular risk may support an individual trial of cytoreductive therapy after primary prevention measures have been implemented."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Repeat leukocyte counts at 3 months to establish persistence under the Panel 1 criteria.",
+     "Monitor haematocrit and the annual number of maintenance phlebotomies.",
+     "Assess spleen enlargement, symptom burden, itching, bleeding, and phlebotomy tolerance."
+    ],
+    "long_term_effects": [
+     "Persistent impairment of quality of life despite optimal haematocrit control.",
+     "Vascular events.",
+     "Progression to myelofibrosis."
+    ],
+    "survivorship_notes": "The panel does not recommend cytoreductive drugs for every low-risk patient. Treatment is restricted to selected clinical subgroups in whom meaningful improvement in important outcomes is expected. Evidence for universal treatment remains insufficient, and several proposed intervention thresholds rely on consensus and indirect evidence."
+   }
+  }
+ ],
+ "special_populations": [
+  {
+   "population": "Patients younger than 60 years without previous vascular events",
+   "considerations": "This low-risk population retains a greater thrombotic risk than the general population. Cytoreduction should be restricted to selected clinical subgroups rather than offered universally. Relevant features include strictly defined poor tolerance of phlebotomy, symptomatic progressive splenomegaly after excluding transformation to myelofibrosis, persistent or progressive leukocytosis, extreme thrombocytosis or disease-related bleeding, inadequate haematocrit control, persistent symptoms, and relevant cardiovascular risk despite primary prevention. A potentially longer lifespan raises concern about cumulative risks of secondary malignancies and myelofibrosis. Younger age alone or a high JAK2 allele burden was not considered sufficient grounds for starting cytoreduction.",
+   "treatment_modifications": "For treatment-naive patients who need cytoreduction, ropeginterferon alfa-2b or pegylated interferon alfa-2a should be considered first unless clinically contraindicated.",
+   "conditions": [
+    "polycythaemia vera"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Patients older than 60 years",
+   "considerations": "The panel retained the applicability of the 2018 ELN recommendations for initial cytoreductive treatment in this age group.",
+   "treatment_modifications": "Initial cytoreduction with either hydroxyurea or interferon alfa remains appropriate; hydroxyurea remains a mainstay in this population.",
+   "conditions": [
+    "polycythaemia vera"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Patients with intolerance to hydroxyurea or clinically important complications during treatment",
+   "considerations": "Intolerance includes grade 3–4 or prolonged grade 2 non-haematological toxicity at any dose, or haematological toxicity at the lowest dose needed for response: haemoglobin <100 g/L, platelet count <100 × 10⁹ cells per L, or neutrophil count <1 × 10⁹ cells per L. Additional reasons to change treatment include non-melanoma skin cancers and clinically relevant bleeding, venous thrombosis, or arterial thrombosis.",
+   "treatment_modifications": "A change to another cytoreductive drug is recommended when at least one of these criteria is met. Select ruxolitinib or interferon alfa according to age, spleen size, symptoms, skin cancer history, and patient preferences. Clinically relevant splenomegaly after hydroxyurea treatment was considered to favour ruxolitinib over interferon alfa.",
+   "conditions": [
+    "polycythaemia vera"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Patients with an insufficient clinical response to hydroxyurea",
+   "considerations": "An insufficient response is assessed after hydroxyurea at ≥1·5 g per day for at least 4 months without intolerance. Criteria include a total symptom score of at least 20 or an itching score of at least ten for at least 6 months; platelet count >1000 × 10⁹ cells per L, microvascular symptoms, or both for more than 3 months; symptomatic or progressive splenomegaly with an increase of more than 5 cm from the left costal margin in 1 year; progressive and persistent leukocytosis; or a requirement for six or more phlebotomies per year to maintain haematocrit below 45%. Progressive leukocytosis means at least 100% increase if the baseline count is <10 × 10⁹ cells per L or at least 50% increase if the baseline count is >10 × 10⁹ cells per L, together with a leukocyte count >15 × 10⁹ cells per L confirmed at 3 months.",
+   "treatment_modifications": "A change to another cytoreductive drug should be considered when at least one insufficient-response criterion is present. Choose between ruxolitinib and interferon alfa using individual clinical features and patient preferences.",
+   "conditions": [
+    "polycythaemia vera"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  }
+ ],
+ "keywords": {
+  "from_document": []
+ },
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1: Evidence supporting decisions about cytoreduction versus phlebotomy in low-risk polycythaemia vera",
+   "source_heading": "What benefits should be expected from cytoreductive drugs over phlebotomy in patients with low-risk polycythaemia vera?",
+   "data": {
+    "columns": [
+     null,
+     "Favours cytoreductive drug therapy?",
+     "Quality of evidence"
+    ],
+    "rows": [
+     [
+      "Disease transformation*",
+      "Yes†",
+      "Moderate 22,26,35,37"
+     ],
+     [
+      "Vascular events*",
+      "Yes",
+      "Moderate 36,37,38"
+     ],
+     [
+      "Symptoms*",
+      "Yes",
+      "Moderate 13,33,37,42"
+     ],
+     [
+      "Haematocrit control and haematological response",
+      "Yes",
+      "High 22,37,42"
+     ],
+     [
+      "Phlebotomy frequency",
+      "Yes",
+      "High 13"
+     ],
+     [
+      "Quality of life",
+      "Yes",
+      "Very low 27–34"
+     ],
+     [
+      "Adverse events",
+      "No",
+      "High 36,38,41"
+     ],
+     [
+      "Secondary malignancies",
+      "Yes and no‡",
+      "Low 18,39,40"
+     ],
+     [
+      "Overall survival",
+      "Yes",
+      "Very low 22,26"
+     ],
+     [
+      "Molecular response",
+      "Yes",
+      "High 22,36,37,42"
+     ]
+    ]
+   },
+   "description": "PICO question 1 concerns patients with polycythaemia vera younger than 60 years without previous vascular events, comparing the addition of interferon alfa or hydroxyurea to phlebotomy and antiplatelet therapy against phlebotomy and antiplatelet therapy alone. The outcomes considered include vascular events, transformation, disease-related symptoms, and other important undesirable outcomes. PICO denotes patient, intervention, comparator, outcome. An asterisk identifies outcomes ranked as critical using landmark analyses. For the transformation outcome marked †, large retrospective cohorts with very long follow-ups and propensity score or multivariate adjustment were not considered to have relevant risk of bias; the unblinded randomised study had partial risk of bias. Evidence was consistent, and one study reported a large effect with recombinant interferon. Indirectness was not regarded as serious because low-risk subgroup results were available and transformation risk does not depend on thrombotic risk class. The evidence favouring cytoreduction, particularly recombinant interferon, for transformation was graded Moderate. The ‡ qualification distinguishes increased secondary skin malignancies reported with hydroxyurea from the absence of such a reported increase with interferon alfa.",
+   "summary": "This table compares the direction and certainty of evidence for cytoreductive treatment versus phlebotomy-based treatment across critical and important outcomes. Evidence for vascular events, transformation, and symptoms is Moderate.",
+   "clinical_relevance": "The table supports selective rather than universal cytoreduction in low-risk disease, balancing potential benefits against adverse events and uncertainty in several long-term outcomes."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "checklist",
+   "title": "Panel 1: Criteria for cytoreduction and initial drug selection in low-risk polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "data": {
+    "columns": [],
+    "rows": []
+   },
+   "description": "Population: patients younger than 60 years without previous vascular events. Restrict consideration of cytoreductive drugs to defined clinical subgroups rather than all low-risk patients (consensus, 85%; strength: weak negative). Cytoreduction is recommended for: recurrent post-phlebotomy syncope despite suitable preventive measures, blood phobia causing avoidance despite counselling, or severe venous-access difficulty (consensus: 100%); progressive symptomatic splenomegaly with an increase >5 cm in the past year, after excluding transformation to myelofibrosis (consensus: 85%); or persistent leukocytosis with leukocyte count >20 × 10⁹ cells per L confirmed at 3 months without therapy (consensus: 85%). Consider cytoreduction for: progressive leukocytosis, defined by at least 100% increase when baseline count is <10 × 10⁹ cells per L or at least 50% increase when baseline count is >10 × 10⁹ cells per L, together with persistent leukocyte count >15 × 10⁹ cells per L confirmed at 3 months (consensus: 80%); extreme thrombocytosis >1500 × 10⁹ platelets per L, disease-related bleeding at any platelet count, or both (consensus: 85%); or inadequate haematocrit control requiring at least six phlebotomies per year for at least 2 years during maintenance after induction has achieved haematocrit below 45% (consensus: 80%). A trial of cytoreduction may be considered for total symptom score ≥20 or itching score ≥5 that remains unrelieved by phlebotomy, antiplatelet therapy, or antihistamines (consensus: 93%), or individually for relevant cardiovascular risk after primary prevention measures have been implemented (consensus: 85%; cardiovascular risk and prevention are cross-referenced to appendix p 4 and appendix p 5). For previously untreated patients meeting these low-risk criteria who nevertheless require cytoreduction, first consider ropeginterferon alfa-2b or pegylated interferon alfa-2a unless clinically contraindicated (consensus: 85%; strength: weak in favour of interferon alfa).",
+   "summary": "This panel identifies low-risk patients who should receive, should be considered for, or may undergo a trial of cytoreduction. It also specifies the preferred initial interferon alfa formulations.",
+   "clinical_relevance": "The criteria distinguish definite treatment indications from more conditional indications and provide operational thresholds for leukocytosis, phlebotomy requirements, splenomegaly, and symptom burden."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Table 2: Evidence comparing interferon alfa with hydroxyurea in low-risk polycythaemia vera",
+   "source_heading": "Which cytoreductive drugs should be preferred in low-risk patients?",
+   "data": {
+    "columns": [
+     null,
+     "Favours interferon alfa over hydroxyurea?",
+     "Quality of evidence"
+    ],
+    "rows": [
+     [
+      "Disease transformation*",
+      "Yes",
+      "Moderate 22,24,48,49"
+     ],
+     [
+      "Vascular events*",
+      "Yes",
+      "Moderate 26,50"
+     ],
+     [
+      "Symptoms*",
+      "Yes, for itching and night sweats",
+      "Moderate 2,15,37"
+     ],
+     [
+      "Haematocrit control",
+      "Yes",
+      "High 37"
+     ],
+     [
+      "Phlebotomy frequency",
+      "Yes",
+      "High 51"
+     ],
+     [
+      "Haematological response",
+      "Yes",
+      "High 36"
+     ],
+     [
+      "Quality of life",
+      "No",
+      "Moderate 2"
+     ],
+     [
+      "Adverse events",
+      "No",
+      "Moderate 36,37"
+     ],
+     [
+      "Secondary malignancies",
+      "Yes†",
+      "Low 52"
+     ],
+     [
+      "Molecular response",
+      "Yes",
+      "High 37"
+     ],
+     [
+      "Overall survival",
+      "Yes",
+      "Low 26"
+     ]
+    ]
+   },
+   "description": "PICO question 2 compares interferon alfa with hydroxyurea for patients with polycythaemia vera younger than 60 years who have no previous vascular events, have not received cytoreductive drugs, and require cytoreduction. The question addresses prevention of vascular events, transformation, disease-related symptoms, and other important undesirable outcomes. PICO denotes patient, intervention, comparator, outcome. An asterisk marks outcomes designated critical from landmark analyses. The † note qualifies the secondary-malignancy comparison: increased secondary skin malignancies were reported with hydroxyurea but not with interferon alfa.",
+   "summary": "This table presents the direction and certainty of evidence comparing interferon alfa with hydroxyurea. It favours interferon alfa for several outcomes, including haematocrit control and molecular response, but not for quality of life or adverse events.",
+   "clinical_relevance": "The comparison informs initial cytoreductive drug selection in younger low-risk patients while distinguishing outcomes supported by High evidence from those supported by Moderate or Low evidence."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Table 3: Evidence informing a switch from hydroxyurea to interferon alfa or ruxolitinib",
+   "source_heading": "Which patients with polycythaemia vera who are treated with hydroxyurea should receive a different cytoreductive drug?",
+   "data": {
+    "columns": [
+     null,
+     "Favoured shift to interferon alfa?",
+     "Quality of evidence",
+     "Favoured shift to ruxolitinib?",
+     "Quality of evidence"
+    ],
+    "rows": [
+     [
+      "Disease transformation*",
+      "Yes",
+      "Moderate 26,37",
+      "Yes",
+      "Low† 14,17"
+     ],
+     [
+      "Vascular events*",
+      "Yes",
+      "Low 36–38",
+      "Yes",
+      "Moderate 50,51,60"
+     ],
+     [
+      "Symptoms*",
+      "Yes",
+      "Moderate 45",
+      "Yes",
+      "High 17,19"
+     ],
+     [
+      "Haematocrit control",
+      "Yes",
+      "Moderate 37,38",
+      "Yes",
+      "Moderate 14,16,60"
+     ],
+     [
+      "Phlebotomy frequency",
+      "Yes",
+      "High 37,38",
+      "Yes",
+      "High 14"
+     ],
+     [
+      "Haematological response",
+      "Yes",
+      "Moderate 36,38",
+      "Yes",
+      "High 16"
+     ],
+     [
+      "Quality of life",
+      "Yes",
+      "Moderate 15",
+      "Yes",
+      "High 32,61"
+     ],
+     [
+      "Adverse effects",
+      "No",
+      "High 7,37,41,62",
+      "No",
+      "High 7,41,62,63"
+     ],
+     [
+      "Secondary malignancies",
+      "Yes",
+      "Moderate 8,37,40,48",
+      "No",
+      "Moderate 8,14,16,38,48"
+     ],
+     [
+      "Molecular response",
+      "Yes",
+      "High 15,37",
+      "Yes",
+      "Moderate 14,16"
+     ],
+     [
+      "Overall survival",
+      "Yes",
+      "Low 26,37",
+      "Yes",
+      "Low 16,64"
+     ]
+    ]
+   },
+   "description": "PICO question 3 evaluates switching patients with polycythaemia vera from hydroxyurea to interferon alfa or ruxolitinib rather than continuing hydroxyurea, with the aim of reducing vascular events, transformation, symptoms, and other important undesirable outcomes. PICO denotes patient, intervention, comparator, outcome. An asterisk identifies outcomes ranked as critical from landmark analyses. The † note explains that evidence concerning transformation with ruxolitinib was downgraded because results lacked significance and differed severely between RESPONSE-2 and RESPONSE. In RESPONSE, transformation occurred more frequently with ruxolitinib than with best available therapy: 2·1 per 100 patient years vs 0·0 per 100 patient years.",
+   "summary": "This table separately assesses whether evidence favours switching from hydroxyurea to interferon alfa or to ruxolitinib across clinical and laboratory outcomes. The certainty and direction of evidence differ by outcome and replacement drug.",
+   "clinical_relevance": "The evidence supports individualised switching decisions rather than assuming that either replacement drug is preferable for every outcome; it also highlights uncertainty about transformation and differences concerning secondary malignancies."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "checklist",
+   "title": "Panel 2: Criteria for changing hydroxyurea and selecting second-line cytoreduction",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "data": {
+    "columns": [],
+    "rows": []
+   },
+   "description": "Recommend changing hydroxyurea to another cytoreductive drug when at least one of the following applies: non-haematological intolerance at any dose, consisting of grade 3–4 or prolonged grade 2 toxicity, such as mucocutaneous manifestations, gastrointestinal symptoms, fever, or pneumonitis (consensus: 100%; strength: strong); haematological intolerance at the lowest dose that achieves a response, with haemoglobin <100 g/L, platelet count <100 × 10⁹ cells per L, or neutrophil count <1 × 10⁹ cells per L (consensus: 100%; strength: strong); development of non-melanoma skin cancers (consensus: 80%; strength: weak); or clinically relevant bleeding, venous thrombosis, or arterial thrombosis (consensus: 80%; strength: weak). The panel used strong when confident that the desirable consequences of following the recommendation outweighed the undesirable consequences. Consider changing treatment for an inadequate clinical response despite hydroxyurea at ≥1·5 g per day for at least 4 months without intolerance, if at least one of these conditions is present: total symptom score of at least 20 or itching score of at least ten persisting for at least 6 months (consensus: 92%; strength: strong); platelet count >1000 × 10⁹ cells per L, microvascular symptoms, or both for more than 3 months (consensus: 92%; strength: weak); symptomatic or progressive splenomegaly with spleen size increasing by more than 5 cm from the left costal margin in 1 year (consensus: 83%; strength: weak); progressive leukocytosis with at least 100% increase if baseline count is <10 × 10⁹ cells per L or at least 50% increase if baseline count is >10 × 10⁹ cells per L, together with persistent leukocyte count >15 × 10⁹ cells per L confirmed at 3 months (consensus: 75%; strength: weak); or a requirement for six or more phlebotomies per year to maintain haematocrit below 45% (consensus: 83%; strength: weak). When a change is required, choose either ruxolitinib or interferon alfa according to individual characteristics, especially age, spleen size, symptoms, previous skin cancers, and patient preferences (consensus: 80%; strength: neutral).",
+   "summary": "This panel defines hydroxyurea intolerance and inadequate clinical response that warrant or prompt consideration of a treatment change. It provides the consensus and recommendation strength for each criterion and guides individualised second-line selection.",
+   "clinical_relevance": "The checklist separates toxicity requiring a switch from inadequate response assessed after a specified dose and duration, helping clinicians identify appropriate candidates for ruxolitinib or interferon alfa."
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "For patients with low thrombotic risk, cytoreductive drugs should be considered only for selected clinical subgroups, rather than routinely for all patients.",
+   "context": "Patients younger than 60 years without previous vascular events. Consensus: 85%.",
+   "strength": "weak negative",
+   "evidence_level": "Moderate",
+   "grading_system": "GRADE",
+   "rationale": "Evidence for benefits on critical outcomes was insufficient to justify treating every patient with low-risk disease; selected subgroups were expected to have a more favourable benefit–risk balance.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Cytoreductive drugs are recommended when phlebotomy is poorly tolerated, defined strictly by recurrent post-phlebotomy syncope despite appropriate prevention, blood phobia causing avoidance despite counselling, or severe difficulty obtaining venous access.",
+   "context": "Patients younger than 60 years without previous vascular events. Consensus: 100%.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Reducing the need for phlebotomy can address inadequately controlled treatment-related symptoms.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Cytoreductive drugs are recommended for symptomatic progressive splenomegaly, defined by an increase of >5 cm in the past year, after transformation to myelofibrosis has been excluded.",
+   "context": "Patients younger than 60 years without previous vascular events. Consensus: 85%.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Cytoreduction can alleviate symptoms and reduce splenomegaly.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Cytoreductive drugs are recommended for persistent leukocytosis, with a leukocyte count >20 × 10⁹ cells per L confirmed at 3 months without therapy.",
+   "context": "Patients younger than 60 years without previous vascular events. Consensus: 85%. The abstract gives a different threshold for persistent leukocytosis: >15×10⁹ white blood cells per L.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Leukocytosis predicts thrombotic events, although uncertainty about the appropriate cutoff led the panel to distinguish persistent from progressive leukocytosis.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Cytoreductive drugs should be considered for leukocytosis that is both progressive and persistent: at least 100% increase if the baseline count is <10 × 10⁹ cells per L or at least 50% increase if the baseline count is >10 × 10⁹ cells per L, together with a leukocyte count >15 × 10⁹ cells per L confirmed at 3 months.",
+   "context": "Patients younger than 60 years without previous vascular events. Consensus: 80%.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Leukocytosis was selected as a feature identifying patients who might benefit from cytoreduction to reduce thrombotic risk.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Cytoreductive drugs should be considered for extreme thrombocytosis (>1500 × 10⁹ platelets per L), disease-related bleeding regardless of platelet count, or both.",
+   "context": "Patients younger than 60 years without previous vascular events. Consensus: 85%.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The recommendation aims to prevent clinically relevant bleeding, despite the absence of direct supporting evidence.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Cytoreductive drugs should be considered when haematocrit control requires at least six phlebotomies per year for at least 2 years during maintenance, after haematocrit concentrations below 45% have been achieved during induction.",
+   "context": "Patients younger than 60 years without previous vascular events. Consensus: 80%.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Inadequate haematocrit control is associated with thrombotic risk.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "A trial of cytoreductive drugs can be considered for a high symptom burden (total symptom score ≥20) or severe itching (itching score ≥5) that has not improved with phlebotomy, antiplatelet therapy, or antihistamines.",
+   "context": "Patients younger than 60 years without previous vascular events. Consensus: 93%.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Cytoreduction can relieve disease-related symptoms, particularly when baseline symptoms are severe.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "A trial of cytoreductive drugs can be considered individually for patients with relevant cardiovascular risk, provided that primary prevention strategies have already been implemented.",
+   "context": "Patients younger than 60 years without previous vascular events. Consensus: 85%.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Cardiovascular risk factors predict thrombosis. The panel used the European Society of Cardiology risk classification as a benchmark for baseline vascular risk assessment.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "For treatment-naive patients younger than 60 years without previous vascular events who need cytoreduction, ropeginterferon alfa-2b or pegylated interferon alfa-2a should be considered first, unless clinically contraindicated.",
+   "context": "Initial cytoreductive drug selection in low-risk disease. Consensus: 85%.",
+   "strength": "weak in favour of interferon alfa",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "High-quality evidence favours interferon alfa over hydroxyurea for haematocrit control and molecular response. Moderate-quality evidence suggests a reduction or delay in transformation to myelofibrosis and secondary malignancies, considerations of particular relevance to patients with longer potential lifespans.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Cytoreductive drugs should be considered for symptomatic acquired von Willebrand factor syndrome.",
+   "context": "Prevention of clinically relevant bleeding in low-risk disease.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The panel made this recommendation without direct supporting evidence. Severe acquired von Willebrand factor syndrome, defined by von Willebrand factor activity of <30%, is reported particularly in patients with very high platelet counts.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Which patients with low-risk polycythaemia vera might benefit from cytoreductive drugs?",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Patients being considered for interferon alfa should undergo screening for subclinical thyroid dysfunction and autoimmune and psychiatric disorders.",
+   "context": "Safety assessment before interferon alfa treatment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Cytopenias and neuropsychiatric, endocrine, or autoimmune disorders were major causes of interferon alfa discontinuation.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Which patients with polycythaemia vera who are treated with hydroxyurea should receive a different cytoreductive drug?",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Patients receiving hydroxyurea are recommended to switch to another cytoreductive drug if intolerance develops because of grade 3–4 or prolonged grade 2 non-haematological toxicity at any dose, including mucocutaneous manifestations, gastrointestinal symptoms, fever, or pneumonitis.",
+   "context": "Any one of the specified intolerance or complication criteria is sufficient to recommend a change. Consensus: 100%.",
+   "strength": "strong",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "The panel judged that the desirable consequences of following this recommendation outweigh the undesirable consequences.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Patients receiving hydroxyurea are recommended to switch to another cytoreductive drug when haematological intolerance occurs at the lowest dose needed to achieve a response: haemoglobin <100 g/L, platelet count <100 × 10⁹ cells per L, or neutrophil count <1 × 10⁹ cells per L.",
+   "context": "Any one of the specified intolerance or complication criteria is sufficient to recommend a change. Consensus: 100%.",
+   "strength": "strong",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Patients receiving hydroxyurea are recommended to change to another cytoreductive drug if non-melanoma skin cancers develop.",
+   "context": "Any one of the specified intolerance or complication criteria is sufficient to recommend a change. Consensus: 80%.",
+   "strength": "weak",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Secondary skin malignancies after hydroxyurea treatment were identified as a particular concern.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Patients receiving hydroxyurea are recommended to change to another cytoreductive drug after clinically relevant bleeding, venous thrombosis, or arterial thrombosis.",
+   "context": "Any one of the specified intolerance or complication criteria is sufficient to recommend a change. Consensus: 80%.",
+   "strength": "weak",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Thrombotic and bleeding events were selected as critical clinical outcomes supporting a therapeutic change.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "A change from hydroxyurea to another cytoreductive drug should be considered for persistent disease-related symptoms, defined by a total symptom score of at least 20 or an itching score of at least ten for at least 6 months.",
+   "context": "Insufficient clinical response despite hydroxyurea at ≥1·5 g per day for at least 4 months, without intolerance. At least one insufficient-response criterion is required. Consensus: 92%.",
+   "strength": "strong",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Persistent high symptom burden indicates inadequate control of a critical clinical outcome.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "A change from hydroxyurea to another cytoreductive drug should be considered when a platelet count >1000 × 10⁹ cells per L, microvascular symptoms, or both persist for more than 3 months.",
+   "context": "Insufficient clinical response despite hydroxyurea at ≥1·5 g per day for at least 4 months, without intolerance. At least one insufficient-response criterion is required. Consensus: 92%.",
+   "strength": "weak",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "A change from hydroxyurea to another cytoreductive drug should be considered for symptomatic or progressive splenomegaly, with spleen size increasing by more than 5 cm from the left costal margin in 1 year.",
+   "context": "Insufficient clinical response despite hydroxyurea at ≥1·5 g per day for at least 4 months, without intolerance. At least one insufficient-response criterion is required. Consensus: 83%.",
+   "strength": "weak",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Symptomatic splenomegaly affects quality of life, and increasing spleen size during hydroxyurea treatment is associated with greater risk of disease transformation.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "A change from hydroxyurea to another cytoreductive drug should be considered for progressive and persistent leukocytosis: at least 100% increase if the baseline count is <10 × 10⁹ cells per L or at least 50% increase if the baseline count is >10 × 10⁹ cells per L, with a leukocyte count >15 × 10⁹ cells per L confirmed at 3 months.",
+   "context": "Insufficient clinical response despite hydroxyurea at ≥1·5 g per day for at least 4 months, without intolerance. At least one insufficient-response criterion is required. Consensus: 75%.",
+   "strength": "weak",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Progressively increasing leukocyte counts during hydroxyurea treatment are associated with greater risk of disease transformation.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "A change from hydroxyurea to another cytoreductive drug should be considered when six or more phlebotomies per year are needed to maintain haematocrit below 45%.",
+   "context": "Insufficient clinical response despite hydroxyurea at ≥1·5 g per day for at least 4 months, without intolerance. At least one insufficient-response criterion is required. Consensus: 83%.",
+   "strength": "weak",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "Inadequate haematocrit control was selected as an indication for therapeutic change. The panel adopted a conservative phlebotomy threshold that requires validation in longitudinal studies.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "When hydroxyurea treatment needs to be changed, select either ruxolitinib or interferon alfa according to individual clinical characteristics, particularly age, spleen size, symptoms, history of skin cancers, and patient preferences.",
+   "context": "Selection of second-line cytoreductive therapy after hydroxyurea. Consensus: 80%.",
+   "strength": "neutral",
+   "evidence_level": null,
+   "grading_system": "GRADE",
+   "rationale": "The panel did not favour either drug overall because direct therapeutic comparisons were unavailable and the trial populations differed. Patients with clinically relevant splenomegaly were considered more suitable for ruxolitinib.",
+   "condition": "polycythaemia vera",
+   "source_heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "polycythaemia vera",
+   "setting": "first_line",
+   "patient_population": "Patients younger than 60 years without previous vascular events who do not meet a specific indication for cytoreductive drug therapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Do not offer cytoreductive drugs universally to patients with low thrombotic risk; restrict their use to selected clinical subgroups in whom a favourable benefit–risk balance is expected.",
+    "Assess vascular risk, disease-related symptoms, tolerance of phlebotomy, blood counts, haematocrit control, and spleen enlargement when deciding whether cytoreduction is warranted.",
+    "Younger age alone and a high JAK2 allele burden were not retained as indications for starting cytoreductive drugs because the indirect supporting evidence was insufficient."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "phlebotomy and low-dose aspirin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "This is the conventional treatment approach described for patients with low-risk disease; selected patients should instead be assessed for additional cytoreduction.",
+     "key_outcomes": "The review reports that patients receiving phlebotomy-only treatment maintain a therapeutic haematocrit value in only 30–50% of cases.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "cytoreductive drugs",
+     "reason": "Routine treatment of every patient with low-risk disease is not recommended: evidence for benefits on critical outcomes was insufficient to justify universal treatment. The recommendation to restrict treatment to specific subgroups was weak negative, with consensus of 85%."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The evidence supporting cytoreduction over phlebotomy-only treatment for vascular events, disease transformation, and symptoms was Moderate. The panel retained the standard low-risk definition despite discussion of possible changes.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "polycythaemia vera",
+   "setting": "first_line",
+   "patient_population": "Patients younger than 60 years without previous vascular events, naive to cytoreductive treatment, who have strictly defined phlebotomy intolerance, symptomatic progressive splenomegaly, or persistent leukocytosis meeting the Panel 1 threshold.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Cytoreductive drugs are recommended for recurrent post-phlebotomy syncope despite appropriate preventive measures, blood phobia causing avoidance despite counselling, or severe difficulty obtaining venous access; consensus: 100%.",
+    "Cytoreductive drugs are recommended for symptomatic progressive splenomegaly with an increase by >5 cm in the past year, after transformation to myelofibrosis has been excluded; consensus: 85%.",
+    "Cytoreductive drugs are recommended for a leukocyte count >20 × 10⁹ cells per L confirmed at 3 months without therapy; consensus: 85%.",
+    "Unless clinically contraindicated, choose ropeginterferon alfa-2b or pegylated interferon alfa-2a as the first cytoreductive drug; consensus: 85%."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ropeginterferon alfa-2b",
+     "evidence_level": null,
+     "recommendation_grade": "weak in favour of interferon alfa",
+     "summary": "Preferred initial cytoreductive treatment for eligible treatment-naive patients with low-risk disease.",
+     "key_outcomes": "In PROUD-CONTI, haematocrit levels of less than 45% without phlebotomy were maintained in 82% of patients receiving ropeginterferon alfa-2b in the fifth year, versus 63% receiving hydroxyurea; p=0·01. Molecular response at 5 years was 69% versus 22%; RR 3·2 [2·1–4·9]; p<0·0001. These trials included only a small number of patients with low-risk disease.",
+     "duration_cycles": null
+    },
+    {
+     "name": "pegylated interferon alfa-2a",
+     "evidence_level": null,
+     "recommendation_grade": "weak in favour of interferon alfa",
+     "summary": "An alternative preferred interferon alfa formulation for initial cytoreduction when clinically appropriate.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "pegylated interferon alfa",
+     "evidence_level": null,
+     "summary": "The panel allowed use of available pegylated interferon alfa formulations.",
+     "conditions_for_use": "The recommendations accommodate geographical differences in access to ropeginterferon alfa-2b."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "3 months",
+     "method": "Leukocyte count without therapy.",
+     "interpretation": "A count >20 × 10⁹ cells per L confirmed at this time meets the persistent leukocytosis indication in Panel 1."
+    },
+    {
+     "timepoint": "Before treating symptomatic progressive splenomegaly",
+     "method": "Assessment to exclude transformation to myelofibrosis.",
+     "interpretation": "The low-risk splenomegaly indication applies only after transformation has been ruled out."
+    }
+   ],
+   "supportive_care": [
+    "Before interferon alfa treatment, screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "special_considerations": "Panel 1 recommends cytoreduction for persistent leukocytosis >20 × 10⁹ cells per L confirmed at 3 months without therapy, whereas the abstract lists persistent leukocytosis >15×10⁹ white blood cells per L among initiation criteria. Evidence favouring interferon alfa over hydroxyurea is High for haematocrit control and molecular response and Moderate for disease transformation and vascular events. Most comparative trials enrolled few patients with low-risk disease.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "polycythaemia vera",
+   "setting": "first_line",
+   "patient_population": "Patients younger than 60 years without previous vascular events, naive to cytoreductive treatment, with progressive and persistent leukocytosis, extreme thrombocytosis or disease-related bleeding, or inadequate haematocrit control with phlebotomy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider cytoreduction for progressive leukocytosis, defined as at least 100% increase if baseline count is <10 × 10⁹ cells per L or at least 50% increase if baseline count is >10 × 10⁹ cells per L, together with persistent leukocytosis >15 × 10⁹ cells per L confirmed at 3 months; consensus: 80%.",
+    "Consider cytoreduction for extreme thrombocytosis >1500 × 10⁹ platelets per L, disease-related bleeding regardless of platelet count, or both; consensus: 85%.",
+    "Consider cytoreduction for symptomatic acquired von Willebrand factor syndrome or bleeding attributable to polycythaemia vera.",
+    "Consider cytoreduction when maintenance requires at least six phlebotomies per year for at least 2 years after haematocrit concentrations below 45% have been achieved during induction; consensus: 80%.",
+    "If cytoreduction is required, the first drug considered should be ropeginterferon alfa-2b or pegylated interferon alfa-2a unless clinically contraindicated; consensus: 85%."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ropeginterferon alfa-2b",
+     "evidence_level": null,
+     "recommendation_grade": "weak in favour of interferon alfa",
+     "summary": "Preferred initial drug when the decision to initiate cytoreduction has been made in an eligible patient with low-risk disease.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "pegylated interferon alfa-2a",
+     "evidence_level": null,
+     "recommendation_grade": "weak in favour of interferon alfa",
+     "summary": "A preferred initial cytoreductive option for the same selected low-risk population.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "3 months",
+     "method": "Repeat leukocyte count and comparison with baseline.",
+     "interpretation": "The progressive leukocytosis criterion also requires a persistent count >15 × 10⁹ cells per L."
+    },
+    {
+     "timepoint": "At least 2 years in the maintenance phase",
+     "method": "Annual phlebotomy requirement after induction has achieved haematocrit below 45%.",
+     "interpretation": "A requirement for at least six phlebotomies per year meets the Panel 1 definition of inadequate control."
+    }
+   ],
+   "supportive_care": [
+    "Screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders before interferon alfa."
+   ],
+   "special_considerations": "The recommendation concerning extremely high platelet counts was made without direct supporting evidence. Severe acquired von Willebrand factor syndrome is described as von Willebrand factor activity of <30%. The panel advised caution because proposed leukocyte, platelet, and phlebotomy thresholds relied substantially on indirect evidence.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "polycythaemia vera",
+   "setting": "first_line",
+   "patient_population": "Patients younger than 60 years without previous vascular events who have persistent substantial symptoms despite usual measures, or relevant cardiovascular risk despite primary prevention.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "A trial of cytoreductive drugs can be considered for total symptom score ≥20 or itching score ≥5 when phlebotomy, antiplatelet therapy, or antihistamines have not improved symptoms; consensus: 93%.",
+    "A trial of cytoreductive drugs can be considered individually for relevant cardiovascular risk after primary prevention strategies have been implemented; consensus: 85%.",
+    "Use the European Society of Cardiology risk classification as the benchmark for baseline vascular risk assessment.",
+    "If cytoreduction is undertaken in an eligible treatment-naive patient, first consider ropeginterferon alfa-2b or pegylated interferon alfa-2a unless clinically contraindicated; consensus: 85%."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ropeginterferon alfa-2b",
+     "evidence_level": null,
+     "recommendation_grade": "weak in favour of interferon alfa",
+     "summary": "Preferred initial drug if an individualised trial of cytoreduction is selected.",
+     "key_outcomes": "The Low-PV trial documented symptomatic improvement in a higher proportion of patients receiving ropeginterferon alfa-2b than in those receiving phlebotomy-only treatment; the review judged this evidence to be of moderate quality.",
+     "duration_cycles": null
+    },
+    {
+     "name": "pegylated interferon alfa-2a",
+     "evidence_level": null,
+     "recommendation_grade": "weak in favour of interferon alfa",
+     "summary": "A preferred initial cytoreductive option when an individualised treatment trial is chosen.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Implement primary cardiovascular prevention before considering cytoreduction solely for cardiovascular risk.",
+    "Screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders before interferon alfa."
+   ],
+   "special_considerations": "These are discretionary treatment trials rather than recommendations for universal cytoreduction. Evidence supporting symptom improvement with cytoreductive drugs in low-risk disease was Moderate.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "polycythaemia vera",
+   "setting": "first_line",
+   "patient_population": "Patients older than 60 years.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The 2018 ELN recommendation to initiate cytoreduction with hydroxyurea or interferon alfa remains applicable.",
+    "Hydroxyurea remains the mainstay cytoreductive drug in this age group."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "hydroxyurea",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The mainstay initial cytoreductive treatment for patients older than 60 years.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "interferon alfa",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "An accepted initial cytoreductive treatment under the retained 2018 ELN recommendation.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "For patients considered for interferon alfa, screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "polycythaemia vera",
+   "setting": "second_line",
+   "patient_population": "Patients receiving hydroxyurea who develop grade 3–4 or prolonged grade 2 non-haematological toxicity at any dose.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Change to another cytoreductive drug for qualifying non-haematological intolerance, including mucocutaneous manifestations, gastrointestinal symptoms, fever, or pneumonitis; consensus: 100%; strength of the recommendation: strong.",
+    "Choose ruxolitinib or interferon alfa using age, spleen size, symptoms, history of skin cancers, and patient preferences; consensus: 80%; strength of recommendation: neutral.",
+    "Patients with clinically relevant splenomegaly after hydroxyurea were considered more suitable for ruxolitinib than interferon alfa, although the review did not establish an overall preference between these drugs."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ruxolitinib",
+     "evidence_level": null,
+     "recommendation_grade": "neutral",
+     "summary": "An individualised replacement for hydroxyurea when a treatment change is required.",
+     "key_outcomes": "Two meta-analyses reported a clinically and statistically significant reduction in vascular event rates from 5·51 events per 100 patient years with best available therapy to 3·09 events per 100 patient years with ruxolitinib. In RESPONSE at week 32, at least a 50% reduction in the 14-item MPN-SAF total symptom score occurred in 36 (49%) of 74 patients receiving ruxolitinib and 4 (5%) of 81 receiving standard therapy. In RESPONSE-2, at least a 50% reduction in the MPN-SAF total symptom score occurred in 29 (45%) of 64 patients receiving ruxolitinib and 5 (23%) of 22 receiving best available treatment. Haematocrit targets were achieved in 53–68% with ruxolitinib versus 20% with best available therapy; control persisted in 16 of 74 patients assigned to ruxolitinib in RESPONSE-2 at week 260.",
+     "duration_cycles": null
+    },
+    {
+     "name": "interferon alfa",
+     "evidence_level": null,
+     "recommendation_grade": "neutral",
+     "summary": "An individualised alternative to ruxolitinib for replacing hydroxyurea.",
+     "key_outcomes": "In PROUD-CONTI, optimal haematocrit control for 5 years occurred in 59% assigned to ropeginterferon alfa-2b versus 17% assigned to hydroxyurea; relative risk 3·52; 95% CI 2·13–5·81. Only 82 (32%) of 254 patients in PROUD had previously received hydroxyurea. At 5 years, 69% assigned to ropeginterferon alfa-2b had a molecular response, with mean absolute JAK2 V617F allele burden declining from 37·3% to 7·3%, compared with no decline with hydroxyurea, from 38·1% to 42·6%; p<0·0001.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Before interferon alfa, screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "special_considerations": "Evidence supporting a shift for hydroxyurea intolerance was described as moderate-quality. Evidence for ruxolitinib was High for symptoms, Moderate for vascular events, haematocrit control, and molecular response, and Low for disease transformation. For interferon alfa, evidence was Moderate for symptoms, haematocrit control, and disease transformation, Low for vascular events, and High for molecular response. Interferon alfa and ruxolitinib had not been directly compared therapeutically. Ruxolitinib carries concerns about herpes zoster, recurrent infections, and secondary malignancies; treatment selection should account for these findings.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "polycythaemia vera",
+   "setting": "second_line",
+   "patient_population": "Patients receiving hydroxyurea who develop haematological toxicity at the lowest dose required to obtain a response.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Change cytoreductive drug if haemoglobin is <100 g/L, platelet count is <100 × 10⁹ cells per L, or neutrophil count is <1 × 10⁹ cells per L at the lowest hydroxyurea dose needed for a response; consensus: 100%; strength of the recommendation: strong.",
+    "Select ruxolitinib or interferon alfa according to age, spleen size, symptoms, history of skin cancers, and patient preferences; consensus: 80%; strength of recommendation: neutral."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ruxolitinib",
+     "evidence_level": null,
+     "recommendation_grade": "neutral",
+     "summary": "A replacement cytoreductive option for patients with qualifying hydroxyurea-related haematological intolerance.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "interferon alfa",
+     "evidence_level": null,
+     "recommendation_grade": "neutral",
+     "summary": "A replacement cytoreductive option selected according to individual clinical characteristics and preferences.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Before interferon alfa, screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "special_considerations": "The strong recommendation concerns changing therapy for toxicity; the recommendation between ruxolitinib and interferon alfa is neutral.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "polycythaemia vera",
+   "setting": "second_line",
+   "patient_population": "Patients receiving hydroxyurea who develop non-melanoma skin cancers, clinically relevant bleeding, venous thrombosis, or arterial thrombosis.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "A change to another cytoreductive drug is recommended after development of non-melanoma skin cancers; consensus: 80%; strength of the recommendation: weak.",
+    "A change is also recommended after clinically relevant bleeding, venous thrombosis, or arterial thrombosis; consensus: 80%; strength of the recommendation: weak.",
+    "Choose ruxolitinib or interferon alfa individually, explicitly accounting for history of skin cancers as well as age, spleen size, symptoms, and patient preferences; consensus: 80%; strength of recommendation: neutral."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ruxolitinib",
+     "evidence_level": null,
+     "recommendation_grade": "neutral",
+     "summary": "A possible replacement for hydroxyurea, with the choice tailored to clinical features and skin cancer history.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "interferon alfa",
+     "evidence_level": null,
+     "recommendation_grade": "neutral",
+     "summary": "A possible replacement for hydroxyurea, chosen according to individual risks and preferences.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Before interferon alfa, screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "special_considerations": "Secondary skin malignancies are a concern after hydroxyurea or ruxolitinib, but were not reported as an increased risk after interferon alfa. In RESPONSE, secondary malignancy rates were 7·0 per 100 patient years with ruxolitinib versus 4·1 per 100 patient years with best available treatment; corresponding RESPONSE-2 rates were 2·7 per 100 patient years versus 1·9 per 100 patient years. These findings inform individual selection rather than constituting an explicit prohibition of ruxolitinib.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "polycythaemia vera",
+   "setting": "second_line",
+   "patient_population": "Patients without hydroxyurea intolerance who have received ≥1·5 g per day for at least 4 months and have persistent disease-related symptoms meeting Panel 2 criteria.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider changing cytoreductive treatment when total symptom score is at least 20 or itching score is at least ten for at least 6 months despite the qualifying hydroxyurea exposure; consensus: 92%; strength of the recommendation: strong.",
+    "Select ruxolitinib or interferon alfa according to age, spleen size, symptoms, history of skin cancers, and patient preferences; consensus: 80%; strength of recommendation: neutral."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ruxolitinib",
+     "evidence_level": "High",
+     "recommendation_grade": "neutral",
+     "summary": "An individualised second-line option for persistent symptomatic disease; the evidence level refers to symptom improvement.",
+     "key_outcomes": "In MAJIC, mean MPN-10 total symptom scores during the first 12 months were significantly lower with ruxolitinib than with best available therapy for itching, fatigue, night sweats, early satiety, weight loss, bone pain, inactivity, and concentration; all p<0·05.",
+     "duration_cycles": null
+    },
+    {
+     "name": "interferon alfa",
+     "evidence_level": "Moderate",
+     "recommendation_grade": "neutral",
+     "summary": "An individualised second-line option for persistent symptomatic disease; the evidence level refers to symptoms.",
+     "key_outcomes": "PROUD-CONTI suggested a trend toward overall quality-of-life improvement on the EQ-5D score with ropeginterferon alfa-2b compared with hydroxyurea.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "At least 4 months of hydroxyurea at ≥1·5 g per day",
+     "method": "Evaluate treatment exposure, absence of intolerance, total symptom score, itching score, and duration of symptoms.",
+     "interpretation": "A total symptom score of at least 20 or itching score of at least ten persisting for at least 6 months meets the symptom criterion for considering a treatment change."
+    }
+   ],
+   "supportive_care": [
+    "Before interferon alfa, screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "special_considerations": "The recommendation to consider changing therapy for qualifying persistent symptoms is strong, whereas selection between ruxolitinib and interferon alfa is neutral. Detailed symptom scales and subgroup analyses of patients previously treated with hydroxyurea were not available for PROUD-CONTI.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "polycythaemia vera",
+   "setting": "second_line",
+   "patient_population": "Patients without hydroxyurea intolerance who have received ≥1·5 g per day for at least 4 months and have persistent thrombocytosis or microvascular symptoms, symptomatic or progressive splenomegaly, progressive and persistent leukocytosis, or insufficient haematocrit control.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider a change for platelet count >1000 × 10⁹ cells per L, microvascular symptoms, or both, persisting for more than 3 months; consensus: 92%; strength of the recommendation: weak.",
+    "Consider a change for symptomatic or progressive splenomegaly, with spleen size increasing by more than 5 cm from the left costal margin in 1 year; consensus: 83%; strength of the recommendation: weak.",
+    "Consider a change for progressive leukocytosis, defined as at least 100% increase if baseline count is <10 × 10⁹ cells per L or at least 50% increase if baseline count is >10 × 10⁹ cells per L, together with persistent leukocytosis >15 × 10⁹ cells per L confirmed at 3 months; consensus: 75%; strength of the recommendation: weak.",
+    "Consider a change if six or more phlebotomies per year are needed to keep haematocrit below 45%; consensus: 83%; strength of the recommendation: weak.",
+    "Choose ruxolitinib or interferon alfa using age, spleen size, symptoms, history of skin cancers, and patient preferences; consensus: 80%; strength of recommendation: neutral.",
+    "Clinically relevant splenomegaly after hydroxyurea was considered a feature favouring suitability for ruxolitinib over interferon alfa."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ruxolitinib",
+     "evidence_level": null,
+     "recommendation_grade": "neutral",
+     "summary": "An individualised second-line treatment, particularly suitable when clinically relevant splenomegaly is present.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "interferon alfa",
+     "evidence_level": null,
+     "recommendation_grade": "neutral",
+     "summary": "An individualised second-line treatment for inadequate clinical response to hydroxyurea.",
+     "key_outcomes": "In PROUD-CONTI, 27 (41%) of 66 patients with baseline JAK2 V617F allele burden greater than 10% who received ropeginterferon alfa-2b for 5 years met the study definition of operational cure: JAK2 V617F allele burden lower than 10%, complete haematological response maintained for at least 2 years, and no progression, thromboembolic events, or worsening of symptoms.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "At least 4 months of hydroxyurea at ≥1·5 g per day",
+     "method": "Assess clinical response in the absence of treatment intolerance.",
+     "interpretation": "At least one qualifying response criterion is sufficient to consider a treatment change."
+    },
+    {
+     "timepoint": "More than 3 months",
+     "method": "Platelet count and assessment of microvascular symptoms.",
+     "interpretation": "Persistent platelet count >1000 × 10⁹ cells per L, microvascular symptoms, or both meet the relevant criterion."
+    },
+    {
+     "timepoint": "3 months",
+     "method": "Repeat leukocyte count and comparison with baseline.",
+     "interpretation": "Progressive leukocytosis must also remain >15 × 10⁹ cells per L at confirmation."
+    },
+    {
+     "timepoint": "1 year",
+     "method": "Assess change in spleen size from the left costal margin.",
+     "interpretation": "An increase by more than 5 cm meets the specified progressive splenomegaly criterion."
+    },
+    {
+     "timepoint": "Per year",
+     "method": "Count phlebotomies required to maintain haematocrit below 45%.",
+     "interpretation": "Six or more phlebotomies indicate insufficient haematocrit control under Panel 2."
+    }
+   ],
+   "supportive_care": [
+    "Before interferon alfa, screen for subclinical thyroid dysfunction and autoimmune and psychiatric disorders."
+   ],
+   "special_considerations": "The six-phlebotomy threshold for patients receiving hydroxyurea was considered conservative and requires validation in longitudinal studies. Evidence suggesting protection against myelofibrotic transformation with ruxolitinib was inconsistent: RESPONSE reported 2·1 transformation events per 100 patient years with ruxolitinib versus 0·0 per 100 patient years with best available therapy. Comparative interpretation is also limited by the lack of a direct therapeutic comparison between ruxolitinib and interferon alfa and differences in previous hydroxyurea exposure across trials.",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Appropriate management of polycythaemia vera with cytoreductive drug therapy: European LeukemiaNet 2021 recommendations",
+   "content": "Polycythaemia vera diminishes quality of life, carries a high frequency of vascular complications, and has an inherent potential for disease progression. Several randomised treatment trials have reported results, and Europe has approved ropeginterferon alfa-2b, a ropegylated interferon alfa-2b formulation, in 2018 and ruxolitinib in 2015. European LeukemiaNet (ELN) therefore developed practical recommendations for these therapies. A panel comprising 14 senior haematologists from ELN centres involved in earlier ELN projects or relevant randomised trials, led by an ELN Steering Committee member, identified clinical questions. A methodologist formulated three patient, intervention, comparator, outcome (PICO) questions and systematically assessed the evidence. Approval followed six Delphi rounds and two virtual meetings, held on Jan 26, 2021, and June 24, 2021. The abstract recommends starting cytoreductive drug therapy in patients younger than 60 years without previous thrombotic events when at least one of these features is present: rigorously defined phlebotomy intolerance; symptomatic progressive splenomegaly; persistent leukocytosis (>15×10⁹ white blood cells per L); progressive leukocytosis, defined by at least 100% increase if baseline count is <10×10⁹ cells per L or at least 50% increase if baseline count is >10×10⁹ cells per L; extreme thrombocytosis (>1500×10⁹ platelets per L); haematocrit inadequately controlled despite phlebotomies; persistently high cardiovascular risk; or persistently high symptom burden. For these patients, the recommended cytoreductive therapy is recombinant interferon alfa, using ropeginterferon alfa-2b or pegylated interferon alfa-2a. For patients needing a change from hydroxyurea, the panel suggests considering either interferon alfa or ruxolitinib. The abstract's threshold for persistent leukocytosis differs from the detailed criteria in Panel 1."
+  },
+  {
+   "heading": "Introduction",
+   "content": "Polycythaemia vera is a clonal haematopoietic stem-cell disease characterised by JAK2 mutations in exon 14 or exon 12. Its phenotype can include erythrocytosis, systemic symptoms, major thrombosis, and microvascular symptoms, alone or together. Quality of life and survival are adversely affected, principally through vascular events and progression to myelofibrosis, myelodysplastic syndrome, or acute myeloid leukaemia. Infections and secondary cancers are additional important concerns. Although ELN issued consensus guidance for chronic myeloproliferative neoplasms in 2018, substantial management needs remain unmet. Patients younger than 60 years without previous vascular events are conventionally classified as low risk and usually receive phlebotomy with low-dose aspirin. Nevertheless, their vascular-event risk exceeds thresholds currently accepted for primary cardiovascular prevention. Some patients in this category continue to experience impaired quality of life even after phlebotomy achieves optimal haematocrit control. Cytoreductive treatment, including hydroxyurea, has nonetheless been discouraged in low-risk patients because a proposed long-term treatment risk, although largely uncertain, might exceed potential benefit. Hydroxyurea has been central to management for decades, but treatment choices now also include ropeginterferon alfa-2b and the JAK1/JAK2 inhibitor ruxolitinib. One randomised trial has raised the possibility that recombinant interferon alfa could produce an operational cure in a subset of patients. Ruxolitinib might help patients whose disease is resistant or refractory to hydroxyurea. In January, 2021, ELN initiated an international project to update indications for cytoreductive drugs in polycythaemia vera. The panel, chair, and methodologist were asked to follow the Grading of Recommendations Assessment, Development and Evaluation (GRADE) method to maximise recommendation quality. This approach makes evidence appraisal and consensus explicit and transparent, although its use is constrained when scientific literature is scarce. The review presents the 2021 ELN evidence-based and consensus-based recommendations on cytoreductive drug use in polycythaemia vera."
+  },
+  {
+   "heading": "Methods",
+   "content": "The project assembled 14 haematologists from seven countries: Austria, France, Germany, Italy, Spain, the UK, and the USA. A chair and a methodologist directed the work. Experts were drawn from ELN centres participating in earlier ELN initiatives, including Working Party 9 on myeloproliferative neoplasms, or relevant randomised trials. RTS of Weill Cornell Medicine, New York, NY, USA, joined because of internationally recognised expertise. The panel represented five disciplines: clinical haematology, experimental haematology, pharmacology, internal medicine, and epidemiology. Three clinical issues were converted into PICO questions for GRADE-based recommendations: the benefits of cytoreductive drugs relative to phlebotomy in low-risk polycythaemia vera; the preferred cytoreductive drugs in low-risk disease; and the benefits of changing cytoreduction in patients receiving hydroxyurea. International landmark analyses informed the outcome hierarchy, detailed in the appendix (p 2). Critical outcomes were disease transformation, vascular events, and symptoms. Important outcomes comprised haematocrit control, haematological response, phlebotomy frequency, quality of life, and secondary neoplasms. Two further questions concerned which low-risk patients should begin cytoreductive drugs and which hydroxyurea-treated patients should switch treatment. These questions were addressed through a structured consensus process using a plain Delphi method. Consensus development was completed through six Delphi rounds and two virtual meetings on Jan 26, 2021, and June 24, 2021."
+  },
+  {
+   "heading": "Search strategy and selection criteria",
+   "content": "Embase was searched on March 20, 2021, and June 8, 2021. Five principal queries sought landmark analyses, randomised clinical trials, meta-analyses, and retrospective or prospective studies involving interferon or ruxolitinib treatment. Eligibility was restricted to English-language studies published within the past 10 years. GRADE was used to evaluate evidence quality separately for each outcome. Evidence from randomised trials was rated high when neither indirectness nor bias justified downgrading. The moderate category applied when randomised findings had limitations or when most evidence came from non-comparative studies. Longitudinal findings that were inconsistent or indirect were classified as low quality. Severe limitations in longitudinal evidence led to a very low rating. Search queries and retrieved references are provided in the appendix (pp 8–13)."
+  },
+  {
+   "heading": "What benefits should be expected from cytoreductive drugs over phlebotomy in patients with low-risk polycythaemia vera?",
+   "content": "The panel agreed that adding cytoreductive drugs to phlebotomy in low-risk polycythaemia vera should be judged against three critical outcomes: vascular events, disease transformation, and disease-related symptoms. First, cytoreduction is expected to lower vascular-event risk across polycythaemia vera populations, including low-risk patients, whose thrombotic risk remains above that of the general population. Normalisation of blood counts and stable haematocrit control can reduce vascular risk, whereas phlebotomy alone maintains a therapeutic haematocrit in only 30–50% of cases. PVSG 01 found fewer vascular events after randomisation to alkylating agents than with phlebotomy alone. Subsequent longitudinal evidence from ECLAP and PVSG-08 indicated that hydroxyurea prevented approximately two thrombotic events in 100 patient years in the overall polycythaemia vera population. The ongoing Low-PV trial compared ropeginterferon alfa-2b with phlebotomy alone. Its limited follow-up, small sample, and low vascular-event frequency have so far precluded a robust between-group comparison. The indirect evidence favouring cytoreduction over phlebotomy alone for vascular outcomes was consequently considered moderate quality. Second, longitudinal studies reporting improved myelofibrosis-free survival with hydroxyurea or interferon alfa support a possible role for cytoreduction in postponing transformation to myelofibrosis. Their designs supported a moderate-quality assessment. Polycythaemia vera also intrinsically predisposes to acute leukaemia; PVSG-08 and ECLAP did not find a significant increase in this transformation with hydroxyurea. Whether ruxolitinib or ropeginterferon alfa-2b changes that risk in either direction remains under investigation. The review did not specifically evaluate this outcome because events are rare and existing studies therefore have low statistical power. Third, cytoreductive drugs could improve disease-related symptoms. Low-PV documented symptomatic improvement in a larger proportion of patients receiving ropeginterferon alfa-2b than phlebotomy alone; this evidence was considered moderate quality. Most available trials predominantly recruited high-risk disease and commonly used haematological response as the primary endpoint, as outlined in the appendix (p 4). Evidence for critical outcomes in low-risk patients was therefore moderate. Table 1 summarises the evidence-to-decision assessment of cytoreductive drugs versus phlebotomy in low-risk disease. The panel did not recommend treating all low-risk patients with cytoreductive drugs. Instead, it restricted their use to subgroups expected to have a high benefit-to-risk ratio through clinically meaningful improvement in an outcome, as detailed in Panel 1."
+  },
+  {
+   "heading": "Which patients with low-risk polycythaemia vera might benefit from cytoreductive drugs?",
+   "content": "The panel identified low-risk clinical subgroups in whom cytoreduction is needed to improve specific critical outcomes. Regarding thrombosis, patients could benefit when leukocytosis, inadequate haematocrit control with phlebotomy alone, high cardiovascular risk, or a combination is present. Meta-analyses of retrospective studies have consistently supported the predictive relevance of leukocytosis. A large retrospective study did not find different thrombotic hazards across leukocyte trajectories, but reported 29 thrombotic events among 295 patients with leukocytosis and five among 93 without leukocytosis. Its findings were not directly applicable to untreated low-risk patients because 295 (78%) of 378 participants received cytoreductive drugs during observation. Because a clear white-cell cutoff was unavailable, the panel selected separate thresholds for persistently elevated counts and progressive leukocytosis. CytoPV demonstrated that poor haematocrit control is a thrombosis risk factor: patients with a median haematocrit of 45% or higher had significantly greater risks of vascular events and death, with hazard ratio [HR] 3·91, 95% CI 1·45–10·53, p=0·007. Individual cardiovascular risk factors predicted thrombotic events, but evidence did not robustly distinguish the risk in polycythaemia vera from that in the general population. The panel therefore used the European Society of Cardiology risk classification as the baseline vascular-risk benchmark, with details in the appendix (pp 5–6). Symptoms were the second critical outcome assessed. Poor phlebotomy tolerance, symptomatic progressive splenomegaly, a high overall symptom burden, and severe itching were considered indicators of inadequate disease control. Cytoreduction could reduce phlebotomy requirements, relieve symptoms, and decrease splenomegaly in these patients, consistent with randomised trials that also included low-risk disease. MPN-RC 111 and MPN-RC 112 reported that symptom improvement with cytoreduction is expected to be significant, particularly in patients with severe baseline symptoms."
+  },
+  {
+   "heading": "Panel 1: Recommendations for cytoreductive drug therapy in patients with low-risk polycythaemia vera",
+   "content": "For patients with low thrombotic risk, defined as younger than 60 years without previous vascular events, consideration of cytoreductive drugs should be confined to specified clinical subgroups (consensus, 85%; strength of the recommendation, weak negative). Cytoreductive drugs are recommended for poor phlebotomy tolerance, narrowly defined as recurrent post-phlebotomy syncope despite appropriate preventive measures, blood phobia causing avoidance despite counselling, or severe venous-access problems (consensus: 100%). They are also recommended for symptomatic progressive splenomegaly, with an increase by >5 cm in the past year, after exclusion of transformation to myelofibrosis (consensus: 85%); and for persistent leukocytosis, with leukocyte count >20 × 10⁹ cells per L confirmed at 3 months without therapy (consensus: 85%). Cytoreductive drugs should be considered for leukocytosis that is both progressive and persistent: progression means at least 100% increase if baseline count is <10 × 10⁹ cells per L or at least 50% increase if baseline count is >10 × 10⁹ cells per L; persistence means leukocyte count >15 × 10⁹ cells per L confirmed at 3 months (consensus: 80%). Consideration is also appropriate for extreme thrombocytosis (>1500 × 10⁹ platelets per L), disease-related bleeding regardless of platelet count, or both (consensus: 85%); and for inadequate haematocrit control requiring at least six phlebotomies per year for at least 2 years during maintenance after induction has reduced haematocrit below 45% (consensus: 80%). A trial of cytoreductive therapy can be considered when high symptom burden, defined by total symptom score ≥20, or severe itching, defined by itching score ≥5, persists despite phlebotomy, antiplatelet therapy, or antihistamines (consensus: 93%). An individualised trial can also be considered for relevant cardiovascular risk after primary-prevention measures have been implemented; the panel refers to the appendix (p 4) for risk and the appendix (p 5) for prevention (consensus: 85%). In treatment-naive patients younger than 60 years without prior vascular events who require cytoreduction, ropeginterferon alfa-2b or pegylated interferon alfa-2a should be considered first unless clinically contraindicated (consensus: 85%; strength of the recommendation: weak in favour of interferon alfa)."
+  },
+  {
+   "heading": "Which patients with low-risk polycythaemia vera might benefit from cytoreductive drugs?",
+   "content": "Prevention of clinically important bleeding received a specific recommendation. Severe acquired von Willebrand factor syndrome, defined by von Willebrand factor activity of <30%, occurs in myeloproliferative neoplasms, particularly with very high platelet counts. Despite the absence of direct supporting evidence, the panel considered cytoreduction appropriate for consideration in patients with platelet counts >1500×10⁹ platelets per L, consistent with the 2018 ELN recommendations, and in those with symptomatic acquired von Willebrand factor syndrome or bleeding attributable to polycythaemia vera itself. The appendix (p 7) lists clinical subgroups and their corresponding target outcomes. Subgroups achieving consensus of greater than 75% were retained after the first round and subsequently refined. Two initially selected groups, younger patients and those with a high JAK2 V617F allele (1849G→T) burden, were later removed because indirect evidence was insufficient to justify starting cytoreductive drugs in these low-risk groups."
+  },
+  {
+   "heading": "Which cytoreductive drugs should be preferred in low-risk patients?",
+   "content": "Existing recommendations permit either hydroxyurea or interferon alfa for patients requiring cytoreduction. Three randomised trials, PROUD-CONTI, MPN-RC-112, and DALIAH, prospectively compared these approaches. Few low-risk patients were included, and DALIAH did not offer hydroxyurea to younger participants. The studies differed in follow-up duration, interferon formulation, and tolerability. Nevertheless, mid-term findings showed that, in the fifth treatment year, haematocrit below 45% without phlebotomy was maintained in 82% of the ropeginterferon alfa-2b group versus 63% of the hydroxyurea control group (p=0·01). Molecular response at 5 years was also significantly more frequent with ropeginterferon alfa-2b: 69% vs 22%; RR 3·2 [2·1–4·9]; p<0·0001. High-quality retrospective studies and meta-analyses were additionally examined for transformation, vascular events, secondary malignancies, and life expectancy. A large US retrospective study associated interferon alfa, compared with phlebotomy, with a 19% absolute reduction in myelofibrosis transformation risk, a 14% absolute reduction in thromboembolic risk (p=0·021), a 9% reduction in post-polycythemia vera myelofibrosis risk per treatment year (HR 0·91, p<0·001), and a 6% reduction in mortality risk per treatment year (HR 0·94, p=0·012). The latter associations were independent of other risk factors in multivariate analysis. A population-based study suggested a four-fold lower secondary-malignancy risk with interferon alfa than hydroxyurea. Two meta-analyses involving 1457 patients receiving pegylated or non-pegylated interferon alfa reported very low thrombosis frequencies of 0·2–0·4 events per 100 patient years. Table 2 summarises the comparative evidence-to-decision assessment for interferon alfa and hydroxyurea in low-risk disease. High-quality evidence supports interferon alfa over hydroxyurea for haematocrit control and molecular response. Moderate-quality evidence suggests that interferon alfa delays or lowers myelofibrosis transformation and secondary-malignancy risk relative to hydroxyurea. The panel therefore recommended pegylated or non-pegylated interferon alfa for patients younger than 60 years, particularly because a longer potential lifespan could entail a higher cumulative frequency of secondary malignancies and myelofibrosis. Hydroxyurea remained the principal cytoreductive treatment for individuals older than 60 years. Adverse-event-related discontinuation with ropeginterferon alfa-2b was low. It is the only interferon alfa formulation currently approved for polycythaemia vera in Europe and the USA. Because availability is not worldwide, the recommendations also accommodate whichever pegylated interferon alfa formulations are available."
+  },
+  {
+   "heading": "Which patients with polycythaemia vera who are treated with hydroxyurea should receive a different cytoreductive drug?",
+   "content": "In routine practice, about 10–15% of hydroxyurea-treated patients develop intolerance that leads to a treatment change. Secondary skin malignancies after hydroxyurea or ruxolitinib, but not interferon alfa, are a particular concern. Inadequate response is also common. Suboptimal hydroxyurea response was reported for 60 (40%) of the 149 RESPONSE-2 participants, 102 (46%) of the 222 RESPONSE participants, and proportions varying with the definition in PROUD-CONTI, MAJIC, and RELIEF, as detailed in the appendix (p 4). Direct and indirect evidence indicated clinically meaningful improvements with ruxolitinib, interferon alfa, or both across several outcomes. Two meta-analyses found a clinically and statistically significant reduction in vascular events with ruxolitinib rather than best available therapy, from 5·51 events per 100 patient years to 3·09 events per 100 patient years. At week 32 in RESPONSE, at least a 50% decrease in the 14-item MPN-SAF total symptom score occurred in 36 (49%) of 74 ruxolitinib-treated patients and 4 (5%) of 81 receiving standard therapy. In RESPONSE-2, at least a 50% decrease in MPN-SAF total symptom score occurred in 29 (45%) of 64 ruxolitinib-treated patients versus 5 (23%) of 22 receiving best available treatment. During the first 12 months of MAJIC, mean MPN-10 total symptom scores and scores for itching, fatigue, night sweats, early satiety, weight loss, bone pain, inactivity, and concentration were significantly lower with ruxolitinib than best available therapy, with all p<0·05. Although RESPONSE subgroup analyses for hydroxyurea intolerance were unavailable, the large and consistent benefits across studies supported a high-quality evidence rating. In PROUD-CONTI, EQ-5D suggested a trend towards better overall quality of life after randomisation to ropeginterferon alfa-2b rather than hydroxyurea. Detailed symptom scales and analyses of patients previously exposed to hydroxyurea without intolerance were unavailable, so evidence for this critical outcome was rated moderate. In PROUD-CONTI, optimal haematocrit control for 5 years occurred in 59% assigned to ropeginterferon alfa-2b and 17% assigned to hydroxyurea (relative risk 3·52; 95% CI 2·13–5·81). Only 82 (32%) of the 254 PROUD participants had previously received hydroxyurea, leading to a moderate-quality rating. Target haematocrit was attained more often with ruxolitinib (53–68%) than best available therapy (20%). Durability was partial: 16 of 74 patients assigned to ruxolitinib in RESPONSE-2 retained control at week 260. This evidence was also rated moderate. At 5 years in PROUD-CONTI, 69% assigned to ropeginterferon alfa-2b had a molecular response. Mean JAK2 V617F allele burden fell from 37·3% to 7·3%, whereas the hydroxyurea group showed no decline, changing from 38·1% to 42·6% (p<0·0001). Among 66 patients with a baseline JAK2 V617F allele burden greater than 10% who received ropeginterferon alfa-2b for 5 years, 27 (41%) achieved operational cure. That definition required JAK2 V617F allele burden lower than 10%, complete haematological response sustained for at least 2 years, and no progression, thromboembolic events, or symptom worsening. A meta-analysis of 37 studies of pegylated and non-pegylated interferon alfa found molecular responses in 204 (45%) of 451 treated patients. In RESPONSE, the mean maximal JAK2 V617F allele-burden reduction during ruxolitinib treatment was −35·9% (SD 29·7%), and 57 (53%) of 107 patients had a molecular response. These comparisons require caution because mean baseline allele burdens differed: 37% in PROUD-CONTI, 76% in RESPONSE, and 76% in RESPONSE-2. The authors considered this probably related to the high proportion of hydroxyurea-intolerant patients reported in RESPONSE, 209 [56%] of 371. Molecular-response evidence was consequently rated high for interferon alfa and moderate for ruxolitinib. Lower myelofibrosis transformation rates with ropeginterferon alfa-2b or ruxolitinib than hydroxyurea were reported in PROUD-CONTI (0·2 per 100 patient years vs 1·0 per 100 patient years), RESPONSE-2 (0 per 100 patient years vs 1·9 per 100 patient years), and MAJIC. These findings suggest a possible protective effect despite heterogeneous disease durations at enrolment. Trends in other outcomes after switching from hydroxyurea were inconsistent. PROUD-CONTI reported similar adverse-event rates with ropeginterferon alfa-2b and hydroxyurea, respectively 4·2 per 100 patient years and 6·6 per 100 patient years. Discontinuation frequencies were likewise similar, at 2·2 cases per 100 patient years versus 2·8 cases per 100 patient years. Cumulative discontinuation was about 16% across PROUD-CONTI, where 17% receiving ropeginterferon alfa-2b discontinued, and RESPONSE and RESPONSE-2, where 15% receiving ruxolitinib discontinued. In RESPONSE, increased herpes zoster risk was documented only with ruxolitinib: 3·8 events per 100 patient years versus no events with best available treatment. Propensity-adjusted retrospective studies also associated ruxolitinib with more recurrent infections than best available treatment. By contrast, the authors were unaware of any randomised trial or meta-analysis associating interferon alfa with increased infection risk. Meta-analyses and large real-life retrospective studies supplemented randomised safety data for interferon alfa. Grade 3–4 adverse events occurred in 178 (18%) of 998 patients and were the leading reason for discontinuation, mainly through cytopenias or neuropsychiatric, endocrine, or autoimmune disorders. Patients being considered for interferon alfa should therefore undergo screening for subclinical thyroid dysfunction and autoimmune and psychiatric disorders. Secondary-malignancy rates were consistently higher with ruxolitinib than best available treatment in RESPONSE (7·0 per 100 patient years vs 4·1 per 100 patient years) and RESPONSE-2 (2·7 per 100 patient years vs 1·9 per 100 patient years). Case-control studies associated ruxolitinib exposure with more nonmelanoma skin cancers than exposure to phlebotomy or interferon. In case-control and randomised studies, secondary-malignancy incidence with interferon alfa was similar to or below that of the overall polycythaemia vera population. On moderate-quality evidence, the panel recommended considering a switch for hydroxyurea intolerance. To define inadequate response, it selected subgroups failing benchmarks for critical outcomes, described in the appendix (p 6). A switch should be considered for persistently high symptom burden despite moderate-to-high hydroxyurea doses, described in the narrative as higher than 1500 mg per day, believed to be the highest dose commonly used for polycythaemia vera. Symptomatic splenomegaly and microvascular symptoms were also considered relevant reasons to switch to improve quality of life; their operational definitions came from trial eligibility criteria and earlier ELN guidance. For the third benchmark, thrombotic or bleeding events, the panel considered a change to interferon alfa or ruxolitinib in hydroxyurea-treated patients with high platelet counts, progressive and persistent leukocytosis, inadequate haematocrit control, or combinations of these. The higher transformation risk associated with progressive leukocyte counts or increasing spleen size during hydroxyurea treatment reinforced selection of these subgroups. The authors knew of no therapeutic comparison between ruxolitinib and interferon alfa. Prior hydroxyurea exposure also differed between PROUD-CONTI and RESPONSE or RESPONSE-2, as shown in the appendix (p 4). An indirect post-hoc analysis compared 26 interferon alfa-treated patients in the best available treatment groups of RESPONSE and RESPONSE-2 with 184 receiving ruxolitinib. The interferon group included 21 receiving pegylated interferon alfa, five receiving non-pegylated interferon alfa, and none receiving ropeginterferon alfa-2b. Haematocrit control was attained in five of 26 interferon-treated patients and symptom relief in one of 11. These results were below the RESPONSE and RESPONSE-2 figures of haematocrit control in 113 [67%] of 168 and symptom control in 65 [47%] of 138. However, there was no propensity matching, and most patients had advanced disease and were treated with non-pegylated interferon alfa. A separate propensity-matched analysis comparing 31 ruxolitinib-treated patients with 14 not receiving ruxolitinib reported an HR for secondary malignancies of 10·8 (95% CI 2·54–45·92) with ruxolitinib. The panel therefore did not recommend one of these drugs specifically over the other after hydroxyurea. Instead, clinicians should individualise treatment using symptom burden, haematological or bone marrow findings, symptomatic splenomegaly, and patient preference. Patients previously treated with hydroxyurea who have clinically relevant splenomegaly were considered more suitable for ruxolitinib than interferon alfa. Such splenomegaly is uncommon before transformation to myelofibrosis. This preference reflected favourable RESPONSE findings and the small number of patients with splenomegaly in PROUD-CONTI. Table 3 summarises the evidence-to-decision assessment of switching from hydroxyurea to interferon alfa or ruxolitinib. Interpretation of trial findings is limited because 102 (46%) of 222 patients in the RESPONSE control group and 60 (40%) of 149 in RESPONSE-2 continued hydroxyurea despite inadequate response."
+  },
+  {
+   "heading": "Discussion",
+   "content": "Although polycythaemia vera is rare, approval of two new drugs has substantially broadened treatment options. Their use requires careful guidance to prevent inappropriate treatment pathways. ELN therefore developed practice recommendations using GRADE for the principal questions concerning these drugs, allowing explicit recommendations despite limited evidence and the need for expert consensus. Clearly defined low-risk subgroups were identified for consideration of cytoreductive therapy because of a high risk of undesirable outcomes, including symptoms, phlebotomies, thromboses, bleeding, or myelofibrosis transformation. Some low-risk patients should consequently not be managed solely with phlebotomy and antiplatelet therapy, but should be assessed for cytoreduction, preferably with ropeginterferon alfa-2b or pegylated interferon alfa."
+  },
+  {
+   "heading": "Panel 2: Recommendations for second-line cytoreductive drug therapy in patients with polycythaemia vera",
+   "content": "Patients receiving hydroxyurea are recommended to switch to another cytoreductive drug when at least one specified criterion is met. Non-haematological intolerance qualifies when grade 3–4 toxicity or prolonged grade 2 toxicity occurs at any dose; examples include mucocutaneous manifestations, gastrointestinal symptoms, fever, and pneumonitis (consensus: 100%; strength of the recommendation: strong). The panel used a strong recommendation when confident that the desirable consequences of following it exceed the undesirable consequences. Haematological intolerance also qualifies when haemoglobin <100 g/L, platelet count <100 × 10⁹ cells per L, or neutrophil count <1 × 10⁹ cells per L occurs at the lowest hydroxyurea dose needed to obtain a response (consensus: 100%; strength of the recommendation: strong). Development of non-melanoma skin cancers is another switching criterion (consensus: 80%; strength of the recommendation: weak). Development of clinically relevant bleeding, venous thrombosis, or arterial thrombosis is also a criterion (consensus: 80%; strength of the recommendation: weak). Patients with an insufficient response despite hydroxyurea at ≥1·5 g per day for at least 4 months, without intolerance, should be considered for a switch when at least one further criterion is present. Persistent disease-related symptoms qualify when total symptom score is at least 20 or itching score is at least ten for at least 6 months (consensus: 92%; strength of the recommendation: strong). Persistent thrombocytosis qualifies when platelet count >1000 × 10⁹ cells per L, microvascular symptoms, or both continue for more than 3 months (consensus: 92%; strength of the recommendation: weak). Symptomatic or progressive splenomegaly qualifies when spleen size increases by more than 5 cm from the left costal margin in 1 year (consensus: 83%; strength of the recommendation: weak). Progressive and persistent leukocytosis qualifies when the count increases by at least 100% if baseline count is <10 × 10⁹ cells per L or at least 50% if baseline count is >10 × 10⁹ cells per L, with leukocyte count >15 × 10⁹ cells per L confirmed at 3 months (consensus: 75%; strength of the recommendation: weak). Insufficient haematocrit control qualifies when six or more phlebotomies per year are required to maintain haematocrit below 45% (consensus: 83%; strength of the recommendation: weak). When a change from hydroxyurea is needed, selection between ruxolitinib and interferon alfa should reflect individual features, particularly age, spleen size, symptoms, skin-cancer history, and patient preferences (consensus: 80%; strength of recommendation: neutral)."
+  },
+  {
+   "heading": "Discussion",
+   "content": "More robust evidence is still needed to establish how molecular response and clonal evolution predict long-term outcomes. Meanwhile, these recommendations support prevention of undesirable long-term outcomes, particularly in patients with long life expectancy, together with quality-of-life improvement. For patients older than 60 years, the 2018 ELN recommendation to initiate hydroxyurea or interferon alfa remained valid on the basis of several clinical trials. The project also formulated guidance on changing therapy in patients receiving clinically relevant hydroxyurea doses. It identified subgroups at high risk of undesirable outcomes, extending earlier criteria and supporting use of either ruxolitinib or interferon alfa. Several limitations were acknowledged. Applying GRADE was difficult, particularly when balancing treatment adverse effects against desired outcomes. Most panel members considered the evidence for critical-outcome benefits insufficient to justify cytoreduction in every low-risk patient. Some experts, however, considered the overall interferon alfa benefit-to-risk balance favourable and disagreed with limiting treatment to selected patients. Further Low-PV results were expected to clarify ropeginterferon alfa-2b use in low-risk disease. A second limitation was the scarcity of direct published evidence. GRADE permits reconsideration of eligible study designs, indirect evidence, modelling, and unpublished studies. If these still do not resolve uncertainty, panels may transparently draw on their own experience; that approach was used to select patient subgroups. Proposed leukocyte, phlebotomy, and platelet thresholds were debated because much of the evidence came from retrospective hydroxyurea-treated populations and was only partly applicable to low-risk patients not receiving cytoreduction. Recommendations followed sufficient panel consensus, but caution was retained, frequently through wording such as considering treatment rather than requiring it. The panel debated the daily hydroxyurea dose necessary before judging response inadequate; such a dose was reached for more than 10% of patients and closely resembled the threshold used to assess hydroxyurea resistance. The definition of haematocrit control during hydroxyurea treatment was also discussed because it can depend on testing frequency. Most panellists adopted a conservative requirement of six phlebotomies per year before recommending a switch, but this threshold needs longitudinal validation. Some experts proposed revising the low-risk definition, yet the conventional definition of younger than 60 years without previous thrombosis was retained for practical reasons. Economic outcomes were excluded because outpatient health-care resource data were scarce. Studies published within the past 2 years estimated annual US insurance health-care costs of US$18 966 for polycythaemia vera, with costs 25% higher among patients experiencing thrombosis. Landmark analyses also suggested substantial indirect social costs, as referenced in the appendix (pp 8–9). Because cost–utility assessments were few, treatment-related economic effects could not be evaluated. Despite these limitations, the authors considered the project successful in using GRADE to develop clinical recommendations for polycythaemia vera. Landmark analyses established the outcome hierarchy so that therapeutic aims could be shared with patients, who are central stakeholders. The authors anticipated further evidence on interferon alfa and ruxolitinib and continuing updates to the recommendations. They particularly expected advances concerning secondary malignancies, infections, disease transformation, and molecular response. Further work should clarify the predictive value of surrogate endpoints and biomarkers for thrombosis and transformation, including through artificial intelligence algorithms. Trial design was also expected to improve by avoiding composite endpoints and applying consistent definitions of hydroxyurea responsiveness."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

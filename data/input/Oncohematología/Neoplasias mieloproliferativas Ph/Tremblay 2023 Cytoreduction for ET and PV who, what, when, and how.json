@@ -1,0 +1,1096 @@
+{
+ "title": "Cytoreduction for ET and PV: who, what, when, and how ?",
+ "authors": [
+  "Douglas Tremblay"
+ ],
+ "journal": null,
+ "year": null,
+ "doi": null,
+ "trial_registration": null,
+ "article_type": "narrative_review",
+ "article_subtype": null,
+ "medical_specialty": "Hematology",
+ "keywords": [],
+ "language": "en",
+ "study_design": "Narrative review of the literature on selecting and using cytoreductive therapy in ET and PV, with an illustrative clinical case and an emphasis on thrombotic risk stratification and individualized treatment.",
+ "population": {
+  "description": "Patients with ET or PV for whom initiation or selection of cytoreductive therapy is being considered.",
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Individualized use of cytoreductive therapy in essential thrombocythemia (ET) and polycythemia vera (PV).",
+ "clinical_background": "ET and PV are myeloproliferative neoplasms characterized predominantly by excess platelet and red blood cell production, respectively. PV also frequently involves leukocytosis and thrombocytosis, whereas ET usually presents with thrombocytosis as its only hematologic abnormality. Thrombosis is the leading source of morbidity and mortality in both diseases, and cytoreductive treatment is a principal means of preventing these complications. Treatment is generally considered for patients at high thrombotic risk or with symptoms that may improve with cytoreduction. Accurate diagnosis and risk assessment guide management, but decisions about treatment initiation and agent selection also require consideration of toxicity, individual treatment goals, and patient preferences. Although NCCN and European LeukemiaNet (ELN) guidance supports these decisions, management remains highly individualized.",
+ "objectives": [
+  "Review the literature guiding decisions about when to initiate cytoreduction and which agent to select in ET and PV, emphasizing risk stratification and personalized care.",
+  "Explain current risk-stratification systems for ET and PV and identify their limitations.",
+  "Examine available cytoreductive agents, including their clinical efficacy and adverse effects.",
+  "Outline an individualized approach to treatment initiation and agent selection that maximizes therapeutic benefit while limiting toxicity."
+ ],
+ "clinical_question": null,
+ "tables": [
+  {
+   "title": "Table 1. PV and ET diagnostic requirements under the 2022 International Consensus Classification",
+   "data": {
+    "columns": [
+     "Essential thrombocythemia",
+     "Polycythemia vera"
+    ],
+    "rows": [
+     [
+      "Major diagnostic requirements",
+      null
+     ],
+     [
+      "1. Platelet count ≥450×109/L",
+      "1. Increased hemoglobin concentration, hematocrit, or red blood cell mass (f)"
+     ],
+     [
+      "2. BM predominantly showing megakaryocytic proliferation, with more enlarged, mature megakaryocytes bearing hyperlobulated, staghorn-like nuclei and only occasional dense clusters (a); no substantial expansion or left shift of neutrophil granulopoiesis or erythropoiesis; no relevant BM fibrosis (b)",
+      "2. JAK2 V617F or JAK2 exon 12 mutation present (g)"
+     ],
+     [
+      "3. Requirements for BCR-ABL1-positive CML, PV, PMF, and other myeloid neoplasms are not fulfilled",
+      "3. BM hypercellularity relative to age, with trilineage proliferation (panmyelosis), prominent erythroid and granulocytic components, and increased pleomorphic, mature megakaryocytes lacking atypia"
+     ],
+     [
+      "4. Mutation involving JAK2, CALR, or MPL (c)",
+      null
+     ],
+     [
+      "Minor diagnostic requirement",
+      null
+     ],
+     [
+      "A clonal marker is identified (d), or evidence supporting reactive thrombocytosis is absent (e)",
+      "Serum erythropoietin below the normal range"
+     ],
+     [
+      "ET diagnosis requires all 4 major criteria, or the first 3 major criteria together with the minor criterion",
+      "PV diagnosis requires all 3 major criteria, or the first 2 major criteria together with the minor criterion (h)"
+     ]
+    ]
+   },
+   "summary": "The classification combines blood counts, BM morphology, molecular findings, and minor criteria to distinguish ET from PV. Footnote a defines clusters as 3 or more adjacent megakaryocytes without intervening BM cells; most such uncommon clusters contain 6 or fewer megakaryocytes. Large clusters (>6 cells) together with granulocytic proliferation characterize pre-PMF. Footnote b allows a very rare, slight reticulin increase at diagnosis (grade 1). Footnote c recommends highly sensitive JAK2 V617F testing (sensitivity level <1%) and CALR and MPL testing (sensitivity level 1% to 3%); negative results should prompt consideration of noncanonical JAK2 and MPL mutations. Footnote d specifies cytogenetics or sensitive next-generation sequencing for identifying clonality. Footnote e lists iron deficiency, chronic infection, chronic inflammatory disease, medication, neoplasia, and previous splenectomy as reactive causes. Footnote f specifies hemoglobin above 16.5 g/dL in men and 16.0 g/dL in women, hematocrit above 49% in men and 48% in women, or red blood cell mass 25% above the predicted normal mean. Footnote g states that BM biopsy may be unnecessary with sustained absolute erythrocytosis, hemoglobin above 18.5 g/dL in men or 16.5 g/dL in women, hematocrit above 55.5% in men or 49.5% in women, and a JAK2 V617F or JAK2 exon 12 mutation. Footnote h recommends highly sensitive JAK2 V617F assays (sensitivity level <1%) and consideration of noncanonical or atypical JAK2 mutations in exons 12 to 15 when results are negative. CML denotes chronic myelogenous leukemia, and PMF denotes primary myelofibrosis."
+  },
+  {
+   "title": "Table 2. Randomized comparisons of hydroxyurea and interferon for ET and PV",
+   "data": {
+    "columns": [
+     "Trial",
+     "Patients",
+     "Arms",
+     "N",
+     "CHR at 24 months",
+     "Discontinuation attributable to AEs",
+     "Other findings"
+    ],
+    "rows": [
+     [
+      "MPN-RC 112",
+      "High-risk ET (n=81) or PV (n=87)",
+      "HU",
+      "80",
+      "20%",
+      "11%",
+      "JAK2V617F declined more with PEG-IFN, whereas histopathologic responses were more frequent with HU"
+     ],
+     [
+      null,
+      null,
+      "PEG-IFN",
+      "82",
+      "29%",
+      "15%",
+      null
+     ],
+     [
+      "DALIAH",
+      "Newly diagnosed ET, PV, pre-PMF, or PMF",
+      "HU",
+      "38",
+      "21%",
+      "13%",
+      "At 36 months, the median reduction in JAK2V617F was larger with PEG-IFN than with HU"
+     ],
+     [
+      null,
+      null,
+      "PEG-IFN (a)",
+      "164",
+      "26%",
+      "34%",
+      null
+     ],
+     [
+      "PROUD-PV/ CONTINUATION-PV",
+      "High-risk PV without previous treatment or with <3 years of HU",
+      "HU",
+      "76",
+      "49%",
+      "4%",
+      "Molecular responses at 24 and 36 months were more frequent with ROPEG-IFN than with standard therapy"
+     ],
+     [
+      null,
+      null,
+      "ROPEG-IFN",
+      "95",
+      "71%",
+      "8%",
+      null
+     ]
+    ]
+   },
+   "summary": "The trials compare hematologic response, AE-related discontinuation, and selected molecular or histopathologic outcomes. At 24 months, CHR rates were 20% with HU and 29% with PEG-IFN in MPN-RC 112; 21% with HU and 26% with PEG-IFN in DALIAH; and 49% with HU and 71% with ROPEG-IFN in PROUD-PV/ CONTINUATION-PV. Corresponding AE-related discontinuation rates were 11% and 15%, 13% and 34%, and 4% and 8%, respectively. Footnote a indicates that PEG-IFN included interferon-α-2a and interferon-α-2b. PMF denotes primary myelofibrosis, and PR denotes partial response."
+  },
+  {
+   "title": "Table 3. Investigations relating ELN response to thrombosis and survival",
+   "data": {
+    "columns": [
+     "Study",
+     "Disease",
+     "N",
+     "Treatment",
+     "Association with ELN complete response",
+     null
+    ],
+    "rows": [
+     [
+      null,
+      null,
+      null,
+      null,
+      "Thrombosis",
+      "Survival"
+     ],
+     [
+      "Hernandez-Boluda et al",
+      "ET",
+      "134",
+      "HU",
+      "No",
+      "No"
+     ],
+     [
+      "Hernandez-Boluda et al",
+      "ET",
+      "154",
+      "Anagrelide",
+      "No",
+      "No"
+     ],
+     [
+      "Alvarez-Larrán et al",
+      "PV",
+      "261",
+      "HU",
+      "No",
+      "No"
+     ],
+     [
+      "Tremblay et al",
+      "PV",
+      "398",
+      "HU PEG-IFN Ruxolitinib",
+      "No",
+      "No"
+     ]
+    ]
+   },
+   "summary": "Across the listed ET and PV studies, ELN complete response was not associated with thrombosis or survival. The ET cohorts included 134 patients receiving HU and 154 receiving Anagrelide; the PV cohorts included 261 receiving HU and 398 receiving HU, PEG-IFN, or Ruxolitinib. These observations underpin the author's caution against changing treatment solely to satisfy ELN response definitions."
+  }
+ ],
+ "main_conclusion": "Cytoreductive treatment in ET and PV should be tailored to thrombotic risk, symptoms, tolerability, treatment goals, and patient preferences; available evidence is insufficient to establish a clinically meaningful efficacy advantage for any single agent. Improving treatment selection will require validated surrogate end points and further therapeutic development, because definitive comparisons of thrombosis, progression, and survival would require impractically large, prolonged trials.",
+ "narrative_summary": "This narrative review examines when to initiate cytoreduction in ET and PV, how to select an agent, and how to assess benefit using published trials, observational evidence, and the author's clinical approach. Thrombosis prevention is the central objective. The author favors revised IPSET-thrombosis for ET and ELN risk-stratification for PV, generally recommending cytoreduction for high-risk patients while also considering cardiovascular and functional status.\n\nLower-risk patients may warrant treatment for bleeding associated with aVWS, substantial symptoms, or poorly tolerated phlebotomy. Extreme thrombocytosis, defined as platelet count >1000×109/L, can predispose to aVWS. The author does not routinely treat isolated leukocytosis without other high-risk features and recommends optimizing noncytoreductive symptom treatment before adding cytoreduction.\n\nHU and PEG-IFN are frontline options. MPN-RC 112 found similar ELN complete responses at 12 months, with symptom responses of 43% for HU and 49% for PEG-IFN. Toxicity profiles differ, and evidence distinguishing effects on thrombosis or progression remains limited. For PV resistant or intolerant to HU, RESPONSE demonstrated improved hematocrit control and symptoms with ruxolitinib; MAJIC-PV also reported improved event-free survival. ROPEG-IFN offers another frontline PV option.\n\nELN hematologic responses have not been validated as surrogates for reduced thrombosis or improved survival, so treatment should not be intensified solely to meet those criteria. Dose adjustment should balance count control against symptomatic anemia, neutropenia, and other AEs. Pregnancy plans, psychiatric or autoimmune disease, and cardiac comorbidity further influence selection. Overall, individualized benefit–toxicity assessment remains essential.",
+ "interpretation": "Cytoreductive treatment decisions in ET and PV require individualized assessment of thrombotic risk, disease-related symptoms, treatment toxicity, therapeutic goals, and patient preferences. High-risk patients generally warrant cytoreduction, while selected lower-risk patients may benefit because of bleeding from aVWS, troublesome symptoms, or intolerance of phlebotomy. HU and interferon-based treatments are active options, but the available evidence is insufficient to establish clinically meaningful efficacy superiority of one cytoreductive treatment over another. Molecular responses should not yet be interpreted as proof of reduced disease progression. Treatment assessment should prioritize clinical benefit and tolerability rather than escalation solely to satisfy ELN response definitions.",
+ "comparison_with_prior_evidence": "The review contrasts randomized evidence supporting HU in high-risk ET with a trial in patients aged 40 to 59 years without previous thrombosis that found no significant reduction in thrombosis, bleeding, or death. MPN-RC 112 and DALIAH support both HU and PEG-IFN as initial treatments, although hematologic, molecular, histopathologic, and toxicity outcomes differed. MPN-RC 112 found similar complete responses at 12 months and no difference in symptom response; PEG-IFN produced more sustained reductions in JAK2 mutational burden, whereas HU produced significantly more histopathologic responses. DALIAH found higher overall hematologic response at 36 months with HU than with the combined interferon groups, but greater median JAK2 V617F allele burden reduction with interferon and significantly more discontinuations because of AEs. PT-1 associated anagrelide with more arterial thrombosis, hemorrhage, and myelofibrotic transformation but less venous thrombosis than HU, whereas ANAHYDRET met its prespecified noninferiority criteria for thrombosis or bleeding using different ET diagnostic criteria. In PV, retrospective evidence supports thrombosis reduction with HU, but prospective randomized evidence establishing that benefit is lacking. RESPONSE and a subsequent trial without splenomegaly demonstrated hematocrit and symptom benefits with ruxolitinib; MAJIC-PV additionally reported longer response duration, improved event-free survival, and significantly more molecular responses. PROUD-PV/CONTINUATION-PV found no significant difference in CHR at 12 months or thrombosis rates between ROPEG-IFN and HU, although CHR with improved disease burden favored ROPEG-IFN at 36 months. Retrospective studies assessing ELN response in ET and PV did not establish an association with reduced thrombosis or improved survival. The review also notes that contemporary analyses have not substantiated historical concerns about HU-associated leukemogenesis.",
+ "clinical_implications": [
+  "Thrombosis prevention is the principal clinical purpose of cytoreduction in ET and PV, but symptom relief and treatment tolerability also influence the balance of benefit and harm.",
+  "Chronological age alone incompletely represents thrombotic risk; cardiovascular health, functional status, and comorbidities contribute to the assessment of biological age.",
+  "MIPSS-ET and -PV predict survival rather than thrombosis and therefore do not currently identify appropriate candidates for cytoreduction.",
+  "Extreme thrombocytosis, defined as a platelet count >1000×109/L, can predispose patients with ET and occasionally PV to aVWS.",
+  "In low-risk PV, cytoreduction can lessen the burden of phlebotomy when venesection is poorly tolerated or impairs quality of life. Iron deficiency may contribute to fatigue and impaired concentration.",
+  "An elevated WBC count has not consistently demonstrated prognostic significance for thrombosis in PV.",
+  "Symptom-directed cytoreduction is most beneficial when baseline symptom burden is substantial. Patients with few symptoms may instead experience worsening symptoms, probably because of AEs.",
+  "HU and PEG-IFN are both reasonable initial cytoreductive options in ET; differences in adverse effects and expected hematologic outcomes are important because substantial comparative evidence for thrombosis and progression outcomes is lacking.",
+  "Ruxolitinib is particularly relevant for HU-resistant or HU-intolerant PV with substantial symptoms, especially pruritus, and may also reduce thrombotic burden.",
+  "Greater reductions in JAK2 mutational burden do not currently establish a lower risk of disease progression.",
+  "The increased occurrence of treatment-emergent DNMT3A mutations in the interferon arm of DALIAH suggests that interferon does not prevent molecular evolution.",
+  "ELN response criteria primarily provide standardized clinical trial reporting. Their attainment has not been validated as a marker of reduced thrombosis or improved survival.",
+  "The optimal platelet target in ET remains undefined, and a clear relationship between platelet count and thrombosis risk has not been established.",
+  "Interferon-based treatment may require more time to achieve a response than other cytoreductive approaches.",
+  "Retrospective pregnancy series support the safety of PEG-IFN, but the evidence is not sufficiently robust to exclude fetal-development risks. HU is teratogenic.",
+  "Busulfan can produce hematologic responses, but its association with increased leukemia risk restricts its clinical role."
+ ],
+ "practice_implications": [
+  "Establish the correct diagnosis before choosing risk-stratification methods and treatment.",
+  "Perform a comprehensive thrombotic risk assessment that includes cardiovascular and functional status rather than relying exclusively on age.",
+  "The author favors revised IPSET-thrombosis for ET and ELN risk-stratification for PV. Patients classified as high risk should generally receive cytoreduction.",
+  "Do not use MIPSS-ET and -PV to determine current eligibility for cytoreductive treatment because these systems have not been calibrated to predict thrombosis.",
+  "For intermediate-risk ET, the author intensively addresses modifiable risk factors and reserves cytoreduction for vasomotor symptoms or aVWS.",
+  "Initiate cytoreductive treatment when aVWS causes bleeding, with the aim of lowering the platelet count.",
+  "Consider cytoreduction in low-risk PV when phlebotomy is intolerable or adversely affects quality of life; the article does not endorse a specific phlebotomy count as an initiation threshold.",
+  "The author does not routinely initiate cytoreduction for isolated leukocytosis without other high-risk features.",
+  "Optimize noncytoreductive symptom treatment, such as aspirin for erythromelalgia, before starting cytoreduction in symptomatic low-risk patients.",
+  "In ET, newly developing splenomegaly should lead to BM evaluation to exclude progression to myelofibrosis. Ruxolitinib is not approved for ET.",
+  "The author generally reserves ROPEG-IFN in low-risk PV for specific disease-related symptoms and also considers it for phlebotomy intolerance, symptomatic splenomegaly, or progressive thrombocytosis or leukocytosis, consistent with NCCN guidance.",
+  "When choosing between HU and PEG-IFN for ET, discuss toxicity profiles, anticipated hematologic outcomes, and the limited comparative evidence concerning thrombosis and disease progression.",
+  "HU and PEG-IFN are initial cytoreductive options for PV; ruxolitinib can be used after HU resistance or intolerance. NCCN guidance also supports PEG-IFN and ROPEG-IFN as initial choices.",
+  "When an interferon-based strategy is selected for PV, the author prefers ROPEG-IFN because of its dosing schedule and full regulatory approval.",
+  "Anagrelide may be started at 0.5mg twice daily and increased weekly by 0.5mg according to hematologic response and tolerability.",
+  "Restrict busulfan to elderly patients who have failed or cannot tolerate other cytoreductive treatments. The stated starting dose is 2 mg/d, and intermittent administration can be used when counts increase.",
+  "Do not increase a cytoreductive dose or change treatment solely to achieve an ELN-defined response.",
+  "The author aims for platelet counts near the normal range without sacrificing tolerability. Reduce the cytoreductive dose if platelet normalization produces symptomatic anemia or moderate neutropenia.",
+  "For patients with PV receiving cytoreduction who still need phlebotomy, the author adjusts treatment to achieve less than 3 phlebotomies annually, while noting that the association with fewer thrombotic complications was demonstrated only with HU.",
+  "The author generally increases cytoreductive doses monthly to improve hematologic control and other treatment goals, while repeatedly assessing symptom improvement and treatment-related AEs.",
+  "For younger patients considering conception, the author recommends interferon-based treatment.",
+  "Do not administer interferons to patients with severe depression, anxiety, or other psychiatric conditions, or with acute/untreated autoimmune disease.",
+  "Use anagrelide cautiously in patients with congestive heart failure or arrhythmias.",
+  "Include patient preferences when deciding whether, when, and how to provide cytoreductive therapy."
+ ],
+ "limitations": [
+  "Existing evidence does not sufficiently establish clinically meaningful efficacy differences among cytoreductive treatments.",
+  "The low numbers of thrombosis and progression events in MPN-RC 112 limited the ability to distinguish treatment effects on those outcomes.",
+  "Differences in eligibility criteria restrict comparisons between PROUD-PV/CONTINUATION-PV and MPN-RC 112, particularly the permitted prior HU exposure of 3 years vs 3 months.",
+  "PT-1 used outdated ET diagnostic criteria, prompting evaluation of anagrelide against HU in ANAHYDRET.",
+  "Prospective randomized evidence demonstrating reduced thrombotic burden with HU in PV is lacking.",
+  "Evidence remains insufficient to link reductions in JAK2 mutational burden to lower disease-progression risk.",
+  "The cited retrospective association of interferon-based treatment with decreased myelofibrosis-free and overall survival requires confirmation because of the inherent limitations of that study design.",
+  "ELN response definitions have not been validated as predictors of reduced thrombosis or improved survival.",
+  "Conventional age-based risk stratification does not account for functional status and comorbidities as contributors to biological age.",
+  "Data on PEG-IFN during pregnancy are not robust enough to rule out concerns involving fetal development.",
+  "Thrombosis, progression, and death occur at relatively low rates over decades, making adequately large and prolonged comparative trials impractical.",
+  "Evidence to identify and validate biomarkers or additional clinical characteristics as surrogate end points is lacking."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "Which cytoreductive strategy offers the best clinically meaningful balance of thrombosis prevention, disease-progression prevention, survival, symptom control, and toxicity?",
+  "Does lowering JAK2 mutational burden translate into reduced disease progression?",
+  "What platelet target should be used during cytoreductive treatment of ET?",
+  "Which biomarkers or clinical characteristics can serve as valid surrogate end points for thrombosis?",
+  "Can the retrospective survival associations reported with interferon-based therapies be confirmed in larger, preferably prospective investigations?",
+  "What fetal-development risks, if any, remain with PEG-IFN exposure during pregnancy?"
+ ],
+ "future_directions": [
+  "Comparative prospective studies should ideally distinguish treatment effects on thrombosis, time to disease progression, and survival, although the event frequency and required study duration create major feasibility constraints.",
+  "Consider enrolling patients at high thrombotic risk to increase expected event rates in trials with thrombosis end points.",
+  "Identify and validate surrogate end points for thrombosis, including potential biomarkers and additional clinical characteristics.",
+  "Confirm the retrospective survival findings associated with interferon-based treatment in larger studies, preferably with prospective designs, before applying them to practice.",
+  "Develop treatments that reduce thrombosis while also altering disease progression and survival.",
+  "If future therapies modify progression and survival, survival-oriented systems such as MIPSS-ET and -PV may become relevant to decisions about when and how to initiate cytoreduction."
+ ],
+ "main_findings": [
+  {
+   "description": "The illustrative case involved a 61-year-old woman with incidental thrombocytosis, otherwise normal blood counts, no splenomegaly, and BM findings supporting ET. Testing identified a 46,XX karyotype and a type 1 CALR mutation. Cytoreduction was initially withheld because IPSET-thrombosis indicated low thrombotic risk. After approximately 1 year, worsening thrombocytosis accompanied by gum bleeding and aVWS prompted reconsideration of cytoreduction.",
+   "metric": "Platelet count; variant allele frequency",
+   "value": "Initial platelet count: 851 × 109 / L; CALR variant allele frequency: 29 %; platelet count after approximately 1 year: 1263×109/L",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Illustrative clinical case; no subsequent cytoreductive treatment or response is described."
+  },
+  {
+   "description": "The cited PV risk-stratification studies reported a lower thrombotic event rate in low-risk disease than in high-risk disease.",
+   "metric": "Thrombotic event rate",
+   "value": "Low-risk PV: approximately 2.5 thrombotic events per 100 persons per year; high-risk PV: 10.9 events per 100 persons per year",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These studies did not incorporate functional status and comorbidities as components of biological age."
+  },
+  {
+   "description": "The cited IPSET-thrombosis study reported progressively greater annual thrombosis risk across its low-, intermediate-, and high-risk categories.",
+   "metric": "Annual thrombotic risk",
+   "value": "Low risk: 1.03%; intermediate risk: 2.35%; high risk: 3.56% per year",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "ET risk estimates attributed to IPSET-thrombosis."
+  },
+  {
+   "description": "Randomized trial evidence supports HU in high-risk ET. In a separate lower-risk ET population aged 40 to 59 years without previous thrombosis, HU did not significantly reduce thrombosis, bleeding, or death.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review distinguishes evidence in high-risk ET from the negative findings in the lower-risk trial."
+  },
+  {
+   "description": "MPN-RC 111 reported hematologic responses to PEG-IFN after HU failure in both ET and PV.",
+   "metric": "Overall hematologic response rate",
+   "value": "ET: 69%; PV at 12 months: 60%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study enrolled patients with HU intolerance or resistance."
+  },
+  {
+   "description": "In MPN-RC 112, the primary outcome of complete response by ELN criteria at 12 months was similar with HU and PEG-IFN.",
+   "metric": "Complete response by ELN criteria",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Randomized comparison in newly diagnosed high-risk ET and PV; the table identifies ET n=81 and PV n=87, with HU N=80 and PEG-IFN N=82."
+  },
+  {
+   "description": "The trial summary reports CHR at 24 months for the HU and PEG-IFN arms of MPN-RC 112.",
+   "metric": "CHR at 24 months",
+   "value": "HU: 20%; PEG-IFN: 29%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "HU N=80; PEG-IFN N=82."
+  },
+  {
+   "description": "MPN-RC 112 found no difference in symptom response between HU and PEG-IFN.",
+   "metric": "Symptom response rate",
+   "value": "HU: 43%; PEG-IFN: 49%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Spleen size reduction and WBC response were also similar between arms."
+  },
+  {
+   "description": "In DALIAH, the overall hematologic response rate at 36 months was higher with HU than with the combined interferon groups.",
+   "metric": "Overall hematologic response rate",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Randomized study of untreated MPN patients, including 73 patients with ET."
+  },
+  {
+   "description": "The DALIAH trial summary reports CHR at 24 months in patients with newly diagnosed ET, PV, pre-PMF, or PMF.",
+   "metric": "CHR at 24 months",
+   "value": "HU: 21%; PEG-IFN: 26%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "HU N=38; PEG-IFN N=164. The PEG-IFN group included interferon-α-2a and interferon-α-2b."
+  },
+  {
+   "description": "In PT-1, high-risk ET patients assigned to anagrelide were significantly more likely than those assigned to HU to experience thrombosis, hemorrhage, or death.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Anagrelide was associated with more arterial thrombosis, hemorrhage, and transformation to myelofibrosis, but less venous thrombosis. The review notes that PT-1 used outdated ET diagnostic criteria."
+  },
+  {
+   "description": "ANAHYDRET found no difference between anagrelide and HU in the primary outcome of thrombosis or bleeding, satisfying the prespecified noninferiority criteria.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Randomized comparison in untreated ET patients with high-risk features."
+  },
+  {
+   "description": "Retrospective evidence in high-risk PV associated HU treatment with reduced thrombosis.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Prospective randomized evidence demonstrating a reduction in thrombotic burden with HU is lacking."
+  },
+  {
+   "description": "In RESPONSE, ruxolitinib significantly improved hematocrit control compared with best available therapy in PV patients with palpable splenomegaly who were resistant or intolerant to HU.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Ruxolitinib also significantly improved symptoms, particularly pruritus, night sweats, and early satiety."
+  },
+  {
+   "description": "MAJIC-PV reported longer response duration, improved event-free survival, and a significant increase in molecular responses with ruxolitinib compared with best available therapy.",
+   "metric": "Response duration; event-free survival; molecular response",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Patients had HU-intolerant or HU-resistant PV. Event-free survival encompassed thrombosis, hemorrhage, transformation, and death."
+  },
+  {
+   "description": "PROUD-PV/CONTINUATION-PV found no significant difference in CHR at 12 months between ROPEG-IFN and HU.",
+   "metric": "CHR at 12 months",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Participants had PV and were treatment naive or had received HU for less than 3 years."
+  },
+  {
+   "description": "The PROUD-PV/CONTINUATION-PV trial summary reports CHR at 24 months in the HU and ROPEG-IFN arms.",
+   "metric": "CHR at 24 months",
+   "value": "HU: 49%; ROPEG-IFN: 71%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "HU N=76; ROPEG-IFN N=95."
+  },
+  {
+   "description": "At 36 months in PROUD-PV/CONTINUATION-PV, CHR together with improvement in disease burden was more frequent with ROPEG-IFN than with HU.",
+   "metric": "CHR plus improved disease burden",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Improvement in disease burden meant resolution or clinical improvement of disease-related splenomegaly, microvascular disturbances, pruritus, or headache."
+  },
+  {
+   "description": "PROUD-PV/CONTINUATION-PV found no significant difference in thrombosis rates between ROPEG-IFN and HU.",
+   "metric": "Thrombosis rate",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Differences in eligibility criteria, particularly permitted prior HU exposure of 3 years versus 3 months, limit comparisons with MPN-RC 112."
+  },
+  {
+   "description": "In low-risk PV, ROPEG-IFN reduced pruritus and night sweats compared with standard treatment, but increased fatigue.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Findings from a cited investigation of ROPEG-IFN in low-risk PV."
+  },
+  {
+   "description": "Hernandez-Boluda et al found no association between ELN complete response and either thrombosis or survival in ET patients treated with HU.",
+   "metric": null,
+   "value": "N=134",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Study summarized in Table 3."
+  },
+  {
+   "description": "Hernandez-Boluda et al found no association between ELN complete response and either thrombosis or survival in ET patients treated with Anagrelide.",
+   "metric": null,
+   "value": "N=154",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Study summarized in Table 3."
+  },
+  {
+   "description": "Alvarez-Larrán et al found no association between ELN complete response and either thrombosis or survival in PV patients treated with HU.",
+   "metric": null,
+   "value": "N=261",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Study summarized in Table 3."
+  },
+  {
+   "description": "Tremblay et al found no association between ELN complete response and either thrombosis or survival in a PV cohort treated with HU, PEG-IFN, or Ruxolitinib.",
+   "metric": null,
+   "value": "N=398",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Study summarized in Table 3."
+  },
+  {
+   "description": "A cited retrospective study associated interferon-based treatment with decreased myelofibrosis-free and overall survival.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review states that limitations inherent to the retrospective design require confirmation in larger, ideally prospective studies before clinical adoption."
+  },
+  {
+   "description": "Among HU-treated PV patients, requiring fewer than 3 phlebotomies annually was associated with a lower risk of thrombotic complications.",
+   "metric": "Annual phlebotomy requirement associated with lower thrombotic risk",
+   "value": "less than 3 annually",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The reported association was confined to HU treatment."
+  },
+  {
+   "description": "The cited evidence indicates that busulfan can produce hematologic responses in ET and PV and can be administered intermittently when blood counts increase.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Its association with increased leukemia risk limits its use."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": "Discontinuation because of AEs in the randomized-trial summary: MPN-RC 112, HU 11% and PEG-IFN 15%; DALIAH, HU 13% and PEG-IFN 34%; PROUD-PV/CONTINUATION-PV, HU 4% and ROPEG-IFN 8%. DALIAH also reported significantly more AE-related discontinuations with interferon treatment than with HU.",
+  "related_deaths": null,
+  "notable_adverse_events": [
+   "MPN-RC 112 reported more grade 1 and 2 depression with PEG-IFN than with HU.",
+   "Other common PEG-IFN-related AEs in MPN-RC 112 included flu-like symptoms, injection-site reactions, and peripheral sensory neuropathy.",
+   "Mucositis and anorexia were significantly more frequent with HU than with PEG-IFN in MPN-RC 112.",
+   "ANAHYDRET reported more cardiovascular adverse effects with anagrelide, whereas leukopenia and minor infections occurred more often with HU.",
+   "Anagrelide dosing is frequently constrained by palpitations/tachycardia, fluid retention, and diarrhea. The review advises caution in patients with congestive heart failure or arrhythmias.",
+   "The low-risk PV investigation of ROPEG-IFN reported increased fatigue compared with standard treatment.",
+   "Busulfan has been associated with increased leukemia risk; the review limits its use to elderly patients who have failed or cannot tolerate other cytoreductive agents.",
+   "HU is identified as a known teratogen. Retrospective pregnancy series support PEG-IFN safety, but the evidence is insufficient to exclude concerns about fetal development.",
+   "Contemporary analyses have not substantiated the historical concern that HU is leukemogenic.",
+   "The review advises against interferons in severe depression, anxiety, other psychiatric conditions, or acute/untreated autoimmune disease.",
+   "Cytoreduction may worsen symptoms in minimally symptomatic patients, probably because of treatment-related AEs."
+  ]
+ },
+ "subgroup_analyses": [
+  "In MPN-RC 111, ET patients with CALR mutations had higher response rates to PEG-IFN after HU failure.",
+  "Within the PV population of MPN-RC 112, ORR at 12 months did not differ statistically between HU and PEG-IFN.",
+  "In the DALIAH PV cohort, ORRs did not differ significantly between HU and interferon. However, complete hematologic response lasted longer and JAK2 V617F allele reduction was greater with interferon.",
+  "A subsequent trial in PV without splenomegaly reproduced the favorable ruxolitinib findings described in RESPONSE.",
+  "The cited symptom analysis found cytoreduction most effective for symptom control in patients with a high baseline symptom burden, whereas those with minimal symptoms could experience worsening."
+ ],
+ "secondary_results": [
+  "In the overall MPN-RC 112 cohort, including PV, significantly more patients had a histopathologic response with HU than with PEG-IFN.",
+  "MPN-RC 112 showed reductions in JAK2 mutational allele burden at 12 months in both arms. The reduction continued with PEG-IFN, whereas allele burden increased after 12 months with HU.",
+  "MPN-RC 112 recorded few thrombotic or disease-progression events, limiting its ability to detect between-arm differences in these outcomes.",
+  "In DALIAH, median JAK2 V617F allele burden reduction was greater in the interferon arms; the trial summary specifies a greater median JAK2V617F reduction with PEG-IFN than HU at 36 months.",
+  "DALIAH found no significant decline in CALR variant allele frequency and more treatment-emergent DNMT3A mutations with interferon than with HU, suggesting that interferon does not prevent molecular evolution.",
+  "In PROUD-PV/CONTINUATION-PV, molecular responses were significantly higher with HU at 12 months, but were higher with ROPEG-IFN at 24 and 36 months.",
+  "The review considers evidence insufficient to establish that reducing JAK2 mutational burden lowers the rate of disease progression.",
+  "The cited literature has not consistently established elevated WBC as a predictor of thrombosis in PV.",
+  "The review notes that platelet count has no clear relationship with thrombosis risk in ET and that an optimal platelet target has not been established.",
+  "Ruxolitinib is reported to improve splenomegaly-related symptoms, and pruritus is described as particularly responsive to Jak inhibitors. The review states that ruxolitinib may also reduce thrombotic burden.",
+  "The review concludes that evidence is insufficient to establish clinically significant efficacy superiority of one cytoreductive therapy over another."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "essential thrombocythemia (ET)",
+   "context": "Central disease reviewed for thrombosis risk assessment, indications for cytoreduction, and treatment selection."
+  },
+  {
+   "name": "polycythemia vera (PV)",
+   "context": "Central disease reviewed for thrombosis prevention, symptom management, and selection of cytoreductive treatment."
+  },
+  {
+   "name": "myeloproliferative neoplasms (MPNs)",
+   "context": "Disease group encompassing ET and PV and populations enrolled in several cited trials."
+  },
+  {
+   "name": "thrombosis",
+   "context": "Major source of morbidity and mortality in ET and PV and the principal target of cytoreductive prevention."
+  },
+  {
+   "name": "arterial thrombosis",
+   "context": "Occurred more frequently with anagrelide in the cited PT-1 trial."
+  },
+  {
+   "name": "venous thrombosis",
+   "context": "Occurred less frequently with anagrelide in the cited PT-1 trial."
+  },
+  {
+   "name": "hemorrhage",
+   "context": "Treatment outcome and complication considered in cytoreductive trials and response assessment."
+  },
+  {
+   "name": "thrombohemorrhagic event",
+   "context": "A previous event qualified as a high-risk feature in ANAHYDRET."
+  },
+  {
+   "name": "thrombocytosis",
+   "context": "Characteristic blood abnormality in ET, also encountered in PV, that may influence cytoreductive decisions."
+  },
+  {
+   "name": "extreme thrombocytosis",
+   "context": "Raises concern for acquired von Willebrand syndrome and associated bleeding."
+  },
+  {
+   "name": "acquired von Willebrand syndrome (aVWS)",
+   "context": "Bleeding attributable to this complication is an indication for platelet-lowering treatment."
+  },
+  {
+   "name": "leukocytosis",
+   "context": "May accompany PV; the author does not routinely initiate cytoreduction for isolated leukocytosis without other high-risk features."
+  },
+  {
+   "name": "absolute erythrocytosis",
+   "context": "Sustained disease with specified blood values and a qualifying JAK2 mutation may permit PV diagnosis without BM biopsy."
+  },
+  {
+   "name": "reactive thrombocytosis",
+   "context": "An alternative explanation for thrombocytosis considered in ET diagnostic criteria."
+  },
+  {
+   "name": "iron deficiency",
+   "context": "A potential cause of reactive thrombocytosis and a contributor to fatigue and concentration difficulties."
+  },
+  {
+   "name": "chronic infection",
+   "context": "Listed among conditions that can cause reactive thrombocytosis."
+  },
+  {
+   "name": "chronic inflammatory disease",
+   "context": "Listed among conditions that can cause reactive thrombocytosis."
+  },
+  {
+   "name": "neoplasia",
+   "context": "Listed as a possible underlying cause of reactive thrombocytosis."
+  },
+  {
+   "name": "BCR-ABL1-positive CML",
+   "context": "Its diagnostic criteria must not be met when establishing ET."
+  },
+  {
+   "name": "primary myelofibrosis",
+   "context": "A diagnostic alternative to ET and a disease included in the DALIAH population."
+  },
+  {
+   "name": "pre-PMF",
+   "context": "Large megakaryocyte clusters accompanied by granulocytic proliferation are described as a morphological hallmark."
+  },
+  {
+   "name": "other myeloid neoplasms",
+   "context": "Their diagnostic criteria must not be met for an ET diagnosis."
+  },
+  {
+   "name": "myelofibrosis",
+   "context": "Potential disease progression outcome; new splenomegaly in ET should prompt BM evaluation to exclude progression."
+  },
+  {
+   "name": "reticulin fibrosis",
+   "context": "Its absence supported the illustrative ET diagnosis, although a minor increase can rarely occur at presentation."
+  },
+  {
+   "name": "leukemia",
+   "context": "Increased risk is associated with busulfan; contemporary analyses have not substantiated the historical concern about HU."
+  },
+  {
+   "name": "splenomegaly",
+   "context": "Can produce early satiety and influence treatment choice; symptomatic or progressive enlargement may support cytoreduction."
+  },
+  {
+   "name": "early satiety",
+   "context": "A symptom associated with splenomegaly that improved with ruxolitinib in RESPONSE."
+  },
+  {
+   "name": "pruritus",
+   "context": "A disease-related symptom particularly responsive to Jak inhibitors and assessed in interferon studies."
+  },
+  {
+   "name": "night sweats",
+   "context": "Improved with ruxolitinib in RESPONSE and with ROPEG-IFN in a cited low-risk PV study."
+  },
+  {
+   "name": "fatigue",
+   "context": "May reflect iron deficiency and was increased with ROPEG-IFN compared with standard treatment in a low-risk PV study."
+  },
+  {
+   "name": "impaired concentration",
+   "context": "Recognized as a possible symptom related to iron deficiency."
+  },
+  {
+   "name": "microvascular disturbances",
+   "context": "May justify cytoreduction in symptomatic low-risk disease and contribute to disease-burden assessment."
+  },
+  {
+   "name": "vasomotor symptoms",
+   "context": "One circumstance in which the author offers cytoreduction to intermediate-risk ET patients."
+  },
+  {
+   "name": "erythromelalgia",
+   "context": "A symptom for which aspirin should be optimized before cytoreduction in low-risk symptomatic patients."
+  },
+  {
+   "name": "headache",
+   "context": "Included among disease-related manifestations used to assess improvement in PROUD-PV/CONTINUATION-PV."
+  },
+  {
+   "name": "constitutional symptoms",
+   "context": "One feature of active disease permitting enrollment in DALIAH."
+  },
+  {
+   "name": "gum bleeding",
+   "context": "Developed alongside worsening thrombocytosis and aVWS in the illustrative clinical case."
+  },
+  {
+   "name": "hypertension",
+   "context": "A cardiovascular risk factor included in ANAHYDRET eligibility."
+  },
+  {
+   "name": "diabetes",
+   "context": "A cardiovascular risk factor included in ANAHYDRET eligibility."
+  },
+  {
+   "name": "depression",
+   "context": "More low-grade events occurred with PEG-IFN in MPN-RC 112; severe depression precludes interferon treatment."
+  },
+  {
+   "name": "anxiety",
+   "context": "Listed among psychiatric conditions in which interferons should not be administered."
+  },
+  {
+   "name": "other psychiatric conditions",
+   "context": "Identified as circumstances in which interferons should not be administered."
+  },
+  {
+   "name": "acute/untreated autoimmune disease",
+   "context": "Identified as a circumstance in which interferons should not be administered."
+  },
+  {
+   "name": "flu-like symptoms",
+   "context": "Reported among PEG-IFN-related adverse effects in MPN-RC 112."
+  },
+  {
+   "name": "injection-site reactions",
+   "context": "Reported among PEG-IFN-related adverse effects in MPN-RC 112."
+  },
+  {
+   "name": "peripheral sensory neuropathy",
+   "context": "Reported among PEG-IFN-related adverse effects in MPN-RC 112."
+  },
+  {
+   "name": "mucositis",
+   "context": "Significantly more frequent with HU in MPN-RC 112."
+  },
+  {
+   "name": "anorexia",
+   "context": "Significantly more frequent with HU in MPN-RC 112."
+  },
+  {
+   "name": "leukopenia",
+   "context": "More frequent with HU than anagrelide in ANAHYDRET."
+  },
+  {
+   "name": "minor infections",
+   "context": "More frequent with HU than anagrelide in ANAHYDRET."
+  },
+  {
+   "name": "palpitations/tachycardia",
+   "context": "Adverse effects that can limit anagrelide dosing."
+  },
+  {
+   "name": "fluid retention",
+   "context": "An adverse effect that can limit anagrelide dosing."
+  },
+  {
+   "name": "diarrhea",
+   "context": "An adverse effect that can limit anagrelide dosing."
+  },
+  {
+   "name": "congestive heart failure",
+   "context": "Requires caution when considering anagrelide."
+  },
+  {
+   "name": "arrhythmias",
+   "context": "Require caution when considering anagrelide."
+  },
+  {
+   "name": "symptomatic anemia",
+   "context": "Development during platelet normalization should lead to a reduction in cytoreductive dosing."
+  },
+  {
+   "name": "moderate neutropenia",
+   "context": "Development during platelet normalization should lead to a reduction in cytoreductive dosing."
+  },
+  {
+   "name": "pregnancy",
+   "context": "A special treatment circumstance favoring interferon-based therapy, although available fetal safety evidence remains limited."
+  },
+  {
+   "name": "phlebotomy intolerance",
+   "context": "May justify cytoreduction in PV, including selected patients otherwise considered low risk."
+  },
+  {
+   "name": "HU resistance or intolerance",
+   "context": "A treatment-selection circumstance supporting ruxolitinib in PV and evaluated in PEG-IFN studies."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "cytoreductive therapy",
+   "mechanism": "Lowers blood cell counts.",
+   "context": "Principal pharmacological approach to thrombosis prevention in higher-risk ET and PV, with additional symptom-related indications."
+  },
+  {
+   "name": "hydroxyurea",
+   "mechanism": null,
+   "context": "Frontline cytoreductive option in ET and PV; treatment choice depends on tolerability, patient goals, and reproductive considerations."
+  },
+  {
+   "name": "interferons",
+   "mechanism": null,
+   "context": "Cytoreductive treatment family considered according to toxicity, reproductive plans, and psychiatric or autoimmune contraindications."
+  },
+  {
+   "name": "Pegylated interferon (PEG-IFN)",
+   "mechanism": null,
+   "context": "Evaluated as initial cytoreduction and after HU failure; favored when conception is contemplated, with limitations in available pregnancy safety evidence."
+  },
+  {
+   "name": "Ropeginterferon-α-2b (ROPEG-IFN)",
+   "mechanism": null,
+   "context": "Approved PV treatment with every-other-week administration; preferred by the author when choosing an interferon-based approach for PV."
+  },
+  {
+   "name": "interferon-α-2a",
+   "mechanism": null,
+   "context": "One interferon formulation included in the DALIAH comparison."
+  },
+  {
+   "name": "interferon-α-2b",
+   "mechanism": null,
+   "context": "One interferon formulation included in DALIAH and the basis of the monopegylated ROPEG-IFN formulation."
+  },
+  {
+   "name": "anagrelide",
+   "mechanism": "Suppresses megakaryocytic differentiation.",
+   "context": "An oral cytoreductive option for ET whose dosing can be limited by cardiovascular and other adverse effects."
+  },
+  {
+   "name": "ruxolitinib",
+   "mechanism": "Inhibits janus kinase (Jak).",
+   "context": "Approved for HU-resistant or HU-intolerant PV, particularly useful for substantial symptom burden; it is not approved for ET."
+  },
+  {
+   "name": "busulfan",
+   "mechanism": "Acts as an alkylating agent.",
+   "context": "Can produce hematologic responses in ET and PV, but leukemia risk restricts its use to elderly patients after failure or intolerance of other agents."
+  },
+  {
+   "name": "Jak inhibitors",
+   "mechanism": "Inhibit Jak.",
+   "context": "Highlighted for their activity against pruritus."
+  },
+  {
+   "name": "aspirin",
+   "mechanism": null,
+   "context": "A noncytoreductive option for erythromelalgia that should be optimized before cytoreduction in symptomatic low-risk disease."
+  },
+  {
+   "name": "therapeutic phlebotomy",
+   "mechanism": null,
+   "context": "An essential PV intervention whose burden and tolerability can influence initiation and adjustment of cytoreductive therapy."
+  },
+  {
+   "name": "antiplatelet treatment",
+   "mechanism": null,
+   "context": "An essential management component acknowledged as outside the review's main scope."
+  },
+  {
+   "name": "anticoagulation",
+   "mechanism": null,
+   "context": "An essential management consideration after thrombosis, outside the review's main scope."
+  },
+  {
+   "name": "best available therapy",
+   "mechanism": null,
+   "context": "Comparator strategy in RESPONSE and MAJIC-PV."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "JAK2",
+   "role": "Diagnostic and thrombosis-risk marker",
+   "context": "Mutation status contributes to ET diagnosis and thrombosis risk assessment."
+  },
+  {
+   "name": "JAK2 V617F",
+   "role": "Diagnostic and molecular-response marker",
+   "context": "A qualifying PV mutation whose allele burden was followed in cytoreductive trials; sensitive testing is recommended."
+  },
+  {
+   "name": "JAK2 exon 12",
+   "role": "Diagnostic marker",
+   "context": "Mutation presence satisfies a major PV diagnostic criterion."
+  },
+  {
+   "name": "CALR",
+   "role": "Diagnostic and treatment-response-associated marker",
+   "context": "Supports ET diagnosis; CALR-mutated ET showed higher PEG-IFN response rates in MPN-RC 111."
+  },
+  {
+   "name": "type 1 CALR",
+   "role": "Clinical-case molecular finding",
+   "context": "The illustrative ET case carried this mutation."
+  },
+  {
+   "name": "MPL",
+   "role": "Diagnostic marker",
+   "context": "Mutation presence supports ET diagnosis; noncanonical variants may be sought when initial testing is negative."
+  },
+  {
+   "name": "BCR-ABL1",
+   "role": "Differential diagnostic marker",
+   "context": "BCR-ABL1-positive CML is an alternative diagnosis excluded by ET diagnostic requirements."
+  },
+  {
+   "name": "DNMT3A",
+   "role": "Molecular-evolution marker",
+   "context": "DALIAH reported more treatment-emergent mutations with interferon than HU, suggesting that interferon does not prevent molecular evolution."
+  },
+  {
+   "name": "platelet count",
+   "role": "Diagnostic, treatment-selection, and hematologic-response parameter",
+   "context": "Used in ET diagnosis, identification of extreme thrombocytosis, trial eligibility, and treatment monitoring; the optimal ET target remains undefined."
+  },
+  {
+   "name": "hemoglobin concentration",
+   "role": "Diagnostic parameter",
+   "context": "Sex-specific thresholds contribute to PV diagnosis and circumstances in which BM biopsy may be unnecessary."
+  },
+  {
+   "name": "hematocrit",
+   "role": "Diagnostic and treatment-response parameter",
+   "context": "Used in PV diagnostic criteria and as a measure of disease control in ruxolitinib trials."
+  },
+  {
+   "name": "red blood cell mass",
+   "role": "Diagnostic parameter",
+   "context": "An increased value can satisfy the erythrocytosis component of PV diagnostic criteria."
+  },
+  {
+   "name": "serum erythropoietin",
+   "role": "Diagnostic marker",
+   "context": "A subnormal level constitutes the minor PV diagnostic criterion."
+  },
+  {
+   "name": "white blood cell (WBC)",
+   "role": "Hematologic-response and proposed prognostic parameter",
+   "context": "Counts contribute to treatment assessment and trial eligibility, but their thrombosis-prognostic significance in PV has not been consistently demonstrated."
+  },
+  {
+   "name": "clonal marker",
+   "role": "Diagnostic marker",
+   "context": "Can satisfy the minor ET criterion and may be identified through cytogenetics or sensitive next-generation sequencing."
+  },
+  {
+   "name": "46,XX",
+   "role": "Clinical-case cytogenetic finding",
+   "context": "The karyotype reported for the illustrative ET case."
+  },
+  {
+   "name": "variant allele frequency",
+   "role": "Molecular characterization and response parameter",
+   "context": "Used to characterize the clinical-case CALR mutation and assess molecular changes during treatment."
+  },
+  {
+   "name": "iron studies",
+   "role": "Diagnostic evaluation",
+   "context": "Were normal in the illustrative case during evaluation of thrombocytosis."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "2022 International Consensus Classification",
+   "description": "Provides major and minor diagnostic criteria for ET and PV, including blood counts, BM morphology, molecular findings, and exclusion of alternative diagnoses."
+  },
+  {
+   "name": "ELN risk-stratification",
+   "description": "Defines high thrombotic risk in ET and PV by age older than 60 years and/or previous thrombosis; the author favors this approach for PV."
+  },
+  {
+   "name": "International Prognostic Score of Thrombosis in World Health Organization—Essential Thrombocythemia (IPSET-thrombosis)",
+   "description": "ET thrombosis-risk model incorporating clinical risk factors and JAK2 mutation status, with low-, intermediate-, and high-risk categories."
+  },
+  {
+   "name": "revised IPSET-thrombosis",
+   "description": "Updated ET thrombosis-risk framework preferred by the author for cytoreductive decision-making."
+  },
+  {
+   "name": "MIPSS-ET",
+   "description": "ET survival-prediction system that has not been calibrated for thrombosis and should not guide current selection for cytoreduction."
+  },
+  {
+   "name": "MIPSS-PV",
+   "description": "PV survival-prediction system that has not been calibrated for thrombosis and should not guide current selection for cytoreduction."
+  },
+  {
+   "name": "ELN criteria",
+   "description": "ET and PV response framework requiring normalized blood counts and absence of thrombosis, bleeding, or myelofibrotic progression; retrospective studies do not establish response as a predictor of lower thrombosis risk or improved survival, so treatment should not be intensified solely to fulfill it."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Cytoreduction for ET and PV: who, what, when, and how ?",
+   "content": "Thrombosis accounts for the greatest burden of morbidity and mortality in essential thrombocythemia (ET) and polycythemia vera (PV). Cytoreduction is the principal approach to primary or tertiary thrombosis prevention in these disorders. Patients at high thrombotic risk and those whose symptoms might improve with cytoreduction are generally considered for treatment, but decisions require substantial individualization. Approved treatment options include hydroxyurea, long-acting interferons, anagrelide for ET, and ruxolitinib for PV. Agent selection should account for individual treatment objectives and toxicity profiles. This review examines the available evidence informing cytoreductive treatment decisions in ET and PV, particularly risk stratification, and emphasizes personalized care to increase benefit while limiting toxicity."
+  },
+  {
+   "heading": "LEARNING OBJEC TIVES",
+   "content": "The educational goals are to understand current ET and PV risk-stratification approaches and their limitations; examine available cytoreductive agents, including their clinical efficacy and adverse effects; and develop an individualized approach to deciding when cytoreduction is appropriate and which agent to select."
+  },
+  {
+   "heading": "CLINICAL CASE",
+   "content": "A 61-year-old woman had an incidental platelet count of 851 × 109 / L, with otherwise normal complete blood count findings. She generally felt well and exercised regularly. Examination showed no splenomegaly. Additional laboratory investigations, including iron studies, were normal. A bone marrow (BM) biopsy demonstrated megakaryocytic hyperplasia with hyperlobulation and no reticulin fibrosis, supporting ET. Cytogenetic testing showed a 46,XX karyotype. Sequencing identified a type 1 CALR mutation with a variant allele frequency of 29 %."
+  },
+  {
+   "heading": "Introduction",
+   "content": "ET and PV are myeloproliferative neoplasms (MPNs) characterized by excessive platelet and red blood cell production, respectively. They differ clinically and morphologically: PV involves increased red cell mass and often leukocytosis and thrombocytosis, whereas thrombocytosis is usually the only hematologic abnormality in ET. Accurate diagnosis is essential for appropriate risk stratification and treatment selection. Table 1 presents the diagnostic criteria. Both disorders predispose to thrombosis, their leading cause of morbidity and mortality. Drugs that lower blood counts, collectively termed cytoreductive therapies, are the main means of reducing thrombotic events. NCCN and European LeukemiaNet (ELN) guidance can inform treatment timing and selection, but these decisions remain complex and multifactorial. The review concentrates on cytoreduction in ET and PV. Therapeutic phlebotomy for PV, antiplatelet treatment, and anticoagulation after thrombosis are important management components but are outside its scope, as is the development of novel therapies."
+  },
+  {
+   "heading": "Risk strati fica tion in ET and PV",
+   "content": "Identifying patients with increased thrombotic risk is necessary to determine who may benefit from cytoreduction. Conventional ELN stratification categorizes ET and PV as high risk when patients are older than 60 years and/or have a history of thrombosis. Previous thrombosis strongly predicts further thrombotic events, while older age also predicts thrombosis in patients without a previous event. Published studies report approximately 2.5 thrombotic events per 100 persons per year in low-risk PV, compared with 10.9 events per 100 persons per year in high-risk PV. However, those studies do not incorporate functional status and comorbidities as determinants of biological rather than chronological age. A person aged 60 years and 364 days does not acquire a different risk profile the following day. The author therefore emphasizes comprehensive thrombotic risk assessment, including cardiovascular and functional evaluation. Additional ET models incorporate cardiovascular comorbidities and JAK2 mutation status. These factors informed the International Prognostic Score of Thrombosis in World Health Organization—Essential Thrombocythemia (IPSET-thrombosis), which was subsequently revised. Annual thrombotic risks for the low-, intermediate-, and high-risk IPSET-thrombosis groups are 1.03%, 2.35%, and 3.56%, respectively. Survival models, including MIPSS-ET and -PV, have also been developed, but they have not been calibrated to predict thrombosis and should not guide eligibility for cytoreduction. The author favors revised IPSET-thrombosis for ET and ELN stratification for PV. High-risk patients should generally receive cytoreduction. For intermediate-risk ET, exemplified by age ≥60 with cardiovascular risk factors but no JAK2 mutation or previous thrombosis, the author intensively addresses modifiable risk factors and uses cytoreduction only for vasomotor symptoms or acquired von Willebrand syndrome (aVWS)."
+  },
+  {
+   "heading": "Table 1. 2022 International Consensus Classification diagnostic criteria for PV and ET",
+   "content": "The table compares the major and minor diagnostic criteria for ET and PV and the combinations required to establish each diagnosis. Its notes describe megakaryocyte clustering and fibrosis, molecular testing sensitivity and additional mutation searches, clonal marker assessment, reactive causes of thrombocytosis, diagnostic erythrocytosis thresholds, and circumstances in which BM biopsy may be unnecessary."
+  },
+  {
+   "heading": "The role of cytoreductive therapy in low-risk ET and PV",
+   "content": "Cytoreduction may be appropriate for reasons other than thrombotic risk. Extreme thrombocytosis, defined here as a platelet count >1000×109/L, can predispose to aVWS in ET and occasionally PV. Bleeding attributable to aVWS should prompt cytoreduction to lower platelets. In PV, cytoreduction can reduce the phlebotomy burden when venesection is poorly tolerated or adversely affects quality of life. No particular phlebotomy frequency defines when low-risk patients should start cytoreduction. Symptoms attributable to iron deficiency, including fatigue and impaired concentration, are increasingly recognized. Other blood count abnormalities, especially leukocytosis in PV, have been proposed as indications. The author does not routinely initiate cytoreduction for isolated leukocytosis without other high-risk features because the thrombotic prognostic significance of an elevated white blood cell (WBC) count has not been consistently established. Certain symptoms, particularly microvascular symptoms, provide another reason to consider cytoreduction in low-risk disease. Splenomegaly is relatively uncommon and usually mild in ET and PV, but it can cause early satiety; ruxolitinib, a janus kinase (Jak) inhibitor, effectively improves these symptoms. New splenomegaly, particularly in ET where ruxolitinib is not approved, should trigger BM evaluation to exclude progression to myelofibrosis. Pruritus is also particularly responsive to Jak inhibitors. In low-risk PV, Ropeginterferon-α-2b (ROPEG-IFN) has reduced pruritus and night sweats but increased fatigue relative to standard treatment. The author generally does not offer ROPEG-IFN to low-risk patients unless specific disease-related symptoms warrant treatment. In accordance with the latest National Comprehensive Cancer Network (NCCN) guidance, the author also considers it for low-risk PV with phlebotomy intolerance, symptomatic splenomegaly, or progressive thrombocytosis or leukocytosis. Before starting cytoreduction for symptoms in low-risk disease, noncytoreductive measures should be optimized, such as aspirin for erythromelalgia. Symptom-directed cytoreduction is most effective in ET and PV patients with a high symptom burden. Patients with few symptoms may instead deteriorate symptomatically, probably because of adverse events (AEs)."
+  },
+  {
+   "heading": "Figure 1. Risk-stratification for thrombosis in ET and PV.",
+   "content": "The figure presents 3 prognostic models for identifying low, intermediate, or high thrombotic risk in ET. For PV, it presents only the European LeukemiaNet risk-stratification system."
+  },
+  {
+   "heading": "CLINICAL CASE (continued)",
+   "content": "The patient was classified as having low thrombotic risk by IPSET-thrombosis, and cytoreduction was not advised initially. After approximately 1 year, her platelet count increased to 1263×109/L and she developed gum bleeding. An aVWS diagnosis led to reconsideration of cytoreductive treatment."
+  },
+  {
+   "heading": "Cytoreductive therapies in ET",
+   "content": "Available cytoreductive options for suitable ET patients include hydroxyurea (HU), interferons, anagrelide, and busulfan. Randomized trials support HU in high-risk ET. In a study of lower-risk patients aged 40 to 59 years without previous thrombosis, HU failed to significantly reduce thrombosis, bleeding, or death. This supports restricting cytoreduction for thrombotic prevention to patients with high thrombotic risk. Pegylated interferon (PEG-IFN) has been studied extensively both as initial ET cytoreduction and after HU intolerance or resistance. In MPN-RC 111, which assessed PEG-IFN after HU failure in ET and PV, the overall hematologic response rate in ET was 69%, with higher response rates among patients with CALR mutations. Several pivotal trials have informed the frontline choice between HU and PEG-IFN, as summarized in Table 2. MPN-RC 112 randomized newly diagnosed, high-risk ET and PV patients to HU or PEG-IFN. The primary endpoint, complete response by ELN criteria at 12 months, was similar between arms, as were spleen size reduction and WBC response. Symptom responses also did not differ, occurring in 43% with HU and 49% with PEG-IFN. Across the full cohort, including PV, histopathologic response was significantly more frequent with HU. Both groups showed a reduction in JAK2 mutational allele burden at 12 months. Thereafter, the burden continued to fall with PEG-IFN but increased in the HU group. Grade 1 and 2 depression occurred more often with PEG-IFN than HU. Other common PEG-IFN-associated AEs included flu-like symptoms, injection-site reactions, and peripheral sensory neuropathy. Mucositis and anorexia were significantly more frequent with HU. The small numbers of thrombotic and disease progression events limited the ability to identify differences in those outcomes. DALIAH randomized previously untreated MPN patients, including 73 with ET, to HU, PEG-IFN, or PEG-IFN-α-2b. Active disease was required, demonstrated by therapeutic phlebotomy need, WBC count above 10×109/L, platelet count higher than 400×109/L, constitutional symptoms, pruritus, symptomatic splenomegaly, or previous thrombosis. At 36 months, overall hematologic response was higher with HU than in the combined interferon groups. AE-related discontinuation was significantly more frequent with interferon. Median JAK2 V617F allele burden reduction was greater in the interferon arms. CALR variant allele frequency did not decrease significantly. More treatment-emergent DNMT3A mutations occurred with interferon than HU, suggesting that interferon does not prevent molecular evolution. Together, MPN-RC 112 and DALIAH indicate that HU and PEG-IFN are both active ET therapies suitable for frontline cytoreduction. The author recommends discussing toxicities, expected hematologic outcomes, and the lack of substantial comparative evidence for thrombosis or progression rates. Anagrelide is an oral imidazoquinazoline derivative that suppresses megakaryocytic differentiation. Its initial dose is 0.5mg twice daily, with weekly increases of 0.5mg according to hematologic response and tolerability. PT-1 compared first-line HU with anagrelide in high-risk ET. During follow-up, thrombosis, hemorrhage, or death was significantly more likely with anagrelide. Anagrelide was associated with more arterial thrombosis, hemorrhage, and progression to myelofibrosis, but less venous thrombosis. Because PT-1 used outdated ET diagnostic criteria, ANAHYDRET assessed anagrelide noninferiority to HU in untreated ET with high-risk factors. Those factors were age 60 years or older, platelet count equal to or greater than 1000×109/L, platelet count increasing by more than 300×109/L within 3 months, cardiovascular risk factors including hypertension and diabetes, and/or previous thrombohemorrhagic events. Thrombosis or bleeding, the primary endpoint, did not differ, satisfying the prespecified noninferiority criteria. Cardiovascular adverse effects were more frequent with anagrelide, whereas leukopenia and minor infections were more frequent with HU. Although anagrelide effectively lowers platelets, its dosing is often constrained by palpitations/tachycardia, fluid retention, and diarrhea."
+  },
+  {
+   "heading": "Table 2. Summary of randomized trials of hydroxyurea and interferon in ET and PV",
+   "content": "The table summarizes MPN-RC 112, DALIAH, and PROUD-PV/CONTINUATION-PV. It compares study populations, treatment arms, participant numbers, CHR at 24 months, AE-related discontinuation, and selected molecular and histopathologic findings. A note specifies the interferon formulations included under PEG-IFN."
+  },
+  {
+   "heading": "Cytoreductive therapies in PV",
+   "content": "HU and PEG-IFN are first-line cytoreductive options in PV; ruxolitinib is an option after HU resistance or intolerance. Retrospective evidence supports a reduction in thrombosis with HU in high-risk PV, but prospective randomized evidence demonstrating improvement in thrombotic burden is lacking. In MPN-RC 111, PEG-IFN produced an overall hematologic response rate of 60% at 12 months in PV. NCCN guidelines also endorse PEG-IFN and ROPEG-IFN as appropriate frontline choices. Ruxolitinib approval for HU-resistant or HU-intolerant PV was based on RESPONSE, which randomized patients with palpable splenomegaly to ruxolitinib or best available therapy. Ruxolitinib significantly improved hematocrit control and symptoms, with particularly marked reductions in pruritus, night sweats, and early satiety. A subsequent trial in PV without splenomegaly reported similar findings. In MAJIC-PV, patients with HU intolerance or resistance were randomized to ruxolitinib or best available therapy. Ruxolitinib increased response duration, improved event-free survival encompassing thrombosis, hemorrhage, transformation, and death, and significantly increased molecular responses. It is particularly attractive when symptom burden is substantial, especially pruritus, and may decrease thrombotic burden. Busulfan is an alkylating cytoreductive agent used in ET and PV, starting at 2 mg/d. It can induce hematologic responses and may be administered intermittently when counts increase. Because it has been associated with increased leukemia risk, its use should be restricted to elderly patients who have failed or cannot tolerate other cytoreductive drugs. As in ET, several studies have compared frontline PV treatments. In the PV population of MPN-RC 112, overall response rate (ORR) at 12 months did not differ statistically between treatments. In the PV cohort of DALIAH, overall response rates (ORRs) were not significantly different between HU and interferon. However, complete hematologic response lasted longer and JAK2 V617F allele reduction was greater with interferon. ROPEG-IFN is a monopegylated interferon-α-2b formulation permitting every-other-week dosing. Its PV approval was based on PROUD-PV/CONTINUATION-PV, which enrolled treatment-naive patients or patients exposed to HU for less than 3 years. High-risk eligibility features included age older than 60 years, previous thrombosis, phlebotomy intolerance, progressive splenomegaly, platelet count above 1000×109/L, or leukocyte count higher than 10×109/L. These criteria differed from MPN-RC 112, particularly the permitted prior HU duration of 3 years vs 3 months, limiting cross-trial comparisons. Complete hematologic response (CHR) at 12 months did not differ significantly between ROPEG-IFN and HU. At 36 months, ROPEG-IFN produced a higher rate of CHR combined with improved disease burden, defined as resolution or clinical improvement of disease-related splenomegaly, microvascular disturbances, pruritus, or headache. Molecular responses were significantly higher with HU at 12 months, but higher with ROPEG-IFN at 24 and 36 months. Thrombosis rates did not differ significantly. Current evidence is insufficient to conclude that reducing JAK2 mutational burden reduces disease progression. The review describes retrospective evidence associating interferon-based therapy with decreased myelofibrosis-free and overall survival. Despite being provocative, these findings require confirmation in larger, preferably prospective studies before informing practice because of the inherent limitations of the retrospective design. The considerations governing ROPEG-IFN versus HU in PV largely overlap those for PEG-IFN versus HU. If an interferon-based strategy is chosen, the author prefers ROPEG-IFN because of its dosing schedule and full regulatory approval for PV."
+  },
+  {
+   "heading": "Assessing response (focus on hematologic parameters)",
+   "content": "ELN response criteria for ET and PV require normalization of blood counts together with absence of thrombosis, bleeding, or progression to myelofibrosis. These criteria have not been validated. Several retrospective studies suggest that achieving an ELN response does not correspond to lower thrombotic risk or improved survival, as summarized in Table 3. Because the criteria primarily standardize clinical trial reporting, increasing cytoreductive doses or switching therapy solely to meet them is not recommended. The optimal platelet target in ET remains undefined, and a clear relationship between platelet count and thrombosis risk has not been established. The author usually seeks a near-normal platelet count without sacrificing tolerability. If normalization causes symptomatic anemia or moderate neutropenia, the cytoreductive dose should be reduced. In PV patients receiving cytoreduction who still require therapeutic phlebotomy, the author titrates treatment to keep phlebotomies to less than 3 annually. This frequency has been associated with lower thrombotic complication risk, although only during HU treatment. Interferon-based treatment may require longer to produce a response. The author generally increases the dose monthly to optimize blood count control and other treatment objectives. Ongoing symptom assessment is essential, covering both improvement and new treatment-related AEs."
+  },
+  {
+   "heading": "Special circumstances",
+   "content": "Certain situations favor a particular cytoreductive agent. Retrospective series support PEG-IFN safety during pregnancy and when attempting conception, but the evidence is not sufficiently robust to exclude fetal development safety concerns. HU, in contrast, is a recognized teratogen. The author therefore recommends interferon-based treatment for younger patients contemplating conception. Although HU has historically been suspected of being leukemogenic, contemporary analyses have not substantiated that association. Interferons should not be administered to patients with severe depression, anxiety, or other psychiatric conditions, or with acute/untreated autoimmune disease. Anagrelide requires caution in congestive heart failure or arrhythmias."
+  },
+  {
+   "heading": "Table 3. Studies assessing the association of ELN response and thrombosis or survival",
+   "content": "The table summarizes studies by Hernandez-Boluda et al, Alvarez-Larrán et al, and Tremblay et al examining whether ELN complete response is associated with thrombosis or survival in treated ET and PV. It lists disease, cohort size, treatment, and the reported absence of an association for either outcome."
+  },
+  {
+   "heading": "Conclusions",
+   "content": "Decisions about which ET and PV patients should receive cytoreduction, which drug to choose, when to start, and how to administer it require individualized consideration of multiple factors, including patient preference. Evidence remains insufficient to establish clinically meaningful efficacy superiority of one cytoreductive therapy over another. Ideally, prospective trials would distinguish treatments by thrombosis rates, time to progression, and survival. These outcomes occur infrequently over decades, however, making the required large, prolonged trials impractical. Studies with thrombotic endpoints should consider enrolling high-risk patients to increase expected event rates. Biomarkers and additional clinical characteristics might eventually function as surrogate endpoints, but evidence identifying and validating them is currently lacking. If future ET and PV therapies both reduce thrombosis and alter progression and survival, survival-predictive scores such as MIPSS-ET and -PV may become relevant to decisions about cytoreduction timing and selection. Advancing research and identifying optimal cytoreductive strategies will require greater attention to the identification and validation of thrombosis surrogates and the development of new treatments."
+  },
+  {
+   "heading": "Off-label drug use",
+   "content": "The off-label treatment disclosure identifies pegylated interferon."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

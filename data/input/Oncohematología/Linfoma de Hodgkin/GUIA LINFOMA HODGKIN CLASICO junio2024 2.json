@@ -1,0 +1,3187 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Guía de práctica clínica para el diagnóstico y tratamiento del Linfoma de Hodgkin Clásico",
+  "organization": "Sociedad Chilena de Hematología SOCHIHEM; Grupo Chileno de Estudio de Linfoma (GCEL)",
+  "doi": null,
+  "authors": [
+   {
+    "name": "Lucía Bronfman Faivovich",
+    "role": "Hematóloga revisora y responsable de aprobar la guía",
+    "affiliation": null
+   },
+   {
+    "name": "Carmen Cao Pochintesta",
+    "role": "Hematóloga revisora y responsable de aprobar la guía",
+    "affiliation": null
+   },
+   {
+    "name": "Joaquín Díaz",
+    "role": "Hematólogo; colaborador GCEL",
+    "affiliation": "Clínica Alemana de Santiago y Hospital Padre Hurtado"
+   },
+   {
+    "name": "José Luis Briones",
+    "role": "Hematólogo; colaborador GCEL",
+    "affiliation": "Fundación Arturo López Pérez"
+   },
+   {
+    "name": "Raimundo Gazitúa",
+    "role": "Hematólogo; colaborador GCEL",
+    "affiliation": "Fundación Arturo López Pérez"
+   },
+   {
+    "name": "Daniel Ernst",
+    "role": "Hematólogo; colaborador GCEL",
+    "affiliation": "Clínica Alemana de Santiago"
+   },
+   {
+    "name": "Hernán López",
+    "role": "Hematólogo; colaborador GCEL",
+    "affiliation": "Clínica Dávila"
+   },
+   {
+    "name": "Pilar León",
+    "role": "Hematóloga; colaboradora GCEL",
+    "affiliation": "Hospital Carlos Van Buren"
+   },
+   {
+    "name": "Nicolás Triantafilo",
+    "role": "Hematólogo; colaborador GCEL",
+    "affiliation": "Hospital Clínico de la Universidad Católica de Chile"
+   },
+   {
+    "name": "Macarena Roa",
+    "role": "Hematóloga; colaboradora GCEL",
+    "affiliation": "Hospital del Salvador"
+   },
+   {
+    "name": "Miguel López",
+    "role": "Hematólogo; colaborador GCEL",
+    "affiliation": "Instituto Nacional del Cáncer"
+   },
+   {
+    "name": "Javier Díaz",
+    "role": "Hematólogo; colaborador GCEL",
+    "affiliation": "Hospital Gustavo Fricke"
+   },
+   {
+    "name": "Ricardo Molina",
+    "role": "Anatomo-patólogo; colaborador GCEL",
+    "affiliation": null
+   },
+   {
+    "name": "Claudia Cabezas",
+    "role": "Anatomo-patóloga; colaboradora GCEL",
+    "affiliation": null
+   }
+  ],
+  "year": 2024,
+  "version": null,
+  "language": "es",
+  "audience": "clinician",
+  "specialty": "Hematología",
+  "jurisdiction": "Chile",
+  "source_pages": null,
+  "quality_flags": [
+   "El documento presenta el compromiso extraganglionar como factor de riesgo de enfermedad localizada, aunque también lo utiliza para definir enfermedad avanzada.",
+   "La asociación de celularidad mixta con VEB se describe tanto entre las más frecuentes como entre las menos frecuentes."
+  ],
+  "summary": "Esta guía orienta el diagnóstico y tratamiento del Linfoma de Hodgkin Clásico en personas de ambos sexos mayores de 15 años, e incluye epidemiología, anatomía patológica, etapificación y evaluación pronóstica. Aborda el tratamiento inicial de la enfermedad localizada y avanzada, las estrategias para enfermedad recaída o refractaria y el uso del trasplante autólogo y alogénico. También considera nuevas terapias, preservación de la fertilidad y prioridades para mejorar el acceso a la atención en Chile. Fue elaborada mediante trabajo no remunerado del GCEL, aprobada por SOCHIHEM en 2024 y sustentada en información disponible hasta marzo de 2023, para apoyar decisiones adaptadas al juicio médico individual.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Linfoma de Hodgkin Clásico",
+   "LHC, esclerosis nodular",
+   "LHC, celularidad mixta",
+   "LHC, rico en linfocitos",
+   "LHC, con depleción linfocitaria",
+   "Linfoma de Hodgkin Clásico Recaído/Refractario"
+  ],
+  "care_settings": [
+   "Atención y tratamiento de pacientes oncológicos adultos",
+   "Centros de trasplante de progenitores hematopoyéticos"
+  ],
+  "target_population": [
+   "Personas de ambos sexos mayores de 15 años con diagnóstico de Linfoma de Hodgkin",
+   "Pacientes con enfermedad localizada o avanzada",
+   "Pacientes con enfermedad recaída o refractaria",
+   "Pacientes candidatos o no candidatos a trasplante",
+   "Pacientes con recaídas posteriores al trasplante autólogo o alogénico"
+  ],
+  "therapeutic_areas": [
+   "Quimioterapia",
+   "Radioterapia",
+   "Inmunoterapia",
+   "Inhibidores del punto de control inmunitario",
+   "Trasplante de Progenitores Hematopoyéticos Autólogo (TPHau)",
+   "Trasplante alogénico (TPHalo)",
+   "Infusión de linfocitos del donante",
+   "Chimeric Antigen Receptor T cells (CART cells)",
+   "Criopreservación de óvulos, embriones o espermatozoides"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Posible alteración de la fertilidad",
+    "associated_therapies": [],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Disponer de acceso oportuno a criopreservación de óvulos, embriones o espermatozoides, dado que el tratamiento puede comprometer la fertilidad."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Neuropatía",
+    "associated_therapies": [
+     "Br"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [
+     {
+      "severity": null,
+      "actions": "En el estudio AETHERA, la neuropatía constituyó el evento adverso principal y mejoró o desapareció en la mayoría de los pacientes después de discontinuar el tratamiento."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Enfermedad de injerto vs huésped (EICH)",
+    "associated_therapies": [
+     "inhibidores del punto de control inmunitario"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Si se administraron inhibidores del punto de control inmunitario antes del trasplante, se recomienda suspenderlos al menos 6 semanas antes del acondicionamiento.",
+     "Un análisis relacionó los intervalos >80 días con menor EICH agudo.",
+     "La ciclofosfamida postrasplante y la profilaxis disminuyen el riesgo de EICH; la ciclofosfamida postrasplante constituye incluso una posible indicación en trasplante HLA idéntico."
+    ],
+    "dose_modifications": "Suspender los inhibidores del punto de control inmunitario al menos 6 semanas antes del acondicionamiento si se utilizaron previamente al trasplante."
+   },
+   {
+    "event": "Enfermedad estable (EE) después del injerto",
+    "associated_therapies": [
+     "pembrolizumab + GVD"
+    ],
+    "incidence": "En el estudio de pembrolizumab + GVD, 67% de los pacientes presentaron enfermedad estable (EE) después del injerto.",
+    "recognition": [
+     "La mediana de aparición fue de 10 días post TPHau."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": null,
+      "actions": "En el estudio, todos los pacientes afectados se recuperaron tras recibir corticoides."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Citopenia",
+    "associated_therapies": [
+     "Chimeric Antigen Receptor T cells (CART cells)"
+    ],
+    "incidence": "Fue el evento adverso más frecuente en el estudio fase II de 41 pacientes.",
+    "recognition": [
+     "Anemia",
+     "Leucopenia",
+     "Trombocitopenia"
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Síndrome de Liberación de Citoquinas",
+    "associated_therapies": [
+     "Chimeric Antigen Receptor T cells (CART cells)"
+    ],
+    "incidence": "En el estudio fase II de 41 pacientes, todos presentaron Síndrome de Liberación de Citoquinas (grado 1).",
+    "recognition": [],
+    "grading": null,
+    "management": [
+     {
+      "severity": "grado 1",
+      "actions": "Los pacientes del estudio no necesitaron tratamiento específico y no presentaron neurotoxicidad."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Mortalidad relacionada con el procedimiento (MRP)",
+    "associated_therapies": [
+     "TPHalo"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Se prefieren los regímenes de intensidad reducida frente a los mieloablativos, debido a la disminución de la MRP observada con su incorporación."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": null,
+    "recommendation": "Facilitar oportunamente la criopreservación de óvulos, embriones o espermatozoides ante el posible efecto del tratamiento sobre la fertilidad.",
+    "target_population": "Mujeres y hombres en edad fértil con LHC.",
+    "duration": null
+   },
+   {
+    "type": "profilaxis",
+    "recommendation": "Cuando se hayan utilizado inhibidores del punto de control inmunitario antes del trasplante, se recomienda suspenderlos al menos 6 semanas antes del acondicionamiento para reducir el riesgo de EICH.",
+    "target_population": "Pacientes que recibieron inhibidores del punto de control inmunitario antes del trasplante.",
+    "duration": "al menos 6 semanas antes del acondicionamiento"
+   },
+   {
+    "type": "profilaxis",
+    "recommendation": "La ciclofosfamida postrasplante reduce el riesgo de EICH y puede constituir una indicación incluso en trasplante HLA idéntico.",
+    "target_population": "Pacientes sometidos a trasplante, incluidos potencialmente quienes reciben un trasplante HLA idéntico.",
+    "duration": null
+   }
+  ],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "Virus Epstein Barr (VEB)",
+    "prevention": null,
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "virus de inmunodeficiencia humana (VIH)",
+    "prevention": null,
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "Mononucleosis infecciosa",
+    "prevention": null,
+    "management": null
+   }
+  ]
+ },
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "La muestra recomendada para establecer el diagnóstico es una biopsia escisional del ganglio afectado.",
+   "context": "Confirmación histológica y determinación del subtipo.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Conservar la arquitectura ganglionar permite un diagnóstico preciso; las muestras pequeñas pueden no contener células malignas.",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "5. ETAPIFICACIÓN Y CLASIFICACIÓN DE RIESGO EN LINFOMA DE HODGKIN",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Debe efectuarse un PET-CT basal antes de comenzar el tratamiento.",
+   "context": "Etapificación inicial.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Permite determinar la carga tumoral y las localizaciones afectadas, comparar la respuesta durante el tratamiento y evitar la punción biópsica de médula ósea.",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "5. ETAPIFICACIÓN Y CLASIFICACIÓN DE RIESGO EN LINFOMA DE HODGKIN",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Si no se dispone de PET-CT, debe realizarse un TAC de Cuello – Tórax – Abdomen y Pelvis junto con una punción biópsica de médula ósea.",
+   "context": "Etapificación sin disponibilidad de PET-CT.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "5. ETAPIFICACIÓN Y CLASIFICACIÓN DE RIESGO EN LINFOMA DE HODGKIN",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "ABVD continúa siendo el tratamiento estándar de 1ª línea para la enfermedad localizada.",
+   "context": "Enfermedad localizada.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "6. TRATAMIENTO DE PRIMERA LÍNEA (1ª) Enfermedad localizada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Idealmente, el tratamiento de la enfermedad localizada debe orientarse mediante un PET-CT interino después del segundo ciclo y antes del tercero, evaluado con la escala Deauville.",
+   "context": "Evaluación de respuesta durante la 1ª línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "6. TRATAMIENTO DE PRIMERA LÍNEA (1ª) Enfermedad localizada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Los pacientes con enfermedad localizada y PET-CT negativo, Deauville 1-3, pueden finalizar el tratamiento con 4 ciclos totales de ABVD; la Radioterapia (RT) de consolidación es opcional.",
+   "context": "Respuesta al PET-CT interino.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "6. TRATAMIENTO DE PRIMERA LÍNEA (1ª) Enfermedad localizada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "En enfermedad localizada con PET-CT positivo, Deauville 4-5, se sugiere administrar RT de consolidación sobre las adenopatías comprometidas tras completar 4 ciclos de ABVD.",
+   "context": "Ausencia de respuesta al PET-CT interino.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "6. TRATAMIENTO DE PRIMERA LÍNEA (1ª) Enfermedad localizada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "No se recomienda intensificar el tratamiento de la enfermedad localizada por el resultado del PET-CT interino, salvo que exista progresión evidente, como nuevas lesiones o aumento del volumen o de la intensidad de captación de lesiones conocidas.",
+   "context": "Decisiones terapéuticas basadas en PET-CT interino.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "6. TRATAMIENTO DE PRIMERA LÍNEA (1ª) Enfermedad localizada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Si no se cuenta con PET-CT para orientar el tratamiento de la enfermedad localizada, pueden emplearse los criterios de riesgo GHSG o EORTC para definir el número de ciclos de QT y la dosis de RT: 2/20Gy, 4/30 Gy.",
+   "context": "Tratamiento sin disponibilidad de PET-CT.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "6. TRATAMIENTO DE PRIMERA LÍNEA (1ª) Enfermedad localizada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "Para la enfermedad avanzada, el tratamiento estándar de 1ª línea consiste en elegir entre A-AVD y BrECADD.",
+   "context": "Enfermedad avanzada.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Enfermedad avanzada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Cuando brentuximab-vedotin no esté disponible, se recomienda emplear ABVD o escBEACOPD.",
+   "context": "1ª línea de la enfermedad avanzada.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Enfermedad avanzada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "En enfermedad avanzada, idealmente debe orientarse el tratamiento con PET-CT interino después del 2° ciclo de QT y antes del 3°, utilizando la escala Deauville para valorar la respuesta.",
+   "context": "Evaluación durante la 1ª línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Enfermedad avanzada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "En enfermedad avanzada con PET-CT negativo, Deauville 1-3, puede completarse el tratamiento con 4 ciclos totales si se utilizó BrECADD o escBEACOPD. Si se empleó ABVD, se recomienda completar 6 ciclos totales y omitir bleomicina en los últimos 4 ciclos.",
+   "context": "Respuesta al PET-CT interino.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Enfermedad avanzada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Los pacientes con enfermedad avanzada y PET-CT positivo, Deauville 4-5, deben completar 6 ciclos totales del esquema de QT elegido.",
+   "context": "Ausencia de respuesta al PET-CT interino.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Enfermedad avanzada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "No se recomienda intensificar el tratamiento de la enfermedad avanzada por el PET-CT interino, excepto ante progresión evidente, como nuevas lesiones o aumento del volumen o de la intensidad de captación de lesiones conocidas.",
+   "context": "Decisiones terapéuticas durante la 1ª línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Enfermedad avanzada",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "La refractariedad o recaída debe confirmarse idealmente mediante biopsia escisional, especialmente si se trata de una recaída, si la biopsia inicial fue ambigua o si se sospecha clínicamente otro diagnóstico.",
+   "context": "Confirmación antes del tratamiento de rescate.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Confirmación de refractariedad o recaída",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Puede prescindirse de una nueva biopsia cuando la biopsia diagnóstica sea certera y exista progresión inicial evidente, con nuevas lesiones o progresión después de la QT de inducción.",
+   "context": "Confirmación de progresión inicial.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Confirmación de refractariedad o recaída",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Ante una respuesta parcial al finalizar la inducción, con PET-CT Score de Deauville 4, es prudente obtener una biopsia o efectuar un control próximo con imágenes antes de iniciar una 2° línea.",
+   "context": "PET-CT al término del tratamiento de inducción.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Confirmación de refractariedad o recaída",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "En el trasplante alogénico se prefieren actualmente los regímenes de intensidad reducida frente a los mieloablativos.",
+   "context": "Recaída posterior a TPHau.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "El cambio a regímenes de intensidad reducida ha disminuido la mortalidad relacionada con el procedimiento.",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Recaídas post TPHau",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "Si se administraron inhibidores del punto de control inmunitario antes del trasplante, se recomienda suspenderlos al menos 6 semanas antes del acondicionamiento.",
+   "context": "Preparación para el trasplante tras exposición a inhibidores del punto de control inmunitario.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Un análisis citado asocia los intervalos >80 días con menor enfermedad de injerto vs huésped agudo.",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Recaídas post TPHau",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Ante una recaída post TPHAlo, se sugiere utilizar tratamientos que el paciente no haya recibido previamente.",
+   "context": "Rescate después del trasplante alogénico.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "No existe un tratamiento estándar de rescate para esta situación.",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Recaídas Post Trasplante Alogénico",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "En pacientes sin mayores posibilidades de tratamiento curativo, es importante priorizar las opciones que proporcionen la mejor supervivencia con la menor toxicidad, independientemente de la respuesta.",
+   "context": "Pacientes no candidatos a trasplante.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin Clásico",
+   "source_heading": "Pacientes no candidatos a Trasplante",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "En pacientes recaídos/refractarios, el objetivo debe ser consolidar con trasplante autólogo, tanto si la respuesta se consiguió con QT convencional como con esquemas basados en Br o inhibidores del punto de control inmunitario.",
+   "context": "Recomendación conclusiva para el tratamiento de rescate.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Los ensayos citados muestran mejores resultados con QT de alta intensidad seguida de TPHau que con QT intensiva exclusiva; estos ensayos corresponden a la época previa al PET-CT y a las nuevas moléculas.",
+   "condition": "Linfoma de Hodgkin clásico recaído / refractario",
+   "source_heading": "9. UTILIDAD DEL TRASPLANTE DE PROGENITORES HEMATOPOYÉTICOS (TPH) EN EL LINFOMA DE HODGKIN CLÁSICO",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "La respuesta al tratamiento de rescate debe evaluarse mediante PET-CT.",
+   "context": "Recomendación conclusiva para pacientes recaídos/refractarios.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La respuesta metabólica constituye el principal factor pronóstico.",
+   "condition": "Linfoma de Hodgkin clásico recaído / refractario",
+   "source_heading": "9. UTILIDAD DEL TRASPLANTE DE PROGENITORES HEMATOPOYÉTICOS (TPH) EN EL LINFOMA DE HODGKIN CLÁSICO",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "Deben realizarse todos los esfuerzos para alcanzar la remisión metabólica completa antes del trasplante autólogo; para conseguirla, es preferible cambiar de línea en lugar de prolongar el mismo tratamiento con más ciclos.",
+   "context": "Preparación para la consolidación con trasplante autólogo.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Los pacientes que alcanzan respuesta metabólica completa antes del trasplante presentan resultados significativamente mejores, independientemente de las líneas utilizadas.",
+   "condition": "Linfoma de Hodgkin clásico recaído / refractario",
+   "source_heading": "9. UTILIDAD DEL TRASPLANTE DE PROGENITORES HEMATOPOYÉTICOS (TPH) EN EL LINFOMA DE HODGKIN CLÁSICO",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "Las estrategias de QT combinada con inhibidores del punto de control inmunitario son probablemente la mejor alternativa de 2ª línea, aunque su beneficio frente a emplearlas posteriormente, antes del trasplante, debe aclararse mediante estudios de costo-efectividad.",
+   "context": "Selección del tratamiento de rescate.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin clásico recaído / refractario",
+   "source_heading": "9. UTILIDAD DEL TRASPLANTE DE PROGENITORES HEMATOPOYÉTICOS (TPH) EN EL LINFOMA DE HODGKIN CLÁSICO",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "Debe considerarse la consolidación con Brentuximab en pacientes con 2 o más factores de riesgo, especialmente si llegaron al trasplante autólogo sin remisión metabólica completa en el PET-CT.",
+   "context": "Consolidación después de TPHau.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "AETHERA mostró una mejoría estadísticamente significativa de la SLP, sin demostrarse mejoría de la SG. La magnitud del beneficio podría ser distinta en pacientes trasplantados en remisión metabólica completa.",
+   "condition": "Linfoma de Hodgkin clásico recaído / refractario",
+   "source_heading": "9. UTILIDAD DEL TRASPLANTE DE PROGENITORES HEMATOPOYÉTICOS (TPH) EN EL LINFOMA DE HODGKIN CLÁSICO",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "En las recaídas posteriores al trasplante autólogo deben preferirse estrategias con nuevas drogas y derivarse a los pacientes a centros capaces de realizar trasplante alogénico.",
+   "context": "Recaída después de TPHau.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin clásico recaído / refractario",
+   "source_heading": "9. UTILIDAD DEL TRASPLANTE DE PROGENITORES HEMATOPOYÉTICOS (TPH) EN EL LINFOMA DE HODGKIN CLÁSICO",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_29",
+   "statement": "La realización de trasplante alogénico en pacientes con RC después de inhibidores del punto de control inmunitario debe discutirse de manera individual.",
+   "context": "Pacientes con recaída post TPHau que alcanzan RC con inhibidores del punto de control inmunitario.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Un grupo puede mantener una remisión duradera y diferir el trasplante, aunque existe incertidumbre sobre el rescate si ocurre progresión antes de trasplantar.",
+   "condition": "Linfoma de Hodgkin clásico recaído / refractario",
+   "source_heading": "9. UTILIDAD DEL TRASPLANTE DE PROGENITORES HEMATOPOYÉTICOS (TPH) EN EL LINFOMA DE HODGKIN CLÁSICO",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_30",
+   "statement": "En quienes no sean candidatos a trasplante o recaigan después de un trasplante alogénico, deben preferirse tratamientos basados en inhibidores del punto de control inmunitario.",
+   "context": "Pacientes sin opción de trasplante o con recaída posterior al trasplante alogénico.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Linfoma de Hodgkin clásico recaído / refractario",
+   "source_heading": "9. UTILIDAD DEL TRASPLANTE DE PROGENITORES HEMATOPOYÉTICOS (TPH) EN EL LINFOMA DE HODGKIN CLÁSICO",
+   "condition_ref": null
+  }
+ ],
+ "therapies_index": [
+  {
+   "name": "ABVD",
+   "type": "regimen",
+   "components": [
+    "adriamicina",
+    "bleomicina",
+    "vinblastina",
+    "dacarbacina"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento estándar de 1ª línea para LHC localizado.",
+    "Alternativa de 1ª línea para enfermedad avanzada cuando no está disponible brentuximab-vedotin."
+   ],
+   "administration": "En enfermedad localizada con PET-CT negativo; Deauville 1-3, se pueden administrar 4 ciclos totales, con RT de consolidación opcional. Si PET-CT positivo; Deauville 4-5, se sugieren 4 ciclos y posterior RT sobre las adenopatías afectadas. En enfermedad avanzada con respuesta, se recomiendan 6 ciclos totales, omitiendo bleomicina en los últimos 4 ciclos; sin respuesta, deben completarse 6 ciclos del esquema seleccionado.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Idealmente, evaluar mediante PET-CT interino después del segundo ciclo y antes del tercero, con la escala Deauville.",
+    "No se recomienda intensificar el tratamiento por el PET-CT interino salvo progresión evidente, como lesiones nuevas o aumento del volumen o de la captación de lesiones conocidas."
+   ],
+   "pathway_refs": [
+    "path_01",
+    "path_02",
+    "path_03"
+   ]
+  },
+  {
+   "name": "A-AVD",
+   "type": "regimen",
+   "components": [
+    "brentuximab-vedotin",
+    "adriamicina",
+    "vinblastina",
+    "dacarbacina"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Una de las opciones estándar de 1ª línea para LHC avanzado."
+   ],
+   "administration": "Si PET-CT positivo; Deauville 4-5, deben completarse 6 ciclos totales del esquema elegido.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Idealmente, PET-CT interino después del 2° ciclo y antes del 3°, interpretado con la escala Deauville.",
+    "No se recomienda intensificar el tratamiento por el PET-CT interino salvo progresión evidente."
+   ],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "BrECADD",
+   "type": "regimen",
+   "components": [
+    "brentuximab-vedotin",
+    "etopósido",
+    "ciclofosfamida",
+    "adriamicina",
+    "dacarbacina",
+    "dexametasona"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Una de las opciones estándar de 1ª línea para LHC avanzado."
+   ],
+   "administration": "Con PET-CT negativo; Deauville 1-3, se pueden completar 4 ciclos totales. Con PET-CT positivo; Deauville 4-5, deben completarse 6 ciclos totales.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Idealmente, PET-CT interino después del 2° ciclo y antes del 3°, interpretado con la escala Deauville.",
+    "No se recomienda intensificar el tratamiento por el PET-CT interino salvo progresión evidente."
+   ],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "escBEACOPD",
+   "type": "regimen",
+   "components": [
+    "bleomicina",
+    "etopósido",
+    "adriamicina",
+    "ciclofosfamida",
+    "vincristina",
+    "prednisona",
+    "dacarbacina"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Alternativa de 1ª línea para LHC avanzado cuando no está disponible brentuximab-vedotin."
+   ],
+   "administration": "Se emplean dosis escaladas. Con PET-CT negativo; Deauville 1-3, se pueden completar 4 ciclos totales. Con PET-CT positivo; Deauville 4-5, deben completarse 6 ciclos totales.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Idealmente, PET-CT interino después del 2° ciclo y antes del 3°, interpretado con la escala Deauville.",
+    "No se recomienda intensificar el tratamiento por el PET-CT interino salvo progresión evidente."
+   ],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "adriamicina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de ABVD, A-AVD, BrECADD y escBEACOPD en 1ª línea del LHC."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "bleomicina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de ABVD y escBEACOPD en 1ª línea del LHC."
+   ],
+   "administration": "En enfermedad avanzada tratada con ABVD y PET-CT negativo; Deauville 1-3, se recomienda omitirla en los últimos 4 ciclos de los 6 ciclos totales.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vinblastina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de ABVD y A-AVD en 1ª línea del LHC."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "dacarbacina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de ABVD, A-AVD, BrECADD y escBEACOPD en 1ª línea del LHC."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "etopósido",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de BrECADD y escBEACOPD en 1ª línea del LHC.",
+    "Componente de ICEaum en rescate.",
+    "Componente de BEAM como acondicionamiento para TPHau."
+   ],
+   "administration": "En ICEaum: 200/m2 c/12 x 3 dosis día 1.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ciclofosfamida",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de BrECADD y escBEACOPD.",
+    "Uso postrasplante en TPHhaplo cuando no se dispone de donante HLAidéntico.",
+    "Reducción del riesgo de EICH postrasplante; se plantea también como posible indicación en trasplante HLA idéntico."
+   ],
+   "administration": "Se describe su uso postrasplante.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "dexametasona",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de BrECADD en 1ª línea del LHC avanzado."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vincristina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de escBEACOPD en 1ª línea del LHC avanzado."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "prednisona",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de escBEACOPD en 1ª línea del LHC avanzado."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Radioterapia (RT)",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Consolidación opcional tras ABVD en LHC localizado con PET-CT negativo; Deauville 1-3.",
+    "Consolidación sugerida sobre las adenopatías afectadas tras 4 ciclos de ABVD en LHC localizado con PET-CT positivo; Deauville 4-5."
+   ],
+   "administration": "Cuando no se dispone de PET-CT, pueden emplearse los criterios GHSG o EORTC para definir ciclos de QT y dosis de RT: 2/20Gy, 4/30 Gy.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "ESHAP",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Esquema convencional de 2ª línea para inducir respuesta antes de TPHau en LHC recaído/refractario."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluar la respuesta al rescate mediante PET-CT antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "DHAP",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Esquema convencional de 2ª línea para inducir respuesta antes de TPHau en LHC recaído/refractario."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluar la respuesta al rescate mediante PET-CT antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "ICE",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Esquema convencional de 2ª línea antes de TPHau en LHC recaído/refractario.",
+    "Rescate añadido después de nivolumab cuando persiste PET-CT positivo en el estudio NICE."
+   ],
+   "administration": "En la estrategia secuencial con Nivo, se administran 2 ciclos si el PET es positivo después de 6 ciclos de Nivo.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluar mediante PET-CT la respuesta al rescate antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "GVD",
+   "type": "regimen",
+   "components": [
+    "gemcitabina",
+    "vinorelbina",
+    "doxorrubicina liposomal"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Esquema convencional de 2ª línea antes de TPHau en LHC recaído/refractario.",
+    "Combinación con pembrolizumab estudiada como primer rescate."
+   ],
+   "administration": "En combinación con Pembro: gemcitabina 1.000 mg/m2 día 1 y 8; vinorelbina 20 mg/m2 día 1 y 8; doxorrubicina liposomal 15 mg/m2 día 1 y 8; c/3 sem.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluar mediante PET-CT la respuesta al rescate antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "GDP",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Esquema convencional de 2ª línea antes de TPHau en LHC recaído/refractario."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluar mediante PET-CT la respuesta al rescate antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "IGEV",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Esquema convencional de 2ª línea antes de TPHau en LHC recaído/refractario."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluar mediante PET-CT la respuesta al rescate antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "BeGEV",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Esquema convencional de 2ª línea antes de TPHau en LHC recaído/refractario."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluar mediante PET-CT la respuesta al rescate antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "brentuximab-vedotin",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Anticuerpo quimérico anti-CD30 unido a monometil-auristatina E (MMAE), un inhibidor de microtúbulos. Tras unirse a CD30 e internalizarse, libera el agente activo, interrumpe el ciclo celular en fase G2/M e induce apoptosis.",
+   "approved_indications": [
+    "La guía describe su aprobación por la FDA en 2011 como monoterapia para recaída post TPHau y después de dos líneas previas de QT.",
+    "Componente de A-AVD o BrECADD como opciones estándar de 1ª línea en LHC avanzado.",
+    "Uso combinado o secuencial en rescate del LHC recaído/refractario.",
+    "Debe considerarse como consolidación post TPHau con 2 o más factores de riesgo, especialmente si no había remisión metabólica completa al trasplante.",
+    "Opción junto con infusión de linfocitos del donante en recaída post TPHAlo."
+   ],
+   "administration": "Como Br secuencial: 1,2 mg/Kg día 1,8 y 15, c/4 sem x 2, con ICEaum x 2 ciclos si PET(+); la descripción del estudio contempla Br por 2 a 3 ciclos. Con Benda o Nivo: 1,8 mg/kg día 1, c/3 sem. En AETHERA se estudiaron 16 ciclos de consolidación post TPHau. En Keynote204, la monoterapia se mantuvo hasta progresión.",
+   "key_toxicities": [
+    "Neuropatía en la consolidación del estudio AETHERA; en la mayoría mejoró o se resolvió al suspender el tratamiento."
+   ],
+   "monitoring": [
+    "PET-CT para decidir la adición de ICEaum en el rescate secuencial.",
+    "Evaluación de la respuesta al rescate con PET-CT antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_08"
+   ]
+  },
+  {
+   "name": "monometil-auristatina E (MMAE)",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibe los microtúbulos y, una vez liberada dentro de la célula por brentuximab-vedotin, provoca bloqueo en fase G2/M y apoptosis.",
+   "approved_indications": [],
+   "administration": "Se describe como el agente conjugado al anticuerpo de brentuximab-vedotin.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Br / ICEaum",
+   "type": "regimen",
+   "components": [
+    "brentuximab-vedotin",
+    "Ifosfamida",
+    "Mesna",
+    "carboplatino",
+    "etopósido"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Rescate secuencial estudiado en LHC recaído/refractario, seguido de consolidación con TPHau."
+   ],
+   "administration": "Br 1,2 mg/Kg día 1,8 y 15, c/4 sem x 2; si PET(+), ICEaum x 2 ciclos: Ifosfamida 5.000/m2 día 1-2 en infusión 24 hrs, Mesna 5.000/m2, carboplatino AUC 5 día 3 y etopósido 200/m2 c/12 x 3 dosis día 1. En la descripción del estudio, Br se administra por 2 a 3 ciclos antes de ICE aumentado.",
+   "key_toxicities": [],
+   "monitoring": [
+    "PET-CT tras Br para identificar a quienes requieren ICEaum.",
+    "Evaluación metabólica antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "ICEaum",
+   "type": "regimen",
+   "components": [
+    "Ifosfamida",
+    "Mesna",
+    "carboplatino",
+    "etopósido"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Rescate posterior a Br cuando persiste PET-CT positivo en la estrategia secuencial."
+   ],
+   "administration": "2 ciclos; Ifosfamida 5.000/m2 día 1-2 en infusión 24 hrs, Mesna 5.000/m2, carboplatino AUC 5 día 3 y etopósido 200/m2 c/12 x 3 dosis día 1.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluación de respuesta mediante PET-CT antes del TPHau."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Ifosfamida",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de ICEaum en el rescate secuencial posterior a Br."
+   ],
+   "administration": "5.000/m2 día 1-2, infusión 24 hrs.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Mesna",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Administración junto con ICEaum."
+   ],
+   "administration": "5.000/m2.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "carboplatino",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de ICEaum en el rescate secuencial posterior a Br."
+   ],
+   "administration": "AUC 5 día 3.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Br + bendamustina",
+   "type": "regimen",
+   "components": [
+    "brentuximab-vedotin",
+    "bendamustina"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Combinación estudiada como rescate en LHC recaído/refractario."
+   ],
+   "administration": "Br 1,8 mg/kg día 1 y Benda 90 mg/m2 día 1-2, c/3 sem.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluación de la respuesta al rescate mediante PET-CT antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "bendamustina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Combinación con Br como rescate en LHC recaído/refractario."
+   ],
+   "administration": "90 mg/m2 día 1º-2º; el anexo indica Benda 90 mg/m2 día 1-2, c/3 sem.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "nivolumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibe o antagoniza PD-1, receptor de PD-L1 y PD-L2. El mecanismo celular de eliminación tumoral no está completamente aclarado y no parece depender directamente de la respuesta de linfocitos T CD8 “supresores”.",
+   "approved_indications": [
+    "La guía vincula la aprobación como monoterapia con CheckMate-205, realizado en pacientes recaídos/refractarios post TPHau.",
+    "Estudiado en primer rescate, solo y seguido de ICE según PET-CT, o combinado con Br.",
+    "Los tratamientos con inhibidores del punto de control inmunitario se prefieren en pacientes no candidatos a trasplante o con recaída post trasplante alogénico."
+   ],
+   "administration": "En la estrategia secuencial: Nivo 240 mg c/2 sem x 6 ciclos y, si PET(+), ICE x 2 ciclos. En combinación con Br: Nivo 3 mg/Kg día 1, c/3 sem; el estudio evaluó la respuesta después de 4 ciclos. Si se administra antes de trasplante, se recomienda suspenderlo al menos 6 semanas antes del acondicionamiento.",
+   "key_toxicities": [
+    "El uso de inhibidores del punto de control inmunitario en recaída post TPHAlo aumenta el riesgo de EICH."
+   ],
+   "monitoring": [
+    "PET-CT para orientar la adición de ICE y evaluar la respuesta antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_08"
+   ]
+  },
+  {
+   "name": "pembrolizumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibe o antagoniza PD-1, receptor de PD-L1 y PD-L2. El mecanismo celular de eliminación tumoral no está completamente aclarado y no parece depender directamente de la respuesta de linfocitos T CD8 “supresores”.",
+   "approved_indications": [
+    "La guía vincula la aprobación como monoterapia con KEYNOTE-087, realizado en LH recaído/refractario post TPHau y/o Br.",
+    "Combinación con GVD estudiada en 2ª línea del LH recaído/refractario.",
+    "Monoterapia comparada con Brentuximab en Keynote204 en pacientes con recaída post TPHau o no elegibles a TPHalo.",
+    "Los tratamientos con inhibidores del punto de control inmunitario se prefieren en pacientes no candidatos a trasplante o con recaída post trasplante alogénico."
+   ],
+   "administration": "Con GVD: Pembro 200 mg día 1, c/3 sem; el estudio evaluó 2 a 4 ciclos. En Keynote204, la monoterapia se mantuvo hasta progresión. Si se administra antes de trasplante, se recomienda suspenderlo al menos 6 semanas antes del acondicionamiento.",
+   "key_toxicities": [
+    "El uso de inhibidores del punto de control inmunitario en recaída post TPHAlo aumenta el riesgo de EICH."
+   ],
+   "monitoring": [
+    "Evaluación de la respuesta al rescate con PET-CT antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_07",
+    "path_08",
+    "path_12"
+   ]
+  },
+  {
+   "name": "Nivo / ICE",
+   "type": "regimen",
+   "components": [
+    "nivolumab"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Estrategia secuencial de primer rescate evaluada en el estudio NICE para LHC recaído/refractario."
+   ],
+   "administration": "Nivo 240 mg c/2 sem x 6 ciclos; si PET(+), añadir ICE x 2 ciclos.",
+   "key_toxicities": [],
+   "monitoring": [
+    "PET-CT después de nivolumab para decidir la incorporación de ICE.",
+    "Evaluación metabólica previa al TPHau."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "nivolumab + Br",
+   "type": "regimen",
+   "components": [
+    "nivolumab",
+    "brentuximab-vedotin"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Combinación estudiada como primer rescate en LHC recaído/refractario.",
+    "También se menciona Br-nivolumab entre las estrategias de consolidación post TPHau reportadas."
+   ],
+   "administration": "Br 1,8 mg/kg día 1 y Nivo 3 mg/Kg día 1, c/3 sem. En el estudio de rescate se evaluó la respuesta después de 4 ciclos.",
+   "key_toxicities": [],
+   "monitoring": [
+    "PET-CT; en el estudio, quienes continuaban positivos recibieron otro tratamiento de rescate."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "pembrolizumab + GVD",
+   "type": "regimen",
+   "components": [
+    "pembrolizumab",
+    "gemcitabina",
+    "vinorelbina",
+    "doxorrubicina liposomal"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Combinación evaluada en 2ª línea para LH recaído/refractario antes del trasplante."
+   ],
+   "administration": "Pembro 200 mg día 1, gemcitabina 1.000 mg/m2 día 1 y 8, vinorelbina 20 mg/m2 día 1 y 8 y doxorrubicina liposomal 15 mg/m2 día 1 y 8, c/3 sem. El estudio describe 2 a 4 ciclos.",
+   "key_toxicities": [
+    "El estudio describe enfermedad estable (EE) después del injerto en 67% de los pacientes, con una mediana de aparición de 10 días post TPHau; todos se recuperaron con corticoides."
+   ],
+   "monitoring": [
+    "Evaluación de la respuesta al rescate mediante PET-CT antes del TPHau."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "gemcitabina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Base de esquemas convencionales de 2ª línea.",
+    "Componente de GVD y de pembrolizumab + GVD."
+   ],
+   "administration": "En pembrolizumab + GVD: 1.000 mg/m2 día 1 y 8, c/3 sem.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vinorelbina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de GVD y de pembrolizumab + GVD."
+   ],
+   "administration": "En pembrolizumab + GVD: 20 mg/m2 día 1 y 8, c/3 sem.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "doxorrubicina liposomal",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de GVD y de pembrolizumab + GVD."
+   ],
+   "administration": "En pembrolizumab + GVD: 15 mg/m2 día 1 y 8, c/3 sem.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Trasplante de Progenitores Hematopoyéticos Autólogo (TPHau)",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Objetivo principal de consolidación en LHC recaído/refractario, independientemente de que la respuesta se obtenga con QT convencional, Br o inhibidores del punto de control inmunitario."
+   ],
+   "administration": "Se realiza después de QT de alta intensidad. El acondicionamiento se adapta a las comorbilidades y al centro; BEAM es uno de los esquemas de uso más extendido.",
+   "key_toxicities": [],
+   "monitoring": [
+    "PET-CT antes del trasplante para medir la respuesta metabólica.",
+    "Deben realizarse todos los esfuerzos para alcanzar remisión metabólica completa; se prefiere cambiar de línea antes que prolongar un tratamiento sin conseguirla."
+   ],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "BEAM",
+   "type": "regimen",
+   "components": [
+    "carmustina",
+    "etopósido",
+    "citarabina",
+    "melfalan"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Uno de los acondicionamientos más utilizados para TPHau."
+   ],
+   "administration": "La elección del acondicionamiento depende de las comorbilidades y del centro de trasplante.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "carmustina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de BEAM como acondicionamiento para TPHau."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "citarabina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de BEAM como acondicionamiento para TPHau."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "melfalan",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente de BEAM como acondicionamiento para TPHau."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "trasplante alogénico (TPHalo)",
+   "type": "transplant",
+   "components": [],
+   "mechanism": "Combina la citorreducción inducida por QT con el efecto injerto vs linfoma.",
+   "approved_indications": [
+    "Estrategia para pacientes con recaída post TPHau, que deben ser derivados a centros capaces de efectuar trasplantes alogénicos.",
+    "En RC tras inhibidores del punto de control inmunitario, la decisión debe individualizarse y puede diferirse en algunos pacientes."
+   ],
+   "administration": "Se prefieren los regímenes de intensidad reducida sobre los mieloablativos. Si hubo exposición previa a inhibidores del punto de control inmunitario, se recomienda suspenderlos al menos 6 semanas antes del acondicionamiento. La ciclofosfamida postrasplante se plantea como posible indicación incluso con donante HLA idéntico.",
+   "key_toxicities": [
+    "Mortalidad relacionada con el procedimiento.",
+    "EICH."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09",
+    "path_10"
+   ]
+  },
+  {
+   "name": "TPHhaplo",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Un estudio lo considera una alternativa razonable cuando no hay donante HLAidéntico."
+   ],
+   "administration": "Con ciclofosfamida postrasplante.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "regímenes de intensidad reducida",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Acondicionamiento preferido sobre los esquemas mieloablativos para TPHalo."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "esquemas mieloablativos",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Modalidad de acondicionamiento mencionada para TPHalo; se prefieren los regímenes de intensidad reducida."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "infusión de linfocitos del donante",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Opción para recaída post TPHAlo, asociada a Br o a inhibidores del punto de control inmunitario."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "inhibidores del punto de control inmunitario",
+   "type": "other",
+   "components": [],
+   "mechanism": "Se describen nivolumab y pembrolizumab como inhibidores o antagonistas de PD-1, receptor de PD-L1 y PD-L2.",
+   "approved_indications": [
+    "Las estrategias combinadas con QT se consideran probablemente la mejor opción de 2ª línea, aunque se requiere aclarar su costo-efectividad frente al uso posterior antes del trasplante.",
+    "Se prefieren tratamientos basados en estos agentes en pacientes no candidatos a trasplante o con recaída post trasplante alogénico.",
+    "Opción asociada a infusión de linfocitos del donante en recaída post TPHAlo."
+   ],
+   "administration": "Suspender al menos 6 semanas antes del acondicionamiento si se utilizaron previamente al trasplante. Un análisis asocia intervalos >80 días con menor EICH agudo.",
+   "key_toxicities": [
+    "Aumento de EICH cuando se utilizan en recaída post TPHAlo."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_11",
+    "path_12"
+   ]
+  },
+  {
+   "name": "BV/Nivolumab e Ipilimumab",
+   "type": "regimen",
+   "components": [
+    "BV",
+    "Nivolumab",
+    "Ipilimumab"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Triplete descrito como prometedor y en desarrollo para LH."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_13"
+   ]
+  },
+  {
+   "name": "Ipilimumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Componente del triplete BV/Nivolumab e Ipilimumab, descrito como terapia en desarrollo."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Chimeric Antigen Receptor T cells (CART cells)",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "La guía describe un enfoque inicial dirigido a antígenos asociados al VEB y un desarrollo posterior con CD30 como blanco.",
+   "approved_indications": [
+    "Terapia en desarrollo para LH; se presenta un estudio fase II en pacientes que habían recibido más de 6 líneas, incluidos los nuevos agentes."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "En el estudio fase II, las citopenias fueron los eventos adversos más frecuentes: anemia, leucopenia y trombocitopenia.",
+    "El estudio describe Síndrome de Liberación de Citoquinas (grado 1) en todos los pacientes, sin necesidad de tratamiento específico y sin neurotoxicidad."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_13"
+   ]
+  },
+  {
+   "name": "corticoides",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "En el estudio de pembrolizumab + GVD, se utilizaron para el cuadro denominado enfermedad estable (EE) después del injerto; todos los pacientes afectados se recuperaron."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "metrotrexate",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Se menciona como ejemplo de inmunosupresión iatrogénica asociada a síndromes linfoproliferativos."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "quimioterapia (QT)",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento de 1ª línea y rescate del LHC.",
+    "QT de alta intensidad seguida de TPHau para consolidar el LHC recaído/refractario."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "En 1ª línea se recomienda idealmente orientar el tratamiento con PET-CT interino y escala Deauville.",
+    "En el rescate se debe medir la respuesta mediante PET-CT y procurar remisión metabólica completa antes del TPHau."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "criopreservación de óvulos, embriones o espermatozoides",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Preservación de fertilidad en personas con LHC en edad fértil, ante la posibilidad de afectación de la fertilidad por el tratamiento; se destaca la necesidad de acceso oportuno."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "special_populations": [
+  {
+   "population": "Pacientes inmunodeprimidos/suprimidos con infección por virus de inmunodeficiencia humana (VIH) o síndromes linfoproliferativos post trasplante (PTLD)",
+   "considerations": "En estos pacientes, el VEB se identifica en las células tumorales prácticamente en la totalidad de los casos mediante hibridación in situ con EBER-1. En pacientes VIH positivos, las variantes histológicas observadas con mayor frecuencia son celularidad mixta y depleción linfocitaria.",
+   "treatment_modifications": null,
+   "conditions": [
+    "Linfoma de Hodgkin Clásico"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Pacientes con síndromes linfoproliferativos asociados a inmunosupresión de tipo iatrogénico",
+   "considerations": "En los cuadros asociados, por ejemplo, a metrotrexate, la detección de VEB es más variable que en pacientes con VIH o PTLD, aunque sigue siendo más frecuente que en pacientes inmunocompetentes.",
+   "treatment_modifications": null,
+   "conditions": [
+    "Linfoma de Hodgkin Clásico"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  },
+  {
+   "population": "Pacientes no candidatos a Trasplante",
+   "considerations": "Cuando las posibilidades de tratamiento curativo son limitadas, es importante dar prioridad a las opciones que permitan la mejor supervivencia con la menor toxicidad, independientemente de la respuesta. No existen estudios que comparen QT tradicional con las nuevas terapias.",
+   "treatment_modifications": "En pacientes no candidatos a trasplante deben preferirse los tratamientos basados en inhibidores del punto de control inmunitario.",
+   "conditions": [
+    "Linfoma de Hodgkin clásico recaído / refractario"
+   ],
+   "condition_refs": []
+  }
+ ],
+ "keywords": {
+  "from_document": []
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Linfoma de Hodgkin Clásico",
+   "synonyms": [
+    "LHC"
+   ],
+   "description": "Neoplasia originada en linfocitos B del centro germinal, caracterizada por células de Hodgkin y células de Reed-Sternberg (H-RS) rodeadas de un abundante componente inflamatorio no neoplásico. Los linfocitos B clonales tumorales representan menos del 1% de la masa tumoral. El microambiente favorece la supervivencia tumoral, la angiogénesis y la evasión inmunitaria, y participa en la progresión, el pronóstico y la respuesta terapéutica.",
+   "epidemiology": "La incidencia del Linfoma de Hodgkin es mayor en países con más recursos, mientras que la mortalidad presenta un patrón inverso según el desarrollo socioeconómico. Chile carece de registros para estimar su incidencia actual; según IARC y GLOBOCAN 2020, la incidencia estandarizada por edad en mayores de 15 años se estima en 1,6 x 100.000 hab. Para una población chilena de 19,5 millones, la guía prevé alrededor de 320 casos nuevos por año. Según SEER, la incidencia en la población norteamericana se ha mantenido estable desde la década de 1970, mientras que la mortalidad descendió de 1,3 por 100.000 hab. en 1975 a 0,3 casos por 100.000 hab. en 2014. Los datos de 2012 a 2018 proyectan una supervivencia a 5 años del 89%, condicionada al acceso oportuno al diagnóstico y a las terapias. La mediana de edad al diagnóstico es de 39 años; el grupo entre los 20 y los 34 años reúne casi un tercio de los nuevos diagnósticos. Se estima que el 56% de los nuevos pacientes son de sexo masculino.",
+   "clinical_presentation": "La presentación más habitual consiste en adenopatías que aumentan progresivamente de tamaño. El 30% desarrolla manifestaciones que la guía agrupa como síntomas B: sudoración nocturna, calofríos, fiebre, pérdida de peso y prurito. Es característico el compromiso cervical acompañado de masa mediastínica. Puede extenderse a tejidos extraganglionares por contigüidad o por vía hematógena; la guía señala como sitios más frecuentes el bazo, el pulmón, el hígado y la médula ósea.",
+   "subtypes": [
+    {
+     "name": "LHC, esclerosis nodular",
+     "distinguishing_features": "Fibrosis capsular y de los tabiques ganglionares que delimita áreas nodulares multifocales de células linfoides atípicas."
+    },
+    {
+     "name": "LHC, celularidad mixta",
+     "distinguishing_features": "Ausencia de fibrosis, con células tumorales inmersas en una población inflamatoria mixta y distribución difusa o interfolicular."
+    },
+    {
+     "name": "LHC, rico en linfocitos",
+     "distinguishing_features": "Células tumorales entre linfocitos pequeños de apariencia madura, con posibles cambios perifoliculares y expansión de redes de células foliculares dendríticas."
+    },
+    {
+     "name": "LHC, con depleción linfocitaria",
+     "distinguishing_features": "Mayor prominencia de las células tumorales por reducción del componente inflamatorio, junto con estroma fibroso destacado."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Biopsia escisional",
+     "purpose": "Confirmar el diagnóstico mediante histología y determinar el subtipo conservando la arquitectura ganglionar.",
+     "when_indicated": "Evaluación de una adenopatía comprometida ante sospecha diagnóstica.",
+     "interpretation": "Es la muestra recomendada. La aspiración con aguja y la biopsia con aguja gruesa se consideran inadecuadas, porque alteran la valoración de la arquitectura y una muestra pequeña puede no contener células malignas."
+    },
+    {
+     "test": "Estudio histológico",
+     "purpose": "Identificar las células neoplásicas en el microambiente correspondiente y establecer la variante morfológica.",
+     "when_indicated": "Estudio de la muestra diagnóstica.",
+     "interpretation": "Las células de Hodgkin son grandes y mononucleadas, con núcleos ovoideos, cromatina vesiculosa y nucléolo eosinofílico prominente. Las células de Reed-Sternberg son binucleadas o multinucleadas. También pueden observarse células lacunares, con citoplasma amplio y pálido o retraído, y células momificadas, con cambios apoptóticos. Si el compromiso es focal, deben reconocerse células H-RS genuinas dentro del entorno apropiado."
+    },
+    {
+     "test": "Inmunohistoquímica",
+     "purpose": "Caracterizar el inmunofenotipo tumoral y apoyar el diagnóstico.",
+     "when_indicated": "Estudio anatomopatológico del LHC.",
+     "interpretation": "La caracterización utiliza CD30, MUM1/IRF4, CD15, PAX5, CD20 y CD45."
+    },
+    {
+     "test": "PET-CT",
+     "purpose": "Determinar la carga tumoral y la distribución de la enfermedad, valorar la médula ósea y disponer de una referencia para evaluar la respuesta.",
+     "when_indicated": "Estudio basal antes de iniciar el tratamiento y evaluación durante la terapia.",
+     "interpretation": "Es la herramienta de imagen principal para la etapificación y permite prescindir de la punción biópsica de médula ósea al evaluarla en su totalidad."
+    },
+    {
+     "test": "TAC de Cuello – Tórax – Abdomen y Pelvis",
+     "purpose": "Evaluar la extensión de la enfermedad cuando no se dispone de PET-CT.",
+     "when_indicated": "Ausencia de disponibilidad de PET-CT.",
+     "interpretation": "Debe acompañarse de punción biópsica de médula ósea."
+    },
+    {
+     "test": "Punción biópsica de la médula ósea",
+     "purpose": "Investigar compromiso medular en la etapificación sin PET-CT.",
+     "when_indicated": "Cuando la etapificación se realiza con TAC por falta de PET-CT.",
+     "interpretation": "Puede evitarse si se dispone de PET-CT."
+    },
+    {
+     "test": "VHS",
+     "purpose": "Contribuir a la identificación de riesgo en enfermedad localizada.",
+     "when_indicated": "Valoración del riesgo al diagnóstico.",
+     "interpretation": "La elevación de VHS se incluye entre los factores relacionados con menor respuesta al tratamiento."
+    },
+    {
+     "test": "Recuento de leucocitos",
+     "purpose": "Valorar el riesgo pronóstico en enfermedad avanzada.",
+     "when_indicated": "Al diagnóstico.",
+     "interpretation": "Un recuento ≥ 15.000/μl constituye un factor de riesgo."
+    },
+    {
+     "test": "Recuento de linfocitos",
+     "purpose": "Valorar el riesgo pronóstico en enfermedad avanzada.",
+     "when_indicated": "Al diagnóstico.",
+     "interpretation": "Un recuento < 600/μl constituye un factor de riesgo."
+    },
+    {
+     "test": "Albúmina",
+     "purpose": "Valorar el riesgo pronóstico en enfermedad avanzada.",
+     "when_indicated": "Al diagnóstico.",
+     "interpretation": "Una concentración < 4,0 g/dl constituye un factor de riesgo."
+    },
+    {
+     "test": "Hemoglobina",
+     "purpose": "Valorar el riesgo pronóstico en enfermedad avanzada.",
+     "when_indicated": "Al diagnóstico.",
+     "interpretation": "Una concentración < 10,5 g/dl constituye un factor de riesgo."
+    },
+    {
+     "test": "Inmunohistoquímica para Virus Epstein-Barr",
+     "purpose": "Detectar el virus en las células tumorales.",
+     "when_indicated": "Evaluación de la asociación del LHC con VEB.",
+     "interpretation": "La hibridación in situ cromogénica tiene mayor sensibilidad y especificidad para esta detección."
+    },
+    {
+     "test": "Hibridación in situ cromogénica para EBER-1",
+     "purpose": "Detectar Virus Epstein-Barr mediante sondas dirigidas a ARN no codificante.",
+     "when_indicated": "Evaluación de VEB en las células tumorales.",
+     "interpretation": "En pacientes inmunodeprimidos/suprimidos, con VIH o PTLD, el virus se identifica prácticamente en la totalidad de los casos. En inmunosupresión iatrogénica, por ejemplo por metrotrexate, su presencia es más variable, aunque más frecuente que en inmunocompetentes."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD30",
+     "expected_result": "Expresión positiva de membrana y en botón paranuclear, con patrón de Golgi, prácticamente en el 100% de los casos.",
+     "clinical_significance": "Forma parte del inmunofenotipo utilizado para caracterizar y diagnosticar las células tumorales."
+    },
+    {
+     "marker": "MUM1/IRF4",
+     "expected_result": "Tinción nuclear positiva en la mayoría de los casos.",
+     "clinical_significance": "Contribuye a la caracterización inmunofenotípica diagnóstica."
+    },
+    {
+     "marker": "CD15",
+     "expected_result": "Tinción positiva de membrana y citoplasma en aproximadamente el 75% de los casos.",
+     "clinical_significance": "Contribuye a la caracterización inmunofenotípica diagnóstica."
+    },
+    {
+     "marker": "PAX5",
+     "expected_result": "Positividad nuclear débil respecto de los linfocitos B acompañantes, en aproximadamente el 100% de los casos.",
+     "clinical_significance": "Contribuye a la caracterización inmunofenotípica diagnóstica."
+    },
+    {
+     "marker": "CD20",
+     "expected_result": "Expresión de membrana o citoplasmática irregular, habitualmente limitada a una minoría de células; positividad en aproximadamente el 20% de los casos.",
+     "clinical_significance": "Contribuye a la caracterización inmunofenotípica diagnóstica."
+    },
+    {
+     "marker": "CD45",
+     "expected_result": "Habitualmente negativo; se ha descrito expresión irregular en aproximadamente el 5% de los casos.",
+     "clinical_significance": "Su interpretación es difícil por la intensa expresión en el infiltrado inflamatorio circundante."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "Ig",
+     "technique": "Estudio del reordenamiento de genes de inmunoglobulina monoclonal.",
+     "clinical_significance": "El reordenamiento demuestra la naturaleza de las células H-RS."
+    },
+    {
+     "marker": "IGV",
+     "technique": null,
+     "clinical_significance": "La elevada carga de mutaciones somáticas en los genes reorganizados respalda el origen en células B del centro germinal."
+    },
+    {
+     "marker": "REL",
+     "technique": null,
+     "clinical_significance": "Se describen ganancias entre los desequilibrios cromosómicos recurrentes de las células H-RS."
+    },
+    {
+     "marker": "PDL1",
+     "technique": null,
+     "clinical_significance": "Se describen ganancias entre los desequilibrios cromosómicos recurrentes de las células H-RS."
+    },
+    {
+     "marker": "PDL2",
+     "technique": null,
+     "clinical_significance": "Se describen ganancias entre los desequilibrios cromosómicos recurrentes de las células H-RS."
+    },
+    {
+     "marker": "JAK2",
+     "technique": null,
+     "clinical_significance": "Se describen ganancias entre los desequilibrios cromosómicos recurrentes de las células H-RS."
+    },
+    {
+     "marker": "MAP3K14",
+     "technique": null,
+     "clinical_significance": "Se describen ganancias entre los desequilibrios cromosómicos recurrentes de las células H-RS."
+    },
+    {
+     "marker": "TNFAIP3",
+     "technique": null,
+     "clinical_significance": "Se describe pérdida entre las alteraciones cromosómicas recurrentes de las células H-RS."
+    },
+    {
+     "marker": "EBER",
+     "technique": null,
+     "clinical_significance": "Su expresión integra el patrón de latencia de tipo II de las células H-RS infectadas por VEB."
+    },
+    {
+     "marker": "EBNA1",
+     "technique": null,
+     "clinical_significance": "Su expresión integra el patrón de latencia de tipo II de las células H-RS infectadas por VEB."
+    },
+    {
+     "marker": "LMP1",
+     "technique": null,
+     "clinical_significance": "Su expresión integra el patrón de latencia de tipo II de las células H-RS infectadas por VEB."
+    },
+    {
+     "marker": "LMP2A",
+     "technique": null,
+     "clinical_significance": "Su expresión integra el patrón de latencia de tipo II de las células H-RS infectadas por VEB."
+    },
+    {
+     "marker": "EBER-1",
+     "technique": "Hibridación in situ cromogénica.",
+     "clinical_significance": "Permite demostrar VEB en las células tumorales con mayor sensibilidad y especificidad que la inmunohistoquímica."
+    },
+    {
+     "marker": "9p24",
+     "technique": null,
+     "clinical_significance": "La guía vincula principalmente la ganancia de copias con la expresión del eje PD-1, PD-L1 y PD-L2 en casi todas las células de ReedSternberg, al describir el fundamento de los inhibidores del punto de control inmunitario."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [
+     {
+      "stage": "Enfermedad localizada",
+      "description": "Toda la enfermedad se sitúa a un solo lado del diafragma y no existe compromiso extraganglionar."
+     },
+     {
+      "stage": "Enfermedad avanzada",
+      "description": "Existe afectación a ambos lados del diafragma y/o compromiso extraganglionar."
+     }
+    ],
+    "additional_rules": "La etapificación debe realizarse con PET-CT basal; si no está disponible, se utiliza TAC de Cuello – Tórax – Abdomen y Pelvis junto con punción biópsica de médula ósea. El documento incluye compromiso extraganglionar entre los factores de riesgo de enfermedad localizada, aunque su definición de enfermedad localizada lo excluye."
+   },
+   "prognostic_tools": [
+    {
+     "name": "Lugano",
+     "components": [
+      "Respuesta al tratamiento valorada mediante PET/CT interino."
+     ],
+     "risk_groups": [
+      {
+       "group": "Lugano 3 o menores",
+       "criteria": "Buena respuesta en PET/CT interino, con score Lugano 3 o menores.",
+       "expected_outcome": "SLE a 5 años superiores al 90%; la gran mayoría alcanza la curación."
+      }
+     ],
+     "interpretation": "La respuesta al tratamiento evaluada con PET-CT interino se presenta como el factor pronóstico de mayor relevancia actual."
+    },
+    {
+     "name": "Deauville",
+     "components": [
+      "Evaluación de la respuesta mediante PET-CT interino."
+     ],
+     "risk_groups": [
+      {
+       "group": "Deauville 1-3",
+       "criteria": "PET-CT negativo.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Deauville 4-5",
+       "criteria": "PET-CT positivo.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Se utiliza para orientar las decisiones de primera línea tras el segundo ciclo y antes del tercero. No se recomienda intensificar el tratamiento por el PET-CT interino salvo progresión evidente, como lesiones nuevas o incremento del volumen o de la intensidad de captación de lesiones conocidas."
+    },
+    {
+     "name": "GHSG",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Sus criterios de riesgo pueden emplearse en enfermedad localizada cuando no se dispone de PET-CT, para definir el número de ciclos de QT y la dosis de RT."
+    },
+    {
+     "name": "EORTC",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Sus criterios de riesgo pueden emplearse en enfermedad localizada cuando no se dispone de PET-CT, para definir el número de ciclos de QT y la dosis de RT."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "El tratamiento puede afectar la fertilidad."
+    ],
+    "survivorship_notes": "Por la frecuente afectación de personas en edad fértil, se considera importante disponer de acceso expedito a criopreservación de óvulos, embriones o espermatozoides."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "LHC, esclerosis nodular",
+   "synonyms": [],
+   "description": "Variante histológica con fibrosis de la cápsula y de los tabiques ganglionares, que configura un crecimiento nodular multifocal de la población linfoide atípica. El acompañamiento inflamatorio puede incluir linfocitos, células plasmáticas, histiocitos y polimorfonucleares eosinófilos.",
+   "epidemiology": null,
+   "clinical_presentation": "Los ganglios afectados pueden mostrar una nodularidad macroscópica discreta.",
+   "subtypes": [
+    {
+     "name": "morfología sincicial",
+     "distinguishing_features": "Presentación con necrosis y abundantes células tumorales agrupadas, que puede asociarse a una evolución agresiva."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Estudio histológico",
+     "purpose": "Reconocer la variante morfológica.",
+     "when_indicated": "Subclasificación anatomopatológica del LHC.",
+     "interpretation": "La fibrosis capsular y de los tabiques delimita un patrón nodular multifocal con los tipos celulares tumorales del LHC."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "LHC, celularidad mixta",
+   "synonyms": [],
+   "description": "Variante sin fibrosis, con células tumorales estrechamente relacionadas con un infiltrado mixto de linfocitos, histiocitos, células plasmáticas y polimorfonucleares eosinófilos. La distribución es difusa o interfolicular, con posibles folículos linfoides reactivos residuales y granulomas epitelioideos.",
+   "epidemiology": "Es una de las variantes histológicas observadas con mayor frecuencia en pacientes VIH positivos. El documento la incluye tanto entre las variantes con asociación más frecuente a VEB como entre aquellas con asociación menos frecuente, por lo que presenta una contradicción sobre este punto.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Estudio histológico",
+     "purpose": "Distinguir esta variante de otros subtipos de LHC.",
+     "when_indicated": "Subclasificación anatomopatológica del LHC.",
+     "interpretation": "La ausencia de fibrosis la diferencia de la esclerosis nodular; pueden encontrarse granulomas epitelioideos y folículos reactivos residuales."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "LHC, rico en linfocitos",
+   "synonyms": [],
+   "description": "Patrón morfológico en el que las células tumorales se entremezclan con linfocitos pequeños de aspecto maduro. Puede existir expansión de las redes de células foliculares dendríticas y presencia de linfocitos T con fenotipo folicular cooperador.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Estudio histológico",
+     "purpose": "Identificar el patrón morfológico rico en linfocitos.",
+     "when_indicated": "Subclasificación anatomopatológica del LHC.",
+     "interpretation": "Se reconocen células tumorales entre linfocitos pequeños maduros. El documento también describe células de tipo reactivo alrededor de los folículos linfoides."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "LHC, con depleción linfocitaria",
+   "synonyms": [],
+   "description": "Variante con marcada reducción de la cantidad y proporción del infiltrado inflamatorio acompañante, lo que hace más visible el componente tumoral. El estroma fibroso también puede destacar y llegar a simular lesiones pseudosarcomatosas.",
+   "epidemiology": "Se encuentra entre las variantes más frecuentes en pacientes VIH positivos y entre las más asociadas a infección por VEB demostrable en células tumorales.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Estudio histológico",
+     "purpose": "Identificar el patrón de depleción linfocitaria.",
+     "when_indicated": "Subclasificación anatomopatológica del LHC.",
+     "interpretation": "Predominan relativamente las células tumorales y el estroma fibroso debido a la disminución del componente inflamatorio."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "Enfermedad localizada",
+   "synonyms": [],
+   "description": "Presentación del LHC limitada a un lado del diafragma y sin afectación extraganglionar.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "PET-CT interino",
+     "purpose": "Evaluar la respuesta y orientar el tratamiento.",
+     "when_indicated": "Idealmente después del segundo ciclo y antes del tercero.",
+     "interpretation": "Deauville 1-3 se considera PET-CT negativo y Deauville 4-5, PET-CT positivo. No se recomienda escalar la terapia salvo progresión evidente."
+    },
+    {
+     "test": "VHS",
+     "purpose": "Identificar factores de riesgo de menor respuesta.",
+     "when_indicated": "Evaluación inicial del riesgo.",
+     "interpretation": "La elevación se considera desfavorable."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": "El documento incluye el compromiso extraganglionar entre los factores de riesgo de enfermedad localizada, pese a excluirlo de su definición."
+   },
+   "prognostic_tools": [
+    {
+     "name": "Factores de riesgo",
+     "components": [
+      "Masa bulky de más de un tercio del diámetro del mediastino o masa tumoral de más de 10 cm.",
+      "VHS elevada.",
+      "Afectación de múltiples sitios ganglionares.",
+      "Compromiso extraganglionar.",
+      "Edad ≥ 50 años.",
+      "Compromiso esplénico severo al diagnóstico."
+     ],
+     "risk_groups": [],
+     "interpretation": "Estos factores se relacionan con una disminución de la respuesta al tratamiento. La inclusión de compromiso extraganglionar es contradictoria con la definición de enfermedad localizada del documento."
+    },
+    {
+     "name": "GHSG",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Puede utilizarse para decidir los ciclos de QT y la dosis de RT si no se dispone de PET-CT."
+    },
+    {
+     "name": "EORTC",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Puede utilizarse para decidir los ciclos de QT y la dosis de RT si no se dispone de PET-CT."
+    },
+    {
+     "name": "Deauville",
+     "components": [
+      "Respuesta en PET-CT interino."
+     ],
+     "risk_groups": [
+      {
+       "group": "Deauville 1-3",
+       "criteria": "PET-CT negativo, con respuesta al tratamiento.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Deauville 4-5",
+       "criteria": "PET-CT positivo, sin respuesta según la categorización de la guía.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Permite orientar la duración del tratamiento y la consolidación con RT."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "Enfermedad avanzada",
+   "synonyms": [],
+   "description": "Presentación del LHC con afectación a ambos lados del diafragma y/o compromiso extraganglionar.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "PET-CT interino",
+     "purpose": "Evaluar la respuesta y orientar la duración de la terapia.",
+     "when_indicated": "Idealmente después del 2° ciclo de QT y antes del 3°.",
+     "interpretation": "Deauville 1-3 corresponde a PET-CT negativo; Deauville 4-5 corresponde a PET-CT positivo. No se recomienda escalar la terapia salvo progresión evidente."
+    },
+    {
+     "test": "Recuento de leucocitos",
+     "purpose": "Determinar un componente del riesgo pronóstico.",
+     "when_indicated": "Al diagnóstico.",
+     "interpretation": "≥ 15.000/μl constituye un factor de riesgo."
+    },
+    {
+     "test": "Recuento de linfocitos",
+     "purpose": "Determinar un componente del riesgo pronóstico.",
+     "when_indicated": "Al diagnóstico.",
+     "interpretation": "< 600/μl constituye un factor de riesgo."
+    },
+    {
+     "test": "Albúmina",
+     "purpose": "Determinar un componente del riesgo pronóstico.",
+     "when_indicated": "Al diagnóstico.",
+     "interpretation": "< 4,0 g/dl constituye un factor de riesgo."
+    },
+    {
+     "test": "Hemoglobina",
+     "purpose": "Determinar un componente del riesgo pronóstico.",
+     "when_indicated": "Al diagnóstico.",
+     "interpretation": "< 10,5 g/dl constituye un factor de riesgo."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "score",
+     "components": [
+      "Edad ≥ 45 años.",
+      "Enfermedad en estadio IV.",
+      "Sexo masculino.",
+      "Leucocitos ≥ 15.000/μl.",
+      "Linfocitos < 600/μl.",
+      "Albúmina < 4,0 g/dl.",
+      "Hemoglobina < 10,5 g/dl."
+     ],
+     "risk_groups": [
+      {
+       "group": "Sin factores de riesgo",
+       "criteria": "Ausencia de los siete factores al diagnóstico.",
+       "expected_outcome": "Probabilidad de permanecer libre de enfermedad a 5 años del diagnóstico de 84%."
+      },
+      {
+       "group": "Siete factores de riesgo",
+       "criteria": "Presencia de los siete factores al diagnóstico.",
+       "expected_outcome": "Probabilidad de permanecer libre de enfermedad a 5 años del diagnóstico de 42%."
+      }
+     ],
+     "interpretation": "Los factores se asocian con menor SLE y se valoran al diagnóstico."
+    },
+    {
+     "name": "Deauville",
+     "components": [
+      "Respuesta en PET-CT interino."
+     ],
+     "risk_groups": [
+      {
+       "group": "Deauville 1-3",
+       "criteria": "PET-CT negativo, con respuesta al tratamiento.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Deauville 4-5",
+       "criteria": "PET-CT positivo, sin respuesta según la categorización de la guía.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "La respuesta orienta el número total de ciclos según el esquema utilizado."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "Linfoma de Hodgkin Clásico Recaído/Refractario",
+   "synonyms": [
+    "LHC recaídos/refractarios",
+    "LH R/R",
+    "RR"
+   ],
+   "description": "Situación de recaída o refractariedad del LHC. La enfermedad primaria refractaria se define por ausencia de respuesta a QT de 1ª línea o progresión dentro de los 90 días desde la finalización del tratamiento.",
+   "epidemiology": "La guía refiere curación del 90% en estadíos precoces y del 70% en estadíos avanzados. Entre el 25 al 30% de los pacientes presentan recaídas y entre el 5 al 10% evolucionan como primarios refractarios. Tras TPHAlo, la proporción que recae es de un 30 al 45%.",
+   "clinical_presentation": "La progresión evidente puede manifestarse por nuevas lesiones o progresión posterior a la QT de inducción.",
+   "subtypes": [
+    {
+     "name": "primarios refractarios",
+     "distinguishing_features": "No responden a QT de 1ª línea o progresan dentro de los 90 días de haber finalizado el tratamiento."
+    },
+    {
+     "name": "Recaídas post TPHau",
+     "distinguishing_features": "Reaparición de la enfermedad después del trasplante autólogo."
+    },
+    {
+     "name": "Recaídas Post Trasplante Alogénico",
+     "distinguishing_features": "Reaparición de la enfermedad después del trasplante alogénico; no existe un rescate estándar."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Biopsia escisional",
+     "purpose": "Confirmar recaída o refractariedad y descartar un diagnóstico alternativo cuando exista sospecha clínica.",
+     "when_indicated": "Confirmación ideal, especialmente ante recaída, biopsia inicial ambigua o sospecha de otra enfermedad.",
+     "interpretation": "Puede omitirse si el diagnóstico histológico previo es certero y la progresión inicial es evidente, con nuevas lesiones o progresión tras la QT de inducción."
+    },
+    {
+     "test": "PET-CT de fin de tratamiento de inducción",
+     "purpose": "Valorar la respuesta antes de decidir una 2° línea.",
+     "when_indicated": "Al finalizar la inducción.",
+     "interpretation": "Ante respuesta parcial con Score de Deauville 4, es prudente realizar una biopsia o un control de imágenes cercano antes de iniciar una 2° línea."
+    },
+    {
+     "test": "Control con imágenes",
+     "purpose": "Reevaluar una respuesta parcial antes de avanzar a otra línea terapéutica.",
+     "when_indicated": "Control cercano ante PET-CT de fin de inducción con Score de Deauville 4, como alternativa a la biopsia.",
+     "interpretation": null
+    },
+    {
+     "test": "PET-CT",
+     "purpose": "Medir la respuesta al rescate y establecer el pronóstico previo al TPHau.",
+     "when_indicated": "Evaluación de la terapia de rescate y antes del trasplante autólogo.",
+     "interpretation": "La calidad de la respuesta metabólica pre-TPHau es el factor pronóstico predictivo independiente de mayor impacto. La RMC antes del trasplante se relaciona con resultados significativamente mejores, independientemente de las líneas utilizadas."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "PET-CT pre-TPHau",
+     "components": [
+      "Calidad de la respuesta metabólica antes del trasplante autólogo."
+     ],
+     "risk_groups": [
+      {
+       "group": "Respuesta metabólica completa",
+       "criteria": "RMC previa al TPHau.",
+       "expected_outcome": "Resultados significativamente mejores, independientemente de las líneas terapéuticas utilizadas."
+      }
+     ],
+     "interpretation": "Es el factor pronóstico predictivo independiente con mayor impacto. Se recomienda procurar la RMC antes del TPHau, prefiriendo cambiar de línea a prolongar el mismo tratamiento cuando sea necesario para alcanzar ese objetivo."
+    },
+    {
+     "name": "Factores de riesgo",
+     "components": [
+      "Enfermedad extranodal.",
+      "Recaída precoz, menor a un año.",
+      "Enfermedad primaria refractaria."
+     ],
+     "risk_groups": [],
+     "interpretation": "Son variables incluidas en modelos investigados para predecir los resultados de pacientes recaídos/refractarios sometidos a trasplante."
+    },
+    {
+     "name": "AETHERA",
+     "components": [
+      "Refractariedad a 1° línea.",
+      "Recaída <12 meses.",
+      "Enfermedad extranodal al momento de la recaída."
+     ],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo",
+       "criteria": "El estudio AETHERA incluyó pacientes refractarios a 1° línea o con recaída <12 meses o con enfermedad extranodal al recaer.",
+       "expected_outcome": "En AETHERA, 16 ciclos de Br post TPHau frente a placebo produjeron una SLP a 5 años del 59% vs 41%, con mejoría estadísticamente significativa, sin demostrarse mejoría de SG."
+      }
+     ],
+     "interpretation": "AETHERA es un estudio de consolidación, no una escala pronóstica. Un tercio de sus pacientes no tuvo PET-CT pretrasplante; de los dos tercios restantes, un 53% llegó al trasplante con PET-CT positivo. La magnitud del beneficio podría ser distinta en pacientes trasplantados en RMC. La guía indica considerar consolidación con Brentuximab con 2 o más factores de riesgo, especialmente si no se alcanzó RMC antes del trasplante."
+    },
+    {
+     "name": "Deauville",
+     "components": [
+      "PET-CT al finalizar el tratamiento de inducción."
+     ],
+     "risk_groups": [
+      {
+       "group": "Score de Deauville 4",
+       "criteria": "Respuesta parcial en el PET-CT de fin de inducción.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Es prudente confirmar mediante biopsia o reevaluar con imágenes cercanas antes de avanzar a una 2° línea."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "La consolidación con TPHau continúa siendo el objetivo principal. La guía refiere para QT de alta intensidad seguida de TPHau una SLP del 50% al 60% y una SG del 70 al 80% a 5 años. En pacientes recaídos post TPHau que alcanzan RC con inhibidores del punto de control inmunitario, la mayoría recaerá a los 24 meses, aunque algunos pueden mantener remisiones duraderas y diferir el trasplante; la decisión de realizar TPHalo debe discutirse individualmente."
+   }
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "first_line",
+   "patient_population": "Pacientes de ambos sexos mayores de 15 años con enfermedad localizada y disponibilidad de PET-CT para orientar el tratamiento.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La enfermedad localizada comprende la afectación situada a un solo lado del diafragma, sin compromiso extraganglionar.",
+    "El esquema estándar de 1ª línea es ABVD.",
+    "Idealmente, las decisiones terapéuticas deben apoyarse en un PET-CT interino después del segundo ciclo y previo al tercero.",
+    "Con PET-CT negativo; Deauville 1-3, se pueden completar 4 ciclos totales de ABVD; la Radioterapia (RT) de consolidación es opcional.",
+    "Con PET-CT positivo; Deauville 4-5, se sugiere administrar RT sobre las adenopatías afectadas después de completar 4 ciclos de ABVD.",
+    "No se recomienda intensificar el tratamiento por el PET-CT interino, salvo progresión de la enfermedad (PE) evidente, como aparición de lesiones, aumento de volumen o mayor intensidad de captación de lesiones conocidas."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Esquema estándar inicial compuesto por adriamicina, bleomicina, vinblastina y dacarbacina.",
+     "key_outcomes": null,
+     "duration_cycles": "4 ciclos totales."
+    },
+    {
+     "name": "Radioterapia (RT)",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Se sugiere como consolidación de las adenopatías comprometidas cuando el PET-CT interino es positivo; Deauville 4-5, después de ABVD.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Radioterapia (RT)",
+     "evidence_level": null,
+     "summary": "La consolidación con RT puede añadirse de manera opcional después de ABVD.",
+     "conditions_for_use": "Respuesta con PET-CT negativo; Deauville 1-3."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "Escalamiento de terapia basado en PET-CT interino",
+     "reason": "No se recomienda salvo que exista PE evidente, expresada por lesiones nuevas o incremento de volumen o captación de lesiones conocidas."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Antes de iniciar el tratamiento.",
+     "method": "PET-CT",
+     "interpretation": "Establece la carga tumoral y los sitios afectados, y sirve de comparación para las evaluaciones durante el tratamiento."
+    },
+    {
+     "timepoint": "Después del segundo ciclo y previo al tercero.",
+     "method": "PET-CT interino con escala Deauville",
+     "interpretation": "Deauville 1-3 corresponde a PET-CT negativo y respuesta; Deauville 4-5 corresponde a PET-CT positivo y ausencia de respuesta."
+    }
+   ],
+   "supportive_care": [
+    "Facilitar el acceso oportuno a criopreservación de óvulos, embriones o espermatozoides por el posible efecto del tratamiento sobre la fertilidad."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "first_line",
+   "patient_population": "Pacientes de ambos sexos mayores de 15 años con enfermedad localizada sin disponibilidad de PET-CT para dirigir el tratamiento.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Cuando no se dispone de PET-CT para adaptar la terapia, pueden emplearse los criterios de riesgo GHSG o EORTC para elegir el número de ciclos de QT y la dosis de RT.",
+    "Las combinaciones de ciclos y dosis indicadas son 2/20Gy, 4/30 Gy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Continúa siendo el esquema estándar inicial para la enfermedad localizada; en ausencia de PET-CT, la extensión del tratamiento puede definirse mediante los criterios de riesgo GHSG o EORTC.",
+     "key_outcomes": null,
+     "duration_cycles": "Número de ciclos de QT y dosis de RT según riesgo: 2/20Gy, 4/30 Gy."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Facilitar el acceso oportuno a criopreservación de óvulos, embriones o espermatozoides por el posible efecto del tratamiento sobre la fertilidad."
+   ],
+   "special_considerations": "Si no se cuenta con PET-CT para la etapificación basal, se debe efectuar TAC de Cuello – Tórax – Abdomen y Pelvis junto con punción biópsica de médula ósea.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "first_line",
+   "patient_population": "Pacientes de ambos sexos mayores de 15 años con enfermedad avanzada.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La enfermedad avanzada incluye compromiso a ambos lados del diafragma y/o afectación extraganglionar.",
+    "El tratamiento estándar inicial consiste en elegir entre A-AVD y BrECADD.",
+    "Si brentuximab-vedotin no está disponible, se recomienda ABVD o escBEACOPD.",
+    "Idealmente, la terapia debe orientarse mediante PET-CT interino después del 2° ciclo de QT, y antes del 3°, interpretado con la escala Deauville.",
+    "Con respuesta y PET-CT negativo; Deauville 1-3, se pueden completar 4 ciclos totales si se utilizó BrECADD o escBEACOPD.",
+    "Con respuesta y PET-CT negativo; Deauville 1-3, si se utilizó ABVD se recomienda completar 6 ciclos totales, omitiendo bleomicina en los últimos 4 ciclos.",
+    "Sin respuesta y con PET-CT positivo; Deauville 4-5, se deben completar 6 ciclos totales del esquema de QT elegido.",
+    "No se recomienda intensificar el tratamiento por el PET-CT interino salvo PE evidente, como lesiones nuevas o aumento del volumen o de la captación de lesiones conocidas."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "A-AVD",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Una de las opciones estándar de 1ª línea; incluye brentuximab-vedotin, adriamicina, vinblastina y dacarbacina.",
+     "key_outcomes": null,
+     "duration_cycles": "Con PET-CT positivo; Deauville 4-5, completar 6 ciclos totales."
+    },
+    {
+     "name": "BrECADD",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Una de las opciones estándar de 1ª línea; combina brentuximab-vedotin, etopósido, ciclofosfamida, adriamicina, dacarbacina y dexametasona.",
+     "key_outcomes": null,
+     "duration_cycles": "Con PET-CT negativo; Deauville 1-3, se pueden completar 4 ciclos totales; con PET-CT positivo; Deauville 4-5, completar 6 ciclos totales."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "summary": "Opción recomendada cuando no se dispone de brentuximab-vedotin. Con PET-CT negativo; Deauville 1-3, completar 6 ciclos totales sin bleomicina en los últimos 4 ciclos. Con PET-CT positivo; Deauville 4-5, completar 6 ciclos totales del esquema seleccionado.",
+     "conditions_for_use": "Ausencia de disponibilidad de brentuximab-vedotin."
+    },
+    {
+     "name": "escBEACOPD",
+     "evidence_level": null,
+     "summary": "Alternativa con dosis escaladas de bleomicina, etopósido, adriamicina, ciclofosfamida, vincristina, prednisona y dacarbacina. Con PET-CT negativo; Deauville 1-3, se pueden completar 4 ciclos totales; con PET-CT positivo; Deauville 4-5, completar 6 ciclos totales.",
+     "conditions_for_use": "Ausencia de disponibilidad de brentuximab-vedotin."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "Escalamiento de terapia basado en PET-CT interino",
+     "reason": "No se recomienda salvo PE evidente, con lesiones nuevas o aumento del volumen o de la captación de lesiones conocidas."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Antes de iniciar el tratamiento.",
+     "method": "PET-CT",
+     "interpretation": "Permite establecer la extensión basal y comparar la respuesta durante la terapia."
+    },
+    {
+     "timepoint": "Después del 2° ciclo de QT, y antes del 3°.",
+     "method": "PET-CT interino con escala Deauville",
+     "interpretation": "Deauville 1-3 indica PET-CT negativo y respuesta; Deauville 4-5 indica PET-CT positivo y ausencia de respuesta."
+    }
+   ],
+   "supportive_care": [
+    "Facilitar el acceso oportuno a criopreservación de óvulos, embriones o espermatozoides por el posible efecto del tratamiento sobre la fertilidad."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "relapsed_refractory",
+   "patient_population": "Pacientes con sospecha de recaída o refractariedad, incluidas personas que no responden a QT de 1ª línea o presentan progresión dentro de los 90 días desde la finalización del tratamiento.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La recaída o refractariedad debe confirmarse idealmente mediante biopsia escisional.",
+    "La confirmación histológica resulta especialmente necesaria en recaídas, cuando la biopsia inicial fue ambigua o si clínicamente se considera otro diagnóstico.",
+    "Puede prescindirse de una nueva biopsia si el diagnóstico histológico previo es certero y existe progresión inicial evidente, como lesiones nuevas o PE después de QT de inducción.",
+    "Ante respuesta parcial al finalizar la inducción, con Score de Deauville 4, es prudente efectuar biopsia o seguimiento cercano con imágenes antes de iniciar una 2° línea."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Ante sospecha de recaída o refractariedad.",
+     "method": "Biopsia escisional",
+     "interpretation": "Método de confirmación preferido, especialmente en recaída, diagnóstico inicial ambiguo o sospecha de una enfermedad distinta."
+    },
+    {
+     "timepoint": "Al finalizar el tratamiento de inducción, antes de avanzar a una 2° línea.",
+     "method": "PET-CT; biopsia o control cercano con imágenes si existe Score de Deauville 4",
+     "interpretation": "La respuesta parcial requiere prudencia y comprobación antes del cambio de línea."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "second_line",
+   "patient_population": "Pacientes recaídos/refractarios que reciben rescate con el objetivo de consolidar mediante Trasplante de Progenitores Hematopoyéticos Autólogo (TPHau).",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La meta del rescate es alcanzar remisión metabólica completa antes del TPHau.",
+    "Se deben realizar todos los esfuerzos para lograr remisión metabólica completa; para ello se prefiere cambiar de línea antes que prolongar el mismo tratamiento con más ciclos.",
+    "Las combinaciones de QT con inhibidores del punto de control inmunitario probablemente constituyen la mejor opción de 2ª línea, aunque su ventaja frente al uso posterior, antes del trasplante, requiere evaluación de costo-efectividad.",
+    "Los esquemas convencionales basados en platinos o gemcitabina son opciones históricas de inducción de respuesta antes del TPHau.",
+    "En la estrategia secuencial con Br, si persiste PET positivo se administra ICE aumentado.",
+    "En la estrategia secuencial NICE, se añade ICE si el PET-CT continúa positivo después de nivolumab.",
+    "En el estudio de nivolumab + Br, los pacientes con PET-CT persistentemente positivo recibieron tratamiento de rescate."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "QT con inhibidores del punto de control inmunitario",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Se considera probablemente la mejor estrategia de 2ª línea para inducir respuesta antes del TPHau; se mantiene la cautela sobre su costo-efectividad frente al uso posterior de estos agentes.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "ESHAP",
+     "evidence_level": null,
+     "summary": "Esquema convencional citado para inducir respuesta antes del TPHau.",
+     "conditions_for_use": "Rescate de 2ª línea previo al TPHau."
+    },
+    {
+     "name": "DHAP",
+     "evidence_level": null,
+     "summary": "Esquema convencional citado para inducir respuesta antes del TPHau.",
+     "conditions_for_use": "Rescate de 2ª línea previo al TPHau."
+    },
+    {
+     "name": "ICE",
+     "evidence_level": null,
+     "summary": "Esquema convencional citado para inducir respuesta antes del TPHau.",
+     "conditions_for_use": "Rescate de 2ª línea previo al TPHau."
+    },
+    {
+     "name": "GVD",
+     "evidence_level": null,
+     "summary": "Esquema convencional citado para inducir respuesta antes del TPHau.",
+     "conditions_for_use": "Rescate de 2ª línea previo al TPHau."
+    },
+    {
+     "name": "GDP",
+     "evidence_level": null,
+     "summary": "Esquema convencional citado para inducir respuesta antes del TPHau.",
+     "conditions_for_use": "Rescate de 2ª línea previo al TPHau."
+    },
+    {
+     "name": "IGEV",
+     "evidence_level": null,
+     "summary": "Esquema convencional citado para inducir respuesta antes del TPHau.",
+     "conditions_for_use": "Rescate de 2ª línea previo al TPHau."
+    },
+    {
+     "name": "BeGEV",
+     "evidence_level": null,
+     "summary": "Esquema convencional citado para inducir respuesta antes del TPHau.",
+     "conditions_for_use": "Rescate de 2ª línea previo al TPHau."
+    },
+    {
+     "name": "Br / ICEaum",
+     "evidence_level": null,
+     "summary": "Estrategia secuencial descrita en un estudio: Br durante 2 a 3 ciclos y, ante PET-CT positivo, ICE aumentado durante 2 ciclos, seguido de TPHau. El anexo especifica Br (1,2 mg/Kg día 1,8 y 15) c/4 sem x 2; si PET(+), ICEaum x 2 ciclos, con Ifosfamida 5.000/m2 día 1-2 infusión 24 hrs, Mesna 5.000/m2, carboplatino AUC 5 día 3 y etopósido 200/m2 c/12 x 3 dosis día 1. El estudio comunicó RMC del 76%; a 6 años, SG del 86% y SLP del 73%. El anexo también recoge SLP del 82% a 3 años.",
+     "conditions_for_use": "Opción de rescate estudiada antes del TPHau; el componente ICEaum se reserva para PET positivo."
+    },
+    {
+     "name": "Br + bendamustina",
+     "evidence_level": null,
+     "summary": "Combinación evaluada como rescate. El anexo indica Br (1,8 mg/kg día 1) + Benda (90 mg/m2 día 1-2) c/3 sem. El estudio citado obtuvo RG del 93% y RMC del 74%; a 20 meses, SG del 94% y SLP del 62%, con SLP del 70% en el grupo trasplantado.",
+     "conditions_for_use": "Opción estudiada para inducir respuesta antes de la consolidación con trasplante."
+    },
+    {
+     "name": "NICE",
+     "evidence_level": null,
+     "summary": "Estudio secuencial en 43 pacientes: nivolumab durante 6 ciclos, cada 15 días, seguido de ICE por 2 ciclos si el PET-CT era positivo. El anexo especifica Nivo (240 mg c/2 sem x 6 ciclos) y, si PET(+), ICE (x 2 ciclos). Después de nivolumab, RG del 90% y RMC del 77%; tras la estrategia adaptada, a los dos años, RG total del 94%, RMC del 91%, SLP total del 72% y SG total del 95%. En quienes recibieron TPHau, la SLP fue del 94% a los 2 años.",
+     "conditions_for_use": "Primer rescate adaptado a la respuesta por PET-CT antes del TPHau."
+    },
+    {
+     "name": "nivolumab + Br",
+     "evidence_level": null,
+     "summary": "Combinación estudiada durante 4 ciclos; el anexo indica Br (1,8 mg/kg día 1) + Nivo (3 mg/Kg día 1) c/3 sem. El estudio comunicó RG del 85% y RC del 67% después de 4 ciclos. A 3 años, SLP del 77% y SG del 93%; en el grupo sometido a TPHau, SLP del 91% a 3 años.",
+     "conditions_for_use": "Rescate previo al TPHau; la persistencia de PET-CT positivo condujo a tratamiento de rescate adicional en el estudio."
+    },
+    {
+     "name": "pembrolizumab + GVD",
+     "evidence_level": null,
+     "summary": "Combinación estudiada en 2º línea durante 2 a 4 ciclos. El anexo especifica Pembro (200 mg día 1), gemcitabina (1.000 mg/m2 día 1 y 8), vinorelbina (20 mg/m2 día 1 y 8) y doxorrubicina liposomal (15 mg/m2 día 1 y 8), c/3 sem. El estudio citado comunicó RG del 100% y RC del 95%, con mediana de seguimiento de 13,5 meses; todos los pacientes trasplantados permanecían en remisión. El anexo recoge SLP del 100% a 13,5 meses.",
+     "conditions_for_use": "Primer rescate antes de la consolidación con TPHau."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Durante la evaluación de respuesta al rescate y antes del TPHau.",
+     "method": "PET-CT",
+     "interpretation": "La respuesta metabólica es el principal factor pronóstico; alcanzar respuesta metabólica completa antes del TPHau se asocia con resultados significativamente mejores, con independencia de las líneas utilizadas."
+    },
+    {
+     "timepoint": "Después de Br en la estrategia secuencial Br / ICEaum.",
+     "method": "PET-CT",
+     "interpretation": "La positividad indica administrar ICE aumentado."
+    },
+    {
+     "timepoint": "Después de 6 ciclos de nivolumab en NICE.",
+     "method": "PET-CT",
+     "interpretation": "Si persiste positividad, añadir ICE por 2 ciclos."
+    },
+    {
+     "timepoint": "Después de 4 ciclos de nivolumab + Br.",
+     "method": "PET-CT",
+     "interpretation": "En el estudio, la positividad persistente llevó a otro rescate."
+    }
+   ],
+   "supportive_care": [
+    "En el estudio de pembrolizumab + GVD, el 67% presentó el evento denominado enfermedad estable (EE) después del injerto, con mediana de aparición de 10 días post TPHau; todos se recuperaron con corticoides."
+   ],
+   "special_considerations": "Los esquemas convencionales de rescate no se han comparado directamente entre sí y sus estudios incluyeron proporciones diferentes de pacientes primarios refractarios; muchos se evaluaron antes de la era PET. Estudios fase II y retrospectivos sugieren tasas de RMC del 50% al 70% para estos esquemas. Las combinaciones con agentes nuevos se presentan como resultados de estudios y no como una comparación directa entre todas las opciones.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "consolidation",
+   "patient_population": "Pacientes recaídos/refractarios candidatos a Trasplante de Progenitores Hematopoyéticos Autólogo (TPHau), independientemente de si la respuesta se obtuvo con QT convencional, Br o inhibidores del punto de control inmunitario.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La consolidación con TPHau debe constituir el objetivo principal del tratamiento de los pacientes R/R.",
+    "Se debe procurar remisión metabólica completa antes del TPHau.",
+    "La elección del acondicionamiento depende de las comorbilidades y del centro que efectúa el trasplante."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Trasplante de Progenitores Hematopoyéticos Autólogo (TPHau)",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consolidación principal tras lograr respuesta al rescate. Los ensayos citados favorecen QT de alta intensidad seguida de TPHau frente a QT intensiva exclusiva.",
+     "key_outcomes": "Con esta estrategia, SLP del 50% al 60% y SG del 70 al 80% a 5 años.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "BEAM",
+     "evidence_level": null,
+     "summary": "Acondicionamiento de uso extendido que combina carmustina, etopósido, citarabina y melfalan.",
+     "conditions_for_use": "Selección del acondicionamiento según comorbilidades y centro de trasplante."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Antes del TPHau.",
+     "method": "PET-CT",
+     "interpretation": "La calidad de la respuesta metabólica es el predictor independiente de mayor impacto; la respuesta metabólica completa se asocia con resultados significativamente superiores."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Los ensayos que fundamentan la superioridad de QT de alta intensidad seguida de TPHau se realizaron antes de la incorporación del PET-CT y de las nuevas moléculas.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "consolidation",
+   "patient_population": "Pacientes después de TPHau con 2 o más factores de riesgo de recaída, especialmente quienes llegaron al trasplante sin remisión metabólica completa por PET-CT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Debe considerarse consolidación con Brentuximab cuando existen 2 o más factores de riesgo, particularmente si el PET-CT previo al TPHau no mostraba remisión metabólica completa.",
+    "El estudio AETHERA consideró alto riesgo la refractariedad a 1° línea, recaída <12 meses o enfermedad extranodal en la recaída.",
+    "La magnitud del beneficio observado en AETHERA podría no ser la misma en pacientes que llegan al trasplante en RMC."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Brentuximab",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consolidación post TPHau que debe considerarse en la población de riesgo descrita. En AETHERA se comparó Br con placebo.",
+     "key_outcomes": "AETHERA incluyó 329 pacientes; la SLP a 5 años fue del 59% con Br vs 41% con placebo, con mejoría estadísticamente significativa y sin demostrarse mejoría en la SG.",
+     "duration_cycles": "16 ciclos en el estudio AETHERA."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Pembrolizumab",
+     "evidence_level": null,
+     "summary": "Se menciona entre las estrategias de consolidación post TPHau reportadas, sin presentarla como equivalente a la evidencia aleatorizada disponible para Br.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "Br-nivolumab",
+     "evidence_level": null,
+     "summary": "Se menciona entre las estrategias de consolidación post TPHau reportadas, sin presentarla como equivalente a la evidencia aleatorizada disponible para Br.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "En AETHERA, la neuropatía fue el evento adverso más importante; en la mayoría de los pacientes se resolvió o mejoró al discontinuar el tratamiento."
+   ],
+   "special_considerations": "Solo Br se había evaluado en un estudio aleatorizado de fase III. Entre las limitaciones de AETHERA, un tercio de los pacientes carecía de PET-CT previo al trasplante y, de los dos tercios restantes, un 53% llegó al trasplante con PET-CT positivo.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "salvage",
+   "patient_population": "Pacientes con recaída después de TPHau.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Deben preferirse estrategias con nuevas drogas y derivar a los pacientes a centros con capacidad para efectuar trasplante alogénico.",
+    "La elección posterior de trasplante alogénico debe individualizarse cuando se alcanza RC con inhibidores del punto de control inmunitario."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "brentuximab-vedotin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Agente nuevo utilizado en recaída post TPHau. La aprobación de Br en monoterapia se basó en el estudio SGN35-003 en pacientes en recaída post TPHau y post dos líneas previas de QT.",
+     "key_outcomes": "En SGN35-003, RG del 75% y RC del 34%, con toxicidad considerada aceptable.",
+     "duration_cycles": null
+    },
+    {
+     "name": "nivolumab",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Inhibidor del punto de control inmunitario evaluado en monoterapia en CheckMate-205 para pacientes RR post TPHau.",
+     "key_outcomes": "En CheckMate-205, RG del 69% y RC del 16 al 29%.",
+     "duration_cycles": null
+    },
+    {
+     "name": "pembrolizumab",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Inhibidor del punto de control inmunitario evaluado en monoterapia en KEYNOTE-087 en pacientes con LH RR post TPHau y/o Br.",
+     "key_outcomes": "En KEYNOTE-087, RG del 71,9% y RC del 27,6%.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "La guía atribuye la mejor supervivencia observada en las recaídas post TPHau durante la última década principalmente a la incorporación de Br e inhibidores del punto de control inmunitario.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "consolidation",
+   "patient_population": "Pacientes con recaída post TPHau en quienes se considera trasplante alogénico.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Se prefieren los regímenes de intensidad reducida frente a los mieloablativos por la disminución de la mortalidad relacionada con el procedimiento.",
+    "Si no hay donante HLAidéntico, el TPHhaplo con ciclofosfamida postrasplante constituye una opción razonable según el estudio citado.",
+    "Si previamente se administraron inhibidores del punto de control inmunitario, se recomienda suspenderlos por al menos 6 semanas antes del acondicionamiento."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Trasplante alogénico (TPHalo)",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Estrategia cuyo efecto combina citorreducción por QT y reacción injerto vs linfoma; se prefieren regímenes de intensidad reducida.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "TPHhaplo con ciclofosfamida postrasplante",
+     "evidence_level": null,
+     "summary": "El estudio citado la considera una opción razonable sin observar diferencias en SG, incidencia de recaída y mortalidad relacionada con el procedimiento.",
+     "conditions_for_use": "Ausencia de donante HLAidéntico."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Suspender los inhibidores del punto de control inmunitario por al menos 6 semanas antes del acondicionamiento.",
+    "Un análisis relacionó intervalos >80 días entre los inhibidores del punto de control inmunitario y el trasplante con menor EICH agudo.",
+    "La ciclofosfamida postrasplante reduce el riesgo de EICH y se plantea como posible indicación incluso en trasplante HLA idéntico; la profilaxis también reduce dicho riesgo."
+   ],
+   "special_considerations": "La decisión de efectuar el trasplante alogénico después de RC con inhibidores del punto de control inmunitario requiere valoración individual.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "consolidation",
+   "patient_population": "Pacientes con recaída post TPHau que alcanzan RC mediante inhibidores del punto de control inmunitario.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La indicación de trasplante alogénico debe discutirse caso a caso.",
+    "Aunque la mayoría recaerá a los 24 meses, algunos pacientes pueden mantener una remisión duradera y se podría diferir el trasplante.",
+    "Al considerar diferir el trasplante, debe tenerse presente la incertidumbre sobre la estrategia de QT de rescate si aparece PE antes de realizarlo."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Trasplante alogénico (TPHalo)",
+     "evidence_level": null,
+     "summary": "Su realización después de la RC inducida por inhibidores del punto de control inmunitario se decide individualmente; el trasplante puede diferirse en algunos pacientes con remisión duradera.",
+     "conditions_for_use": "Valoración caso a caso del paciente en RC después de inhibidores del punto de control inmunitario."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "La posibilidad de remisión duradera no elimina la complejidad de planificar un rescate si ocurre progresión antes del trasplante.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "salvage",
+   "patient_population": "Pacientes con recaída después de trasplante alogénico.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "No existe un tratamiento estándar de rescate para esta situación.",
+    "Se sugiere utilizar tratamientos que no se hayan administrado previamente.",
+    "La recomendación final de la guía es preferir tratamientos basados en inhibidores del punto de control inmunitario.",
+    "Puede utilizarse infusión de linfocitos del donante asociada a Br o a inhibidores del punto control inmunitario; estos últimos incrementan la EICH."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Inhibidores del punto de control inmunitario",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "La guía indica preferir tratamientos basados en estos agentes en la recaída posterior al trasplante alogénico.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Infusión de linfocitos del donante asociado a Br",
+     "evidence_level": null,
+     "summary": "Opción de rescate descrita después del trasplante alogénico.",
+     "conditions_for_use": "Selección de tratamientos no utilizados previamente."
+    },
+    {
+     "name": "Infusión de linfocitos del donante asociado a inhibidores del punto control inmunitario",
+     "evidence_level": null,
+     "summary": "Opción de rescate descrita, con aumento de EICH asociado a los inhibidores del punto control inmunitario.",
+     "conditions_for_use": "Selección de tratamientos no utilizados previamente y consideración del riesgo de EICH."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "La proporción de pacientes que recaen post TPHAlo es del 30 al 45%.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "palliative",
+   "patient_population": "Pacientes no candidatos a trasplante o sin mayores alternativas de tratamiento curativo.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Se deben priorizar las opciones que permitan la mejor supervivencia con la menor toxicidad, independientemente de la respuesta.",
+    "En pacientes no candidatos a trasplante deben preferirse los tratamientos basados en inhibidores del punto de control inmunitario.",
+    "El ensayo Keynote204 comparó Brentuximab y Pembrolizumab en monoterapia en pacientes recaídos post TPHau o no elegibles a TPHalo; ambos se administraron hasta la progresión."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Inhibidores del punto de control inmunitario",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Estrategia preferida para pacientes no candidatos a trasplante, priorizando supervivencia y menor toxicidad.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Pembrolizumab",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Agente evaluado frente a Brentuximab en el ensayo randomizado fase III Keynote204, relevante para pacientes con opciones curativas limitadas.",
+     "key_outcomes": "En Keynote204, respuesta global del 65,6% con Pembrolizumab frente a 54,2 con Brentuximab; RC del 25%, sin diferencias entre ramas. La SLP favoreció a Pembrolizumab: 13 meses vs 8 meses. La respuesta se extendió hasta 21 meses en los respondedores. Pembrolizumab también mostró mejor calidad de vida en distintos indicadores funcionales.",
+     "duration_cycles": "Hasta la progresión de enfermedad en Keynote204."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Brentuximab",
+     "evidence_level": null,
+     "summary": "Comparador en monoterapia en Keynote204, administrado hasta progresión. El estudio comunicó respuesta global de 54,2 frente a 65,6% con Pembrolizumab, RC del 25% sin diferencia entre ramas y SLP de 8 meses frente a 13 meses con Pembrolizumab.",
+     "conditions_for_use": "Opción estudiada en pacientes recaídos post TPHau o no elegibles a TPHalo."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "No existen estudios comparativos entre QT tradicional y las nuevas terapias en este escenario.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_13",
+   "condition": "Linfoma de Hodgkin Clásico",
+   "setting": "third_line_plus",
+   "patient_population": "Pacientes con enfermedad recaída/refractaria considerados en estudios de nuevas terapias; el estudio fase II de terapia celular citado incluyó 41 pacientes que habían recibido más de 6 líneas, incluidos los nuevos agentes.",
+   "biomarker_condition": null,
+   "decision_rules": [],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Anti-PD-1",
+     "evidence_level": null,
+     "summary": "Se describen nuevos anticuerpos y combinaciones en desarrollo, sin establecer una recomendación de uso estándar.",
+     "conditions_for_use": "Estrategias en desarrollo."
+    },
+    {
+     "name": "BV/Nivolumab e Ipilimumab",
+     "evidence_level": null,
+     "summary": "Triplete señalado como prometedor entre las nuevas estrategias, sin presentarse como tratamiento estándar.",
+     "conditions_for_use": "Estrategia en desarrollo."
+    },
+    {
+     "name": "Chimeric Antigen Receptor T cells (CART cells)",
+     "evidence_level": null,
+     "summary": "Terapia celular en desarrollo cuyo enfoque inicial se dirigió al VEB y sus antígenos asociados y posteriormente a CD30. El estudio fase II citado en este contexto, con 41 pacientes tratados previamente con más de 6 líneas, comunicó RG del 72%, RC del 60%, SLP del 41% y SG del 94% a 1 año.",
+     "conditions_for_use": "Contexto de investigación en enfermedad intensamente pretratada."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "En el estudio fase II citado, el evento adverso más frecuente fue la citopenia, incluyendo anemia, leucopenia y trombocitopenia. Todos los pacientes presentaron Síndrome de Liberación de Citoquinas (grado 1), sin requerir tratamiento específico ni presentar neurotoxicidad.",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Resultados seleccionados de estudios fase II de segunda línea",
+   "source_heading": "12. ANEXOS — Anexo I",
+   "data": {
+    "columns": [
+     "Régimen",
+     "% RMC",
+     "% SLP",
+     "Referencia"
+    ],
+    "rows": [
+     [
+      "1.Secuencial Br / ICEaum",
+      "76%",
+      "82% a 3 años 73% a 6 años",
+      "Lancet Oncol. 2015;16(3):284292."
+     ],
+     [
+      "2.Concomitantes Br + Benda",
+      "74%",
+      "62% a 20 m 70% (TPHa)",
+      "Blood. 2018;132(1):40-48."
+     ],
+     [
+      "3.Concomitantes Br + Nivo",
+      "67%",
+      "77% a 3 años 91% (TPHa)",
+      "Blood. 2021;138(6):427-438."
+     ],
+     [
+      "4.Secuencial Nivo / ICE",
+      "91%",
+      "72% a 2 años 94% (TPHa)",
+      "Blood. 2022;139(25):3605-3616."
+     ],
+     [
+      "5.Concomitantes Pembro + GVD",
+      "95%",
+      "100% a 13,5 meses",
+      "J Clin Oncol. 2021;39(28):31093117."
+     ]
+    ]
+   },
+   "description": "Los estudios citados se presentan en el orden del anexo, con sus porcentajes de RMC, resultados de SLP y referencias. Las cifras identificadas como TPHa corresponden al grupo trasplantado.",
+   "summary": "Reúne los resultados de estudios fase II de cinco estrategias de segunda línea, tanto secuenciales como concomitantes. Permite consultar sus respuestas metabólicas y resultados de SLP.",
+   "clinical_relevance": "Aporta resultados de las alternativas de rescate previas al trasplante. La guía advierte que las diferencias entre poblaciones y épocas de evaluación dificultan las comparaciones directas entre esquemas."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "checklist",
+   "title": "Pautas de administración de los esquemas de rescate",
+   "source_heading": "12. ANEXOS — Anexo II",
+   "data": null,
+   "description": "1. Secuencia Br / ICEaum: administrar Br (1,2 mg/Kg día 1,8 y 15) c/4 sem x 2; ante PET(+), utilizar ICEaum x 2 ciclos: Ifosfamida 5.000/m2 día 1-2 en infusión 24 hrs, Mesna 5.000/m2, carboplatino AUC 5 día 3 y etopósido 200/m2 c/12 x 3 dosis día 1. 2. Combinación Br + Benda: administrar Br (1,8 mg/kg día 1) junto con Benda (90 mg/m2 día 1-2) c/3 sem. 3. Combinación Br + Nivo: administrar Br (1,8 mg/kg día 1) junto con Nivo (3 mg/Kg día 1) c/3 sem. 4. Secuencia Nivo / ICE: administrar Nivo (240 mg c/2 sem x 6 ciclos); ante PET(+), utilizar ICE (x 2 ciclos). 5. Combinación Pembro + GVD: administrar Pembro (200 mg día 1), gemcitabina (1.000 mg/m2 día 1 y 8), vinorelbina (20 mg/m2 día 1 y 8) y doxorrubicina liposomal (15 mg/m2 día 1 y 8) c/3 sem.",
+   "summary": "Detalla las dosis, los días de administración y los intervalos de cinco esquemas de rescate. En las estrategias secuenciales, especifica la incorporación de ICEaum o ICE ante PET(+).",
+   "clinical_relevance": "Proporciona las pautas de administración y las condiciones de cambio de tratamiento que acompañan a los resultados del Anexo I."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "algorithm",
+   "title": "Decisiones de primera línea en enfermedad localizada",
+   "source_heading": "6. TRATAMIENTO DE PRIMERA LÍNEA (1ª) Enfermedad localizada",
+   "data": null,
+   "description": "Paso 1: En enfermedad localizada → utilizar ABVD (adriamicina, bleomicina, vinblastina y dacarbacina), que continúa siendo el tratamiento estándar de 1ª línea. Paso 2: Idealmente → orientar el tratamiento con PET-CT interino después del segundo ciclo y antes del tercero, valorado mediante Deauville. Paso 3: Si el PET-CT es negativo, Deauville 1-3 → se pueden completar 4 ciclos totales de ABVD y considerar opcional la RT de consolidación. Si el PET-CT es positivo, Deauville 4-5 → se sugiere RT sobre las adenopatías afectadas después de completar 4 ciclos de ABVD. Paso 4: No escalar el tratamiento basándose en el PET-CT interino, salvo PE evidente, como nuevas lesiones o aumento del volumen o de la intensidad de captación de lesiones conocidas. Paso 5: Si no se dispone de PET-CT para orientar la terapia → pueden emplearse los criterios de riesgo GHSG o EORTC para definir los ciclos de QT y la dosis de RT (2/20Gy, 4/30 Gy).",
+   "summary": "Organiza las decisiones de tratamiento inicial de la enfermedad localizada según la respuesta metabólica interina. Incluye la alternativa basada en criterios de riesgo cuando no se dispone de PET-CT.",
+   "clinical_relevance": "Define la duración de ABVD, el papel de la RT y la restricción del escalamiento a situaciones con progresión evidente."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "algorithm",
+   "title": "Decisiones de primera línea en enfermedad avanzada",
+   "source_heading": "6. TRATAMIENTO DE PRIMERA LÍNEA (1ª) — Enfermedad avanzada",
+   "data": null,
+   "description": "Paso 1: En enfermedad avanzada → elegir como tratamiento estándar de 1ª línea A-AVD (brentuximab-vedotin, adriamicina, vinblastina y dacarbacina) o BrECADD (brentuximab-vedotin, etopósido, ciclofosfamida, adriamicina, dacarbacina y dexametasona). Si no se dispone de brentuximab-vedotin → se recomienda ABVD o escBEACOPD (dosis escaladas de bleomicina, etopósido, adriamicina, ciclofosfamida, vincristina, prednisona y dacarbacina). Paso 2: Idealmente → orientar la terapia mediante PET-CT interino después del 2° ciclo y antes del 3°, con evaluación por Deauville. Paso 3: Si el PET-CT es negativo, Deauville 1-3 → pueden completarse 4 ciclos totales cuando el esquema es BrECADD o escBEACOPD; si se inició ABVD, se recomienda completar 6 ciclos totales y excluir bleomicina de los últimos 4 ciclos. Paso 4: Si el PET-CT es positivo, Deauville 4-5 → completar 6 ciclos totales del esquema seleccionado. Paso 5: No escalar el tratamiento a partir del PET-CT interino, salvo PE evidente, como nuevas lesiones o incremento del volumen o de la intensidad de captación de lesiones conocidas.",
+   "summary": "Presenta la selección inicial de los esquemas para enfermedad avanzada y su adaptación a la respuesta del PET-CT interino. Distingue la duración de BrECADD, escBEACOPD y ABVD en quienes presentan respuesta.",
+   "clinical_relevance": "Orienta la elección según la disponibilidad de brentuximab-vedotin y especifica cuándo reducir la exposición a bleomicina o completar 6 ciclos."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "algorithm",
+   "title": "Confirmación de recaída o refractariedad",
+   "source_heading": "7. TRATAMIENTO DEL LINFOMA DE HODGKIN RECAÍDO/ REFRACTARIO (R/R) — Confirmación de refractariedad o recaída",
+   "data": null,
+   "description": "Paso 1: Ante sospecha de recaída o refractariedad → confirmar idealmente mediante biopsia escisional; esta confirmación resulta especialmente necesaria en recaídas, biopsias iniciales ambiguas o sospecha clínica de otro diagnóstico. Paso 2: Si existe una biopsia diagnóstica certera y progresión inicial evidente, con nuevas lesiones o PE después de la QT de inducción → puede prescindirse de una nueva biopsia. Paso 3: Si el PET-CT al finalizar la inducción muestra respuesta parcial con Score de Deauville 4 → es prudente obtener una biopsia o efectuar un control próximo con imágenes antes de pasar a 2° línea.",
+   "summary": "Ordena las situaciones que requieren confirmación histológica y aquellas en que puede omitirse una nueva biopsia. Destaca la cautela ante un PET-CT final con Score de Deauville 4.",
+   "clinical_relevance": "Diferencia la progresión evidente de las respuestas parciales que requieren comprobación antes de iniciar otra línea de tratamiento."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "checklist",
+   "title": "Recomendaciones de síntesis para el Linfoma de Hodgkin clásico recaído / refractario",
+   "source_heading": "9. UTILIDAD DEL TRASPLANTE DE PROGENITORES HEMATOPOYÉTICOS (TPH) EN EL LINFOMA DE HODGKIN CLÁSICO — Conclusiones para pacientes recaídos / refractarios",
+   "data": null,
+   "description": "1. Dirigir el tratamiento de los pacientes R/R hacia la consolidación con trasplante autólogo. 2. Evaluar la respuesta al rescate mediante PET-CT, por su relevancia como principal factor pronóstico. 3. Procurar por todos los medios alcanzar remisión metabólica completa antes del trasplante autólogo; para ello, se prefiere cambiar de línea en lugar de prolongar el mismo tratamiento con más ciclos. 4. Las combinaciones de QT con inhibidores del punto de control inmunitario probablemente constituyen la mejor opción de 2ª línea, aunque se requieren estudios de costo-efectividad para establecer su beneficio frente a utilizarlos posteriormente antes del trasplante. 5. Considerar consolidación con Brentuximab cuando existan 2 o más factores de riesgo, especialmente si el paciente llegó al trasplante autólogo sin remisión metabólica completa en el PET-CT. 6. Tras una recaída posterior al trasplante autólogo, preferir estrategias con nuevas drogas y derivar a centros que realicen trasplantes alogénicos. 7. Individualizar la decisión de trasplante alogénico en quienes alcanzan RC con inhibidores del punto de control inmunitario. 8. En pacientes no candidatos a trasplante o con recaída después de trasplante alogénico, preferir tratamientos basados en inhibidores del punto de control inmunitario.",
+   "summary": "Agrupa las ocho recomendaciones finales sobre rescate, evaluación metabólica, consolidación y tratamiento de las recaídas posteriores al trasplante. Conserva la cautela respecto de la superioridad probable de las combinaciones con inhibidores del punto de control inmunitario en 2ª línea.",
+   "clinical_relevance": "Integra los objetivos del rescate y los criterios de consolidación, derivación y selección terapéutica en escenarios de recaída o refractariedad."
+  },
+  {
+   "artifact_id": "art_07",
+   "type": "checklist",
+   "title": "Prioridades para mejorar la atención del Linfoma de Hodgkin",
+   "source_heading": "10.TAREAS A DESARROLLAR COMO MÉDICOS DEDICADOS A TRATAR EL LINFOMA DE HODGKIN",
+   "data": null,
+   "description": "1. Implementar un registro MINSAL obligatorio que reúna epidemiología, etapa al diagnóstico, tratamientos recibidos, acceso a inmunoterapia y trasplante, y supervivencia global. 2. Facilitar oportunamente la criopreservación de óvulos, embriones o espermatozoides. 3. Asegurar acceso a inmunohistoquímica y establecer una tinción básica uniforme en Chile. 4. Facilitar el acceso oportuno a inmunoterapia. 5. Ampliar la cantidad de centros de trasplante de progenitores hematopoyéticos.",
+   "summary": "Enumera las prioridades planteadas por la guía para el registro de la enfermedad y el acceso a diagnóstico, preservación de fertilidad y tratamientos. Incluye el desarrollo de la capacidad de trasplante.",
+   "clinical_relevance": "Identifica las acciones organizativas que la guía propone para mejorar el conocimiento de la enfermedad y la disponibilidad oportuna de sus prestaciones."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "ALCANCE DE LA GUÍA",
+   "content": "La población destinataria comprende personas de ambos sexos mayores de 15 años con diagnóstico de Linfoma de Hodgkin. El documento señala que, según CIE-10, desde 1997 estos linfomas corresponden al código C82-C85."
+  },
+  {
+   "heading": "Usuarios a los que está dirigida la guía",
+   "content": "La guía está destinada a hematólogos y otros médicos que participan en el tratamiento de pacientes oncológicos adultos. También se dirige a profesionales responsables de su atención y cuidados, incluidas enfermeras, kinesiólogos, químicos farmacéuticos, tecnólogos médicos y psicólogos, además de directivos sanitarios y autoridades que toman decisiones de salud pública."
+  },
+  {
+   "heading": "OBJETIVOS",
+   "content": "El propósito es servir de referencia para la atención de personas con Linfoma de Hodgkin Clásico mayores de 15 años."
+  },
+  {
+   "heading": "2. EPIDEMIOLOGÍA DEL LINFOMA DE HODGKIN CLÁSICO",
+   "content": "La incidencia del Linfoma de Hodgkin depende del área geográfica y es mayor en países con más recursos; la mortalidad muestra un patrón inverso según el desarrollo socioeconómico. En Chile no existen registros que permitan calcular su incidencia actual, por lo que se recurre a estimaciones extranjeras. Según la International Agency for Research on Cancer (IARC), perteneciente a la Organización Mundial de la Salud (OMS/WHO), los registros del Global Cancer Observatory (GLOBOCAN) del año 2020 estiman para Chile una incidencia estandarizada por edad de 1,6 x 100.000 hab. en mayores de 15 años. Considerando una población chilena de 19,5 millones de habitantes, se prevén alrededor de 320 casos nuevos por año. Los datos norteamericanos del National Cancer Institute Surveillance Epidemiology and End Results Program, SEER, indican estabilidad de la incidencia desde la década de 1970 y una reducción continua de la mortalidad en todas las etapas, desde 1,3 por 100.000 hab. en 1975 hasta 0,3 casos por 100.000 hab. en 2014. Según esa misma fuente, los datos de 2012 a 2018 permiten proyectar una supervivencia a 5 años del 89%, condicionada al diagnóstico oportuno y al buen acceso a las distintas terapias. El Linfoma de Hodgkin está entre los cánceres más frecuentes de las personas jóvenes. La mediana de edad al diagnóstico es de 39 años. Aunque aparece en un amplio rango de edades, su mayor frecuencia se encuentra entre los 20 y los 34 años, grupo que concentra casi un tercio de los diagnósticos nuevos. Se estima que el 56% de los pacientes recién diagnosticados son hombres. Debido a que el Linfoma de Hodgkin Clásico (LHC) afecta principalmente a personas jóvenes, incluye mujeres y hombres en edad fértil. Como el tratamiento puede perjudicar la fertilidad, es importante disponer de acceso expedito a criopreservación de óvulos, embriones o espermatozoides. Su excelente supervivencia global a 5 años hace fundamental mejorar el acceso oportuno al diagnóstico y a los tratamientos específicos."
+  },
+  {
+   "heading": "3. DIAGNÓSTICO DEL LINFOMA DE HODGKIN CLÁSICO (LHC)",
+   "content": "La mayoría de los pacientes consulta por adenopatías que aumentan progresivamente de tamaño. El 30% presenta síntomas B, descritos en la guía como sudoración nocturna, calofríos, fiebre, baja de peso y prurito. Es característica la combinación de adenopatías cervicales y masa mediastínica. Puede haber afectación extraganglionar por extensión directa o diseminación hematógena; los sitios más habituales son bazo, pulmón, hígado y médula ósea. El diagnóstico requiere analizar histológicamente una adenopatía afectada obtenida mediante biopsia escisional. La aspiración con aguja y la biopsia con aguja gruesa son inadecuadas porque conservar la arquitectura ganglionar es esencial para un diagnóstico preciso. En el LHC, las células malignas representan una minoría de la población celular, por lo que una muestra pequeña puede no contenerlas. La célula maligna es la célula de Reed-Sternberg, originada en linfocitos B del centro germinal y rodeada por abundante tejido inflamatorio. Una punción biópsica puede obtener tejido sin células de Reed-Sternberg."
+  },
+  {
+   "heading": "4. ANATOMÍA PATOLÓGICA EN EL LINFOMA DE HODGKIN CLÁSICO",
+   "content": "El LHC deriva de linfocitos B del centro germinal. Dentro de la masa tumoral, menos del 1% de las células corresponde a linfocitos B clonales neoplásicos. El tejido restante contiene un infiltrado inflamatorio polimorfo de linfocitos pequeños no clonales, eosinófilos, neutrófilos, macrófagos o histiocitos, células plasmáticas y fibroblastos. Las células neoplásicas son mayores que las inflamatorias y corresponden a células de Hodgkin y células de Reed-Sternberg (H-RS), procedentes de linfocitos B del centro germinal defectuoso, con un programa transcripcional anormal de células grandes B. La patogenia combina alteraciones genómicas propias de las células H-RS y, en un subgrupo, infección latente por Virus Epstein Barr (VEB). El reordenamiento monoclonal de genes de inmunoglobulina (Ig) y la elevada carga de mutaciones somáticas en los genes IGV reorganizados demuestran su naturaleza y su procedencia de células B del centro germinal. Se plantea que estas células adquirirían mutaciones que normalmente inducirían apoptosis en el centro germinal, pero serían rescatadas por señales vinculadas al VEB. Las células H-RS presentan anomalías genéticas, metabólicas y morfológicas, y han perdido la mayor parte del fenotipo B. Entre las alteraciones genéticas figuran aneuploidía, hipertetraploidía y desequilibrios cromosómicos recurrentes, con ganancias de REL, PDL1, PDL2, JAK2 y MAP3K14, y pérdida de TNFAIP3. Las células H-RS secretan numerosas citoquinas y factores de crecimiento que generan el infiltrado inflamatorio característico. Este incluye linfocitos T ayudadores y reguladores, células mieloides —eosinófilos, neutrófilos, macrófagos y mastocitos— y células estromales. El microambiente favorece la supervivencia de las células H-RS, la angiogénesis y la evasión inmunitaria. Las células H-RS infectadas por VEB muestran latencia de tipo II y expresan EBER, EBNA1, LMP1 y LMP2A. El componente celular que las rodea no es neoplásico y se reconoce cada vez más como relevante para la biología, la progresión, el pronóstico y la respuesta terapéutica. Sus características varían según el subtipo y el estado de infección por VEB."
+  },
+  {
+   "heading": "➢ Aspecto Macroscópico",
+   "content": "Los ganglios afectados aumentan de tamaño y adquieren consistencia firme. En el subtipo de esclerosis nodular puede apreciarse una nodularidad discreta. Los demás subtipos tienen un aspecto homogéneo y pueden contener necrosis. La afectación esplénica puede adoptar la forma de nódulos dispersos o masas grandes. En el timo pueden aparecer alteraciones quísticas."
+  },
+  {
+   "heading": "➢ Histopatología",
+   "content": "El LHC se caracteriza por células de Hodgkin mononucleares y células de Reed-Sternberg binucleadas o multinucleadas, situadas en un microambiente celular característico. Si la afectación es focal, es importante reconocer células H-RS genuinas en el contexto apropiado. Independientemente de la variante morfológica, algunas células son determinantes para el diagnóstico histológico. La célula de Hodgkin es grande y mononucleada, con núcleo ovoideo voluminoso, cromatina vesiculosa, nucléolo eosinofílico destacado y citoplasma eosinófilo de cantidad variable. La célula de Reed-Sternberg (H-RS) es grande y binucleada, con núcleos ovoideos voluminosos, cromatina vesiculosa, nucléolos eosinofílicos prominentes y cantidad variable de citoplasma eosinófilo. Las células lacunares son grandes, tienen características nucleares semejantes y citoplasma amplio y pálido, retraído o de apariencia ópticamente vacía. Las células momificadas son células tumorales apoptóticas, con retracción e hipercromasia nuclear, acompañadas de retracción e hipereosinofilia del citoplasma."
+  },
+  {
+   "heading": "➢ Inmunofenotipo",
+   "content": "Las células tumorales comparten un perfil inmunofenotípico común. Entre los anticuerpos empleados habitualmente para caracterizarlas y diagnosticarlas, CD30 muestra positividad de membrana y botón paranuclear con patrón de Golgi prácticamente en el 100% de los casos. MUM1/IRF4 presenta positividad nuclear en la mayoría de los casos. CD15 es positivo en membrana y citoplasma en aproximadamente el 75% de los casos. PAX5 presenta tinción nuclear débil respecto de los linfocitos B acompañantes y es positivo en aproximadamente el 100% de los casos. CD20 muestra positividad irregular de membrana o citoplasmática, habitualmente limitada a una minoría de las células, en aproximadamente el 20% de los casos. CD45 se describe como negativo, aunque distintas series han comunicado expresión irregular en aproximadamente el 5% de los casos; su evaluación es muy difícil por la intensa tinción del componente inflamatorio circundante. La 5ª edición de la OMS y el Consenso Internacional para Neoplasias Linfoides del año 2022 reconocen cuatro subtipos histológicos. En LHC, esclerosis nodular, hay fibrosis capsular y de tabiques ganglionares que delimita un crecimiento nodular multifocal de la población linfoide atípica, con los distintos tipos de células tumorales descritos. Se acompaña de forma variable de linfocitos, células plasmáticas, histiocitos y polimorfonucleares eosinófilos. Algunas formas muestran necrosis y abundantes células tumorales agrupadas; esta morfología sincicial puede asociarse a una evolución agresiva. El LHC, celularidad mixta carece de fibrosis, a diferencia de la esclerosis nodular. Sus células tumorales están íntimamente relacionadas con una población mixta de linfocitos, histiocitos, células plasmáticas y polimorfonucleares eosinófilos. El patrón puede ser difuso o interfolicular, con folículos linfoides reactivos residuales, y pueden encontrarse granulomas epitelioideos. En LHC, rico en linfocitos, las células tumorales se entremezclan con linfocitos pequeños de aspecto maduro; el documento también describe células tumorales de tipo reactivo alrededor de folículos linfoides. Puede observarse expansión de redes de células foliculares dendríticas y linfocitos T con fenotipo folicular cooperador, T folicular-helper. En LHC, con depleción linfocitaria, la disminución marcada del número y la proporción de células inflamatorias acompañantes hace más prominente el componente tumoral. También destaca el estroma fibroso, que puede simular lesiones pseudosarcomatosas."
+  },
+  {
+   "heading": "➢ Virus Epstein-Barr e inmunodepresión en LHC",
+   "content": "El virus Epstein-Barr (VEB) puede identificarse en las células tumorales mediante inmunohistoquímica e hibridación in situ cromogénica. Esta última ofrece mayor sensibilidad y especificidad mediante sondas dirigidas al ARN no codificante EBER-1. El documento asocia con mayor frecuencia el VEB a las variantes de depleción linfocitaria y celularidad mixta, pero también lo describe como menos frecuente en celularidad mixta y esclerosis nodular; por tanto, presenta una contradicción respecto de celularidad mixta. La presencia del VEB tumoral depende del estado inmunitario. En pacientes inmunodeprimidos o inmunosuprimidos, con virus de inmunodeficiencia humana (VIH) o síndromes linfoproliferativos post trasplante (PTLD), se detecta prácticamente en todos los casos mediante hibridación in situ para EBER-1. En otros síndromes linfoproliferativos relacionados con inmunosupresión iatrogénica, por ejemplo por metrotrexate, la frecuencia es más variable que en los grupos anteriores, aunque sigue siendo mayor que en personas inmunocompetentes. En pacientes VIH positivos predominan las variantes de celularidad mixta y depleción linfocitaria."
+  },
+  {
+   "heading": "➢ Diagnóstico diferencial",
+   "content": "El LHC debe diferenciarse de la variante de predominio nodular linfocítico y de proliferaciones reactivas o neoplásicas de células T y B con células grandes CD30+ semejantes a H-RS. También deben considerarse Linfoma de células grandes B, rico en histiocitos/células T; Mononucleosis infecciosa; Linfoma de células grandes B, EBV+; Linfoma de la zona gris del mediastino; Trastornos linfoproliferativos asociados a la desregulación/deficiencia inmunitaria; Linfoma de células THF ganglionar tipo angioinmunoblástico; Linfoma de células T periférico, NOS; y Linfoma anaplásico de células grandes."
+  },
+  {
+   "heading": "5. ETAPIFICACIÓN Y CLASIFICACIÓN DE RIESGO EN LINFOMA DE HODGKIN",
+   "content": "El diagnóstico se fundamenta en la histología. Se recomienda biopsia escisional para conservar la arquitectura ganglionar y permitir el diagnóstico correcto y la identificación del subtipo. El Positron Emission Tomography (PET-CT) es la principal herramienta de imagen para la etapificación del LHC, porque identifica la carga tumoral y las localizaciones afectadas. Debe efectuarse basalmente, antes del tratamiento, para compararlo con estudios durante la terapia y evaluar la respuesta. Al valorar toda la médula ósea, permite evitar su punción biópsica. Si no se dispone de PET-CT, debe realizarse TAC de Cuello – Tórax – Abdomen y Pelvis junto con punción biópsica de médula ósea. La etapificación distingue 2 grupos principales: enfermedad localizada y avanzada. La enfermedad localizada comprende afectación limitada a un lado del diafragma, sin compromiso extraganglionar. Dentro de este grupo se describen factores que reducen la respuesta terapéutica: masa voluminosa o bulky de más de un tercio del diámetro del mediastino, o masa de más de 10 cm; velocidad de sedimentación elevada (VHS); múltiples sitios ganglionares afectados; compromiso extraganglionar; edad ≥ 50 años; o afectación esplénica severa al diagnóstico. La inclusión del compromiso extraganglionar como factor de riesgo no concuerda con la definición previa de enfermedad localizada del propio documento. La enfermedad avanzada afecta ambos lados del diafragma y/o presenta compromiso extraganglionar. En ella, siete factores al diagnóstico disminuyen la supervivencia libre de enfermedad (SLE): edad ≥ 45 años, estadio IV, sexo masculino, leucocitos ≥ 15.000/μl, linfocitos < 600/μl, albúmina < 4,0 g/dl y hemoglobina < 10,5 g/dl. El estudio citado de este score encontró una probabilidad de permanecer libre de enfermedad a 5 años del diagnóstico de 84% en quienes no tenían factores, frente a 42% en quienes reunían los siete factores. Actualmente, el factor pronóstico más importante es la respuesta al tratamiento evaluada mediante PET-CT interino entre ciclos de quimioterapia. Los pacientes con buena respuesta y score de Lugano 3 o menores presentan SLE a 5 años superiores al 90%; la gran mayoría alcanza la curación."
+  },
+  {
+   "heading": "6. TRATAMIENTO DE PRIMERA LÍNEA (1ª) Enfermedad localizada",
+   "content": "En enfermedad localizada, el estándar de 1ª línea continúa siendo ABVD, compuesto por adriamicina, bleomicina, vinblastina y dacarbacina. Idealmente, el tratamiento debe orientarse por PET-CT interino después del segundo ciclo y antes del tercero, con evaluación de respuesta mediante la escala Deauville. Si existe respuesta, con PET-CT negativo y Deauville 1-3, puede completarse un total de 4 ciclos de ABVD; la Radioterapia (RT) de consolidación es opcional. Si no existe respuesta, con PET-CT positivo y Deauville 4-5, se sugiere irradiar las adenopatías afectadas como consolidación después de 4 ciclos de ABVD. No se recomienda intensificar el tratamiento a partir del PET-CT interino, salvo progresión de la enfermedad (PE) evidente, como lesiones nuevas o aumento del volumen o de la intensidad de captación de lesiones conocidas. Si no se dispone de PET-CT para orientar la terapia, pueden utilizarse criterios de riesgo GHSG o EORTC para definir los ciclos de QT y las dosis de RT, con las opciones 2/20Gy, 4/30 Gy."
+  },
+  {
+   "heading": "Enfermedad avanzada",
+   "content": "El estándar de 1ª línea para enfermedad avanzada consiste en elegir entre A-AVD, integrado por brentuximab-vedotin, adriamicina, vinblastina y dacarbacina, o BrECADD, que contiene brentuximab-vedotin, etopósido, ciclofosfamida, adriamicina, dacarbacina y dexametasona. Si no está disponible brentuximab-vedotin, se recomienda ABVD o escBEACOPD, con dosis escaladas de bleomicina, etopósido, adriamicina, ciclofosfamida, vincristina, prednisona y dacarbacina. Idealmente, el tratamiento debe guiarse por PET-CT interino después del 2° ciclo de QT y antes del 3°, aplicando la escala Deauville. Los pacientes con respuesta, PET-CT negativo y Deauville 1-3 pueden completar 4 ciclos totales cuando reciben BrECADD o escBEACOPD. Con ABVD se recomienda completar 6 ciclos totales, omitiendo bleomicina en los últimos 4 ciclos. Ante ausencia de respuesta, PET-CT positivo y Deauville 4-5, deben completarse 6 ciclos totales del esquema elegido. No se recomienda intensificar la terapia según el PET-CT interino salvo PE evidente, como lesiones nuevas o aumento del volumen o de la captación de lesiones ya conocidas."
+  },
+  {
+   "heading": "7. TRATAMIENTO DEL LINFOMA DE HODGKIN RECAÍDO/ REFRACTARIO (R/R)",
+   "content": "El LHC tiene buen pronóstico y una elevada curación, del 90% en estadíos precoces y del 70% en estadíos avanzados. Aun así, entre el 25 al 30% de los pacientes presenta recaídas y entre el 5 al 10% desarrolla enfermedad primaria refractaria. Esta última corresponde a falta de respuesta a QT de 1ª línea o progresión dentro de los 90 días posteriores a completar el tratamiento."
+  },
+  {
+   "heading": " Confirmación de refractariedad o recaída",
+   "content": "La refractariedad o recaída debe confirmarse idealmente mediante biopsia escisional. Esta es especialmente necesaria ante recaída, una biopsia inicial ambigua o sospecha clínica de otro diagnóstico. Puede prescindirse de una nueva biopsia cuando el diagnóstico histológico inicial es certero y existe progresión inicial evidente, con lesiones nuevas o PE después de QT de inducción. Si el PET-CT al terminar la inducción muestra respuesta parcial con Score de Deauville 4, es prudente realizar biopsia o control cercano con imágenes antes de iniciar una 2° línea. Aunque durante la última década el tratamiento ha avanzado sustancialmente, la consolidación con Trasplante de Progenitores Hematopoyéticos Autólogo (TPHau) sigue siendo el objetivo principal para pacientes recaídos/refractarios. Esta recomendación se apoya en ensayos anteriores al PET-CT y a las nuevas moléculas, que mostraron mejores resultados con QT de alta intensidad seguida de TPHau que con QT intensiva sola. Con esta estrategia se obtiene una supervivencia libre de progresión (SLP) del 50% al 60% y una supervivencia global (SG) del 70 al 80% a 5 años."
+  },
+  {
+   "heading": " Importancia de la remisión completa (RC)",
+   "content": "Los modelos pronósticos estudiados en pacientes con LHC recaídos/refractarios (RR) sometidos a trasplante han considerado enfermedad extranodal, recaída precoz menor a un año y enfermedad primaria refractaria. Sin embargo, el predictor independiente de mayor impacto es la calidad de la respuesta metabólica en el PET-CT previo al TPHau. Los estudios citados muestran que lograr respuesta metabólica completa (RMC) antes del trasplante se relaciona con resultados significativamente mejores, independientemente de las líneas utilizadas, ya sean de 1ª línea y/o QT de rescate."
+  },
+  {
+   "heading": "8. TRATAMIENTO DE SEGUNDA LÍNEA (2ª)",
+   "content": "La inducción de respuesta antes del TPHau ha utilizado tradicionalmente esquemas de 2ª línea basados en platinos o gemcitabina, entre ellos ESHAP, DHAP, ICE, GVD, GDP, IGEV y BeGEV. No existen comparaciones directas entre estos esquemas; además, los estudios incluyeron proporciones diferentes de pacientes primarios refractarios y muchos se realizaron antes de la era PET, lo que dificulta compararlos. Algunos estudios fase II y retrospectivos sugieren que pueden alcanzarse tasas de RMC del 50% al 70%. En la última década se aprobaron 3 fármacos que modificaron el tratamiento del LH R/R: brentuximab-vedotin, nivolumab y pembrolizumab. El brentuximab-vedotin (Br) es un anticuerpo quimérico anti-CD30 conjugado con monometil-auristatina E (MMAE), un inhibidor de microtúbulos. Se une a CD30, proteína transmembrana presente en el 100% de las células de HRS, se internaliza y libera el compuesto activo. Esto interrumpe el ciclo celular en fase G2/M y conduce a apoptosis. El estudio pivotal Fase II SGN35-003 sustentó su aprobación por la FDA en 2011 como monoterapia en pacientes con recaída post TPHau y post dos líneas previas de QT. Comunicó RG del 75% y RC del 34%, con toxicidad aceptable. Para mejorar la RC se investigaron combinaciones con QT tradicional. Un estudio utilizó Br durante 2 a 3 ciclos, seguido de ICE aumentado durante 2 ciclos en pacientes con PET-CT positivo; alcanzó RMC del 76% y consolidó con TPHau. Su seguimiento a 6 años mostró SG del 86% y SLP del 73%. Otro estudio de Br + bendamustina, con bendamustina 90 mg/m2 día 1º-2º, comunicó RG del 93% y RMC del 74%. A 20 meses, la SG fue del 94% y la SLP del 62%, que llegó al 70% en el grupo trasplantado. Nivolumab y pembrolizumab inhiben o antagonizan PD-1, receptor de los ligandos inhibitorios PD-L1 y PD-L2, y pertenecen a los inhibidores del punto de control inmunitario o checkpoint inhibitors. La guía describe expresión por casi todas las células de ReedSternberg, principalmente por ganancia de copias del gen 9p24. El mecanismo celular de eliminación tumoral no está totalmente aclarado, aunque no parece depender directamente de la respuesta de linfocitos T CD8 supresores. Sus aprobaciones en monoterapia se basaron en estudios pivotales de recaídas más avanzadas. CheckMate-205 evaluó nivolumab en pacientes RR post TPHau y encontró RG del 69% y RC del 16 al 29%. El estudio fase II KEYNOTE-087 evaluó pembrolizumab en LH RR post TPHau y/o Br, con RG del 71,9% y RC del 27,6%. Posteriormente se publicaron ensayos fase II de combinaciones con QT como 2ª línea o primer rescate. El estudio secuencial NICE incluyó 43 pacientes: después de 6 ciclos de nivolumab cada 15 días, obtuvo RG del 90% y RMC del 77%. En los pacientes con PET-CT positivo añadió ICE durante 2 ciclos. A los dos años comunicó RG total del 94%, RMC del 91%, SLP total del 72% y SG total del 95%. Los pacientes sometidos a TPHau tuvieron SLP del 94% a los 2 años. El estudio de nivolumab + Br obtuvo RG del 85% y RC del 67% después de 4 ciclos; quienes persistieron con PET-CT positivo recibieron rescate. A 3 años, la SLP fue del 77% y la SG del 93%; entre los sometidos a TPHau, la SLP a 3 años fue del 91%. El estudio de pembrolizumab + GVD, compuesto por gemcitabina, vinorelbina y doxorrubicina liposomal, en LH RR tratado en 2º línea, comunicó después de 2 a 4 ciclos RG del 100% y RC del 95%, con mediana de seguimiento de 13,5 meses. Todos los pacientes trasplantados permanecían en remisión. El documento informa enfermedad estable (EE) después del injerto en el 67% de los pacientes, con mediana de aparición de 10 días post TPHau; todos se recuperaron con corticoides."
+  },
+  {
+   "heading": "9. UTILIDAD DEL TRASPLANTE DE PROGENITORES HEMATOPOYÉTICOS (TPH) EN EL LINFOMA DE HODGKIN CLÁSICO  Trasplante Autólogo (TPHau)",
+   "content": "El objetivo principal en pacientes R/R continúa siendo llegar al TPHau, tanto si la respuesta se obtuvo con QT convencional como con esquemas basados en Br o inhibidores del punto de control inmunitario. El acondicionamiento depende de las comorbilidades y del centro de trasplante. Uno de los esquemas más utilizados es BEAM, integrado por carmustina, etopósido, citarabina y melfalan."
+  },
+  {
+   "heading": " Estrategias post TPHau",
+   "content": "Se han propuesto tratamientos de consolidación para aumentar la posibilidad de curación en pacientes con riesgo de recaída después del trasplante. Se han comunicado 3 esquemas: Br, Pembrolizumab y Br-nivolumab. Solo Br se ha evaluado en un estudio aleatorizado de fase III. AETHERA incluyó 329 pacientes de alto riesgo por refractariedad a 1° línea, recaída <12 meses o enfermedad extranodal en la recaída. Comparó 16 ciclos de Br de consolidación post TPHau con placebo y mostró una mejoría estadísticamente significativa de la SLP a 5 años, del 59% con Br frente al 41% con placebo, sin demostrarse mejoría de la SG. La neuropatía fue el evento adverso (EA) más importante y, en la mayoría, se resolvió o mejoró al suspender el fármaco. Una limitación importante para la práctica actual es que un tercio de los pacientes no tuvo PET-CT pretrasplante y, de los dos tercios restantes, un 53% llegó al trasplante con PET-CT positivo. Por ello, es posible que el beneficio en pacientes trasplantados en RMC no tenga la misma magnitud que el comunicado."
+  },
+  {
+   "heading": " Recaídas post TPHau",
+   "content": "En la última década se ha comunicado mejor supervivencia (SV) tras recaída post TPHau, principalmente por la incorporación de Br y de inhibidores del punto de control inmunitario. El trasplante alogénico (TPHalo) actúa mediante la citorreducción de la QT y el efecto injerto vs linfoma. Se utiliza desde 1980. Los regímenes de intensidad reducida han disminuido la mortalidad relacionada con el procedimiento (MRP), por lo que actualmente se prefieren a los mieloablativos. Un estudio sobre selección de donante concluyó que, si no existe donante HLAidéntico, el trasplante haploidéntico (TPHhaplo) con ciclofosfamida postrasplante es una opción razonable, sin diferencias observadas en SG, incidencia de recaída ni MRP. En pacientes que recaen post TPHau y alcanzan RC con inhibidores del punto de control inmunitario, la mayoría recaerá a los 24 meses; sin embargo, algunos pueden mantener una remisión duradera y podría diferirse el trasplante. Son situaciones complejas por la incertidumbre sobre la estrategia de QT de rescate si ocurre PE antes del trasplante. Si se han utilizado inhibidores del punto de control inmunitario antes del trasplante, se recomienda suspenderlos al menos 6 semanas antes del acondicionamiento. Un análisis relacionó intervalos >80 días con menor enfermedad de injerto vs huésped (EICH) agudo. La ciclofosfamida postrasplante reduce el riesgo de EICH, al igual que la profilaxis, y constituye incluso una posible indicación en trasplante HLA idéntico."
+  },
+  {
+   "heading": " Recaídas Post Trasplante Alogénico",
+   "content": "La recaída post TPHAlo afecta a un 30 al 45% de los pacientes. No existe un rescate estándar y se sugiere emplear tratamientos que no se hayan administrado previamente. Puede utilizarse infusión de linfocitos del donante junto con Br o con inhibidores del punto control inmunitario; estos últimos incrementan la EICH."
+  },
+  {
+   "heading": " Pacientes no candidatos a Trasplante",
+   "content": "Cuando quedan pocas posibilidades de tratamiento curativo, es importante priorizar las opciones que proporcionen mayor supervivencia con menor toxicidad, independientemente de la respuesta. No hay estudios comparativos entre QT tradicional y las nuevas terapias. El ensayo clínico randomizado fase III Keynote204 comparó Brentuximab con Pembrolizumab en monoterapia en pacientes con LH recaído post TPHau o no elegibles a TPHalo. Ambos tratamientos se mantuvieron hasta la progresión. La respuesta global fue de 54,2 con Brentuximab vs 65,6% con Pembrolizumab; la RC fue del 25%, sin diferencias entre ramas. La SLP favoreció a Pembrolizumab, con 13 meses frente a 8 meses con Brentuximab. En los respondedores, la respuesta se prolongó hasta 21 meses. También se comunicó mejor calidad de vida con Pembrolizumab mediante distintos indicadores funcionales, incluidos emoción, cognición y función física."
+  },
+  {
+   "heading": "NUEVAS TERAPIAS:",
+   "content": "Se desarrollan nuevos anticuerpos Anti-PD-1 y combinaciones. Entre las estrategias prometedoras se mencionan el triplete BV/Nivolumab e Ipilimumab y los Chimeric Antigen Receptor T cells (CART cells). Inicialmente, estas investigaciones se centraron en el 20% al 30% de pacientes con LH relacionado con Virus de Epstein Barr (VEB) y sus antígenos; posteriormente se empleó el anticuerpo CD30 como target. Un estudio reciente fase II incluyó 41 pacientes que habían recibido más de 6 líneas, incluidos los nuevos agentes. Comunicó RG del 72%, RC del 60%, SLP a 1 año del 41% y SG a 1 año del 94%. El evento adverso más frecuente fue la citopenia, con anemia, leucopenia y trombocitopenia. Todos los pacientes presentaron Síndrome de Liberación de Citoquinas (grado 1), sin requerir tratamiento específico ni presentar neurotoxicidad. Como conclusiones para el Linfoma de Hodgkin clásico recaído/refractario, la guía recomienda que el objetivo sea consolidar con trasplante autólogo y que la respuesta al rescate se mida con PET-CT, por ser el principal factor pronóstico. Deben realizarse todos los esfuerzos para alcanzar remisión metabólica completa antes del trasplante autólogo; para ello se prefiere cambiar de línea en vez de prolongar el mismo tratamiento con más ciclos. Las estrategias de QT con inhibidores del punto de control inmunitario probablemente sean la mejor 2ª línea, aunque estudios de costo-efectividad deben aclarar su beneficio frente a utilizarlas posteriormente, antes del trasplante. Debe considerarse consolidación con Brentuximab en pacientes con 2 o más factores de riesgo, especialmente si llegaron al trasplante autólogo sin remisión metabólica completa en PET-CT. Tras recaída posterior al trasplante autólogo deben preferirse nuevas drogas y derivarse a centros capaces de realizar trasplante alogénico. La indicación de trasplante alogénico tras RC con inhibidores del punto de control inmunitario debe discutirse individualmente. En personas no candidatas a trasplante o con recaída posterior al alogénico deben preferirse tratamientos basados en inhibidores del punto de control inmunitario."
+  },
+  {
+   "heading": "10.TAREAS A DESARROLLAR COMO MÉDICOS DEDICADOS A TRATAR EL LINFOMA DE HODGKIN",
+   "content": "Se plantea un registro MINSAL obligatorio para conocer la epidemiología, la etapa al diagnóstico, los tratamientos recibidos, el acceso a inmunoterapia y trasplante, y la supervivencia global. Debe facilitarse el acceso oportuno a criopreservación de óvulos, embriones o espermatozoides. También se propone asegurar técnicas de inmunohistoquímica e implementar una tinción básica uniforme en Chile, mejorar el acceso oportuno a inmunoterapia y aumentar los centros de trasplante de progenitores hematopoyéticos."
+  },
+  {
+   "heading": "12. ANEXOS",
+   "content": "El Anexo I contiene una tabla que resume los resultados de algunos estudios fase II de segunda línea, con los regímenes, sus porcentajes de RMC y SLP, los momentos de evaluación, los resultados de grupos trasplantados cuando corresponden y las referencias."
+  },
+  {
+   "heading": "Anexo II. Resumen de los esquemas de tratamiento:",
+   "content": "El esquema secuencial utiliza Br 1,2 mg/Kg día 1,8 y 15, c/4 sem x 2; si PET(+), continúa con ICEaum x 2 ciclos. ICEaum incluye Ifosfamida 5.000/m2 día 1-2 en infusión 24 hrs, Mesna 5.000/m2, carboplatino AUC 5 día 3 y etopósido 200/m2 c/12 x 3 dosis día 1. Una combinación concomitante consiste en Br 1,8 mg/kg día 1 más Benda 90 mg/m2 día 1-2, c/3 sem. Otra administra Br 1,8 mg/kg día 1 más Nivo 3 mg/Kg día 1, c/3 sem. El esquema secuencial con Nivo emplea 240 mg c/2 sem x 6 ciclos y, si PET(+), añade ICE x 2 ciclos. La combinación concomitante con Pembro utiliza 200 mg día 1, gemcitabina 1.000 mg/m2 día 1 y 8, vinorelbina 20 mg/m2 día 1 y 8 y doxorrubicina liposomal 15 mg/m2 día 1 y 8, c/3 sem."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

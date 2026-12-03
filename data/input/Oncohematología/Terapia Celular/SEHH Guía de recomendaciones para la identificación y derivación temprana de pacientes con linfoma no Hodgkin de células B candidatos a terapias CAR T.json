@@ -1,0 +1,3651 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Guía de recomendaciones para la identificación y derivación temprana de pacientes con linfoma no Hodgkin de células B candidatos a terapias CAR-T",
+  "organization": "Sociedad Española de Hematología y Hemoterapia",
+  "doi": null,
+  "authors": [
+   {
+    "name": "Mariana Bastos Oreiro",
+    "role": "Miembro del Grupo de Trabajo CORE y coordinadora del Subcomité de Linfomas Agresivos del Grupo Español de Linfoma y Trasplantes de Médula Ósea (GELTAMO)",
+    "affiliation": "Hospital General Universitario Gregorio Marañón, Madrid"
+   },
+   {
+    "name": "Leyre Bento de Miguel",
+    "role": "Miembro del Grupo de Trabajo CORE y secretaria de la Junta Directiva del Grupo Español de Trasplante Hematopoyético y Terapia Celular (GETH-TC)",
+    "affiliation": "Hospital Universitario Son Espases, Palma de Mallorca"
+   },
+   {
+    "name": "Armando López-Guillermo",
+    "role": "Miembro del Grupo de Trabajo CORE y presidente del Comité Científico del GELTAMO",
+    "affiliation": "Hospital Clínic de Barcelona"
+   },
+   {
+    "name": "Alejandro Martín García-Sancho",
+    "role": "Miembro del Grupo de Trabajo CORE y vicepresidente de la Fundación GELTAMO",
+    "affiliation": "Hospital Universitario de Salamanca"
+   },
+   {
+    "name": "María Victoria Mateos Manteca",
+    "role": "Miembro del Grupo de Trabajo CORE y presidenta de la Sociedad Española de Hematología y Hemoterapia (SEHH)",
+    "affiliation": "Hospital Universitario de Salamanca"
+   },
+   {
+    "name": "Víctor Noriega Concepción",
+    "role": "Miembro del Grupo de Trabajo CORE",
+    "affiliation": "Complejo Hospitalario Universitario A Coruña"
+   },
+   {
+    "name": "José Antonio Pérez Simón",
+    "role": "Miembro del Grupo de Trabajo CORE",
+    "affiliation": "Hospital Universitario Virgen del Rocío, Sevilla"
+   },
+   {
+    "name": "Juan Manuel Sancho Cía",
+    "role": "Miembro del Grupo de Trabajo CORE y coordinador del Subcomité de Linfomas Indolentes del GELTAMO",
+    "affiliation": "Hospital Universitario Germans Trias i Pujol, Instituto Catalán de Oncología, Barcelona"
+   },
+   {
+    "name": "Anna Sureda Balari",
+    "role": "Miembro del Grupo de Trabajo CORE",
+    "affiliation": "Hospital Universitario Duran i Reynals, Instituto Catalán de Oncología, Barcelona"
+   }
+  ],
+  "year": 2024,
+  "version": null,
+  "language": "es",
+  "audience": "clinician",
+  "specialty": "Hematología y hemoterapia",
+  "jurisdiction": "España",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "Documento de consenso del proyecto IDEaL que propone mejoras para reconocer, seleccionar y derivar precozmente a pacientes con linfoma no Hodgkin de células B que puedan recibir terapias CAR-T en el Sistema Nacional de Salud. Combina recomendaciones generales sobre coordinación entre centros y valoración de candidatos con orientaciones específicas para linfomas B de células grandes, linfoma de células del manto y linfoma folicular. Describe las indicaciones autorizadas y financiadas, los criterios de selección, la identificación del alto riesgo y la planificación consensuada de los tratamientos previos a CAR-T, sin centrar su alcance en la aféresis, la infusión, el manejo de acontecimientos adversos o el seguimiento posterior.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Linfoma no Hodgkin de células B",
+   "Linfoma B de células grandes",
+   "Linfoma B difuso de células grandes",
+   "Linfoma de células B de alto grado",
+   "Linfoma B primario mediastínico",
+   "Linfoma folicular transformado a LBDCG",
+   "Linfoma B de alto grado doble hit",
+   "Linfoma B de alto grado not otherwise specified (NOS)",
+   "Linfoma de células del manto",
+   "LCM blastoide/pleomórfico",
+   "LCM clásico",
+   "Linfoma folicular",
+   "Linfoma folicular de grado 3B"
+  ],
+  "care_settings": [
+   "Hospitales del Sistema Nacional de Salud",
+   "Centros cualificados para administrar terapias CAR-T",
+   "Centros derivadores no cualificados para administrar terapias CAR-T",
+   "Comités multidisciplinarios hospitalarios, regionales y nacionales"
+  ],
+  "target_population": [
+   "Pacientes con linfoma no Hodgkin de células B en recaída o refractario potencialmente candidatos a terapias CAR-T",
+   "Pacientes con linfoma B de células grandes de alto riesgo al diagnóstico o durante la evolución",
+   "Pacientes con linfoma folicular transformado",
+   "Pacientes con linfoma de células del manto, incluidos aquellos de alto riesgo o con progresión tras iBTK",
+   "Pacientes con linfoma folicular de alto riesgo y recaídas sucesivas",
+   "Adultos con edad ≥ 18 años que cumplen los criterios de los protocolos de utilización de CAR-T"
+  ],
+  "therapeutic_areas": [
+   "Terapias CAR-T",
+   "Terapia preaféresis",
+   "Terapia puente",
+   "Quimioterapia linfodepletora",
+   "Inmunoquimioterapia",
+   "Quimioterapia de rescate basada en platino",
+   "Quimioterapia de baja intensidad",
+   "Inmunoterapia",
+   "Inmunomoduladores",
+   "Esteroides",
+   "Radioterapia",
+   "Trasplante autólogo de progenitores hematopoyéticos",
+   "Anticuerpos monoclonales anti-CD20",
+   "Anticuerpos monoclonales anti-CD19",
+   "Anticuerpos monoclonales biespecíficos",
+   "Inhibidores de la tirosina cinasa de Bruton",
+   "Inhibidores de PI3K"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Alteración de la funcionalidad de las células T y depleción linfocitaria prolongada",
+    "associated_therapies": [
+     "bendamustina"
+    ],
+    "incidence": null,
+    "recognition": [
+     "La evidencia citada describe un deterioro de la función de las células T y una depleción linfocitaria que puede persistir más de 2 años.",
+     "Los pacientes previamente tratados con bendamustina presentan recuentos inferiores de linfocitos y plaquetas en la aféresis; estos hallazgos se han asociado con peores resultados posteriores con CAR-T."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Se considera importante recordar a los especialistas en linfoma el posible impacto negativo de bendamustina antes de CAR-T en pacientes que puedan ser candidatos a esta terapia."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [],
+  "infection_management": []
+ },
+ "therapies_index": [
+  {
+   "name": "CAR-T",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "Los linfocitos obtenidos por aféresis se modifican genéticamente para reconocer de forma específica un antígeno tumoral.",
+   "approved_indications": [
+    "La EMA ha autorizado terapias de esta modalidad para LBDCG, LBAG, LBPM, LCM, LF y LF3B; las indicaciones concretas dependen del producto."
+   ],
+   "administration": "El proceso comprende aféresis, fabricación celular, quimioterapia linfodepletora e infusión. Pueden requerirse tratamientos preaféresis y terapia puente.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Antes de la infusión, reevaluar la enfermedad y la situación clínica.",
+    "Después de la infusión, mantener vigilancia estrecha para detectar efectos adversos."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "tisagenlecleucel",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Autorizado por la EMA para adultos con LBDCG en recaída o refractario después de 2 o más líneas de tratamiento sistémico; esta indicación está financiada por el SNS.",
+    "Autorizado por la EMA para adultos con LF en recaída o refractario después de 2 o más líneas de tratamiento sistémico; esta indicación no está financiada por el SNS."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10",
+    "path_13",
+    "path_25"
+   ]
+  },
+  {
+   "name": "axicabtagén ciloleucel",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Autorizado por la EMA y financiado por el SNS para LBDCG y LBAG refractarios a la inmunoquimioterapia de primera línea o con recaída en los 12 meses siguientes a su finalización.",
+    "Autorizado por la EMA y financiado por el SNS para LBDCG y LBPM en recaída o refractarios después de 2 o más líneas de tratamiento sistémico.",
+    "Autorizado por la EMA para LF en recaída o refractario después de 3 o más líneas de tratamiento sistémico; el SNS financia esta indicación en pacientes POD24."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05",
+    "path_06",
+    "path_10",
+    "path_11",
+    "path_13",
+    "path_26"
+   ]
+  },
+  {
+   "name": "brexucabtagén autoleucel",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Autorizado por la EMA y financiado por el SNS para LCM en recaída o refractario después de 2 o más líneas de tratamiento sistémico, incluido un iBTK."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_20"
+   ]
+  },
+  {
+   "name": "lisocabtagén maraleucel",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Autorizado por la EMA para LBDCG, LBAG, LBPM y LF3B refractarios a la inmunoquimioterapia de primera línea o con recaída en los 12 meses siguientes a su finalización; esta indicación no está financiada por el SNS.",
+    "Autorizado por la EMA para LBDCG, LBPM y LF3B en recaída o refractarios después de 2 o más líneas de tratamiento sistémico; esta indicación no está financiada por el SNS."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05",
+    "path_06",
+    "path_07",
+    "path_08",
+    "path_10",
+    "path_11",
+    "path_12"
+   ]
+  },
+  {
+   "name": "R-CHOP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "ciclofosfamida",
+    "doxorubicina",
+    "vincristina",
+    "prednisona"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_04"
+   ]
+  },
+  {
+   "name": "R-DHAP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "dexametasona",
+    "citarabina",
+    "cisplatino"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "El esquema descrito incorpora citarabina a dosis altas.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_14"
+   ]
+  },
+  {
+   "name": "R-GDP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "gemcitabina",
+    "dexametasona",
+    "cisplatino"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_14"
+   ]
+  },
+  {
+   "name": "R-ICE",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "ifosfamida",
+    "carboplatino",
+    "etopósido"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_14"
+   ]
+  },
+  {
+   "name": "VR-CAP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "bortezomib",
+    "ciclofosfamida",
+    "doxorubicina",
+    "prednisona"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15"
+   ]
+  },
+  {
+   "name": "R-CHOP alternado con citarabina a dosis altas (como R-DHAP)",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "ciclofosfamida",
+    "doxorubicina",
+    "vincristina",
+    "prednisona",
+    "dexametasona",
+    "citarabina",
+    "cisplatino"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Alternancia de R-CHOP con un esquema que contiene citarabina a dosis altas, como R-DHAP.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "bendamustina con rituximab",
+   "type": "regimen",
+   "components": [
+    "bendamustina",
+    "rituximab"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15"
+   ]
+  },
+  {
+   "name": "polatuzumab vedotina en combinación con rituximab con o sin bendamustina",
+   "type": "regimen",
+   "components": [
+    "polatuzumab vedotina",
+    "rituximab",
+    "bendamustina"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "La combinación incluye polatuzumab vedotina y rituximab; bendamustina es opcional.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_14"
+   ]
+  },
+  {
+   "name": "rituximab/lenalidomida",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "lenalidomida"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_24"
+   ]
+  },
+  {
+   "name": "rituximab",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Se menciona su utilización como mantenimiento en LCM.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_17"
+   ]
+  },
+  {
+   "name": "ciclofosfamida",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "doxorubicina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vincristina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "prednisona",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "dexametasona",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "citarabina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Se describe su empleo a dosis altas en esquemas para LCM y en R-DHAP.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cisplatino",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "gemcitabina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ifosfamida",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "carboplatino",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "etopósido",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "bortezomib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "bendamustina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "La exposición previa se ha asociado con recuentos inferiores de linfocitos y plaquetas en la aféresis y con peores resultados posteriores de CAR-T.",
+    "Puede deteriorar la función de las células T y producir depleción linfocitaria prolongada durante más de 2 años.",
+    "La menor eficacia posterior de CAR-T podría relacionarse con una fabricación celular subóptima y con la toxicidad de bendamustina.",
+    "También se ha comunicado un posible efecto desfavorable sobre la eficacia de CAR-T en LCM y LF."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "polatuzumab vedotina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "lenalidomida",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ibrutinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Se identifica como iBTK.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "En el algoritmo de LCM, reestadificar a todos los pacientes dentro de las 8-12 semanas posteriores al inicio de ibrutinib.",
+    "Adelantar la reestadificación con carácter urgente si preocupa una respuesta subóptima o una progresión.",
+    "Si existe EE a las 8 semanas, revisar el beneficio de iBTK."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "pirtobrutinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "La referencia citada aborda su uso en monoterapia en adultos con LCM en recaída o refractario previamente tratados con un inhibidor de la tirosina quinasa de Bruton (BTK).",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "mosunetuzumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Se describe como un anticuerpo biespecífico.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_25"
+   ]
+  },
+  {
+   "name": "iBTK",
+   "type": "other",
+   "components": [],
+   "mechanism": "Inhibición de la tirosina cinasa de Bruton.",
+   "approved_indications": [],
+   "administration": "En LCM, se recomienda consensuar con el centro CAR-T la continuación de iBTK como terapia puente.",
+   "key_toxicities": [],
+   "monitoring": [
+    "En el algoritmo de LCM, revisar el beneficio del tratamiento si persiste EE a las 8 semanas."
+   ],
+   "pathway_refs": [
+    "path_18",
+    "path_19",
+    "path_21"
+   ]
+  },
+  {
+   "name": "inhibidores de PI3K",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_25"
+   ]
+  },
+  {
+   "name": "anticuerpo monoclonal anti-CD20",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Se menciona como mantenimiento tras la inmunoquimioterapia de primera línea en LF.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "anticuerpos monoclonales anti-CD19",
+   "type": "other",
+   "components": [],
+   "mechanism": "Se describen como tratamientos dirigidos a CD19.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Su empleo en la secuencia previa a CAR-T requiere una valoración cuidadosa por la posible interferencia entre tratamientos dirigidos al mismo antígeno, que podría comprometer la eficacia de CAR-T."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "anticuerpos monoclonales biespecíficos",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "antraciclinas",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "agente alquilante",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "esteroides",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "inmunomoduladores",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "inmunoterapia",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "inmunoquimioterapia",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_22",
+    "path_24"
+   ]
+  },
+  {
+   "name": "quimioterapia",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "quimioterapia de rescate basada en platino",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "En el abordaje tradicional de segunda línea de LBDCG, se sigue de auto-TPH cuando se obtiene una respuesta y el paciente es candidato al trasplante.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "quimioterapia de baja intensidad",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "En LCM se recomienda como posibilidad de terapia puente, de acuerdo con el centro CAR-T.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_21"
+   ]
+  },
+  {
+   "name": "radioterapia",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Puede emplearse antes de la linfodepleción, especialmente ante enfermedad localizada o síntomas compresivos. Su utilización como terapia puente debe consensuarse con el centro CAR-T.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03",
+    "path_14"
+   ]
+  },
+  {
+   "name": "terapia preaféresis",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Puede administrarse antes de la aféresis para estabilizar al paciente, controlar síntomas y efectos de la masa tumoral, y evitar disfunción orgánica o deterioro funcional por el tumor. Debe individualizarse y consensuarse entre los centros infusor y derivador; no existe evidencia sobre el beneficio de utilizarla o no.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "terapia puente",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Puede administrarse después de la aféresis, durante la fabricación de CAR-T y antes de su infusión, para controlar síntomas y progresión y preservar la elegibilidad. No hay un régimen ideal establecido por estudios pivotales. La elección debe individualizarse según carga tumoral, tratamientos previos y tiempo previsto hasta la infusión, y consensuarse entre los centros infusor y derivador.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "quimioterapia linfodepletora",
+   "type": "other",
+   "components": [],
+   "mechanism": "Favorece la expansión posterior de CAR-T.",
+   "approved_indications": [],
+   "administration": "Se administra en los días anteriores a la infusión de CAR-T, después de reevaluar al paciente.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "aféresis",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Tras aprobar CAR-T, se programa la recogida de linfocitos del paciente para enviarlos a la planta de fabricación.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "infusión",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "La administración de CAR-T tiene lugar después de la quimioterapia linfodepletora.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Mantener vigilancia estrecha tras administrar CAR-T para detectar posibles efectos adversos."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "trasplante de progenitores hematopoyéticos",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "auto-TPH",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "En LBDCG, forma parte del tratamiento tradicional de segunda línea tras respuesta a quimioterapia de rescate basada en platino. En LCM se describe como posible consolidación de primera línea; en LF puede complementar el tratamiento de segunda línea en algunos casos.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_16",
+    "path_24"
+   ]
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Es fundamental que los especialistas responsables de pacientes con linfoma no Hodgkin de células B (LNH-B) conozcan en profundidad la identificación y valoración de candidatos a CAR-T, así como las indicaciones autorizadas en Europa y financiadas en España. La formación y la actualización de información deberían organizarse regionalmente y mantenerse de forma continuada.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "linfoma no Hodgkin de células B",
+   "source_heading": "Recomendaciones generales",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Debe reforzarse la información que reciben los especialistas acerca de la autorización de las terapias CAR-T y del circuito de derivación de pacientes.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Una mejor información debe contribuir a agilizar ambos procesos.",
+   "condition": null,
+   "source_heading": "Recomendaciones generales",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "La elección de pacientes con LNH-B candidatos a CAR-T debe acordarse en una sesión clínica, grupo de trabajo o comité hospitalario, regional o nacional, y no decidirse individualmente.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "linfoma no Hodgkin de células B",
+   "source_heading": "Recomendaciones generales",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Cuando existan dudas sobre si un paciente cumple los criterios de selección o los requisitos establecidos por el ministerio para recibir CAR-T, se recomienda que el especialista del centro derivador consulte con un centro infusor para valorar el caso individualmente según la evidencia disponible.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Recomendaciones generales",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Los centros sin comité de linfomas deberían considerar la consulta temprana con su centro de referencia CAR-T, incluso antes de que el paciente reúna todos los criterios de la indicación, para acordar la secuencia terapéutica.",
+   "context": "Esta actuación tiene especial importancia en pacientes con alto riesgo de recaída o enfermedad refractaria que puedan ser candidatos a CAR-T.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Permite consensuar anticipadamente la secuencia de tratamiento.",
+   "condition": null,
+   "source_heading": "Recomendaciones generales",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Se recomienda acordar entre el centro derivador y el infusor los tratamientos que se administrarán antes y después de la aféresis.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Recomendaciones generales",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "En pacientes remitidos desde centros sin comité de linfomas, se recomienda la revisión de la biopsia y de la PET/TC por los profesionales correspondientes del centro infusor: hematopatólogo, radiólogo o especialista en medicina nuclear. Esta revisión no debe demorar la derivación.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Recomendaciones generales",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Los centros deben contar con apoyo administrativo adecuado para tramitar la derivación de pacientes.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Recomendaciones generales",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Debe asegurarse un acceso equitativo a CAR-T con independencia del centro o de la comunidad autónoma.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Recomendaciones generales",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "Es importante recordar a los especialistas en linfoma que la exposición a bendamustina antes de CAR-T puede tener un efecto desfavorable en pacientes potencialmente candidatos a esta terapia.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": null,
+   "source_heading": "Recomendaciones generales",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "En pacientes identificados como de alto riesgo al diagnóstico y que reciben primera línea, se recomienda prever que podrían necesitar CAR-T posteriormente.",
+   "context": "Las recomendaciones del apartado abarcan LBDCG, LBAG, LBPM y LF transformado.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma B de células grandes",
+   "source_heading": "Recomendaciones específicas para linfoma B de células grandes",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Se recomienda que la evaluación al diagnóstico y tras la primera línea incluya el informe histológico, Inmunohistoquímica (IHC), estudio citogenético con hibridación in situ fluorescente (FISH) para MYC y BCL2, PET/TC basal y PET/TC final.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma B de células grandes",
+   "source_heading": "Recomendaciones específicas para linfoma B de células grandes",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Si se sospecha clínicamente progresión durante la primera línea, se recomienda efectuar una PET/TC en ese momento.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma B de células grandes",
+   "source_heading": "Recomendaciones específicas para linfoma B de células grandes",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Debe clasificarse como de alto riesgo al diagnóstico a quien presente alguna de estas características: linfoma B de célula grande con R-IPI ≥ 3, linfoma B de alto grado doble hit o linfoma B de alto grado not otherwise specified (NOS).",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma B de células grandes",
+   "source_heading": "Recomendaciones específicas para linfoma B de células grandes",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Durante la evolución del LBDCG, debe considerarse de alto riesgo al paciente refractario o que presente una recaída precoz dentro del año.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "linfoma B difuso de células grandes",
+   "source_heading": "Recomendaciones específicas para linfoma B de células grandes",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Se recomienda obtener una biopsia siempre que sea posible. Es obligatoria cuando haya existido una respuesta completa previa o cuando, en un paciente refractario, la progresión aparezca en una localización distinta de la biopsiada anteriormente.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma B de células grandes",
+   "source_heading": "Recomendaciones específicas para linfoma B de células grandes",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "En pacientes con LF transformado que hayan recibido varias líneas antes de la transformación, se recomienda no reutilizar las líneas terapéuticas ya administradas en la fase pretransformación.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "LF transformado",
+   "source_heading": "Recomendaciones específicas para linfoma B de células grandes",
+   "condition_ref": "cond_04"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "En el LF transformado, es recomendable plantear la derivación para CAR-T de manera equivalente al LBDCG. Se recomienda contactar con el centro CAR-T desde que se identifica la transformación para acordar el manejo terapéutico.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "LF transformado",
+   "source_heading": "Recomendaciones específicas para linfoma B de células grandes",
+   "condition_ref": "cond_04"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Se recomienda acordar con el centro CAR-T toda terapia puente, incluida la radioterapia local.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "La radioterapia local puede contribuir al control de la enfermedad y evitar toxicidades sistémicas.",
+   "condition": "Linfoma B de células grandes",
+   "source_heading": "Recomendaciones específicas para linfoma B de células grandes",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "Para reconocer a los pacientes de alto riesgo, se recomienda realizar al diagnóstico y en cada recaída una evaluación morfológica de sangre periférica y aspirado de médula ósea, informe histológico, Inmunohistoquímica (IHC) y estudio citogenético y molecular que incluya la detección de mutaciones TP53.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma de células del manto",
+   "source_heading": "Recomendaciones específicas para linfoma de células de manto",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "En la primera recaída del LCM, debe considerarse de alto riesgo a quien reúna alguna de estas características: Ki67 ≥ 30%; TP53 mutado mediante next generation sequencing –NGS–, deleción mediante hibridación in situ fluorescente –FISH– o sobreexpresión > 50% por IHC; masa bulky ≥ 5 cm; morfología blastoide/pleomórfica; Mantle Cell Lymphoma International Prognostic Index (MIPI) de alto riesgo; o progresión precoz en menos de 24 meses (POD24).",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma de células del manto",
+   "source_heading": "Recomendaciones específicas para linfoma de células de manto",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "En pacientes de alto riesgo, se recomienda contactar con el centro CAR-T antes de iniciar la segunda línea y realizar evaluaciones estrechas cada 2 o 3 meses. Si la revaluación del tratamiento muestra respuesta parcial, efectuar controles mensuales o bimensuales.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma de células del manto",
+   "source_heading": "Recomendaciones específicas para linfoma de células de manto",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "En pacientes no clasificados como de alto riesgo, se recomienda contactar con el centro CAR-T cuando se detecte la segunda recaída.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma de células del manto",
+   "source_heading": "Recomendaciones específicas para linfoma de células de manto",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Como terapia puente, se recomienda continuar el iBTK o emplear quimioterapia de baja intensidad, previo acuerdo con el centro CAR-T.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma de células del manto",
+   "source_heading": "Recomendaciones específicas para linfoma de células de manto",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "Se recomienda que las evaluaciones al diagnóstico y tras la segunda y la tercera línea incluyan informe histológico y Ki67, estudio de mutación/deleción de TP53 o valoración de TP53 por IHC, PET/TC pretratamiento y PET/TC final.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma de células del manto",
+   "source_heading": "Recomendaciones específicas para linfoma de células de manto",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "Se consideran de alto riesgo los pacientes con LF que presenten alguna de estas circunstancias: progresión en los dos primeros años (POD-24), segunda respuesta o respuestas posteriores de corta duración, Follicular Lymphoma International Prognostic Index (FLIPI) de alto riesgo o evidencia de transformación histológica.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma folicular",
+   "source_heading": "Recomendaciones específicas para linfoma folicular",
+   "condition_ref": "cond_06"
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "En pacientes de alto riesgo, se recomienda considerar el contacto con el centro CAR-T desde la segunda recaída.",
+   "context": "La guía señala que no hay un tratamiento estándar para el LF en recaída/refractariedad.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma folicular",
+   "source_heading": "Recomendaciones específicas para linfoma folicular",
+   "condition_ref": "cond_06"
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "Se recomienda obtener una biopsia después de cada recaída para descartar transformación histológica y realizar tomografía por emisión de positrones/tomografía computarizada para evaluar la respuesta a cada línea terapéutica.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Linfoma folicular",
+   "source_heading": "Recomendaciones específicas para linfoma folicular",
+   "condition_ref": "cond_06"
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": []
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Linfoma B difuso de células grandes",
+   "synonyms": [
+    "LBDCG"
+   ],
+   "description": "Neoplasia incluida entre los linfomas B de células grandes. Su morfología muestra infiltración difusa por células medianas o grandes, con nucléolos prominentes y citoplasma abundante, que distorsiona y elimina la arquitectura ganglionar.",
+   "epidemiology": "Representa entre el 25 y el 40% de los LNH y es la variedad más frecuente de este grupo en adultos. El máximo de incidencia se sitúa en la década de los 60 años. Los estudios poblacionales citados sitúan la mediana de edad al diagnóstico en 66 años y señalan que casi el 30% se diagnostica con una edad superior a los 75 años. En España, la mediana de edad es de 69 años y el 60% son mayores de 65 años.",
+   "clinical_presentation": "Suele manifestarse mediante una masa de crecimiento rápido, localizada en uno o varios territorios ganglionares o extraganglionares.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Evaluación clínica",
+     "purpose": "Integrar los hallazgos clínicos en el diagnóstico.",
+     "when_indicated": "Durante el estudio diagnóstico.",
+     "interpretation": null
+    },
+    {
+     "test": "Biopsia por escisión de un ganglio linfático",
+     "purpose": "Obtener tejido para confirmar el diagnóstico y establecer el tipo histológico.",
+     "when_indicated": "Es el procedimiento diagnóstico preferido ante un ganglio aumentado de tamaño y sospechoso por la exploración y las imágenes.",
+     "interpretation": "La evaluación morfológica puede mostrar infiltración difusa de células medianas o grandes que borra la arquitectura ganglionar."
+    },
+    {
+     "test": "Biopsia con aguja gruesa (BAG)",
+     "purpose": "Obtener una muestra diagnóstica.",
+     "when_indicated": "Si la biopsia por escisión no puede realizarse.",
+     "interpretation": null
+    },
+    {
+     "test": "Inmunohistoquímica (IHC)",
+     "purpose": "Caracterizar el inmunofenotipo tumoral y complementar el informe histológico.",
+     "when_indicated": "La guía la incluye entre las pruebas recomendadas al diagnóstico y tras la primera línea de tratamiento.",
+     "interpretation": "Las células suelen expresar CD19, CD20, CD22, CD79a y CD45."
+    },
+    {
+     "test": "Análisis citogenético convencional e hibridación in situ fluorescente (FISH)",
+     "purpose": "Evaluar alteraciones citogenéticas, incluyendo MYC y BCL2, e identificar enfermedad de alto riesgo.",
+     "when_indicated": "En el estudio diagnóstico; la evaluación con FISH para MYC y BCL2 se incluye entre las pruebas recomendadas al diagnóstico y tras la primera línea.",
+     "interpretation": "Los reordenamientos de MYC y BCL2 identifican el linfoma de alto grado doble hit, considerado de alto riesgo."
+    },
+    {
+     "test": "Pruebas de diagnóstico molecular",
+     "purpose": "Investigar mutaciones genéticas y alteraciones del número de copias dentro del estudio diagnóstico integrado.",
+     "when_indicated": "Pueden formar parte de la evaluación diagnóstica completa.",
+     "interpretation": null
+    },
+    {
+     "test": "PET/TC",
+     "purpose": "Localizar la enfermedad, seleccionar el área de mayor captación para biopsia y evaluar la respuesta.",
+     "when_indicated": "Debe emplearse para orientar la biopsia. Se recomienda una exploración basal y otra final; si se sospecha progresión clínica durante la primera línea, se recomienda realizarla en ese momento.",
+     "interpretation": "Las localizaciones con mayor captación pueden corresponder a enfermedad más agresiva."
+    },
+    {
+     "test": "Nueva biopsia",
+     "purpose": "Confirmar histológicamente la enfermedad refractaria o la recaída.",
+     "when_indicated": "Se recomienda siempre que sea factible y es obligatoria si hubo respuesta completa previa o si, en un paciente refractario, la progresión aparece en un área distinta de la biopsiada previamente.",
+     "interpretation": "Si una nueva biopsia no es segura, los criterios de selección para tercera línea exigen comprobar progresión en lugares con enfermedad activa previamente documentada."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD19",
+     "expected_result": "Expresión habitual.",
+     "clinical_significance": "Forma parte del perfil de antígenos pan-células B descrito."
+    },
+    {
+     "marker": "CD20",
+     "expected_result": "Expresión habitual.",
+     "clinical_significance": "Forma parte del perfil de antígenos pan-células B; los criterios de selección para CAR-T contemplan una excepción al tratamiento previo anti-CD20 cuando el tumor es CD20 negativo."
+    },
+    {
+     "marker": "CD22",
+     "expected_result": "Expresión habitual.",
+     "clinical_significance": "Forma parte del perfil de antígenos pan-células B descrito."
+    },
+    {
+     "marker": "CD79a",
+     "expected_result": "Expresión habitual.",
+     "clinical_significance": "Forma parte del perfil de antígenos pan-células B descrito."
+    },
+    {
+     "marker": "CD45",
+     "expected_result": "Expresión habitual.",
+     "clinical_significance": "Se incluye entre los antígenos habitualmente expresados por las células tumorales."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "MYC",
+     "technique": "FISH",
+     "clinical_significance": "Su reordenamiento junto con BCL2 caracteriza el linfoma de alto grado doble hit y se considera un criterio de alto riesgo."
+    },
+    {
+     "marker": "BCL2",
+     "technique": "FISH",
+     "clinical_significance": "Su reordenamiento junto con MYC caracteriza el linfoma de alto grado doble hit y se considera un criterio de alto riesgo."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "IPI",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo",
+       "criteria": "IPI ≥ 3.",
+       "expected_outcome": "El apartado de antecedentes lo recoge entre los criterios empleados para identificar pacientes con resultados desfavorables con la primera línea."
+      }
+     ],
+     "interpretation": null
+    },
+    {
+     "name": "R-IPI",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo al diagnóstico",
+       "criteria": "R-IPI ≥ 3.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Las recomendaciones específicas y el algoritmo utilizan R-IPI ≥ 3, mientras que el apartado de antecedentes menciona IPI ≥ 3."
+    },
+    {
+     "name": "Criterios de alto riesgo al diagnóstico",
+     "components": [
+      "R-IPI ≥ 3",
+      "Linfoma B de alto grado doble hit",
+      "Linfoma B de alto grado not otherwise specified (NOS)"
+     ],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo",
+       "criteria": "Presentar alguna de las características enumeradas.",
+       "expected_outcome": "Se recomienda anticipar una posible necesidad futura de CAR-T."
+      }
+     ],
+     "interpretation": null
+    },
+    {
+     "name": "Criterios de alto riesgo en la evolución",
+     "components": [
+      "Recaída precoz dentro del año",
+      "Enfermedad refractaria"
+     ],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo",
+       "criteria": "Presentar alguna de las características enumeradas.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Entre un 30 y un 50% de los pacientes presentan refractariedad o recaída después de una primera línea con R-CHOP."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Se recomienda PET/TC al finalizar la primera línea y durante esta si aparece sospecha clínica de progresión.",
+    "recommended_tests": [
+     "Informe del tipo histológico.",
+     "Inmunohistoquímica (IHC).",
+     "Evaluación citogenética con FISH para MYC y BCL2.",
+     "PET/TC basal y final.",
+     "Biopsia siempre que sea posible; obligatoria tras una respuesta completa previa o ante progresión en una localización distinta de la biopsiada."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "Linfoma de células B de alto grado",
+   "synonyms": [
+    "LBAG",
+    "Linfoma B de alto grado"
+   ],
+   "description": "Entidad integrada en el conjunto heterogéneo de linfomas B de células grandes. La guía le aplica las recomendaciones de identificación y derivación formuladas para LBDCG.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "Linfoma B de alto grado doble hit",
+     "distinguishing_features": "La presencia de reordenamientos de MYC y BCL2 se considera un criterio de alto riesgo al diagnóstico."
+    },
+    {
+     "name": "Linfoma B de alto grado not otherwise specified (NOS)",
+     "distinguishing_features": "Se considera una característica de alto riesgo al diagnóstico."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Informe del tipo histológico",
+     "purpose": "Documentar la clasificación histológica.",
+     "when_indicated": "Entre las pruebas recomendadas al diagnóstico y tras la primera línea para los linfomas B de células grandes.",
+     "interpretation": "La selección para CAR-T en segunda línea exige diagnóstico histológico confirmado de LBAG o LBDCG."
+    },
+    {
+     "test": "Inmunohistoquímica (IHC)",
+     "purpose": "Completar la caracterización anatomopatológica.",
+     "when_indicated": "Al diagnóstico y tras la primera línea, según las recomendaciones comunes para linfoma B de células grandes.",
+     "interpretation": null
+    },
+    {
+     "test": "Evaluación citogenética con FISH para MYC y BCL2",
+     "purpose": "Identificar alteraciones relacionadas con alto riesgo.",
+     "when_indicated": "Al diagnóstico y tras la primera línea, según las recomendaciones comunes para linfoma B de células grandes.",
+     "interpretation": "Los reordenamientos de MYC y BCL2 caracterizan el linfoma de alto grado doble hit."
+    },
+    {
+     "test": "PET/TC",
+     "purpose": "Evaluar la enfermedad basal, la respuesta final y una posible progresión.",
+     "when_indicated": "Se recomienda al inicio y al final de la primera línea, y durante esta si se sospecha progresión clínica.",
+     "interpretation": null
+    },
+    {
+     "test": "Biopsia",
+     "purpose": "Confirmar histológicamente la recaída o la progresión.",
+     "when_indicated": "Las recomendaciones comunes indican realizarla siempre que sea posible; es obligatoria tras una respuesta completa previa o si la progresión del paciente refractario aparece en un área diferente de la biopsiada.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYC",
+     "technique": "FISH",
+     "clinical_significance": "El reordenamiento conjunto de MYC y BCL2 define el linfoma de alto grado doble hit, incluido entre las características de alto riesgo."
+    },
+    {
+     "marker": "BCL2",
+     "technique": "FISH",
+     "clinical_significance": "El reordenamiento conjunto de BCL2 y MYC define el linfoma de alto grado doble hit, incluido entre las características de alto riesgo."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "R-IPI",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo al diagnóstico",
+       "criteria": "R-IPI ≥ 3 en linfomas B de célula grande.",
+       "expected_outcome": "Se recomienda prever una posible necesidad futura de CAR-T."
+      }
+     ],
+     "interpretation": null
+    },
+    {
+     "name": "Criterios de alto riesgo al diagnóstico",
+     "components": [
+      "Linfoma B de alto grado doble hit",
+      "Linfoma B de alto grado not otherwise specified (NOS)"
+     ],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo",
+       "criteria": "Presentar alguna de estas características.",
+       "expected_outcome": "Se recomienda prever una posible necesidad futura de CAR-T."
+      }
+     ],
+     "interpretation": null
+    }
+   ],
+   "follow_up": {
+    "schedule": "Las recomendaciones comunes incluyen evaluación al finalizar la primera línea y PET/TC durante el tratamiento si existe sospecha clínica de progresión.",
+    "recommended_tests": [
+     "Informe del tipo histológico.",
+     "Inmunohistoquímica (IHC).",
+     "Evaluación citogenética con FISH para MYC y BCL2.",
+     "PET/TC basal y final.",
+     "Biopsia de confirmación de recaída o progresión conforme a las indicaciones comunes para linfoma B de células grandes."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "Linfoma B primario mediastínico",
+   "synonyms": [
+    "LBPM",
+    "Linfoma B de células grandes primario mediastínico"
+   ],
+   "description": "Entidad incluida entre los linfomas B de células grandes. Las recomendaciones de la guía sobre identificación y derivación en LBDCG también se aplican a este linfoma.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Informe del tipo histológico",
+     "purpose": "Confirmar el diagnóstico histológico.",
+     "when_indicated": "Al diagnóstico y dentro de la evaluación tras la primera línea recomendada para los linfomas B de células grandes.",
+     "interpretation": "Los criterios de tercera línea para axicabtagén ciloleucel incluyen el diagnóstico histológico confirmado de LBPM."
+    },
+    {
+     "test": "Inmunohistoquímica (IHC)",
+     "purpose": "Completar la caracterización anatomopatológica.",
+     "when_indicated": "Al diagnóstico y tras la primera línea, dentro de las recomendaciones comunes.",
+     "interpretation": null
+    },
+    {
+     "test": "Evaluación citogenética con FISH para MYC y BCL2",
+     "purpose": "Completar el estudio citogenético recomendado para los linfomas B de células grandes.",
+     "when_indicated": "Al diagnóstico y tras la primera línea.",
+     "interpretation": null
+    },
+    {
+     "test": "PET/TC",
+     "purpose": "Evaluar la enfermedad y la respuesta al tratamiento.",
+     "when_indicated": "Basal y final; durante la primera línea si se sospecha progresión clínica.",
+     "interpretation": null
+    },
+    {
+     "test": "Nueva biopsia",
+     "purpose": "Confirmar histológicamente la enfermedad refractaria o la recaída.",
+     "when_indicated": "Se recomienda siempre que sea factible y es obligatoria tras respuesta completa previa o ante progresión en un área diferente de la biopsiada en pacientes refractarios.",
+     "interpretation": "En los criterios de tercera línea para axicabtagén ciloleucel se recoge la confirmación de LBPM mediante rebiopsia. Si la nueva biopsia no es segura, debe confirmarse progresión en localizaciones de enfermedad activa previamente documentadas."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "R-IPI",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo al diagnóstico",
+       "criteria": "R-IPI ≥ 3 en linfomas B de célula grande.",
+       "expected_outcome": "Se recomienda anticipar la posible necesidad futura de CAR-T."
+      }
+     ],
+     "interpretation": null
+    }
+   ],
+   "follow_up": {
+    "schedule": "Las recomendaciones comunes incluyen evaluación tras la primera línea y PET/TC durante esta cuando se sospecha progresión clínica.",
+    "recommended_tests": [
+     "Informe del tipo histológico.",
+     "Inmunohistoquímica (IHC).",
+     "Evaluación citogenética con FISH para MYC y BCL2.",
+     "PET/TC basal y final.",
+     "Nueva biopsia de acuerdo con los criterios comunes para recaída o progresión."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "Linfoma folicular transformado a LBDCG",
+   "synonyms": [
+    "LF transformado",
+    "Linfoma folicular transformado"
+   ],
+   "description": "Transformación de LF a LBDCG, descrita como frecuente. Su identificación y derivación para CAR-T deben abordarse como en LBDCG, contactando con el centro CAR-T desde la transformación para acordar la estrategia terapéutica.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Nueva biopsia",
+     "purpose": "Confirmar la transformación de LF a LBDCG y documentar histológicamente la enfermedad.",
+     "when_indicated": "Ante recurrencia o sospecha de transformación; las recomendaciones para linfoma B de células grandes indican biopsiar siempre que sea posible y la consideran obligatoria tras respuesta completa previa o ante progresión en un área distinta de la biopsiada en pacientes refractarios.",
+     "interpretation": "La rebiopsia que confirma LF transformado a LBDCG forma parte de los criterios de selección para CAR-T en tercera línea. Si una nueva biopsia no es segura, debe comprobarse progresión en lugares con enfermedad activa previamente documentada."
+    },
+    {
+     "test": "Biopsia guiada por PET/TC",
+     "purpose": "Dirigir la toma de tejido hacia zonas con SUV elevados para descartar un área de linfoma agresivo.",
+     "when_indicated": "Cuando existen dudas sobre la transformación del LF.",
+     "interpretation": null
+    },
+    {
+     "test": "Informe del tipo histológico",
+     "purpose": "Documentar la histología de la enfermedad transformada.",
+     "when_indicated": "Dentro de las pruebas recomendadas para linfoma B de células grandes al diagnóstico y tras la primera línea.",
+     "interpretation": null
+    },
+    {
+     "test": "Inmunohistoquímica (IHC)",
+     "purpose": "Completar la caracterización anatomopatológica.",
+     "when_indicated": "Dentro de la evaluación recomendada para linfoma B de células grandes.",
+     "interpretation": null
+    },
+    {
+     "test": "Evaluación citogenética con FISH para MYC y BCL2",
+     "purpose": "Completar el estudio citogenético recomendado para linfoma B de células grandes.",
+     "when_indicated": "Al diagnóstico y tras la primera línea en las recomendaciones comunes.",
+     "interpretation": null
+    },
+    {
+     "test": "PET/TC",
+     "purpose": "Evaluar la extensión y la respuesta de la enfermedad.",
+     "when_indicated": "Basal y final; durante la primera línea si se sospecha progresión clínica, conforme a las recomendaciones comunes.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "PET/TC de evaluación de respuesta.",
+     "Biopsia para documentar la histología y confirmar recaída o progresión según las indicaciones para linfoma B de células grandes."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "En pacientes que han recibido varias líneas antes de la transformación, se recomienda no reutilizar en la fase transformada las líneas ya administradas antes de ella."
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "Linfoma de células del manto",
+   "synonyms": [
+    "LCM"
+   ],
+   "description": "Subtipo poco frecuente de LNH de célula B madura, con evolución heterogénea. La mayoría de los casos sigue un curso agresivo, aunque algunos presentan comportamiento indolente. Se describen numerosas alteraciones cromosómicas que contribuyen a la progresión y un pronóstico globalmente desfavorable.",
+   "epidemiology": "Supone del 5 al 7% de los linfomas malignos en Europa occidental, con una incidencia de 1 a 2 por 100.000 personas/año. La edad media es de 65 años y la proporción entre varones y mujeres es de aproximadamente 3:1. En España, la edad media es de 68 años y el 60% son mayores de 65 años.",
+   "clinical_presentation": "Habitualmente presenta adenopatías generalizadas y enfermedad diseminada al diagnóstico, con una evolución clínica desfavorable.",
+   "subtypes": [
+    {
+     "name": "LCM blastoide/pleomórfico",
+     "distinguishing_features": "La morfología blastoide/pleomórfica se incluye entre las características de alto riesgo."
+    },
+    {
+     "name": "LCM clásico",
+     "distinguishing_features": "El algoritmo recomienda diferenciarlo del LCM blastoide/pleomórfico mediante la morfología de sangre periférica o del aspirado de médula ósea."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Examen físico",
+     "purpose": "Formar parte de la evaluación diagnóstica integral.",
+     "when_indicated": "Durante el diagnóstico.",
+     "interpretation": null
+    },
+    {
+     "test": "Biopsia de ganglio linfático",
+     "purpose": "Obtener una muestra quirúrgica para el diagnóstico histológico.",
+     "when_indicated": "Es la muestra diagnóstica preferida. En recaída, el algoritmo propone confirmación por biopsia cuando sea factible.",
+     "interpretation": null
+    },
+    {
+     "test": "Biopsia con aguja gruesa (BAG)",
+     "purpose": "Obtener tejido diagnóstico.",
+     "when_indicated": "Solo debe realizarse si no es posible una biopsia escisional.",
+     "interpretation": null
+    },
+    {
+     "test": "Biopsia de médula ósea",
+     "purpose": "Establecer el diagnóstico en la presentación exclusivamente leucémica y estudiar la médula ósea.",
+     "when_indicated": "Puede ser suficiente cuando la manifestación es únicamente leucémica y se demuestran las características típicas. Debe considerarse biopsia o aspirado de médula ósea en todos los casos por la baja detección mediante PET/TC.",
+     "interpretation": "La suficiencia diagnóstica en la forma exclusivamente leucémica requiere inmunofenotipo compatible, t(11;14)(q13;q32) y sobreexpresión de ciclina."
+    },
+    {
+     "test": "Evaluación morfológica de sangre periférica o aspirado de médula ósea",
+     "purpose": "Caracterizar la morfología y distinguir LCM blastoide/pleomórfico de clásico.",
+     "when_indicated": "Al diagnóstico y en cada recaída.",
+     "interpretation": "La forma blastoide/pleomórfica es una característica de alto riesgo."
+    },
+    {
+     "test": "Informe del tipo histológico",
+     "purpose": "Documentar el diagnóstico y las características histológicas.",
+     "when_indicated": "Al diagnóstico y en cada recaída; también se incluye entre las pruebas al diagnóstico y tras la segunda y la tercera línea.",
+     "interpretation": null
+    },
+    {
+     "test": "Inmunofenotipado e inmunohistoquímica (IHC)",
+     "purpose": "Completar la caracterización diagnóstica y evaluar marcadores de riesgo.",
+     "when_indicated": "Al diagnóstico y en cada recaída; el inmunofenotipado también figura en la reevaluación de pacientes en recaída del algoritmo.",
+     "interpretation": "El inmunofenotipo compatible y la sobreexpresión de ciclina apoyan el diagnóstico en la presentación exclusivamente leucémica."
+    },
+    {
+     "test": "Evaluación citogenética",
+     "purpose": "Detectar alteraciones cromosómicas relevantes para el diagnóstico y la evaluación del riesgo.",
+     "when_indicated": "Al diagnóstico y en cada recaída.",
+     "interpretation": "Se cita t(11;14)(q13;q32) como hallazgo típico y el algoritmo incluye el cariotipo complejo entre las variables de evaluación."
+    },
+    {
+     "test": "Detección de mutaciones TP53 mediante next generation sequencing (NGS)",
+     "purpose": "Identificar alteraciones asociadas con alto riesgo.",
+     "when_indicated": "Al diagnóstico y en cada recaída; TP53 también se incluye en la evaluación tras la segunda y la tercera línea.",
+     "interpretation": "TP53 mutado es una característica de alto riesgo en la primera recaída."
+    },
+    {
+     "test": "FISH para deleción de TP53",
+     "purpose": "Identificar una alteración asociada con alto riesgo.",
+     "when_indicated": "Dentro del estudio de riesgo y de la evaluación de TP53.",
+     "interpretation": "La deleción de TP53 se incluye entre los criterios de alto riesgo."
+    },
+    {
+     "test": "TP53 por IHC",
+     "purpose": "Evaluar la expresión de TP53 como característica de riesgo.",
+     "when_indicated": "En la evaluación inicial y de recaída del algoritmo y entre las pruebas tras la segunda y la tercera línea.",
+     "interpretation": "La sobreexpresión > 50% por IHC se incluye entre los criterios de alto riesgo."
+    },
+    {
+     "test": "Ki67",
+     "purpose": "Medir el índice proliferativo y complementar la evaluación pronóstica.",
+     "when_indicated": "Al diagnóstico, en la recaída y en las pruebas recomendadas tras la segunda y la tercera línea.",
+     "interpretation": "Las recomendaciones consideran Ki67 ≥ 30% como alto riesgo en la primera recaída; el apartado descriptivo utiliza Ki67 > 30%."
+    },
+    {
+     "test": "PET/TC",
+     "purpose": "Estadificar, detectar afectación ganglionar y esplénica y evaluar la respuesta.",
+     "when_indicated": "En la estadificación de acuerdo con las guías internacionales citadas, antes del tratamiento y al final de este; se incluye en la evaluación al diagnóstico y tras la segunda y la tercera línea.",
+     "interpretation": "Los SUV más altos se relacionan con variantes más agresivas. La respuesta metabólica completa al final de la inducción se asocia con los mejores resultados de supervivencia, incluidos los pacientes sometidos a auto-TPH."
+    },
+    {
+     "test": "Concentración sérica de lactato deshidrogenasa (LDH)",
+     "purpose": "Aportar un componente del MIPI.",
+     "when_indicated": "En la evaluación pronóstica.",
+     "interpretation": null
+    },
+    {
+     "test": "Cantidad de leucocitos",
+     "purpose": "Aportar un componente del MIPI.",
+     "when_indicated": "En la evaluación pronóstica.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "ciclina",
+     "expected_result": "Sobreexpresión.",
+     "clinical_significance": "Hallazgo típico que, junto con inmunofenotipo compatible y t(11;14)(q13;q32), puede sustentar el diagnóstico en la presentación exclusivamente leucémica."
+    },
+    {
+     "marker": "Ki67",
+     "expected_result": null,
+     "clinical_significance": "Integra el MIPI-c. Las recomendaciones utilizan Ki67 ≥ 30% para identificar alto riesgo en la primera recaída; el apartado descriptivo menciona Ki67 > 30%."
+    },
+    {
+     "marker": "TP53",
+     "expected_result": null,
+     "clinical_significance": "La sobreexpresión > 50% por IHC es una característica de alto riesgo."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "t(11;14)(q13;q32)",
+     "technique": "Estudio citogenético",
+     "clinical_significance": "Alteración típica que contribuye al diagnóstico en las manifestaciones exclusivamente leucémicas, junto con inmunofenotipo compatible y sobreexpresión de ciclina."
+    },
+    {
+     "marker": "TP53",
+     "technique": "next generation sequencing (NGS) para mutaciones y FISH para deleción",
+     "clinical_significance": "La mutación o deleción se considera una característica de alto riesgo."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": "Las guías internacionales citadas recomiendan PET/TC para la estadificación del LCM por su avidez por FDG. Debe considerarse biopsia o aspirado de médula ósea en todos los casos por la limitada detección mediante PET/TC."
+   },
+   "prognostic_tools": [
+    {
+     "name": "MIPI",
+     "components": [
+      "Edad",
+      "Estado general (ECOG-PS)",
+      "Concentración sérica de lactato deshidrogenasa (LDH)",
+      "Cantidad de leucocitos"
+     ],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo",
+       "criteria": "Clasificación de alto riesgo según MIPI.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Se emplea para evaluar el riesgo en LCM."
+    },
+    {
+     "name": "MIPI-c",
+     "components": [
+      "Edad",
+      "Estado general (ECOG-PS)",
+      "Concentración sérica de lactato deshidrogenasa (LDH)",
+      "Cantidad de leucocitos",
+      "Ki67"
+     ],
+     "risk_groups": [],
+     "interpretation": "Añade Ki67 a los componentes de MIPI para discriminar mejor la supervivencia."
+    },
+    {
+     "name": "MIPI simplificado",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Se incluye en la evaluación inicial del algoritmo; en la recaída se indica recalcular MIPI."
+    },
+    {
+     "name": "Criterios de alto riesgo en la primera recaída",
+     "components": [
+      "Ki67 ≥ 30%",
+      "TP53 mutado por NGS, deleción por FISH o sobreexpresión > 50% por IHC",
+      "Masa bulky ≥ 5 cm",
+      "Forma blastoide/pleomórfica",
+      "MIPI de alto riesgo",
+      "Progresión precoz en menos de 24 meses (POD24)"
+     ],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo",
+       "criteria": "Cumplir alguna de las características enumeradas.",
+       "expected_outcome": "Se recomienda contactar con el centro CAR-T antes de iniciar la segunda línea y realizar una vigilancia más estrecha."
+      }
+     ],
+     "interpretation": null
+    }
+   ],
+   "follow_up": {
+    "schedule": "En pacientes de alto riesgo se recomienda evaluación cada 2 o 3 meses; si la reevaluación muestra respuesta parcial, el seguimiento debe ser mensual o bimensual. El algoritmo indica seguimiento clínico estrecho y reestadificación para todos los pacientes dentro de las 8-12 semanas posteriores al inicio de ibrutinib, adelantándola de manera urgente ante preocupación por respuesta subóptima o progresión. También recoge revisión mensual hasta el mes 6 y continuación de la vigilancia clínica si persiste RP o RC.",
+    "recommended_tests": [
+     "En cada recaída: evaluación morfológica de sangre periférica o aspirado de médula ósea, informe histológico, IHC y evaluación citogenética y molecular con detección de mutaciones TP53.",
+     "Al diagnóstico y tras la segunda y la tercera línea: informe histológico y Ki67, mutación/deleción de TP53 o TP53 por IHC, PET/TC pretratamiento y PET/TC final.",
+     "En la recaída: recalcular MIPI, PET/TC basal, inmunofenotipado y confirmación mediante biopsia cuando sea factible.",
+     "Si existe EE a las 8 semanas, revisar el beneficio de iBTK."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "La guía señala que ninguna de las terapias aplicadas hasta ese momento ha demostrado ser curativa y que prácticamente todos los pacientes terminan recayendo. En pacientes no considerados de alto riesgo se recomienda contactar con el centro CAR-T al identificar la segunda recaída."
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "Linfoma folicular",
+   "synonyms": [
+    "LF"
+   ],
+   "description": "Neoplasia de linfocitos B de origen centrofolicular, formada por centrocitos y centroblastos. Suele adoptar un patrón nodular folicular, aunque puede contener áreas difusas de extensión variable.",
+   "epidemiology": "Es característico de adultos mayores, con una mediana de edad al diagnóstico de 60 años, y resulta excepcional por debajo de los 20 años. En España, la edad media es de 63 años y el 46% son mayores de 65 años. Más del 80% presenta t(14;18), acompañada de sobreexpresión de BCL2.",
+   "clinical_presentation": "La mayoría de los pacientes con LF de bajo grado presenta enfermedad avanzada en el diagnóstico inicial.",
+   "subtypes": [
+    {
+     "name": "LF de bajo grado",
+     "distinguishing_features": "La mayoría de los casos se diagnostica en un estadio avanzado."
+    },
+    {
+     "name": "Linfoma folicular de grado 3B",
+     "distinguishing_features": "Se contempla entre las indicaciones de lisocabtagén maraleucel aprobadas por la EMA."
+    },
+    {
+     "name": "Linfoma folicular transformado a LBDCG",
+     "distinguishing_features": "La derivación para CAR-T debe plantearse como en LBDCG, con contacto con el centro CAR-T desde la transformación."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Biopsia escisional del ganglio linfático o del tejido afectado",
+     "purpose": "Establecer el diagnóstico histológico.",
+     "when_indicated": "Es la opción preferida cuando el tejido es accesible quirúrgicamente.",
+     "interpretation": null
+    },
+    {
+     "test": "Nueva biopsia",
+     "purpose": "Documentar la recurrencia y descartar transformación histológica.",
+     "when_indicated": "Se recomienda ante cualquier recurrencia o posible transformación y después de cada recaída.",
+     "interpretation": null
+    },
+    {
+     "test": "Biopsia guiada por PET/TC",
+     "purpose": "Seleccionar áreas con SUV elevados para descartar una zona de linfoma agresivo.",
+     "when_indicated": "Es una opción cuando existe duda sobre una posible transformación.",
+     "interpretation": null
+    },
+    {
+     "test": "Estudio del inmunofenotipo",
+     "purpose": "Completar la caracterización diagnóstica.",
+     "when_indicated": "Durante el diagnóstico.",
+     "interpretation": "Las células expresan CD19, CD20, CD22, CD79a, BCL2, BCL6 y CD10."
+    },
+    {
+     "test": "Estudio genético con citología convencional y FISH",
+     "purpose": "Complementar el diagnóstico.",
+     "when_indicated": "Entre las técnicas diagnósticas mencionadas.",
+     "interpretation": "Más del 80% de los pacientes alberga t(14;18), con sobreexpresión de BCL2."
+    },
+    {
+     "test": "Biología molecular",
+     "purpose": "Complementar el diagnóstico.",
+     "when_indicated": "Entre las técnicas diagnósticas mencionadas.",
+     "interpretation": null
+    },
+    {
+     "test": "PET/TC",
+     "purpose": "Evaluar la respuesta a cada línea y orientar la biopsia si se sospecha transformación.",
+     "when_indicated": "En la evaluación de respuesta de cada línea de tratamiento.",
+     "interpretation": "Ante sospecha de transformación, las áreas con SUV elevados pueden seleccionarse para biopsia."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD19",
+     "expected_result": "Expresión.",
+     "clinical_significance": "Marcador B incluido en el inmunofenotipo diagnóstico."
+    },
+    {
+     "marker": "CD20",
+     "expected_result": "Expresión.",
+     "clinical_significance": "Marcador B incluido en el inmunofenotipo diagnóstico; los criterios de selección para CAR-T contemplan una excepción al tratamiento previo anti-CD20 si el tumor es CD20 negativo."
+    },
+    {
+     "marker": "CD22",
+     "expected_result": "Expresión.",
+     "clinical_significance": "Marcador B incluido en el inmunofenotipo diagnóstico."
+    },
+    {
+     "marker": "CD79a",
+     "expected_result": "Expresión.",
+     "clinical_significance": "Marcador B incluido en el inmunofenotipo diagnóstico."
+    },
+    {
+     "marker": "BCL2",
+     "expected_result": "Expresión; sobreexpresión asociada con t(14;18).",
+     "clinical_significance": "Forma parte del perfil inmunofenotípico descrito."
+    },
+    {
+     "marker": "BCL6",
+     "expected_result": "Expresión.",
+     "clinical_significance": "Forma parte del perfil inmunofenotípico descrito."
+    },
+    {
+     "marker": "CD10",
+     "expected_result": "Expresión.",
+     "clinical_significance": "Forma parte del perfil inmunofenotípico descrito."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "t(14;18)",
+     "technique": null,
+     "clinical_significance": "Se encuentra en más del 80% de los pacientes y se acompaña de sobreexpresión de BCL2."
+    },
+    {
+     "marker": "BCL2",
+     "technique": null,
+     "clinical_significance": "La sobreexpresión de su proteína se vincula con t(14;18)."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "FLIPI",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo",
+       "criteria": "Clasificación de alto riesgo según FLIPI.",
+       "expected_outcome": "Puede predecir progresión rápida del LF."
+      }
+     ],
+     "interpretation": "El algoritmo lo utiliza para establecer el riesgo basal."
+    },
+    {
+     "name": "POD24",
+     "components": [
+      "Recurrencia o progresión dentro de los 24 meses posteriores al tratamiento de primera línea"
+     ],
+     "risk_groups": [
+      {
+       "group": "Pacientes POD24",
+       "criteria": "Recurrencia o progresión dentro de los 24 meses posteriores al tratamiento de primera línea.",
+       "expected_outcome": "Los estudios citados sitúan la supervivencia global a 5 años entre el 34 y el 50%."
+      },
+      {
+       "group": "Pacientes sin recurrencia temprana",
+       "criteria": "Ausencia de recurrencia temprana de la enfermedad.",
+       "expected_outcome": "Los estudios citados señalan una supervivencia global a 5 años del 90%."
+      }
+     ],
+     "interpretation": "Ocurre en aproximadamente el 20% de quienes reciben quimioinmunoterapia de primera línea y se asocia con resultados particularmente desfavorables. El algoritmo lo considera un indicador de riesgo dinámico."
+    },
+    {
+     "name": "Criterios de alto riesgo",
+     "components": [
+      "Progresión en los dos primeros años (POD-24)",
+      "Segunda y subsiguientes respuestas de corta duración",
+      "FLIPI de alto riesgo",
+      "Evidencia de transformación histológica"
+     ],
+     "risk_groups": [
+      {
+       "group": "Alto riesgo",
+       "criteria": "Presentar alguna de las características enumeradas.",
+       "expected_outcome": "A partir de la segunda recaída se recomienda valorar el contacto con el centro CAR-T."
+      }
+     ],
+     "interpretation": "El número de líneas previas también se menciona como factor que puede pronosticar progresión rápida. El algoritmo contempla valorar el contacto con el centro CAR-T ante POD24, respuestas de mala calidad o corta duración, o refractariedad."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Se recomienda biopsia después de cada recaída y PET/TC para evaluar la respuesta a cada línea de tratamiento.",
+    "recommended_tests": [
+     "Biopsia después de cada recaída para descartar transformación histológica.",
+     "PET/TC de evaluación de respuesta a cada línea.",
+     "Nueva biopsia ante sospecha de transformación, con posible orientación por PET/TC hacia áreas con SUV elevados."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "La guía señala que no existe un tratamiento estándar del LF en recaída o refractario y que la eficacia de las opciones convencionales se limita conforme aumenta la progresión o la refractariedad."
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "Linfoma folicular de grado 3B",
+   "synonyms": [
+    "LF3B",
+    "LF de grado 3B"
+   ],
+   "description": "Entidad diferenciada entre las indicaciones de CAR-T aprobadas por la EMA. Lisocabtagén maraleucel dispone de indicación en enfermedad refractaria a la inmunoquimioterapia de primera línea o en recaída en los 12 meses siguientes a su finalización, así como en enfermedad refractaria o en recaída después de 2 o más líneas de tratamiento sistémico.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Índice de contenidos",
+   "source_heading": "Índice",
+   "data": {
+    "columns": [
+     "Apartado",
+     "Página"
+    ],
+    "rows": [
+     [
+      "01 Introducción",
+      "8"
+     ],
+     [
+      "02 Metodología",
+      "9"
+     ],
+     [
+      "03 Contexto y situación actual de las terapias CAR-T en el entorno español",
+      "11"
+     ],
+     [
+      "3.1. Definición y manejo",
+      "11"
+     ],
+     [
+      "3.2. Proceso de derivación de las terapias CAR-T",
+      "12"
+     ],
+     [
+      "3.3. Una visión de la hematología sobre la situación actual de las terapias CAR-T en España",
+      "18"
+     ],
+     [
+      "04 Manejo por tipo de linfoma",
+      "25"
+     ],
+     [
+      "4.1. Linfoma B de células grandes",
+      "25"
+     ],
+     [
+      "4.2. Linfoma de células del manto",
+      "30"
+     ],
+     [
+      "4.3. Linfoma folicular",
+      "34"
+     ],
+     [
+      "Agradecimientos y colaboraciones",
+      "39"
+     ],
+     [
+      "Referencias",
+      "40"
+     ],
+     [
+      "Anexo",
+      "49"
+     ]
+    ]
+   },
+   "description": "Relación de los apartados de la guía y de sus páginas de inicio.",
+   "summary": "Permite localizar las recomendaciones generales, los apartados por tipo de linfoma y el material complementario.",
+   "clinical_relevance": "Facilita consultar el apartado correspondiente a la entidad clínica del paciente."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Abreviaturas",
+   "source_heading": "Abreviaturas",
+   "data": {
+    "columns": [
+     "ABREVIATURA",
+     "DESCRIPCIÓN"
+    ],
+    "rows": [
+     [
+      "BAG",
+      "Biopsia con aguja gruesa"
+     ],
+     [
+      "CAR-T",
+      "Células T con receptor de antígeno quimérico, por sus siglas en inglés"
+     ],
+     [
+      "CC. AA.",
+      "Comunidades autónomas"
+     ],
+     [
+      "DGCBSSNSF",
+      "Dirección General de Cartera Básica de Servicios del Sistema Nacional de Salud y Farmacia"
+     ],
+     [
+      "ECOG",
+      "Eastern Cooperative Oncology Group"
+     ],
+     [
+      "EMA",
+      "European Medicines Agency"
+     ],
+     [
+      "FDG",
+      "Fluorodesoxiglucosa"
+     ],
+     [
+      "FISH",
+      "Hibridación in situ fluorescente"
+     ],
+     [
+      "FLIPI",
+      "Follicular Lymphoma International Prognostic Index"
+     ],
+     [
+      "GELTAMO",
+      "Grupo Español de Linfomas y Trasplante Autólogo de Médula Ósea"
+     ],
+     [
+      "GETH-TC",
+      "Grupo Español de Trasplante Hematopoyético y Terapia Celular"
+     ],
+     [
+      "iBTK",
+      "Inhibidor de la tirosina cinasa de Bruton, por sus siglas en inglés"
+     ],
+     [
+      "IHC",
+      "Inmunohistoquímica"
+     ],
+     [
+      "IPI",
+      "Índice de Pronóstico Internacional"
+     ],
+     [
+      "LBAG",
+      "Linfoma de células B de alto grado"
+     ],
+     [
+      "LBDCG",
+      "Linfoma B difuso de células grandes"
+     ],
+     [
+      "LBPM",
+      "Linfoma B primario mediastínico"
+     ],
+     [
+      "LCM",
+      "Linfoma de células del manto"
+     ],
+     [
+      "LF",
+      "Linfoma folicular"
+     ],
+     [
+      "LF3B",
+      "Linfoma folicular de grado 3B"
+     ],
+     [
+      "LNH-B",
+      "Linfoma no Hodgkin de células B"
+     ],
+     [
+      "MIPI",
+      "Mantle Cell Lymphoma International Prognostic Index"
+     ],
+     [
+      "NGS",
+      "Next generation sequencing"
+     ],
+     [
+      "NOS",
+      "Not otherwise specified"
+     ],
+     [
+      "PET",
+      "Tomografía por emisión de positrones, por sus siglas en inglés"
+     ],
+     [
+      "POD24",
+      "Progresión de la enfermedad antes de los 24 meses de la primera línea de tratamiento"
+     ],
+     [
+      "R-CHOP",
+      "Rituximab, ciclofosfamida, doxorubicina, vincristina y prednisona"
+     ],
+     [
+      "R-DHAP",
+      "Rituximab, dexametasona, citarabina y cisplatino"
+     ],
+     [
+      "R-GDP",
+      "Rituximab, gemcitabina, dexametasona y cisplatino"
+     ],
+     [
+      "R-ICE",
+      "Rituximab, ifosfamida, carboplatino y etopósido"
+     ],
+     [
+      "R-IPI",
+      "Índice de Pronóstico Internacional revisado"
+     ],
+     [
+      "SEHH",
+      "Sociedad Española de Hematología y Hemoterapia"
+     ],
+     [
+      "SLP",
+      "Supervivencia libre de progresión"
+     ],
+     [
+      "SNS",
+      "Sistema Nacional de Salud"
+     ],
+     [
+      "SUV",
+      "Índices de valor de captación normalizado, por sus siglas en inglés"
+     ],
+     [
+      "TC",
+      "Tomografía computarizada"
+     ],
+     [
+      "TPH",
+      "Trasplante de progenitores hematopoyéticos"
+     ],
+     [
+      "UCI",
+      "Unidad de Cuidados Intensivos"
+     ],
+     [
+      "VR-CAP",
+      "Rituximab, bortezomib, ciclofosfamida, doxorubicina y prednisona"
+     ]
+    ]
+   },
+   "description": "Glosario de las abreviaturas empleadas para enfermedades, exploraciones, tratamientos, índices pronósticos y organismos.",
+   "summary": "Reúne la nomenclatura utilizada en la guía para interpretar las recomendaciones y los algoritmos.",
+   "clinical_relevance": "Ayuda a distinguir entidades, regímenes y herramientas pronósticas al aplicar los criterios de identificación y derivación."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Tabla 1. Autorización por la EMA y financiación en España de terapias CAR-T para linfoma",
+   "source_heading": "3.2 Proceso de derivación de las terapias CAR-T",
+   "data": {
+    "columns": [
+     "Principio activo",
+     "Fecha de autorización de comercialización por la EMA",
+     "Indicaciones aprobadas por la EMA",
+     "Indicaciones financiadas en España por el SNS"
+    ],
+    "rows": [
+     [
+      "Tisagenlecleucel",
+      "22/08/2018",
+      "Adultos con LBDCG en R/R tras 2 o más líneas de tratamiento sistémico(25)",
+      "Sí(26)"
+     ],
+     [
+      null,
+      null,
+      "Adultos con LF en R/R tras 2 o más líneas de tratamiento sistémico(25)",
+      "No(26)"
+     ],
+     [
+      "Axicabtagén ciloleucel",
+      "23/08/2018",
+      "LBDCG y LBAG refractarios a la inmunoquimioterapia de primera línea o con recaída en los 12 meses siguientes a su finalización(27)",
+      "Sí(26)"
+     ],
+     [
+      null,
+      null,
+      "LBDCG y LBPM en R/R tras 2 o más líneas de tratamiento sistémico(27)",
+      "Sí(26)"
+     ],
+     [
+      null,
+      null,
+      "LF en R/R tras 3 o más líneas de tratamiento sistémico(27)",
+      "Sí, en pacientes POD24(26)"
+     ],
+     [
+      "Brexucabtagén autoleucel",
+      "14/12/2020",
+      "LCM en R/R tras 2 o más líneas de tratamiento sistémico, con un iBTK entre ellas(28)",
+      "Sí(26)"
+     ],
+     [
+      "Lisocabtagén maraleucel",
+      "4/4/2022",
+      "LBDCG, LBAG, LBPM y LF3B refractarios a la inmunoquimioterapia de primera línea o con recaída en los 12 meses siguientes a su finalización(29)",
+      "No(26)"
+     ],
+     [
+      null,
+      null,
+      "LBDCG, LBPM y LF3B en R/R tras 2 o más líneas de tratamiento sistémico(29)",
+      "No(26)"
+     ]
+    ]
+   },
+   "description": "La tabla diferencia autorización europea y financiación por el SNS en el contexto de abril de 2024. R/R identifica enfermedad refractaria o en recaída; POD24 corresponde a progresión antes de los 24 meses de la primera línea de tratamiento. La fuente declarada es la EMA y el Centro de Información de Medicamentos de la Agencia Española de Medicamentos y Productos Sanitarios (CIMA).",
+   "summary": "Compara las indicaciones de las terapias CAR-T autorizadas por la EMA con las financiadas en España. Incluye las restricciones por entidad, tratamientos previos y recaída temprana.",
+   "clinical_relevance": "Permite diferenciar una indicación autorizada de una financiada al valorar la derivación de un paciente en el contexto temporal de la guía."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "flowchart",
+   "title": "Figura 1. Recorrido asistencial de las terapias CAR-T en España",
+   "source_heading": "3.2 Proceso de derivación de las terapias CAR-T",
+   "data": null,
+   "description": "Paso 1: Identificar al posible candidato en el centro de origen. Paso 2: Si el centro no está cualificado para administrar CAR-T, contactar con un centro cualificado y derivar al paciente para su valoración; si está cualificado, realizar la evaluación en el propio centro. Paso 3: Valorar si procede el tratamiento y tramitar las aprobaciones del organismo autonómico responsable y del Grupo de Expertos en la utilización de medicamentos CAR; las ramas sin aprobación conducen a otro tratamiento. Paso 4: Si se autoriza CAR-T, organizar la aféresis; antes de ella puede utilizarse tratamiento preaféresis o holding si resulta necesario. Paso 5: Tras la aféresis, fabricar el producto; durante este intervalo puede administrarse terapia puente o bridging si se precisa. Paso 6: Continuar con linfodepleción e infusión. La figura se basa en Ministerio de Sanidad (2019) y Mirones (2020).",
+   "summary": "Representa el circuito desde la identificación del candidato hasta la infusión y distingue los centros cualificados de los no cualificados. Incluye las autorizaciones y los posibles tratamientos durante la espera.",
+   "clinical_relevance": "Sitúa los puntos de coordinación entre centros y las decisiones administrativas y clínicas necesarias para acceder a CAR-T."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "table",
+   "title": "Tabla 2. Selección de candidatos a CAR-T con linfoma difuso de células grandes (LBDCG)",
+   "source_heading": "4.1 Linfoma B de células grandes",
+   "data": {
+    "columns": [
+     "Criterios de inclusión en segunda línea*"
+    ],
+    "rows": [
+     [
+      "Edad ≥ 18 años"
+     ],
+     [
+      "Confirmación histológica de LBDCG o de linfoma de células B de alto grado (LBAG)"
+     ],
+     [
+      "Enfermedad refractaria o recaída en los 12 meses posteriores a completar la inmunoquimioterapia de primera línea"
+     ],
+     [
+      "Tratamiento previo con un anticuerpo monoclonal anti-CD20, excepto si el tumor es CD20 negativo, y con quimioterapia que incluya antraciclinas"
+     ],
+     [
+      "Eastern Cooperative Oncology Group (ECOG) 0-1"
+     ],
+     [
+      "Criterios de inclusión en tercera línea**"
+     ],
+     [
+      "Edad ≥ 18 años; se señala la falta de evidencia procedente de ensayos clínicos en pacientes mayores de 75 años"
+     ],
+     [
+      "Confirmación histológica de LBDCG o de linfoma folicular transformado a LBDCG; para axicabtagén ciloleucel, también de linfoma B primario mediastínico (LBPM)"
+     ],
+     [
+      "Confirmar mediante biopsia la presencia de enfermedad refractaria si:"
+     ],
+     [
+      "La nueva biopsia ratifica el diagnóstico de LBDCG"
+     ],
+     [
+      "La rebiopsia ratifica el diagnóstico de linfoma folicular transformado a LBDCG"
+     ],
+     [
+      "La rebiopsia ratifica el diagnóstico de LBPM (axicabtagén ciloleucel)"
+     ],
+     [
+      "Si obtener otra biopsia no es seguro, debe confirmarse progresión en las localizaciones donde previamente se había documentado enfermedad activa"
+     ]
+    ]
+   },
+   "description": "El primer bloque corresponde a segunda línea y el segundo a tercera línea. * Los criterios de segunda línea se refieren exclusivamente a axicabtagén ciloleucel. ** Los de tercera línea corresponden a axicabtagén ciloleucel y tisagenlecleucel, excepto donde se indica una restricción específica. Fuentes: Ministerio de Sanidad, Consumo y Bienestar Social (2019) y Ministerio de Sanidad (2024).",
+   "summary": "Presenta los requisitos de selección para CAR-T en segunda y tercera línea en LBDCG y las entidades incluidas en cada indicación. Diferencia los tratamientos autorizados y las condiciones de confirmación histológica.",
+   "clinical_relevance": "Orienta la identificación de candidatos según línea terapéutica, histología, tratamiento previo y estado funcional, y establece la alternativa cuando una nueva biopsia no es segura."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "algorithm",
+   "title": "Figura 9. Identificación y derivación temprana a CAR-T en linfoma B difuso de células grandes (LBDCG)",
+   "source_heading": "4.1 Linfoma B de células grandes",
+   "data": null,
+   "description": "Paso 1: En todos los pacientes con LBDCG, disponer de anatomía patológica con FISH y PET/TC. Paso 2: Distinguir riesgo bajo y alto al diagnóstico; el alto riesgo incluye R-IPI ≥ 3, alto grado NOS o alto grado doble hit. En los pacientes de alto riesgo, anticipar la posible necesidad futura de CAR-T. Paso 3: Administrar la primera línea y realizar PET/TC basal y final. Paso 4: Ante recaída < 12 meses o enfermedad primaria refractaria, obtener confirmación histológica y contactar lo antes posible con el comité CAR-T para valorar CAR-T en 2.ª línea; comenzar el proceso de tratamiento o derivación y acordar la terapia preaféresis o puente. Paso 5: Ante recaída > 12 meses, discutir el caso con el comité Linfoma/TPH y seguir la vía de tratamiento de 2.ª línea no CAR-T. Paso 6: Si hay recaída tras la vía de 2.ª línea no CAR-T, realizar confirmación histológica y valorar CAR-T en 3.ª línea; si ocurre tras CAR-T de 2.ª línea, valorar las opciones disponibles para 3.ª línea.",
+   "summary": "Organiza la evaluación inicial y la derivación a CAR-T según el riesgo basal y el momento de la recaída tras primera línea. Distingue las vías de segunda línea y la reevaluación ante una nueva recaída.",
+   "clinical_relevance": "Ayuda a anticipar candidatos de alto riesgo y a iniciar sin demora el contacto con el comité CAR-T ante refractariedad primaria o recaída temprana."
+  },
+  {
+   "artifact_id": "art_07",
+   "type": "table",
+   "title": "Tabla 3. Selección de candidatos a CAR-T con linfoma de células del manto (LCM)",
+   "source_heading": "4.2 Linfoma de células del manto",
+   "data": {
+    "columns": [
+     "Criterios de selección"
+    ],
+    "rows": [
+     [
+      "Edad ≥ 18 años"
+     ],
+     [
+      "Confirmación histológica de LCM"
+     ],
+     [
+      "Tratamientos previos que incluyan un anticuerpo monoclonal anti-CD20, quimioterapia con antraciclinas o bendamustina y un inhibidor de BTK"
+     ],
+     [
+      "Recaída o refractariedad después de dos o más líneas de tratamiento sistémico"
+     ],
+     [
+      "Estado funcional conservado (ECOG 0-1)"
+     ],
+     [
+      "Función renal, hepática, pulmonar y cardiaca suficiente para tolerar el tratamiento"
+     ]
+    ]
+   },
+   "description": "Criterios atribuidos al Ministerio de Sanidad (2024) para seleccionar pacientes con LCM candidatos a brexucabtagén autoleucel. ECOG corresponde a Eastern Cooperative Oncology Group.",
+   "summary": "Reúne los requisitos de edad, diagnóstico, exposición terapéutica previa, estado funcional y función orgánica para CAR-T en LCM.",
+   "clinical_relevance": "Permite comprobar los requisitos de selección en pacientes con LCM en recaída o refractarios que han recibido un inhibidor de BTK."
+  },
+  {
+   "artifact_id": "art_08",
+   "type": "algorithm",
+   "title": "Figura 10. Identificación y derivación temprana a CAR-T en linfoma de células del manto (LCM)",
+   "source_heading": "4.2 Linfoma de células del manto",
+   "data": null,
+   "description": "Paso 1: En el paciente con LCM, evaluar MIPI simplificado, morfología de sangre periférica o aspirado de médula ósea para distinguir LCM blastoide/pleomórfico o clásico, índice de proliferación Ki67, mutación TP53 o TP53 por inmunohistoquímica y cariotipo complejo. Paso 2: Clasificar el riesgo basal en bajo o alto; en el alto riesgo, anticipar que podría necesitar CAR-T. Paso 3: Ante recaída, recalcular MIPI, obtener PET/TC basal, reevaluar la morfología de sangre periférica o aspirado medular, realizar inmunofenotipado, confirmar por biopsia el LCM en recaída cuando sea factible y estudiar Ki67 y mutación TP53 o TP53 por inmunohistoquímica. Paso 4: Distinguir enfermedad de bajo y alto riesgo; discutir con el centro CAR-T los casos de alto riesgo en relación con el tratamiento de 2.ª línea. Paso 5: Mantener seguimiento clínico estrecho y reestadificar a todos los pacientes dentro de las 8-12 semanas desde el inicio de ibrutinib; adelantar la reestadificación con carácter urgente si preocupa una respuesta subóptima o una progresión. Paso 6: Ante EE o PE, remitir al centro CAR-T y revisar el beneficio de iBTK si persiste EE a las 8 semanas. Paso 7: Ante RP, efectuar revisión mensual hasta el mes 6; si se mantiene RP o RC, continuar la vigilancia clínica. Ante RC, continuar la vigilancia y remitir para CAR-T si se produce recaída. La figura está adaptada de Eyre (2023).",
+   "summary": "Integra la evaluación biológica y clínica del LCM con el seguimiento de la respuesta a ibrutinib. Establece momentos de reevaluación y vías de contacto o derivación a CAR-T.",
+   "clinical_relevance": "Facilita reconocer enfermedad de alto riesgo y respuestas insuficientes para valorar la derivación antes de que la progresión limite el acceso a CAR-T."
+  },
+  {
+   "artifact_id": "art_09",
+   "type": "table",
+   "title": "Tabla 4. Selección de candidatos a CAR-T con linfoma folicular (LF)",
+   "source_heading": "4.3. Linfoma folicular",
+   "data": {
+    "columns": [
+     "Criterios de inclusión en cuarta línea"
+    ],
+    "rows": [
+     [
+      "Edad ≥ 18 años"
+     ],
+     [
+      "Confirmación histológica de LF"
+     ],
+     [
+      "Recaída o refractariedad después de al menos tres líneas de tratamiento"
+     ],
+     [
+      "POD24: progresión antes de los 24 meses de la primera línea de tratamiento, que debía combinar un agente alquilante con un anticuerpo monoclonal anti-CD20, excepto si el tumor es CD20 negativo"
+     ],
+     [
+      "ECOG 0-1"
+     ]
+    ]
+   },
+   "description": "Criterios del Ministerio de Sanidad (2024) para seleccionar pacientes con LF candidatos a axicabtagén ciloleucel en cuarta línea. ECOG corresponde a Eastern Cooperative Oncology Group.",
+   "summary": "Detalla los requisitos de inclusión para CAR-T en cuarta línea de LF, incluida la condición POD24 y la composición exigida de la primera línea.",
+   "clinical_relevance": "Permite valorar la selección de pacientes con LF según sus tratamientos anteriores, progresión temprana y estado funcional."
+  },
+  {
+   "artifact_id": "art_10",
+   "type": "algorithm",
+   "title": "Figura 11. Identificación y derivación temprana a CAR-T en linfoma folicular (LF)",
+   "source_heading": "4.3. Linfoma folicular",
+   "data": null,
+   "description": "Paso 1: En pacientes con LF que cumplen criterios de tratamiento, valorar el riesgo basal mediante FLIPI y el riesgo dinámico mediante POD24, entendido como progresión antes de los 24 meses de la primera línea. Paso 2: A lo largo de las recaídas sucesivas, evaluar la respuesta a cada línea con PET/TC y realizar biopsia después de cada recaída para descartar transformación. Paso 3: En relación con el tratamiento de 3.ª línea, valorar contactar con el centro CAR-T si existe POD24, respuestas de mala calidad o corta duración, o refractariedad. Paso 4: En relación con el tratamiento de 4.ª línea, valorar la derivación para terapia CAR-T.",
+   "summary": "Combina el riesgo basal y la evolución del LF para orientar el contacto con el centro CAR-T en recaídas sucesivas. Incluye las exploraciones de respuesta y la biopsia para descartar transformación.",
+   "clinical_relevance": "Favorece considerar el contacto con CAR-T antes de cuarta línea en pacientes con evolución desfavorable y mantiene la evaluación de una posible transformación histológica."
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "linfoma no Hodgkin de células B",
+   "setting": "relapsed_refractory",
+   "patient_population": "Pacientes potencialmente candidatos a CAR-T. Los protocolos españoles contemplan las comorbilidades, una función renal, hepática, pulmonar y cardiaca adecuada, ECOG de 0 a 1, los tratamientos previos y una reserva medular suficiente.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La selección debe acordarse en una sesión clínica, grupo de trabajo o comité hospitalario, regional o nacional, en lugar de decidirse individualmente.",
+    "Si existen dudas sobre los criterios de selección o los requisitos ministeriales, se recomienda consultar al centro infusor y valorar individualmente la evidencia disponible.",
+    "Los centros sin comité de linfomas deberían considerar una consulta temprana al centro CAR-T, incluso antes de reunir todos los criterios de la indicación, especialmente ante alto riesgo de recaída o refractariedad.",
+    "En centros cualificados, el Comité Técnico Multidisciplinario de Terapias Avanzadas evalúa al candidato; posteriormente intervienen el organismo autonómico responsable, la DGCBSSNSF y el Grupo de Expertos en la utilización de medicamentos CAR-T.",
+    "El centro no cualificado debe contactar con el centro infusor para organizar la derivación.",
+    "Tras aprobarse el tratamiento, se programa la aféresis; después de la fabricación y de la revaluación clínica se administra quimioterapia linfodepletora y se realiza la infusión.",
+    "Las terapias anteriores y posteriores a la aféresis deben consensuarse entre el centro derivador y el infusor."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "En la valoración para CAR-T de pacientes procedentes de centros sin comités de linfoma",
+     "method": "Revisión de la biopsia y de PET/TC por hematopatólogo, radiólogo o especialista en medicina nuclear del centro infusor.",
+     "interpretation": "La revisión se recomienda sin demorar la derivación."
+    },
+    {
+     "timepoint": "En los días anteriores a la infusión",
+     "method": "Revaluación de la enfermedad y de la situación clínica.",
+     "interpretation": "Precede a la quimioterapia linfodepletora."
+    }
+   ],
+   "supportive_care": [
+    "Vigilancia estrecha después de la infusión para detectar posibles efectos adversos.",
+    "Atención multidisciplinaria en una unidad con procedimientos para complicaciones y colaboración establecida con una UCI cercana.",
+    "Información al paciente y sus cuidadores sobre beneficios, riesgos y complicaciones para obtener el consentimiento informado."
+   ],
+   "special_considerations": "La evidencia de práctica clínica ha permitido ampliar la derivación más allá de las poblaciones de los ensayos pivotales; los criterios ambiguos pueden discutirse en los comités especializados. Deben asegurarse apoyo administrativo para la derivación y equidad de acceso entre centros y comunidades autónomas.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "linfoma no Hodgkin de células B",
+   "setting": "bridging",
+   "patient_population": "Candidatos a CAR-T que necesitan estabilización antes de la aféresis.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Puede utilizarse tratamiento preaféresis, denominado holding, para controlar los síntomas y los efectos de la masa tumoral y evitar el deterioro funcional o de órganos relacionado con el tumor.",
+    "La elección debe individualizarse según la carga tumoral, el número y tipo de tratamientos anteriores y el intervalo previsto entre aféresis e infusión.",
+    "La estrategia debe acordarse con el centro infusor."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "No existe evidencia sobre el beneficio de emplear o no terapias preaféresis ni evidencia de estudios pivotales que establezca el régimen ideal. Debe recordarse el posible efecto perjudicial de bendamustina antes de CAR-T: los estudios citados relacionan su exposición previa con menores recuentos de linfocitos y plaquetas en la aféresis y peores resultados posteriores. La toxicidad sobre las células T puede producir una depleción linfocitaria de más de 2 años.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "linfoma no Hodgkin de células B",
+   "setting": "bridging",
+   "patient_population": "Pacientes que precisan control de la enfermedad entre la aféresis y la infusión de CAR-T.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Puede administrarse terapia prelinfodepleción o puente durante la fabricación de CAR-T para mantener estable al paciente.",
+    "La finalidad es aliviar los síntomas y limitar la progresión para conservar la elegibilidad para CAR-T, no reproducir el objetivo del rescate previo al autotrasplante.",
+    "La estrategia debe individualizarse y consensuarse entre el centro derivador y el infusor.",
+    "Al secuenciar tratamientos dirigidos al mismo antígeno que CAR-T, como anticuerpos monoclonales anti-CD19, debe valorarse cuidadosamente la posible interferencia y el compromiso de la eficacia."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "esteroides",
+     "evidence_level": null,
+     "summary": "Modalidad de terapia puente utilizada en los estudios citados.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "quimioterapia",
+     "evidence_level": null,
+     "summary": "Opción de control temporal descrita en los estudios de terapia puente.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "inmunoterapia",
+     "evidence_level": null,
+     "summary": "Modalidad incluida entre las estrategias puente de los estudios.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "inmunomoduladores",
+     "evidence_level": null,
+     "summary": "Alternativa descrita en los estudios de tratamiento puente.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "radioterapia",
+     "evidence_level": null,
+     "summary": "Puede emplearse como tratamiento prelinfodepleción.",
+     "conditions_for_use": "Especialmente ante enfermedad localizada o síntomas compresivos."
+    },
+    {
+     "name": "modalidades combinadas",
+     "evidence_level": null,
+     "summary": "Los estudios también incluyen combinaciones de modalidades para el control durante la espera de CAR-T.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Los estudios pivotales no permiten establecer un régimen puente ideal.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "linfoma B difuso de células grandes",
+   "setting": "first_line",
+   "patient_population": "Pacientes con diagnóstico de LBDCG; debe anticiparse la posible necesidad futura de CAR-T en quienes presentan alto riesgo al diagnóstico.",
+   "biomarker_condition": "Entre los criterios de alto riesgo se incluyen linfoma B de alto grado doble hit y linfoma B de alto grado not otherwise specified (NOS). La evaluación citogenética recomendada incluye FISH para MYC y BCL2.",
+   "decision_rules": [
+    "R-CHOP se presenta como el tratamiento de referencia de primera línea.",
+    "Se debe considerar alto riesgo al diagnóstico ante R-IPI ≥ 3, linfoma B de alto grado doble hit o linfoma B de alto grado not otherwise specified (NOS).",
+    "En pacientes de alto riesgo se recomienda prever desde el diagnóstico que podrían necesitar CAR-T.",
+    "La refractariedad o la recaída precoz dentro del año identifican alto riesgo durante la evolución."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "R-CHOP",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Inmunoquimioterapia descrita como referencia para el tratamiento inicial del LBDCG.",
+     "key_outcomes": "Según los estudios citados, entre un 30 y un 50% de los pacientes con LBDCG son refractarios o recaen después de la primera línea basada en R-CHOP.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Al diagnóstico",
+     "method": "Informe histológico, IHC, evaluación citogenética con FISH para MYC y BCL2 y PET/TC basal.",
+     "interpretation": "Permite caracterizar la enfermedad y reconocer perfiles de alto riesgo."
+    },
+    {
+     "timepoint": "Durante la primera línea si se sospecha progresión clínica",
+     "method": "PET/TC.",
+     "interpretation": "Se recomienda realizar la exploración en el momento de la sospecha."
+    },
+    {
+     "timepoint": "Tras la primera línea",
+     "method": "PET/TC final.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Las recomendaciones de esta sección también abarcan LBAG, LBPM y LF transformado. La exposición previa a bendamustina puede perjudicar los resultados posteriores de CAR-T.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "linfoma B difuso de células grandes",
+   "setting": "second_line",
+   "patient_population": "Pacientes con edad ≥ 18 años, diagnóstico histológico confirmado, enfermedad refractaria o en recaída en los 12 meses después de completar la inmunoquimioterapia de primera línea, ECOG 0-1 y exposición previa a un anticuerpo monoclonal anti-CD20, salvo tumor CD20 negativo, y quimioterapia con antraciclinas.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La enfermedad primariamente refractaria o la recaída temprana tras la primera línea conduce a valorar CAR-T en segunda línea.",
+    "El algoritmo propone contactar cuanto antes con el comité CAR-T, iniciar el proceso de tratamiento o derivación y consensuar la terapia preaféresis o puente.",
+    "Se recomienda biopsia siempre que sea posible; es obligatoria tras una respuesta completa previa o si la progresión de un paciente refractario aparece en una zona distinta de la biopsiada anteriormente.",
+    "Si se produce recaída después de CAR-T de segunda línea, deben valorarse las opciones disponibles para tercera línea."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "axicabtagén ciloleucel",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "CAR-T con indicación financiada en España para LBDCG refractario a la primera línea o en recaída en los 12 meses posteriores a su finalización.",
+     "key_outcomes": "Los ensayos citados muestran mejores resultados con axi-cel que con el tratamiento basado en platino seguido de auto-TPH en enfermedad primariamente refractaria o con recaída temprana.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "lisocabtagén maraleucel",
+     "evidence_level": null,
+     "summary": "Autorizado por la EMA para este escenario; no financiado en España en abril de 2024. Los ensayos citados muestran mejores resultados con liso-cel que con platino seguido de auto-TPH en enfermedad primariamente refractaria o con recaída temprana.",
+     "conditions_for_use": "Su inclusión corresponde a la autorización europea, no a una opción financiada por el SNS en la fecha de la guía."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Antes de decidir la segunda línea",
+     "method": "Confirmación histológica de la enfermedad según las indicaciones de biopsia.",
+     "interpretation": "La biopsia es obligatoria en las situaciones clínicas especificadas."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "El algoritmo expresa la recaída temprana como < 12 meses, mientras que el protocolo y la indicación autorizada se refieren a recaída en los 12 meses. La edad mayor de 65 años no redujo la efectividad de las terapias CAR-T en los ensayos de segunda línea citados.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "linfoma de células B de alto grado",
+   "setting": "second_line",
+   "patient_population": "Pacientes con edad ≥ 18 años, LBAG histológicamente confirmado, enfermedad refractaria o en recaída en los 12 meses después de completar la inmunoquimioterapia inicial, ECOG 0-1 y tratamiento previo con un anticuerpo monoclonal anti-CD20, salvo tumor CD20 negativo, y un régimen con antraciclinas.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La indicación española financiada permite valorar axicabtagén ciloleucel en segunda línea en este escenario.",
+    "Las recomendaciones de identificación y derivación del LBDCG se extienden al LBAG."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "axicabtagén ciloleucel",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "CAR-T autorizado por la EMA y financiado por el SNS para LBAG refractario a la primera línea o con recaída en los 12 meses posteriores.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "lisocabtagén maraleucel",
+     "evidence_level": null,
+     "summary": "Cuenta con autorización europea en este escenario, pero no con financiación española en abril de 2024.",
+     "conditions_for_use": "Opción recogida por su autorización de la EMA, diferenciada de las indicaciones financiadas."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "linfoma B primario mediastínico",
+   "setting": "second_line",
+   "patient_population": "Pacientes con LBPM refractario a la inmunoquimioterapia de primera línea o con recaída en los 12 meses posteriores a su finalización.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La guía recoge la autorización europea de lisocabtagén maraleucel para este escenario, diferenciándola de la financiación española."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "lisocabtagén maraleucel",
+     "evidence_level": null,
+     "summary": "CAR-T autorizado por la EMA para LBPM con refractariedad o recaída temprana tras la primera línea.",
+     "conditions_for_use": "Indicación no financiada por el SNS en abril de 2024."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Las recomendaciones generales de la sección de linfoma B de células grandes también abarcan el LBPM.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "linfoma folicular de grado 3B",
+   "setting": "second_line",
+   "patient_population": "Pacientes con LF3B refractario a la inmunoquimioterapia de primera línea o con recaída en los 12 meses siguientes a su finalización.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La autorización europea de lisocabtagén maraleucel incluye este escenario."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "lisocabtagén maraleucel",
+     "evidence_level": null,
+     "summary": "CAR-T con indicación aprobada por la EMA en LF3B con fracaso de la primera línea en el escenario descrito.",
+     "conditions_for_use": "Sin financiación española en abril de 2024."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_07"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "linfoma B difuso de células grandes",
+   "setting": "second_line",
+   "patient_population": "Pacientes con recaída > 12 meses después de la primera línea; la aptitud para auto-TPH depende de factores como las comorbilidades y la edad.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "El algoritmo propone confirmar histológicamente la recaída y discutir el caso con el comité Linfoma/TPH para una segunda línea no CAR-T.",
+    "La estrategia tradicional utiliza rescate basado en platino y, si la enfermedad es quimiosensible y el paciente es candidato, auto-TPH.",
+    "Ante una nueva recaída tras la segunda línea no CAR-T, debe valorarse CAR-T en tercera línea."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "quimioterapia de rescate basada en platino",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Estrategia tradicional de segunda línea, seguida de auto-TPH en pacientes aptos con respuesta a la quimioterapia.",
+     "key_outcomes": "En la población con LBDCG descrita por los estudios citados, hasta un 50% no son candidatos a auto-TPH por edad avanzada o comorbilidades; solo aproximadamente la mitad de los aptos responde al rescate y alcanza el auto-TPH.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "En la recaída",
+     "method": "Confirmación histológica.",
+     "interpretation": null
+    },
+    {
+     "timepoint": "Después de la quimioterapia de rescate",
+     "method": "Evaluación de la respuesta.",
+     "interpretation": "La quimiosensibilidad determina la posibilidad de continuar hacia auto-TPH en pacientes aptos."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "linfoma B difuso de células grandes",
+   "setting": "third_line_plus",
+   "patient_population": "Adultos con edad ≥ 18 años, diagnóstico histológico confirmado y enfermedad refractaria o en recaída después de 2 o más líneas sistémicas. La tabla de selección señala la falta de evidencia de ensayos clínicos en mayores de 75 años.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Tras una recaída posterior a segunda línea no CAR-T, se debe valorar CAR-T en tercera línea.",
+    "La selección exige confirmar la enfermedad refractaria mediante nueva biopsia que ratifique el diagnóstico.",
+    "Si una nueva biopsia no es segura, debe confirmarse progresión en localizaciones previamente documentadas como enfermedad activa.",
+    "Las situaciones dudosas de elegibilidad deben discutirse con el centro infusor."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "axicabtagén ciloleucel",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "CAR-T financiado en España para LBDCG en recaída o refractario después de 2 o más líneas sistémicas; la guía señala su potencial curativo.",
+     "key_outcomes": "En los datos de práctica clínica citados, axi-cel presenta una tasa de respuesta completa del 51,0% y una mediana de supervivencia libre de progresión de 7,3 meses.",
+     "duration_cycles": null
+    },
+    {
+     "name": "tisagenlecleucel",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "CAR-T financiado en adultos con LBDCG en recaída o refractario después de 2 o más líneas sistémicas; la guía también le atribuye potencial curativo.",
+     "key_outcomes": "En los datos de práctica clínica citados, tisa-cel presenta una tasa de respuesta completa del 39,0% y una mediana de supervivencia libre de progresión de 3,3 meses.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "lisocabtagén maraleucel",
+     "evidence_level": null,
+     "summary": "Autorizado por la EMA en LBDCG en recaída o refractario después de 2 o más líneas sistémicas.",
+     "conditions_for_use": "No financiado en España en abril de 2024."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Antes de CAR-T",
+     "method": "Nueva biopsia o, si no es segura, comprobación de progresión en sitios previamente afectados.",
+     "interpretation": "Debe confirmarse el diagnóstico y la actividad de la enfermedad conforme a los criterios del protocolo."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Los protocolos españoles también consideran ECOG de 0 a 1, función orgánica, tratamientos anteriores y reserva medular.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "linfoma B primario mediastínico",
+   "setting": "third_line_plus",
+   "patient_population": "Pacientes con edad ≥ 18 años, LBPM histológicamente confirmado y enfermedad refractaria o en recaída después de 2 o más líneas sistémicas. La tabla española de tercera línea advierte de la falta de evidencia de ensayos clínicos en mayores de 75 años.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "El protocolo español incluye LBPM para axicabtagén ciloleucel.",
+    "La nueva biopsia debe confirmar LBPM; si el procedimiento no es seguro, debe acreditarse progresión en sitios previamente documentados como enfermedad activa."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "axicabtagén ciloleucel",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "CAR-T autorizado por la EMA y financiado en España para LBPM en recaída o refractario después de 2 o más líneas sistémicas.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "lisocabtagén maraleucel",
+     "evidence_level": null,
+     "summary": "Tiene autorización europea para LBPM en recaída o refractario después de 2 o más líneas sistémicas.",
+     "conditions_for_use": "Indicación no financiada en España en abril de 2024."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "En la selección para CAR-T",
+     "method": "Rebiopsia o comprobación de progresión en sitios de enfermedad activa conocidos cuando no sea segura la biopsia.",
+     "interpretation": "Debe confirmarse la enfermedad que motiva el tratamiento."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "linfoma folicular de grado 3B",
+   "setting": "third_line_plus",
+   "patient_population": "Pacientes con LF3B en recaída o refractario después de 2 o más líneas de tratamiento sistémico.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La tabla de indicaciones incluye lisocabtagén maraleucel entre las autorizaciones europeas para este escenario."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "lisocabtagén maraleucel",
+     "evidence_level": null,
+     "summary": "CAR-T autorizado por la EMA después de 2 o más líneas sistémicas en LF3B en recaída o refractario.",
+     "conditions_for_use": "Sin financiación por el SNS en abril de 2024."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_07"
+  },
+  {
+   "pathway_id": "path_13",
+   "condition": "linfoma folicular transformado a LBDCG",
+   "setting": "relapsed_refractory",
+   "patient_population": "Pacientes con LF transformado a LBDCG, incluidos quienes han recibido varias líneas antes de la transformación. La tabla española de tercera línea contempla edad ≥ 18 años y advierte de la falta de evidencia de ensayos clínicos en mayores de 75 años.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La derivación para CAR-T debe plantearse de forma semejante a la del LBDCG.",
+    "Se recomienda contactar con el centro CAR-T desde que se identifica la transformación para acordar la estrategia terapéutica.",
+    "En la selección de tercera línea, la rebiopsia debe confirmar LF transformado a LBDCG.",
+    "Cuando no sea seguro realizar otra biopsia, debe demostrarse progresión en localizaciones conocidas de enfermedad activa."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "axicabtagén ciloleucel",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Incluido en el protocolo español de tercera línea que contempla LF transformado a LBDCG.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "tisagenlecleucel",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Incluido en el protocolo español de tercera línea que contempla LF transformado a LBDCG.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "líneas de tratamiento ya utilizadas pretransformación",
+     "reason": "En pacientes expuestos a varias líneas antes de la transformación, la guía recomienda no repetirlas para tratar el LF transformado."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "En la valoración para CAR-T",
+     "method": "Rebiopsia para confirmar la transformación a LBDCG.",
+     "interpretation": "Si no es segura, debe verificarse progresión en sitios previamente documentados."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_14",
+   "condition": "linfoma B difuso de células grandes",
+   "setting": "bridging",
+   "patient_population": "Pacientes que necesitan control de la enfermedad mientras esperan CAR-T.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Cualquier terapia puente, incluida la radioterapia local, debe consensuarse con el centro CAR-T.",
+    "Pueden considerarse regímenes semejantes a los utilizados en rescate, recordando que el objetivo es controlar síntomas y progresión para conservar la elegibilidad para CAR-T.",
+    "La radioterapia local puede controlar la enfermedad evitando toxicidades sistémicas."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "R-DHAP",
+     "evidence_level": null,
+     "summary": "La guía cita el rescate basado en platino como una aproximación para elegir tratamiento durante la espera de CAR-T.",
+     "conditions_for_use": "En los ensayos prospectivos citados, R-DHAP, R-ICE y R-GDP producen respuestas objetivas en el 30-50% de los pacientes cuando se administran en segunda línea después del fracaso de R-CHOP; estos resultados no se presentan como una estimación específica de eficacia de terapia puente."
+    },
+    {
+     "name": "R-ICE",
+     "evidence_level": null,
+     "summary": "Régimen basado en platino citado como referencia para una posible estrategia de control antes de CAR-T.",
+     "conditions_for_use": "Elección individualizada y acordada con el centro CAR-T."
+    },
+    {
+     "name": "R-GDP",
+     "evidence_level": null,
+     "summary": "Otra inmunoquimioterapia basada en platino mencionada como aproximación a la selección del tratamiento durante la espera.",
+     "conditions_for_use": "Elección individualizada y acordada con el centro CAR-T."
+    },
+    {
+     "name": "polatuzumab vedotina en combinación con rituximab con o sin bendamustina",
+     "evidence_level": null,
+     "summary": "Se citan resultados en enfermedad recaída o refractaria y eficacia de tratamientos basados en polatuzumab como puente en la práctica clínica.",
+     "conditions_for_use": "Debe distinguirse esta utilización de la cautela sobre la exposición a bendamustina antes de la aféresis."
+    },
+    {
+     "name": "radioterapia",
+     "evidence_level": null,
+     "summary": "Puede utilizarse como tratamiento local prelinfodepleción para el control tumoral.",
+     "conditions_for_use": "Especialmente ante enfermedad localizada o síntomas compresivos, tras acuerdo con el centro CAR-T."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "No hay un régimen ideal establecido por estudios pivotales. Debe valorarse cuidadosamente la secuencia con anticuerpos monoclonales anti-CD19 por la posible interferencia con CAR-T.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_15",
+   "condition": "linfoma de células del manto",
+   "setting": "first_line",
+   "patient_population": "Pacientes con LCM recién diagnosticado.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La guía describe como práctica habitual la quimioinmunoterapia, con o sin auto-TPH de consolidación, seguida de rituximab de mantenimiento.",
+    "Debe anticiparse la posible necesidad futura de CAR-T e identificar el riesgo desde el diagnóstico.",
+    "La caracterización inicial incluye MIPI simplificado, morfología en sangre periférica o aspirado medular, Ki67, estudio de TP53 y cariotipo complejo."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "R-CHOP alternado con citarabina a dosis altas",
+     "evidence_level": null,
+     "summary": "Esquema inicial habitual descrito en la guía; se menciona R-DHAP como régimen con citarabina a dosis altas.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "bendamustina con rituximab",
+     "evidence_level": null,
+     "summary": "Combinación descrita entre los tratamientos habituales de primera línea.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "VR-CAP",
+     "evidence_level": null,
+     "summary": "Otra combinación de quimioinmunoterapia utilizada al diagnóstico.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Al diagnóstico",
+     "method": "Evaluación morfológica de sangre periférica y aspirado de médula ósea, informe histológico, IHC, evaluación citogenética y molecular con detección de mutaciones TP53.",
+     "interpretation": "Se recomienda para identificar pacientes de alto riesgo."
+    },
+    {
+     "timepoint": "Al final de la inducción",
+     "method": "PET/TC.",
+     "interpretation": "Los estudios citados relacionan la respuesta metabólica completa con mejores resultados de supervivencia, también en receptores de auto-TPH."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Ninguna de las terapias aplicadas ha demostrado ser curativa y prácticamente todos los pacientes recaen. La guía advierte de un posible efecto negativo de bendamustina sobre la eficacia posterior de CAR-T en LCM.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_16",
+   "condition": "linfoma de células del manto",
+   "setting": "consolidation",
+   "patient_population": "Pacientes con LCM tratados con quimioinmunoterapia inicial.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Los esquemas iniciales descritos pueden acompañarse o no de auto-TPH de consolidación."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "auto-TPH",
+     "evidence_level": null,
+     "summary": "Procedimiento de consolidación que puede formar parte de la estrategia inicial del LCM.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_17",
+   "condition": "linfoma de células del manto",
+   "setting": "maintenance",
+   "patient_population": "Pacientes con LCM después de la quimioinmunoterapia inicial, con o sin auto-TPH.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La descripción del tratamiento habitual incluye mantenimiento con rituximab."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "rituximab",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Mantenimiento incluido en las estrategias iniciales descritas para LCM.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_18",
+   "condition": "linfoma de células del manto",
+   "setting": "second_line",
+   "patient_population": "Pacientes en primera recaída con alto riesgo por alguna de estas características: Ki67 ≥ 30%, alteración de TP53, masa bulky ≥ 5 cm, forma blastoide/pleomórfica, MIPI de alto riesgo o progresión precoz en menos de 24 meses (POD24).",
+   "biomarker_condition": "TP53 mutado mediante NGS, deleción mediante FISH o sobreexpresión > 50% por IHC son criterios de alto riesgo; Ki67 ≥ 30% es otro criterio.",
+   "decision_rules": [
+    "Se recomienda contactar con el centro CAR-T antes de iniciar la segunda línea en pacientes de alto riesgo.",
+    "La guía describe una utilización creciente de iBTK en la primera recaída.",
+    "Debe mantenerse seguimiento clínico estrecho; ante sospecha de respuesta insuficiente o progresión, la reestadificación debe adelantarse y realizarse con urgencia.",
+    "En el algoritmo, EE o PE conducen a remisión al centro CAR-T; si existe EE a las 8 semanas, debe revisarse el beneficio de mantener iBTK.",
+    "Si se mantiene RP o RC, el algoritmo contempla continuar la vigilancia clínica y remitir para CAR-T cuando se produzca recaída."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "iBTK",
+     "evidence_level": null,
+     "summary": "Clase terapéutica descrita como cada vez más utilizada en primera recaída; el algoritmo especifica controles tras iniciar ibrutinib.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "En cada recaída",
+     "method": "Evaluación morfológica, informe histológico, IHC y estudio citogenético y molecular con TP53; el algoritmo añade recalcular MIPI, PET/TC basal, inmunofenotipado y biopsia de confirmación cuando sea factible.",
+     "interpretation": "Permite revaluar el riesgo y orientar la derivación."
+    },
+    {
+     "timepoint": "Cada 2 o 3 meses",
+     "method": "Evaluación clínica más estrecha en pacientes de alto riesgo.",
+     "interpretation": null
+    },
+    {
+     "timepoint": "Tras una revaluación que muestre respuesta parcial",
+     "method": "Seguimiento mensual o bimensual.",
+     "interpretation": null
+    },
+    {
+     "timepoint": "Dentro de las 8-12 semanas posteriores al inicio de ibrutinib",
+     "method": "Reestadificación de la enfermedad en todos los pacientes.",
+     "interpretation": "Debe adelantarse de forma urgente si preocupa una respuesta subóptima o progresión."
+    },
+    {
+     "timepoint": "Mensualmente hasta el mes 6",
+     "method": "Revisión según el algoritmo de seguimiento.",
+     "interpretation": "Si continúan RP o RC, se mantiene vigilancia clínica."
+    },
+    {
+     "timepoint": "Tras la segunda línea",
+     "method": "Informe histológico y Ki67, estudio de mutación/deleción de TP53 o TP53 por IHC y PET/TC final, con PET/TC pretratamiento.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "La experiencia de práctica clínica citada sugiere que iniciar la derivación ante los primeros signos de fracaso de ibrutinib podría disminuir la pérdida de elegibilidad para CAR-T.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_19",
+   "condition": "linfoma de células del manto",
+   "setting": "second_line",
+   "patient_population": "Pacientes con primera recaída que no se han identificado como de alto riesgo.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Se recomienda contactar con el centro CAR-T cuando se identifique la segunda recaída.",
+    "La guía describe el uso creciente de iBTK en la primera recaída.",
+    "La reestadificación debe adelantarse si existen indicios de respuesta subóptima o progresión.",
+    "El algoritmo propone remisión al centro CAR-T ante EE o PE y revisar el beneficio de iBTK si persiste EE a las 8 semanas.",
+    "Con RP o RC mantenidas se continúa la vigilancia clínica, valorando la remisión para CAR-T ante recaída."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "iBTK",
+     "evidence_level": null,
+     "summary": "Tratamiento descrito como cada vez más utilizado en la primera recaída de LCM.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "En la recaída",
+     "method": "Recalcular MIPI, PET/TC basal, morfología de sangre periférica o aspirado medular, inmunofenotipado, Ki67, TP53 y confirmación por biopsia cuando sea factible.",
+     "interpretation": "Permite actualizar la clasificación de riesgo."
+    },
+    {
+     "timepoint": "Dentro de las 8-12 semanas posteriores al inicio de ibrutinib",
+     "method": "Reestadificación.",
+     "interpretation": "Debe realizarse antes y con urgencia si se sospecha respuesta insuficiente o progresión."
+    },
+    {
+     "timepoint": "Mensualmente hasta el mes 6",
+     "method": "Revisión según el algoritmo.",
+     "interpretation": "Si persiste RP o RC, continuar la vigilancia clínica."
+    },
+    {
+     "timepoint": "Tras la segunda línea",
+     "method": "Informe histológico y Ki67, estudio de TP53 y PET/TC final, con PET/TC pretratamiento.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_20",
+   "condition": "linfoma de células del manto",
+   "setting": "third_line_plus",
+   "patient_population": "Pacientes con edad ≥ 18 años, LCM histológicamente confirmado, enfermedad en recaída o refractaria después de dos o más líneas sistémicas, ECOG 0-1 y función renal, hepática, pulmonar y cardiaca suficiente. Deben haber recibido un anticuerpo monoclonal anti-CD20, quimioterapia con antraciclinas o bendamustina y un inhibidor de BTK.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "El fracaso tras iBTK define un escenario de mal pronóstico en el que brexu-cel aporta una opción terapéutica.",
+    "En pacientes sin alto riesgo previo, se recomienda contactar con el centro CAR-T al identificar la segunda recaída.",
+    "La elegibilidad debe valorarse conforme al protocolo español de brexucabtagén autoleucel."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "brexucabtagén autoleucel",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "CAR-T autorizado por la EMA y financiado por el SNS para LCM en recaída o refractario después de 2 o más líneas, incluido un iBTK.",
+     "key_outcomes": "En el estudio pivotal, brexu-cel obtuvo respuesta global del 93% y respuesta completa de 67%. Con una mediana de seguimiento actualizada de 35,6 meses, la mediana de supervivencia libre de progresión fue de 25,8 meses y la mediana de supervivencia global de 46,6 meses. Todos habían recibido iBTK y el 62% no había respondido previamente a esa terapia.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Al diagnóstico y tras la segunda y la tercera línea",
+     "method": "Informe histológico y Ki67, estudio de mutación/deleción de TP53 o TP53 por IHC, PET/TC pretratamiento y PET/TC final.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "La carga tumoral y el ritmo de progresión son factores importantes para que los candidatos lleguen a recibir CAR-T. La guía recoge eficacia de nuevas generaciones de iBTK en pacientes tratados previamente con iBTK, sin establecer aquí una secuencia alternativa concreta.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_21",
+   "condition": "linfoma de células del manto",
+   "setting": "bridging",
+   "patient_population": "Pacientes con LCM que requieren tratamiento puente hacia CAR-T.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La terapia puente debe acordarse con el centro CAR-T.",
+    "Se recomienda mantener iBTK o emplear quimioterapia de baja intensidad."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "iBTK",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Se recomienda continuar el tratamiento como puente, de forma consensuada con el centro CAR-T.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "quimioterapia de baja intensidad",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Opción puente recomendada tras acuerdo con el centro CAR-T.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "La guía cita evidencia de que la exposición previa a bendamustina puede afectar negativamente a la eficacia posterior de CAR-T en LCM.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_22",
+   "condition": "linfoma folicular",
+   "setting": "first_line",
+   "patient_population": "Pacientes con LF que cumplen criterios para iniciar tratamiento.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La estrategia inicial habitual descrita es inmunoquimioterapia seguida de mantenimiento con un anticuerpo anti-CD20.",
+    "El algoritmo propone valorar FLIPI como riesgo basal y POD24 como riesgo dinámico.",
+    "La progresión en los dos primeros años, las respuestas posteriores breves, FLIPI de alto riesgo o la transformación histológica identifican pacientes de alto riesgo."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "inmunoquimioterapia",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Tratamiento habitual de primera línea cuando el LF requiere intervención.",
+     "key_outcomes": "En los estudios citados, aproximadamente el 20% de quienes reciben quimioinmunoterapia inicial presenta POD24. La supervivencia global a 5 años en pacientes POD24 oscila entre el 34 y el 50%, frente al 90% en quienes no presentan recurrencia temprana.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Al evaluar la respuesta a cada línea",
+     "method": "PET/TC.",
+     "interpretation": null
+    },
+    {
+     "timepoint": "Después de cada recaída",
+     "method": "Biopsia.",
+     "interpretation": "Se recomienda para descartar transformación histológica."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "La guía remite a la guía terapéutica de GELTAMO por la diversidad de opciones y la complejidad de las secuencias.",
+   "condition_ref": "cond_06"
+  },
+  {
+   "pathway_id": "path_23",
+   "condition": "linfoma folicular",
+   "setting": "maintenance",
+   "patient_population": "Pacientes con LF después de la inmunoquimioterapia inicial.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La descripción del tratamiento inicial habitual incluye mantenimiento posterior con un anticuerpo anti-CD20."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "anticuerpo anti-CD20",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Mantenimiento posterior a la inmunoquimioterapia de primera línea.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_06"
+  },
+  {
+   "pathway_id": "path_24",
+   "condition": "linfoma folicular",
+   "setting": "second_line",
+   "patient_population": "Pacientes con LF en primera recaída o con refractariedad tras la primera línea.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "No existe un tratamiento estándar para LF en recaída o refractario.",
+    "En segunda línea puede elegirse inmunoquimioterapia o un régimen sin quimioterapia.",
+    "En algunos pacientes puede añadirse auto-TPH.",
+    "El riesgo debe revaluarse según POD24, duración de respuestas posteriores, FLIPI y evidencia de transformación."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "inmunoquimioterapia",
+     "evidence_level": null,
+     "summary": "Una de las posibilidades descritas para segunda línea.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "rituximab/lenalidomida",
+     "evidence_level": null,
+     "summary": "Alternativa de segunda línea sin quimioterapia.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "auto-TPH",
+     "evidence_level": null,
+     "summary": "Puede complementar la terapia de segunda línea en algunos casos.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Después de cada recaída",
+     "method": "Biopsia.",
+     "interpretation": "Debe descartarse transformación histológica."
+    },
+    {
+     "timepoint": "En la evaluación de respuesta a la segunda línea",
+     "method": "PET/TC.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Las respuestas sucesivas breves o de mala calidad y la refractariedad son señales relevantes para valorar contacto con el centro CAR-T.",
+   "condition_ref": "cond_06"
+  },
+  {
+   "pathway_id": "path_25",
+   "condition": "linfoma folicular",
+   "setting": "third_line_plus",
+   "patient_population": "Pacientes con LF en segunda recaída o posteriores, especialmente de alto riesgo por POD-24, respuestas posteriores de corta duración, FLIPI de alto riesgo o transformación histológica.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "A partir de la segunda recaída se recomienda valorar contactar con el centro CAR-T en pacientes de alto riesgo.",
+    "El algoritmo propone considerar ese contacto ante POD24, respuestas de mala calidad o breves y refractariedad.",
+    "En tercera línea y posteriores se describen distintas opciones farmacológicas, sin establecer un estándar único.",
+    "La elección y secuenciación deben tener en cuenta la posibilidad de CAR-T."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "inhibidores de PI3K",
+     "evidence_level": null,
+     "summary": "Opciones mencionadas para tercera línea y posteriores.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "iBTK en combinación",
+     "evidence_level": null,
+     "summary": "Otra posibilidad terapéutica citada en líneas avanzadas.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "mosunetuzumab",
+     "evidence_level": null,
+     "summary": "Anticuerpo biespecífico citado con resultados destacados, al menos en términos de respuesta.",
+     "conditions_for_use": null
+    },
+    {
+     "name": "tisagenlecleucel",
+     "evidence_level": null,
+     "summary": "Autorizado por la EMA en adultos con LF en recaída o refractario después de 2 o más líneas sistémicas.",
+     "conditions_for_use": "Esta indicación no estaba financiada en España en abril de 2024."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Después de cada recaída",
+     "method": "Biopsia.",
+     "interpretation": "Se recomienda descartar transformación histológica."
+    },
+    {
+     "timepoint": "Al evaluar la respuesta a cada línea",
+     "method": "PET/TC.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "La eficacia de los tratamientos convencionales se limita a medida que aumenta la progresión o refractariedad; la guía también destaca resultados favorables recientes de anticuerpos monoclonales biespecíficos en tercera línea.",
+   "condition_ref": "cond_06"
+  },
+  {
+   "pathway_id": "path_26",
+   "condition": "linfoma folicular",
+   "setting": "third_line_plus",
+   "patient_population": "Pacientes con edad ≥ 18 años, LF histológicamente confirmado, enfermedad refractaria o en recaída tras al menos tres líneas y ECOG 0-1. La financiación española requiere POD24: progresión antes de los 24 meses de la primera línea, que debía incluir un anticuerpo monoclonal anti-CD20, salvo tumor CD20 negativo, combinado con un agente alquilante.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La autorización de la EMA de axicabtagén ciloleucel comprende LF en recaída o refractario después de 3 o más líneas sistémicas.",
+    "La selección financiada en España para cuarta línea exige además POD24 y los restantes criterios del protocolo.",
+    "La identificación y el contacto con el centro CAR-T deben valorarse desde la segunda recaída en pacientes de alto riesgo, para anticipar la secuencia terapéutica."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "axicabtagén ciloleucel",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "CAR-T autorizado tras 3 o más líneas y financiado en España para pacientes POD24 que cumplen los criterios del protocolo de cuarta línea.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Después de cada recaída",
+     "method": "Biopsia.",
+     "interpretation": "Descartar transformación histológica."
+    },
+    {
+     "timepoint": "Al evaluar la respuesta a cada línea",
+     "method": "PET/TC.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "La guía cita un posible efecto perjudicial de bendamustina previa sobre la eficacia de CAR-T en LF. La transformación histológica conduce a abordar la derivación como en LBDCG.",
+   "condition_ref": "cond_06"
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "01 Introducción",
+   "content": "La terapia con células T con receptor de antígeno quimérico (chimeric antigen receptor T cell –CAR-T–) se ha incorporado como una alternativa innovadora y eficaz para pacientes con linfoma no Hodgkin de células B (LNH-B) en recaída o refractarios. Su utilización plantea dificultades clínicas y organizativas, porque requiere la intervención de distintos agentes, procedimientos específicos y autorizaciones sanitarias. El Ministerio de Sanidad publicó en 2018 el Plan de Abordaje de Terapias Avanzadas en el Sistema Nacional de Salud (SNS), coincidiendo con la aprobación en España de los dos primeros CAR-T oncohematológicos. Durante estos 5 años aumentaron los centros cualificados y las indicaciones autorizadas, lo que amplió la población potencialmente candidata y la necesidad de reconocerla de forma temprana. Identificar a los candidatos, idealmente desde los primeros signos de fracaso terapéutico, puede incrementar sus posibilidades de recibir el tratamiento o de llegar a un centro infusor. Entre las barreras para la derivación figuran el deterioro clínico y las dificultades de los especialistas en linfoma para establecer la idoneidad del paciente o el momento adecuado. Un estudio de 4 países europeos, Alemania, España, Francia e Italia, encontró que entre el 58 y el 83% de los pacientes con linfoma B difuso de células grandes (LBDCG) refractario o en recaída que cumplían una indicación CAR-T aprobada por la European Medicines Agency (EMA) no recibieron estas terapias. Las comorbilidades, la situación clínica y las demoras durante la identificación y la derivación contribuyen a esta falta de acceso. La guía plantea revisar la situación española y las oportunidades de mejora de la identificación y derivación de pacientes con LNH-B dentro del SNS. Con ese propósito se creó IDEaL (Identificación y Derivación Temprana de Pacientes con Linfoma Candidatos a Terapias CAR-T), cuyo objetivo principal es ofrecer recomendaciones consensuadas que orienten la mejora de estos procesos en España."
+  },
+  {
+   "heading": "02 Metodología",
+   "content": "La Sociedad Española de Hematología y Hemoterapia (SEHH), junto con GELTAMO y GETH-TC, desarrolló IDEaL mediante el Grupo de Trabajo CORE, integrado por 9 especialistas en hematología. El comité intervino desde la concepción del proyecto hasta su desarrollo y la formulación de las recomendaciones finales. Primero se definieron el marco y el alcance, centrados en identificar, seleccionar y derivar pacientes, más que en la aféresis, los acontecimientos adversos, la infusión o el seguimiento. Se acordó preparar un documento breve con recomendaciones generales y otras dirigidas a cada tipo de LNH-B con indicaciones CAR-T autorizadas por la EMA. Después se diseñaron el enfoque y el contenido de una encuesta online para especialistas en hematología del SNS, destinada a conocer la situación de las terapias CAR-T en España. El comité estableció cuántos centros y especialistas se invitarían y cuáles serían."
+  },
+  {
+   "heading": "Encuesta a especialistas en hematología del Sistema Nacional de Salud",
+   "content": "La encuesta online se remitió a una muestra de 81 especialistas en hematología de hospitales de todas las comunidades autónomas (CC. AA.). La distribución inicial de invitaciones por CC. AA. se basó en su población adulta y después se ajustó para incluir centros de características diversas y reforzar la representación de los centros derivadores. El cuestionario incluía hasta 74 preguntas, condicionadas principalmente por la pertenencia o no a un centro cualificado por el Ministerio de Sanidad para administrar CAR-T. También se consideraron la experiencia de los centros cualificados con estas terapias, el volumen de pacientes, los trasplantes efectuados y los ensayos clínicos activos. La encuesta se organizó en tres bloques: características demográficas del participante y su hospital; cuestiones sobre el proceso general de las CAR-T; y preguntas sobre 3 tipos de linfoma, LBDCG, linfoma de células del manto (LCM) y linfoma folicular (LF). El periodo de respuesta online abarcó del 31 de octubre al 17 de diciembre de 2023. Tras analizar las respuestas, el Comité Científico discutió los resultados y formuló propuestas para mejorar la identificación, selección y derivación de candidatos con LNH-B. Las recomendaciones se distribuyeron entre aspectos generales y cuestiones específicas de los 3 tipos de LNH-B con CAR-T aprobados en Europa: LBDCG, LCM y LF. Finalmente, los miembros del comité revisaron y validaron el documento de consenso."
+  },
+  {
+   "heading": "3.1 Definición y manejo",
+   "content": "La terapia CAR-T ha transformado el tratamiento de los síndromes linfoproliferativos refractarios o en recaída tras inmunoquimioterapia. Consiste en obtener linfocitos del paciente mediante aféresis y modificarlos genéticamente para que identifiquen un antígeno tumoral concreto. Su manejo difiere del de los fármacos dirigidos a dianas terapéuticas y, en hematología oncológica, comparte aspectos logísticos y requisitos con el trasplante de progenitores hematopoyéticos. Exige atención multidisciplinaria y centros con capacidad asistencial, profesionales y medios técnicos que garanticen una administración fiable y segura. En términos generales, los centros infusores deben contar con una unidad clínica organizada, procedimientos específicos para atender complicaciones y una Unidad de Cuidados Intensivos (UCI) próxima, con colaboración consolidada entre ambas unidades. Los equipos deben integrar a los clínicos participantes, farmacia hospitalaria y enfermería. En España, el Plan de Abordaje de Terapias Avanzadas adoptó un sistema de centros de referencia para administrar CAR-T en el SNS. En 2019 se designaron 9 centros cualificados para linfoma, distribuidos en 7 oficiales, 1 adicional y 1 extraordinario. En 2022 la red alcanzó 25 centros, con 20 oficiales, 4 adicionales y 1 extraordinario. Las particularidades de estas terapias también determinan los requisitos de los candidatos. Los protocolos farmacoclínicos españoles de las 3 terapias aprobadas hasta ese momento para linfoma se apoyan en los criterios de los ensayos clínicos. La elegibilidad contempla las comorbilidades, una función renal, hepática, pulmonar y cardiaca suficiente, un estado general Eastern Cooperative Oncology Group (ECOG) de 0 a 1, los tratamientos previos y una reserva medular adecuada. Los protocolos también establecen circunstancias clínicas en las que no deben utilizarse CAR-T. Aunque la identificación suele basarse en los criterios de inclusión y exclusión de los ensayos pivotales, la deliberación de unidades o comités multidisciplinarios puede sustituir los criterios ambiguos. La evidencia de práctica clínica real ha mostrado que determinadas poblaciones inicialmente sin datos pueden recibir CAR-T con eficacia y seguridad similares a las del resto de pacientes. Esto ha permitido ampliar la derivación más allá de las condiciones utilizadas en los ensayos. La EMA había autorizado 4 terapias: axicabtagén ciloleucel (axicel), brexucabtagén autoleucel (brexu-cel), lisocabtagén maraleucel (liso-cel) y tisagenlecleucel (tisa-cel). Sus 6 indicaciones en LNH-B comprenden LBDCG, linfoma de células B de alto grado (LBAG), linfoma B primario mediastínico (LBPM), LCM, LF y LF de grado 3B (LF3B). En España, en abril de 2024, solo algunas de estas indicaciones estaban financiadas. La Tabla 1 presenta los principios activos, las fechas de autorización de comercialización por la EMA, las indicaciones europeas y su financiación por el SNS."
+  },
+  {
+   "heading": "3.2 Proceso de derivación de las terapias CAR-T",
+   "content": "El Ministerio de Sanidad estableció un procedimiento nacional que somete a cada candidato a la valoración de las estructuras correspondientes de su comunidad autónoma, incluidos servicios de farmacia hospitalaria y comisiones de farmacia y terapéutica hospitalarias y/o autonómicas, además de un Grupo de Expertos nacional. La Figura 1 resume el circuito asistencial y diferencia los centros cualificados de los no cualificados. El especialista o servicio responsable inicia el proceso al identificar al candidato. En un hospital cualificado, el Comité Técnico Multidisciplinario de Terapias Avanzadas evalúa si reúne las condiciones para recibir CAR-T. Tras la aprobación de ese comité, el organismo autonómico responsable valora habitualmente el caso. Si la evaluación es favorable, se envían la solicitud y el informe clínico a la Subdirección de Calidad y Medicamentos de la Dirección General de Cartera Básica de Servicios del SNS y Farmacia (DGCBSSNSF). Esta comprueba que la solicitud esté completa y que el informe reúna la información mínima exigida. Después remite la documentación a varios integrantes del Grupo de Expertos en la utilización de medicamentos CAR-T, que emiten un dictamen favorable o desfavorable. En hospitales no cualificados, el procedimiento es parecido, pero el centro de origen debe contactar con el infusor, lo que prolonga el tiempo hasta el inicio del tratamiento. El circuito contempla otro tratamiento cuando no se aprueba CAR-T, tratamiento pre-aféresis o holding si es necesario, aféresis, producción, terapia puente o bridging si se precisa, linfodepleción e infusión. La derivación requiere coordinación específica entre los profesionales implicados. La distancia entre centros puede obligar al paciente a desplazarse desde su residencia. Una derivación ineficiente puede retrasar el acceso y perjudicar los resultados. Un análisis de práctica clínica real del Reino Unido atribuyó la imposibilidad de administrar CAR-T en el 53% de los pacientes a progresión o muerte durante la demora entre la propuesta inicial de derivación y la infusión. En otro análisis de práctica clínica real de los Países Bajos, la progresión fue la causa principal de no infusión y afectó al 75% de los pacientes que no llegaron a recibirla. Aunque los procedimientos varían por país y región, habitualmente se deriva a un equipo multidisciplinario regional especializado, que puede vincularse a comités nacionales para apoyo clínico o confirmación de financiación. Estos equipos verifican la elegibilidad conforme a los criterios de inclusión y exclusión y a las indicaciones del fabricante. Posteriormente, el centro CAR-T evalúa directamente al paciente y a sus cuidadores, informa de beneficios, riesgos y complicaciones, y facilita la comprensión necesaria para otorgar el consentimiento informado. Tras autorizar el tratamiento, se programa la aféresis para recoger los linfocitos. Antes de ella puede requerirse terapia preaféresis, también denominada terapia holding o holding therapy, para controlar los síntomas y la repercusión de la masa tumoral, evitar disfunción orgánica y prevenir el deterioro funcional causado por el tumor. Después de la aféresis, los linfocitos se envían a fabricación y el producto CAR-T regresa al hospital para su administración. Durante la espera puede utilizarse terapia prelinfodepleción, también llamada terapia puente o bridging therapy, entre la aféresis y la infusión. No existe evidencia de estudios pivotales que establezca el régimen ideal para las estrategias preaféresis y prelinfodepleción. La elección debe individualizarse según la carga tumoral, el número y tipo de líneas previas y el intervalo previsto entre aféresis e infusión. Los estudios han utilizado como puente esteroides, quimioterapia, inmunoterapia, inmunomoduladores, radioterapia o combinaciones. Los ensayos prospectivos en LBDCG ofrecen una aproximación a las alternativas durante la espera. Las inmunoquimioterapias con platino R-DHAP, formada por rituximab, dexametasona, dosis altas de citarabina y cisplatino; R-ICE, con rituximab, ifosfamida, carboplatino y etopósido; y R-GDP, con rituximab, gemcitabina, dexametasona y cisplatino, pueden obtener respuestas objetivas en el 30-50% de los pacientes cuando se administran en segunda línea tras el fracaso de la inducción con rituximab, ciclofosfamida, doxorubicina, vincristina y prednisona (R-CHOP). Aunque puedan emplearse esquemas semejantes, el objetivo del puente no es el mismo que el del rescate previo al autotrasplante: busca principalmente aliviar síntomas y limitar la progresión para conservar la elegibilidad para CAR-T. También se han descrito resultados similares con polatuzumab vedotina combinado con rituximab, con o sin bendamustina, en pacientes en recaída o refractarios. Los tratamientos basados en polatuzumab han mostrado eficacia como puente en práctica clínica real. La radioterapia puede utilizarse como estrategia prelinfodepleción, especialmente ante enfermedad localizada o síntomas compresivos. La secuencia debe valorar cuidadosamente otras terapias contra el mismo antígeno que CAR-T, como los anticuerpos monoclonales anti-CD19, por la posible interferencia y el riesgo de comprometer su eficacia. Encontrar estrategias mejores será importante para aumentar la elegibilidad y optimizar los resultados. No existe evidencia sobre el beneficio de utilizar o no terapias preaféresis. Sí hay evidencia de menor eficacia de CAR-T cuando se ha empleado bendamustina en líneas previas. Los pacientes expuestos previamente presentan cifras inferiores de linfocitos y plaquetas en la aféresis, asociadas a peores resultados posteriores. Esta pérdida de eficacia podría relacionarse con una fabricación subóptima de CAR-T y con la toxicidad de bendamustina, que ha demostrado deteriorar la función de las células T y ocasionar depleción linfocitaria prolongada durante más de 2 años. También se ha comunicado que bendamustina puede reducir la eficacia de CAR-T en LCM y LF. En los días anteriores a la infusión se reevalúan la enfermedad y la situación clínica. Después se administra quimioterapia linfodepletora para facilitar la expansión posterior de CAR-T. Tras la infusión, el paciente permanece bajo vigilancia estrecha para detectar posibles acontecimientos adversos."
+  },
+  {
+   "heading": "3.3 Una visión de la hematología sobre la situación actual de las terapias CAR-T en España",
+   "content": "El Comité Científico destacó los siguientes resultados de la encuesta a especialistas en hematología del SNS; el anexo remite a información más detallada sobre las preguntas y respuestas. En cuanto a las autorizaciones europeas, el 96% de los encuestados afirmó conocer todas las CAR-T aprobadas por la EMA para linfoma. El 4%, procedente en su totalidad de centros no cualificados, conocía solo algunas. La Figura 2 plantea el conocimiento de las 5 patologías con terapias CAR-T autorizadas en linfoma, con N = 72; recoge 96% para conocimiento de todas, 4% para conocimiento parcial y 0% para desconocimiento de todas. Sobre la financiación española, el 89% manifestó conocer todas las indicaciones financiadas y el 11% solo algunas. Entre los especialistas de centros cualificados, el 96,2% conocía todas las indicaciones financiadas, frente al 84,8% de los no cualificados. El conocimiento parcial correspondió al 3,8% y al 15,2%, respectivamente. La Figura 3 presenta estos resultados con N = 72 e indica 0% de respuestas de desconocimiento de las indicaciones financiadas. Respecto al procedimiento de aprobación de CAR-T, dos terceras partes (67%) declararon conocerlo por completo y el 29% expresó dudas sobre algunas fases. Ningún hematólogo dijo desconocerlo totalmente. La Figura 4, con N = 72, añade un 4% que solo conocía la parte en la que participaba el profesional o su centro y un 0% de desconocimiento completo. En relación con el circuito de derivación de su comunidad autónoma, el 80% afirmó conocerlo plenamente y el 20% señaló dudas parciales; el desconocimiento completo fue del 0%. La Figura 5 señala N = 46 y su aplicación solo a centros no cualificados CAR-T. El mismo conjunto de resultados presenta un desglose por centros cualificados en 2019, cualificados en 2022 y no cualificados: el conocimiento pleno corresponde al 88,2%, 66,7% y 58,7%, respectivamente; las dudas parciales, al 11,8%, 22,2% y 37,0%; y el conocimiento limitado a la parte en que participa el profesional o su centro, al 0%, 11,1% y 4,3%. La explicación del documento destaca un 37% de especialistas de centros no cualificados con dudas sobre algunas fases del circuito. Sobre el momento de contactar con el centro cualificado, el 58,7% lo hacía cuando el paciente ya cumplía los criterios de indicación CAR-T; el 31,1% contactaba antes de cumplirlos si se trataba de un paciente de alto riesgo; y el 20,0% lo hacía en cada progresión o recaída para valorar CAR-T o un ensayo clínico. La Figura 6, con N = 46 y restringida a centros no cualificados CAR-T, añade un 0% para la opción de contactar cuando ya no quedaran alternativas terapéuticas. La selección de candidatos se efectuaba siempre de forma consensuada en un grupo de trabajo, sesión clínica o comité hospitalario según el 69,4% de los participantes; el 16,7% utilizaba habitualmente ese consenso, aunque a veces decidía individualmente. El 11,1% seleccionaba generalmente de manera individual, con consenso ocasional, y el 2,8% lo hacía siempre individualmente. La Figura 7 presenta estos datos con N = 72. En los centros cualificados en 2019, el consenso se utilizaba siempre en el 100% de los casos y las otras tres modalidades representaban el 0%. En los centros cualificados en 2022, las proporciones fueron 64,7% para consenso siempre, 29,4% para consenso la mayoría de las veces, 5,9% para decisión individual la mayoría de las veces y 0% para decisión individual siempre. En centros no cualificados, las cifras respectivas fueron 65,2%, 15,2%, 15,2% y 4,3%. La explicación narrativa resume que la selección siempre consensuada baja al 65% en los centros cualificados en 2022 y en los no cualificados. En relación con el apoyo administrativo para derivar pacientes CAR-T, el 87,0% afirmó no disponer de él. La Figura 8, con N = 46 y limitada a centros no cualificados CAR-T, representa un 13% con apoyo y un 87% sin él. Entre los centros que realizaban trasplantes, el 25% disponía de apoyo y el 75% no. En los centros sin trasplante, todos los especialistas indicaron carecer de ese recurso: 100% sin apoyo y 0% con apoyo."
+  },
+  {
+   "heading": "Recomendaciones generales",
+   "content": "Se considera muy importante que los especialistas que atienden a pacientes con linfoma no Hodgkin de células B (LNH-B) conozcan detalladamente la identificación y valoración de candidatos a CAR-T, así como las indicaciones autorizadas en Europa y financiadas por el sistema público español. La formación y/o la información debería organizarse regionalmente y mantenerse de manera continua.\n\nDebe mejorarse la información que reciben los especialistas sobre la autorización de las terapias CAR-T y la derivación de pacientes, con el fin de agilizar ambos procesos. La selección de candidatos con LNH-B debe acordarse en una sesión clínica, grupo de trabajo o comité hospitalario, regional o nacional, y no decidirse individualmente. Se recomienda consultar al centro infusor cuando existan dudas sobre el cumplimiento de los criterios de selección. Los centros sin comité de linfomas deberían considerar la consulta al centro de referencia CAR-T lo antes posible, antes incluso de que se cumplan todos los criterios de la indicación, para acordar anticipadamente la secuencia terapéutica; esto resulta especialmente importante en pacientes con alto riesgo de recaída o refractarios y potencialmente candidatos a CAR-T. Se recomienda que el centro infusor y el derivador acuerden las terapias administradas antes y después de la aféresis. Ante dudas sobre los criterios establecidos por el ministerio, se recomienda que el especialista del centro derivador contacte con un centro infusor para una valoración individual basada en la evidencia disponible. En pacientes procedentes de centros sin comité de linfoma, se recomienda que profesionales de hematopatología, radiología o medicina nuclear del centro infusor revisen la biopsia y la PET/TC, sin que esta revisión retrase la derivación. Los centros deben disponer de soporte administrativo adecuado para tramitar las derivaciones. Se debe asegurar un acceso equitativo a CAR-T entre centros y comunidades autónomas. Es importante recordar a los especialistas en linfoma que bendamustina antes de CAR-T puede perjudicar los resultados en pacientes que podrían necesitar esta terapia."
+  },
+  {
+   "heading": "4.1 Linfoma B de células grandes",
+   "content": "Los linfomas B de células grandes constituyen un conjunto heterogéneo de neoplasias con células linfoides grandes de linaje B, que incluye LBDCG, LBAG y LBPM. El LBDCG es el más habitual de ellos, supone entre el 25 y el 40% de los LNH y es la forma más frecuente de este tipo de tumor en adultos. En esta guía, las recomendaciones para LBDCG se aplican también a LBAG y LBPM. El apartado incluye además el LF transformado, porque la transformación de LF a LBDCG ocurre comúnmente. La presentación más frecuente del LBDCG es una masa de crecimiento rápido en una o múltiples localizaciones ganglionares o extraganglionares. Su mayor pico de incidencia corresponde a la década de los 60 años. Su morfología muestra infiltración difusa por células medianas o grandes, con nucléolos grandes y citoplasma abundante, que alteran y borran la arquitectura del ganglio afectado. Habitualmente se expresan los antígenos pan-células B CD19, CD20, CD22, CD79a y CD45. El estudio diagnóstico puede combinar datos clínicos, morfología, inmunofenotipo, citogenética convencional y FISH, además de pruebas moleculares para investigar mutaciones y cambios en el número de copias, junto con las características morfológicas, fenotípicas y moleculares. Idealmente se obtiene una biopsia escisional de un ganglio aumentado y sospechoso en la exploración y las imágenes; cuando no es posible, puede utilizarse BAG. La PET/TC debe identificar las localizaciones con mayor captación estandarizada, posiblemente correspondientes a enfermedad más agresiva, y orientar la elección del lugar de biopsia. Diversos autores han investigado cómo reconocer al diagnóstico a quienes tendrán malos resultados con la primera línea. Entre los criterios propuestos de alto riesgo figuran IPI ≥ 3, reordenamientos de MYC y BCL2, correspondientes a linfoma de alto grado doble hit, y linfomas de alto grado NOS. Entre un 30 y un 50% de los pacientes con LBDCG presentan refractariedad o recaída después de la primera línea con R-CHOP, tratamiento de referencia en esa situación, y necesitan una segunda línea. Tradicionalmente se ha utilizado rescate basado en platino seguido de auto-TPH en pacientes quimiosensibles. Sin embargo, hasta un 50% no son candidatos a auto-TPH por comorbilidades previas o edad avanzada; entre los aptos, solo aproximadamente la mitad responde al rescate y llega al auto-TPH. En enfermedad primariamente refractaria o recaída temprana tras primera línea, los estudios citados muestran mejores resultados con axi-cel y liso-cel que con el estándar basado en platino seguido de auto-TPH. Estos resultados motivaron la reciente financiación de axi-cel para esta indicación en España. Las terapias financiadas en tercera línea, axicel y tisa-cel, han mostrado potencial curativo. Los datos citados de práctica real registran respuestas completas del 51,0 y del 39,0%, y medianas de supervivencia libre de progresión de 7,3 y 3,3 meses para axi-cel y tisa-cel, respectivamente. En España, la selección de candidatos se rige por el protocolo farmacoclínico de tisagenlecleucel y axicabtagén ciloleucel para LBDCG y por el protocolo de axicabtagén ciloleucel para LBDCG y linfoma B de alto grado refractarios o en recaída en los 12 meses después de completar la inmunoquimioterapia de primera línea. La Tabla 2 reúne los criterios de inclusión de estos protocolos para segunda y tercera línea. Los estudios poblacionales citados sitúan la mediana de edad al diagnóstico del LBDCG en 66 años y señalan que casi el 30% se diagnostica con una edad superior a los 75 años. En España, la mediana es de 69 años y el 60% tiene más de 65 años. En los ensayos pivotales de segunda línea, tenían al menos 65 años el 28% de los pacientes tratados con axi-cel, el 39% de los incluidos en el ensayo con liso-cel y el 33% de los del ensayo con tisa-cel. En esos estudios, ser mayor de 65 años no afectó a la efectividad de ninguna de las terapias CAR-T. Las recomendaciones posteriores sobre identificación y derivación de pacientes con LBDCG, LBAG y LBPM se fundamentan en la evidencia disponible y en la experiencia del Comité Científico."
+  },
+  {
+   "heading": "Recomendaciones específicas para linfoma B de células grandes",
+   "content": "En pacientes identificados como de alto riesgo al diagnóstico durante la primera línea, se recomienda anticipar que podrían necesitar CAR-T posteriormente. Se recomienda disponer, al diagnóstico y tras la primera línea, del informe histológico, IHC, evaluación citogenética con FISH para MYC y BCL2, PET/TC basal y PET/TC final. Si se sospecha progresión clínica durante la primera línea, se recomienda realizar PET/TC en ese momento. Deben considerarse de alto riesgo al diagnóstico los linfomas B de célula grande con R-IPI ≥ 3, los linfomas B de alto grado doble hit y los linfomas B de alto grado not otherwise specified (NOS). Durante la evolución del LBDCG, deben considerarse de alto riesgo los pacientes con recaída precoz dentro del año o con enfermedad refractaria. Se recomienda obtener una biopsia siempre que sea posible; esta es obligatoria si hubo respuesta completa previa o si, en un paciente refractario, la progresión aparece en una zona distinta de la biopsiada anteriormente. En LF transformado con exposición a varias líneas antes de la transformación, se recomienda no volver a emplear las líneas ya utilizadas antes de transformarse. Es recomendable abordar la derivación para CAR-T del LF transformado como la del LBDCG, y se recomienda contactar con el centro CAR-T desde que se identifica la transformación para acordar la estrategia terapéutica. Se recomienda consensuar con dicho centro cualquier terapia puente, incluida la radioterapia local, que puede controlar la enfermedad y evitar toxicidades sistémicas. La Figura 9 presenta la propuesta de identificación y derivación temprana para CAR-T en LBDCG."
+  },
+  {
+   "heading": "Figura 9. Propuesta de algoritmo para la identificación y la derivación temprana de pacientes con linfoma B difuso de células grandes (LBDCG) a terapias CAR-T",
+   "content": "El algoritmo parte de un paciente con LBDCG e incluye anatomía patológica con FISH y PET/TC para todos los pacientes. Distingue riesgo bajo y alto al diagnóstico. Define el alto riesgo mediante R-IPI ≥ 3, alto grado NOS o alto grado doble hit; en estos pacientes propone anticipar una posible necesidad futura de CAR-T. Incluye tratamiento de 1.ª línea con PET/TC basal y final. Ante recaída < 12 meses o enfermedad primariamente refractaria, plantea confirmación histológica y contacto con el comité CAR-T lo antes posible para valorar CAR-T en 2.ª línea, iniciar el proceso de tratamiento o derivación y consensuar la terapia preaféresis o puente. Ante recaída > 12 meses, propone discutir el caso con el comité Linfoma/TPH y tratamiento de 2.ª línea no CAR-T. Después de CAR-T en 2.ª línea, si hay recaída, se valoran las opciones disponibles de 3.ª línea. Después de una 2.ª línea no CAR-T, si hay recaída, se contempla confirmación histológica y valoración de CAR-T en 3.ª línea."
+  },
+  {
+   "heading": "4.2 Linfoma de células del manto",
+   "content": "El LCM es un subtipo poco frecuente de LNH de célula B madura. Suele presentarse con linfadenopatías generalizadas, enfermedad diseminada al diagnóstico y evolución clínica desfavorable. En Europa occidental representa del 5 al 7% de los linfomas malignos y su incidencia es de 1 a 2 por 100.000 personas/año. La edad media es de 65 años y la proporción entre varones y mujeres es de aproximadamente 3:1. En España, la edad media es de 68 años y el 60% tiene más de 65 años. Su evolución es heterogénea: la mayoría presenta un curso agresivo, mientras que otros pacientes muestran comportamiento indolente. Son frecuentes numerosas alteraciones cromosómicas que contribuyen a la progresión. Aunque se ha avanzado en la comprensión de su biología y en el desarrollo de tratamientos efectivos, el pronóstico general continúa siendo malo. El estudio diagnóstico puede comprender exploración física, histomorfología, inmunofenotipo y citogenética. Debe partir de una muestra quirúrgica, preferiblemente una biopsia ganglionar. La BAG solo debe emplearse cuando no pueda obtenerse una biopsia escisional. Si la manifestación es exclusivamente leucémica, puede bastar una biopsia de médula ósea cuando se demuestren los rasgos típicos: inmunofenotipo compatible, t(11;14)(q13;q32) y sobreexpresión de ciclina. Las guías internacionales citadas recomiendan PET/TC para estadificar los linfomas ávidos de FDG, incluido el LCM. Los estudios citados muestran mayor precisión de PET/TC para detectar afectación ganglionar y esplénica, y relacionan SUV más altos con variantes más agresivas. La PET/TC al finalizar la inducción muestra que los pacientes con respuesta metabólica completa obtienen los mejores resultados de supervivencia, incluidos los tratados con auto-TPH. Debido a las bajas tasas de detección de PET/TC, debe considerarse en todos los casos una biopsia o un aspirado de médula ósea para estudios histológicos e inmunohistoquímicos. La evaluación pronóstica utiliza MIPI, que integra edad, ECOG-PS, LDH sérica y recuento de leucocitos. MIPI-c añade Ki67 para discriminar mejor la supervivencia. Además del alto riesgo según MIPI, son rasgos de alto riesgo la morfología blastoide, Ki67 elevado (> 30%) y alteraciones de TP53. La mayoría de los pacientes recién diagnosticados recibe quimioinmunoterapia: R-CHOP alternado con citarabina a dosis altas, como R-DHAP, bendamustina con rituximab o VR-CAP; puede añadirse auto-TPH de consolidación y se emplea rituximab de mantenimiento. Ninguna de las terapias aplicadas hasta la fecha ha demostrado ser curativa y prácticamente todos los pacientes recaen. Los iBTK se utilizan cada vez más en la primera recaída, pero la progresión después de estos tratamientos implica mal pronóstico. Los resultados previamente comunicados para LCM refractario/recurrente tras iBTK incluían supervivencias globales entre 1,4 y 8,4 meses. Más recientemente, nuevas generaciones de iBTK han mostrado eficacia después de exposición previa a iBTK. La autorización de brexu-cel ha añadido una opción tras la recaída posterior a iBTK. En su estudio pivotal, todos los pacientes habían recibido iBTK; se obtuvo respuesta global del 93% y respuesta completa de 67%. Con una mediana de seguimiento actualizada de 35,6 meses, las medianas de supervivencia libre de progresión y supervivencia global fueron de 25,8 meses y 46,6 meses, respectivamente. El 62% de los participantes no había respondido previamente a iBTK. La experiencia citada de práctica real señala el ritmo evolutivo y la carga de enfermedad como factores clave para el éxito del manejo de candidatos a CAR-T. Los pacientes con estado funcional ECOG inferior, histología blastoide y volumen superior a 5 cm, características relacionadas con respuestas más breves a ibrutinib, presentaron mayores tasas de abandono del proceso de elegibilidad para CAR-T, lo que refleja su pronóstico especialmente desfavorable. En teoría, derivar desde los primeros indicios de fracaso de ibrutinib podría reducir ese abandono y mejorar el acceso a CAR-T. En España, el manejo se basa en el protocolo farmacoclínico de brexucabtagén autoleucel para LCM refractario o en recaída después de dos o más líneas sistémicas. La Tabla 3 presenta los criterios de selección de ese protocolo. Las recomendaciones posteriores se apoyan en la evidencia disponible y en la experiencia del Comité Científico."
+  },
+  {
+   "heading": "Recomendaciones específicas para linfoma de células de manto",
+   "content": "Para identificar el alto riesgo se recomienda realizar, tanto al diagnóstico como en cada recaída, evaluación morfológica de sangre periférica y aspirado de médula ósea, informe histológico, IHC y evaluación citogenética y molecular que incluya mutaciones TP53. En la primera recaída deben considerarse de alto riesgo los pacientes con cualquiera de estos rasgos: Ki67 ≥ 30%; TP53 mutado por next generation sequencing –NGS–, deleción por FISH o sobreexpresión > 50% por IHC; masa bulky ≥ 5 cm; morfología blastoide/pleomórfica; MIPI de alto riesgo; o progresión precoz en menos de 24 meses (POD24). En pacientes de alto riesgo, se recomienda contactar con el centro CAR-T antes de iniciar la segunda línea y efectuar evaluaciones más estrechas cada 2 o 3 meses. Si la revaluación del tratamiento muestra respuesta parcial, el seguimiento debe ser mensual o bimensual. En quienes no se hayan identificado como de alto riesgo, se recomienda contactar con el centro CAR-T al detectar la segunda recaída. Como terapia puente, se recomienda mantener iBTK o utilizar quimioterapia de baja intensidad, de acuerdo con el centro CAR-T. Al diagnóstico y tras la segunda y la tercera línea se recomienda disponer de informe histológico y Ki67, evaluación de mutación/deleción de TP53 o TP53 mediante IHC, PET/TC pretratamiento y PET/TC final. La Figura 10 propone el circuito de identificación y derivación temprana de pacientes con LCM para CAR-T."
+  },
+  {
+   "heading": "Figura 10. Propuesta de algoritmo para la identificación y la derivación temprana de pacientes con linfoma de células del manto (LCM) a terapias CAR-T",
+   "content": "El algoritmo propone prever que los pacientes con LCM podrían necesitar CAR-T. La evaluación inicial incorpora MIPI simplificado, morfología de sangre periférica o aspirado de médula ósea para distinguir LCM blastoide/pleomórfico o clásico, índice Ki67, estudio de mutación TP53 o TP53 por inmunohistoquímica y cariotipo complejo. Se diferencian grupos de bajo y alto riesgo al diagnóstico. En la recaída se propone recalcular MIPI, realizar PET/TC basal, revisar la morfología de sangre periférica o aspirado medular, efectuar inmunofenotipado, confirmar por biopsia la recaída de LCM cuando sea factible y evaluar Ki67 y mutación TP53 o TP53 por inmunohistoquímica. El recorrido incluye discusión del caso con el centro CAR-T y tratamiento de 2.ª línea, diferenciando enfermedad de bajo y alto riesgo. Se plantea vigilancia clínica estrecha y reestadificación de todos los pacientes dentro de las 8-12 semanas desde el inicio de ibrutinib. Si preocupa una respuesta subóptima o progresión, la reestadificación debe adelantarse con carácter urgente. Con EE o PE, se propone remitir al centro CAR-T y revisar el beneficio de iBTK si persiste EE a las 8 semanas. Con RP se propone revisión mensual hasta el mes 6; mientras continúe RP o RC, se mantiene la vigilancia clínica. Se indica derivación para CAR-T si aparece recaída. La figura adapta la propuesta de Eyre (2023)."
+  },
+  {
+   "heading": "4.3. Linfoma folicular",
+   "content": "El LF se origina en linfocitos B centrofoliculares, centrocitos y centroblastos, estos últimos también denominados células grandes transformadas. Tiende a organizarse en nódulos de patrón folicular, aunque puede contener áreas difusas de extensión variable. Puede aparecer a cualquier edad, pero es característico de adultos mayores: la mediana al diagnóstico es de 60 años y resulta excepcional por debajo de los 20 años. En España, la edad media es de 63 años y el 46% supera los 65 años. Más del 80% presenta t(14;18), asociada a sobreexpresión de BCL2. La mayoría de los pacientes con LF de bajo grado tiene enfermedad avanzada al diagnóstico inicial. La biopsia escisional de ganglio o tejido afectado sigue siendo la opción diagnóstica preferida cuando existe accesibilidad quirúrgica. Se recomienda obtener una nueva biopsia ante cualquier recurrencia o sospecha de transformación durante la evolución. Si hay dudas sobre transformación, puede recurrirse a biopsia guiada por PET/TC para acceder a áreas con SUV elevados y descartar un foco de linfoma agresivo. El estudio se completa con inmunofenotipo: las células expresan CD19, CD20, CD22, CD79a, BCL2, BCL6 y CD10. También se emplean estudios genéticos mediante citología convencional y FISH, además de biología molecular. La diversidad de opciones en las sucesivas líneas hace complejo el algoritmo terapéutico; la guía de GELTAMO puede ayudar a orientarlo. En primera línea, los pacientes que requieren tratamiento suelen recibir inmunoquimioterapia seguida de mantenimiento con un anticuerpo anti-CD20. La recaída temprana, definida como recurrencia o progresión dentro de los 24 meses posteriores a la primera línea (POD24), aparece en aproximadamente el 20% de quienes reciben quimioinmunoterapia inicial y se relaciona con resultados particularmente desfavorables. Según los estudios citados, el número de líneas previas y FLIPI de alto riesgo pueden predecir progresión rápida. En pacientes POD24, la supervivencia global a 5 años oscila entre el 34 y el 50%, frente al 90% en quienes no presentan recurrencia temprana. La segunda línea puede consistir en inmunoquimioterapia o alternativas sin quimioterapia, como rituximab/lenalidomida; en algunos casos se añade auto-TPH. En tercera línea y posteriores se incluyen inhibidores de PI3K, iBTK en combinación y, más recientemente, mosunetuzumab, un anticuerpo biespecífico con resultados muy notables al menos en respuestas terapéuticas. La eficacia de los tratamientos convencionales disminuye conforme la enfermedad progresa o aumenta su refractariedad, aunque los estudios recientes citados muestran buenos resultados con anticuerpos monoclonales biespecíficos en tercera línea. En España, la selección para CAR-T se rige por el protocolo clínico de axicabtagén ciloleucel para adultos con LF refractario o en recaída después de tres o más líneas sistémicas. La Tabla 4 recoge los criterios de inclusión en cuarta línea vigentes al elaborarse la guía. Las recomendaciones siguientes se basan en la evidencia disponible y en la experiencia del Comité Científico."
+  },
+  {
+   "heading": "Recomendaciones específicas para linfoma folicular",
+   "content": "No hay un tratamiento estándar para el LF en recaída o refractario. Se consideran de alto riesgo quienes presentan alguna de estas características: progresión en los dos primeros años (POD-24), segunda respuesta o respuestas posteriores de corta duración, FLIPI de alto riesgo o evidencia de transformación histológica. Desde la segunda recaída, se recomienda valorar el contacto con el centro CAR-T en pacientes de alto riesgo. Para el seguimiento, se recomienda una biopsia después de cada recaída destinada a descartar transformación histológica y PET/TC para evaluar la respuesta a cada línea. La Figura 11 presenta la propuesta de identificación y derivación temprana para CAR-T en LF."
+  },
+  {
+   "heading": "Figura 11. Propuesta de algoritmo para la identificación y la derivación temprana de pacientes con linfoma folicular (LF) a terapias CAR-T",
+   "content": "El algoritmo comienza con un paciente con LF que cumple criterios de tratamiento. Diferencia el riesgo basal medido con FLIPI y el riesgo dinámico determinado por POD24, entendido como progresión antes de los 24 meses de la primera línea. Incluye PET/TC para valorar la respuesta a cada línea y biopsia después de cada recaída para descartar transformación. Ante recaídas sucesivas propone valorar el contacto con el centro CAR-T si existe POD24, respuestas de mala calidad o duración corta, o refractariedad. El recorrido muestra tratamiento de 3.ª línea, tratamiento de 4.ª línea y valoración de derivación a CAR-T."
+  },
+  {
+   "heading": "Anexo",
+   "content": "Los resultados detallados de la encuesta a especialistas en hematología se ofrecen como material suplementario mediante un enlace."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

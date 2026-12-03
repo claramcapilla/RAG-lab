@@ -1,0 +1,1794 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": null,
+  "organization": null,
+  "doi": null,
+  "authors": [
+   {
+    "name": "Alberto Álvarez Larrán",
+    "role": null,
+    "affiliation": null
+   }
+  ],
+  "year": null,
+  "version": null,
+  "language": "es",
+  "audience": "clinician",
+  "specialty": null,
+  "jurisdiction": null,
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "El documento aborda la policitemia vera, desde sus bases moleculares y manifestaciones clínicas hasta las pruebas diagnósticas, el diagnóstico diferencial y los factores pronósticos. Describe las complicaciones trombóticas y hemorrágicas y la progresión a mielofibrosis y leucemia aguda. Expone los objetivos terapéuticos, las indicaciones de citorreducción, las opciones de tratamiento y los criterios de resistencia o intolerancia a la hidroxiurea, con consideraciones para pacientes jóvenes, personas de edad avanzada y embarazo de alto riesgo.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "policitemia vera",
+   "PV enmascarada",
+   "mielofibrosis post-policitémica",
+   "leucemia aguda mieloblástica",
+   "Enfermedad de von Willebrand adquirida",
+   "Poliglobulias secundarias",
+   "Eritrocitosis relativa (espúrea)",
+   "Eritrocitosis primaria",
+   "TE",
+   "LMC",
+   "MFP"
+  ],
+  "care_settings": [],
+  "target_population": [
+   "Pacientes con sospecha o diagnóstico de policitemia vera.",
+   "Pacientes jóvenes con policitemia vera.",
+   "Pacientes con policitemia vera mayores de 60 años.",
+   "Pacientes con policitemia vera >75 años e intolerancia a hidroxiurea.",
+   "Pacientes con policitemia vera durante un embarazo de alto riesgo.",
+   "Pacientes con resistencia/intolerancia a la hidroxiurea."
+  ],
+  "therapeutic_areas": [
+   "Sangrías terapéuticas",
+   "Tratamiento citorreductor",
+   "Antiagregantes plaquetarios",
+   "Corrección de los factores de riesgo cardiovascular",
+   "Tratamiento del prurito"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Hemorragia",
+    "associated_therapies": [
+     "antiagregantes plaquetarios"
+    ],
+    "incidence": "15-30 % de los pacientes con PV; algunas hemorragias se desencadenan por antiagregantes plaquetarios.",
+    "recognition": [
+     "Puede manifestarse como epistaxis, gingivorragias o sangrado gastrointestinal relacionado con varices esofágicas o úlcera péptica.",
+     "La trombocitosis extrema (>1500 x109/L) se vincula con mayor riesgo hemorrágico por Enfermedad de von Willebrand adquirida, con FVWCoR <70 % y ratio FVWAg/FVWCoR <0,7.",
+     "PFA, FVWAg y FVW actividad CoR permiten valorar el riesgo hemorrágico y la resistencia al tratamiento antiagregante."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Hemorragia grave",
+      "actions": "Constituye una indicación de tratamiento citorreductor. Si aparece durante el tratamiento con HU, puede considerarse un cambio terapéutico."
+     }
+    ],
+    "prevention": [
+     "No administrar AAS si existen contraindicaciones: ulcus, alergia, trombocitosis >1000 x109/L o EVWA."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Resistencia/intolerancia a la HU",
+    "associated_therapies": [
+     "Hidroxiurea (HU)"
+    ],
+    "incidence": "10-20 % de los pacientes presentan resistencia/intolerancia a la HU; esta proporción incluye tanto resistencia como intolerancia.",
+    "recognition": [
+     "Persistencia de la necesidad de flebotomías para mantener el hematocrito <0,45 L/L tras 3 meses con 2 g/día de HU o con la dosis máxima tolerada.",
+     "Mieloproliferación sin control, con leucocitosis >10 x109/L y trombocitosis >400 x109/L tras 3 meses con 2 g/día de HU o con la dosis máxima tolerada.",
+     "Esplenomegalia progresiva o sintomática después de 3 meses con 2 g/día de HU o con la dosis máxima tolerada.",
+     "Aparición de citopenias con la dosis mínima de HU necesaria para mantener la respuesta: Hb <100 g/L, neutropenia <1 x109/L o trombocitopenia <100 x109/L.",
+     "Úlceras cutáneas o toxicidad extrahematológica inaceptable con cualquier dosis de HU."
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Resistencia/intolerancia a la HU",
+      "actions": "Los pacientes son candidatos a segunda línea; ruxolitinib es el tratamiento de elección. En pacientes jóvenes (<60 años), puede emplearse interferón pegilado si no se ha administrado previamente."
+     },
+     {
+      "severity": "Úlcera maleolar por HU en pacientes >75 años",
+      "actions": "Busulfán puede constituir una alternativa adecuada, especialmente cuando NGS no identifica mutaciones en TP53 o genes de la cromatina/splicing. La pauta indicada es 2 mg c/día VO hasta normalizar el hemograma y después suspender."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": "Las citopenias con la dosis mínima necesaria para mantener la respuesta y las úlceras cutáneas o la toxicidad extrahematológica inaceptable a cualquier dosis constituyen criterios de resistencia/intolerancia que justifican valorar segunda línea."
+   },
+   {
+    "event": "Cáncer cutáneo no-melanoma durante el tratamiento con HU",
+    "associated_therapies": [],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Desarrollo de cáncer cutáneo no-melanoma",
+      "actions": "Puede considerarse cambiar el tratamiento con HU."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Progresión leucémica y posible efecto leucemógeno/carcinógeno",
+    "associated_therapies": [
+     "P32",
+     "clorambucil",
+     "melfalán",
+     "busulfán"
+    ],
+    "incidence": "La LMA aparece en un 2-5 % de los pacientes con PV; esta cifra no corresponde a una incidencia atribuida a un tratamiento concreto.",
+    "recognition": [
+     "El desarrollo de citopenias durante el tratamiento con hidroxiurea se asocia con mayor riesgo de progresión leucémica.",
+     "La administración de P32, clorambucil, melfalán y busulfán se relaciona con mayor riesgo de progresión leucémica.",
+     "El posible papel leucemógeno/carcinógeno de la hidroxiurea sigue siendo controvertido."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Retinopatía y uveítis",
+    "associated_therapies": [
+     "interferón"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Se han comunicado casos de retinopatía y uveítis asociados al interferón."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": null,
+    "recommendation": "Disminuir con rapidez la masa eritrocitaria mediante sangrías. La pauta inicial es 450 g de sangre venosa dos veces por semana hasta alcanzar un hematocrito <0,45 L/L; posteriormente, realizar flebotomías adicionales para mantenerlo < 0,45 L/L. El objetivo de hematocrito <45 % debe aplicarse con cualquier modalidad terapéutica, dado que se asocia con menor incidencia de trombosis.",
+    "target_population": "Pacientes con PV.",
+    "duration": null
+   },
+   {
+    "type": null,
+    "recommendation": "Administrar AAS 100 mg/día como antiagregación a dosis bajas, siempre que no haya contraindicaciones: ulcus, alergia, trombocitosis >1000 x109/L o EVWA.",
+    "target_population": "Pacientes con PV sin contraindicaciones para AAS.",
+    "duration": null
+   },
+   {
+    "type": null,
+    "recommendation": "Corregir estrictamente los factores de riesgo cardiovascular: diabetes, hipertensión arterial, hipercolesterolemia y tabaquismo.",
+    "target_population": "Pacientes con PV.",
+    "duration": null
+   },
+   {
+    "type": null,
+    "recommendation": "El interferón está contraindicado si existe insuficiencia renal crónica terminal, antecedente de enfermedad autoinmune o enfermedad psiquiátrica grave, incluidas depresión mayor, trastorno bipolar y esquizofrenia.",
+    "target_population": "Pacientes candidatos a interferón.",
+    "duration": null
+   },
+   {
+    "type": null,
+    "recommendation": "Se aconseja controlar la función tiroidea con TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa.",
+    "target_population": "Pacientes tratados con interferón.",
+    "duration": null
+   },
+   {
+    "type": null,
+    "recommendation": "Utilizar ruxolitinib con precaución cuando haya antecedentes recientes de neoplasia o infecciones de repetición.",
+    "target_population": "Pacientes con historia reciente de neoplasia o infecciones de repetición que vayan a recibir ruxolitinib.",
+    "duration": null
+   },
+   {
+    "type": null,
+    "recommendation": "Evitar, en lo posible, administrar Fe para no estimular la eritropoyesis.",
+    "target_population": "Pacientes con PV.",
+    "duration": null
+   }
+  ],
+  "infection_management": []
+ },
+ "therapies_index": [
+  {
+   "name": "Sangrías terapéuticas",
+   "type": "procedure",
+   "components": [],
+   "mechanism": "Disminuyen con rapidez la masa eritrocitaria.",
+   "approved_indications": [
+    "Reducción inicial de la masa eritrocitaria en la PV y mantenimiento del hematocrito objetivo."
+   ],
+   "administration": "Extraer inicialmente 450 g de sangre venosa dos veces por semana hasta alcanzar un hematocrito <0,45 L/L. Después, realizar flebotomías adicionales para mantener el hematocrito < 0,45 L/L.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Controlar el hematocrito para mantenerlo < 0,45 L/L.",
+    "Valorar tratamiento citorreductor si existe mala tolerancia o se requieren flebotomías frecuentes (>5 en un año, a partir del segundo año de tto.).",
+    "En pacientes tratados con HU, la necesidad de flebotomías frecuentes (3 o más al año) se asocia a mayor riesgo trombótico y permite considerar tratamiento de segunda línea."
+   ],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "AAS",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Actúa como antiagregante plaquetario.",
+   "approved_indications": [
+    "Tratamiento antiagregante a dosis bajas en la PV, siempre que no haya contraindicaciones."
+   ],
+   "administration": "100 mg/día. No administrar si existe ulcus, alergia, trombocitosis >1000 x109/L o EVWA.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "Hidroxiurea (HU)",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Opción de elección para la citorreducción de primera línea en pacientes mayores de 60 años.",
+    "Puede combinarse con Anagrelida si persiste la trombocitosis."
+   ],
+   "administration": "Comenzar con 500 mg/día VO y aumentar de forma gradual hasta lograr hematócrito <0,45 L/L, plaquetas <400 x109/L, leucocitos <10 x109/L y disminución de la esplenomegalia. Al introducir interferón, mantener inicialmente el 100 % de la dosis de hidroxiurea y reducirla progresivamente cada 4 semanas conforme se incremente el interferón.",
+   "key_toxicities": [
+    "Citopenias: Hb <100 g/L, neutropenia <1 x109/L o trombocitopenia <100 x109/L a la dosis mínima necesaria para conservar la respuesta.",
+    "Úlceras cutáneas, incluida la úlcera maleolar.",
+    "Toxicidad extrahematológica inaceptable a cualquier dosis.",
+    "La aparición de citopenias durante el tratamiento se asocia a un mayor riesgo de progresión leucémica.",
+    "Su posible efecto leucemógeno/carcinógeno sigue siendo controvertido."
+   ],
+   "monitoring": [
+    "Evaluar hematocrito, plaquetas, leucocitos y esplenomegalia para ajustar la dosis.",
+    "Valorar resistencia si siguen siendo necesarias flebotomías para mantener el hematocrito <0,45 L/L tras 3 meses con 2 g/día de HU o con la dosis máxima tolerada.",
+    "Valorar resistencia ante leucocitosis >10 x109/L junto con trombocitosis >400 x109/L tras 3 meses con 2 g/día de HU o con la dosis máxima tolerada.",
+    "Valorar resistencia si la esplenomegalia progresa o permanece sintomática tras 3 meses con 2 g/día de HU o con la dosis máxima tolerada.",
+    "Detectar citopenias, úlceras cutáneas y toxicidad extrahematológica inaceptable.",
+    "Puede considerarse un cambio terapéutico ante cáncer cutáneo no-melanoma, complicaciones trombóticas, hemorragia grave y/o síntomas persistentes de la PV.",
+    "Un consenso citado considera la trombocitosis >1000 x109/L o la leucocitosis >15 x109/L como criterios para cambiar el tratamiento.",
+    "En caso de resistencia/intolerancia, es aconsejable realizar NGS para identificar mutaciones de alto riesgo relacionadas con progresión a mielofibrosis/leucemia."
+   ],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "Interferón-alfa2A pegilado",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento de primera o segunda línea en pacientes jóvenes y/o durante un embarazo de alto riesgo.",
+    "El interferón pegilado puede utilizarse en pacientes jóvenes (<60 años) con resistencia/intolerancia a la HU que no lo hayan recibido antes."
+   ],
+   "administration": "Iniciar con 90 mcg c/sem y aumentar progresivamente en incrementos de 45 mcg hasta obtener respuesta, con una dosis máxima de 180 mcg c/sem. Si el paciente recibe HU, mantener inicialmente el 100 % de la dosis de hidroxiurea e iniciar Interferón-alfa2A-pegilado 45 mcg/sem; después reducir HU cada 4 semanas mientras se aumenta el interferón en 45 mcg/sem. Está contraindicado en insuficiencia renal crónica terminal, antecedentes de enfermedad autoinmune o enfermedades psiquiátricas graves, como depresión mayor, trastorno bipolar o esquizofrenia.",
+   "key_toxicities": [
+    "Se han comunicado retinopatía y uveítis asociadas a interferón."
+   ],
+   "monitoring": [
+    "Se aconseja seguimiento tiroideo mediante TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa.",
+    "Ajustar progresivamente la dosis según la respuesta."
+   ],
+   "pathway_refs": [
+    "path_03",
+    "path_04",
+    "path_06",
+    "path_11"
+   ]
+  },
+  {
+   "name": "Ropeginterferónalfa2B",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento de primera o segunda línea en pacientes jóvenes y/o durante un embarazo de alto riesgo."
+   ],
+   "administration": "Iniciar con 100 mcg c/2 sem y aumentar en incrementos de 50 mcg c/2 sem hasta obtener respuesta, con una dosis máxima de 500 mcg c/2 sem. En pacientes que reciben HU, conservar inicialmente el 100 % de la dosis de hidroxiurea e iniciar ropeginterferón-alfa2B 50 mcg/sem; disminuir HU cada 4 semanas conforme se aumenta ropeginterferón en 50 mcg c/2 sem. La dosis mensual de ropeginterferón-alfa2B equivale a la dosis mensual de Interferón-alfa2A pegilado x 0,7. El interferón está contraindicado en insuficiencia renal crónica terminal, antecedentes de enfermedad autoinmune o enfermedades psiquiátricas graves, como depresión mayor, trastorno bipolar o esquizofrenia.",
+   "key_toxicities": [
+    "Se han comunicado retinopatía y uveítis asociadas a interferón."
+   ],
+   "monitoring": [
+    "Se aconseja seguimiento tiroideo mediante TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa.",
+    "Ajustar progresivamente la dosis según la respuesta."
+   ],
+   "pathway_refs": [
+    "path_03",
+    "path_04",
+    "path_06",
+    "path_11"
+   ]
+  },
+  {
+   "name": "Ruxolitinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento indicado ante resistencia/intolerancia a la hidroxiurea.",
+    "Opción de elección ante resistencia/intolerancia a la HU o prurito incoercible pese al tratamiento citorreductor.",
+    "Puede combinarse con Anagrelida cuando la trombocitosis persiste."
+   ],
+   "administration": "10 mg c/12 h VO. Utilizar con precaución si hay antecedentes recientes de neoplasia o infecciones de repetición.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05",
+    "path_06",
+    "path_07",
+    "path_08"
+   ]
+  },
+  {
+   "name": "Busulfán",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Alternativa para pacientes >75 años con intolerancia a hidroxiurea por úlcera maleolar.",
+    "En pacientes >75 años con úlcera maleolar por HU, puede ser una alternativa adecuada, especialmente si NGS no identifica mutaciones en TP53 o genes de la cromatina/splicing."
+   ],
+   "administration": "2 mg c/día VO hasta normalizar el hemograma; después suspender.",
+   "key_toxicities": [
+    "Su administración se asocia a mayor riesgo de progresión leucémica."
+   ],
+   "monitoring": [
+    "Comprobar la normalización del hemograma para suspender el tratamiento."
+   ],
+   "pathway_refs": [
+    "path_07"
+   ]
+  },
+  {
+   "name": "Anagrelida",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Monoterapia en pacientes con trombocitosis extrema tratados con flebotomías.",
+    "Combinación con hidroxiurea, interferón o ruxolitinib si persiste la trombocitosis."
+   ],
+   "administration": "0,5 mg c/12 h VO.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09",
+    "path_10"
+   ]
+  },
+  {
+   "name": "Ciproheptadina",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento del prurito intenso."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "paroxetinba",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento del prurito intenso."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "anti-histamínicos",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento del prurito intenso."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Fe",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Puede potenciar la eritropoyesis.",
+   "approved_indications": [],
+   "administration": "Evitar su administración en lo posible para no estimular la eritropoyesis.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "P32",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Su administración se asocia a mayor riesgo de progresión leucémica."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "clorambucil",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Su administración se asocia a mayor riesgo de progresión leucémica."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "melfalán",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Su administración se asocia a mayor riesgo de progresión leucémica."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "antiagregantes plaquetarios",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "La antiagregación a dosis bajas forma parte del tratamiento de la PV.",
+    "Se utilizan para el control de la sintomatología microvascular; la persistencia de estos síntomas pese a antiagregantes y flebotomías constituye una indicación de citorreducción."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "En ocasiones, su ingesta desencadena hemorragias."
+   ],
+   "monitoring": [
+    "PFA, FVWAg y FVW actividad CoR pueden ayudar a valorar el riesgo hemorrágico y la resistencia al tratamiento antiagregante."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "diuréticos",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Se mencionan como causa de hemoconcentración, con reducción del volumen plasmático y hematocrito elevado pese a una masa eritrocitaria normal."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Policitemia vera",
+   "synonyms": [
+    "PV"
+   ],
+   "description": "SMPC Ph-negativo originado por la expansión anómala de una célula madre pluripotencial, con producción clonal de hematíes, leucocitos y plaquetas y un predominio marcado de la proliferación eritroide. En la mayoría de los casos existe la mutación V617F del gen JAK2, que mantiene activa su actividad tirosinocinasa sin unión del ligando al receptor. El aumento de la masa eritrocitaria, junto con la leucocitosis y la trombocitosis, eleva el riesgo trombótico.",
+   "epidemiology": "La incidencia es de 4 – 6 casos / 100.000 habitantes / año.",
+   "clinical_presentation": "Puede manifestarse con prurito acuagénico, presente hasta en el 50 %, astenia, adelgazamiento, sudación, gota y molestias epigástricas. El documento señala una frecuencia de trombosis de 20-30 antes del diagnóstico y de 40-60 % a los 10 años. Las trombosis pueden ser arteriales, con accidente vascular cerebral, cardiopatía isquémica o claudicación intermitente, o venosas, con tromboflebitis superficial, trombosis venosa profunda o tromboembolismo pulmonar. Son características las localizaciones venosas atípicas: venas suprahepáticas, con S. Budd-Chiari, eje espleno-portal y senos venosos cerebrales. Las hemorragias afectan al 15-30 % y pueden ser nasales, gingivales o gastrointestinales, relacionadas estas últimas con varices esofágicas o úlcera péptica; en ocasiones las desencadenan los antiagregantes plaquetarios. Son muy frecuentes las manifestaciones microvasculares: cefalea, parestesias, vértigo, dificultad para concentrarse, diplopia, escotomas, eritema o cianosis digital y eritromelalgia que se alivia con frío. Puede aparecer dolor en reposo de pies y piernas que empeora por la noche. La exploración puede mostrar eritrosis facial, acral y mucosa, quemosis conjuntival, anomalías del fondo ocular e hipertensión arterial frecuente, además de hepatomegalia en el 15 % y esplenomegalia moderada en el 30 – 60 %.",
+   "subtypes": [
+    {
+     "name": "PV enmascarada",
+     "distinguishing_features": "Puede presentar Hb <165 g/L en la mujer o <185 g/L en el hombre; la medición isotópica de la masa eritrocitaria resulta útil para establecer el diagnóstico."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Hemograma",
+     "purpose": "Identificar el aumento de la serie eritroide y las alteraciones de leucocitos y plaquetas.",
+     "when_indicated": "En la evaluación de la sospecha de PV.",
+     "interpretation": "El apartado clínico describe hematíes >5,5 x1012/L en mujeres y >6,0 x1012/L en hombres, Hb >160 g/L o Hto >48 % en mujeres y Hb >170 g/L o Hto >50 % en hombres, junto con posible microcitosis, hipocromía, leucocitosis neutrofílica y trombocitosis. El apartado diagnóstico establece la sospecha con hematocrito >0,51 L/L en hombres o >0,48 L/L en mujeres. Como primer criterio mayor de OMS 2017 figuran Hb >165 g/L o Hto >49 % en hombres y Hb >160 g/L o Hto >48 % en mujeres."
+    },
+    {
+     "test": "PCR cuantitativa en sangre periférica para la mutación V617F del gen JAK2",
+     "purpose": "Detectar la mutación y cuantificar su carga.",
+     "when_indicated": "En el estudio de PV y en su seguimiento molecular.",
+     "interpretation": "La mutación se identifica en el 95 % de los casos y su carga oscila entre 25-100 %. Una carga >50 % se asocia con mayor riesgo de trombosis venosa y evolución a mielofibrosis. Su presencia, o la de otra mutación funcionalmente similar como la del exón 12, constituye un criterio mayor de OMS 2017."
+    },
+    {
+     "test": "Estudio de mutación exón 12",
+     "purpose": "Identificar una alteración molecular compatible con PV cuando JAK2V617F es negativa.",
+     "when_indicated": "Ante sospecha elevada de PV con mutación JAK2V617F negativa.",
+     "interpretation": "Se describe en el 2-5 %. La secuenciación Sanger presenta sensibilidad baja."
+    },
+    {
+     "test": "NGS",
+     "purpose": "Detectar alteraciones de JAK2 no identificadas por PCR y mutaciones vinculadas a progresión.",
+     "when_indicated": "Está indicada en cuadros característicos de PV con PCR JAK2V617F negativa. Se aconseja también en pacientes jóvenes y ante resistencia/intolerancia a la hidroxiurea. En la eritrocitosis primaria es imprescindible para descartar mutaciones de JAK2.",
+     "interpretation": "Permite identificar mutaciones compuestas, variantes de V617F responsables de falsos negativos por PCR convencional y mutaciones del exón 12 con carga baja. También detecta mutaciones de alto riesgo asociadas a evolución a mielofibrosis/leucemia y permite una clasificación molecular con utilidad pronóstica."
+    },
+    {
+     "test": "Medición isotópica de la masa eritrocitaria con Cr51",
+     "purpose": "Demostrar un aumento de la masa eritrocitaria.",
+     "when_indicated": "Es útil para diagnosticar PV enmascarada, con Hb <165 g/L en la mujer o <185 g/L en el hombre.",
+     "interpretation": "Se consideran patológicos los valores >25 % sobre el límite superior de la normalidad correspondiente al sexo, edad y peso."
+    },
+    {
+     "test": "Eritropoyetina sérica",
+     "purpose": "Aportar un criterio menor de OMS 2017.",
+     "when_indicated": "En la evaluación diagnóstica de PV.",
+     "interpretation": "Una concentración inferior al intervalo normal constituye el criterio menor."
+    },
+    {
+     "test": "Estudio citogenético",
+     "purpose": "Identificar alteraciones citogenéticas y contribuir al diagnóstico diferencial con LMC.",
+     "when_indicated": "En el estudio de la enfermedad y en el diagnóstico diferencial con LMC.",
+     "interpretation": "Se describen alteraciones en el 15 %; las más frecuentes son 13q–, 20q, +8 y +9."
+    },
+    {
+     "test": "BMO",
+     "purpose": "Evaluar la morfología medular característica de PV y aportar un criterio mayor de OMS 2017.",
+     "when_indicated": "En la evaluación diagnóstica, salvo las situaciones de aumento de masa eritrocitaria en las que el documento permite omitirla.",
+     "interpretation": "La médula es hipercelular, con hiperplasia de las 3 series y predominio eritroide; los megacariocitos están aumentados, son polimorfos y no forman agregados. La fibrosis reticulínica es variable. Puede omitirse la biopsia si la masa eritrocitaria está aumentada: Hb >185 g/L o Hto >55,5% en hombres, Hb >165 g/L o Hto >49,5% en mujeres, o volumen celular >25% del límite superior de la normalidad determinado mediante método isotópico. El documento recoge que numerosos autores cuestionan la histología como criterio mayor por su baja sensibilidad."
+    },
+    {
+     "test": "PFA, FVWAg, FVW actividad CoR",
+     "purpose": "Valorar el riesgo hemorrágico y la resistencia a los antiagregantes.",
+     "when_indicated": null,
+     "interpretation": "La trombocitosis extrema >1500 x109/L se vincula a mayor riesgo de hemorragia por Enfermedad de von Willebrand adquirida, para la que el documento señala FVWCoR <70 % y ratio FVWAg/FVWCoR <0,7."
+    },
+    {
+     "test": "Ecografía abdominal",
+     "purpose": "Evaluar la esplenomegalia.",
+     "when_indicated": "Su realización es opcional.",
+     "interpretation": null
+    },
+    {
+     "test": "Valoración conjunta de criterios diagnósticos OMS 2017",
+     "purpose": "Establecer el diagnóstico definitivo de PV.",
+     "when_indicated": "Tras integrar los resultados hematológicos, medulares y moleculares.",
+     "interpretation": "El documento admite las siguientes combinaciones: presencia de los 3 criterios mayores; masa eritrocitaria aumentada junto con mutación JAK2; o coexistencia del primer y segundo criterio mayor con el criterio menor."
+    },
+    {
+     "test": "Evaluación del diagnóstico diferencial",
+     "purpose": "Diferenciar PV de poliglobulias secundarias, eritrocitosis relativa (espúrea), eritrocitosis primaria y otros SMPC.",
+     "when_indicated": "Durante la evaluación de la eritrocitosis.",
+     "interpretation": "La eritrocitosis relativa presenta masa eritrocitaria normal y hematocrito elevado por reducción del volumen plasmático, debida a hemoconcentración por diuréticos, quemaduras o diarrea, o a estrés en el síndrome de Gaisböck. La eritrocitosis primaria presenta masa eritrocitaria aumentada sin cumplir criterios de PV y exige NGS para descartar mutaciones de JAK2. Para distinguir TE se consideran Hb, Htc, hematíes, masa eritrocitaria, biopsia medular y carga JAK2V617F; para LMC se emplean citogenética y mutación de JAK2. Solo los antecedentes clínicos permiten diferenciar MFP de MF pospolicitémica."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "V617F del gen JAK2",
+     "technique": "PCR cuantitativa en sangre periférica",
+     "clinical_significance": "Está presente en el 95 % de los casos, con una carga de 25-100 %. Produce activación constitutiva de JAK2. Una carga >50 % se asocia con mayor riesgo de trombosis venosa y progresión a mielofibrosis. La carga aumenta con el tiempo, aunque puede descender con tratamiento citorreductor; se aconseja cuantificarla cada 2-5 años."
+    },
+    {
+     "marker": "Mutación exón 12",
+     "technique": "NGS; secuenciación Sanger, con sensibilidad baja",
+     "clinical_significance": "Se describe en el 2-5 % y debe investigarse ante sospecha elevada de PV con JAK2V617F negativa. NGS puede detectar alteraciones con carga mutacional baja."
+    },
+    {
+     "marker": "13q–, 20q, +8 y +9",
+     "technique": "Estudio citogenético",
+     "clinical_significance": "Son las alteraciones citogenéticas más frecuentes entre las descritas en el 15 % de los casos."
+    },
+    {
+     "marker": "TP53",
+     "technique": "NGS",
+     "clinical_significance": "Sus mutaciones se asocian a mayor riesgo de progresión a mielofibrosis y a LMA."
+    },
+    {
+     "marker": "EZH2, IDH1, IDH2, ASXL1, PHF6, CUX1, ZRSR2, SRSF2, U2AF1, KRAS, NRAS, GNAS, CBL, RUNX1, STAG2 y BCOR",
+     "technique": "NGS",
+     "clinical_significance": "El documento incluye estos genes entre los relacionados con regulación de la cromatina/splicing cuyas mutaciones se asocian con mayor riesgo de progresión a mielofibrosis. También relaciona las mutaciones de genes de la cromatina/splicing con la aparición de LMA."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Se aconseja medir de forma secuencial la carga mutacional JAK2V617F cada 2-5 años.",
+    "recommended_tests": [
+     "Cuantificación de la carga mutacional JAK2V617F.",
+     "Control de hematocrito, plaquetas y leucocitos: el objetivo general es hematocrito <45 %; durante hidroxiurea se señalan hematócrito <0,45 L/L, plaquetas <400 x109/L y leucocitos <10 x109/L.",
+     "NGS en pacientes jóvenes y en quienes desarrollan resistencia/intolerancia a la hidroxiurea, para detectar mutaciones asociadas a progresión.",
+     "Seguimiento de función tiroidea durante interferón mediante TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa."
+    ],
+    "long_term_effects": [
+     "Una proporción importante evoluciona a mielofibrosis post-policitémica, con crecimiento progresivo del bazo, síntomas constitucionales, anemia y síndrome leucoeritroblástico. Es frecuente que antes aparezca resistencia/intolerancia a la hidroxiurea.",
+     "La LMA aparece en el 2-5 % de los pacientes y se relaciona con mutaciones en TP53 y genes de la cromatina/splicing.",
+     "Las citopenias durante hidroxiurea y la exposición a P32, clorambucil, melfalán y busulfán se asocian a mayor riesgo de evolución leucémica. La posible acción leucemógena/carcinógena de hidroxiurea continúa siendo controvertida.",
+     "Las principales causas de muerte comprenden complicaciones cardiovasculares, incluidas trombosis, hemorragia e insuficiencia cardíaca, progresión a mielofibrosis o leucemia aguda mieloblástica y segundas neoplasias.",
+     "Se han comunicado retinopatía y uveítis asociadas a interferón."
+    ],
+    "survivorship_notes": "Sin tratamiento, las complicaciones trombóticas y hemorrágicas recurrentes reducen la supervivencia a <2 años. Con tratamiento, la mayoría alcanza una expectativa de vida normal, con mediana de supervivencia de 20-30 años. La edad >60 años y la trombosis previa son factores de riesgo trombótico; una carga JAK2V617F >50 % y una ratio neutrófilo/linfocito > 5 se asocian específicamente a mayor riesgo de trombosis venosa. Deben corregirse estrictamente diabetes, hipertensión arterial, hipercolesterolemia y tabaquismo. La aparición de cáncer cutáneo no-melanoma, trombosis, hemorragia grave o persistencia de síntomas de PV permite considerar un cambio de tratamiento."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "PV enmascarada",
+   "synonyms": [],
+   "description": "Presentación de PV en la que la determinación de la masa eritrocitaria puede facilitar el diagnóstico pese a cifras de Hb inferiores a los umbrales señalados para esta forma.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Hb",
+     "purpose": "Identificar el contexto hematológico en el que resulta útil medir la masa eritrocitaria.",
+     "when_indicated": null,
+     "interpretation": "El documento describe esta presentación con Hb <165 g/L en la mujer o <185 g/L en el hombre."
+    },
+    {
+     "test": "Medición isotópica de la masa eritrocitaria con Cr51",
+     "purpose": "Ayudar a establecer el diagnóstico de PV enmascarada.",
+     "when_indicated": "Ante PV enmascarada con Hb <165 g/L en la mujer o <185 g/L en el hombre.",
+     "interpretation": "Se considera anómala una masa eritrocitaria >25 % sobre el límite superior de la normalidad para personas del mismo sexo, edad y peso."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": []
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "Policitemia vera",
+   "setting": "first_line",
+   "patient_population": "Pacientes con PV.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "El tratamiento se fundamenta en disminuir rápidamente la masa eritrocitaria mediante sangrías, utilizar antiagregación a dosis bajas y controlar estrictamente los factores de riesgo cardiovascular.",
+    "El objetivo terapéutico es mantener un hematocrito <45 %, con independencia de la modalidad de tratamiento.",
+    "Según las indicaciones ELN 2022, debe utilizarse tratamiento citorreductor ante cualquiera de estas circunstancias: edad >60 años; trombosis previa o hemorragia grave; trombocitosis extrema (>1500 x109/L); leucocitosis marcada (>15 x109/L); esplenomegalia sintomática; necesidad frecuente de flebotomías (>5 en un año, a partir del segundo año de tto.) o mala tolerancia a ellas; síntomas microvasculares no controlados con antiagregantes y flebotomías; síntomas constitucionales; o prurito acuagénico intenso sin respuesta a antihistamínicos."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Sangrías terapéuticas",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Extraer inicialmente 450 g de sangre venosa dos veces por semana hasta alcanzar un hematocrito <0,45 L/L; posteriormente, realizar las flebotomías necesarias para conservarlo < 0,45 L/L.",
+     "key_outcomes": "La incidencia de trombosis es menor cuando se mantiene un hematocrito <45 %.",
+     "duration_cycles": null
+    },
+    {
+     "name": "AAS",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Administrar 100 mg/día como antiagregación a dosis bajas, siempre que no existan contraindicaciones.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "AAS",
+     "reason": "Su utilización está contraindicada ante ulcus, alergia, trombocitosis >1000 x109/L o EVWA."
+    },
+    {
+     "name": "Fe",
+     "reason": "Debe evitarse en lo posible porque puede estimular la eritropoyesis."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Durante el tratamiento, cualquiera que sea la modalidad elegida.",
+     "method": "Control del hematocrito.",
+     "interpretation": "Mantener un hematocrito <45 %."
+    },
+    {
+     "timepoint": "Cada 2-5 años.",
+     "method": "Cuantificación secuencial de la carga mutacional de V617F del gen JAK2.",
+     "interpretation": "La carga mutacional aumenta con la evolución y puede disminuir con el tratamiento citorreductor."
+    }
+   ],
+   "supportive_care": [
+    "Controlar rigurosamente diabetes, hipertensión arterial, hipercolesterolemia y tabaquismo.",
+    "Para el prurito intenso se contemplan Ciproheptadina, paroxetinba o anti-histamínicos."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "Policitemia vera",
+   "setting": "first_line",
+   "patient_population": "Pacientes mayores de 60 años.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "La Hidroxiurea (HU) constituye el tratamiento citorreductor de elección de primera línea en esta población.",
+    "Incrementar progresivamente la dosis en función del control hematológico y de la esplenomegalia.",
+    "La resistencia o intolerancia a HU determina la candidatura a tratamiento de segunda línea."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Hidroxiurea (HU)",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Comenzar con 500 mg/día VO y aumentar de forma gradual hasta obtener hematócrito <0,45 L/L, plaquetas <400 x109/L, leucocitos <10 x109/L y reducción de la esplenomegalia.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Durante el ajuste del tratamiento.",
+     "method": "Hemograma y valoración de la esplenomegalia.",
+     "interpretation": "Buscar hematócrito <0,45 L/L, plaquetas <400 x109/L y leucocitos <10 x109/L, junto con disminución de la esplenomegalia."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "La resistencia/intolerancia a HU aparece en un 10-20 % de los pacientes. El desarrollo de citopenias durante el tratamiento con hidroxiurea se asocia a mayor riesgo de progresión leucémica; su posible efecto leucemógeno/carcinógeno es controvertido.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "Policitemia vera",
+   "setting": "first_line",
+   "patient_population": "Pacientes jóvenes con indicación de tratamiento citorreductor.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Interferón-alfa2A pegilado y Ropeginterferónalfa2B están indicados como opciones de primera línea en pacientes jóvenes.",
+    "Aumentar gradualmente la dosis hasta conseguir respuesta.",
+    "El interferón está contraindicado en insuficiencia renal crónica terminal, antecedentes de enfermedad autoinmune o enfermedades psiquiátricas graves, como depresión mayor, trastorno bipolar y esquizofrenia."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Interferón-alfa2A pegilado",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Iniciar con 90 mcg c/sem y efectuar incrementos de 45 mcg hasta alcanzar respuesta, sin superar 180 mcg c/sem.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Ropeginterferónalfa2B",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Comenzar con 100 mcg c/2 sem y aumentar 50 mcg c/2 sem hasta conseguir respuesta; la dosis máxima es 500 mcg c/2 sem.",
+     "key_outcomes": "El estudio PROUD-PV mostró mayor eficacia de ropeginterferón que de HU en primera línea, tanto en respuesta hematológica completa como en respuesta molecular.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "interferón",
+     "reason": "Está contraindicado en insuficiencia renal crónica terminal, antecedentes de enfermedad autoinmune o enfermedades psiquiátricas graves."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Durante el tratamiento con interferón.",
+     "method": "Seguimiento de la función tiroidea con TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Se han comunicado retinopatía y uveítis relacionadas con interferón. Para la equivalencia de dosis, la dosis mensual de ropeginterferón-alfa2B corresponde a la dosis mensual de Interferón-alfa2A pegilado x 0,7.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "Policitemia vera",
+   "setting": "first_line",
+   "patient_population": "Pacientes durante embarazo alto riesgo.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Interferón-alfa2A pegilado y Ropeginterferónalfa2B se indican como tratamiento de primera línea durante embarazo alto riesgo.",
+    "El interferón está contraindicado en insuficiencia renal crónica terminal, antecedentes de enfermedad autoinmune o enfermedades psiquiátricas graves."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Interferón-alfa2A pegilado",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Administrar inicialmente 90 mcg c/sem y aumentar progresivamente en 45 mcg hasta obtener respuesta, con un máximo de 180 mcg c/sem.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Ropeginterferónalfa2B",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Utilizar una dosis inicial de 100 mcg c/2 sem, con incrementos de 50 mcg c/2 sem hasta alcanzar respuesta y una dosis máxima de 500 mcg c/2 sem.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Durante el tratamiento con interferón.",
+     "method": "Control de la función tiroidea mediante TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Se han descrito casos de retinopatía y uveítis asociados al interferón.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "Policitemia vera",
+   "setting": "second_line",
+   "patient_population": "Pacientes con resistencia/intolerancia a la hidroxiurea.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Los criterios ELN 2010 modificados consideran resistencia/intolerancia la necesidad de flebotomías para mantener hematocrito <0,45 L/L pese a 3 meses con 2 g/día de HU o con la dosis máxima tolerada.",
+    "También constituye resistencia la coexistencia de leucocitosis >10 x109/L y trombocitosis >400 x109/L pese a 3 meses con 2 g/día de HU o con la dosis máxima tolerada.",
+    "La esplenomegalia progresiva o sintomática pese a 3 meses con 2 g/día de HU o con la dosis máxima tolerada es otro criterio de resistencia.",
+    "Se considera intolerancia el desarrollo de Hb <100 g/L, neutropenia <1 x109/L o trombocitopenia <100 x109/L con la dosis mínima de HU necesaria para mantener la respuesta.",
+    "Las úlceras cutáneas o una toxicidad extrahematológica inaceptable a cualquier dosis de HU también cumplen criterios de resistencia/intolerancia.",
+    "Puede considerarse cambiar el tratamiento ante cáncer cutáneo no-melanoma, complicaciones trombóticas, hemorragia grave y/o persistencia de síntomas de PV.",
+    "Los pacientes que necesitan flebotomías frecuentes (3 o más al año) tienen mayor riesgo trombótico y son candidatos a segunda línea.",
+    "Un consenso reciente estableció trombocitosis >1000 x109/L o leucocitosis >15 x109/L como criterios para cambiar el tratamiento.",
+    "Ruxolitinib es el tratamiento de elección ante resistencia/intolerancia a HU."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Ruxolitinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Administrar 10 mg c/12 h VO en pacientes con resistencia/intolerancia a la hidroxiurea.",
+     "key_outcomes": "El estudio aleatorizado RESPONSE demostró superioridad de ruxolitinib frente a la mejor terapia disponible en control del hematocrito y reducción de la esplenomegalia y de la carga sintomática, especialmente del prurito.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Ruxolitinib debe emplearse con precaución si hay antecedentes recientes de neoplasia o infecciones de repetición. Se aconseja NGS cuando aparece resistencia/intolerancia a la hidroxiurea para detectar mutaciones de alto riesgo relacionadas con progresión a mielofibrosis/leucemia.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "Policitemia vera",
+   "setting": "second_line",
+   "patient_population": "Pacientes jóvenes con resistencia/intolerancia a HU; la opción de interferón pegilado se especifica para pacientes <60 años que no lo hayan recibido previamente.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Ruxolitinib es la opción de elección para la resistencia/intolerancia a HU.",
+    "En pacientes jóvenes (<60 años) puede utilizarse interferón pegilado si no se ha administrado antes.",
+    "Interferón-alfa2A pegilado y Ropeginterferónalfa2B se incluyen entre los tratamientos de segunda línea para pacientes jóvenes.",
+    "Al introducir interferón en un paciente tratado con HU, mantener inicialmente el 100 % de la dosis de hidroxiurea e iniciar Interferón-alfa2A-pegilado 45 mcg/sem o ropeginterferón-alfa2B 50 mcg/sem.",
+    "Reducir progresivamente HU cada 4 semanas mientras se aumenta el interferón: 45 mcg/sem para Interferón-alfa2a-pegilado y 50 mcg c/2 sem para ropeginterferón."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Ruxolitinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Utilizar 10 mg c/12 h VO como tratamiento de elección de la resistencia/intolerancia a la hidroxiurea.",
+     "key_outcomes": "En RESPONSE, estudio aleatorizado, ruxolitinib fue superior a la mejor terapia disponible en control del hematocrito y reducción de la esplenomegalia y de los síntomas, especialmente del prurito.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Interferón-alfa2A pegilado",
+     "evidence_level": null,
+     "summary": "La pauta general parte de 90 mcg c/sem, con incrementos de 45 mcg hasta respuesta y un máximo de 180 mcg c/sem. Si el paciente recibe HU, aplicar la pauta específica de transición que comienza con Interferón-alfa2A-pegilado 45 mcg/sem.",
+     "conditions_for_use": "Puede emplearse en pacientes <60 años con resistencia/intolerancia a HU que no hayan recibido previamente interferón pegilado."
+    },
+    {
+     "name": "Ropeginterferónalfa2B",
+     "evidence_level": null,
+     "summary": "La pauta general comienza con 100 mcg c/2 sem y aumenta 50 mcg c/2 sem hasta respuesta, con un máximo de 500 mcg c/2 sem. En pacientes tratados con HU se indica comenzar la transición con ropeginterferón-alfa2B 50 mcg/sem.",
+     "conditions_for_use": "Está indicado como opción de segunda línea en pacientes jóvenes."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "interferón",
+     "reason": "Está contraindicado en insuficiencia renal crónica terminal, antecedentes de enfermedad autoinmune y enfermedades psiquiátricas graves."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Durante el tratamiento con interferón.",
+     "method": "Evaluación de la función tiroidea mediante TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Se aconseja NGS en pacientes jóvenes y en quienes desarrollan resistencia/intolerancia a hidroxiurea. Se han descrito retinopatía y uveítis con interferón. La dosis mensual de ropeginterferón-alfa2B equivale a la dosis mensual de Interferón-alfa2A pegilado x 0,7. Ruxolitinib requiere precaución ante neoplasia reciente o infecciones de repetición.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "Policitemia vera",
+   "setting": "second_line",
+   "patient_population": "Pacientes >75 años con intolerancia a hidroxiurea por úlcera maleolar.",
+   "biomarker_condition": "Busulfán puede ser una alternativa especialmente adecuada si NGS no identifica mutaciones en TP53 o genes de la cromatina/splicing.",
+   "decision_rules": [
+    "Ruxolitinib es el tratamiento de elección general para la resistencia/intolerancia a HU.",
+    "En pacientes >75 años con úlcera maleolar por HU, busulfán puede constituir una alternativa adecuada, especialmente si NGS no muestra mutaciones en TP53 o genes de la cromatina/splicing.",
+    "Suspender Busulfán cuando se normalice el hemograma."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Ruxolitinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "La pauta indicada para resistencia/intolerancia a hidroxiurea es 10 mg c/12 h VO.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Busulfán",
+     "evidence_level": null,
+     "summary": "Administrar 2 mg c/día VO hasta la normalización del hemograma y después suspender.",
+     "conditions_for_use": "Pacientes >75 años intolerantes a hidroxiurea por úlcera maleolar, especialmente si NGS no muestra mutaciones en TP53 o genes de la cromatina/splicing."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Durante el tratamiento con Busulfán.",
+     "method": "Hemograma.",
+     "interpretation": "La normalización del hemograma determina la suspensión del tratamiento."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "La administración de busulfán se asocia a mayor riesgo de progresión leucémica. Ruxolitinib debe utilizarse con precaución ante historia reciente de neoplasia o infecciones de repetición.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "Policitemia vera",
+   "setting": "second_line",
+   "patient_population": "Pacientes con prurito incoercible pese al tratamiento citorreductor.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Ruxolitinib constituye el tratamiento de elección cuando el prurito permanece incoercible a pesar de la citorreducción."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Ruxolitinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Se recomienda como tratamiento de elección del prurito incoercible persistente pese al tratamiento citorreductor.",
+     "key_outcomes": "El estudio aleatorizado RESPONSE, realizado en pacientes con resistencia/intolerancia a HU, mostró superioridad de ruxolitinib frente a la mejor terapia disponible en reducción de la carga sintomática, especialmente del prurito, además de control del hematocrito y reducción de la esplenomegalia.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Utilizar con precaución si existe historia reciente de neoplasia o infecciones de repetición.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "Policitemia vera",
+   "setting": "first_line",
+   "patient_population": "Pacientes con trombocitosis extrema tratados mediante flebotomías.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Anagrelida está indicada en monoterapia cuando existe trombocitosis extrema bajo tratamiento con flebotomías."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Anagrelida",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Administrar 0,5 mg c/12 h VO en monoterapia para la trombocitosis extrema en pacientes bajo flebotomías.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "Policitemia vera",
+   "setting": "second_line",
+   "patient_population": "Pacientes con trombocitosis persistente durante tratamiento con hidroxiurea, interferón o ruxolitinib.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Si persiste la trombocitosis, Anagrelida está indicada en combinación con hidroxiurea, interferón o ruxolitinib."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Anagrelida",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Utilizar 0,5 mg c/12 h VO asociada a hidroxiurea, interferón o ruxolitinib cuando la trombocitosis sea persistente.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "Policitemia vera",
+   "setting": "second_line",
+   "patient_population": "Pacientes durante embarazo alto riesgo que requieren tratamiento de segunda línea.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Interferón-alfa2A pegilado y Ropeginterferónalfa2B se indican también como opciones de segunda línea durante embarazo alto riesgo.",
+    "El interferón está contraindicado en insuficiencia renal crónica terminal, antecedentes de enfermedad autoinmune o enfermedades psiquiátricas graves.",
+    "Si la paciente está recibiendo HU, mantener inicialmente el 100 % de su dosis e introducir Interferón-alfa2A-pegilado 45 mcg/sem o ropeginterferón-alfa2B 50 mcg/sem; disminuir HU progresivamente cada 4 semanas mientras se aumenta el interferón en 45 mcg/sem para Interferón-alfa2a-pegilado o 50 mcg c/2 sem para ropeginterferón."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Interferón-alfa2A pegilado",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "La pauta general comienza con 90 mcg c/sem, con incrementos de 45 mcg hasta respuesta y un máximo de 180 mcg c/sem; en pacientes que reciben HU se aplica la pauta específica de transición.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Ropeginterferónalfa2B",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "La pauta general comienza con 100 mcg c/2 sem y aumenta 50 mcg c/2 sem hasta respuesta, con un máximo de 500 mcg c/2 sem; en pacientes que reciben HU se aplica la pauta específica de transición.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Durante el tratamiento con interferón.",
+     "method": "Seguimiento tiroideo mediante TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa.",
+     "interpretation": null
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Se han descrito retinopatía y uveítis asociadas a interferón.",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Se aconseja cuantificar de forma seriada la carga mutacional de V617F del gen JAK2 cada 2-5 años.",
+   "context": "Seguimiento molecular de la policitemia vera.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La carga mutacional aumenta con la evolución y puede disminuir con el tratamiento citorreductor.",
+   "condition": "policitemia vera",
+   "source_heading": "4. Clínica — Pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "El estudio de la mutación exón 12 está indicado cuando existe una sospecha alta de PV y la mutación JAK2V617F es negativa.",
+   "context": "La secuenciación Sanger presenta baja sensibilidad.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "4. Clínica — Pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Está indicado realizar NGS en casos característicos de PV con PCR JAK2V617F negativa.",
+   "context": "Evaluación molecular diagnóstica.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La NGS permite identificar mutaciones compuestas o variantes de V617F que pueden producir falsos negativos por PCR convencional, además de mutaciones en el exón 12 con baja carga mutacional.",
+   "condition": "policitemia vera",
+   "source_heading": "4. Clínica — Pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Se aconseja el estudio mediante NGS en pacientes jóvenes y en quienes desarrollan resistencia/intolerancia a la hidroxiurea.",
+   "context": "Evaluación molecular del riesgo de progresión.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Permite detectar mutaciones de alto riesgo relacionadas con progresión a mielofibrosis/leucemia.",
+   "condition": "policitemia vera",
+   "source_heading": "4. Clínica — Pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "La ecografía abdominal puede emplearse de manera opcional para evaluar la esplenomegalia.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "4. Clínica — Pruebas complementarias",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Puede prescindirse de la biopsia de médula ósea cuando la masa eritrocitaria esté aumentada: Hb >185 g/L o Hto >55,5% en hombres, Hb >165 g/L o Hto >49,5% en mujeres, o volumen celular >25% del límite superior de la normalidad determinado por método isotópico.",
+   "context": "Excepción a la necesidad de biopsia en el diagnóstico de PV.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "5. Diagnóstico",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "En la eritrocitosis primaria es imprescindible realizar NGS para descartar mutaciones de JAK2.",
+   "context": "Masa eritrocitaria elevada sin cumplimiento de los criterios de PV.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Eritrocitosis primaria",
+   "source_heading": "6. Diagnóstico diferencial",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "El tratamiento debe basarse en disminuir rápidamente la masa eritrocitaria mediante sangrías, administrar antiagregantes a dosis bajas, AAS 100 mg/día, y controlar estrictamente diabetes, hipertensión arterial, hipercolesterolemia y tabaquismo.",
+   "context": "Medidas generales de tratamiento de la PV; las contraindicaciones de AAS se detallan en las medidas complementarias.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8. Tratamiento",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Debe mantenerse un hematocrito <45 % como objetivo, con independencia de la modalidad de tratamiento utilizada.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Los pacientes que mantienen este objetivo presentan una incidencia de trombosis menor.",
+   "condition": "policitemia vera",
+   "source_heading": "8. Tratamiento",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "El tratamiento citorreductor está indicado ante edad >60 años, antecedentes de trombosis o hemorragia grave, trombocitosis extrema (>1500 x109/L), leucocitosis marcada (>15 x109/L), esplenomegalia sintomática, necesidad frecuente de flebotomías (>5 en un año, a partir del segundo año de tto.) o mala tolerancia a estas, síntomas microvasculares no controlados con antiagregantes y flebotomías, síntomas constitucionales o prurito acuagénico intenso sin respuesta a antihistamínicos.",
+   "context": "Indicaciones de tratamiento citorreductor identificadas como ELN 2022.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.1. Indicaciones de tratamiento citorreductor (ELN 2022)",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Realizar inicialmente sangrías de 450 g de sangre venosa dos veces por semana hasta alcanzar un hematocrito <0,45 L/L; después, efectuar las flebotomías adicionales necesarias para conservar el hematocrito < 0,45 L/L.",
+   "context": "Sangrías terapéuticas.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Hidroxiurea (HU) es el tratamiento de elección de primera línea en pacientes mayores de 60 años. Iniciar con 500 mg/día VO y aumentar progresivamente hasta obtener hematócrito <0,45 L/L, plaquetas <400 x109/L, leucocitos <10 x109/L y disminución de la esplenomegalia.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Interferón-alfa2A pegilado está indicado en primera o segunda línea en pacientes jóvenes y/o durante embarazo alto riesgo. La dosis inicial es 90 mcg c/sem, con incrementos progresivos de 45 mcg hasta lograr respuesta y una dosis máxima de 180 mcg c/sem.",
+   "context": "Los pacientes que ya reciben HU requieren la pauta específica de transición indicada en el documento.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Ropeginterferónalfa2B está indicado en primera o segunda línea en pacientes jóvenes y/o durante embarazo alto riesgo. Iniciar con 100 mcg c/2 sem y aumentar 50 mcg c/2 sem hasta conseguir respuesta, sin superar 500 mcg c/2 sem.",
+   "context": "Los pacientes que ya reciben HU requieren la pauta específica de transición indicada en el documento.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "En pacientes que reciben HU, mantener inicialmente el 100 % de la dosis de hidroxiurea e introducir Interferón-alfa2A-pegilado 45 mcg/sem o ropeginterferón-alfa2B 50 mcg/sem. Reducir progresivamente la HU cada 4 semanas mientras se aumenta el interferón, con incrementos de 45 mcg/sem para Interferón-alfa2a-pegilado y de 50 mcg c/2 sem para ropeginterferón.",
+   "context": "Transición desde HU a interferón. El documento establece como equivalencia: dosis mensual de ropeginterferón-alfa2B = dosis mensual Interferón-alfa2A pegilado x 0,7.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "El interferón está contraindicado en pacientes con insuficiencia renal crónica terminal, antecedentes de enfermedad autoinmune o enfermedades psiquiátricas graves, incluidas depresión mayor, trastorno bipolar y esquizofrenia.",
+   "context": "Precauciones del tratamiento con interferón.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Durante el tratamiento con interferón se aconseja vigilar la función tiroidea mediante TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Ruxolitinib está indicado a dosis de 10 mg c/12 h VO en pacientes con resistencia/intolerancia a la hidroxiurea.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "El estudio aleatorizado RESPONSE mostró superioridad de ruxolitinib frente a la mejor terapia disponible en el control del hematocrito y la reducción de esplenomegalia y carga sintomática, especialmente del prurito.",
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Ruxolitinib debe utilizarse con precaución cuando existen antecedentes recientes de neoplasia o infecciones de repetición.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "Busulfán está indicado en pacientes >75 años con intolerancia a hidroxiurea por úlcera maleolar, a dosis de 2 mg c/día VO hasta normalizar el hemograma y suspenderlo entonces.",
+   "context": "Puede constituir una alternativa adecuada en este grupo, especialmente si la NGS no identifica mutaciones en TP53 o genes de la cromatina/splicing.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario; 8.3. Criterios de resistencia/intolerancia a la hidroxiurea",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Anagrelida, a dosis de 0,5 mg c/12 h VO, está indicada en monoterapia ante trombocitosis extrema en pacientes tratados con flebotomías, o combinada con hidroxiurea, interferón o ruxolitinib si persiste la trombocitosis.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "Administrar AAS 100 mg/ día únicamente si no hay contraindicaciones: ulcus, alergia, trombocitosis >1000 x109/L o EVWA.",
+   "context": "Tratamiento complementario antiagregante.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "Para el prurito intenso se indican Ciproheptadina, paroxetinba o anti-histamínicos.",
+   "context": "Tratamiento sintomático complementario.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Evitar en lo posible administrar Fe.",
+   "context": "Medidas complementarias.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Su administración puede potenciar la eritropoyesis.",
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "Considerar candidatos a tratamiento de segunda línea a los pacientes con resistencia/intolerancia a la HU.",
+   "context": "Los criterios ELN 2010 modificados incluyen: necesidad de flebotomías para mantener hematocrito <0,45 L/L tras 3 meses con 2 g/día de HU o la dosis máxima tolerada; leucocitosis >10 x109/L y trombocitosis >400 x109/L tras 3 meses con 2 g/día de HU o la dosis máxima tolerada; esplenomegalia progresiva o sintomática tras 3 meses con 2 g/día de HU o la dosis máxima tolerada; citopenias con Hb <100 g/L, neutropenia <1 x109/L o trombocitopenia <100 x109/L a la dosis mínima necesaria para mantener respuesta; o úlceras cutáneas o toxicidad extrahematológica inaceptable con cualquier dosis de HU.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario; 8.3. Criterios de resistencia/intolerancia a la hidroxiurea",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "Puede considerarse cambiar el tratamiento si aparece cáncer cutáneo no-melanoma, complicaciones trombóticas o hemorragia grave y/o persisten síntomas asociados a la PV.",
+   "context": "Situaciones adicionales a los criterios ELN 2010 modificados de resistencia/intolerancia a la HU.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.3. Criterios de resistencia/intolerancia a la hidroxiurea",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "Ruxolitinib es el tratamiento de elección para pacientes con resistencia/intolerancia a la HU y para quienes presentan prurito incoercible pese al tratamiento citorreductor.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.3. Criterios de resistencia/intolerancia a la hidroxiurea",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "En pacientes jóvenes (<60 años) con resistencia/intolerancia a la HU puede emplearse interferón pegilado si no lo han recibido antes.",
+   "context": "Selección del tratamiento posterior a HU.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.3. Criterios de resistencia/intolerancia a la hidroxiurea",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_29",
+   "statement": "Los pacientes que precisan flebotomías frecuentes, 3 o más al año, son candidatos a tratamiento de segunda línea.",
+   "context": "Evaluación del control de la enfermedad bajo HU.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La necesidad de flebotomías con esta frecuencia se relaciona con mayor riesgo de trombosis.",
+   "condition": "policitemia vera",
+   "source_heading": "8.3. Criterios de resistencia/intolerancia a la hidroxiurea",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_30",
+   "statement": "Un artículo de consenso reciente estableció como criterios para cambiar el tratamiento la trombocitosis >1000 x109/L o la leucocitosis >15 x109/L.",
+   "context": "Criterios de cambio terapéutico atribuidos por el documento a un artículo de consenso.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "policitemia vera",
+   "source_heading": "8.3. Criterios de resistencia/intolerancia a la hidroxiurea",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "1. Concepto",
+   "content": "La policitemia vera (PV) es un SMPC Ph-negativo originado por la proliferación anormal de una célula madre pluripotencial. Produce hematopoyesis clonal de hematíes, leucocitos y plaquetas, con un predominio muy marcado de la expansión eritroide. En la mayoría de los casos, las células proliferantes portan la mutación V617F del gen JAK2, responsable de una proteína con actividad tirosinocinasa constitutiva."
+  },
+  {
+   "heading": "2. Epidemiología",
+   "content": "La incidencia es de 4 – 6 casos / 100.000 habitantes / año."
+  },
+  {
+   "heading": "3. Etiopatogenia",
+   "content": "JAK2 participa en la transmisión de señales de los receptores de citocinas tipo I que regulan la hematopoyesis: R-EPO, G-CSF y c-MPL. La mutación V617F mantiene activa la proteína JAK2 sin que el ligando se una al receptor hematopoyético. Esta señalización persistente estimula de forma permanente la hematopoyesis, con un aumento marcado de la masa eritrocitaria y, frecuentemente, leucocitosis y trombocitosis. La expansión eritrocitaria, junto con la trombocitosis y la leucocitosis, incrementa el riesgo trombótico."
+  },
+  {
+   "heading": "4. Clínica",
+   "content": "Las tablas describen las manifestaciones recogidas en la anamnesis, los hallazgos de la exploración física, las alteraciones del hemograma y las pruebas complementarias. Incluyen síntomas generales, prurito acuagénico, trombosis arteriales y venosas —también en localizaciones atípicas—, hemorragias y manifestaciones microvasculares. Presentan los hallazgos cutaneomucosos, oculares, cardiovasculares y de visceromegalia, así como las alteraciones de las series sanguíneas. También reúnen las indicaciones e interpretación del estudio de JAK2, NGS, masa eritrocitaria, EPO, citogenética, BMO, pruebas de evaluación del riesgo hemorrágico y de resistencia a antiagregantes, y ecografía abdominal."
+  },
+  {
+   "heading": "5. Diagnóstico",
+   "content": "La tabla presenta los umbrales que motivan la sospecha diagnóstica, los criterios mayores y menores de OMS 2017 y las combinaciones que permiten establecer el diagnóstico definitivo de PV. La nota aclara que puede prescindirse de la biopsia de médula ósea cuando la masa eritrocitaria está aumentada: Hb >185 g/L o Hto >55,5% en hombres, Hb >165 g/L o Hto >49,5% en mujeres, o volumen celular >25% del límite superior de la normalidad determinado mediante un método isotópico. Numerosos autores han puesto en duda la utilidad de considerar la histología un criterio mayor por su baja sensibilidad."
+  },
+  {
+   "heading": "6. Diagnóstico diferencial",
+   "content": "La tabla compara la PV con las poliglobulias secundarias, la eritrocitosis relativa (espúrea), la eritrocitosis primaria y otros SMPC. Resume los mecanismos de hemoconcentración y las pruebas o datos clínicos que permiten distinguir estas entidades."
+  },
+  {
+   "heading": "7. Evolución y pronóstico",
+   "content": "Sin tratamiento, la PV tiene un curso grave y una supervivencia reducida (<2 años), atribuida a episodios trombóticos y hemorrágicos recurrentes. Con tratamiento, la mayoría de los pacientes alcanza una expectativa de vida normal, con una mediana de supervivencia de 20-30 años. Las causas principales de muerte son las cardiovasculares —trombosis, hemorragia e insuficiencia cardíaca—, la progresión a mielofibrosis o leucemia aguda mieloblástica y las segundas neoplasias. La edad (>60 años) y los antecedentes de trombosis constituyen factores de riesgo trombótico. Una carga mutacional alta de JAK2V617F (>50 %) y una ratio neutrófilo/linfocito > 5 se han relacionado con mayor riesgo de trombosis venosa. La trombocitosis extrema (>1500 x109/L) se vincula a mayor riesgo hemorrágico por Enfermedad de von Willebrand adquirida, caracterizada por FVWCoR <70 % y ratio FVWAg/FVWCoR <0,7. La clasificación molecular de la PV mediante NGS resulta de gran utilidad para reconocer a los pacientes con supervivencia acortada por mayor riesgo de evolución a mielofibrosis y leucemia aguda. A largo plazo, una proporción importante desarrolla mielofibrosis post-policitémica, con esplenomegalia progresiva, síntomas constitucionales, anemia y síndrome leucoeritroblástico. El riesgo de progresión a mielofibrosis es mayor con una carga mutacional alta de JAK2V617F (>50 %) y con mutaciones en TP53 o en genes relacionados con la regulación de la cromatina/splicing: EZH2, IDH1, IDH2, ASXL1, PHF6, CUX1, ZRSR2, SRSF2, U2AF1, KRAS, NRAS, GNAS, CBL, RUNX1, STAG2 y BCOR. La resistencia/intolerancia a la hidroxiurea aparece con frecuencia antes de la progresión a mielofibrosis. La LMA se presenta en un 2-5 % de los pacientes y se relaciona con mutaciones en TP53 y genes de la cromatina/splicing. Las citopenias durante el tratamiento con hidroxiurea y la administración de P32, clorambucil, melfalán y busulfán se asocian a un mayor riesgo de progresión leucémica. Sigue siendo controvertido el potencial leucemógeno/carcinógeno de la hidroxiurea."
+  },
+  {
+   "heading": "8. Tratamiento",
+   "content": "El tratamiento se fundamenta en disminuir rápidamente la masa eritrocitaria con sangrías, utilizar antiagregación a dosis bajas con AAS 100 mg/día y controlar estrictamente los factores de riesgo cardiovascular: diabetes, hipertensión arterial, hipercolesterolemia y tabaquismo. Mantener el hematocrito <45 % se asocia a una menor incidencia de trombosis; por ello, debe ser el objetivo del tratamiento con independencia de la modalidad elegida."
+  },
+  {
+   "heading": "8.1. Indicaciones de tratamiento citorreductor (ELN 2022)",
+   "content": "La citorreducción está indicada ante edad >60 años; antecedentes de trombosis o hemorragia grave; trombocitosis extrema (>1500 x109/L); leucocitosis marcada (>15 x109/L); esplenomegalia sintomática; necesidad frecuente de flebotomías (>5 en un año, a partir del segundo año de tto.) o mala tolerancia a estas; síntomas microvasculares no controlados con antiagregantes y flebotomías; síntomas constitucionales; o prurito acuagénico intenso sin respuesta a antihistamínicos."
+  },
+  {
+   "heading": "8.2. Tratamiento citorreductor y complementario",
+   "content": "La tabla reúne las pautas, los ajustes, los objetivos y las indicaciones de las sangrías terapéuticas, Hidroxiurea (HU), Interferón-alfa2A pegilado, Ropeginterferónalfa2B, Ruxolitinib, Busulfán y Anagrelida. También presenta las medidas complementarias de antiagregación, alivio del prurito y evitación de Fe. Las notas señalan que un 10-20 % de los pacientes desarrolla resistencia/intolerancia a la HU y es candidato a una segunda línea. El interferón está contraindicado en la insuficiencia renal crónica terminal, los antecedentes de enfermedad autoinmune y las enfermedades psiquiátricas graves, incluidas depresión mayor, trastorno bipolar y esquizofrenia. Se aconseja vigilar la función tiroidea mediante TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa. Se han comunicado retinopatía y uveítis asociadas a interferón. Para iniciar interferón en pacientes que reciben HU, debe mantenerse inicialmente el 100 % de la dosis de hidroxiurea e introducir Interferón-alfa2A-pegilado 45 mcg/sem o ropeginterferón-alfa2B 50 mcg/sem. Después, se reduce progresivamente la HU cada 4 semanas mientras se incrementa el interferón: 45 mcg/sem para Interferón-alfa2a-pegilado y 50 mcg c/2 sem para ropeginterferón. La equivalencia mensual indicada es: dosis mensual de ropeginterferón-alfa2B = dosis mensual Interferón-alfa2A pegilado x 0,7. El estudio PROUD-PV encontró mayor eficacia de ropeginterferón que de HU en primera línea de la PV, tanto en respuesta hematológica completa como en respuesta molecular. El estudio aleatorizado RESPONSE demostró que ruxolitinib era superior a la mejor terapia disponible en pacientes con resistencia/intolerancia a la HU para controlar el hematocrito, disminuir la esplenomegalia y reducir la carga sintomática, especialmente el prurito. Ruxolitinib debe emplearse con precaución ante antecedentes recientes de neoplasia o infecciones recurrentes."
+  },
+  {
+   "heading": "8.3. Criterios de resistencia/intolerancia a la hidroxiurea 1,2",
+   "content": "La tabla expone los criterios de resistencia/intolerancia a la hidroxiurea, que abarcan la persistencia de necesidades de flebotomía, la mieloproliferación no controlada, la esplenomegalia progresiva o sintomática, las citopenias y la toxicidad cutánea o extrahematológica inaceptable. Corresponden a los criterios ELN 2010 modificados. Además, puede considerarse un cambio terapéutico si aparece cáncer cutáneo no-melanoma, complicaciones trombóticas o hemorragia grave, y/o si persisten síntomas de la PV. Ruxolitinib es el tratamiento de elección para la resistencia/intolerancia a la HU y para el prurito incoercible pese a la citorreducción. En pacientes jóvenes (<60 años) con resistencia/intolerancia a la HU puede utilizarse interferón pegilado si no lo han recibido antes. Para pacientes de edad avanzada (>75 años) con úlcera maleolar por HU, busulfán puede constituir una alternativa adecuada, especialmente cuando NGS no detecta mutaciones en TP53 ni en genes de la cromatina/splicing. Quienes necesitan flebotomías frecuentes (3 o más al año) presentan mayor riesgo trombótico y son candidatos a una segunda línea. Un artículo de consenso reciente estableció como criterios de cambio terapéutico la trombocitosis >1000 x109/L o la leucocitosis >15 x109/L."
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Anamnesis",
+   "source_heading": "4. Clínica",
+   "data": {
+    "columns": [
+     "Anamnesis"
+    ],
+    "rows": [
+     [
+      "• Prurito acuagénico hasta en el 50 %; también pueden aparecer astenia, adelgazamiento, sudación, gota y molestias epigástricas.\n• Trombosis: 20-30 antes del diagnóstico y 40-60 % a los 10 años. Puede afectar al territorio arterial, con accidente vascular cerebral, cardiopatía isquémica o claudicación intermitente, y al venoso, con tromboflebitis superficial, trombosis venosa profunda o tromboembolismo pulmonar. Son característicos los territorios inusuales: venas suprahepáticas (S. Budd-Chiari), eje espleno-portal y senos venosos cerebrales.\n• Hemorragia (15-30 %): epistaxis, gingivorragias y sangrado gastrointestinal relacionado con varices esofágicas o úlcera péptica; en ocasiones, la ingesta de antiagregantes plaquetarios actúa como desencadenante.\n• Manifestaciones microvasculares muy frecuentes: cefalea, parestesias, vértigo, problemas de concentración y alteraciones visuales como diplopia o escotomas. Puede haber enrojecimiento y cianosis digital, con quemazón en dedos o plantas que se alivia con frío (eritromelalgia), así como dolor en reposo de pies y piernas que se intensifica por la noche."
+     ]
+    ]
+   },
+   "description": "La cifra de trombosis previa al diagnóstico aparece como 20-30, sin símbolo de porcentaje.",
+   "summary": "Reúne los síntomas generales, vasculares y hemorrágicos que deben investigarse en la anamnesis de la PV.",
+   "clinical_relevance": "Ayuda a reconocer manifestaciones de la enfermedad y antecedentes de complicaciones que influyen en la evaluación clínica y las decisiones terapéuticas."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Exploración física",
+   "source_heading": "4. Clínica",
+   "data": {
+    "columns": [
+     "Exploración física"
+    ],
+    "rows": [
+     [
+      "• Eritrosis facial y coloración rojiza de las zonas acras, como manos y orejas, y de las mucosas.\n• Quemosis conjuntival y anomalías del fondo de ojo.\n• Hipertensión arterial frecuente.\n• Hepatomegalia en el 15 %.\n• Esplenomegalia de magnitud moderada en el 30 – 60 %."
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Agrupa los hallazgos exploratorios característicos de la PV, incluidas las frecuencias de hepatomegalia y esplenomegalia.",
+   "clinical_relevance": "Orienta la búsqueda de signos clínicos y de afectación visceral durante la valoración del paciente."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Hemograma",
+   "source_heading": "4. Clínica",
+   "data": {
+    "columns": [
+     "Hemograma"
+    ],
+    "rows": [
+     [
+      "• Incremento de la serie eritroide: hematíes >5,5 x1012/L en mujeres y >6,0 x1012/L en hombres; en mujeres, Hb >160 g/L o Hto >48 %; en hombres, Hb >170 g/L o Hto >50 %.\n• Presencia de microcitosis e hipocromía.\n• Elevación de leucocitos con predominio neutrofílico.\n• Aumento de plaquetas."
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Presenta las alteraciones del hemograma asociadas a la PV, con los umbrales eritroides diferenciados por sexo.",
+   "clinical_relevance": "Facilita la identificación de un patrón hematológico compatible con PV. Los umbrales de este apartado se mantienen diferenciados de los criterios diagnósticos OMS 2017."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Pruebas complementarias",
+   "source_heading": "4. Clínica",
+   "data": {
+    "columns": [
+     "Pruebas complementarias"
+    ],
+    "rows": [
+     [
+      "• Investigación de la mutación V617F del gen JAK2 por PCR cuantitativa en sangre periférica: se detecta en el 95 % de los casos, con una carga mutacional de 25-100 %. Una carga >50 % se relaciona con mayor riesgo de trombosis venosa y evolución a mielofibrosis. Aumenta con el tiempo y puede disminuir con la citorreducción; se aconseja cuantificarla de forma seriada cada 2-5 años.\n• Búsqueda de mutación exón 12 (2-5 %) cuando existe alta sospecha de PV y el resultado de JAK2V617F es negativo. La sensibilidad de la secuenciación Sanger es baja.\n• NGS: indicada ante un cuadro característico de PV con PCR JAK2V617F negativa. Detecta mutaciones compuestas, variantes de V617F que pueden originar falsos negativos con PCR convencional y mutaciones del exón 12 con carga baja. También se aconseja en jóvenes y en pacientes con resistencia/intolerancia a la hidroxiurea, para identificar mutaciones de alto riesgo vinculadas a progresión a mielofibrosis/leucemia.\n• Medición isotópica de la masa eritrocitaria mediante Cr51: se considera anormal un valor >25 % sobre el límite superior de la normalidad para personas del mismo sexo, edad y peso. Es útil para diagnosticar PV enmascarada, con Hb <165 g/L en la mujer o <185 g/L en el hombre.\n• Concentración de EPO disminuida.\n• Anomalías citogenéticas en el 15 %; las más habituales son 13q–, 20q, +8 y +9.\n• BMO con hipercelularidad e hiperplasia de las 3 series, predominio eritroide y aumento de megacariocitos polimorfos sin agregación. La fibrosis reticulínica es variable.\n• PFA, FVWAg y FVW actividad CoR para valorar el riesgo hemorrágico y la resistencia a la antiagregación.\n• Ecografía abdominal opcional para evaluar el tamaño esplénico."
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Recoge los estudios moleculares, hematológicos, medulares y de imagen utilizados en la evaluación de la PV, junto con sus indicaciones e interpretación.",
+   "clinical_relevance": "Orienta la confirmación diagnóstica, la investigación de casos con JAK2V617F negativa y la identificación de factores asociados a trombosis, hemorragia y progresión."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "table",
+   "title": "Criterios diagnósticos (OMS 2017)",
+   "source_heading": "5. Diagnóstico",
+   "data": {
+    "columns": [
+     null,
+     null
+    ],
+    "rows": [
+     [
+      "Sospechar la enfermedad ante hematocrito >0,51 L/L en hombres o >0,48 L/L en mujeres.",
+      null
+     ],
+     [
+      "Criterios diagnósticos (OMS 2017)",
+      null
+     ],
+     [
+      "CRITERIOS MAYORES",
+      null
+     ],
+     [
+      "1",
+      "En hombres, Hb >165 g/L o Hto >49 %; en mujeres, Hb >160 g/L o Hto >48 %."
+     ],
+     [
+      "2",
+      "Biopsia de médula ósea con hallazgos propios de policitemia vera; véase la nota 1."
+     ],
+     [
+      "3",
+      "Presencia de la mutación V617F del gen JAK2 o de otra con función semejante, como la del exón 12."
+     ],
+     [
+      "CRITERIOS MENORES",
+      null
+     ],
+     [
+      "1",
+      "Eritropoyetina sérica inferior al intervalo normal."
+     ],
+     [
+      "El diagnóstico definitivo de PV se establece con alguna de estas combinaciones: 3 criterios mayores; masa eritrocitaria aumentada junto con mutación JAK2; o el primer y segundo criterio mayor junto con el criterio menor.",
+      null
+     ]
+    ]
+   },
+   "description": "Nota 1: puede prescindirse de la biopsia de médula ósea si la masa eritrocitaria está aumentada: Hb >185 g/L o Hto >55,5% en hombres, Hb >165 g/L o Hto >49,5% en mujeres, o volumen celular >25% del límite superior de la normalidad determinado por un método isotópico. El documento señala que numerosos autores cuestionan la incorporación de la histología como criterio mayor por su baja sensibilidad.",
+   "summary": "Organiza los umbrales de sospecha, los criterios mayores y menores de OMS 2017 y las combinaciones que permiten establecer el diagnóstico de PV.",
+   "clinical_relevance": "Define las condiciones para confirmar la enfermedad y las circunstancias en las que la biopsia medular no resulta necesaria."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "table",
+   "title": "Diagnóstico diferencial",
+   "source_heading": "6. Diagnóstico diferencial",
+   "data": {
+    "columns": [
+     "Con:",
+     "Comentarios"
+    ],
+    "rows": [
+     [
+      "Poliglobulias secundarias",
+      "Consultar el capítulo 1.9."
+     ],
+     [
+      "Eritrocitosis relativa (espúrea)",
+      "La masa eritrocitaria es normal; el hematocrito aumenta por reducción del volumen plasmático. Puede deberse a hemoconcentración por diuréticos, quemaduras o diarrea, o a estrés (síndrome de Gaisböck). Consultar el capítulo 1.9."
+     ],
+     [
+      "Eritrocitosis primaria",
+      "Existe aumento de la masa eritrocitaria sin reunir criterios de PV; consultar el capítulo 1.9. Es imprescindible realizar NGS para excluir mutaciones de JAK2."
+     ],
+     [
+      "SMPC",
+      "• TE: valorar Hb, Htc, hematíes, masa eritrocitaria, biopsia medular y carga mutacional JAK2V617F.\n• LMC: emplear citogenética y estudio de la mutación de JAK2.\n• MFP: la distinción respecto a la MF pospolicitémica depende únicamente de la historia clínica."
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Compara la PV con otras causas de eritrocitosis y con otros SMPC, señalando los elementos utilizados para diferenciarlos.",
+   "clinical_relevance": "Evita equiparar cualquier elevación del hematocrito con PV y delimita la utilidad de la masa eritrocitaria, los estudios moleculares y los antecedentes clínicos."
+  },
+  {
+   "artifact_id": "art_07",
+   "type": "checklist",
+   "title": "Indicaciones de tratamiento citorreductor (ELN 2022)",
+   "source_heading": "8.1. Indicaciones de tratamiento citorreductor (ELN 2022)",
+   "data": {
+    "columns": [],
+    "rows": [
+     [
+      "Edad >60 años."
+     ],
+     [
+      "Antecedente de trombosis o de hemorragia grave."
+     ],
+     [
+      "Trombocitosis extrema, con cifra >1500 x109/L."
+     ],
+     [
+      "Leucocitosis marcada, con cifra >15 x109/L."
+     ],
+     [
+      "Esplenomegalia que produce síntomas."
+     ],
+     [
+      "Flebotomías frecuentes: >5 en un año, a partir del segundo año de tto.; o tolerancia inadecuada a las flebotomías."
+     ],
+     [
+      "Persistencia de manifestaciones microvasculares pese a antiagregantes y flebotomías."
+     ],
+     [
+      "Presencia de síntomas constitucionales."
+     ],
+     [
+      "Prurito acuagénico intenso sin respuesta a antihistamínicos."
+     ]
+    ]
+   },
+   "description": "Lista de situaciones que constituyen indicaciones para iniciar tratamiento citorreductor según ELN 2022.",
+   "summary": "Enumera los factores clínicos, hematológicos y de tolerancia a las flebotomías que justifican la citorreducción.",
+   "clinical_relevance": "Permite identificar pacientes que requieren tratamiento citorreductor por riesgo vascular, alteraciones hematológicas, síntomas o necesidades de flebotomía."
+  },
+  {
+   "artifact_id": "art_08",
+   "type": "table",
+   "title": "Tratamiento citorreductor y complementario",
+   "source_heading": "8.2. Tratamiento citorreductor y complementario",
+   "data": {
+    "columns": [
+     null,
+     null
+    ],
+    "rows": [
+     [
+      "Sangrías terapéuticas",
+      "Extraer inicialmente 450 g de sangre venosa dos veces por semana hasta alcanzar un hematocrito <0,45 L/L. Después, realizar flebotomías adicionales para sostener el hematocrito < 0,45 L/L."
+     ],
+     [
+      "Hidroxiurea (HU)",
+      "Comenzar con 500 mg/día VO e incrementar de manera progresiva hasta alcanzar hematócrito <0,45 L/L, plaquetas <400 x109/L y leucocitos <10 x109/L, además de disminuir la esplenomegalia. Es la opción de elección en primera línea para mayores de 60 años. Véase la nota 1."
+     ],
+     [
+      "Interferón-alfa2A pegilado",
+      "Iniciar con 90 mcg c/sem y aumentar progresivamente en 45 mcg hasta obtener respuesta, sin superar 180 mcg c/sem. Está indicado en primera o segunda línea en jóvenes y/o durante embarazo de alto riesgo. Véanse las notas 2 y 3."
+     ],
+     [
+      "Ropeginterferónalfa2B",
+      "Comenzar con 100 mcg c/2 sem y aumentar en 50 mcg c/2 sem hasta lograr respuesta, con un máximo de 500 mcg c/2 sem. Está indicado en primera o segunda línea en jóvenes y/o durante embarazo de alto riesgo. Véanse las notas 2, 3, 4 y 5."
+     ],
+     [
+      "Ruxolitinib",
+      "Administrar 10 mg c/12 h VO en pacientes con resistencia/intolerancia a la hidroxiurea. Véanse las notas 6 y 7."
+     ],
+     [
+      "Busulfán",
+      "Administrar 2 mg c/día VO hasta normalizar el hemograma y entonces suspender. Está indicado en pacientes >75 años con intolerancia a hidroxiurea por úlcera maleolar."
+     ],
+     [
+      "Anagrelida",
+      "Administrar 0,5 mg c/12 h VO. Está indicada sola cuando existe trombocitosis extrema durante tratamiento con flebotomías, o asociada a hidroxiurea, interferón o ruxolitinib ante trombocitosis persistente."
+     ],
+     [
+      "Medidas complementarias",
+      "• Administrar AAS 100 mg/ día si no hay contraindicaciones: ulcus, alergia, trombocitosis >1000 x109/L o EVWA.\n• Ante prurito intenso, emplear Ciproheptadina, paroxetinba o anti-histamínicos.\n• Evitar, en lo posible, administrar Fe para no estimular la eritropoyesis."
+     ]
+    ]
+   },
+   "description": "Nota 1: un 10-20 % desarrolla resistencia/intolerancia a la HU y es candidato a segunda línea. Nota 2: el interferón está contraindicado en insuficiencia renal crónica terminal, antecedentes de enfermedad autoinmune o enfermedades psiquiátricas graves, incluidas depresión mayor, trastorno bipolar y esquizofrenia. Se aconseja vigilar la función tiroidea con TSH, T4L, anticuerpos anti-tiroglobulina y anti-peroxidasa. Se han comunicado retinopatía y uveítis asociadas a interferón. Nota 3: si el paciente recibe HU, mantener inicialmente el 100 % de su dosis e introducir Interferón-alfa2A-pegilado 45 mcg/sem o ropeginterferón-alfa2B 50 mcg/sem. Reducir HU progresivamente cada 4 semanas mientras aumenta el interferón, con incrementos de 45 mcg/sem para Interferón-alfa2a-pegilado y 50 mcg c/2 sem para ropeginterferón. Nota 4: la dosis mensual de ropeginterferón-alfa2B corresponde a la dosis mensual de Interferón-alfa2A pegilado x 0,7. Nota 5: PROUD-PV mostró mayor eficacia de ropeginterferón que de HU en primera línea de PV, tanto en respuesta hematológica completa como molecular. Nota 6: el estudio aleatorizado RESPONSE mostró superioridad de ruxolitinib frente a la mejor terapia disponible en resistencia/intolerancia a HU para controlar el hematocrito y reducir la esplenomegalia y los síntomas, especialmente el prurito. Nota 7: utilizar ruxolitinib con precaución si hay antecedentes recientes de neoplasia o infecciones de repetición.",
+   "summary": "Detalla las dosis, los objetivos y las indicaciones de las sangrías y de los tratamientos farmacológicos, junto con las medidas complementarias. Sus notas añaden pautas de transición desde HU, contraindicaciones, vigilancia y resultados de estudios citados.",
+   "clinical_relevance": "Apoya la selección y el ajuste del tratamiento según edad, respuesta, tolerancia y situación clínica, e identifica precauciones relevantes para su administración."
+  },
+  {
+   "artifact_id": "art_09",
+   "type": "table",
+   "title": "Criterios de resistencia/intolerancia a la hidroxiurea",
+   "source_heading": "8.3. Criterios de resistencia/intolerancia a la hidroxiurea",
+   "data": {
+    "columns": [
+     null
+    ],
+    "rows": [
+     [
+      "Necesitar flebotomías para sostener el hematocrito <0,45 L/L pese a 3 meses de tratamiento con 2 g/día de HU o con la dosis máxima tolerada; véase la nota 3.\nMieloproliferación sin control, definida por leucocitosis >10 x109/L y trombocitosis >400 x109/L, pese a 3 meses de tratamiento con 2 g/día de HU o con la dosis máxima tolerada; véase la nota 4.\nEsplenomegalia progresiva o sintomática pese a 3 meses de tratamiento con 2 g/día de HU o con la dosis máxima tolerada.\nAparición de citopenias con la dosis mínima de HU necesaria para mantener la respuesta: Hb <100 g/L, neutropenia <1 x109/L o trombocitopenia <100 x109/L.\nÚlceras cutáneas o toxicidad extrahematológica inaceptable con cualquier dosis de HU."
+     ]
+    ]
+   },
+   "description": "Nota 1: corresponden a criterios ELN 2010 modificados. También puede considerarse un cambio de tratamiento si aparece cáncer cutáneo no-melanoma, complicaciones trombóticas, hemorragia grave y/o persistencia de síntomas de PV. Nota 2: ruxolitinib es el tratamiento de elección ante resistencia/intolerancia a HU o prurito incoercible pese a citorreducción. En jóvenes (<60 años) con resistencia/intolerancia a HU puede utilizarse interferón pegilado si no se ha administrado antes. En pacientes >75 años con úlcera maleolar por HU, busulfán puede ser una alternativa adecuada, especialmente si NGS no detecta mutaciones en TP53 o genes de la cromatina/splicing. Nota 3: quienes necesitan flebotomías frecuentes, 3 o más al año, presentan mayor riesgo trombótico y son candidatos a segunda línea. Nota 4: un artículo de consenso reciente estableció trombocitosis >1000 x109/L o leucocitosis >15 x109/L como criterios para cambiar el tratamiento.",
+   "summary": "Establece los criterios de control insuficiente y de toxicidad que definen resistencia/intolerancia a HU. Las notas precisan otras razones para considerar un cambio y las alternativas según edad y situación clínica.",
+   "clinical_relevance": "Permite reconocer cuándo debe valorarse una segunda línea, diferenciando la falta de control de la enfermedad de la intolerancia al tratamiento."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

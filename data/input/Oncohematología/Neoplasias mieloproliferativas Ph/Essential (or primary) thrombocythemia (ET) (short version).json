@@ -1,0 +1,279 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Essential (or primary) thrombocythemia (ET) (short version)",
+  "organization": "DGHO Deutsche Gesellschaft für Hämatologie und Medizinische Onkologie e.V.",
+  "doi": null,
+  "authors": [
+   {
+    "name": "Petro E. Petrides",
+    "role": "Author",
+    "affiliation": "Hämatologisch-Onkologische Schwerpunktpraxis am Isartor, München"
+   },
+   {
+    "name": "Gabriela M. Baerlocher",
+    "role": "Author",
+    "affiliation": "Universität Bern, Labor für Hämatopoiese und Molekulare Genetik, Bern"
+   },
+   {
+    "name": "Konstanze Döhner",
+    "role": "Author",
+    "affiliation": "Universitätsklinikum Ulm, Innere Medizin III, Ulm"
+   },
+   {
+    "name": "Heinz Gisslinger",
+    "role": "Author",
+    "affiliation": "Medizinische Universität in Wien, Universitätsklinik f.Innere Medizin I, Klinische Abteilung für Hämatologie und Hämostaseologie, Wien"
+   },
+   {
+    "name": "Martin Grießhammer",
+    "role": "Author",
+    "affiliation": "Johannes Wesling Klinikum Minden, Klinik für Hämatologie / Onkologie, Minden"
+   },
+   {
+    "name": "Steffen Koschmieder",
+    "role": "Author",
+    "affiliation": "Uniklinik RWTH Aachen, Med. Klinik IV Hämatologie, Onkologie, Hämostaseologie & SZT, Aachen"
+   },
+   {
+    "name": "Juliana Schwaab",
+    "role": "Author",
+    "affiliation": "Universitätsmedizin Mannheim, III. Medizinische Klinik Hämatologie und Internistische Onkologie, Mannheim"
+   },
+   {
+    "name": "Eva Lengfelder",
+    "role": "Author",
+    "affiliation": "Universitätsklinikum Mannheim, Medizinische Fakultät Mannheim d. Uni Heidelberg, III. Medizinische Klinik, Mannheim"
+   }
+  ],
+  "year": 2021,
+  "version": "Short version",
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Haematology and oncology",
+  "jurisdiction": null,
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This abbreviated guideline addresses essential thrombocythemia, a chronic myeloproliferative neoplasia associated with persistently elevated platelet counts and subtypes distinguished by JAK2, CALR, and MPL mutations. It outlines thrombosis and bleeding as major complications and identifies platelet aggregation inhibitors and cytoreductive drugs as options for their primary and secondary prevention. It references a treatment algorithm based on the conventional score, notes the approval context for Anagrelide and off-label use of Pegylated interferon-alpha, and describes possible progression to other haematological disorders.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Essential (or primary) thrombocythemia (ET or PT)"
+  ],
+  "care_settings": [],
+  "target_population": [
+   "Patients with essential thrombocythemia (ET)"
+  ],
+  "therapeutic_areas": [
+   "Inhibitors of platelet aggregation",
+   "Cytoreductive drugs",
+   "Anagrelide",
+   "Pegylated interferon-alpha"
+  ]
+ },
+ "safety": {
+  "toxicities": [],
+  "prophylaxis": [
+   {
+    "type": "Primary and secondary prevention",
+    "recommendation": "Platelet aggregation inhibitors and cytoreductive drugs are available to prevent thrombosis and bleeding.",
+    "target_population": "Patients with essential thrombocythemia (ET)",
+    "duration": null
+   }
+  ],
+  "infection_management": []
+ },
+ "recommendations": [],
+ "therapies_index": [
+  {
+   "name": "Inhibitors of platelet aggregation",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Primary and secondary prevention of thrombosis and bleeding complications in ET."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cytoreductive drugs",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Primary and secondary prevention of thrombosis and bleeding complications in ET."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Anagrelide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "High-risk ET: preparations from different manufacturers have approvals covering first- and second-line therapy in Germany, Austria and Switzerland."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Pegylated interferon-alpha",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Use is limited to off-label treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Essential (or primary) thrombocythemia (ET)",
+   "synonyms": [
+    "ET",
+    "PT"
+   ],
+   "description": "A chronic myeloproliferative neoplasia (MPN), previously classified as chronic myeloproliferative disease (CMPE), in which the platelet count remains persistently elevated.",
+   "epidemiology": null,
+   "clinical_presentation": "Thrombosis and bleeding are characteristic complications.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Molecular biological analyses",
+     "purpose": "Distinguish disease subtypes through mutations in JAK2, CALR and MPL.",
+     "when_indicated": null,
+     "interpretation": "Mutations in these genes allow differentiation of disease subtypes."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2",
+     "technique": "Molecular biological analyses",
+     "clinical_significance": "Mutations contribute to distinguishing disease subtypes."
+    },
+    {
+     "marker": "CALR",
+     "technique": "Molecular biological analyses",
+     "clinical_significance": "Mutations contribute to distinguishing disease subtypes."
+    },
+    {
+     "marker": "MPL",
+     "technique": "Molecular biological analyses",
+     "clinical_significance": "Mutations contribute to distinguishing disease subtypes."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "conventional score",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Provides the basis for the treatment algorithm."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Some cases progress to polycythaemia vera (PV), post-ET myelofibrosis, myelodysplastic syndrome (MDS), or acute leukemia."
+    ],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": []
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "Essential (or primary) thrombocythemia",
+   "setting": "first_line",
+   "patient_population": "Patients with high-risk ET.",
+   "biomarker_condition": null,
+   "decision_rules": [],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Anagrelide has approval for high-risk ET in Germany, Austria and Switzerland through preparations from different manufacturers that encompass first- and second-line treatment. This regulatory information does not establish a preferred regimen.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "Essential (or primary) thrombocythemia",
+   "setting": "second_line",
+   "patient_population": "Patients with high-risk ET.",
+   "biomarker_condition": null,
+   "decision_rules": [],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Preparations of Anagrelide from different manufacturers have approval encompassing second-line treatment of high-risk ET in Germany, Austria and Switzerland. This regulatory information does not establish a preferred regimen.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "Essential (or primary) thrombocythemia",
+   "setting": null,
+   "patient_population": null,
+   "biomarker_condition": null,
+   "decision_rules": [],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Platelet aggregation inhibitors and cytoreductive drugs are available for primary and secondary prevention of thrombosis and bleeding. Pegylated interferon-alpha can be used only off label.",
+   "condition_ref": null
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "1 Summary",
+   "content": "Essential (or primary) thrombocythemia (ET or PT) is a chronic myeloproliferative neoplasia (MPN), previously termed chronic myeloproliferative disease, CMPE, marked by a sustained elevation in platelet count. Molecular analyses identify distinct subtypes according to mutations in JAK2, CALR, MPL. Thrombosis and bleeding are characteristic complications. Platelet aggregation inhibitors and cytoreductive drugs are available for both primary and secondary prevention of these complications. In a proportion of ET cases, progression occurs to polycythaemia vera (PV), post-ET myelofibrosis, myelodysplastic syndrome (MDS), or acute leukemia."
+  },
+  {
+   "heading": "2 Therapy",
+   "content": "Figure 1 presents the current treatment algorithm."
+  },
+  {
+   "heading": "Figure 1: Treatment algorithm in patients with essential thrombocythemia (ET), based on the conventional score",
+   "content": "The algorithm addresses treatment of essential thrombocythemia (ET) using the conventional score. Its legend distinguishes curative from non-curative treatment intent. Anagrelide has approval for high-risk ET through preparations supplied by different manufacturers, encompassing first- and second-line therapy in Germany, Austria and Switzerland. Pegylated interferon-alpha can be used only as 'off label use'."
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "algorithm",
+   "title": "Figure 1: Conventional score–based treatment algorithm for essential thrombocythemia (ET)",
+   "source_heading": "2 Therapy",
+   "data": null,
+   "description": "The algorithm addresses ET treatment using the conventional score. Its legend distinguishes curative from non-curative treatment intent. Anagrelide preparations from different manufacturers have approval for high-risk ET, covering first- and second-line therapy in Germany, Austria and Switzerland. Pegylated interferon-alpha can only be used as 'off label use'.",
+   "summary": "This algorithm provides a conventional score–based framework for ET treatment. Its legend clarifies treatment intent and the regulatory status of Anagrelide and Pegylated interferon-alpha.",
+   "clinical_relevance": "The regulatory distinctions inform treatment selection by identifying the approved use of Anagrelide for high-risk ET and the off-label status of Pegylated interferon-alpha."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

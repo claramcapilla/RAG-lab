@@ -1,0 +1,924 @@
+{
+ "title": "Measurable residual disease in chronic myeloid leukemia",
+ "authors": [
+  "Susan Branford",
+  "Jane F. Apperley"
+ ],
+ "journal": null,
+ "year": null,
+ "doi": null,
+ "trial_registration": null,
+ "article_type": "narrative_review",
+ "article_subtype": "Review series",
+ "medical_specialty": "Haematology",
+ "keywords": [],
+ "language": "en",
+ "study_design": "Narrative literature review of molecular monitoring in CML, supplemented by 4 theoretical case scenarios illustrating the interpretation of longitudinal molecular measurements and treatment decisions.",
+ "population": {
+  "description": "The clinical scenarios concern patients diagnosed with chronic phase (CP) CML and address sudden progression to blast phase, non-adherence with late emergence of BCR::ABL1 mutations, early treatment failure, and attempts to achieve treatment-free remission.",
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Measurable residual disease (MRD) monitoring in chronic myeloid leukemia (CML).",
+ "clinical_background": "The BCR::ABL1 fusion oncogene provides a marker for measuring treatment response in CML. Residual disease testing was initially used to recognize recurrence after allogeneic stem cell transplantation (SCT), when identifying a low disease burden could enable timely donor lymphocyte infusion. Because a positive qualitative result alone had limited predictive value for relapse, serial quantitative BCR::ABL1 measurements became increasingly important. With the introduction of tyrosine kinase inhibitor (TKI) therapy, sensitive molecular assays became necessary to measure responses in most patients. International guidelines now recommend molecular monitoring, with response milestones informing treatment decisions and BCR::ABL1 kinase domain mutation testing. Major molecular response (MMR, BCR::ABL1 ratio ≤0.1% on the international scale [IS]) is associated with a very low likelihood of progression, while deep molecular responses (DMR, BCR::ABL1 ratio ≤0.01% IS) sustained for 1-2 years are a prerequisite for attempting treatment discontinuation and possible treatment-free remission (TFR). Assay variability, transcript type, adherence and changes in BCR::ABL1 over time complicate interpretation; trends should therefore be considered rather than basing management on a single measurement. Many patients require prolonged TKI treatment, creating decisions about persistent residual disease, prior resistance, treatment toxicity and the possibility of achieving TFR.",
+ "objectives": [
+  "Trace the development of residual disease monitoring in CML, including international efforts to standardize molecular results.",
+  "Discuss how molecular monitoring is integrated with other factors affecting patient management and describe emerging monitoring technologies.",
+  "Use longitudinal molecular results and case scenarios involving patients diagnosed in chronic phase (CP) to explain clinical interpretation and guide individualized therapeutic decisions, with the aim of improving management and outcomes.",
+  "Examine treatment dilemmas in patients with long-term measurable residual disease and discuss the advantages and disadvantages of available treatment approaches."
+ ],
+ "clinical_question": null,
+ "tables": [
+  {
+   "title": "Table 1. CML molecular response milestones on the International Scale: comparison of European LeukemiaNet and National Comprehensive Cancer Network guidance",
+   "data": {
+    "columns": [
+     "Assessment time",
+     "ELN 2020 Optimal",
+     "NCCN V3.2022 TKI-sensitive disease",
+     "ELN 2020 Warning",
+     "NCCN V3.2022 Possible TKI resistance",
+     "ELN 2020 Failure",
+     "NCCN V3.2022 TKI-resistant disease"
+    ],
+    "rows": [
+     [
+      "Baseline",
+      "NA",
+      "NA",
+      "High-risk ACA, High-risk ELTS score",
+      "NA",
+      "NA",
+      "NA"
+     ],
+     [
+      "3 months",
+      "≤10%",
+      "≤10%",
+      ">10%",
+      ">10%",
+      ">10% if confirmed within 1-3 months",
+      "NA"
+     ],
+     [
+      "6 months",
+      "≤1%",
+      "≤10%",
+      ">1-10%",
+      "NA",
+      ">10%",
+      ">10%"
+     ],
+     [
+      "12 months",
+      "≤0.1%",
+      "*≤0.1% or >0.1-1%",
+      ">0.1-1%",
+      ">1-10%",
+      ">1%",
+      ">10%"
+     ],
+     [
+      "Any time",
+      "≤0.1%, or ≤0.01% when TFR is the treatment objective",
+      null,
+      ">0.1-1%; loss of MMR denotes failure after TFR",
+      null,
+      ">1%, resistance mutations and high-risk ACA",
+      null
+     ]
+    ]
+   },
+   "summary": "The guidelines classify treatment response using BCR::ABL1 measurements on the International Scale, with different thresholds for several response categories. At 6 months, ELN defines an optimal response as ≤1%, whereas NCCN classifies ≤10% as TKI-sensitive disease. At 12 months, ELN defines failure as >1%, while NCCN defines TKI-resistant disease as >10%. The asterisk clarifies that NCCN considers ≤0.1% optimal when the objective is treatment-free remission, and ≤1% optimal when the objective is long-term survival. NA denotes non-applicability; ACA refers to additional chromosome abnormalities in Philadelphia-positive cells; ELTS denotes EUTOS long-term survival; MMR denotes major molecular response (≤0.1%); ELN denotes European LeukemiaNet; NCCN denotes National Comprehensive Cancer Network; TKI denotes tyrosine kinase inhibitor; and TFR denotes treatment-free remission."
+  },
+  {
+   "title": "Table 2. Response-directed treatment and testing guidance from European LeukemiaNet and National Comprehensive Cancer Network",
+   "data": {
+    "columns": [
+     "ELN",
+     "NCCN"
+    ],
+    "rows": [
+     [
+      "Optimal: Maintain the current treatment. For patients considering a TFR attempt, the optimal response is BCR::ABL1 ≤0.01% (MR4).",
+      "TKI-sensitive disease: Maintain the same TKI and monitor both response and adverse effects. When TFR is the treatment objective and BCR::ABL1 is not ≤0.1%, treatment decisions should be shared with the patient."
+     ],
+     [
+      "Warning: Carefully weigh continuation against a treatment change according to the patient's characteristics, comorbidities and treatment tolerance.",
+      "Possible TKI resistance: Assess adherence and drug interactions. Consider BCR::ABL1 kinase domain mutation analysis. Consider bone marrow cytogenetics to evaluate major cytogenetic response (<35% Ph-positive) at 3 months or complete cytogenetic response (Ph-negative) at 12 months. Options are switching to another TKI, maintaining the same TKI other than imatinib, or increasing imatinib to a maximum of 800 mg. Also consider assessment for allogeneic hematopoietic cell transplant."
+     ],
+     [
+      "Failure: A treatment change and BCR::ABL1 kinase domain mutation analysis are mandatory. Perform cytogenetic analysis to evaluate clonal evolution.",
+      "TKI-resistant disease: Assess adherence and drug interactions. Consider BCR::ABL1 kinase domain mutation analysis. Switch to another TKI and evaluate eligibility for allogeneic hematopoietic cell transplant."
+     ],
+     [
+      "Additional guidance: Further molecular testing may be appropriate when response kinetics are uncertain or when toxicity or intolerance requires treatment interruptions or dose reductions. Consider changing treatment if MMR has not been attained by 36-48 months. Poor or intermittent adherence may explain a lack of response, so patients should be questioned carefully about medication use. Future genomic and expression profiling of resistant CML cells may identify somatic mutations that signal early progression and support genomically based risk classification, potentially enabling non-BCR::ABL1 targeted therapy for resistant patients.",
+      "Additional guidance: Patients with BCR::ABL1 only slightly >10% at 3 months and/or a steep fall from baseline may reach <10% at 6 months and generally have favorable outcomes. This context must inform interpretation of the 3-month measurement before major treatment changes. Consider BCR::ABL1 mutation analysis after loss of hematologic response; loss of complete cytogenetic response or its molecular equivalent (BCR::ABL1 >1% IS); a 1-log increase in BCR::ABL1 transcripts accompanied by loss of major molecular response (≤0.1%); or progression to accelerated or blast phase. In accelerated or blast phase without BCR::ABL1 kinase domain mutations, consider a myeloid mutation panel to identify BCR::ABL1-independent resistance."
+     ]
+    ]
+   },
+   "summary": "Both guidelines link molecular response to treatment continuation, reassessment or switching. ELN requires treatment change and BCR::ABL1 kinase domain mutation testing after failure, whereas NCCN recommends considering mutation testing in TKI-resistant disease. Adherence, drug interactions, tolerance and response kinetics inform management. NCCN also specifies indications for mutation analysis and consideration of a myeloid mutation panel in advanced disease. ELN denotes European LeukemiaNet; NCCN denotes National Comprehensive Cancer Network; TFR denotes treatment-free remission; TKI denotes tyrosine kinase inhibitor; Ph denotes Philadelphia chromosome; and IS denotes International Scale."
+  }
+ ],
+ "main_conclusion": "Accurate molecular monitoring is central to CML management because it identifies sustained responses, potential candidates for treatment discontinuation, emerging resistance and adherence problems. These findings enable timely treatment adjustment or referral for allogeneic SCT while patients remain in CP, helping optimize outcomes alongside effective TKI therapy.",
+ "narrative_summary": "This narrative review examines the development and clinical interpretation of BCR::ABL1 monitoring in CML, integrating international recommendations, emerging technologies and four illustrative case scenarios. Standardized RT-qPCR provides response milestones that guide treatment decisions and investigation of resistance. MMR is defined by BCR::ABL1 ≤0.1% IS and is associated with a very low risk of progression; DMR, defined by ≤0.01% IS and sustained for 1-2 years, is required before attempting treatment discontinuation.\n\nClinical interpretation should emphasize serial trends rather than isolated measurements, with confirmation of unexpected results and assessment of adherence, adverse effects and drug interactions. Transcript characterization at diagnosis is essential because standard monitoring assays can produce false-negative results in patients with atypical transcripts. Laboratory quality assurance and appropriate control genes are necessary for reliable results.\n\nThe cases illustrate sudden blast-phase progression despite longstanding MMR, non-adherence followed by late resistance mutations, early sequential resistance responsive to ponatinib, and repeated molecular relapse after treatment cessation. They demonstrate why monitoring must continue over the long term. Next-generation sequencing can detect actionable BCR::ABL1 mutants at 3%, although the significance of lower levels remains unestablished. Digital PCR offers greater sensitivity, but wider treatment-directed use requires standardization and demonstrated clinical applicability. BCR::ABL1 DNA PCR is not currently recommended for predicting TFR.\n\nMonitoring supports timely TKI changes, recognition of adherence difficulties and referral for allogeneic SCT before progression. Treatment-discontinuation decisions require individualized discussion, particularly after prior resistance or unsuccessful cessation attempts.",
+ "interpretation": "The authors regard accurate longitudinal BCR::ABL1 measurement as fundamental to CML management. Molecular monitoring identifies effective responses and potential candidates for treatment discontinuation, detects primary or acquired resistance early enough to support treatment changes, and can reveal adherence problems. The case scenarios illustrate why response trajectories, treatment exposure and mutation findings must be interpreted together rather than relying on isolated measurements. Although MMR is associated with a very low risk of progression, progression can still occur; sustained DMR provides additional reassurance. Molecular monitoring complements TKI efficacy by allowing treatment to be adjusted to individual response, while decisions about greater treatment potency or treatment cessation must also account for tolerability, previous resistance and patient priorities.",
+ "comparison_with_prior_evidence": "Early studies linked BCR::ABL1 >10% at 3 months with poor outcomes, whereas subsequent work showed that the trajectory of the initial decline adds important information; the authors emphasize that current ELN and NCCN guidance incorporates this context. Studies generally suggest slower achievement of CCyR, MMR and DMR with e13a2 than with e14a2, but findings have sometimes conflicted, and the two studies reporting overall-survival differences favored opposite transcript types. Methodological bias may explain some molecular-response differences, and the evidence does not support selecting initial therapy by transcript type. In the Destiny study, molecular relapse after treatment cessation was twice as frequent with e13a2 as with e14a2, with similar observations in smaller studies. Previous reports described occasional progression despite durable MMR; work by Claudiani and colleagues associated DMR maintained for at least 12 months with a particularly low probability of losing MMR when treatment cessation, non-adherence and dose reduction were absent. For treatment discontinuation after previous resistance, the ten-patient study by Claudiani and colleagues reported molecular relapse-free survival of 50% with 1 to 4.7 years of followup, broadly consistent with cessation trials excluding previous resistance; this small study does not resolve the safety of cessation in this population. EURO-SKI associated longer treatment and DMR duration with greater TFR probability at 6 months, with optimal cut-offs of 5.8 years on therapy and 3.1 years of DMR, and identified DMR duration as the most important factor. In the French RE-STIM study of 70 patients, TFR after a second cessation attempt was 42% at 24 months; patients relapsing after 3 months during their first attempt had a significantly higher second-attempt TFR rate, 72% versus 36% at 24 months.",
+ "clinical_implications": [
+  "Serial molecular measurements can distinguish satisfactory response from emerging resistance and can support timely treatment changes intended to improve response and prolong survival. If a treatment change fails, recognition while the patient remains in CP can permit referral for allogeneic SCT with a better prospect of a favorable outcome.",
+  "Unexpected BCR::ABL1 fluctuations or a plateau after a previous steady decline can indicate non-adherence. A rapid rise may instead reflect progression, so its clinical meaning depends on response kinetics and the broader clinical setting.",
+  "Characterizing the BCR::ABL1 transcript at diagnosis is essential because standard monitoring assays can produce false-negative results in patients with atypical transcripts.",
+  "The presence of cancer-related gene mutations at diagnosis does not invariably imply an unfavorable response: some patients with mutated ASXL1 rapidly attain MMR. Their long-term prognostic significance remains uncertain.",
+  "Sensitive detection of BCR::ABL1 kinase domain mutations can identify actionable resistance before further clonal expansion and loss of response. In patients with a nonoptimal molecular response, evidence supports an actionable detection threshold of 3%, whereas the significance of lower-level findings remains unestablished.",
+  "For patients with persistent MRD who tolerate treatment, switching to a more potent TKI to pursue DMR or TFR creates a trade-off between the possibility of discontinuation and additional adverse effects. Previous resistance and kinase domain mutations complicate cessation decisions.",
+  "Not all patients meet the strict requirements for a cessation attempt. Most patients face lifelong TKI treatment. Molecular surveillance therefore remains important over many years, including for patients with deep responses.",
+  "Automated BCR::ABL1 testing and shipment of dried blood spots offer possible ways to extend standardized monitoring to settings with limited resources."
+ ],
+ "practice_implications": [
+  "Interpret BCR::ABL1 trends rather than making treatment decisions from a single measurement, and confirm an unexpected result. Review adherence, adverse effects, missed medication and relevant drug interactions when response is inadequate or changes unexpectedly.",
+  "Determine the BCR::ABL1 transcript type at diagnosis and use an appropriate monitoring method for atypical transcripts.",
+  "Use an internal control gene, such as ABL1, GUSB or BCR, and report BCR::ABL1 relative to the control gene on the IS. The effective IS measurement range is BCR::ABL1 ≤10%, because methodological inaccuracies can affect higher values.",
+  "Laboratories should participate in quality assurance programs and regularly use quality control material to detect and correct shifts in results. A methodological change may require recalculating the IS conversion factor.",
+  "BCR::ABL1 halving and doubling times remain non-standardized and are not included in guidelines for routine CML monitoring.",
+  "Under ELN guidance, continue current treatment for an optimal response; for a patient considering TFR, the optimal response is BCR::ABL1 ≤0.01% (MR4). In the warning category, carefully weigh continuation against a change according to patient characteristics, comorbidities and tolerability.",
+  "For ELN treatment failure, changing therapy and performing BCR::ABL1 kinase domain mutation analysis are mandatory; cytogenetic analysis should assess clonal evolution. Additional molecular testing may be indicated when response kinetics are unclear or toxicity or intolerance causes interruptions or dose reductions. A treatment change may be considered if MMR has not been achieved by 36-48 months.",
+  "Under NCCN guidance, continue the same TKI for TKI-sensitive disease and monitor response and adverse effects. If TFR is the goal and BCR::ABL1 is not ≤0.1%, use shared decision-making with the patient.",
+  "For NCCN possible TKI resistance, evaluate adherence and drug interactions, consider BCR::ABL1 kinase domain mutation testing, and consider bone marrow cytogenetics to assess a major cytogenetic response (<35% Ph-positive) at 3 months or a complete cytogenetic response (Ph-negative) at 12 months. Options include switching TKI, continuing the same TKI other than imatinib, or increasing imatinib to a maximum of 800 mg; evaluation for allogeneic hematopoietic cell transplant should also be considered.",
+  "For NCCN TKI-resistant disease, evaluate adherence and drug interactions, consider BCR::ABL1 kinase domain mutation analysis, switch to an alternative TKI and evaluate for allogeneic hematopoietic cell transplant.",
+  "Before making major treatment changes for BCR::ABL1 only slightly >10% at 3 months, consider the initial decline: patients with a steep fall may achieve <10% at 6 months and generally have favorable outcomes.",
+  "NCCN advises considering BCR::ABL1 mutation analysis after loss of hematologic response, loss of complete cytogenetic response or its molecular equivalent (BCR::ABL1 >1% IS), a 1-log transcript increase with loss of MMR (≤0.1%), or progression to accelerated or blast phase. In accelerated phase or blast phase without BCR::ABL1 kinase domain mutations, consider a myeloid mutation panel to identify BCR::ABL1-independent resistance.",
+  "Do not select a specific initial therapy solely from BCR::ABL1 transcript type on the basis of current evidence.",
+  "Routine BCR::ABL1 mutation analysis at CP diagnosis has no clinical indication, whether performed by Sanger sequencing or sensitive next-generation sequencing. Introducing next-generation sequencing into routine monitoring requires validation against international diagnostic standards.",
+  "BCR::ABL1 DNA PCR is not currently recommended for predicting TFR because it could not do so reliably. The 2019 study by Nicolini and colleagues cautioned against incorporating ddPCR into cessation-trial eligibility criteria, and wider treatment-directing use requires calibration, interlaboratory standardization and evidence of clinical applicability.",
+  "To support adherence, address adverse effects appropriately and ensure that patients feel informed and supported. Question patients closely about poor or intermittent adherence when response is inadequate, and maintain regular long-term molecular monitoring.",
+  "For Patient 1, continuing initial treatment would have been reasonable if adherence was good despite the warning/possible TKI resistance response at 3 months; the actual early switch followed the clinical trial protocol.",
+  "For Patient 2, cessation eligibility differs between guidelines: ELN excludes previous TKI resistance, whereas the cited NCCN versions no longer exclude previous BCR::ABL1 mutations in patients who remained in CP.",
+  "For Patient 3, the authors interpret OPTIC as suggesting that ponatinib could now be reduced to 15 mg daily. Minimizing dose while preserving response is a reasonable goal, and general health should be monitored with intervention when needed. Evidence for treatment cessation in patients with kinase domain mutations, particularly T315I, remains sparse.",
+  "For Patient 4, lifelong imatinib is an option because it is well tolerated and has produced a durable deep response. Further cessation after two unsuccessful attempts seems unlikely to improve the outcome. If TFR remains a major priority, restarting treatment with a more potent TKI would be reasonable, but the possibility of successful cessation must be balanced against increased adverse effects through an open patient–physician discussion.",
+  "In resource-poor regions, the Cepheid GeneXpert may provide a practical standardized monitoring option. Mailing dried blood spots can provide a cost-effective alternative to shipping samples to a central laboratory."
+ ],
+ "limitations": [
+  "Molecular measurements are vulnerable to variability from sample quality, assay methodology, control-gene effects and changes such as new reagent lots. The rigor with which routine laboratories apply recommended quality controls is often unclear.",
+  "Standardized BCR::ABL1 monitoring methods are not designed for atypical transcripts, and amplification-efficiency differences between e13a2 and e14a2 can bias reported values enough to affect interpretation in some methods.",
+  "Evidence relating transcript type to treatment outcome is sometimes contradictory, and technical bias may account for some reported associations.",
+  "ddPCR requires careful signal-to-noise calibration and interlaboratory standardization. Excluding cessation candidates solely because of a ddPCR result would also exclude some patients who could maintain TFR.",
+  "Studies associating cancer gene mutations at diagnosis with poor outcomes have included patients selected by their known response. Such studies do not establish the predictive value of these mutations in unselected patients, and long-term outcomes with additional diagnostic mutations remain unknown.",
+  "Sanger sequencing has sensitivity limited to 10-20%. The clinical importance of TKI-resistant variants below the current next-generation sequencing threshold of 3% has not been established.",
+  "Data on the safety of treatment cessation after kinase domain mutations, especially T315I, are sparse. Early asciminib findings against T315I suggest activity and potentially better tolerability than ponatinib, but follow-up was short.",
+  "Economic constraints prevent access to standardized molecular monitoring in some regions."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "What is the true predictive value of cancer-related gene mutations present at diagnosis, and what are the long-term outcomes of patients carrying these additional mutations?",
+  "Can cancer gene mutations at diagnosis improve risk stratification or help explain why some patients acquire resistant BCR::ABL1 mutations early while others do so much later?",
+  "What caused treatment failure and sudden BP in Patient 1, despite years of MMR and no detected kinase domain mutation or additional chromosome abnormality?",
+  "Whether persistent, relatively high BCR::ABL1 levels promoted DNA damage and mutation acquisition in Patient 2 remains unknown.",
+  "How should previous TKI resistance or residual cells carrying kinase domain mutations influence treatment-cessation decisions, particularly when T315I has previously been detected?",
+  "For patients tolerating long-term therapy without DMR, is switching to a more potent TKI worthwhile to pursue TFR, and how should long-term vascular risks influence that choice?",
+  "What is the appropriate management and progression risk for patients whose BCR::ABL1 remains relatively high without meeting molecular treatment-failure criteria?",
+  "Why do some patients relapse during repeated cessation attempts, and how much do transcript type, diagnostic epigenetic modifier mutations and other factors contribute?",
+  "What is the clinical relevance of next-generation sequencing detection of TKI-resistant mutations below 3%?"
+ ],
+ "future_directions": [
+  "Study unselected, consecutively treated cohorts to establish the predictive value of cancer gene mutations at diagnosis and determine whether genomic findings can improve risk stratification.",
+  "Investigate whether diagnostic somatic mutations in epigenetic modifier genes influence the probability of TFR.",
+  "Further establish interlaboratory comparability, calibration and clinical applicability of digital PCR before using it broadly to direct treatment decisions.",
+  "Validate next-generation sequencing methods according to international diagnostic standards before incorporating them into routine clinical monitoring.",
+  "As described in ELN guidance, genomic and expression profiling of resistant CML cells may identify somatic mutations that precede progression, support a genomically based risk classification and potentially identify non-BCR::ABL1 targeted treatment opportunities."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "chronic myeloid leukemia",
+   "context": "Central disease reviewed, with emphasis on molecular surveillance, treatment response, resistance, and treatment discontinuation."
+  },
+  {
+   "name": "chronic phase",
+   "context": "Disease phase at diagnosis in the four illustrative scenarios and the preferred phase for transplantation when treatment changes fail."
+  },
+  {
+   "name": "accelerated phase",
+   "context": "Progression to this phase is an indication to consider BCR::ABL1 mutation analysis and a myeloid mutation panel."
+  },
+  {
+   "name": "blast phase",
+   "context": "Advanced disease illustrated by Patient 1; genomic abnormalities and rapid BCR::ABL1 increases are discussed in this setting."
+  },
+  {
+   "name": "measurable residual disease",
+   "context": "Residual leukemia assessed through sensitive molecular methods to support longitudinal treatment decisions."
+  },
+  {
+   "name": "molecular relapse",
+   "context": "Recurrence detected by molecular monitoring, particularly after TKI discontinuation."
+  },
+  {
+   "name": "primary and secondary resistance",
+   "context": "Forms of treatment resistance that molecular monitoring can identify promptly to support therapeutic changes."
+  },
+  {
+   "name": "non-adherence",
+   "context": "Important contributor to unstable or inadequate molecular responses, illustrated particularly by Patient 2."
+  },
+  {
+   "name": "intolerance",
+   "context": "Treatment-related difficulty that can prompt dose changes, treatment switching, or discontinuation."
+  },
+  {
+   "name": "arterial thrombotic events",
+   "context": "Potential complication considered when discussing long-term ponatinib treatment and dose minimization in Patient 3."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "tyrosine kinase inhibitor",
+   "mechanism": null,
+   "context": "Principal treatment class whose response is followed using serial BCR::ABL1 measurements; many patients require lifelong therapy."
+  },
+  {
+   "name": "imatinib",
+   "mechanism": null,
+   "context": "Used in Patients 1, 2, and 4; the review discusses adherence, acquired resistance, treatment switching, and discontinuation attempts."
+  },
+  {
+   "name": "nilotinib",
+   "mechanism": null,
+   "context": "Used after imatinib in Patient 1 and as initial therapy in Patient 3, who subsequently developed F359V."
+  },
+  {
+   "name": "dasatinib",
+   "mechanism": null,
+   "context": "Restored or maintained molecular responses in Patients 1 and 2; Patient 3 developed T315I after switching to this treatment."
+  },
+  {
+   "name": "bosutinib",
+   "mechanism": null,
+   "context": "Listed among the second-generation TKI to which T315I is resistant."
+  },
+  {
+   "name": "ponatinib",
+   "mechanism": null,
+   "context": "Produced a sustained DMR in Patient 3 after T315I emerged; response-guided dose reduction is discussed using OPTIC findings."
+  },
+  {
+   "name": "asciminib",
+   "mechanism": "Inhibits BCR::ABL1.",
+   "context": "Discussed after failure of previous TKI therapy; early findings suggest activity against T315I at 200 mg twice daily and potentially better tolerability than ponatinib, although follow-up was short."
+  },
+  {
+   "name": "allogeneic stem cell transplantation",
+   "mechanism": null,
+   "context": "Original setting for residual disease monitoring and a treatment option after unsuccessful drug therapy; Patient 1 underwent a sibling transplant after regaining CP."
+  },
+  {
+   "name": "donor lymphocyte infusions",
+   "mechanism": null,
+   "context": "Can restore durable remission after transplantation and are more likely to succeed when the disease burden is low."
+  },
+  {
+   "name": "AML-like chemotherapy",
+   "mechanism": null,
+   "context": "Patient 1 received two courses after progression to BP and achieved a second CP."
+  },
+  {
+   "name": "treatment discontinuation",
+   "mechanism": null,
+   "context": "Considered for selected patients with sustained deep responses; eligibility, relapse risk, previous resistance, and repeat attempts are reviewed."
+  },
+  {
+   "name": "TKI de-escalation",
+   "mechanism": null,
+   "context": "Evaluated before treatment cessation in the Destiny study, which reported differing relapse rates by transcript type."
+  },
+  {
+   "name": "non-BCR::ABL1 targeted therapy",
+   "mechanism": null,
+   "context": "Presented in the ELN recommendations as a potential future approach for resistant disease informed by genomic risk classification."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "BCR::ABL1",
+   "role": "Diagnostic marker, quantitative response marker, and marker for resistance assessment.",
+   "context": "Fusion oncogene whose transcript levels support molecular monitoring, response milestones, relapse detection, and decisions about kinase domain mutation analysis."
+  },
+  {
+   "name": "BCR",
+   "role": "Fusion partner and internal control gene.",
+   "context": "Contributes to BCR::ABL1 and is one of the control genes considered suitable for molecular quantification."
+  },
+  {
+   "name": "ABL1",
+   "role": "Fusion partner and internal control gene.",
+   "context": "Contributes to BCR::ABL1 and is the most frequently used control gene for reporting transcript ratios."
+  },
+  {
+   "name": "GUSB",
+   "role": "Internal control gene.",
+   "context": "Used to assess sample quality and normalize BCR::ABL1 transcript measurements."
+  },
+  {
+   "name": "Philadelphia chromosome",
+   "role": "Diagnostic cytogenetic marker.",
+   "context": "Shortened chromosome 22 associated with t(9:22), visible by karyotyping in >95% of patients."
+  },
+  {
+   "name": "additional chromosome abnormalities",
+   "role": "Risk and clonal evolution markers.",
+   "context": "High-risk abnormalities contribute to ELN warning or failure categories, and cytogenetic assessment is recommended when evaluating clonal evolution."
+  },
+  {
+   "name": "e13a2",
+   "role": "Transcript characterization and potentially prognostic marker.",
+   "context": "Common BCR::ABL1 transcript associated in several cited studies with slower molecular responses and a lower probability of TFR; assay-related bias may affect measured values."
+  },
+  {
+   "name": "e14a2",
+   "role": "Transcript characterization and potentially prognostic marker.",
+   "context": "Common BCR::ABL1 transcript that is primary when e13a2 and e14a2 are co-expressed; commonly used calibration material contains its fusion junction."
+  },
+  {
+   "name": "e8a2",
+   "role": "Atypical BCR::ABL1 transcript.",
+   "context": "Requires an inserted sequence or an intragenic breakpoint to generate a constitutively activated protein."
+  },
+  {
+   "name": "ASXL1",
+   "role": "Investigational prognostic and risk-stratification marker.",
+   "context": "The most frequently mutated gene at CML diagnosis; Patients 3 and 4 had different ASXL1 mutations, and cited studies discuss associations with BP outcome and possible TFR implications."
+  },
+  {
+   "name": "BCR::ABL1 kinase domain mutations",
+   "role": "Acquired resistance and treatment-selection markers.",
+   "context": "Their detection can support timely changes in therapy; routine testing at CP diagnosis is not clinically needed."
+  },
+  {
+   "name": "T315I",
+   "role": "Predictive resistance and treatment-selection marker.",
+   "context": "Confers resistance to imatinib, nilotinib, dasatinib, and bosutinib; sensitivity to ponatinib and preliminary activity of higher-dose asciminib are discussed."
+  },
+  {
+   "name": "F359V",
+   "role": "Predictive resistance marker.",
+   "context": "Nilotinib-resistant mutation that appeared early in Patient 3 and disappeared as an independent T315I clone became dominant."
+  },
+  {
+   "name": "E275K",
+   "role": "Predictive resistance marker.",
+   "context": "One of two imatinib-resistant mutations detected in Patient 2 at year 8; both were described as sensitive to second-generation TKI."
+  },
+  {
+   "name": "E459K",
+   "role": "Predictive resistance marker.",
+   "context": "Detected alongside E275K in Patient 2 during late imatinib failure."
+  },
+  {
+   "name": "BCR::ABL1 halving time",
+   "role": "Non-standardized molecular response metric.",
+   "context": "Measures the initial decline in transcript levels and has been associated with molecular response, but is not included in routine monitoring guidelines."
+  },
+  {
+   "name": "BCR::ABL1 doubling time",
+   "role": "Non-standardized prognostic metric.",
+   "context": "Describes the speed of transcript increases and may help interpret loss of response, non-adherence, or progression, but is not included in routine monitoring guidelines."
+  },
+  {
+   "name": "BCR::ABL1 DNA",
+   "role": "Investigational residual disease marker.",
+   "context": "DNA PCR was investigated to improve prediction of TFR but could not do so reliably and is not currently recommended."
+  },
+  {
+   "name": "epigenetic modifier genes",
+   "role": "Investigational predictors of TFR.",
+   "context": "A cited small study associated mutations within the leukemic clone at diagnosis with a lower probability of TFR."
+  },
+  {
+   "name": "cancer-related genes",
+   "role": "Investigational prognostic and resistance markers.",
+   "context": "Mutations have been associated with treatment failure and resistance, but their predictive value at diagnosis requires study in unselected cohorts."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "EUTOS long-term survival (ELTS) score",
+   "description": "Baseline risk score used to characterize the illustrative patients; a high-risk score is included in the ELN baseline warning category."
+  },
+  {
+   "name": "International Scale",
+   "description": "Standardized framework for reporting BCR::ABL1 transcript ratios relative to a control gene; its effective measurement range is ≤10%."
+  },
+  {
+   "name": "major molecular response",
+   "description": "MMR corresponds to a BCR::ABL1 ratio ≤0.1% on the IS and is associated with a very low likelihood of disease progression."
+  },
+  {
+   "name": "Deep molecular responses",
+   "description": "DMR corresponds to a BCR::ABL1 ratio ≤0.01% IS; sustained responses for 1-2 years are a prerequisite for considering treatment discontinuation."
+  },
+  {
+   "name": "MR4",
+   "description": "Molecular response level identified in the ELN recommendations as BCR::ABL1 ≤0.01%, the optimal response for patients considering a TFR trial."
+  },
+  {
+   "name": "MR4.5",
+   "description": "Depth of molecular response maintained by Patient 4 before treatment discontinuation and regained after imatinib was restarted."
+  },
+  {
+   "name": "complete cytogenetic response",
+   "description": "CCyR denotes a Ph-negative cytogenetic response; loss of this response or its molecular equivalent, BCR::ABL1 >1% IS, is an indication to consider mutation analysis in NCCN guidance."
+  },
+  {
+   "name": "major cytogenetic response",
+   "description": "Defined in the NCCN testing recommendations as <35% Ph-positive and considered during evaluation of possible TKI resistance at 3 months."
+  },
+  {
+   "name": "complete hematologic response",
+   "description": "Response status lost by Patient 1 before BP progression; a rapid transcript increase related to non-adherence could also precede its loss."
+  },
+  {
+   "name": "treatment-free remission",
+   "description": "TFR is the treatment goal of maintaining remission after TKI cessation; sustained deep response, treatment duration, prior resistance, and relapse history inform its assessment."
+  },
+  {
+   "name": "ELN 2020 Optimal",
+   "description": "Response category supporting continuation of current therapy, with molecular targets determined by treatment duration and the aim of TFR."
+  },
+  {
+   "name": "ELN 2020 Warning",
+   "description": "Category requiring individualized consideration of treatment continuation or change according to patient characteristics, comorbidities, and tolerance."
+  },
+  {
+   "name": "ELN 2020 Failure",
+   "description": "Category requiring a treatment change and BCR::ABL1 kinase domain mutation analysis, with cytogenetic evaluation for clonal evolution."
+  },
+  {
+   "name": "NCCN V3.2022 TKI-sensitive disease",
+   "description": "Response category supporting continued use of the same TKI while monitoring efficacy and adverse effects."
+  },
+  {
+   "name": "NCCN V3.2022 Possible TKI resistance",
+   "description": "Category prompting assessment of adherence and drug interactions, consideration of mutation and cytogenetic testing, and review of treatment options."
+  },
+  {
+   "name": "NCCN V3.2022 TKI-resistant disease",
+   "description": "Category prompting assessment of adherence and interactions, consideration of mutation analysis, a switch to another TKI, and evaluation for allogeneic hematopoietic cell transplant."
+  }
+ ],
+ "main_findings": [
+  {
+   "description": "The t(9:22) rearrangement produces BCR::ABL1, and the associated Philadelphia chromosome is visible by karyotyping in >95% of patients with CML.",
+   "metric": "Proportion with a karyotypically visible Philadelphia chromosome",
+   "value": ">95%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Background evidence summarized in the review, rather than an original study population."
+  },
+  {
+   "description": "The typical BCR::ABL1 transcripts, e13a2 and e14a2, occur in approximately 98% of patients and differ by 75 base pairs, allowing their measurement within the same assay.",
+   "metric": "Prevalence of typical transcript types",
+   "value": "approximately 98%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The remaining 2% have atypical transcripts. Standardized monitoring assays are not designed for these atypical transcripts and can produce false-negative results."
+  },
+  {
+   "description": "After allogeneic SCT, qualitative BCR::ABL1 positivity alone had limited predictive value for relapse, whereas serial quantitative measurements identified patients at increased relapse risk.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Historical studies cited by the review. Donor lymphocyte infusions were more likely to be effective when administered at a low disease burden."
+  },
+  {
+   "description": "The early reduction in BCR::ABL1 strongly predicted subsequent response. Patients attaining MMR were highly unlikely to progress.",
+   "metric": "Molecular response threshold",
+   "value": "BCR::ABL1 ratio ≤0.1% on an international scale [IS]",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Evidence from cited studies underpins response assessment during the first 3-12 months of therapy. DMR is defined as BCR::ABL1 ratio ≤0.01% IS."
+  },
+  {
+   "description": "Studies using ABL1, GUSB or BCR as control genes associated BCR::ABL1 halving time with molecular response. Studies using BCR or ABL1 also found that doubling time provided information about disease phase when response was lost.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These kinetic measures remain non-standardized and are not included in routine CML monitoring guidelines."
+  },
+  {
+   "description": "Several assays showed transcript-dependent bias in reported BCR::ABL1 values. The magnitude differed between methods and did not invariably change clinical interpretation.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited methodological studies. Preferential amplification of the shorter e13a2 transcript could produce artificially elevated values when calibration uses e14a2."
+  },
+  {
+   "description": "Digital PCR demonstrated greater sensitivity for BCR::ABL1 detection. Detecting residual transcripts more sensitively at TKI cessation was associated with a higher frequency of subsequent molecular relapse.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited TFR studies. Two studies established BCR::ABL1 positivity cut-offs for relapse prediction. Nicolini and colleagues, in 2019, cautioned that ddPCR was not ready to determine eligibility for TKI cessation because of calibration and standardization requirements and because some patients with detectable disease still maintained TFR."
+  },
+  {
+   "description": "A multicenter study demonstrated that ddPCR could be used to monitor treatment response, and evaluation of the first US Food and Drug Administration approved ddPCR assay for BCR::ABL1 monitoring showed reproducible results between laboratories.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review states that broader use to direct treatment requires further demonstration of interlaboratory comparability and clinical applicability."
+  },
+  {
+   "description": "BCR::ABL1 DNA PCR did not reliably predict TFR.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The cited approach sought greater sensitivity for predicting successful treatment cessation; the review states that it is not currently recommended."
+  },
+  {
+   "description": "The Cepheid GeneXpert generates standardized BCR::ABL1 ratios rapidly with minimal training. A separate study showed that dried blood spots sent by regular mail could yield viable RNA and reliable standardized BCR::ABL1 ratios.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Approaches discussed for resource-poor settings. Mailing dried blood spots was described as a cost-effective alternative to shipping samples to a central laboratory."
+  },
+  {
+   "description": "Cancer-related gene mutations were associated with treatment failure and drug resistance in cited genomic studies. In cohorts selected according to known treatment response, mutations present at diagnosis were associated with poor outcomes.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Predictive value at diagnosis remains to be established in unselected, consecutively treated cohorts. Some patients with mutated ASXL1 nevertheless achieved MMR rapidly, and the long-term outcome associated with additional mutations at diagnosis remains unknown."
+  },
+  {
+   "description": "One adherence study found that as few as 14% of patients took every prescribed TKI dose, while a third were classified as non-adherent.",
+   "metric": "Complete adherence and non-adherence",
+   "value": "as few as 14%; a third",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Findings from a cited adherence study, not from the illustrative cases."
+  },
+  {
+   "description": "In a UK population, 26% of patients took less than 90% of prescribed treatment.",
+   "metric": "Proportion with less than 90% adherence",
+   "value": "26%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "A separate cited adherence study."
+  },
+  {
+   "description": "Unexpected fluctuations in BCR::ABL1 ratios, particularly after at least MMR had been achieved, and a plateau after a previous steady decline were described as features suggesting non-adherence.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Long-term serial molecular monitoring can help identify patients who are not consistently taking treatment."
+  },
+  {
+   "description": "Sanger sequencing could identify BCR::ABL1 kinase domain mutations before relapse in patients whose BCR::ABL1 ratios were <0.1%, although its sensitivity for the mutant fraction was limited to 10-20%.",
+   "metric": "Sanger sequencing sensitivity for mutant detection",
+   "value": "10-20%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Mutation analysis selectively amplifies the fusion allele. The BCR::ABL1 ratio <0.1% and the mutant detection sensitivity measure different quantities."
+  },
+  {
+   "description": "In a prospective comparison, low-level TKI-resistant mutants identified by next-generation sequencing invariably increased over time when patients were not switched to an appropriate alternative TKI.",
+   "metric": "Actionable mutant detection threshold",
+   "value": "3%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Evidence concerned patients with nonoptimal molecular responses. The clinical significance of resistant variants below 3% remains unestablished."
+  },
+  {
+   "description": "An illustrative sequencing example retrospectively detected T315I at 2.6% before dasatinib initiation; the dasatinib-resistant population subsequently increased to 23% after treatment began.",
+   "metric": "T315I mutant level before and after dasatinib",
+   "value": "2.6%; 23%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Figure 3 describes a drug-resistant patient without linking this example to a numbered case. T315I was initially below Sanger sequencing detection."
+  },
+  {
+   "description": "Another genomic example identified an ASXL1 23 base pair deletion. Whole genome sequencing illustrated concurrent detection of the standard 9;22 translocation and additional rearrangements.",
+   "metric": "ASXL1 deletion size",
+   "value": "23 base pair",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Examples in Figure 3. Whole genome sequencing was described as unsuitable for residual disease detection and unable to detect fusion transcripts."
+  },
+  {
+   "description": "Patient 1 began imatinib 600 mg OD and had a marked initial BCR::ABL1 decline, from 160% at diagnosis to 12% IS at 3 months, although the response remained within warning/possible TKI resistance categories.",
+   "metric": "BCR::ABL1 ratio at diagnosis and at 3 months",
+   "value": "160%; 12% IS",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "An illustrative 48-year-old male with CP CML, a high-risk ELTS score, e13a2, no additional chromosome abnormalities and no detected cancer-related gene mutations. Treatment was given within a clinical trial."
+  },
+  {
+   "description": "For Patient 1, the trial protocol prompted a switch to nilotinib 400 mg BD at 5 months. The 12-month BCR::ABL1 ratio was compatible with CCyR, but MMR attained at 2 years was unstable. Subsequent dasatinib maintained MMR for several years without producing DMR.",
+   "metric": "Time to treatment switch and molecular response",
+   "value": "5 months; 12-month; 2 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Possible adherence difficulties were considered, and HLA-typing of the patient and siblings was requested while allogeneic SCT was being considered."
+  },
+  {
+   "description": "Patient 1 developed a rapid BCR::ABL1 increase at 7 years, with an 11 days doubling time and negative kinase domain mutation analysis. Complete hematologic response was lost, followed by BP within a month.",
+   "metric": "BCR::ABL1 doubling time",
+   "value": "11 days",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The patient denied missing treatment. The rapid rise was compatible with complete loss of kinase inhibition, which could reflect non-adherence or progression."
+  },
+  {
+   "description": "Patient 1 regained a second CP after two courses of AML-like chemotherapy and subsequently underwent sibling allogeneic SCT. RT-qPCR after transplantation showed undetectable disease.",
+   "metric": "Courses of AML-like chemotherapy",
+   "value": "two",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The mechanism of treatment failure remained unknown. No additional chromosome abnormalities were detected; mutated cancer-related genes at BP were suggested as a possibility rather than demonstrated."
+  },
+  {
+   "description": "Prior studies found that the average BCR::ABL1 rise after stopping TKI corresponded to a doubling time of 8-9 days.",
+   "metric": "BCR::ABL1 doubling time after TKI cessation",
+   "value": "8-9 days",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited evidence used to interpret the rapid rise in Patient 1."
+  },
+  {
+   "description": "In a cited study, 12 patients in CP with BCR::ABL1 <10% IS who subsequently relapsed into BP had a median doubling time of 9 days. Doubling was significantly slower, at a median of 48 days, in 30 patients who acquired BCR::ABL1 mutations but remained in CP.",
+   "metric": "Median BCR::ABL1 doubling time by clinical course",
+   "value": "9 days; 48 days",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The comparison concerned 12 patients progressing to BP and 30 remaining in CP despite mutation acquisition."
+  },
+  {
+   "description": "Claudiani and colleagues found that DMR maintained for at least 12 months was associated with a very low probability of losing MMR when treatment cessation, non-adherence and dose reduction were absent.",
+   "metric": "Duration of sustained DMR associated with response stability",
+   "value": "at least 12 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Progression after durable MMR was described as unusual but documented."
+  },
+  {
+   "description": "Patient 2 received imatinib 400 mg OD and met current treatment-failure criteria at 6 and 12 months, but remained in CP. During the third year, BCR::ABL1 rose with a doubling time of 53 days; mutation testing was negative, and the increase was attributed to intermittent adherence.",
+   "metric": "BCR::ABL1 doubling time during the third year",
+   "value": "53 days",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "An illustrative 28-year-old male diagnosed in 2003, with a low risk ELTS score, e14a2 and no additional chromosome abnormalities."
+  },
+  {
+   "description": "Patient 2 attained MMR at 6 years, but it fluctuated in association with admitted non-adherence. A substantial BCR::ABL1 increase at year 8 was accompanied by Sanger sequencing detection of the imatinib-resistant mutations E275K and E459K.",
+   "metric": "Timing of MMR and resistant mutation detection",
+   "value": "6 years; year 8",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "No particular adverse effect was identified as the explanation for non-adherence. Mutation acquisition was unusually late compared with the first few years in which mutations usually emerge during resistant first-line treatment."
+  },
+  {
+   "description": "Switching Patient 2 to dasatinib restored and deepened the molecular response. At the time described, he had received dasatinib for >10 years and maintained DMR for 3 years.",
+   "metric": "Dasatinib exposure and sustained DMR duration",
+   "value": ">10 years; 3 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Both E275K and E459K were described as sensitive to second-generation TKI."
+  },
+  {
+   "description": "Cited observations showed that BCR::ABL1 mutants can remain below detection for many years and reappear during molecular relapse after treatment cessation. Some mutants may have a proliferative advantage.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Evidence discussed when considering TFR after previous mutation-associated resistance."
+  },
+  {
+   "description": "Claudiani and colleagues evaluated ten patients with previous BCR::ABL1 mutations who stopped TKI because of intolerance. Molecular relapse-free survival was 50% with 1 to 4.7 years of follow-up.",
+   "metric": "Molecular relapse-free survival after TKI cessation",
+   "value": "50%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "All ten had maintained MR4 for at least 1 year before stopping, with a median of 6.3 years. Median TKI treatment duration before cessation was 13 years. Two patients maintaining TFR had previously harbored T315I."
+  },
+  {
+   "description": "The TFR rate in the ten patients with previous resistance was consistent with rates in cessation trials that excluded prior resistance.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Claudiani and colleagues speculated that promptly giving an effective alternative TKI and achieving sustained DMR could overcome the adverse outcomes associated with BCR::ABL1 mutations; this was an interpretation, not a demonstrated comparative effect."
+  },
+  {
+   "description": "Patient 3 initially responded well to first-line nilotinib but rapidly developed F359V. After switching to dasatinib, T315I emerged in an independent clone, with disappearance of the F359V clone.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "An illustrative 37-year-old female diagnosed in 2013, treated in a clinical trial, with e14a2/e13a2, an intermediate ELTS score, no additional chromosome abnormalities and an ASXL1 nonsense mutation at diagnosis. T315I was described as resistant to imatinib, nilotinib, dasatinib and bosutinib."
+  },
+  {
+   "description": "Patient 3 rapidly attained DMR after starting ponatinib and maintained it for many years. The starting dose was 45 mg OD and was reduced to 30 mg OD within 1 month.",
+   "metric": "Initial and reduced ponatinib doses",
+   "value": "45 mg OD; 30 mg OD",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The molecular response indicated marked sensitivity of the T315I-mutant leukemic population to ponatinib."
+  },
+  {
+   "description": "Early asciminib data suggested activity against T315I at 200 mg twice daily and potentially better tolerability than ponatinib.",
+   "metric": "asciminib dose evaluated against T315I",
+   "value": "200 mg twice daily",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Evidence from cited studies was preliminary and follow-up was short."
+  },
+  {
+   "description": "In the largest cited study of genomic heterogeneity in BP CML, ASXL1 mutations were associated with poorer outcomes despite the already very poor-risk disease setting.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "ASXL1 was described as the most frequently mutated gene at CML diagnosis and among the most frequently mutated genes in BP. Current diagnostic biomarkers cannot predict early acquisition of resistant BCR::ABL1 kinase domain mutations."
+  },
+  {
+   "description": "Patient 4 achieved every optimal BCR::ABL1 milestone on imatinib 400 mg OD and maintained MR4.5 for 4.5 years before the first treatment cessation attempt.",
+   "metric": "MR4.5 duration before first cessation attempt",
+   "value": "4.5 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "An illustrative 53-year-old male diagnosed in CP in 2010, with e13a2, a low ELTS score, no additional chromosome abnormalities and an ASXL1 frameshift mutation. The Figure 7 caption separately describes DMR lasting more than 5 years before cessation."
+  },
+  {
+   "description": "For Patient 4, BCR::ABL1 began rising rapidly at 1 month after stopping imatinib. Restarting imatinib rapidly restored MR4.5. A second cessation attempt after a further 3.5 years of DMR again led to rapid relapse.",
+   "metric": "Timing of first molecular rise and DMR before second cessation",
+   "value": "1 month; 3.5 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The ASXL1 mutation detected at diagnosis was not detectable during remission. At 12 years after diagnosis, he had received only imatinib, with a deep, durable response and good tolerability."
+  },
+  {
+   "description": "Across patients attempting treatment cessation, the reported probability of TFR was approximately 50%.",
+   "metric": "Probability of TFR after treatment cessation",
+   "value": "approximately 50%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "General estimate summarized in the discussion of Patient 4."
+  },
+  {
+   "description": "In EURO-SKI, longer treatment exposure and longer DMR were associated with a greater probability of maintaining TFR at 6 months. The optimal cut-offs were 5.8 years of treatment and 3.1 years of DMR, with DMR duration the most important factor.",
+   "metric": "Optimal treatment-duration and DMR-duration cut-offs for TFR prediction",
+   "value": "5.8 years; 3.1 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "EURO-SKI was described as the largest TKI cessation trial. Patient 4 had received imatinib for 5 years before his first attempt."
+  },
+  {
+   "description": "The French RE-STIM study reported a TFR rate of 42% at 24 months after a second treatment cessation attempt in 70 patients.",
+   "metric": "TFR rate at 24 months after second cessation",
+   "value": "42%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The pattern of relapse during the first cessation attempt was the only factor significantly associated with TFR during the second attempt."
+  },
+  {
+   "description": "A small cited study associated mutations in epigenetic modifier genes within the leukemic clone at diagnosis with a lower probability of TFR.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "This association was discussed alongside the ASXL1 mutation in Patient 4; it does not establish the cause of his unsuccessful cessation attempts."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": "In the cited report by Claudiani and colleagues, ten patients with previous BCR::ABL1 mutations stopped TKI because of intolerance.",
+  "related_deaths": null,
+  "notable_adverse_events": []
+ },
+ "subgroup_analyses": [
+  "Before TKI therapy became available, some studies associated e14a2 with a shorter CP and earlier BP, but other studies did not confirm these findings.",
+  "During the TKI era, the overall evidence suggested slower attainment of CCyR, MMR and DMR with e13a2 than with e14a2, although some studies gave conflicting results. Two studies found overall survival differences in opposite directions: one favored e14a2 and the other e13a2. The evidence does not currently support choosing initial therapy according to transcript type.",
+  "In the Destiny study, which reduced TKI doses before cessation, the molecular relapse rate after stopping was twice as high with e13a2 as with e14a2. Smaller studies of patients stopping after sustained DMR reported similar findings.",
+  "Cited adherence studies associated better adherence with older age, male sex, effective side-effect management, taking one tablet per day and feeling informed and supported by the clinician. Adherence was lower more than 2 years after diagnosis.",
+  "In RE-STIM, patients whose first relapse occurred after 3 months had a significantly higher TFR rate at the second cessation attempt: 72% versus 36% at 24 months."
+ ],
+ "secondary_results": [],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "Chronic myeloid leukemia has a defining genetic alteration that creates a fusion gene whose mRNA can be readily identified and quantified by reverse-transcriptase polymerase chain reaction. Residual disease testing was first used to recognize relapse after allogeneic stem cell transplantation and was subsequently adopted to measure responses to tyrosine kinase inhibitors. Real-time quantitative polymerase chain reaction has become indispensable for patient management and informs treatment choices. This review examines that evolution, the international work undertaken to standardize results, the interpretation of molecular monitoring alongside other management factors, and newer technologies. Four clinical histories illustrate how accurate residual disease measurement can identify progression risk, prompt appropriate investigations, and support timely intervention."
+  },
+  {
+   "heading": "Introduction",
+   "content": "Residual disease monitoring has contributed to chronic myeloid leukemia (CML) management for more than 30 years and has provided a model for measurable residual disease (MRD) assessment in other cancers. The BCR::ABL1 fusion oncogene is a direct marker of treatment response. It arises from t(9:22), which appears on karyotyping as a shortened chromosome 22, the Philadelphia chromosome, in >95% of patients. Breakpoints cluster in defined regions, producing the common e13a2 and e14a2 RNA transcripts in approximately 98% of patients. These transcripts differ by only 75 base pairs and can be quantified together in one assay. Cytogenetic and subsequently molecular detection of residual leukemic cells initially served to identify recurrence after allogeneic stem cell transplantation (SCT). The observation that additional donor lymphocytes could restore durable remission increased the importance of detecting relapse early. Later studies established that donor lymphocyte infusions were more likely to be effective at low disease burden, creating a need for increasingly sensitive detection and quantification of persistent or returning leukemia. Reverse transcriptase polymerase chain reaction (RT-PCR) became the principal molecular monitoring method. Testing evolved from qualitative to quantitative BCR::ABL1 detection because positivity alone after allogeneic SCT had limited value for predicting relapse. Repeated quantitative BCR::ABL1 mRNA measurements better identified patients at risk and permitted timely intervention. Work in the 1990s established quantitative transcript measurement, which became especially important after tyrosine kinase inhibitor (TKI) introduction because most patients rapidly reached disease levels detectable only by sensitive molecular methods. Technology progressed from competitive PCR to real-time quantitative PCR (RT-qPCR), followed more recently by digital PCR. Other reviews have addressed PCR standardization and future molecular monitoring technologies. Molecular monitoring is now established, widely applied, and recommended by international guidelines. Evidence-based molecular milestones classify response, inform therapeutic choices, and indicate when BCR::ABL1 kinase domain mutation analysis should be undertaken to investigate resistance. Table 1 compares European LeukemiaNet (ELN) and National Comprehensive Cancer Network (NCCN) response milestones; Table 2 summarizes their treatment and testing recommendations. Although recommendations have changed over time, they continue to emphasize early molecular response during the first 3-12 months. The initial magnitude of BCR::ABL1 reduction strongly predicts response. Progression is highly unlikely after major molecular response (MMR), defined as a BCR::ABL1 ratio ≤0.1% on an international scale [IS]. Deep molecular responses (DMR), defined as BCR::ABL1 ratio ≤0.01% IS and maintained for 1-2 years, are required before attempting treatment withdrawal and possible treatment-free remission (TFR). Figure 1 depicts BCR and ABL1 breakpoint regions, including regions that produce rare transcripts, and size differences between typical and selected rare transcripts. Direct joining of BCR exon 8 to ABL1 exon 2 does not produce an in-frame protein. The e8a2 BCR::ABL1 transcript needs an inserted sequence or a genomic breakpoint within an exon to produce a constitutively activated protein. Transcript identification at diagnosis is essential, and multiplex reverse transcriptase polymerase chain reaction can detect several transcript types simultaneously. Despite its clinical usefulness, BCR::ABL1 ratio measurement has methodological limitations. Consistency can be difficult to maintain, so clinicians should recognize potential pitfalls, assess trends, and avoid basing management on one result. An internal control gene is essential for reproducibility and reliability because it assesses RNA sample quality and compensates for transcript differences caused by degradation. Suitable controls are ABL1, GUSB and BCR. Results are expressed on the IS as the percentage ratio of BCR::ABL1 transcripts to control-gene transcripts; ABL1 is used most often. The effective IS measurement range is BCR::ABL1 ratios ≤10%, because control-gene-related inaccuracies can arise above this level. Laboratories must detect shifts in ratios caused by factors that can include a new reagent lot. Participation in quality assurance programs and regular testing of quality control material are essential to identify and counter such shifts. A methodological change may require recalculation of the IS conversion factor. Although these measures were recommended from the beginning of international harmonization, their rigor in routine practice is often uncertain. Most patients will require molecular monitoring for many years. BCR::ABL1 generally falls rapidly after TKI initiation, but its subsequent trajectory and kinetics also inform decisions. The initial decline can be described by BCR::ABL1 halving time. Studies using ABL1, GUSB or BCR have associated halving time with molecular response. BCR::ABL1 doubling times, measured using BCR or ABL1 controls, also provide prognostic information about disease phase when response is lost. Neither halving nor doubling time is standardized, and neither is included in routine CML monitoring guidelines. The review uses long-term molecular results from patients diagnosed in chronic phase (CP) to illustrate interpretation and individual treatment decisions, with the aim of improving management and outcomes."
+  },
+  {
+   "heading": "Transcript types: relevance for molecular monitoring and treatment outcome",
+   "content": "By 2013, extensive evidence supported standardized molecular monitoring as a predictor of response during TKI treatment. ELN then recommended using BCR::ABL1 ratios at specified timepoints to direct therapy, a decade after MMR had been linked to lower progression risk. That evidence concerned the common e14a2 and e13a2 transcripts. When both are expressed, e14a2 is the primary transcript and e13a2 results from alternative splicing. Transcript type must be established at diagnosis so that the remaining 2% of patients with atypical BCR::ABL1 transcripts can be monitored appropriately. Standardized monitoring assays are not designed for atypical transcripts and will produce false-negative results if used in these patients. Different transcript types produce different proteins that could theoretically alter disease biology and treatment response. Before TKI treatment became available, some studies associated e14a2 with worse outcomes, including shorter CP and earlier blast phase (BP), but other studies did not confirm this. Studies in the TKI era have sometimes disagreed, although the overall evidence suggested slower achievement of complete cytogenetic response (CCyR), MMR and DMR with e13a2 than with e14a2. Two studies reported overall survival differences in opposite directions: one favored e14a2 and the other e13a2. Current evidence does not support choosing a particular initial therapy according to transcript type. Table 2 presents ELN and NCCN treatment-response and testing recommendations. Some reported transcript-response associations may reflect assay differences. Most real-time PCR methods amplify e14a2 and the shorter e13a2 together, using an e14a2 fusion-junction calibration standard. More efficient amplification of the shorter e13a2 could theoretically produce falsely elevated BCR::ABL1 measurements. Several methods have demonstrated transcript-dependent measurement bias. Its magnitude varies, and it may or may not change clinical interpretation or treatment decisions. Amplification-efficiency differences do not readily explain observations linking transcript type to TFR. In the Destiny study, which reduced TKI dosing before cessation, molecular relapse after withdrawal was twice as frequent with e13a2 as with e14a2. Smaller studies of patients stopping treatment after sustained DMR reported similar findings."
+  },
+  {
+   "heading": "Role of digital polymerase chain reaction in the assessment of rare transcripts and prediction of successful treatment-free remission",
+   "content": "Digital PCR provides absolute quantification and should avoid bias arising from differences in amplification efficiency. Repeated testing within the assay improves detection of rare transcripts. Nanofluidic technology divides a sample into thousands of individual PCR replicates, with reagents and workflows resembling hydrolysis-probe real-time PCR. Digital droplet PCR (ddPCR) partitions the sample into droplets within a water-oil emulsion. Amplification takes place within each droplet, and the proportion of positive droplets is determined at the end. The large number of replicates improves target-detection precision. Digital PCR has shown greater sensitivity for BCR::ABL1 detection and has been used to measure residual disease when patients stop TKI treatment for a TFR attempt. More sensitive identification of BCR::ABL1 was associated with more molecular relapse after withdrawal. Two studies established BCR::ABL1 positivity cut-offs to predict relapse. Figure 2 contrasts real-time quantitative PCR and digital PCR as approaches to measuring residual disease during treatment. In their 2019 study, Nicolini and colleagues emphasized that ddPCR was not yet suitable for determining eligibility for a TKI cessation trial. Signal-to-noise calibration and interlaboratory standardization require particular care. Excluding patients according to a ddPCR result at withdrawal would also exclude some who could maintain TFR. A recent multicenter study demonstrated that ddPCR can feasibly monitor treatment response. Before digital PCR is used more broadly to direct treatment, comparable interlaboratory results and clinical applicability must be thoroughly established. Performance data for the first US Food and Drug Administration approved ddPCR BCR::ABL1 monitoring assay demonstrated reproducible results between laboratories. BCR::ABL1 DNA PCR has also been investigated to increase sensitivity and improve TFR prediction, but it did not reliably predict TFR and is not currently recommended."
+  },
+  {
+   "heading": "Molecular monitoring in resource-poor regions",
+   "content": "Financial limitations prevent access to standardized molecular monitoring in some regions. Automated BCR::ABL1 systems, including Cepheid GeneXpert, reduce the substantial work needed to develop, optimize, standardize to the IS, and validate an in-house assay. The Cepheid approach uses a self-contained microfluidic system, with all steps required to produce a standardized BCR::ABL1 ratio taking place inside a disposable cartridge. It produces results quickly and requires little training, making it a potentially viable monitoring option in resource-poor regions. Studies have also shown that dried blood spots sent by regular mail can yield viable RNA and reliable standardized BCR::ABL1 ratios. This offers a cost-effective alternative to shipping samples to a central testing laboratory."
+  },
+  {
+   "heading": "The impact of genomic heterogeneity at the time of diagnosis for treatment response",
+   "content": "Evidence from several next-generation sequencing approaches links mutations in cancer-related genes to treatment failure and drug resistance in CML. In diagnostic samples selected for genomic analysis according to patients' known treatment responses, cancer-gene mutations were associated with poor outcomes. Their actual predictive value at diagnosis must be established in unselected cohorts of consecutively treated patients. Some patients with such mutations at diagnosis nevertheless achieve optimal responses. ASXL1 is the most frequently mutated gene at CML diagnosis, and some patients with mutated ASXL1 rapidly achieve MMR. The long-term outcomes of patients carrying additional mutations at diagnosis remain unknown. A recent small study suggested that somatic mutations in epigenetic modifier genes within the diagnostic leukemic clone may influence the likelihood of TFR."
+  },
+  {
+   "heading": "Importance of treatment adherence",
+   "content": "Treatment adherence is crucial both to attaining and to maintaining response. One study found that as few as 14% of patients took every prescribed TKI dose, while a third were classified as non-adherent. In a UK population, 26% had less than 90% adherence. Better adherence was associated with older age, male sex, appropriate side-effect management, taking only one tablet per day, and feeling adequately informed and supported by the clinician. Adherence was also poorer more than 2 years after diagnosis. Continued regular molecular monitoring can help identify reduced adherence. Unexpected BCR::ABL1 fluctuations, usually after at least MMR has previously been achieved, and a response plateau following earlier steady transcript declines are possible indicators."
+  },
+  {
+   "heading": "Enhanced detection of BCR::ABL1 kinase domain mutations",
+   "content": "BCR::ABL1 kinase domain mutations are the best-recognized mechanism of acquired resistance and indicate treatment failure. Detecting them early can permit timely intervention. Each leukemic cell has one BCR::ABL1 fusion copy and one normal ABL1 copy. PCR primers placed in BCR immediately before the fusion junction and in ABL1 immediately beyond the kinase domain selectively isolate the mutated allele. This enables highly sensitive mutation detection in patients with MRD. Sanger sequencing can detect kinase domain mutations before relapse even when BCR::ABL1 ratios are <0.1%, although its mutation-detection sensitivity is limited to 10-20%. Studies in patients with nonoptimal molecular responses have established the relevance of next-generation sequencing, using an actionable mutant-detection threshold of 3%. In a prospective comparison with Sanger sequencing, low-level TKI-resistant mutants detected by next-generation sequencing invariably expanded over time unless treatment was changed to an appropriate alternative TKI. Detecting mutants at levels as low as 3% could justify intervention to limit resistant-clone expansion and loss of response. Figure 3 illustrates how newer sequencing approaches detect BCR::ABL1 transcripts, kinase domain mutations, and other clinically relevant variants, sometimes with improved low-level variant detection. Its RNA-sequencing example identifies e14a2 BCR::ABL1 transcripts by mapping reads to the hg19 reference genome and displaying them in the Integrative Genomics Viewer with 'View mate region in split screen' selected. At ABL1 exon 2, multicolored junction reads indicate origin from another genomic location, with dark green identifying chromosome 22. At BCR exon 14, the multicolored junction and light green reads identify chromosome 9 sequences mapping to ABL1. Whole exome sequencing or targeted gene sequencing can identify clinically relevant cancer-gene variants at diagnosis or resistance; the illustrated example contains a common ASXL1 23 base pair deletion. Next-generation sequencing of the kinase domain retrospectively detected T315I at 2.6% before dasatinib in a resistant patient, below the Sanger detection limit. The dasatinib-resistant mutant then rapidly increased to 23% after dasatinib began. Whole genome sequencing is unsuitable for residual disease detection but can simultaneously identify several mutation classes, other than fusion transcripts. The illustrated circos plot shows rearrangements and other variants, including the standard 9;22 translocation as an arc joining chromosomes 9 and 22, together with other rearrangements; chromosomes occupy the outermost track. The clinical significance of next-generation sequencing findings below the current 3% threshold is not established. Routine clinical use requires appropriate validation against international diagnostic-testing standards. At CP diagnosis, there is no clinical need for BCR::ABL1 mutation testing by either Sanger sequencing or sensitive next-generation sequencing."
+  },
+  {
+   "heading": "Treatment decisions for patients with long-term measurable residual disease",
+   "content": "Although TFR is an important objective for many patients, not everyone meets the strict requirements for a treatment-withdrawal attempt. Most patients face lifelong TKI treatment, which can produce debilitating adverse effects. More potent TKI have introduced difficult choices for people treated over many years. The review asks whether a patient tolerating treatment with minimal or no adverse effects should change to a stronger TKI to obtain DMR and become eligible for withdrawal, and whether previous resistance should affect that decision. It also raises uncertainty about long-term vascular risks with potent TKI and their implications for treatment selection. Further questions concern management and progression risk when BCR::ABL1 ratios remain persistently relatively high without meeting molecular failure criteria. The authors present theoretical cases to explore these dilemmas and the advantages and disadvantages of available options."
+  },
+  {
+   "heading": "Patient 1, a case of sudden blast phase",
+   "content": "A 48-year-old male presented with CP CML, a high-risk EUTOS long-term survival (ELTS) score, e13a2 expression, no additional chromosome abnormalities, and no cancer-related gene mutations. He began imatinib 600 mg OD in a clinical trial. Figure 4 follows his BCR::ABL1 ratios: the diagnostic value was 160%, falling to 12% IS at 3 months. Early research proposed that >10% at 3 months identified patients likely to have poor outcomes and could trigger early intervention. Later studies emphasized interpreting several measurements to assess the initial downward trajectory, an approach recommended when evaluating the 3-month result. His BCR::ABL1 decline was substantial, despite placing him in warning/possible TKI resistance categories. The authors advise against decisions based on an isolated measurement and recommend confirming unexpected findings. Adherence should also be assessed, including discussion of adverse effects or other reasons for missed doses. With good adherence, continuing initial treatment would have been reasonable. However, the trial required a rapid switch to nilotinib for failure to meet molecular milestones at 3, 6 or 12 months. He therefore changed to nilotinib 400 mg BD at 5 months and reached a BCR::ABL1 ratio consistent with CCyR at 12 months. MMR at 2 years was unstable, again potentially suggesting adherence difficulties related to troublesome adverse effects and/or twice daily dosing. Allogeneic SCT was considered, and HLA-typing of the patient and siblings was requested. Meanwhile, treatment changed to dasatinib. MMR then remained stable for several years, but DMR was never attained despite second-generation TKI treatment. A very rapid BCR::ABL1 rise at 7 years prompted kinase domain mutation testing, which was negative. Earlier studies found that BCR::ABL1 rises after TKI withdrawal corresponded to an average doubling time of 8-9 days. Patient 1 had a doubling time of 11 days, consistent with complete absence of kinase inhibition. This could indicate complete non-adherence or progression to BP. In a cited study of 12 CP patients with BCR::ABL1 <10% IS who relapsed into BP, median doubling time was 9 days. By contrast, 30 patients who developed BCR::ABL1 mutations but remained in CP had a significantly longer median doubling time of 48 days. The patient denied missing treatment when adherence was discussed. He also lost complete hematologic response and progressed to BP within a month. Two courses of AML-like chemotherapy restored a second CP. He subsequently underwent sibling allogeneic SCT, and RT-qPCR now indicates undetectable disease. Progression after durable MMR is uncommon but has been reported. Although MMR has been regarded as a reassuring response state, Claudiani and colleagues found that DMR sustained for at least 12 months was associated with a remarkably low probability of MMR loss unless events such as treatment withdrawal, non-adherence, or dose reduction occurred. The cause of Patient 1's treatment failure remains unknown. No additional chromosome abnormalities were detected, although the authors consider that broader genomic testing at BP would likely identify cancer-related gene mutations."
+  },
+  {
+   "heading": "Patient 2, a case of non-adherence and late acquisition of BCR::ABL1 mutations",
+   "content": "A 28-year-old male was diagnosed in CP in 2003, with a low risk ELTS score, e14a2 expression, and no additional chromosome abnormalities. He received imatinib 400 mg OD. Figure 5 presents his serial BCR::ABL1 results. Although he met current treatment-failure criteria at 6 and 12 months, he remained in CP. During the third year of imatinib, BCR::ABL1 increased slowly, with a doubling time of 53 days. Kinase domain mutation testing was negative. The increase was attributed to non-adherence, and its kinetics were consistent with intermittent imatinib use. MMR was attained at 6 years but fluctuated, again attributed to non-adherence, which the patient acknowledged. There was no particular adverse effect suggesting that switching TKI would resolve the problem. He never achieved DMR on imatinib. At year 8, a significant BCR::ABL1 rise was accompanied by Sanger detection of two imatinib-resistant mutations, E275K and E459K. This was unusually late because resistant patients generally acquire BCR::ABL1 mutations within the first few years of first-line TKI treatment. Whether persistently relatively high BCR::ABL1 levels created conditions favoring DNA damage and mutation acquisition is unknown. Both mutations are sensitive to second-generation TKI. Switching to dasatinib restored and deepened response, resulting in stable DMR. The case demonstrates why molecular monitoring must remain regular and sustained: testing distinguished acquired resistance from previous non-adherence and enabled timely treatment adjustment. After >10 years on dasatinib and 3 years of maintained DMR, the authors consider whether withdrawal is appropriate and whether residual cells carrying prior mutations could affect that choice. BCR::ABL1 mutants can undergo selection and deselection. Some persist below detection for years and can reappear at molecular relapse after withdrawal; some may also have a proliferative advantage. Previous TKI resistance remains an ELN exclusion criterion for a cessation trial. More recent NCCN guidance no longer excludes previous BCR::ABL1 mutations when patients have remained in CP. Claudiani and colleagues evaluated ten patients with previous mutations who stopped TKI because of intolerance. All had maintained MR4 for at least 1 year, with a median of 6.3 years, before withdrawal. Median prior TKI duration was 13 years. Molecular relapse-free survival was 50% with 1 to 4.7 years of followup. Two patients maintaining TFR had previously carried T315I. The TFR rate was consistent with cessation trials that excluded prior resistance. Those investigators speculated that promptly giving an effective alternative TKI and attaining sustained DMR could overcome the adverse outcomes associated with BCR::ABL1 mutations."
+  },
+  {
+   "heading": "Patient 3, a case of early treatment failure",
+   "content": "A 37-year-old female diagnosed with CML in 2013 received first-line nilotinib in a clinical trial. She expressed e14a2/e13a2, had an intermediate ELTS score, and had no additional chromosome abnormalities at diagnosis. Exploratory genomic testing identified an ASXL1 nonsense mutation. Figure 6 charts her molecular response. Despite a good initial response, she rapidly developed the nilotinib-resistant F359V mutation. Changing to dasatinib was soon followed by T315I acquisition. T315I confers resistance to imatinib and to the second-generation TKI nilotinib, dasatinib and bosutinib. Its clonal dominance and disappearance of F359V indicated that T315I arose in an independent clone. Because T315I is sensitive to ponatinib, treatment was changed accordingly, producing a rapid DMR that remained sustained for many years. This response indicated high ponatinib sensitivity of the T315I-mutant leukemic cells. Ponatinib began at 45 mg OD and was reduced to 30 mg OD within 1 month. In OPTIC, patients were randomized to 45, 30 or 15 mg, with instructions to reduce to, or continue, 15 mg once RT-qPCR fell below 1% IS. Those findings suggest that this patient's dose could now safely be lowered to 15 mg daily. Given her prolonged exposure to 30 mg, the authors consider that she is probably not at high risk of arterial thrombotic events, but identify using the lowest dose that preserves response as a reasonable goal for all patients. General health should be monitored and problems addressed when necessary. Asciminib is a BCR::ABL1 inhibitor recently approved by the US Food and Drug Administration after failure of prior TKI therapy. Early findings suggest that 200 mg twice daily has activity against T315I and may be better tolerated than ponatinib, although follow-up was short. Treatment withdrawal is another possible approach, but evidence about its safety after kinase domain mutations, particularly T315I, is sparse. Diagnostic biomarkers cannot predict early acquisition of TKI-resistant kinase domain mutations. The authors contrast this patient's mutation emergence within months with Patient 2's acquisition after 8 years. Patient 3 had mutated ASXL1 at diagnosis, whereas Patient 2's diagnostic mutation status was unknown. Genomic studies of unselected cohorts may establish whether diagnostic cancer-gene mutations improve risk stratification. ASXL1 is the most frequently mutated gene at CML diagnosis and is also among the most frequent mutations in BP CML. In the largest study of genomic heterogeneity in BP CML, ASXL1 mutations were associated with worse outcomes even within that very poor risk population."
+  },
+  {
+   "heading": "Patient 4, a case of treatment-free remission attempts",
+   "content": "A 53-year-old male was diagnosed in CP in 2010 and began imatinib 400 mg OD. He expressed e13a2, had a low ELTS score, and had no additional chromosome abnormalities. Exploratory testing identified an ASXL1 frameshift mutation at diagnosis. Figure 7 shows that he achieved all optimal BCR::ABL1 milestones and had rapid molecular relapse during both treatment-withdrawal attempts. The figure description reports DMR sustained for more than 5 years before imatinib discontinuation, whereas the case narrative reports MR4.5 maintained for 4.5 years before the first TFR attempt. A rapid increase beginning at 1 month after cessation led to imatinib restart, with prompt restoration of MR4.5. A second withdrawal after a further 3.5 years of DMR was again followed by rapid relapse. Approximately 50% of patients attempting withdrawal achieve TFR. EURO-SKI, the largest TKI cessation trial, associated longer treatment and DMR duration with a greater probability of TFR at 6 months. Its optimal cut-offs were 5.8 years of treatment and 3.1 years of DMR. Patient 4 had received imatinib for 5 years before the first attempt, and a longer treatment duration might have improved his chances, although EURO-SKI identified DMR duration as the most important factor. e13a2 expression may also reduce the likelihood of TFR. Some patients can achieve TFR after a second withdrawal. In the French RE-STIM study of 70 patients, TFR was 42% at 24 months after the second cessation. The first-attempt relapse pattern was the only factor significantly associated with second-attempt TFR. Relapse after 3 months at the first attempt was associated with significantly higher second-attempt TFR: 72% versus 36% at 24 months. Patient 4 had relapsed very rapidly on his first attempt. His diagnostic ASXL1 mutation was undetectable in remission. A recent small study associated diagnostic epigenetic modifier gene mutations with lower TFR rates. The reasons for repeated TFR failure remain unknown and may be multifactorial. At 12 years after diagnosis, he has received only imatinib, with deep and durable responses and good tolerance, and could continue it lifelong. Following two unsuccessful imatinib withdrawal attempts, the authors consider further cessation unlikely to yield a better result. If TFR remains a major priority, restarting treatment with a more potent TKI would be reasonable, but any possible improvement in withdrawal success must be weighed against increased adverse-effect risk with a new drug. Open discussion between patient and clinician is essential. Lifelong TKI may be necessary. Continued molecular monitoring could be critical for recognizing future non-adherence, because an associated rapid BCR::ABL1 rise could cause loss of complete hematologic response unless identified promptly."
+  },
+  {
+   "heading": "Conclusion",
+   "content": "By 2022, managing CML without accurate molecular monitoring is almost inconceivable. Monitoring identifies patients responding well who might later qualify for treatment withdrawal. It also allows prompt recognition of primary or secondary resistance, enabling treatment changes intended to restore response and prolong survival. If switching treatment fails, referral for allogeneic SCT while the patient remains in CP can maximize the likelihood of a favorable outcome. Monitoring can additionally reveal adherence difficulties, allowing clinicians to address them and support treatment-taking to deepen response. The methods continue to develop and can be adapted to most clinical circumstances and resource settings. The effectiveness of TKI treatment in CML has been complemented by accurate residual disease measurement and response-guided treatment modification to optimize outcomes."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

@@ -1,0 +1,4219 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "European Standard Clinical Practice: ACUTE LYMPHOBLASTIC LEUKEMIA",
+  "organization": "ERN PAED CAN; SIOPE CRC",
+  "doi": null,
+  "authors": [
+   {
+    "name": "Carmelo Rizzari",
+    "role": "Presenter and member of the Working Group for ALL",
+    "affiliation": null
+   },
+   {
+    "name": "Mirella Ampatzidou",
+    "role": "Presenter, drafting contributor and member of the Working Group for ALL",
+    "affiliation": null
+   },
+   {
+    "name": "Giacomo Gotti",
+    "role": "Presenter, drafting contributor and member of the Working Group for ALL",
+    "affiliation": null
+   },
+   {
+    "name": "Janine Stutterheim",
+    "role": "Presenter, drafting contributor and member of the Working Group for ALL",
+    "affiliation": null
+   },
+   {
+    "name": "Tomasz Szczepanski",
+    "role": "Presenter, drafting contributor and member of the Working Group for ALL",
+    "affiliation": null
+   },
+   {
+    "name": "Martin Schrappe",
+    "role": "Reviewer and I-BFM-SG oversight contributor",
+    "affiliation": null
+   },
+   {
+    "name": "Andrea Biondi",
+    "role": "Reviewer and I-BFM-SG oversight contributor",
+    "affiliation": null
+   },
+   {
+    "name": "Valentino Conter",
+    "role": "Reviewer",
+    "affiliation": null
+   },
+   {
+    "name": "Veronica Leoni",
+    "role": "Reviewer",
+    "affiliation": null
+   }
+  ],
+  "year": 2022,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Paediatric haemato-oncology",
+  "jurisdiction": "Europe",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This European guidance seeks to harmonize diagnostic assessment, risk assignment, treatment and supportive care for newly diagnosed paediatric ALL when a randomized frontline trial is not available. It addresses Philadelphia-chromosome negative ALL, Philadelphia-chromosome positive ALL and KMT2A-rearranged infant ALL, integrating genetic findings and MRD into treatment decisions. It also covers indications for cranial irradiation and HSCT, references supportive care and follow-up guidance, and describes an ESCP registry for evaluating implementation.",
+  "extraction_date": "2026-11-27"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Acute Lymphoblastic Leukemia",
+   "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "Infant ALL (KMT2A-rearranged)",
+   "Bcp-ALL",
+   "T-ALL",
+   "mixed-phenotype acute leukemia"
+  ],
+  "care_settings": [
+   "Experienced centres providing admission, diagnosis and therapy",
+   "Countries without an open randomized frontline trial",
+   "Centralized laboratories providing specialist diagnostic expertise"
+  ],
+  "target_population": [
+   "Patients with newly diagnosed ALL, Age<18 years, meeting the ESCP diagnostic criteria",
+   "Infants with newly diagnosed B-precursor acute lymphoblastic leukemia (ALL) or mixed-phenotype acute leukemia according to WHO 2016 criteria, < 365 days of age at diagnosis and with 11q23/ KMT2A rearrangement"
+  ],
+  "therapeutic_areas": [
+   "Risk-adapted chemotherapy",
+   "Intrathecal chemotherapy",
+   "TKI",
+   "Cranial irradiation",
+   "HSCT",
+   "Maintenance therapy",
+   "Treatment dose modification",
+   "Supportive care",
+   "Tumor lysis syndrome",
+   "Infection prevention and treatment",
+   "Asparaginase related toxicity",
+   "Follow-up"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Treatment-related mortality",
+    "associated_therapies": [
+     "ALLIC BFM ALL 2002"
+    ],
+    "incidence": "In ALLIC BFM ALL 2002, treatment toxicity was an important cause of death: 5% died in 1st CR, with 13% among the HR group (Stary J, JCO 2014).",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": "Cranial irradiation",
+    "recommendation": "Do not administer cranial irradiation to patients < 4 years. For CNS-negative patients, the table specifies 0 Gy without additional maintenance intrathecal treatment for non-HR pB-ALL, and 0 Gy + i.th. MTX in MT* for HR pB-ALL and for T-ALL regardless of risk group or initial WBC.",
+    "target_population": "Ph- Pediatric ALL patients < 4 years with CNS 1 or CNS 2.",
+    "duration": null
+   },
+   {
+    "type": "Cranial irradiation",
+    "recommendation": "For CNS-negative patients ≥ 4 years, use 0 Gy for non-HR pB-ALL and 0 Gy + i.th. MTX in MT* for HR pB-ALL. For T-ALL with init.WBC <100 000/µl, use 0 Gy + i.th. MTX in MT* in both non-HR and HR groups. For T-ALL with init.WBC ≥100 000/µ, administer 12 Gy in both risk groups.",
+    "target_population": "Ph- Pediatric ALL patients ≥ 4 years with CNS 1 or CNS 2.",
+    "duration": null
+   },
+   {
+    "type": "Cranial radiotherapy",
+    "recommendation": "Restrict cranial radiotherapy to CNS-3 patients who do not undergo transplant; it is not indicated for the other patients in this treatment approach.",
+    "target_population": "Ph+ ALL patients treated with the current Standard arm of the COG/EsPhALL trial.",
+    "duration": null
+   }
+  ],
+  "infection_management": []
+ },
+ "therapies_index": [
+  {
+   "name": "ALLIC BFM 2002",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Provides the principal chemotherapy foundation for the ESCP approach to Philadelphia negative ALL, with selected modifications."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "In the ALLIC BFM ALL 2002 study, treatment toxicity was an important cause of death: 5% died in 1st CR, rising to 13% among the HR group."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ALLIC BFM 2009",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Listed among the treatment foundations for Philadelphia negative ALL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "AIEOP BFM 2017",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Listed among the treatment foundations for Philadelphia negative ALL.",
+    "Provides the basis for HSCT indications and appendices addressing treatment modification, supportive care and follow up."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "AIEOP BFM",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "The ESCP diagnostic, stratification, treatment and supportive care approach draws on this treatment framework."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "EsPhALL 2004",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Mentioned as the historical comparator for EsPhALL 2010 in Ph+ ALL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "EsPhALL 2010",
+   "type": "regimen",
+   "components": [
+    "Imatinib"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Studied in Ph+ ALL."
+   ],
+   "administration": "The study combined the EsPhALL backbone with continuous Imatinib at 300 mg/m2/day from day 15 of induction. HSCT eligibility was restricted using MRD, and all patients not undergoing transplantation received cranial radiotherapy.",
+   "key_toxicities": [
+    "The study reported a high rate of death in CCR."
+   ],
+   "monitoring": [
+    "MRD at the end of consolidation was a strong prognostic indicator."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "EsPhALL backbone",
+   "type": "regimen",
+   "components": [
+    "Imatinib"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Recommended treatment foundation for Ph+ ALL, following the current Standard arm of the COG/EsPhALL trial."
+   ],
+   "administration": "Continuous Imatinib at 340 mg/m2/day begins on day 8 of induction. In SR, treatment continues until 24 months from diagnosis. HR patients proceed to HSCT.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Use PCR-based detection of immunoglobulin T-cell receptor (IgH-TCR) for MRD assessment.",
+    "Assign SR when MRD is < 5x10-4 or negative at the end of induction IB; assign HR when MRD is ≥ 5x10-4 at that time."
+   ],
+   "pathway_refs": [
+    "path_11",
+    "path_12"
+   ]
+  },
+  {
+   "name": "COG AALL0031",
+   "type": "regimen",
+   "components": [
+    "imatinib"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Presented as study experience in Ph+ ALL."
+   ],
+   "administration": "The study used intensive chemotherapy with imatinib at 340 mg/m2 after induction. Patients with an available donor underwent HSCT in CR1; otherwise, cranial radiation was used.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "COG AALL0622",
+   "type": "regimen",
+   "components": [
+    "Dasatinib"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Presented as study experience in Ph+ ALL."
+   ],
+   "administration": "Dasatinib replaced imatinib in this study.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Imatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "The preferred TKI for Ph+ ALL.",
+    "Indicated after HSCT in HR Ph+ ALL."
+   ],
+   "administration": "For ESCP treatment, give 340 mg/m2/day continuously from day 8 of induction IA. In SR, continue until the end of therapy, 24 months from diagnosis. In HR, stop at HSCT and restart at stable recovery, continuing until day +365 post-HSCT. The EsPhALL 2010 study used 300 mg/m2/day continuously from day 15 of induction; COG AALL0031 used 340 mg/m2 after induction.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_11",
+    "path_12",
+    "path_13"
+   ]
+  },
+  {
+   "name": "Dasatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used instead of imatinib in COG AALL0622 because of better CNS penetration and less resistance."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Interfant-06",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Provides the treatment backbone for KMT2A-r BCP infant ALL."
+   ],
+   "administration": "The treatment sequence includes Induction, Prot 1B, MARMA, OCTADAD and Maintenance. All HR patients proceed to HSCT irrespective of MRD; MR patients proceed to HSCT if MRD is ≥ 0.05% at TP4.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess MRD during treatment, including TP4 for the transplantation decision in MR patients.",
+    "Risk grouping uses age, WBC at diagnosis and prednisolone response."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Interfant 2009",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "The amended strategy directs MR infant ALL patients with high MRD after MARMA to HSCT."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess MRD after MARMA."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Interfant-21",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Mentioned as a forthcoming infant ALL protocol whose guidance was intended for incorporation into ESCP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cytarabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "KMT2Ar infant ALL is described as sensitive to cytarabine in vitro and in vivo."
+   ],
+   "administration": "The Interfant treatment approach combines an ALL backbone with low and high dose araC.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "prednisolone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Prednisolone response contributes to Interfant 06 risk stratification."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Prednisone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "The ALL registry records good or poor Prednisone response, or that response was not assessed."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "Asparaginase",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "MTX",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used intrathecally during maintenance in specified Ph- Pediatric ALL groups as part of the cranial irradiation strategy."
+   ],
+   "administration": "For patients < 4 years, maintenance i.th. MTX accompanies 0 Gy for non-HR T-ALL, non-HR CNS 3 disease and all HR categories. For patients ≥ 4 years, maintenance i.th. MTX accompanies 0 Gy for CNS-negative T-ALL with init.WBC <100 000/µl in both risk groups and for CNS-negative HR pB-ALL.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Cranial irradiation",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "In Ph- Pediatric ALL, restricted to selected patients ≥ 4 years: CNS 3 disease or CNS-negative T-ALL with init.WBC ≥100 000/µ.",
+    "In the ESCP Ph+ ALL approach, restricted to CNS-3 patients who do not undergo transplantation."
+   ],
+   "administration": "For Ph- Pediatric ALL, use 12 Gy in the specified groups ≥ 4 years. Do not administer cranial irradiation to patients younger than 4 years. Maintenance intrathecal therapy is intensified in specified groups.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_02",
+    "path_03",
+    "path_04",
+    "path_05"
+   ]
+  },
+  {
+   "name": "HSCT",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Ph- ALL indications follow AIEOP-BFM ALL 2017 and depend on PCR-MRD, remission status, genetics and T-ALL response criteria.",
+    "All HR Ph+ ALL patients are directed to HSCT.",
+    "All HR KMT2Ar infant ALL patients are directed to HSCT regardless of MRD.",
+    "MR KMT2Ar infant ALL patients are directed to HSCT when MRD is ≥ 0.05% at TP4."
+   ],
+   "administration": "For Ph+ ALL, stop imatinib at HSCT and restart Imatinib at 340 mg/m2/day after stable recovery until day +365 post-HSCT. The Ph- ALL indication matrix distinguishes HLA-matched sibling or non-sibling donors from HLA-matched or HLA-mismatched donors.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Use PCR-MRD at TP1 and TP2 for Ph- ALL transplantation decisions.",
+    "For Ph+ ALL, assess MRD at the end of induction IB; HR is defined by MRD ≥ 5x10-4.",
+    "For MR KMT2Ar infant ALL, assess MRD at TP4 after MARMA."
+   ],
+   "pathway_refs": [
+    "path_06",
+    "path_07",
+    "path_08",
+    "path_09",
+    "path_10",
+    "path_12",
+    "path_14",
+    "path_15"
+   ]
+  },
+  {
+   "name": "Delayed Intensification",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "An alternative Delayed Intensification was evaluated across the three risk groups in ALLIC BFM ALL 2002; the study found no benefit from this alternative."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Induction IA",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "An induction phase in the Ph+ ALL treatment sequence."
+   ],
+   "administration": "Imatinib starts on day 8 of this phase.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Phase IB",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A phase in the Ph+ ALL treatment sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "MRD at the end of induction IB determines SR or HR assignment."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "HR1",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A treatment block shown in the Ph+ ALL treatment sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "HR2",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A treatment block shown in the Ph+ ALL treatment sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "HR3",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A treatment block shown in the Ph+ ALL treatment sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Delayed Inten #1",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Shown in the SR Ph+ ALL treatment sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Interim Maint",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Shown in the SR Ph+ ALL treatment sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Delayed Inten #2",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Shown in the SR Ph+ ALL treatment sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Maint",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Shown in the SR Ph+ ALL treatment sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Induction",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "The initial treatment phase in the KMT2Ar infant ALL sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Prot 1B",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A treatment phase following Induction in KMT2Ar infant ALL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "MARMA",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A treatment phase in KMT2Ar infant ALL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "MR patients with high MRD after MARMA are directed to HSCT; the specified threshold is MRD ≥ 0.05% at TP4."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "OCTADAD",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A treatment phase following MARMA in the KMT2Ar infant ALL sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Maintenance",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A treatment phase following OCTADAD in the KMT2Ar infant ALL sequence."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "intrathecal chemotherapy (IT)",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included with Lumbar Puncture (LP) in the initial workup for newly diagnosed ALL."
+   ],
+   "administration": "Administered intrathecally with Lumbar Puncture (LP).",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Central venous access",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Required as part of the initial management of newly diagnosed ALL; the access type is selected locally."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Use ESCP guidance when no randomized frontline trial is available in the relevant country, irrespective of the reason.",
+   "context": "Provision of consistent standards of care across Europe.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "The ESCP initiative seeks to establish equivalent clinical standards across Europe.",
+   "condition": null,
+   "source_heading": "Role of the ESCP",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Apply the pediatric ALL recommendations to newly diagnosed patients aged <18 years whose ALL diagnosis meets the ESCP diagnostic criteria; admission, diagnostic assessment and treatment should take place in experienced centers.",
+   "context": "Eligibility for the pediatric ALL guidance.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "ESCP structure for Pediatric ALL",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Participation in a data registry is encouraged.",
+   "context": "Patients managed under the pediatric ALL recommendations.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "ESCP structure for Pediatric ALL",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "The mandatory initial assessment includes a clinical history and physical examination, Complete Blood Count (CBC)/Differential, chemistry and liver function testing, and a Tumor Lysis Syndrome Panel assessing LDH, uric acid, K, Ca and Phos.",
+   "context": "All newly diagnosed ALL patients.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Initial clinical and laboratory Diagnostics for all newly diagnosed ALL pts",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Include a mandatory Disseminated Intravascular Coagulation (DIC) Panel comprising D-dimer, fibrinogen, prothrombin time and partial thromboplastin time.",
+   "context": "Initial diagnostic assessment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Initial clinical and laboratory Diagnostics for all newly diagnosed ALL pts",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Perform contrast-enhanced head CT/MRI when neurological symptoms are present, and obtain a chest X-Ray to exclude a mediastinal mass. Whole Body PET/CT is optional when lymphoblastic lymphoma is suspected.",
+   "context": "Initial imaging assessment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Initial clinical and laboratory Diagnostics for all newly diagnosed ALL pts",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "The mandatory initial workup includes Lumbar Puncture (LP) accompanied by intrathecal chemotherapy (IT), neck and abdominal Ultrasonography (US), and a testicular examination with scrotal ultrasound when indicated.",
+   "context": "All newly diagnosed ALL patients.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Initial clinical and laboratory Diagnostics for all newly diagnosed ALL pts",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Perform mandatory infection assessment, including screening for opportunistic infections, and ECG & Echocardiography (Echo-CG). Establish central venous access using the chosen device.",
+   "context": "Initial evaluation and preparation for treatment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Initial clinical and laboratory Diagnostics for all newly diagnosed ALL pts",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Optional initial assessments include fundoscopy, pharmacogenomic testing for TPMT and NUTD15, and assessment for cancer predisposition syndromes, including germline TP53 mut in hypodiploidy.",
+   "context": "Additional initial diagnostic investigations.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Initial clinical and laboratory Diagnostics for all newly diagnosed ALL pts",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "For cytomorphological characterization, use native material without additives such as EDTA. Assess bone marrow with a Myelogram (MGG), peripheral blood with a complete blood count and differential hemogram, and CSF with counting-chamber cell enumeration and an MGG-stained cytospin preparation.",
+   "context": "Initial biological characterization of ALL.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Initial diagnostics for the biological characterization of ALL",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Use Flow Cytometry on bone marrow and/or peripheral blood for immunophenotyping and selection of suitable FCM-MRD targets; DNA index assessment is optional.",
+   "context": "Initial biological characterization of ALL.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Initial diagnostics for the biological characterization of ALL",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Perform high-resolution G-banding on bone marrow and/or peripheral blood to characterize numerical and structural abnormalities. Molecular genetic evaluation should identify suitable PCR-MRD targets and comprehensively characterize the leukemia using FISH, PCR, MLPA, arrayCGH and NGS.",
+   "context": "Initial biological characterization of ALL.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Initial diagnostics for the biological characterization of ALL",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "The proposed genetic diagnostic workflow and technologies are strongly suggested but may be partly replaced or supplemented to meet local requirements and available laboratory infrastructure.",
+   "context": "Implementation of genetic evaluation in the countries addressed by ESCP.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "The workflow aims to identify lesions essential for risk stratification comprehensively while limiting cost and time.",
+   "condition": "ALL",
+   "source_heading": "Methodology for genetic evaluation and molecular characterization",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Standardize all diagnostic procedures used for risk stratification and subject them to quality control, supported by centralized laboratories with substantial expertise.",
+   "context": "Diagnostic procedures contributing to risk assignment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Methodology for genetic evaluation and molecular characterization",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Test all patients for BCR-ABL1, KMT2A rearrangement and KMT2A/AFF1 as mandatory genetic investigations. Identification of other KMT2A partner genes is optional.",
+   "context": "Genetic screening relevant to stratification and prognosis.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "PROPOSED mandatory and optional genetic diagnostics",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Mandatory genetic testing in all Bcp patients includes ETV6/RUNX1, TCF3/PBX1, TCF3/HLF, hypodiploidy, hyperdiploidy and iAMP21.",
+   "context": "Baseline genetic characterization of Bcp patients.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Bcp-ALL",
+   "source_heading": "PROPOSED mandatory and optional genetic diagnostics",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Test for IKZF1 deletion in Bcp patients except those with BCR-ABL1, ETV6/RUNX1, KMT2A rearrangement, TCF3 rearrangement or hypodiploidy. Evaluation for the IKZF1plus subgroup includes IKZF1, PAX5, CDKN2A/2B, PAR1 and ERG deletions.",
+   "context": "Genetic assessment for IKZF1plus.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Bcp-ALL",
+   "source_heading": "PROPOSED mandatory and optional genetic diagnostics",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Optional additional genetic screening in Bcp patients with positive MRD on day 33 includes rearrangements involving ABL1, ABL2, CSF1R, PDGFRB, IGH, CRLF2, EPOR, ETV6 and NTRK3, and JAK2 mutations, except in patients with BCR-ABL1, ETV6/RUNX1, KMT2A rearrangement, TCF3 rearrangement or hypodiploidy.",
+   "context": "Further molecular investigation after the initial genetic assessment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Bcp-ALL",
+   "source_heading": "PROPOSED mandatory and optional genetic diagnostics",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "In T-ALL, optional genetic investigations include NOTCH1 mutations and rearrangements involving TLX1(HOX11), TLX3(HOX11L2), LYL1 and TAL1.",
+   "context": "Additional genetic characterization of T-ALL.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "T-ALL",
+   "source_heading": "PROPOSED mandatory and optional genetic diagnostics",
+   "condition_ref": "cond_06"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "Assess MRD by PCR targeting clone-specific TCR and Ig gene rearrangements at TP1 d33 and TP2 d78/92. Compliance with EuroMRD membership requirements is essential, and analyses must follow EuroMRD consortium guidance and receive consortium approval.",
+   "context": "Response assessment during treatment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Diagnostics during the course of therapy-Response evaluation",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Measure FCM-MRD on day 15 and use FCM-MRD at TP1 and TP2 when PCR-MRD is unavailable. FCM-MRD analyses must follow the published AIEOP-BFM Flow Network guidance and the fully standardized EuroFlow ALL MRD strategy.",
+   "context": "Response assessment during treatment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Diagnostics during the course of therapy-Response evaluation",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "Stratify and treat BCR/ABL1+ patients under the ESCP guidance for Ph+ ALL, and infants <1 year under the ESCP guidance for Infant ALL.",
+   "context": "Selection of the appropriate disease-specific ESCP pathway.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "ALL",
+   "source_heading": "Proposed Risk Group stratification based on WBC, age, genetics and treatment response on d15/d33/d78",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "Do not administer cranial irradiation to patients aged < 4 years. For CNS 1 or CNS 2 pB-ALL, use 0 Gy in non-HR patients and 0 Gy with i.th. MTX during MT in HR patients. For T-ALL or CNS 3 at this age, use 0 Gy with i.th. MTX during MT.",
+   "context": "Age- and risk-adapted CNS-directed treatment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "source_heading": "Cranial irradiation",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "For patients aged ≥ 4 years with CNS 1 or CNS 2 pB-ALL, use 0 Gy for non-HR disease and 0 Gy with i.th. MTX during MT for HR disease. In T-ALL with initial WBC <100 000/µl, use 0 Gy with i.th. MTX during MT; with initial WBC ≥100 000/µ, use 12 Gy. Use 12 Gy for CNS 3 disease.",
+   "context": "Recommendations apply to both non-HR and HR T-ALL and CNS 3 groups at this age.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "source_heading": "Cranial irradiation",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "For No CR d33, the HSCT donor recommendations are No for TP1 neg; MD for TP1 pos with TP2 <5x10-4; MMD for TP1 pos with TP2 ≥5x10-4 <5x10-3; MMD for TP1 pos with TP2 ≥5x10-3; and MMD when MRD is unavailable.",
+   "context": "HSCT indications based on the current AIEOP-BFM ALL 2017 protocol. The table uses MMD, whereas its donor definition labels the HLA-matched or HLA-mismatched category MDD. MD denotes an HLA-matched sibling or non-sibling donor.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "source_heading": "ESCP structure for Pediatric ALL Indications for HSCT",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "For hypodiploidy < 44 chr or DNA index < 0.8, KMT2A/AFF1 t(4;11), or IKZF1plus with MRD≥10% on day 15, the HSCT donor recommendations are No for TP1 neg; MD for TP1 pos with TP2 <5x10-4; MD for TP1 pos with TP2 ≥5x10-4 <5x10-3; MMD for TP1 pos with TP2 ≥5x10-3; and MD when MRD is unavailable.",
+   "context": "HSCT indications based on AIEOP-BFM ALL 2017. MD denotes an HLA-matched sibling or non-sibling donor. The table uses MMD, while the donor definition uses MDD for an HLA-matched or HLA-mismatched donor.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "source_heading": "ESCP structure for Pediatric ALL Indications for HSCT",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "For TCF3-HLF, the HSCT table specifies MMD for every listed MRD category, including TP1 neg and unavailable MRD.",
+   "context": "HSCT indications based on AIEOP-BFM ALL 2017. The table uses MMD, while its donor definition uses MDD for an HLA-matched or HLA-mismatched donor.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "source_heading": "ESCP structure for Pediatric ALL Indications for HSCT",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "For IKZF1plus with MRD<10% on day 15, T-ALL + PPR, or T-ALL + FCM-MRD d15 ≥10%, the HSCT donor recommendations are No for TP1 neg; No for TP1 pos with TP2 <5x10-4; MD for TP1 pos with TP2 ≥5x10-4 <5x10-3; MMD for TP1 pos with TP2 ≥5x10-3; and MD when MRD is unavailable.",
+   "context": "HSCT indications based on AIEOP-BFM ALL 2017. MD denotes an HLA-matched sibling or non-sibling donor. The table uses MMD, while the donor definition uses MDD for an HLA-matched or HLA-mismatched donor.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "source_heading": "ESCP structure for Pediatric ALL Indications for HSCT",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_29",
+   "statement": "When none of the specified HSCT risk features is present, the donor recommendations are No for TP1 neg; No for TP1 pos with TP2 <5x10-4; MD for TP1 pos with TP2 ≥5x10-4 <5x10-3; MMD for TP1 pos with TP2 ≥5x10-3; and No when MRD is unavailable.",
+   "context": "HSCT indications based on AIEOP-BFM ALL 2017. MD denotes an HLA-matched sibling or non-sibling donor. The table uses MMD, while the donor definition uses MDD for an HLA-matched or HLA-mismatched donor.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "source_heading": "ESCP structure for Pediatric ALL Indications for HSCT",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_30",
+   "statement": "Determine eligibility for the Ph+ pathway by demonstrating t(9;22)(q34;q11) through cytogenetics or FISH and/or a BCR-ABL fusion transcript through RT-PCR.",
+   "context": "Diagnostic eligibility for Ph+ treatment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "source_heading": "EsPhALLand COG experience",
+   "condition_ref": "cond_03"
+  },
+  {
+   "rec_id": "rec_31",
+   "statement": "Assess MRD using PCR-based detection of immunoglobulin T-cell receptor (IgH-TCR) and assign risk at the end of consolidation IB: SR for MRD < 5x10-4 or a negative result, and HR for MRD ≥ 5x10-4.",
+   "context": "The risk-group table describes this assessment point as the end of induction IB.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "source_heading": "EsPhALLand COG experience",
+   "condition_ref": "cond_03"
+  },
+  {
+   "rec_id": "rec_32",
+   "statement": "Base treatment on the current Standard arm of the COG/EsPhALL trial using the EsPhALL backbone. Select imatinib at 340 mg/m2/day as the TKI, beginning on day 8 of induction and administering it continuously.",
+   "context": "Recommended Ph+ ALL treatment approach.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "source_heading": "EsPhALLand COG experience",
+   "condition_ref": "cond_03"
+  },
+  {
+   "rec_id": "rec_33",
+   "statement": "For SR patients, start imatinib at 340 mg/m2/day on day 8 of induction IA and continue through completion of therapy, 24 months from diagnosis.",
+   "context": "SR Ph+ ALL treatment duration.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "source_heading": "EsPhALLand COG experience",
+   "condition_ref": "cond_03"
+  },
+  {
+   "rec_id": "rec_34",
+   "statement": "Refer all HR patients for HSCT. Give imatinib at 340 mg/m2/day from day 8 of induction IA until HSCT, then restart at stable recovery and continue until day +365 post-HSCT.",
+   "context": "HR Ph+ ALL treatment and post-transplant therapy.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "source_heading": "EsPhALLand COG experience",
+   "condition_ref": "cond_03"
+  },
+  {
+   "rec_id": "rec_35",
+   "statement": "Restrict cranial radiotherapy to CNS-3 patients who are not proceeding to transplant.",
+   "context": "CNS-directed treatment in Ph+ ALL.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "source_heading": "EsPhALLand COG experience",
+   "condition_ref": "cond_03"
+  },
+  {
+   "rec_id": "rec_36",
+   "statement": "Apply the infant recommendations to newly diagnosed B-precursor acute lymphoblastic leukemia (ALL) or mixed-phenotype acute leukemia meeting WHO 2016 criteria, with age < 365 days at ALL diagnosis and an 11q23/ KMT2A rearrangement. Admission, diagnosis and treatment should occur in experienced centers.",
+   "context": "Population eligible for the infant ESCP recommendations.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "KMT2Ar infant ALL",
+   "source_heading": "Patient group",
+   "condition_ref": "cond_04"
+  },
+  {
+   "rec_id": "rec_37",
+   "statement": "Use the Interfant06 backbone for KMT2A-r BCP infant ALL.",
+   "context": "Infant treatment strategy.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "KMT2A-r BCP infant ALL",
+   "source_heading": "ESCP structure for KMT2A-r BCP infant ALL",
+   "condition_ref": "cond_04"
+  },
+  {
+   "rec_id": "rec_38",
+   "statement": "Refer MR patients with MRD ≥ 0.05% at TP4 after MARMA for HSCT, and refer all HR patients for HSCT regardless of MRD.",
+   "context": "The MR indication follows the amended Interfant 2009 approach.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "KMT2A-r BCP infant ALL",
+   "source_heading": "ESCP structure for KMT2A-r BCP infant ALL",
+   "condition_ref": "cond_04"
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "setting": "first_line",
+   "patient_population": "Newly diagnosed patients with Age<18 years, an ALL diagnosis meeting ESCP criteria, and admission, diagnostic assessment and treatment at experienced centers.",
+   "biomarker_condition": "Philadelphia negative ALL",
+   "decision_rules": [
+    "Use a chemotherapy framework derived mainly from ALLIC-2002, incorporating selected modifications from more recent or ongoing protocols.",
+    "Integrate WBC, age, genetics and response on d15/d33/d78 for risk assignment.",
+    "The proposed favorable baseline profile includes Age 1-5y, WBC<20000, non-T-ALL, and absence of iAMP21, CRLF2 and IKZF1del.",
+    "Adverse features include PPR only for T-ALL, KMT2A/AFF1, hypodiploidy, TCF3/HLF, and IKZF1plus with poor response. The document defines poor response for IKZF1plus as FC-MRDd15>0.1% or MRDd33/d78>5x10-4.",
+    "When MRD TP2 (MRDd78) is <5x10-4, FCM-MRDd15 <0,1%, 0,1-10% and >10% correspond respectively to SR, IR and HR. With MRD TP2 >5x10-4, each of these groups is HR.",
+    "Any HR criteria at TP1 (day 33) retain HR assignment regardless of the displayed TP2 category.",
+    "Without HR criteria at TP1 (day 33), MRDd33 <5x10-4 and fulfillment of SR criteria lead to SR when MRDd78 <5x10-4; without fulfillment of SR criteria, the corresponding group is IR.",
+    "Without HR criteria at TP1 (day 33), MRDd33 >5x10-4 leads to HR. MRDd78 >5x10-4 also leads to HR.",
+    "Patients with BCR/ABL1+ and infants <1 year should instead follow their respective ESCP treatment guidance."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ALLIC-2002",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The ESCP chemotherapy backbone is based primarily on ALLIC-2002 experience, with selected updates and an AIEOP/BFM-based approach to risk-adapted management.",
+     "key_outcomes": "In ALLIC BFM ALL 2002, 5,060 children received treatment during 2002-2007 in 15 countries on three continents. Overall EFS was 74% and OS was 85%.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "day 15",
+     "method": "FCM-MRD",
+     "interpretation": "Use the result in risk assignment together with genetics, baseline characteristics and subsequent response."
+    },
+    {
+     "timepoint": "TP1 d33, TP2 d78/92",
+     "method": "PCR of clone-specific TCR and Ig gene rearrangements",
+     "interpretation": "MRD testing must meet EuroMRD membership requirements, follow EuroMRD consortium guidance and have consortium approval."
+    },
+    {
+     "timepoint": "TP1 and TP2",
+     "method": "FCM-MRD if PCR-MRD is unavailable",
+     "interpretation": "FCM-MRD must follow the AIEOP-BFM Flow Network guidance and the fully standardized EuroFlow ALL MRD strategy."
+    },
+    {
+     "timepoint": "BM Day 15 and BM Day 33",
+     "method": "Bone marrow morphology",
+     "interpretation": "Morphological categories are M1 (<5% blasts), M2 (5–24% blasts) and M3 (⩾25% blasts), and contribute to response-based stratification."
+    }
+   ],
+   "supportive_care": [
+    "Use the AIEOP BFM 2017-based appendices addressing treatment modification, supportive care and follow up, including tumor lysis syndrome, infection prevention and treatment, and Asparaginase related toxicity."
+   ],
+   "special_considerations": "The ESCP is intended for use when a randomized frontline trial is not open in the relevant country and is not itself a clinical trial protocol. In ALLIC BFM ALL 2002, alternative DI provided no benefit. Treatment toxicity was an important cause of death: 5% died in 1st CR, rising to 13% among the HR group. These are findings from the cited trial, not outcomes of the ESCP.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "setting": "maintenance",
+   "patient_population": "Patients < 4 years in the non-HR group.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Do not administer cranial irradiation in patients < 4 years.",
+    "For CNS neg (CNS 1 or CNS 2) pB-ALL, the table specifies 0 Gy without additional maintenance i.th. MTX.",
+    "For CNS neg T-ALL, both init.WBC <100 000/µl and init.WBC ≥100 000/µ categories receive 0 Gy + i.th. MTX in MT*.",
+    "For CNS pos (CNS 3), use 0 Gy + i.th. MTX in MT*."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "i.th. MTX in MT*",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Intensify intrathecal treatment during maintenance for the specified T-ALL and CNS 3 groups instead of cranial irradiation.",
+     "key_outcomes": null,
+     "duration_cycles": "During maintenance"
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Cranial irradiation",
+     "reason": "The ESCP excludes cranial irradiation in patients younger than 4 yo."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "setting": "maintenance",
+   "patient_population": "Patients < 4 years in the HR group.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Use 0 Gy + i.th. MTX in MT* for CNS neg (CNS 1 or CNS 2) pB-ALL.",
+    "Use 0 Gy + i.th. MTX in MT* for CNS neg T-ALL in both displayed initial WBC categories.",
+    "Use 0 Gy + i.th. MTX in MT* for CNS pos (CNS 3)."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "i.th. MTX in MT*",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Provide intensified intrathecal treatment during maintenance without cranial irradiation in each listed CNS and immunophenotypic category.",
+     "key_outcomes": null,
+     "duration_cycles": "During maintenance"
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Cranial irradiation",
+     "reason": "The ESCP excludes cranial irradiation in patients younger than 4 yo."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "setting": "first_line",
+   "patient_population": "Patients ≥ 4 years in the non-HR group.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "For CNS neg (CNS 1 or CNS 2) pB-ALL, use 0 Gy without additional maintenance i.th. MTX in the displayed table.",
+    "For CNS neg T-ALL with init.WBC <100 000/µl, use 0 Gy + i.th. MTX in MT*.",
+    "For CNS neg T-ALL with init.WBC ≥100 000/µ, administer 12 Gy.",
+    "For CNS pos (CNS 3), administer 12 Gy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "i.th. MTX in MT*",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use intensified maintenance intrathecal treatment without cranial irradiation for CNS neg T-ALL with init.WBC <100 000/µl.",
+     "key_outcomes": null,
+     "duration_cycles": "During maintenance"
+    },
+    {
+     "name": "Cranial irradiation",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use 12 Gy for CNS neg T-ALL with init.WBC ≥100 000/µ and for CNS pos (CNS 3).",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "setting": "first_line",
+   "patient_population": "Patients ≥ 4 years in the HR group.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "For CNS neg (CNS 1 or CNS 2) pB-ALL, use 0 Gy + i.th. MTX in MT*.",
+    "For CNS neg T-ALL with init.WBC <100 000/µl, use 0 Gy + i.th. MTX in MT*.",
+    "For CNS neg T-ALL with init.WBC ≥100 000/µ, administer 12 Gy.",
+    "For CNS pos (CNS 3), administer 12 Gy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "i.th. MTX in MT*",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use intensified maintenance intrathecal treatment without cranial irradiation for CNS neg pB-ALL and CNS neg T-ALL with init.WBC <100 000/µl.",
+     "key_outcomes": null,
+     "duration_cycles": "During maintenance"
+    },
+    {
+     "name": "Cranial irradiation",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use 12 Gy for CNS neg T-ALL with init.WBC ≥100 000/µ and for CNS pos (CNS 3).",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "setting": "consolidation",
+   "patient_population": "Patients with No CR d33.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "With PCR-MRD TP1 neg, the HSCT table specifies No.",
+    "With TP1 pos and TP2 <5x10-4, the donor category is MD.",
+    "With TP1 pos and TP2 ≥5x10-4 <5x10-3, the donor category is MMD.",
+    "With TP1 pos and TP2 ≥5x10-3, the donor category is MMD.",
+    "With No MRD TP2, the donor category is MMD."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "HSCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Apply the AIEOP-BFM ALL 2017-based transplant indications according to the specified PCR-MRD and donor categories.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "d33",
+     "method": "CR assessment",
+     "interpretation": "No CR d33 identifies this transplant decision group."
+    },
+    {
+     "timepoint": "TP1 and TP2",
+     "method": "PCR-MRD",
+     "interpretation": "Use the displayed MRD categories to determine the HSCT indication and donor category."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "MD denotes an HLA-matched sibling or non-sibling donor. The table uses MMD, whereas the donor legend uses MDD for an HLA-matched or HLA-mismatched donor.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "setting": "consolidation",
+   "patient_population": "Patients with Hypodiploidy < 44 chr or DNA index < 0.8; KMT2A/AFF1 t(4;11); or IKZF1plus MRD≥10% on day 15.",
+   "biomarker_condition": "Hypodiploidy < 44 chr or DNA index < 0.8; KMT2A/AFF1 t(4;11); or IKZF1plus",
+   "decision_rules": [
+    "Each of these patient groups has the same displayed transplant decision pattern.",
+    "With PCR-MRD TP1 neg, the HSCT table specifies No.",
+    "With TP1 pos and TP2 <5x10-4, the donor category is MD.",
+    "With TP1 pos and TP2 ≥5x10-4 <5x10-3, the donor category is MD.",
+    "With TP1 pos and TP2 ≥5x10-3, the donor category is MMD.",
+    "With No MRD TP2, the donor category is MD."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "HSCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Follow the AIEOP-BFM ALL 2017-based transplant indications for these adverse genetic or genetic-response groups, using PCR-MRD to select the donor category.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "day 15",
+     "method": "MRD",
+     "interpretation": "For IKZF1plus, MRD≥10% on day 15 defines inclusion in this transplant decision pattern."
+    },
+    {
+     "timepoint": "TP1 and TP2",
+     "method": "PCR-MRD",
+     "interpretation": "The transplant decision depends on the specified TP1 and TP2 categories."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "MD denotes an HLA-matched sibling or non-sibling donor. The table uses MMD, whereas the donor legend uses MDD for an HLA-matched or HLA-mismatched donor.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "setting": "consolidation",
+   "patient_population": "Patients with TCF3-HLF.",
+   "biomarker_condition": "TCF3-HLF",
+   "decision_rules": [
+    "The donor category is MMD for every displayed MRD category: TP1 neg; TP1 pos and TP2 <5x10-4; TP1 pos and TP2 ≥5x10-4 <5x10-3; TP1 pos and TP2 ≥5x10-3; and No MRD TP2."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "HSCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The AIEOP-BFM ALL 2017-based table assigns HSCT with donor category MMD across all displayed MRD categories for TCF3-HLF.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The table uses MMD, whereas the donor legend uses MDD for an HLA-matched or HLA-mismatched donor.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "setting": "consolidation",
+   "patient_population": "Patients with IKZF1plus MRD<10% on day 15; T-ALL + PPR; or T-ALL + FCM-MRD d15 ≥10%.",
+   "biomarker_condition": "IKZF1plus or T-ALL, with the specified response features",
+   "decision_rules": [
+    "Each of these patient groups has the same displayed transplant decision pattern.",
+    "With PCR-MRD TP1 neg, the HSCT table specifies No.",
+    "With TP1 pos and TP2 <5x10-4, the HSCT table specifies No.",
+    "With TP1 pos and TP2 ≥5x10-4 <5x10-3, the donor category is MD.",
+    "With TP1 pos and TP2 ≥5x10-3, the donor category is MMD.",
+    "With No MRD TP2, the donor category is MD."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "HSCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Apply the AIEOP-BFM ALL 2017-based transplant indications when the displayed MRD conditions support HSCT, selecting the indicated donor category.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "day 15",
+     "method": "MRD or FCM-MRD, as specified for the subgroup",
+     "interpretation": "The relevant entry criteria are IKZF1plus MRD<10% on day 15 or T-ALL + FCM-MRD d15 ≥10%; T-ALL + PPR is a separate qualifying group."
+    },
+    {
+     "timepoint": "TP1 and TP2",
+     "method": "PCR-MRD",
+     "interpretation": "Use the displayed MRD categories for the transplant decision."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "MD denotes an HLA-matched sibling or non-sibling donor. The table uses MMD, whereas the donor legend uses MDD for an HLA-matched or HLA-mismatched donor.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "setting": "consolidation",
+   "patient_population": "Patients with none of the features listed in the other rows of the HSCT indication table.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "With PCR-MRD TP1 neg, the HSCT table specifies No.",
+    "With TP1 pos and TP2 <5x10-4, the HSCT table specifies No.",
+    "With TP1 pos and TP2 ≥5x10-4 <5x10-3, the donor category is MD.",
+    "With TP1 pos and TP2 ≥5x10-3, the donor category is MMD.",
+    "With No MRD TP2, the HSCT table specifies No."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "HSCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "For patients without the separately listed adverse features, use the AIEOP-BFM ALL 2017-based transplant indication only in the displayed positive TP1 and elevated TP2 MRD categories.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "TP1 and TP2",
+     "method": "PCR-MRD",
+     "interpretation": "Use the displayed MRD categories to determine whether HSCT is indicated and which donor category applies."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "MD denotes an HLA-matched sibling or non-sibling donor. The table uses MMD, whereas the donor legend uses MDD for an HLA-matched or HLA-mismatched donor.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "setting": "first_line",
+   "patient_population": "Newly diagnosed pediatric patients meeting Ph+ ALL eligibility criteria and classified as Standard risk (SR).",
+   "biomarker_condition": "t(9;22)(q34;q11) demonstrated by cytogenetics or FISH and/or BCR-ABL fusion transcript detected by RT-PCR",
+   "decision_rules": [
+    "Assign SR when MRD is < 5x10-4 or negative at the end of induction IB.",
+    "Use the current Standard arm of the COG/EsPhALL trial with the EsPhALL backbone.",
+    "Select Imatinib as the TKI and administer it continuously from day 8 of induction IA until treatment completion.",
+    "Restrict cranial radiotherapy to CNS-3 patients who do not undergo transplant."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "EsPhALL backbone",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use chemotherapy based on the current Standard arm of the COG/EsPhALL trial together with continuous Imatinib.",
+     "key_outcomes": null,
+     "duration_cycles": "24 months from diagnosis"
+    },
+    {
+     "name": "Imatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Administer 340 mg/m2/day continuously, beginning on day 8 of induction IA, as the TKI of choice alongside the EsPhALL backbone.",
+     "key_outcomes": null,
+     "duration_cycles": "From day 8 of induction IA until the end of therapy (24 months from diagnosis)"
+    },
+    {
+     "name": "Cranial radiotherapy",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Reserve this treatment for CNS-3 patients who do not proceed to transplant.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "End of consolidation IB",
+     "method": "PCR-based detection of immunoglobulin T-cell receptor (IgH-TCR)",
+     "interpretation": "Risk grouping is based on MRD. The threshold definitions describe SR as MRD < 5x10-4 or negative at the end of induction IB."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "The cited EsPhALL 2010 experience used Imatinib 300 mg/m2/day from day 15 of induction, rather than the current ESCP schedule. It reported end-induction CR of 97% vs 78% in EsPhALL 2004, similar survival, and transplantation in 1° CR in 38% vs 81%, with a high rate of death in CCR. These are historical study findings. The cited COG AALL0031 experience found no significant difference between chemotherapy and HSCT. COG AALL0622 (2008-2012), using Dasatinib instead of imatinib, reported 5-year EFS of 58% and 5-year OS of 86%; Dasatinib is discussed as study experience rather than an ESCP alternative.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "setting": "first_line",
+   "patient_population": "Newly diagnosed pediatric patients meeting Ph+ ALL eligibility criteria and classified as High risk (HR).",
+   "biomarker_condition": "t(9;22)(q34;q11) demonstrated by cytogenetics or FISH and/or BCR-ABL fusion transcript detected by RT-PCR",
+   "decision_rules": [
+    "Assign HR when MRD is ≥ 5x10-4 at the end of induction IB.",
+    "Use the current Standard arm of the COG/EsPhALL trial with the EsPhALL backbone.",
+    "Begin continuous Imatinib on day 8 of induction IA and stop at HSCT.",
+    "Refer all HR patients for HSCT.",
+    "Imatinib is indicated after transplant.",
+    "Restrict cranial radiotherapy to CNS-3 patients who do not proceed to transplant."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "EsPhALL backbone",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use the current Standard arm of the COG/EsPhALL trial with Imatinib before HSCT.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Imatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Administer 340 mg/m2/day continuously from day 8 of induction IA until HSCT.",
+     "key_outcomes": null,
+     "duration_cycles": "From day 8 of induction IA until HSCT"
+    },
+    {
+     "name": "HSCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "All HR patients are directed to transplantation, followed by Imatinib.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Cranial radiotherapy",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use only for CNS-3 patients who do not undergo transplant.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "End of consolidation IB",
+     "method": "PCR-based detection of immunoglobulin T-cell receptor (IgH-TCR)",
+     "interpretation": "Risk grouping is MRD-based. The threshold definitions describe HR as MRD ≥ 5x10-4 at the end of induction IB."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "The document describes risk assignment at the end of consolidation IB, while the displayed SR and HR definitions refer to the end of induction IB.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_13",
+   "condition": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "setting": "maintenance",
+   "patient_population": "HR patients after HSCT once stable recovery has occurred.",
+   "biomarker_condition": "Ph+ ALL",
+   "decision_rules": [
+    "Restart Imatinib at stable recovery after HSCT.",
+    "Continue treatment until day +365 post-HSCT."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Imatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Resume 340 mg/m2/day after stable post-transplant recovery.",
+     "key_outcomes": null,
+     "duration_cycles": "From stable recovery until day +365 post-HSCT"
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_14",
+   "condition": "KMT2Ar infant ALL",
+   "setting": "first_line",
+   "patient_population": "Patients with newly diagnosed B-precursor acute lymphoblastic leukemia (ALL) or mixed-phenotype acute leukemia according to WHO 2016 criteria, < 365 days of age at diagnosis, managed at experienced centers, and classified as MR.",
+   "biomarker_condition": "11q23/ KMT2A rearrangement",
+   "decision_rules": [
+    "The Interfant 06 scheme assigns MR to KMT2Ar patients outside the HR category.",
+    "The HR category is KMT2Ar age< 6mo with WBC>300 and/or PPR.",
+    "Use the Interfant06 backbone.",
+    "Proceed through Induction, Prot 1B, MARMA, OCTADAD and Maintenance, with HSCT directed by the stated response criterion.",
+    "Refer MR patients for HSCT if MRD ≥ 0.05% at TP4 after MARMA, in accordance with the amended Interfant 2009 approach."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Interfant06",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use the infant ALL backbone comprising Induction, Prot 1B, MARMA, OCTADAD and Maintenance, with response-adapted referral to HSCT.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "HSCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Refer MR patients with MRD ≥ 0.05% at TP4 after MARMA for transplantation.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Diagnosis and prednisolone response assessment",
+     "method": "Age, WBC at diagnosis and prednisolone response",
+     "interpretation": "These factors determine Interfant 06 risk grouping."
+    },
+    {
+     "timepoint": "TP4 after MARMA",
+     "method": "MRD",
+     "interpretation": "MRD ≥ 0.05% directs MR patients to HSCT."
+    }
+   ],
+   "supportive_care": [
+    "The document references AIEOP BFM 2017-based appendices for treatment modification, supportive care and follow up, including tumor lysis syndrome, infection prevention and treatment, and Asparaginase related toxicity."
+   ],
+   "special_considerations": "KMT2A rearrangement is described as an adverse prognostic feature, and infant ALL is reported to show in vitro/in vivo sensitivity to cytarabine. Interfant trial treatment is described as an ALL backbone plus low and high dose araC. Interfant 06 investigated early intensification with two \"AML\" induction blocks versus protocol IB after induction in randomized MR and HR patients; these study arms are not presented as alternative ESCP recommendations. The document anticipated opening Interfant-21 in Q4 2022 and incorporating its guidance into the ESCP.",
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_15",
+   "condition": "KMT2Ar infant ALL",
+   "setting": "first_line",
+   "patient_population": "Patients with newly diagnosed B-precursor acute lymphoblastic leukemia (ALL) or mixed-phenotype acute leukemia according to WHO 2016 criteria, < 365 days of age at diagnosis, managed at experienced centers, and meeting HR criteria.",
+   "biomarker_condition": "11q23/ KMT2A rearrangement",
+   "decision_rules": [
+    "Assign HR for KMT2Ar age< 6mo with WBC>300 and/or PPR.",
+    "Use the Interfant06 backbone.",
+    "Refer every HR patient for HSCT irrespective of MRD."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Interfant06",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use the Interfant06-based infant ALL treatment framework, which displays Induction, Prot 1B, MARMA, OCTADAD and Maintenance, with HR patients directed to HSCT.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "HSCT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "All HR patients are directed to transplantation without an MRD-dependent eligibility restriction.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Diagnosis and prednisolone response assessment",
+     "method": "Age, WBC at diagnosis and prednisolone response",
+     "interpretation": "KMT2Ar age< 6mo with WBC>300 and/or PPR defines HR."
+    },
+    {
+     "timepoint": "TP4 after MARMA",
+     "method": "MRD",
+     "interpretation": "HR patients proceed to HSCT irrespective of MRD."
+    }
+   ],
+   "supportive_care": [
+    "The document references AIEOP BFM 2017-based appendices for treatment modification, supportive care and follow up, including tumor lysis syndrome, infection prevention and treatment, and Asparaginase related toxicity."
+   ],
+   "special_considerations": "The document anticipated opening Interfant-21 in Q4 2022 and incorporating its guidance into the ESCP.",
+   "condition_ref": "cond_04"
+  }
+ ],
+ "special_populations": [
+  {
+   "population": "Infants with KMT2A-rearranged ALL",
+   "considerations": "The infant-specific recommendations cover newly diagnosed B-precursor acute lymphoblastic leukemia (ALL) or mixed-phenotype acute leukemia meeting WHO 2016 criteria, with 11q23/ KMT2A rearrangement and age < 365 days at diagnosis. KMT2A rearrangement carries an adverse prognosis. Admission, diagnostic assessment and treatment should take place in experienced centers.",
+   "treatment_modifications": "Use the Interfant06 backbone. Refer all HR patients for HSCT regardless of MRD, and refer MR patients if MRD ≥ 0.05% at TP4 after MARMA.",
+   "conditions": [
+    "KMT2Ar infant ALL"
+   ],
+   "condition_refs": [
+    "cond_04"
+   ]
+  },
+  {
+   "population": "Patients < 4 years with Ph- ALL",
+   "considerations": "The cranial irradiation strategy distinguishes this age group from older children across risk groups and CNS categories.",
+   "treatment_modifications": "Do not administer cranial irradiation. Use 0 Gy without additional maintenance intrathecal treatment for non-HR, CNS-negative pB-ALL; the other listed groups receive 0 Gy with i.th. MTX during maintenance.",
+   "conditions": [
+    "Philadelphia-chromosome negative ALL (Ph-ALL)"
+   ],
+   "condition_refs": [
+    "cond_02"
+   ]
+  },
+  {
+   "population": "Patients ≥ 4 years with Ph- ALL",
+   "considerations": "Cranial irradiation eligibility depends on CNS involvement, lineage, initial WBC and risk group.",
+   "treatment_modifications": "Administer 12 Gy for CNS pos (CNS 3) disease and for CNS-negative T-ALL with init.WBC ≥100 000/µ, in both non-HR and HR groups. For CNS-negative T-ALL with init.WBC <100 000/µl, use 0 Gy with i.th. MTX during maintenance. For CNS-negative pB-ALL, use 0 Gy in non-HR patients and 0 Gy with i.th. MTX during maintenance in HR patients.",
+   "conditions": [
+    "Philadelphia-chromosome negative ALL (Ph-ALL)"
+   ],
+   "condition_refs": [
+    "cond_02"
+   ]
+  },
+  {
+   "population": "Children with ALL in developing countries",
+   "considerations": "Outcomes are poorer than in developed countries. The document identifies limited diagnostic and laboratory expertise, insufficient access to centralized laboratories, resource constraints affecting tests such as PCR-MRD, and a lack of standardized, current treatment and supportive-care plans as barriers to care. Genetic diagnostic workflows may be partly replaced or supplemented to accommodate local infrastructure and requirements, while risk-stratification procedures require standardization and quality control supported by centralized laboratory expertise.",
+   "treatment_modifications": null,
+   "conditions": [
+    "ALL"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  }
+ ],
+ "keywords": {
+  "from_document": []
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "ALL",
+   "synonyms": [
+    "ACUTE LYMPHOBLASTIC LEUKEMIA",
+    "Pediatric ALL"
+   ],
+   "description": "The guidance addresses newly diagnosed patients aged <18 years whose diagnosis meets the ESCP criteria, with assessment and treatment undertaken at experienced centers.",
+   "epidemiology": "ALL is described as the most frequent childhood malignancy, with 40 cases/million per year in Europe (≈5,000 cases). Survival rates approach 90% in developed countries, whereas children in developing countries have poorer outcomes.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+     "distinguishing_features": "A separate diagnostic, risk-stratification and treatment chapter addresses this group."
+    },
+    {
+     "name": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+     "distinguishing_features": "This group follows a separate ESCP approach incorporating assessment of BCR-ABL and MRD."
+    },
+    {
+     "name": "Infant ALL (KMT2A-rearranged)",
+     "distinguishing_features": "A separate chapter covers infants with KMT2A rearrangement."
+    },
+    {
+     "name": "Bcp-ALL",
+     "distinguishing_features": "The genetic diagnostic algorithm distinguishes this group from T-ALL."
+    },
+    {
+     "name": "T-ALL",
+     "distinguishing_features": "The guidance includes lineage-specific genetic investigations and risk criteria."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "History and physical exam",
+     "purpose": "Establish the initial clinical assessment.",
+     "when_indicated": "Mandatory for newly diagnosed ALL.",
+     "interpretation": null
+    },
+    {
+     "test": "Complete Blood Count (CBC)/Differential",
+     "purpose": "Assess peripheral blood counts and differential at diagnosis.",
+     "when_indicated": "Mandatory for newly diagnosed ALL.",
+     "interpretation": null
+    },
+    {
+     "test": "Chemistry Profile/Liver function tests/Tumor Lysis Syndrome Panel (LDH, uric acid, K, Ca, Phos)",
+     "purpose": "Evaluate chemistry, hepatic function and tumor lysis parameters.",
+     "when_indicated": "Mandatory for newly diagnosed ALL.",
+     "interpretation": null
+    },
+    {
+     "test": "Disseminated Intravascular Coagulation (DIC) Panel (D-dimer, fibrinogen, prothrombin time, partial thromboplastin time)",
+     "purpose": "Assess coagulation parameters relevant to DIC.",
+     "when_indicated": "Mandatory for newly diagnosed ALL.",
+     "interpretation": null
+    },
+    {
+     "test": "CT/MRI of head with contrast",
+     "purpose": "Investigate neurological symptoms.",
+     "when_indicated": "Mandatory when neurological symptoms are present.",
+     "interpretation": null
+    },
+    {
+     "test": "Chest X-Ray",
+     "purpose": "Exclude a mediastinal mass.",
+     "when_indicated": "Mandatory at initial assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "Whole Body PET/CT",
+     "purpose": "Assess suspected lymphoblastic lymphoma.",
+     "when_indicated": "Optional when lymphoblastic lymphoma is suspected.",
+     "interpretation": null
+    },
+    {
+     "test": "Lumbar Puncture (LP), with intrathecal chemotherapy (IT)",
+     "purpose": "Obtain CSF for the initial assessment while administering intrathecal treatment.",
+     "when_indicated": "Mandatory at initial assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "Ultrasonography (US) of neck and abdomen",
+     "purpose": "Provide initial imaging of the neck and abdomen.",
+     "when_indicated": "Mandatory at initial assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "Testicular exam, scrotal ultrasound as indicated",
+     "purpose": "Assess the testes.",
+     "when_indicated": "Testicular examination is mandatory; scrotal ultrasound is performed when indicated.",
+     "interpretation": null
+    },
+    {
+     "test": "Infection evaluation, screening for opportunistic infections",
+     "purpose": "Evaluate infection and screen for opportunistic pathogens.",
+     "when_indicated": "Mandatory at initial assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "ECG & Echocardiography (Echo-CG)",
+     "purpose": "Provide the initial cardiac assessment.",
+     "when_indicated": "Mandatory at initial assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "Fundoscopy",
+     "purpose": null,
+     "when_indicated": "Optional at initial assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "Pharmacogenomic testing for TPMT, NUTD15",
+     "purpose": "Provide pharmacogenomic characterization.",
+     "when_indicated": "Optional at initial assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "Cancer predisposition syndromes",
+     "purpose": "Assess possible inherited cancer predisposition, including germline TP53 mut in hypodiploidy.",
+     "when_indicated": "Optional at initial assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "Cytomorphology",
+     "purpose": "Examine bone marrow by Myelogram (MGG), peripheral blood by complete blood count and differential hemogram, and CSF by counting-chamber cell count and MGG-stained cytospin.",
+     "when_indicated": "At initial biological characterization, using native material without additives such as EDTA.",
+     "interpretation": "Bone marrow morphology categories are M1 (<5% blasts), M2 (5–24% blasts) and M3 (⩾25% blasts)."
+    },
+    {
+     "test": "Flow Cytometry",
+     "purpose": "Perform immunophenotyping on bone marrow and/or peripheral blood, identify FCM-MRD targets and optionally determine the DNA index.",
+     "when_indicated": "At initial biological characterization.",
+     "interpretation": null
+    },
+    {
+     "test": "Cytogenetics",
+     "purpose": "Identify numerical and structural abnormalities through high-resolution G-banding of bone marrow and/or peripheral blood.",
+     "when_indicated": "At initial biological characterization.",
+     "interpretation": null
+    },
+    {
+     "test": "Molecular genetics",
+     "purpose": "Identify PCR-MRD targets and characterize leukemia genetically using FISH, PCR, MLPA, arrayCGH and NGS on bone marrow and/or peripheral blood.",
+     "when_indicated": "At initial biological characterization.",
+     "interpretation": "Investigations used for risk assignment require standardization and quality control, supported by centralized laboratory expertise. The proposed workflow is strongly recommended but may be supplemented or partly replaced to meet local requirements and infrastructure."
+    },
+    {
+     "test": "G/R Banding",
+     "purpose": "Contribute to the proposed basic genomic screening assessment.",
+     "when_indicated": "Within the proposed genetic diagnostic workflow.",
+     "interpretation": null
+    },
+    {
+     "test": "Array",
+     "purpose": "Contribute to genomic screening.",
+     "when_indicated": "Optional within the proposed genetic diagnostic workflow.",
+     "interpretation": null
+    },
+    {
+     "test": "NGS",
+     "purpose": "Contribute to genomic screening and genetic characterization.",
+     "when_indicated": "Optional within the proposed basic genomic screening workflow.",
+     "interpretation": null
+    },
+    {
+     "test": "PCR-MRD",
+     "purpose": "Assess residual leukemia through clone-specific TCR and Ig gene rearrangements.",
+     "when_indicated": "TP1 d33 and TP2 d78/92.",
+     "interpretation": "Testing must comply with EuroMRD membership requirements and consortium guidelines and have EuroMRD consortium approval."
+    },
+    {
+     "test": "FCM-MRD",
+     "purpose": "Measure treatment response and residual leukemia.",
+     "when_indicated": "On day 15; also at TP1 and TP2 when PCR-MRD is unavailable.",
+     "interpretation": "Analyses must follow the published AIEOP-BFM Flow Network guidance and the fully standardized EuroFlow ALL MRD strategy."
+    },
+    {
+     "test": "Bone marrow morphology",
+     "purpose": "Evaluate marrow response during treatment.",
+     "when_indicated": "Day 15 and day 33.",
+     "interpretation": "Use M1 (<5% blasts), M2 (5–24% blasts) and M3 (⩾25% blasts)."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "BCR-ABL1",
+     "technique": null,
+     "clinical_significance": "Mandatory assessment in all patients; relevant to risk assignment and identifies patients requiring the Ph+ ALL guidance."
+    },
+    {
+     "marker": "KMT2A rearrangement",
+     "technique": null,
+     "clinical_significance": "Mandatory assessment in all patients and relevant to stratification; KMT2A gene rearrangements are listed among adverse genetic features."
+    },
+    {
+     "marker": "KMT2A/AFF1",
+     "technique": null,
+     "clinical_significance": "Mandatory assessment in all patients and relevant to stratification."
+    },
+    {
+     "marker": "other KMT2A partner gene",
+     "technique": null,
+     "clinical_significance": "Identification is optional and is not designated as relevant to stratification."
+    },
+    {
+     "marker": "TPMT",
+     "technique": "Pharmacogenomic testing",
+     "clinical_significance": "Included in the optional initial pharmacogenomic assessment."
+    },
+    {
+     "marker": "NUTD15",
+     "technique": "Pharmacogenomic testing",
+     "clinical_significance": "Included in the optional initial pharmacogenomic assessment."
+    },
+    {
+     "marker": "TP53",
+     "technique": null,
+     "clinical_significance": "Germline mutation assessment in hypodiploidy is given as an example of optional investigation for cancer predisposition."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "WHO 2016",
+     "components": [
+      "Genetic characterization of ALL"
+     ],
+     "risk_groups": [],
+     "interpretation": "The revised genetic classification includes the provisional entities ΒCR-ABL1-like ALL and intrachromosomal AML1 amplification (iAMP21)."
+    },
+    {
+     "name": "BM status according to morphology",
+     "components": [
+      "Bone marrow blast percentage"
+     ],
+     "risk_groups": [
+      {
+       "group": "M1",
+       "criteria": "<5% blasts.",
+       "expected_outcome": null
+      },
+      {
+       "group": "M2",
+       "criteria": "5–24% blasts.",
+       "expected_outcome": null
+      },
+      {
+       "group": "M3",
+       "criteria": "⩾25% blasts.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Marrow morphology contributes to the response-based risk assessment."
+    },
+    {
+     "name": "Genetic Risk features",
+     "components": [
+      "Genetic leukemia characterization",
+      "MRD clearance for iAMP21"
+     ],
+     "risk_groups": [
+      {
+       "group": "Favourable Genetic Risk features",
+       "criteria": "Hyperdiploidy, ETV6/RUNX1 or ERGdeletion.",
+       "expected_outcome": "These findings are categorized as favorable."
+      },
+      {
+       "group": "Unfavourable Genetic Risk features",
+       "criteria": "Hypodiploidy; KMT2A gene rearrangements; TCF3-HLF; iAMP21 combined with impaired MRD clearance; BCR-ABL1 or Ph-positive ALL; IKZF1plus subgroup; BCR-ABL1–like or Ph-like ALL.",
+       "expected_outcome": "These findings are categorized as unfavorable."
+      }
+     ],
+     "interpretation": "Genetic findings are integrated with treatment response in the proposed risk stratification."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "The guidance refers to appendices based on AIEOP BFM 2017 for follow-up, supportive care and treatment modifications."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "Philadelphia-chromosome negative ALL (Ph-ALL)",
+   "synonyms": [
+    "Philadelphia negative ALL",
+    "Ph- ALL",
+    "Ph- Pediatric ALL"
+   ],
+   "description": "This ESCP chapter draws on ALLIC BFM 2002, ALLIC BFM 2009 and AIEOP BFM 2017, incorporating clinical characteristics, genetics and response assessment into risk-adapted care.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "Bcp-ALL",
+     "distinguishing_features": "The B-cell precursor pathway includes a dedicated genetic screening strategy."
+    },
+    {
+     "name": "T-ALL",
+     "distinguishing_features": "PPR is a high-risk criterion specifically for T-ALL."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "WBC",
+     "purpose": "Contribute to baseline risk assignment.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "The proposed SR profile includes WBC<20000, together with the other SR requirements."
+    },
+    {
+     "test": "Prednisone response",
+     "purpose": "Contribute to response-based risk assignment.",
+     "when_indicated": "Day 8.",
+     "interpretation": "PPR is listed as a high-risk criterion only for T-ALL."
+    },
+    {
+     "test": "Bone marrow morphology",
+     "purpose": "Determine early marrow response.",
+     "when_indicated": "Day 15 and day 33.",
+     "interpretation": "Response categories are M1 (<5% blasts), M2 (5–24% blasts) and M3 (⩾25% blasts)."
+    },
+    {
+     "test": "FCM-MRD",
+     "purpose": "Support response-based risk assignment.",
+     "when_indicated": "Day 15; TP1 and TP2 if PCR-MRD is unavailable.",
+     "interpretation": "The MRD assignment table distinguishes FCM-MRDd15 <0,1%, FCM-MRDd15 0,1-10% and FCM-MRDd15 >10%."
+    },
+    {
+     "test": "PCR-MRD",
+     "purpose": "Assess residual leukemia using clone-specific TCR and Ig gene rearrangements.",
+     "when_indicated": "TP1 d33 and TP2 d78/92.",
+     "interpretation": "MRD results are integrated with clinical, genetic and morphological risk features."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "KMT2A/AFF1",
+     "technique": null,
+     "clinical_significance": "Included among the proposed high-risk genetic criteria."
+    },
+    {
+     "marker": "TCF3/HLF",
+     "technique": null,
+     "clinical_significance": "Included among the proposed high-risk genetic criteria."
+    },
+    {
+     "marker": "IKZF1plus",
+     "technique": null,
+     "clinical_significance": "Confers a high-risk designation when accompanied by poor response, defined as FC-MRDd15>0.1% or MRDd33/d78>5x10-4."
+    },
+    {
+     "marker": "iAMP21",
+     "technique": null,
+     "clinical_significance": "Its absence is required in the proposed SR profile."
+    },
+    {
+     "marker": "CRLF2",
+     "technique": null,
+     "clinical_significance": "Listed among the genetic findings excluded from the proposed SR profile."
+    },
+    {
+     "marker": "IKZF1del",
+     "technique": null,
+     "clinical_significance": "Its absence is required in the proposed SR profile."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "ALL-IC BFM 2002",
+     "components": [
+      "Baseline risk characteristics",
+      "Treatment response",
+      "BM status according to morphology"
+     ],
+     "risk_groups": [],
+     "interpretation": "The trial's non-MRD-based scheme is presented as the foundation for basic risk assignment, diagnostics and treatment."
+    },
+    {
+     "name": "Proposed Risk Group stratification",
+     "components": [
+      "WBC at diagnosis",
+      "Age",
+      "Genetics",
+      "Day 8 response",
+      "BM Day 15",
+      "Day 15 FCM-MRD",
+      "BM Day 33",
+      "Day 33 and/or Day 78 MRD"
+     ],
+     "risk_groups": [
+      {
+       "group": "SR",
+       "criteria": "The baseline SR profile requires age 1-5y, WBC<20000, non-T-ALL and no iAMP21, CRLF2 or IKZF1del; final assignment also incorporates marrow and MRD response.",
+       "expected_outcome": null
+      },
+      {
+       "group": "IR",
+       "criteria": "The diagram lists Age<1* or >6y or WBC>20000 in patients without SR or HR criteria; the accompanying note directs infants <1 year to the Infant ALL guidance.",
+       "expected_outcome": null
+      },
+      {
+       "group": "HR",
+       "criteria": "Listed criteria include PPR only for T-ALL, KMT2A/AFF1, hypodiploidy, TCF3/HLF, or IKZF1plus with FC-MRDd15>0.1% or MRDd33/d78>5x10-4. BCR/ABL1 and <1y with KMT2Ar are also shown, with instructions to use their separate ESCP guidance.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "The document combines genetics and early response with clinical risk characteristics. BCR/ABL1+ patients and infants <1 year require their respective dedicated ESCP pathways."
+    },
+    {
+     "name": "Risk group assignment by MRD values in ALL patients",
+     "components": [
+      "FCM-MRDd15",
+      "HR criteria at TP1 (day 33)",
+      "MRD at TP1 (MRDd33)",
+      "MRD TP2 (MRDd78)",
+      "Fulfilment of SR criteria"
+     ],
+     "risk_groups": [
+      {
+       "group": "SR",
+       "criteria": "With MRD TP2 <5x10-4, the table assigns SR for FCM-MRDd15 <0,1%. In the section without HR criteria at TP1, MRD TP1 <5x10-4 together with fulfilled SR criteria and MRD TP2 <5x10-4 also leads to SR.",
+       "expected_outcome": null
+      },
+      {
+       "group": "IR",
+       "criteria": "With MRD TP2 <5x10-4, the table assigns IR for FCM-MRDd15 0,1-10%. Without HR criteria at TP1, MRD TP1 <5x10-4 but unfulfilled SR criteria and MRD TP2 <5x10-4 also leads to IR.",
+       "expected_outcome": null
+      },
+      {
+       "group": "HR",
+       "criteria": "MRD TP2 >5x10-4 leads to HR in every listed category. HR also applies to FCM-MRDd15 >10%, any HR criteria at TP1 (day 33), or MRD TP1 >5x10-4 in the section without HR criteria at TP1, including when MRD TP2 is <5x10-4.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Risk assignment uses early flow response and the later MRD measurements alongside the other risk criteria."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Follow-up recommendations are referenced through appendices based on AIEOP BFM 2017."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "Philadelphia-chromosome positive ALL (Ph+ ALL)",
+   "synonyms": [
+    "Philadelphia positive ALL",
+    "Ph+ ALL",
+    "BCR-ABL1-positive ALL",
+    "Ph-positive ALL"
+   ],
+   "description": "This subgroup follows a dedicated ESCP approach based on the current Standard arm of the COG/EsPhALL trial, with MRD used to distinguish the risk groups.",
+   "epidemiology": "The genetic classification table lists t(9;22)(q34;q11.2)-BCR/ABL1 in 3% of childhood ALL and 25% of adult ALL.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Cytogenetics",
+     "purpose": "Identify t(9;22)(q34;q11) for eligibility.",
+     "when_indicated": "During diagnostic confirmation.",
+     "interpretation": "Cytogenetic evidence of t(9;22)(q34;q11) can establish eligibility."
+    },
+    {
+     "test": "FISH",
+     "purpose": "Identify t(9;22)(q34;q11) for eligibility.",
+     "when_indicated": "During diagnostic confirmation.",
+     "interpretation": "FISH evidence of the translocation can establish eligibility."
+    },
+    {
+     "test": "RT-PCR",
+     "purpose": "Detect the BCR-ABL fusion transcript.",
+     "when_indicated": "During diagnostic confirmation.",
+     "interpretation": "A BCR-ABL fusion transcript may establish eligibility, with or without cytogenetic or FISH evidence."
+    },
+    {
+     "test": "PCR-based detection of immunoglobulin T-cell receptor (IgH-TCR)",
+     "purpose": "Measure MRD for risk assignment.",
+     "when_indicated": "At the end of consolidation IB.",
+     "interpretation": "SR corresponds to MRD < 5x10-4 or a negative result; HR corresponds to MRD ≥ 5x10-4. The risk-definition table describes this time point as the end of induction IB."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "t(9;22)(q34;q11)",
+     "technique": "Cytogenetics or FISH",
+     "clinical_significance": "Provides diagnostic eligibility for the Ph+ ALL approach."
+    },
+    {
+     "marker": "BCR-ABL",
+     "technique": "RT-PCR",
+     "clinical_significance": "Detection of the fusion transcript provides diagnostic eligibility."
+    },
+    {
+     "marker": "BCR-ABL1",
+     "technique": null,
+     "clinical_significance": "A positive result in the basic genetic diagnostic algorithm directs treatment to the BCR-ABL1-positive ALL ESCP guidance."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Standard risk (SR) / High risk (HR)",
+     "components": [
+      "MRD assessed by PCR-based IgH-TCR detection at the end of IB"
+     ],
+     "risk_groups": [
+      {
+       "group": "Standard risk (SR)",
+       "criteria": "MRD < 5x10-4 or negative at the end of induction IB.",
+       "expected_outcome": null
+      },
+      {
+       "group": "High risk (HR)",
+       "criteria": "MRD ≥ 5x10-4 at the end of induction IB.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "The surrounding description refers to the end of consolidation IB, while the risk-definition table refers to the end of induction IB. All HR patients are directed to HSCT."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "KMT2Ar infant ALL",
+   "synonyms": [
+    "Infant ALL (KMT2A-rearranged)",
+    "KMT2A-r BCP infant ALL",
+    "KMT2Ar ALL"
+   ],
+   "description": "The infant-specific ESCP recommendations cover newly diagnosed B-precursor ALL or mixed-phenotype acute leukemia meeting WHO 2016 criteria, diagnosed at < 365 days of age with 11q23/ KMT2A rearrangement. Admission, diagnosis and treatment should take place at experienced centers.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "WHO 2016 criteria",
+     "purpose": "Establish B-precursor ALL or mixed-phenotype acute leukemia.",
+     "when_indicated": "At diagnosis in patients aged < 365 days.",
+     "interpretation": "The infant-specific ESCP population additionally requires 11q23/ KMT2A rearrangement."
+    },
+    {
+     "test": "KMT2A rearrangement testing",
+     "purpose": "Confirm eligibility for the KMT2Ar infant ALL recommendations.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "11q23/ KMT2A rearrangement is required for this ESCP population."
+    },
+    {
+     "test": "WBC",
+     "purpose": "Contribute to Interfant 06 risk assignment.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "The HR definition includes KMT2Ar with age< 6mo and WBC>300 and/or PPR."
+    },
+    {
+     "test": "Prednisolone response",
+     "purpose": "Contribute to Interfant 06 risk assignment.",
+     "when_indicated": "During early response assessment.",
+     "interpretation": "PPR contributes to HR classification together with the specified age and genetic criteria."
+    },
+    {
+     "test": "MRD",
+     "purpose": "Assess response and identify MR patients requiring HSCT.",
+     "when_indicated": "During the Interfant06-based treatment sequence, including TP4 after MARMA.",
+     "interpretation": "MR patients with MRD ≥ 0.05% at TP4 are directed to HSCT; all HR patients are directed to HSCT irrespective of MRD."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "11q23/ KMT2A rearrangement",
+     "technique": null,
+     "clinical_significance": "Defines eligibility for the infant-specific ESCP recommendations. KMT2A rearrangement is associated with an adverse prognosis; the guidance also describes in vitro and in vivo sensitivity to cytarabine."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Interfant 06",
+     "components": [
+      "KMT2A status",
+      "Age",
+      "WBC at diagnosis",
+      "Prednisolone response"
+     ],
+     "risk_groups": [
+      {
+       "group": "LR",
+       "criteria": "KMT2A germline.",
+       "expected_outcome": null
+      },
+      {
+       "group": "MR",
+       "criteria": "KMT2Ar cases not meeting the HR definition.",
+       "expected_outcome": null
+      },
+      {
+       "group": "HR",
+       "criteria": "KMT2Ar with age< 6mo and WBC>300 and/or PPR.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "The broader Interfant 06 scheme includes a KMT2A germline LR category, while the infant-specific ESCP population described here requires KMT2A rearrangement."
+    },
+    {
+     "name": "MRD",
+     "components": [
+      "MR or HR classification",
+      "MRD after MARMA",
+      "TP4 MRD"
+     ],
+     "risk_groups": [
+      {
+       "group": "MR",
+       "criteria": "MRD ≥ 0.05% at TP4 identifies MR patients directed to HSCT.",
+       "expected_outcome": null
+      },
+      {
+       "group": "HR",
+       "criteria": "HSCT is indicated irrespective of MRD.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "The guidance follows the amended Interfant 2009 approach for MR patients with high MRD after MARMA."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "Bcp-ALL",
+   "synonyms": [
+    "B-precursor acute lymphoblastic leukemia (ALL)"
+   ],
+   "description": "The diagnostic algorithm gives B-cell precursor disease its own genetic screening branch, including evaluation for IKZF1plus and selected additional fusions when indicated.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "High hyperdiploidy",
+     "distinguishing_features": "The classification table specifies 51-67 chr.; the screening methodology lists HeH; 51-65/67 chromosomes."
+    },
+    {
+     "name": "Hypodiploidy",
+     "distinguishing_features": "The genetic classification table uses <45 chr."
+    },
+    {
+     "name": "ETV6/RUNX1",
+     "distinguishing_features": "Listed among favorable genetic features."
+    },
+    {
+     "name": "TCF3/PBX1",
+     "distinguishing_features": "Mandatory diagnostic testing is proposed, although the finding is not designated as relevant to stratification."
+    },
+    {
+     "name": "iAMP21",
+     "distinguishing_features": "Classified as unfavorable when accompanied by impaired MRD clearance."
+    },
+    {
+     "name": "BCR-ABL1–like or Ph-like ALL",
+     "distinguishing_features": "Listed among unfavorable genetic features."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Immunophenotyping",
+     "purpose": "Characterize lineage using bone marrow and/or peripheral blood.",
+     "when_indicated": "At initial biological assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "Genetic diagnostics",
+     "purpose": "Identify lesions relevant to diagnosis, prognosis and stratification.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "ETV6/RUNX1, TCF3/PBX1, TCF3/HLF, Hypodiploidy, Hyperdiploidy and iAMP21 are listed for mandatory assessment in all Bcp patients."
+    },
+    {
+     "test": "IKZF1plus evaluation",
+     "purpose": "Assess IKZF1, PAX5, CDKN2A/2B, PAR1 and ERG deletions.",
+     "when_indicated": "Within the Bcp-ALL genetic diagnostic branch; IKZF1 deletion assessment excludes patients with BCR-ABL1, ETV6/RUNX1, KMT2A rearrangement, TCF3 rearrangement or hypodiploidy. Additional subgroup-defining deletion assessment follows the specified IKZF1plus criteria.",
+     "interpretation": null
+    },
+    {
+     "test": "Optional further screening for gene fusions",
+     "purpose": "Investigate additional genetic lesions in the MRD-positive branch.",
+     "when_indicated": "After TP1 d33 in the proposed algorithm; the diagnostic table specifies Bcp patients with positive MRD on day 33, excluding BCRABL1, ETV6/RUNX1, KMT2A rearrangement, TCF3 rearrangement or hypodiploidy.",
+     "interpretation": "The algorithm lists CRLF2, PDGFRβ, ΑΒL1, ABL2, JAK2, EPOR, CSF1R, IGH, ETV6 and NTRK3."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "High hyperdiploidy",
+     "technique": null,
+     "clinical_significance": "The classification table specifies 51-67 chr., with frequencies of 25% in childhood ALL and 7% in adult ALL. Hyperdiploidy is favorable; its assessment is mandatory in Bcp patients but is not designated as relevant to stratification."
+    },
+    {
+     "marker": "ETV6/RUNX1",
+     "technique": null,
+     "clinical_significance": "Favorable genetic feature; mandatory and relevant to stratification in Bcp patients. The classification table lists t(12;21)(p13;q22)-ETV6/RUNX1 in 22% of childhood ALL and 2% of adult ALL."
+    },
+    {
+     "marker": "TCF3/PBX1",
+     "technique": null,
+     "clinical_significance": "Mandatory testing in all Bcp patients, but not designated as relevant to stratification. The classification table lists t(1;19)(q23;p13.3)-TCF3/PBX1 in 5% of childhood ALL and 3% of adult ALL."
+    },
+    {
+     "marker": "TCF3/HLF",
+     "technique": null,
+     "clinical_significance": "Mandatory and relevant to stratification in all Bcp patients; included among adverse genetic findings."
+    },
+    {
+     "marker": "IKZF1 deletion",
+     "technique": null,
+     "clinical_significance": "Mandatory and relevant to stratification in Bcp patients except those with BCR-ABL1, ETV6/RUNX1, KMT2A rearrangement, TCF3 rearrangement or hypodiploidy."
+    },
+    {
+     "marker": "PAX5 deletion",
+     "technique": null,
+     "clinical_significance": "Mandatory and relevant to stratification only for assessment of the IKZF1plus subgroup."
+    },
+    {
+     "marker": "CDKN2A/2B deletion",
+     "technique": null,
+     "clinical_significance": "Included in the proposed deletion assessment for the IKZF1plus subgroup."
+    },
+    {
+     "marker": "P2RY8/CRLF2 (PAR1 del)",
+     "technique": null,
+     "clinical_significance": "Included in the proposed deletion assessment for the IKZF1plus subgroup."
+    },
+    {
+     "marker": "ERG deletion",
+     "technique": null,
+     "clinical_significance": "Assessment is mandatory for patients meeting the IKZF1plus definition; the guidance also lists ERGdeletion among favorable genetic features."
+    },
+    {
+     "marker": "iAMP21",
+     "technique": null,
+     "clinical_significance": "Mandatory and relevant to stratification in Bcp patients; adverse when associated with impaired MRD clearance. It is also identified as a provisional WHO 2016 entity."
+    },
+    {
+     "marker": "ABL1 rearrangement",
+     "technique": null,
+     "clinical_significance": "Optional investigation in the specified day 33 MRD-positive Bcp population; not designated as relevant to stratification."
+    },
+    {
+     "marker": "ABL2 rearrangement",
+     "technique": null,
+     "clinical_significance": "Optional investigation in the specified day 33 MRD-positive Bcp population; not designated as relevant to stratification."
+    },
+    {
+     "marker": "CSF1R rearrangement",
+     "technique": null,
+     "clinical_significance": "Optional investigation in the specified day 33 MRD-positive Bcp population; not designated as relevant to stratification."
+    },
+    {
+     "marker": "PDGFRB rearrangement",
+     "technique": null,
+     "clinical_significance": "Optional investigation in the specified day 33 MRD-positive Bcp population; not designated as relevant to stratification."
+    },
+    {
+     "marker": "IGH rearrangement",
+     "technique": null,
+     "clinical_significance": "Listed as optional and not relevant to stratification."
+    },
+    {
+     "marker": "CRLF2 rearrangement",
+     "technique": null,
+     "clinical_significance": "Listed as optional and not relevant to stratification."
+    },
+    {
+     "marker": "EPOR rearrangement",
+     "technique": null,
+     "clinical_significance": "Listed as optional and not relevant to stratification."
+    },
+    {
+     "marker": "ETV6 rearrangement",
+     "technique": null,
+     "clinical_significance": "Listed as optional and not relevant to stratification."
+    },
+    {
+     "marker": "NTRK3 rearrangement",
+     "technique": null,
+     "clinical_significance": "Listed as optional and not relevant to stratification."
+    },
+    {
+     "marker": "JAK2 mutations",
+     "technique": null,
+     "clinical_significance": "Listed as optional and not relevant to stratification."
+    },
+    {
+     "marker": "BCR-ABL1–like or Ph-like ALL",
+     "technique": null,
+     "clinical_significance": "Listed as an adverse genetic category; BCR-ABL1-like ALL is included among the provisional WHO 2016 entities."
+    },
+    {
+     "marker": "t(5;14)(q31.1;q32.3)-IL3/IGH",
+     "technique": null,
+     "clinical_significance": "Included in the genetic classification, with a frequency of <1% in childhood ALL and <1% in adult ALL."
+    },
+    {
+     "marker": "BTG1, CDKN2A/2B, EBF1, ETV6, IKZF1, PAR1, PAX5, RB1",
+     "technique": null,
+     "clinical_significance": "Listed as Copy Number Alterations in the proposed optional genomic screening methodology."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "T-ALL",
+   "synonyms": [],
+   "description": "The guidance assigns T-ALL lineage-specific genetic investigations and incorporates its early response features into high-risk and HSCT decisions.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Immunophenotyping",
+     "purpose": "Characterize lineage using bone marrow and/or peripheral blood.",
+     "when_indicated": "At initial biological assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "NOTCH1 mutations",
+     "purpose": "Provide additional genetic characterization.",
+     "when_indicated": "Optional in T-ALL patients.",
+     "interpretation": "Not designated as relevant to stratification."
+    },
+    {
+     "test": "TLX1(HOX11),TLX3(HOX11L2), LYL1, TAL1 rearrangements",
+     "purpose": "Provide additional genetic characterization.",
+     "when_indicated": "Optional in T-ALL patients.",
+     "interpretation": "Not designated as relevant to stratification."
+    },
+    {
+     "test": "Prednisone response",
+     "purpose": "Contribute to risk and HSCT assessment.",
+     "when_indicated": "During early response evaluation.",
+     "interpretation": "PPR is a high-risk criterion specifically for T-ALL."
+    },
+    {
+     "test": "FCM-MRD",
+     "purpose": "Contribute to response-based risk and HSCT assessment.",
+     "when_indicated": "Day 15.",
+     "interpretation": "T-ALL + FCM-MRD d15 ≥10% is a separate row in the HSCT indication table."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "NOTCH1",
+     "technique": null,
+     "clinical_significance": "Listed among T-ALL genetic abnormalities; mutation testing is optional and not designated as relevant to stratification."
+    },
+    {
+     "marker": "FBXW7",
+     "technique": null,
+     "clinical_significance": "Included among the genetic abnormalities reported for T-ALL."
+    },
+    {
+     "marker": "TLX1(HOX11)",
+     "technique": null,
+     "clinical_significance": "Optional rearrangement testing is listed for T-ALL and is not designated as relevant to stratification."
+    },
+    {
+     "marker": "TLX3 (HOX11L2)",
+     "technique": null,
+     "clinical_significance": "Listed among T-ALL genetic abnormalities; the diagnostic recommendations include optional TLX3(HOX11L2) rearrangement assessment without a stratification role."
+    },
+    {
+     "marker": "LYL1",
+     "technique": null,
+     "clinical_significance": "Optional rearrangement testing is listed for T-ALL and is not designated as relevant to stratification."
+    },
+    {
+     "marker": "TAL1",
+     "technique": null,
+     "clinical_significance": "Optional rearrangement testing is listed for T-ALL and is not designated as relevant to stratification."
+    },
+    {
+     "marker": "KMT2A",
+     "technique": null,
+     "clinical_significance": "Included among the genetic abnormalities reported for T-ALL."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Proposed Risk Group stratification",
+     "components": [
+      "T-ALL lineage",
+      "PPR",
+      "FCM-MRD d15",
+      "Subsequent MRD response"
+     ],
+     "risk_groups": [
+      {
+       "group": "HR",
+       "criteria": "PPR is a high-risk criterion only for T-ALL.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "The proposed SR baseline profile requires non-T-ALL. The HSCT table separately considers T-ALL + PPR and T-ALL + FCM-MRD d15 ≥10% alongside later PCR-MRD."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "Hypodiploidy",
+   "synonyms": [],
+   "description": "Hypodiploidy is an adverse genetic category used in risk assignment, with a separate row in the HSCT indication table.",
+   "epidemiology": "The genetic classification table reports hypodiploidy with <45 chr. in 1% of childhood ALL and 2% of adult ALL.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "Low Hypodiploidy",
+     "distinguishing_features": "The genomic screening methodology defines HoL as 30-39 chromosomes."
+    },
+    {
+     "name": "Near haploidy",
+     "distinguishing_features": "The genomic screening methodology defines NH as 25-29 chromosomes."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Genetic diagnostics",
+     "purpose": "Identify hypodiploidy for risk assignment.",
+     "when_indicated": "Mandatory in all Bcp patients.",
+     "interpretation": "The genetic classification table uses <45 chr.; the HSCT table specifies < 44 chr or DNA index < 0.8."
+    },
+    {
+     "test": "DNA index",
+     "purpose": "Contribute to the hypodiploidy criterion used in the HSCT table.",
+     "when_indicated": "DNA index determination is optional in the initial Flow Cytometry assessment.",
+     "interpretation": "The HSCT indication table includes DNA index < 0.8."
+    },
+    {
+     "test": "Cancer predisposition syndromes",
+     "purpose": "Assess possible inherited predisposition.",
+     "when_indicated": "Optional; germline TP53 mut in hypodiploidy is the example provided.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TP53",
+     "technique": null,
+     "clinical_significance": "Germline mutation assessment is cited as an example of optional cancer predisposition investigation in hypodiploidy."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Proposed Risk Group stratification",
+     "components": [
+      "Hypodiploidy",
+      "Treatment response"
+     ],
+     "risk_groups": [
+      {
+       "group": "HR",
+       "criteria": "Hypodiploidy is listed among the high-risk genetic criteria.",
+       "expected_outcome": "Categorized as an unfavorable genetic feature."
+      }
+     ],
+     "interpretation": "The HSCT table combines the hypodiploidy criterion with PCR-MRD response."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "KMT2A/AFF1",
+   "synonyms": [],
+   "description": "This genetic subgroup is explicitly considered in risk assignment and has a dedicated HSCT indication row labeled KMT2A/AFF1 t(4;11).",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "KMT2A/AFF1",
+     "purpose": "Identify a stratification-relevant lesion.",
+     "when_indicated": "Mandatory in all patients.",
+     "interpretation": "The lesion is included among the proposed high-risk criteria."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "KMT2A/AFF1 t(4;11)",
+     "technique": null,
+     "clinical_significance": "The HSCT table evaluates this subgroup separately according to PCR-MRD response."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Proposed Risk Group stratification",
+     "components": [
+      "KMT2A/AFF1"
+     ],
+     "risk_groups": [
+      {
+       "group": "HR",
+       "criteria": "Presence of KMT2A/AFF1.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": null
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_09",
+   "name": "TCF3-HLF",
+   "synonyms": [
+    "TCF3/HLF"
+   ],
+   "description": "This adverse genetic subgroup has a distinct HSCT indication across all PCR-MRD categories shown in the document.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "TCF3/HLF",
+     "purpose": "Identify a stratification-relevant genetic lesion.",
+     "when_indicated": "Mandatory in all Bcp patients.",
+     "interpretation": "The lesion is included among high-risk genetic criteria."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "TCF3-HLF",
+     "technique": null,
+     "clinical_significance": "Listed among unfavorable genetic features; its HSCT row specifies MMD in every displayed PCR-MRD category."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Proposed Risk Group stratification",
+     "components": [
+      "TCF3/HLF"
+     ],
+     "risk_groups": [
+      {
+       "group": "HR",
+       "criteria": "Presence of TCF3/HLF.",
+       "expected_outcome": "Categorized as an unfavorable genetic feature."
+      }
+     ],
+     "interpretation": null
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_10",
+   "name": "IKZF1plus",
+   "synonyms": [
+    "IKZF1plus subgroup"
+   ],
+   "description": "The guidance evaluates this genetic subgroup together with early and later MRD response for high-risk assignment and HSCT decisions.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Evaluation of IKZF1, PAX5, CDKN2A/2B,PAR1, ERG deletions",
+     "purpose": "Characterize the IKZF1plus subgroup.",
+     "when_indicated": "In the relevant Bcp-ALL genetic diagnostic branch.",
+     "interpretation": "IKZF1 deletion testing excludes the specified established genetic groups; ERG deletion assessment is mandatory in patients meeting the IKZF1plus definition."
+    },
+    {
+     "test": "FCM-MRD",
+     "purpose": "Assess the response component of high-risk and HSCT decisions.",
+     "when_indicated": "Day 15.",
+     "interpretation": "The proposed high-risk definition uses FC-MRDd15>0.1%; the HSCT table distinguishes MRD≥10% from MRD<10% on day 15."
+    },
+    {
+     "test": "MRD",
+     "purpose": "Assess subsequent response for risk assignment.",
+     "when_indicated": "Day 33 and day 78.",
+     "interpretation": "MRDd33/d78>5x10-4 is included in the poor-response definition for high-risk IKZF1plus."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "IKZF1",
+     "technique": null,
+     "clinical_significance": "Deletion assessment forms part of the IKZF1plus diagnostic evaluation."
+    },
+    {
+     "marker": "PAX5",
+     "technique": null,
+     "clinical_significance": "Deletion assessment is mandatory and stratification-relevant in the IKZF1plus subgroup evaluation."
+    },
+    {
+     "marker": "CDKN2A/2B",
+     "technique": null,
+     "clinical_significance": "Deletion assessment forms part of the IKZF1plus diagnostic evaluation."
+    },
+    {
+     "marker": "PAR1",
+     "technique": null,
+     "clinical_significance": "Deletion assessment forms part of the IKZF1plus diagnostic evaluation; the genetic diagnostic table also lists P2RY8/CRLF2 (PAR1 del)."
+    },
+    {
+     "marker": "ERG",
+     "technique": null,
+     "clinical_significance": "Deletion assessment is mandatory for patients meeting the IKZF1plus definition."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Proposed Risk Group stratification",
+     "components": [
+      "IKZF1plus",
+      "FC-MRDd15",
+      "MRDd33/d78"
+     ],
+     "risk_groups": [
+      {
+       "group": "HR",
+       "criteria": "IKZF1plus with FC-MRDd15>0.1% or MRDd33/d78>5x10-4.",
+       "expected_outcome": "The IKZF1plus subgroup is listed among unfavorable genetic features."
+      }
+     ],
+     "interpretation": "The HSCT table further separates IKZF1plus according to day 15 MRD≥10% or MRD<10%, in combination with subsequent PCR-MRD categories."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "European clinical trial groups participating in the ESCP project",
+   "source_heading": "All 16 European SIOPE Clinical Trial Groups committed to participate",
+   "data": {
+    "columns": [
+     "Ewing’s Tumour",
+     "EUROEWING Consortium"
+    ],
+    "rows": [
+     [
+      "Hodgkin’s Lymphoma",
+      "EHL"
+     ],
+     [
+      "Leukemias & Lymphomas",
+      "I-BFM"
+     ],
+     [
+      "Myelodysplasia",
+      "EWOG-MDS"
+     ],
+     [
+      "New Anticancer Agents",
+      "ITCC"
+     ],
+     [
+      "Osteosarcoma",
+      "EURAMOS"
+     ],
+     [
+      "Soft Tissue Sarcomas",
+      "CWS"
+     ],
+     [
+      "Stem Cell Transplantation",
+      "EBMT"
+     ],
+     [
+      "Very Rare Pedatric Tumours",
+      "EXPeRT"
+     ]
+    ]
+   },
+   "description": "The displayed table links disease or treatment areas with participating European groups.",
+   "summary": "Identifies participating groups by clinical area, including I-BFM for leukemias and lymphomas.",
+   "clinical_relevance": null
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "checklist",
+   "title": "Eligibility and care requirements for pediatric ALL ESCP guidance",
+   "source_heading": "ESCP structure for Pediatric ALL",
+   "data": {
+    "columns": [
+     "Criterion"
+    ],
+    "rows": [
+     [
+      "ALL must be newly diagnosed."
+     ],
+     [
+      "Age<18 years"
+     ],
+     [
+      "The diagnosis must meet the diagnostic criteria specified in the ESCP Guidelines."
+     ],
+     [
+      "Admission, diagnostic assessment and treatment must take place in experienced centers."
+     ],
+     [
+      "Registration of patient data is encouraged."
+     ]
+    ]
+   },
+   "description": "Defines the population and institutional requirements to which the pediatric ALL recommendations apply.",
+   "summary": "Lists the main eligibility and care-setting requirements for applying the pediatric ALL guidance.",
+   "clinical_relevance": "Establishes which patients and centers are within the scope of the recommendations."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Initial assessment of newly diagnosed ALL",
+   "source_heading": "Initial clinical and laboratory Diagnostics for all newly diagnosed ALL pts",
+   "data": {
+    "columns": [
+     "INITIAL DIAGNOSTIC WORKUP",
+     "MANDATORY",
+     "OPTIONAL"
+    ],
+    "rows": [
+     [
+      "History and physical exam",
+      "X",
+      null
+     ],
+     [
+      "Complete Blood Count (CBC)/Differential",
+      "X",
+      null
+     ],
+     [
+      "Chemistry Profile/Liver function tests/Tumor Lysis Syndrome Panel (LDH, uric acid, K, Ca, Phos)",
+      "X",
+      null
+     ],
+     [
+      "Disseminated Intravascular Coagulation (DIC) Panel (D-dimer, fibrinogen, prothrombin time, partial thromboplastin time)",
+      "X",
+      null
+     ],
+     [
+      "CT/MRI of head with contrast, in case of neurologic symptoms",
+      "X",
+      null
+     ],
+     [
+      "Chest X-Ray, to rule out mediastinal mass",
+      "X",
+      null
+     ],
+     [
+      "Whole Body PET/CT, if lymphoblastic lymphoma suspected",
+      null,
+      "X"
+     ],
+     [
+      "Lumbar Puncture (LP), with intrathecal chemotherapy (IT)",
+      "X",
+      null
+     ],
+     [
+      "Ultrasonography (US) of neck and abdomen",
+      "X",
+      null
+     ],
+     [
+      "Testicular exam, scrotal ultrasound as indicated",
+      "X",
+      null
+     ],
+     [
+      "Infection evaluation, screening for opportunistic infections",
+      "X",
+      null
+     ],
+     [
+      "ECG & Echocardiography(Echo-CG)",
+      "X",
+      null
+     ],
+     [
+      "Fundoscopy",
+      null,
+      "X"
+     ],
+     [
+      "Central venous access of choice",
+      "X",
+      null
+     ],
+     [
+      "Pharmacogenomic testing for TPMT, NUTD15",
+      null,
+      "X"
+     ],
+     [
+      "Cancer predisposition syndromes (i.e. germline TP53 mut in hypodiploidy)",
+      null,
+      "X"
+     ]
+    ]
+   },
+   "description": "Separates required baseline assessments from optional investigations. Some assessments have explicit indications, including neurologic symptoms for contrast-enhanced head CT/MRI and suspected lymphoblastic lymphoma for Whole Body PET/CT.",
+   "summary": "Provides the initial clinical, laboratory, imaging and procedural workup for newly diagnosed ALL.",
+   "clinical_relevance": "Supports diagnostic assessment and identification of baseline complications, organ involvement and treatment-related assessment needs."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Methods for biological characterization of ALL",
+   "source_heading": "ESCP structure for Pediatric ALL",
+   "data": {
+    "columns": [
+     "Diagnostic evaluation method",
+     "Initial diagnostics for the biological characterization of ALL"
+    ],
+    "rows": [
+     [
+      "Cytomorphology",
+      "Use native material without additives, such as EDTA. Bone marrow: Myelogram(MGG). Peripheral blood: complete blood count and differential hemogram. CSF: counting-chamber cell count and MGG-stained cytospin preparation."
+     ],
+     [
+      "Flow Cytometry",
+      "Bone marrow(and/or peripheral blood): Immunophenotyping; optional DNA index; selection of suitable FCM-MRD targets."
+     ],
+     [
+      "Cytogenetics",
+      "Bone marrow(and/or peripheral blood): High-resolution G-banding to assess numerical and structural abnormalities."
+     ],
+     [
+      "Molecular genetics",
+      "Bone marrow(and/or peripheral blood): selection of suitable PCR-MRD targets and comprehensive genetic characterization using FISH,PCR,MLPA, arrayCGH, NGS."
+     ]
+    ]
+   },
+   "description": "Links each diagnostic discipline to its specimen requirements and characterization tasks.",
+   "summary": "Organizes the biological workup across cytomorphology, Flow Cytometry, Cytogenetics and Molecular genetics.",
+   "clinical_relevance": "Combines disease characterization with identification of targets needed for subsequent MRD assessment."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "table",
+   "title": "Genetic ALL categories and reported frequencies",
+   "source_heading": "GENETIC ALL CLASSIFICATION",
+   "data": {
+    "columns": [
+     "GENETIC ABERRATION",
+     "FREQUENCY IN CHILDHOOD ALL",
+     "FREQUENCY UN ADULT ALL"
+    ],
+    "rows": [
+     [
+      "High hyperdiploidy (51-67 chr.)",
+      "25%",
+      "7%"
+     ],
+     [
+      "t(12;21)(p13;q22)-ETV6/RUNX1",
+      "22%",
+      "2%"
+     ],
+     [
+      "11q23/KMT2A rearrangements",
+      "8%",
+      "10%"
+     ],
+     [
+      "t(1;19)(q23;p13.3)-TCF3/PBX1",
+      "5%",
+      "3%"
+     ],
+     [
+      "t(9;22)(q34;q11.2)-BCR/ABL1",
+      "3%",
+      "25%"
+     ],
+     [
+      "Hypodiplpoidy(<45 chr.)",
+      "1%",
+      "2%"
+     ],
+     [
+      "t(5;14)(q31.1;q32.3)-IL3/IGH",
+      "<1%",
+      "<1%"
+     ],
+     [
+      "2016 PROVISIONAL ENTITIES",
+      null,
+      null
+     ],
+     [
+      "“BCR-ABL1-like” ALL",
+      null,
+      null
+     ],
+     [
+      "Intrachromosomal AML1 amplification (iAMP21)",
+      null,
+      null
+     ]
+    ]
+   },
+   "description": "Compares childhood and adult frequencies for the listed genetic categories and identifies the provisional entities in the revised World Health Organization (WHO) 2016 classification.",
+   "summary": "Summarizes the relative frequency of major genetic abnormalities in childhood and adult ALL.",
+   "clinical_relevance": "Places diagnostic genetic findings within the classification framework used by the document."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "checklist",
+   "title": "Genetic features associated with prognosis",
+   "source_heading": "GENETIC ABERRATION FREQUENCY IN CHILDHOOD ALL",
+   "data": {
+    "columns": [
+     "Category",
+     "Features"
+    ],
+    "rows": [
+     [
+      "Favourable genetic risk",
+      "Hyperdiploidy; ETV6/RUNX1; ERGdeletion"
+     ],
+     [
+      "Unfavourable genetic risk",
+      "Hypodiploidy; KMT2A gene rearrangements; TCF3-HLF"
+     ],
+     [
+      "Unfavourable genetic risk",
+      "iAMP21 together with impaired MRD clearance"
+     ],
+     [
+      "Unfavourable genetic risk",
+      "BCR-ABL1 or Ph-positive ALL; IKZF1plus subgroup; BCR-ABL1–like or Ph-like ALL"
+     ],
+     [
+      "Genetic abnormalities in T-ALL",
+      "NOTCH1, FBXW7, TLX1(HOX11), TLX3 (HOX11L2), LYL1, TAL1, KMT2A"
+     ]
+    ]
+   },
+   "description": "Separates favourable and unfavourable genetic findings and lists abnormalities described in T-ALL.",
+   "summary": "Provides a structured overview of genetic prognostic features, including the response-related qualification for iAMP21.",
+   "clinical_relevance": "Genetic findings contribute to risk assessment, with some findings requiring interpretation alongside MRD response."
+  },
+  {
+   "artifact_id": "art_07",
+   "type": "table",
+   "title": "Suggested methods for basic genomic screening",
+   "source_heading": "Proposed guidelines for basic genomic screening methodology",
+   "data": {
+    "columns": [
+     "Genetic aberrations/ karyotyping abnormality patterns",
+     "Methods"
+    ],
+    "rows": [
+     [
+      "High hyperdiploidy (HeH; 51-65/67 chromosomes)",
+      null
+     ],
+     [
+      "Low Hypodiploidy (HoL; 30-39 chromosomes)",
+      null
+     ],
+     [
+      "Near haploidy (NH; 25-29 chromosomes)",
+      null
+     ],
+     [
+      "iAMP21",
+      null
+     ],
+     [
+      "KMT2A rearrangements",
+      null
+     ],
+     [
+      "BCR-ABL1, ETV6/RUNX1,",
+      null
+     ],
+     [
+      "TCF3-HLF, TCF3-PBX1",
+      null
+     ],
+     [
+      "ABL-class fusions and other (i.e. ABL1, ABL2, CSF1R, PDGFRB)",
+      null
+     ],
+     [
+      "Copy Number Alterations (optional): BTG1, CDKN2A/2B, EBF1, ETV6, IKZF1, PAR1, PAX5, RB1",
+      null
+     ]
+    ]
+   },
+   "description": "The named methods are FISH, RT-PCR, MLPA, G/R Banding, Array (optional) and NGS (optional). Individual method assignments are ambiguous in the document. High hyperdiploidy (HeH; 51-65/67 chromosomes), Low Hypodiploidy (HoL; 30-39 chromosomes) and Near haploidy (NH; 25-29 chromosomes) each carry the marking “X X X”. iAMP21 carries “X X” and “X”; KMT2A rearrangements carries “X” and “X X”; BCR-ABL1, ETV6/RUNX1, carries “X X” and “X X”. The adjacent TCF3-HLF, TCF3-PBX1 and ABL-class fusion entries carry “X” and “X”, but their precise row and method assignments are unclear. The Copy Number Alterations entry carries “X” and “X X”. The scheme is attributed to Moorman AV., SIOPE Meeting, Prague 2019.",
+   "summary": "Lists genomic abnormalities and candidate laboratory methods for basic screening, while leaving ambiguous method-to-abnormality assignments unspecified.",
+   "clinical_relevance": "The screening strategy is intended to identify lesions relevant to risk stratification efficiently. The document permits local adaptation and requires standardization and quality control for risk-stratifying procedures."
+  },
+  {
+   "artifact_id": "art_08",
+   "type": "table",
+   "title": "Required and optional genetic investigations",
+   "source_heading": "PROPOSED mandatory and optional genetic diagnostics of stratification-relevant and other important prognostic aberrations",
+   "data": {
+    "columns": [
+     "GENETIC ABERRATION",
+     "RELEVANT FOR STRATIFICATION",
+     "MANDATORY/OPTIONAL",
+     "TARGET PATIENT GROUP"
+    ],
+    "rows": [
+     [
+      "BCR-ABL1",
+      "Yes",
+      "Mandatory",
+      "All patients"
+     ],
+     [
+      "KMT2A rearrangement",
+      "Yes",
+      "Mandatory",
+      "All patients"
+     ],
+     [
+      "KMT2A/AFF1",
+      "Yes",
+      "Mandatory",
+      "All patients"
+     ],
+     [
+      "Identification of other KMT2A partner gene",
+      "No",
+      "Optional",
+      null
+     ],
+     [
+      "ETV6/RUNX1",
+      "Yes",
+      "Mandatory",
+      "All Bcp patients"
+     ],
+     [
+      "TCF3/PBX1",
+      "No",
+      "Mandatory",
+      "All Bcp patients"
+     ],
+     [
+      "TCF3/HLF",
+      "Yes",
+      "Mandatory",
+      "All Bcp patients"
+     ],
+     [
+      "Hypodiploidy",
+      "Yes",
+      "Mandatory",
+      "All Bcp patients"
+     ],
+     [
+      "Hyperdiploidy",
+      "No",
+      "Mandatory",
+      "All Bcp patients"
+     ],
+     [
+      "IKZF1 deletion",
+      "Yes",
+      "Mandatory",
+      "All Bcp patients, except pts with BCR-ABL1, ETV6/RUNX1, KMT2A rearrangement, TCF3 rearrangement, or hypodiploidy"
+     ],
+     [
+      "PAX5 deletion",
+      "Yes (only in case of IKZF1plus subgroup)",
+      "Mandatory (only in case of IKZF1plus subgroup)",
+      null
+     ],
+     [
+      "CDKN2A/2B deletion",
+      null,
+      null,
+      null
+     ],
+     [
+      "P2RY8/CRLF2 (PAR1 del)",
+      null,
+      null,
+      null
+     ],
+     [
+      "iAMP21",
+      "Yes",
+      "Mandatory",
+      "All Bcp patients"
+     ],
+     [
+      "ERG deletion",
+      "Yes (only in case of IKZF1plus subgroup)",
+      "Mandatory (only in case of IKZF1plus subgroup)",
+      "All patients meeting criteria for IKZF1plus definition"
+     ],
+     [
+      "ABL1 rearrangement",
+      "No",
+      "Optional",
+      "All Bcp patients with positive MRD on day 33, except pts with BCRABL1, ETV6/RUNX1, KMT2A rearrangement, TCF3 rearrangement, or hypodiploidy"
+     ],
+     [
+      "ABL2 rearrangement",
+      "No",
+      "Optional",
+      null
+     ],
+     [
+      "CSF1R rearrangement",
+      "No",
+      "Optional",
+      null
+     ],
+     [
+      "PDGFRB rearrangement",
+      "No",
+      "Optional",
+      null
+     ],
+     [
+      "IGH rearrangement",
+      "No",
+      "Optional",
+      null
+     ],
+     [
+      "CRLF2 rearrangement",
+      "No",
+      "Optional",
+      null
+     ],
+     [
+      "EPOR rearrangement",
+      "No",
+      "Optional",
+      null
+     ],
+     [
+      "ETV6 rearrangement",
+      "No",
+      "Optional",
+      null
+     ],
+     [
+      "NTRK3 rearrangement",
+      "No",
+      "Optional",
+      null
+     ],
+     [
+      "JAK2 mutations",
+      "No",
+      "Optional",
+      null
+     ],
+     [
+      "NOTCH1 mutations",
+      "No",
+      "Optional",
+      "T-ALL pts"
+     ],
+     [
+      "TLX1(HOX11),TLX3(HOX11L2), LYL1, TAL1 rearrangements",
+      "No",
+      "Optional",
+      "T-ALL pts"
+     ]
+    ]
+   },
+   "description": "Distinguishes stratification relevance, investigation priority and eligible patient groups. The document groups PAX5 deletion, CDKN2A/2B deletion and P2RY8/CRLF2 (PAR1 del) around IKZF1plus assessment, but the shared-cell scope is not explicit. The target-group statement beginning “All Bcp patients with positive MRD on day 33” is associated with the optional rearrangement and mutation screening block; its extension to individual subsequent rows is not separately specified.",
+   "summary": "Catalogues genetic investigations and identifies which are mandatory or optional for the stated patient groups.",
+   "clinical_relevance": "Defines the genetic information required for risk allocation and the circumstances in which additional molecular screening may be undertaken."
+  },
+  {
+   "artifact_id": "art_09",
+   "type": "algorithm",
+   "title": "Basic genetic diagnostic workflow",
+   "source_heading": "Algorithm of basic genetic diagnostics",
+   "data": null,
+   "description": "Step 1: At diagnosis, assess BCR-ABL1; a positive result leads to the BCR-ABL1-positive ALL ESCP treatment guidance. Step 2: The diagnostic scheme distinguishes T-ALL from Bcp-ALL and includes ETV6-RUNX1, KMT2A-AFF1, TCF3-PBX1, Hypodiploidy, Other KMT2Ar and TCF3-HLF. Step 3: The Bcp-ALL workup includes IKZF1plus assessment through IKZF1, PAX5, CDKN2A/2B, PAR1 and ERG deletions. Step 4: Response branches are labelled MRDneg and MRDpos at TP1 d33, with TP2 d78 also shown. Optional further gene-fusion screening lists CRLF2, PDGFRβ, ΑΒL1, ABL2, JAK2, EPOR, CSF1R, IGH, ETV6 and NTRK3. Step 5: Asterisk-marked branches require no additional essential genetic investigations. The exact connections between every genetic subgroup, MRD branch and asterisk are not explicit in the document.",
+   "summary": "Outlines an initial genetic workup followed by IKZF1plus evaluation and response-dependent consideration of additional fusion screening.",
+   "clinical_relevance": "Identifies BCR-ABL1-positive disease for its dedicated treatment pathway and organizes genetic testing around risk stratification and MRD response."
+  },
+  {
+   "artifact_id": "art_10",
+   "type": "checklist",
+   "title": "MRD assessment methods, time points and quality requirements",
+   "source_heading": "Diagnostics during the course of therapy-Response evaluation",
+   "data": {
+    "columns": [
+     "Assessment",
+     "Timing or requirement"
+    ],
+    "rows": [
+     [
+      "PCR assessment of clone-specific TCR and Ig gene rearrangements",
+      "TP1 d33, TP2 d78/92"
+     ],
+     [
+      "PCR-MRD quality requirements",
+      "Follow EuroMRD membership requirements; analyses must follow EuroMRD consortium guidance and receive consortium approval."
+     ],
+     [
+      "FCM-MRD",
+      "day 15"
+     ],
+     [
+      "FCM-MRD when PCR-MRD is unavailable",
+      "TP1 and TP2"
+     ],
+     [
+      "FCM-MRD quality requirements",
+      "Use the published AIEOP-BFM Flow Network guidance and the fully standardized EuroFlow ALL MRD strategy."
+     ]
+    ]
+   },
+   "description": "Sets out the response-assessment schedule and the required quality framework for PCR-MRD and FCM-MRD.",
+   "summary": "Combines MRD sampling time points with method-specific standardization requirements.",
+   "clinical_relevance": "MRD findings determine risk assignment and must be generated using the specified standardized approaches."
+  },
+  {
+   "artifact_id": "art_11",
+   "type": "table",
+   "title": "Morphologic bone marrow response categories",
+   "source_heading": "The risk-group stratification scheme in the ALL-IC BFM 2002 trial",
+   "data": {
+    "columns": [
+     "BM status",
+     "Blasts"
+    ],
+    "rows": [
+     [
+      "M1",
+      "<5%"
+     ],
+     [
+      "M2",
+      "5–24%"
+     ],
+     [
+      "M3",
+      "⩾25%"
+     ]
+    ]
+   },
+   "description": "Defines M1, M2 and M3 using the proportion of marrow blasts assessed by morphology.",
+   "summary": "Provides the marrow response definitions used in the ALL-IC BFM 2002 risk scheme.",
+   "clinical_relevance": "These categories are used in response-based risk allocation at the marrow assessment time points."
+  },
+  {
+   "artifact_id": "art_12",
+   "type": "table",
+   "title": "MRD-based allocation to ALL risk groups",
+   "source_heading": "Risk group assignment by MRD values in ALL patients",
+   "data": {
+    "columns": [
+     null,
+     "MRD TP2 (MRDd78) <5x10-4",
+     "MRD TP2 (MRDd78) >5x10-4"
+    ],
+    "rows": [
+     [
+      "FCM-MRDd15 <0,1%",
+      "SR",
+      "HR"
+     ],
+     [
+      "FCM-MRDd15 0,1-10%",
+      "IR",
+      "HR"
+     ],
+     [
+      "FCM-MRDd15 >10%",
+      "HR",
+      "HR"
+     ],
+     [
+      "Any HR criteria at TP1 (day 33)",
+      "HR",
+      "HR"
+     ],
+     [
+      "No HR criteria at TP1 (day 33) and MRD at TP1 (MRDd33)",
+      null,
+      null
+     ],
+     [
+      "<5x10-4 and SR criteria fulfilled",
+      "SR",
+      "HR"
+     ],
+     [
+      "<5x10-4 and SR criteria not fulfilled",
+      "IR",
+      "HR"
+     ],
+     [
+      ">5x10-4",
+      "HR",
+      "HR"
+     ]
+    ]
+   },
+   "description": "Cross-classifies early FCM-MRD or TP1 findings against TP2 MRD. The threshold signs are retained as displayed; the table does not specify an equality category at 5x10-4.",
+   "summary": "Shows how day 15 FCM-MRD, day 33 criteria and day 78 MRD determine SR, IR or HR assignment.",
+   "clinical_relevance": "Connects treatment response to the risk category used to select treatment intensity."
+  },
+  {
+   "artifact_id": "art_13",
+   "type": "flowchart",
+   "title": "Integrated risk allocation using baseline characteristics and response",
+   "source_heading": "Proposed Risk Group stratification based on WBC, age, genetics and treatment response on d15/d33/d78",
+   "data": null,
+   "description": "Step 1: At diagnosis, integrate age, WBC, immunophenotype and genetics. The favourable baseline branch lists Age 1-5y and WBC<20000 and non-T-ALL, without iAMP21, CRLF2 or IKZF1del. Another branch lists Age<1* or >6y or WBC>20000 without SR or HR criteria. Step 2: The adverse branch includes PPR (only for T-ALL), BCR/ABL1*, KMT2A/AFF1, <1y$ and KMT2Ar, hypodiploidy, TCF3/HLF, or IKZF1plus with poor response. BCR/ABL1+ patients are directed to the Ph+ ALL ESCP guidance; infants <1 year are directed to the Infant ALL ESCP guidance. Poor response for IKZF1plus is specified as FC-MRDd15>0.1% or MRDd33/d78>5x10-4. Step 3: The scheme incorporates Day 8, BM Day 15, Day 15 FCM-MRD and BM Day 33. Displayed marrow branches include M1, M2, M3 and combinations of these categories; FCM-MRD branches include <0.1%, All others, >10% and All values. Step 4: Day 33 and/or Day 78 MRD>5x10-4 is incorporated before final SR, IR or HR allocation. The exact connections among all marrow and FCM-MRD branches are not explicit. The estimated patient distribution is 15% for SR, 60% for IR and 25% for HR.",
+   "summary": "Integrates baseline clinical and genetic features with marrow morphology and MRD response to assign treatment risk.",
+   "clinical_relevance": "Supports risk-adapted therapy while directing Ph+ ALL and infant ALL to their dedicated guidance."
+  },
+  {
+   "artifact_id": "art_14",
+   "type": "table",
+   "title": "Cranial irradiation and maintenance intrathecal treatment by age and disease category",
+   "source_heading": "Cranial irradiation",
+   "data": {
+    "columns": [
+     "Age",
+     "Risk group",
+     "CNS neg (CNS 1 or CNS 2): pB-ALL",
+     "CNS neg (CNS 1 or CNS 2): T-ALL init.WBC <100 000/µl",
+     "CNS neg (CNS 1 or CNS 2): T-ALL init.WBC ≥100 000/µ",
+     "CNS pos (CNS 3)"
+    ],
+    "rows": [
+     [
+      "< 4 years",
+      "non-HR",
+      "0 Gy",
+      "0 Gy + i.th. MTX in MT*",
+      "0 Gy + i.th. MTX in MT*",
+      "0 Gy + i.th. MTX in MT*"
+     ],
+     [
+      null,
+      "HR",
+      "0 Gy + i.th. MTX in MT*",
+      "0 Gy + i.th. MTX in MT*",
+      "0 Gy + i.th. MTX in MT*",
+      "0 Gy + i.th. MTX in MT*"
+     ],
+     [
+      "≥ 4 years",
+      "non-HR",
+      "0 Gy",
+      "0 Gy + i.th. MTX in MT*",
+      "12 Gy",
+      "12 Gy"
+     ],
+     [
+      null,
+      "HR",
+      "0 Gy + i.th. MTX in MT*",
+      "0 Gy + i.th. MTX in MT*",
+      "12 Gy",
+      "12 Gy"
+     ]
+    ]
+   },
+   "description": "Cranial irradiation is omitted below 4 years. For patients ≥ 4 years, 12 Gy is limited to the specified groups. The table also identifies groups receiving i.th. MTX in MT*; accompanying guidance describes intensified intrathecal treatment during maintenance.",
+   "summary": "Defines cranial irradiation and maintenance intrathecal treatment according to age, risk group, immunophenotype, WBC and CNS status.",
+   "clinical_relevance": "Specifies when cranial irradiation is omitted or administered and when maintenance intrathecal treatment is included."
+  },
+  {
+   "artifact_id": "art_15",
+   "type": "table",
+   "title": "HSCT indications according to response and adverse features",
+   "source_heading": "ESCP structure for Pediatric ALL Indications for HSCT",
+   "data": {
+    "columns": [
+     null,
+     "PCR-MRD TP1 neg",
+     "PCR-MRD TP1 pos and TP2 <5x10-4",
+     "MRD-HR: TP1 pos and TP2 ≥5x10-4 <5x10-3",
+     "MRD-HR: TP1 pos and TP2 ≥5x10-3",
+     "No MRD TP2"
+    ],
+    "rows": [
+     [
+      "No CR d33",
+      "No",
+      "MD",
+      "MMD",
+      "MMD",
+      "MMD"
+     ],
+     [
+      "Hypodiploidy < 44 chr or DNA index < 0.8",
+      "No",
+      "MD",
+      "MD",
+      "MMD",
+      "MD"
+     ],
+     [
+      "KMT2A/AFF1 t(4;11)",
+      "No",
+      "MD",
+      "MD",
+      "MMD",
+      "MD"
+     ],
+     [
+      "TCF3-HLF",
+      "MMD",
+      "MMD",
+      "MMD",
+      "MMD",
+      "MMD"
+     ],
+     [
+      "IKZF1plus MRD≥10% on day 15",
+      "No",
+      "MD",
+      "MD",
+      "MMD",
+      "MD"
+     ],
+     [
+      "IKZF1plus MRD<10% on day 15",
+      "No",
+      "No",
+      "MD",
+      "MMD",
+      "MD"
+     ],
+     [
+      "T-ALL + PPR",
+      "No",
+      "No",
+      "MD",
+      "MMD",
+      "MD"
+     ],
+     [
+      "T-ALL + FCM-MRD d15 ≥10%",
+      "No",
+      "No",
+      "MD",
+      "MMD",
+      "MD"
+     ],
+     [
+      "None of the above",
+      "No",
+      "No",
+      "MD",
+      "MMD",
+      "No"
+     ]
+    ]
+   },
+   "description": "The indications are based on AIEOP-BFM ALL 2017. MD denotes an HLA-matched sibling or non-sibling donor. The legend labels an HLA-matched or HLA-mismatched donor as MDD, whereas the table uses MMD.",
+   "summary": "Cross-classifies adverse features and PCR-MRD response to identify HSCT indications and donor categories.",
+   "clinical_relevance": "Directly informs transplantation decisions using disease biology, induction response and residual disease burden."
+  },
+  {
+   "artifact_id": "art_16",
+   "type": "table",
+   "title": "Ph+ ALL risk categories after induction IB",
+   "source_heading": "Standard risk (SR) High risk (HR)",
+   "data": {
+    "columns": [
+     "Standard risk (SR)",
+     "High risk (HR)"
+    ],
+    "rows": [
+     [
+      "MRD < 5x10-4 or negative at end of induction IB",
+      "MRD ≥ 5x10-4 at end of induction IB"
+     ]
+    ]
+   },
+   "description": "Risk assignment uses MRD measured through PCR-based detection of immunoglobulin T-cell receptor (IgH-TCR). The surrounding guidance also refers to this assessment as the end of consolidation IB.",
+   "summary": "Defines SR and HR Ph+ ALL using the MRD threshold at the end of IB.",
+   "clinical_relevance": "This distinction determines whether patients continue the SR treatment course or are directed to HSCT."
+  },
+  {
+   "artifact_id": "art_17",
+   "type": "flowchart",
+   "title": "Ph+ ALL treatment and imatinib schedule",
+   "source_heading": "Standard risk (SR) High risk (HR)",
+   "data": null,
+   "description": "Step 1: Establish eligibility through t(9;22)(q34;q11) by cytogenetics or FISH and/or a BCR-ABL fusion transcript by RT-PCR. Use treatment based on the current Standard arm of the COG/EsPhALL trial, with the EsPhALL backbone. Step 2: Begin imatinib (340 mg/m2/day) on day 8 of induction IA and administer it continuously. Proceed through Induction IA and Phase IB, with MRD assessments used for risk allocation. Step 3: For SR, defined by MRD < 5x10-4 or a negative result at the end of IB, the treatment diagram includes HR1, HR2, HR3, Delayed Inten #1, Interim Maint, Delayed Inten #2 and Maint. Continue imatinib until completion of therapy at 24 months from diagnosis. Step 4: For HR, defined by MRD ≥ 5x10-4 at the end of IB, the diagram includes HR1, HR2 and HR3 before HSCT. Stop imatinib at HSCT, then restart Imatinib(340 mg/m2/day) after stable recovery and continue until day +365 post-HSCT. Step 5: Cranial radiotherapy is restricted to CNS-3 patients who do not undergo transplantation.",
+   "summary": "Outlines risk-adapted Ph+ ALL treatment, including continuous imatinib, the HSCT branch and post-transplant imatinib.",
+   "clinical_relevance": "Links MRD-defined risk with transplant referral, imatinib duration and the restricted indication for cranial radiotherapy."
+  },
+  {
+   "artifact_id": "art_18",
+   "type": "checklist",
+   "title": "Population covered by the infant ALL guidance",
+   "source_heading": "Patient group",
+   "data": {
+    "columns": [
+     "Criterion"
+    ],
+    "rows": [
+     [
+      "Newly diagnosed B-precursor acute lymphoblastic leukemia (ALL) or mixed-phenotype acute leukemia meeting WHO 2016 criteria."
+     ],
+     [
+      "< 365 days of age at time of diagnosis of ALL"
+     ],
+     [
+      "11q23/ KMT2A rearrangement"
+     ],
+     [
+      "Admission, diagnosis and treatment must take place in experienced centers."
+     ]
+    ]
+   },
+   "description": "Defines the diagnostic, age, genetic and care-setting requirements for the infant recommendations.",
+   "summary": "Identifies the infant population to which the dedicated ESCP recommendations apply.",
+   "clinical_relevance": "Separates this genetically defined infant population from other pediatric ALL treatment pathways."
+  },
+  {
+   "artifact_id": "art_19",
+   "type": "checklist",
+   "title": "Interfant 06 risk classification",
+   "source_heading": "Interfant 06",
+   "data": {
+    "columns": [
+     "Risk category",
+     "Criteria"
+    ],
+    "rows": [
+     [
+      "LR",
+      "KMT2A germline"
+     ],
+     [
+      "MR",
+      "KMT2Ar not meeting the HR criteria"
+     ],
+     [
+      "HR",
+      "KMT2Ar age< 6mo, and WBC>300 and/or PPR"
+     ]
+    ]
+   },
+   "description": "The Interfant 06 classification combines KMT2A status with age, WBC at diagnosis and prednisolone response.",
+   "summary": "Lists the LR, MR and HR categories described for Interfant 06.",
+   "clinical_relevance": "The classification underlies the infant treatment strategy and the transplant indications described in the guidance."
+  },
+  {
+   "artifact_id": "art_20",
+   "type": "flowchart",
+   "title": "KMT2A-r BCP infant ALL treatment and HSCT selection",
+   "source_heading": "ESCP structure for KMT2A-r BCP infant ALL",
+   "data": null,
+   "description": "Step 1: Use the Interfant06 backbone, attributed to PietersR, 2019. The treatment diagram proceeds through Induction, Prot 1B, MARMA, OCTADAD and Maintenance. Step 2: Perform MRD assessments at the indicated points in the treatment course; the diagram includes MRD markers but does not explicitly pair every marker with a named time point. Step 3: Direct MR patients to HSCT if MRD ≥ 0.05% at TP4. The accompanying text describes this as high MRD after MARMA, following amended Interfant 2009. Step 4: Direct all HR patients to HSCT irrespective of MRD. Step 5: The week axis contains 0, 2, 5, 9, 13, 22 and 104; exact treatment-boundary assignments are not explicit.",
+   "summary": "Shows the Interfant06-based infant treatment sequence and the MRD-dependent or risk-dependent HSCT branches.",
+   "clinical_relevance": "Specifies that HSCT selection depends on TP4 MRD in MR patients but not on MRD in HR patients."
+  },
+  {
+   "artifact_id": "art_21",
+   "type": "table",
+   "title": "ALL-specific ESCP registry variables",
+   "source_heading": "ALL specific variables",
+   "data": {
+    "columns": [
+     "WBC (μl)",
+     null
+    ],
+    "rows": [
+     [
+      "CNS",
+      "CNS1",
+      "CNS2",
+      "CNS3"
+     ],
+     [
+      "Genetic category",
+      "Hyperdiploidy",
+      "Hypodiploidy",
+      "ETV6/RUNX1",
+      "BCR/ABL1",
+      "KMT2Ar",
+      "TCF3/HLF",
+      "TCF3/PBX1",
+      "IKZF1plus",
+      "iAMP21",
+      "No findings",
+      "Other"
+     ],
+     [
+      "Immunophenotype",
+      "B",
+      "T",
+      "Biphenotypic"
+     ],
+     [
+      "Therapy Risk Group",
+      "Standard Risk",
+      "IntermediateRisk",
+      "High Risk"
+     ],
+     [
+      "Prednisone response",
+      "Good Prednisone response",
+      "Poor Prednisone response",
+      "Not assessed"
+     ],
+     [
+      "BM d15",
+      "M1",
+      "M2",
+      "M3"
+     ],
+     [
+      "FC-ΜRD d15 (%)",
+      null
+     ],
+     [
+      "BM d33",
+      "M1",
+      "M2",
+      "M3"
+     ],
+     [
+      "MRD Method for days 33 and 78",
+      "Flow Cytometry",
+      "PCR"
+     ],
+     [
+      "MRD d33 (%)",
+      null
+     ],
+     [
+      "MRD d78 (%)",
+      null
+     ],
+     [
+      "Cranial Randiotherapy (CRT)",
+      "No",
+      "Prophylactic",
+      "Therapeutic CRT"
+     ],
+     [
+      "allo-SCT",
+      "No",
+      "Yes"
+     ],
+     [
+      "CR status",
+      "CR",
+      "NoCR"
+     ]
+    ]
+   },
+   "description": "Lists registry variables and their displayed response options. WBC (μl), FC-ΜRD d15 (%), MRD d33 (%) and MRD d78 (%) are shown as fields without categorical response values.",
+   "summary": "Defines the ALL-specific registry dataset, covering baseline disease characteristics, response, treatment risk and major treatment exposures.",
+   "clinical_relevance": "Supports standardized capture of genetic findings, MRD, marrow response, cranial radiotherapy and transplantation across participating centers."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Role of the ESCP",
+   "content": "European Standard Clinical Practice (ESCP) guidance, initiated by ERN PAED CAN with SIOPE CRC, seeks consistent standards of care across Europe. It is intended for circumstances in which a country has no open randomised frontline trial, regardless of the reason."
+  },
+  {
+   "heading": "Achievements - 1",
+   "content": "ESCP guidance documents are not clinical trial protocols. Their disclaimer clarifies the responsibilities of those using the guidance."
+  },
+  {
+   "heading": "Background",
+   "content": "ALL is the most frequent childhood cancer. Its European incidence is 40 cases/million per year (≈5,000 cases). Survival has improved substantially over recent decades, largely through better understanding of disease biology and pathogenesis, risk-adapted treatment, and response-based stratification using MRD. Although survival rates approach 90% in developed countries, outcomes remain inferior for children in developing countries. Factors compromising care in developing countries include restricted diagnostic and laboratory expertise, a lack of centralised laboratories, resource constraints affecting diagnostic tools such as PCR-MRD, and the absence of standardised, updated treatment and supportive-care plans.\n\nThe International BFM Study Group (I-BFM-SG) strategy draws on AIEOP BFM experience and the Interfant06, EsPhALL, ALLIC BFM 2002, ALLIC BFM 2009, and AIEOP BFM 2017 approaches for KMT2Ar infant ALL, Ph+ ALL, and Ph- ALL. Its stated foundations include longstanding European familiarity with a BFM approach, incorporation of genetics and MRD into risk stratification, demonstrated feasibility in developing countries, and established experience with ESPHALL and Interfant strategies. Considerable scope remains to improve appropriate diagnosis and treatment."
+  },
+  {
+   "heading": "ESCP protocol for Pediatric ALL Aims",
+   "content": "Following preliminary discussion, the chemotherapy foundation was chosen mainly from ALLIC-2002 experience, with possible modifications drawn from more recent or ongoing protocols. The ESCP aims to standardise diagnostic assessment, stratification, treatment, and supportive care through consistent, precise, straightforward, and unambiguous guidance. Its recommendations principally reflect the backbone traditionally used in AIEOP/BFM protocols and other well-established strategies widely employed within the consortium."
+  },
+  {
+   "heading": "ESCP protocol for Pediatric ALL",
+   "content": "The paediatric ALL treatment guidance comprises three principal chapters: Philadelphia-chromosome negative ALL (Ph-ALL), Philadelphia-chromosome positive ALL (Ph+ ALL), and Infant ALL (KMT2A-rearranged)."
+  },
+  {
+   "heading": "ESCP structure for Pediatric ALL",
+   "content": "The recommendations concern newly diagnosed ALL patients with Age<18 years whose diagnosis satisfies all ESCP diagnostic criteria. Admission, diagnostic assessment, and treatment are to take place in experienced centres. Registration of data is encouraged. The protocol foundations listed are ALLIC BFM 2002, ALLIC BFM 2009, and AIEOP BFM 2017 for Philadelphia negative ALL; EsPhALL2010 for Philadelphia positive ALL; and Interfant-06 for KMT2Ar infant ALL."
+  },
+  {
+   "heading": "Initial clinical and laboratory Diagnostics for all newly diagnosed ALL pts",
+   "content": "The diagnostic-workup table distinguishes mandatory assessments from optional investigations. It covers history and examination; blood counts; chemistry, liver function, and Tumor Lysis Syndrome testing; coagulation testing; symptom-directed neurological imaging; assessment for a mediastinal mass or suspected lymphoblastic lymphoma; Lumbar Puncture (LP) with intrathecal chemotherapy (IT); neck and abdominal ultrasonography; testicular assessment; infection screening; cardiac assessment; fundoscopy; central venous access; pharmacogenomic testing for TPMT and NUTD15; and investigation of cancer predisposition syndromes, including germline TP53 mut in hypodiploidy."
+  },
+  {
+   "heading": "ESCP structure for Pediatric ALL",
+   "content": "The biological-characterisation table outlines cytomorphology, Flow Cytometry, Cytogenetics, and Molecular genetics. It describes assessment of bone marrow, peripheral blood, and CSF; immunophenotyping; optional DNA index determination; identification of FCM-MRD and PCR-MRD targets; analysis of numerical and structural chromosomal abnormalities; and genetic characterisation using FISH, PCR, MLPA, arrayCGH, and NGS."
+  },
+  {
+   "heading": "GENETIC ALL CLASSIFICATION",
+   "content": "The classification table compares childhood and adult frequencies of specified genetic ALL abnormalities. It includes High hyperdiploidy, ETV6/RUNX1, KMT2A rearrangements, TCF3/PBX1, BCR/ABL1, Hypodiplpoidy, and IL3/IGH, and identifies provisional entities."
+  },
+  {
+   "heading": "GENETIC ABERRATION FREQUENCY IN CHILDHOOD ALL",
+   "content": "Favourable genetic features comprise Hyperdiploidy, ETV6/RUNX1, and ERGdeletion. Unfavourable features comprise Hypodiploidy, KMT2A gene rearrangements, TCF3-HLF, iAMP21 when accompanied by impaired MRD clearance, BCR-ABL1 or Ph-positive ALL, the IKZF1plus subgroup, and BCR-ABL1–like or Ph-like ALL. Genetic abnormalities listed for T-ALL include NOTCH1, FBXW7, TLX1(HOX11), TLX3 (HOX11L2), LYL1, TAL1, and KMT2A. The revised World Health Organization (WHO) 2016 genetic classification incorporates ΒCR-ABL1-like ALL and intrachromosomal AML1 amplification (iAMP21) as new provisional entities."
+  },
+  {
+   "heading": "Methodology for genetic evaluation and molecular characterization",
+   "content": "For the countries targeted by the ESCP, genetic assessment should identify lesions essential to risk stratification as comprehensively and as efficiently in cost and time as possible. The proposed diagnostic workflow and technologies are highly recommended suggestions, but may be partly substituted or supplemented to meet local requirements. Necessary ascertainment procedures may vary with national and laboratory infrastructure. Every diagnostic procedure used for risk stratification requires standardisation and quality control, supported by centralised laboratories with substantial expertise."
+  },
+  {
+   "heading": "Proposed guidelines for basic genomic screening methodology",
+   "content": "The screening table sets out genetic and karyotypic abnormalities alongside proposed investigation methods. The methods include FISH, RT-PCR, MLPA, G/R Banding, optional Array, and optional NGS. The abnormalities include High hyperdiploidy, Low Hypodiploidy, Near haploidy, iAMP21, KMT2A rearrangements, specified gene fusions, ABL-class fusions, and Copy Number Alterations involving BTG1, CDKN2A/2B, EBF1, ETV6, IKZF1, PAR1, PAX5, and RB1."
+  },
+  {
+   "heading": "PROPOSED mandatory and optional genetic diagnostics",
+   "content": "The genetic-diagnostics table identifies which abnormalities affect stratification, whether their investigation is mandatory or optional, and the relevant patient groups. It covers BCR-ABL1, KMT2A rearrangement and partner identification, ETV6/RUNX1, TCF3/PBX1, TCF3/HLF, Hypodiploidy, Hyperdiploidy, IKZF1 deletion, the deletions and abnormalities relevant to the IKZF1plus subgroup, iAMP21, optional rearrangement and mutation screening in selected Bcp patients, and optional genetic investigations in T-ALL."
+  },
+  {
+   "heading": "Proposed genetic algorithm, basic genetic diagnostic requirements and workflow",
+   "content": "The basic genetic diagnostic algorithm directs patients with positive BCR-ABL1 findings to the BCR-ABL1-positive ALL ESCP guidance. It includes diagnostic assessment of ETV6-RUNX1, KMT2A-AFF1, TCF3-PBX1, Hypodiploidy, Other KMT2Ar, and TCF3-HLF, with separate T-ALL and Bcp-ALL branches. IKZF1plus evaluation comprises assessment of IKZF1, PAX5, CDKN2A/2B, PAR1, and ERG deletions. MRDneg and MRDpos branches are shown at TP1 d33, with TP2 d78 also identified. Further gene-fusion screening is optional and lists CRLF2, PDGFRβ, ΑΒL1, ABL2, JAK2, EPOR, CSF1R, IGH, ETV6, and NTRK3. Asterisk-marked endpoints indicate that no additional essential genetic investigations are required."
+  },
+  {
+   "heading": "Diagnostics during the course of therapy-Response evaluation",
+   "content": "Minimal Residual Disease (MRD) assessment includes PCR analysis of clone-specific TCR and Ig gene rearrangements at TP1 d33 and TP2 d78/92. Following the requirements for EuroMRD membership is essential; MRD analyses must comply with EuroMRD consortium guidance and receive consortium approval, as referenced to van der Velden et al 2007. FCM-MRD is assessed on day 15 and is also used at TP1 and TP2 when PCR-MRD is unavailable. It is essential that FCM-MRD analyses follow the published AIEOP-BFM Flow Network guidance and the fully standardised EuroFlow ALL MRD strategy."
+  },
+  {
+   "heading": "The risk-group stratification scheme in the ALL-IC BFM 2002 trial",
+   "content": "Morphological BM status is defined as M1 (<5% blasts), M2 (5–24% blasts), or M3 (⩾25% blasts). The ALL-IC BFM 2002 scheme provides a foundation for basic risk-group allocation and prognostic stratification without an MRD-based approach, and establishes a framework for basic diagnostic assessment and treatment."
+  },
+  {
+   "heading": "Risk group assignment by MRD values in ALL patients",
+   "content": "The risk-assignment table combines FCM-MRDd15 categories, HR criteria at TP1, MRD at TP1 (MRDd33), fulfilment of SR criteria, and MRD TP2 (MRDd78) to allocate patients to SR, IR, or HR."
+  },
+  {
+   "heading": "Proposed Risk Group stratification based on WBC, age, genetics and treatment response on d15/d33/d78",
+   "content": "The proposed algorithm integrates WBC, age, genetics, and treatment response. Its adverse-feature branch includes PPR only for T-ALL, BCR/ABL1, KMT2A/AFF1, <1y with KMT2Ar, hypodiploidy, TCF3/HLF, or IKZF1plus with poor response. The favourable diagnostic branch specifies Age 1-5y, WBC<20000, non-T-ALL, and absence of iAMP21, CRLF2, or IKZF1del. Another branch specifies Age<1 or >6y or WBC>20000, without SR or HR criteria. The algorithm incorporates Diagnosis, Day 8, BM Day 15, Day 15 FCM-MRD, BM Day 33, and MRD on Day 33 and/or Day 78. Day 15 FCM-MRD branches include <0.1%, >10%, and other results; Day 33 and/or Day 78 MRD>5x10-4 is also specified. Estimated patient distribution is 15% for SR, 60% for IR, and 25% for HR. BCR/ABL1+ patients should undergo stratification and treatment according to the Ph+ ALL ESCP guidance. Infants <1 year should follow the Infant ALL ESCP guidance. Poor response in IKZF1plus is specified as FC-MRDd15>0.1% or MRDd33/d78>5x10-4."
+  },
+  {
+   "heading": "ALLIC BFM ALL 2002",
+   "content": "ALLIC BFM ALL 2002 assessed an alternative Delayed Intensification (DI) strategy across three risk groups. The study treated 5,060 children during 2002-2007 in 15 countries across three continents. The alternative DI provided no benefit. Overall EFS was 74% and OS was 85%. Outcomes differed between countries, although survival generally improved. Treatment toxicity was an important cause of death: 5% died in 1st CR, rising to 13% among the HR group. These results are attributed to Stary J, JCO 2014."
+  },
+  {
+   "heading": "Cranial irradiation",
+   "content": "Cranial irradiation is no longer given to patients younger than 4 yo. For patients ≥ 4 years, a dose of 12 Gy is restricted to specified groups. Intrathecal treatment during maintenance is intensified. The accompanying table assigns cranial irradiation and i.th. MTX in MT according to age, risk group, CNS status, pB-ALL or T-ALL, and initial WBC."
+  },
+  {
+   "heading": "ESCP structure for Pediatric ALL Indications for HSCT",
+   "content": "HSCT indications follow the current AIEOP-BFM ALL 2017 protocol. The table links transplantation and donor recommendations to PCR-MRD response and clinical or genetic features, including absence of CR, Hypodiploidy, KMT2A/AFF1 t(4;11), TCF3-HLF, IKZF1plus with different early MRD responses, T-ALL with PPR, and T-ALL with elevated early FCM-MRD. MD denotes an HLA-matched sibling or non-sibling donor. The legend uses MDD for an HLA-matched or HLA-mismatched donor, whereas the table uses MMD."
+  },
+  {
+   "heading": "EsPhALLand COG experience",
+   "content": "EsPhALL 2010 examined continuous Imatinib (300 mg/m2/day) from day 15 of induction with the EsPhALL backbone and restricted, MRD-based HSCT eligibility. All patients who did not undergo transplantation received cranial radiotherapy. CR at the end of induction was 97% versus 78% in EsPhALL 2004. Survival was similar to EsPhALL 2004, while transplantation in 1° CR decreased to 38% versus 81%. MRD at the end of consolidation was a strong prognostic indicator. A high death rate in CCR was reported. COG AALL0031 combined intensive chemotherapy with imatinib (340 mg/m2) after induction; patients with an available donor proceeded to HSCT in CR1, while the others received cranial radiation. Chemotherapy and HSCT did not differ significantly. COG AALL0622 (2008-2012) used Dasatinib instead of imatinib because of better CNS penetration and less resistance; 5-year EFS was 58% and 5-year OS was 86%. The COG experience demonstrated that early initiation and continuous administration significantly affect long-term outcome."
+  },
+  {
+   "heading": "DIFFERENTIATON PH-/PH+ ALL",
+   "content": "Eligibility for the Ph+ approach requires t(9;22)(q34;q11) demonstrated by cytogenetics or FISH and/or a BCR-ABL fusion transcript identified by RT-PCR. Patients are assigned to two risk groups using MRD at the end of consolidation IB. MRD is measured through PCR-based detection of immunoglobulin T-cell receptor (IgH-TCR). The accompanying table defines Standard risk (SR) and High risk (HR) by MRD at the end of induction IB. Treatment follows the current Standard arm of the COG/EsPhALL trial using the EsPhALL backbone. Imatinib (340 mg/m2/day) is the preferred TKI and is administered continuously from day 8 of induction. All HR patients are directed to HSCT, and imatinib is indicated after transplantation. Cranial radiotherapy is restricted to CNS-3 patients who do not proceed to transplantation. For SR, imatinib (340 mg/m2/day) begins on day 8 of induction IA and continues to treatment completion, 24 months from diagnosis. For HR, imatinib (340 mg/m2/day) begins on day 8 of induction IA and is stopped at HSCT. Following stable recovery, Imatinib (340 mg/m2/day) is restarted and continued until day +365 post-HSCT. The treatment diagram includes Induction IA, Phase IB, MRD assessments, HR1, HR2, HR3, and risk-specific continuation with additional treatment phases or HSCT."
+  },
+  {
+   "heading": "KMT2Ar infant ALL",
+   "content": "Infant ALL is defined here as ALL occurring at < 1 year. KMT2A rearrangement is associated with poor prognosis. Sensitivity to cytarabine is reported both in vitro and in vivo. Interfant trials use an ALL backbone with low and high dose araC. The survival plot shows 6y EFS of 76% for Germline and 38% for Rearranged disease."
+  },
+  {
+   "heading": "Interfant 06",
+   "content": "Interfant 06 stratifies risk using age, WBC at diagnosis, and prednisolone response. LR comprises KMT2A germline disease. MR comprises other KMT2Ar cases. HR comprises KMT2Ar with age< 6mo and WBC>300 and/or PPR. In MR and HR patients, the randomised comparison aimed to assess early intensification with two \"AML\" induction blocks against protocol IB immediately after induction."
+  },
+  {
+   "heading": "Patient group",
+   "content": "The infant ESCP recommendations concern newly diagnosed B-precursor acute lymphoblastic leukemia (ALL) or mixed-phenotype acute leukemia meeting WHO 2016 criteria, with age < 365 days at ALL diagnosis and an 11q23/ KMT2A rearrangement. Admission, diagnosis, and treatment are to be undertaken in experienced centres."
+  },
+  {
+   "heading": "ESCP structure for KMT2A-r BCP infant ALL",
+   "content": "Treatment uses the Interfant06 backbone, referenced to Pieters R, 2019. All MR patients with high MRD after MARMA are directed to HSCT, following the Interfant 2009 amendment. The treatment sequence shown is Induction, Prot 1B, MARMA, OCTADAD, and Maintenance, with MRD assessments during therapy. HSCT is indicated for MR patients with MRD ≥ 0.05% at TP4 and for all HR patients regardless of MRD. The diagram displays a treatment timeline in weeks with markers 0, 2, 5, 9, 13, 22, and 104."
+  },
+  {
+   "heading": "Treatment KMT2A-r BCP infant ALL",
+   "content": "Dose-modification guidance is identified as part of treatment. The new Interfant-21 protocol was scheduled to open in Q4 2022, and its guidance was to be incorporated into the ESCP recommendations."
+  },
+  {
+   "heading": "Supportive care and Follow up",
+   "content": "Appendices addressing treatment modification, supportive care, and follow-up recommendations are based on AIEOP BFM 2017. Their topics include Tumor lysis syndrome, infection prevention and treatment, and Asparaginase related toxicity."
+  },
+  {
+   "heading": "DATA COLLECTION ESCP REGISTRY",
+   "content": "The registry was developed to record use and impact of ESCP Guidance Documents across Europe, particularly in Widening Countries, and to capture availability of the treatment protocols and drugs recommended by those documents. Data are pseudonymised using the most up-to-date EUPID version and cannot be searched publicly. The project commits to current security standards, stores no patient-identifying data, and hosts data in secured centres within Europe. Widening countries under HORIZON2020 are Bulgaria, Croatia, Cyprus, Czechia, Estonia, Greece, Hungary, Latvia, Lithuania, Malta, Poland, Portugal, Romania, Slovakia, and Slovenia. Release was ready subject to final validation checks. Modules planned at release covered Acute Lymphoblastic Leukemia, CNS Germ Cell Tumour, High Risk Neuroblastoma, Langerhans Cell Histiocytosis, Medulloblastoma, Non-Hodgkin Lymphoma, and Retinoblastoma."
+  },
+  {
+   "heading": "ALL specific variables",
+   "content": "The registry-variable table covers WBC, CNS status, genetic category, immunophenotype, Therapy Risk Group, Prednisone response, BM and MRD response assessments, the MRD method, cranial radiotherapy, allo-SCT, and CR status."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

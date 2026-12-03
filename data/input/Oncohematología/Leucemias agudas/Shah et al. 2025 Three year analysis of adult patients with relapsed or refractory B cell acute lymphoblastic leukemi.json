@@ -1,0 +1,982 @@
+{
+ "title": "Three-year outcomes in adults with relapsed or refractory B-cell acute lymphoblastic leukemia receiving brexucabtagene autoleucel in ZUMA-3",
+ "authors": [
+  "Bijal D. Shah",
+  "Ryan D. Cassaday",
+  "Jae H. Park",
+  "Roch Houot",
+  "Aaron C. Logan",
+  "Nicolas Boissel",
+  "Thibaut Leguay",
+  "Michael R. Bishop",
+  "Max S. Topp",
+  "Kristen M. O’Dwyer",
+  "Dimitrios Tzachanis",
+  "Martha L. Arellano",
+  "Yi Lin",
+  "Maria R. Baer",
+  "Gary J. Schiller",
+  "Marion Subklewe",
+  "Mehrdad Abedi",
+  "Monique C. Minnema",
+  "William G. Wierda",
+  "Daniel J. DeAngelo",
+  "Patrick Stiff",
+  "Deepa Jeyakumar",
+  "Daqin Mao",
+  "Sabina Adhikary",
+  "Lang Zhou",
+  "Tsveta Hadjivassileva",
+  "Rita Damico Khalid",
+  "Armin Ghobadi",
+  "Olalekan O. Oluwole"
+ ],
+ "journal": "Leukemia",
+ "year": 2025,
+ "doi": "10.1038/s41375-025-02532-7",
+ "trial_registration": "NCT02614066",
+ "article_type": "other",
+ "article_subtype": "Long-term follow-up analysis of a multicenter, single-arm Phase 1/2 clinical study",
+ "medical_specialty": "Hematology",
+ "keywords": [],
+ "language": "en",
+ "condition_or_topic": "Long-term outcomes following brexucabtagene autoleucel in adults with relapsed or refractory B-cell acute lymphoblastic leukemia (R/R B-ALL).",
+ "clinical_background": "Targeted therapies have increased remission rates in adults with R/R B-ALL, but sustained survival remains limited. The cited studies of blinatumomab and inotuzumab ozogamicin reported overall CR/CRi rates of 44% and 74%, respectively, with median OS < 8 months following these treatments; median follow-up was 11.7 and 29.6 months, respectively. Consolidative alloSCT can be curative for some patients, but serious toxicities, including graft-versus-host disease, and difficulties obtaining matched donors restrict its use. Less than half of patients receiving inotuzumab in INO-VATE or blinatumomab in TOWER underwent alloSCT, highlighting the need for other potentially curative salvage treatments. Brexucabtagene autoleucel (brexu-cel), an autologous anti-CD19 CAR T-cell therapy, is approved for adults with R/R B-ALL aged ≥18 years in the US and ≥26 years in the EU. In the earlier ZUMA-3 analysis, 78 patients treated at the pivotal dose had an overall CR/CRi rate of 73% and a CR rate of 60%. After 2 years of follow-up, median OS was 25.4 months (95% CI: 16.2–NE) in all treated patients and 47.0 months (95% CI: 23.2–NE) in responders (n = 57). Earlier post hoc analyses suggested benefit across prior-treatment and subsequent alloSCT subgroups, although numerical survival differences could have been influenced by baseline imbalances and small subgroup sizes.",
+ "objectives": [
+  "Update ZUMA-3 outcomes after 3 years of follow-up in all treated patients and in patients aged ≥26 years, corresponding to the EU-approved population.",
+  "Update outcomes according to previous exposure to blinatumomab, inotuzumab, or alloSCT, and assess outcomes in responders who subsequently underwent alloSCT.",
+  "Assess the study's primary endpoint: overall CR/CRi rate determined by independent review.",
+  "Assess secondary endpoints comprising investigator-reviewed overall CR/CRi rate, duration of remission (DOR), relapse-free survival (RFS), OS, alloSCT rate, and safety. For this follow-up analysis, remission rates, DOR, and RFS were reported by investigator review.",
+  "Explore blood CAR T-cell levels and report cumulative incidence of PD mortality and non-PD mortality, together with causes of non-PD mortality."
+ ],
+ "clinical_question": "In adults aged ≥18 years with R/R B-ALL, including the subgroup aged ≥26 years (Patient), what are the long-term remission, survival, and safety outcomes (Outcome) after brexu-cel at 1 × 106 CAR T cells/kg (Intervention), in a single-arm study without a treatment comparator, with exploratory comparisons according to prior blinatumomab, inotuzumab, or alloSCT exposure and subsequent alloSCT among responders (Comparator)?",
+ "study_design": "ZUMA-3 (NCT02614066) was a multicenter, single-arm, Phase 1/2 study. This long-term update includes pooled Phase 1 and 2 patients treated at the pivotal dose, Phase 2-treated patients, and retrospective exploratory post hoc analyses by prior therapy and subsequent alloSCT. Institutional review boards or independent ethics committees approved the protocol, and all patients gave written informed consent.",
+ "population": {
+  "description": "Adults with R/R B-ALL. The pooled pivotal-dose treated population comprised N = 78 patients, including N = 63 aged ≥26 years; N = 55 patients were treated in Phase 2. OS analyses additionally included all enrolled patients at the pivotal dose: N = 99 aged ≥18 years, N = 81 aged ≥26 years, and N = 71 in Phase 2. Among all treated patients, median age was 42.5 years (range, 18–84), median number of prior therapies was 2 (range, 1–8), 72% had >25% BM blasts at baseline, 22% were Ph+, and 72% had Eastern Cooperative Oncology Group performance status (ECOG PS) 1.",
+  "inclusion_criteria": [
+   "Age ≥18 years with R/R B-ALL and >5% blasts in the BM.",
+   "Previous alloSCT was permitted when performed ≥100 days before enrollment, with immunosuppressive medication stopped ≥4 weeks before enrollment.",
+   "Previous blinatumomab was permitted when CD19 tumor expression was documented in BM or circulating blasts after completion of the prior treatment line; when quantified, ≥90% CD19-positive blasts were required."
+  ],
+  "exclusion_criteria": [],
+  "n_patients": 78,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [
+  "Leukapheresis followed by conditioning chemotherapy with intravenous fludarabine 25 mg/m2 on days −4, −3, and −2, and intravenous cyclophosphamide 900 mg/m2 on day −2.",
+  "A single brexu-cel infusion on Day 0 at a target dose of 1 × 106 CAR T cells/kg.",
+  "Consolidative alloSCT after brexu-cel was permitted at the physician’s discretion but was not defined by the protocol."
+ ],
+ "comparators": [
+  "Exploratory comparisons between patients with and without prior blinatumomab, inotuzumab, and/or alloSCT.",
+  "Exploratory comparisons between responders who underwent subsequent alloSCT and responders who did not."
+ ],
+ "outcomes": {
+  "primary": [
+   "Overall CR/CRi rate assessed by independent review."
+  ],
+  "secondary": [
+   "Overall CR/CRi rate assessed by investigators.",
+   "Duration of remission (DOR), censoring patients at subsequent anticancer treatment, including alloSCT.",
+   "Relapse-free survival (RFS), censoring patients at subsequent anticancer treatment, including alloSCT; patients without CR/CRi by data cutoff were assigned an RFS event at day 0.",
+   "OS.",
+   "Rate of alloSCT.",
+   "Safety.",
+   "Exploratory translational endpoint: blood CAR T-cell levels.",
+   "Additional reported outcomes: outcomes among responders undergoing subsequent alloSCT, cumulative incidence of progressive-disease (PD) mortality and non-PD mortality, and causes of non-PD mortality."
+  ]
+ },
+ "statistical_methods": "Updated endpoints were evaluated in Phase 2-treated patients aged ≥18 years and pooled Phase 1 and 2 patients treated at the pivotal dose of 1 × 106 CAR T cells/kg, including patients aged ≥26 years. OS was also analyzed in all enrolled patients. Retrospective exploratory post hoc efficacy and safety analyses assessed prior blinatumomab, inotuzumab, and/or alloSCT exposure, with additional post hoc analyses by subsequent alloSCT. Subgroups differed inherently in size and baseline characteristics; analyses were descriptive, without hypothesis testing. Time-to-event endpoints used the Kaplan–Meier method. DOR and RFS analyses censored subsequent anticancer treatment, including alloSCT; Ph+ patients achieving CR could start maintenance tyrosine kinase inhibitor (TKI) therapy 2 months after infusion without censoring for subsequent therapy. Remission rates, DOR, and RFS in this update used investigator review to incorporate updated disease assessments. The pharmacokinetic analysis excluded patients who had undergone alloSCT, started new anticancer therapy, withdrawn consent, or been lost to follow-up by data cutoff.",
+ "follow_up": "At the July 23, 2022 cutoff, median follow-up was 41.6 months (range, 32.7–70.3; N = 78) for all treated patients, 41.6 months (range, 32.7–70.3; N = 63) for Phase 1 and 2 patients aged ≥26 years, and 38.8 months (range, 32.7–44.6; N = 55) for Phase 2 patients. Long-term follow-up began after the month 3 visit, with survival and disease-status evaluations, where applicable, every 3 months through month 18 and every 6 months thereafter through month 60. Independent disease assessment continued through month 24 or progression; patients without progression after month 24 underwent investigator assessment according to standard care.",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "interpretation": "With 41.6 months of median follow-up, brexu-cel continued to provide sustained benefit in adults with R/R B-ALL. Median OS was 38.9 months (95% CI: 25.4–NE) among responders (n = 58), and 9 patients remained in remission without subsequent therapy, including alloSCT. MRD negativity was frequent among responders (98%). Outcomes were generally maintained across key subgroups, including patients aged ≥26 years. Patients previously treated with blinatumomab or inotuzumab had numerically lower survival, but differences in baseline characteristics and small subgroup sizes may have influenced these findings. Subsequent alloSCT was not associated with a survival benefit among responders compared with responders without subsequent alloSCT; however, the subgroup comparisons do not permit a full assessment of its risks and benefits. No new safety signals emerged, none of the 5 deaths since the previous analysis were considered related to brexu-cel, and no secondary T-cell malignancies were reported. Higher peak CAR T-cell levels in ongoing responders suggest a possible early indicator of durable remission, while B-cell recovery and undetectable circulating CAR T cells suggest that continued CAR T-cell persistence in blood is not required to maintain remission.",
+ "comparison_with_prior_evidence": "The sustained efficacy, high MRD-negative response rate, and safety findings were broadly consistent with earlier ZUMA-3 analyses. Previous studies in adults with B-ALL have associated MRD negativity with longer OS. Real-world studies of brexu-cel reported high CR/CRi rates and OS rates at 6 months or 1 year regardless of prior blinatumomab exposure. One real-world study nevertheless found lower 1-year OS in patients who had not responded to prior blinatumomab than in previous responders or blinatumomab-naive patients; earlier ZUMA-3 findings showed responses to brexu-cel irrespective of the best response to prior blinatumomab. In 2 other studies of CAR T-cell therapy for R/R B-ALL, treatment-related mortality after consolidative alloSCT was high (29–35%), although the transplant groups were small (n = 17–21). The absence of new safety findings was consistent with long-term observations of other CAR T-cell therapies. Earlier ZUMA-3 analyses likewise found higher peak CAR T-cell levels in ongoing responders and suggested that circulating CAR T-cell persistence was unnecessary for continued remission. A previous analysis found no significant differences in peak or Day 28 exposure measurements according to prior blinatumomab or inotuzumab treatment, suggesting that these therapies did not significantly reduce subsequent anti-CD19 T-cell expansion.",
+ "clinical_implications": [
+  "Brexu-cel can produce prolonged remissions and extended survival in adults with R/R B-ALL, including responders who do not undergo subsequent alloSCT.",
+  "Comparable outcomes in patients aged ≥26 years and the overall population suggest that benefit from brexu-cel is maintained regardless of age.",
+  "The numerically longer survival among responders without subsequent alloSCT suggests that long-term survival after response to brexu-cel may occur with or without alloSCT consolidation.",
+  "Prior blinatumomab exposure does not preclude substantial benefit from subsequent brexu-cel, although the influence of prior exposure and prior response remains uncertain.",
+  "Higher early peak CAR T-cell levels may indicate greater long-term remission durability.",
+  "B-cell recovery despite undetectable circulating CAR T cells suggests that persistent CAR T cells in blood are not necessary to sustain remission after brexu-cel."
+ ],
+ "practice_implications": [],
+ "limitations": [
+  "ZUMA-3 used a single-arm design.",
+  "Certain subgroups contained small numbers of patients.",
+  "Independent remission review was available only to a limited extent after 24 months.",
+  "Corresponding subgroups had unmatched baseline characteristics, restricting interpretation of comparisons involving prior therapies or subsequent alloSCT."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "How prior blinatumomab exposure and response to that treatment affect subsequent brexu-cel efficacy remains unresolved.",
+  "The risks and benefits of consolidative alloSCT after brexu-cel cannot be fully established from the small, clinically unmatched responder subgroups.",
+  "The reasons for higher Grade ≥3 neurologic event rates among patients without prior blinatumomab remain unclear.",
+  "The effects of prior therapies on adverse events following brexu-cel require further clarification."
+ ],
+ "future_directions": [
+  "Further studies should clarify the effects of prior blinatumomab treatment and response on brexu-cel efficacy.",
+  "Studies with larger patient populations are needed to evaluate the risks and benefits of consolidative alloSCT after CAR T-cell therapy in R/R ALL.",
+  "Additional research is needed to determine how prior therapies influence adverse events after brexu-cel.",
+  "Further studies should more fully establish the impact of prior and subsequent therapies in patients with R/R B-ALL receiving brexu-cel."
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Response and survival outcomes according to previous blinatumomab, inotuzumab, or alloSCT",
+   "data": {
+    "columns": [
+     "Outcome",
+     "Phase 1 and 2 patients receiving the pivotal dose (N = 78)",
+     "Previous blinatumomab: Yes (n = 38)",
+     "Previous blinatumomab: No (n = 40)",
+     "Previous inotuzumab: Yes (n = 17)",
+     "Previous inotuzumab: No (n = 61)",
+     "Previous alloSCT: Yes (n = 29)",
+     "Previous alloSCT: No (n = 49)"
+    ],
+    "rows": [
+     [
+      "Investigator-assessed overall CR/CRi, n (%)",
+      "58 (74)",
+      "24 (63)",
+      "34 (85)",
+      "11 (65)",
+      "47 (77)",
+      "23 (79)",
+      "35 (71)"
+     ],
+     [
+      "CR, n (%)",
+      "49 (63)",
+      "19 (50)",
+      "30 (75)",
+      "9 (53)",
+      "40 (66)",
+      "17 (59)",
+      "32 (65)"
+     ],
+     [
+      "CRi, n (%)",
+      "9 (12)",
+      "5 (13)",
+      "4 (10)",
+      "2 (12)",
+      "7 (11)",
+      "6 (21)",
+      "3 (6)"
+     ],
+     [
+      "Median overall survival, months (95% CI)",
+      "25.6 (16.2–47.0)",
+      "15.9 (8.3–26.0)",
+      "47.0 (18.6–NE)",
+      "8.8 (2.2–34.1)",
+      "38.9 (18.6–60.4)",
+      "26.0 (14.2–NE)",
+      "25.6 (10.9–60.4)"
+     ]
+    ]
+   },
+   "summary": "Responses occurred in every previous-treatment subgroup. Median overall survival was numerically lower after previous blinatumomab or inotuzumab, whereas estimates were similar with and without previous alloSCT. These descriptive comparisons may be confounded by differences in baseline characteristics and small subgroup sizes. CR denotes complete remission, CRi denotes complete remission with incomplete hematologic recovery, and NE denotes not estimable."
+  },
+  {
+   "title": "Table 2. brexu-cel–related TEAEs, CRS, and neurologic events according to previous treatment in Phase 1 and 2",
+   "data": {
+    "columns": [
+     "Event category and maximum grade",
+     "Previous blinatumomab: Yes (n = 38)",
+     "Previous blinatumomab: No (n = 40)",
+     "Previous inotuzumab: Yes (n = 17)",
+     "Previous inotuzumab: No (n = 61)",
+     "Previous alloSCT: Yes (n = 29)",
+     "Previous alloSCT: No (n = 49)"
+    ],
+    "rows": [
+     [
+      "brexu-cel–related TEAE, any grade, n (%)",
+      "35 (92)",
+      "39 (98)",
+      "17 (100)",
+      "57 (93)",
+      "28 (97)",
+      "46 (94)"
+     ],
+     [
+      "brexu-cel–related TEAE: maximum grade 1, n (%)",
+      "0 (0)",
+      "0 (0)",
+      "0 (0)",
+      "0 (0)",
+      "0 (0)",
+      "0 (0)"
+     ],
+     [
+      "brexu-cel–related TEAE: maximum grade 2, n (%)",
+      "2 (5)",
+      "1 (3)",
+      "1 (6)",
+      "2 (3)",
+      "1 (3)",
+      "2 (4)"
+     ],
+     [
+      "brexu-cel–related TEAE: maximum grade ≥3, n (%)",
+      "33 (87)",
+      "38 (95)",
+      "16 (94)",
+      "55 (90)",
+      "27 (93)",
+      "44 (90)"
+     ],
+     [
+      "brexu-cel–related TEAE: maximum grade 5, n (%)",
+      "1 (3)",
+      "1 (3)",
+      "1 (6)",
+      "1 (2)",
+      "1 (3)",
+      "1 (2)"
+     ],
+     [
+      "CRS, any grade, n (%)",
+      "34 (89)",
+      "38 (95)",
+      "16 (94)",
+      "56 (92)",
+      "26 (90)",
+      "46 (94)"
+     ],
+     [
+      "CRS: maximum grade 1, n (%)",
+      "4 (11)",
+      "11 (28)",
+      "3 (18)",
+      "12 (20)",
+      "6 (21)",
+      "9 (18)"
+     ],
+     [
+      "CRS: maximum grade 2, n (%)",
+      "18 (47)",
+      "19 (48)",
+      "7 (41)",
+      "30 (49)",
+      "15 (52)",
+      "22 (45)"
+     ],
+     [
+      "CRS: maximum grade ≥3, n (%)",
+      "12 (32)",
+      "8 (20)",
+      "6 (35)",
+      "14 (23)",
+      "5 (17)",
+      "15 (31)"
+     ],
+     [
+      "CRS: maximum grade 5, n (%)",
+      "0 (0)",
+      "0 (0)",
+      "0 (0)",
+      "0 (0)",
+      "0 (0)",
+      "0 (0)"
+     ],
+     [
+      "Neurologic events, any grade, n (%)",
+      "24 (63)",
+      "29 (73)",
+      "13 (76)",
+      "40 (66)",
+      "18 (62)",
+      "35 (71)"
+     ],
+     [
+      "Neurologic events: maximum grade 1, n (%)",
+      "4 (11)",
+      "5 (13)",
+      "4 (24)",
+      "5 (8)",
+      "2 (7)",
+      "7 (14)"
+     ],
+     [
+      "Neurologic events: maximum grade 2, n (%)",
+      "11 (29)",
+      "8 (20)",
+      "3 (18)",
+      "16 (26)",
+      "8 (28)",
+      "11 (22)"
+     ],
+     [
+      "Neurologic events: maximum grade ≥3, n (%)",
+      "9 (24)",
+      "16 (40)",
+      "6 (35)",
+      "19 (31)",
+      "8 (28)",
+      "17 (35)"
+     ],
+     [
+      "Neurologic events: maximum grade 5, n (%)",
+      "0 (0)",
+      "1 (3)",
+      "1 (6)",
+      "0 (0)",
+      "0 (0)",
+      "1 (2)"
+     ]
+    ]
+   },
+   "summary": "Cells give patient counts and percentages within each previous-treatment subgroup. Overall safety patterns were broadly comparable. Grade ≥3 CRS was numerically less frequent without previous blinatumomab or inotuzumab and with previous alloSCT; Grade ≥3 neurologic events were numerically more frequent without previous blinatumomab. Baseline imbalances limit interpretation. CRS grading followed the revised system proposed by Lee and colleagues, and neurologic events were identified using modified criteria proposed by Topp and colleagues."
+  },
+  {
+   "title": "Table 3. Anti-CD19 CAR T-cell exposure and peak levels by remission outcome in pooled Phase 1 and 2 patients",
+   "data": {
+    "columns": [
+     "Parameter",
+     "Ongoing CR/CRi (n = 9)",
+     "Relapsed (n = 23)",
+     "Non-CR/CRi (n = 21)"
+    ],
+    "rows": [
+     [
+      "AUC0-28 (cells/μL×days)",
+      null,
+      null,
+      null
+     ],
+     [
+      "Evaluable patients, n",
+      "7",
+      "19",
+      "18"
+     ],
+     [
+      "Median (range)",
+      "698.1 (185.8–1122.6)",
+      "263.1 (15.3–2624.5)",
+      "32.1 (0–642.3)"
+     ],
+     [
+      "Peak (cells/μL)",
+      null,
+      null,
+      null
+     ],
+     [
+      "Evaluable patients, n",
+      "7",
+      "19",
+      "18"
+     ],
+     [
+      "Median (range)",
+      "63.0 (21.9–84.0)",
+      "23.3 (2.2–322.2)",
+      "2.5 (0–183.5)"
+     ]
+    ]
+   },
+   "summary": "Median peak anti-CD19 CAR T-cell levels and AUC0-28 were higher in evaluable patients maintaining remission than in those who relapsed or died after remission or never achieved CR/CRi. Ongoing CR/CRi refers to remission at the analysis cutoff; the relapsed category includes patients who achieved CR/CRi and subsequently relapsed or died. Patients receiving alloSCT or new anticancer therapy, withdrawing consent, or becoming lost to follow-up were excluded from this outcome assessment. AUC0-28 represents exposure between days 0 and 28."
+  }
+ ],
+ "main_conclusion": "Long-term ZUMA-3 follow-up supports sustained benefit from brexu-cel in adults with R/R B-ALL, including durable remissions without subsequent alloSCT. Survival appeared better without previous blinatumomab or inotuzumab, but small subgroups and unmatched baseline characteristics restrict interpretation and warrant further investigation of previous and subsequent therapies. No additional safety signals emerged, and no secondary T-cell malignancies were reported during ZUMA-3.",
+ "narrative_summary": "This update of ZUMA-3, a multicenter, single-arm Phase 1/2 study, assessed long-term outcomes in adults with R/R B-ALL receiving brexucabtagene autoleucel (brexu-cel). Among 78 patients treated at the pivotal dose, median follow-up was 41.6 months at July 23, 2022. Investigator-assessed CR/CRi and CR rates were 74% and 63%, respectively. Median overall survival was 25.6 months (95% CI: 16.2–47.0) overall and 38.9 months (95% CI: 25.4–NE) among 58 responders. Median duration of remission, censoring at subsequent therapy including alloSCT, was 14.6 months (95% CI, 9.4–23.6). MRD negativity was achieved by 98% of responders, and 9 patients remained in remission without additional therapy.\n\nBenefits were observed across age and previous-treatment subgroups. Survival was numerically lower after previous blinatumomab or inotuzumab, although baseline imbalances and small samples may explain these differences. Responders receiving subsequent alloSCT had median overall survival of 36.3 months versus 60.4 months without subsequent alloSCT; this descriptive comparison does not establish transplantation benefit. Of 14 transplanted responders, 6 died without relapse.\n\nNo new safety signals or secondary T-cell malignancies were identified. None of the 5 deaths since the previous analysis was attributed to brexu-cel. Higher early CAR T-cell levels accompanied sustained remission. The findings support the possibility of prolonged remission without consolidative alloSCT, while the single-arm design, small subgroups, unmatched baseline characteristics, and limited independent remission review after 24 months constrain interpretation.",
+ "diseases_and_conditions": [
+  {
+   "name": "relapsed or refractory (R/R) B-cell acute lymphoblastic leukemia (B-ALL)",
+   "context": "Primary disease studied in adults receiving brexu-cel in ZUMA-3."
+  },
+  {
+   "name": "graft-versus-host disease",
+   "context": "Serious alloSCT-associated toxicity and a reported cause of non-PD mortality."
+  },
+  {
+   "name": "cytokine release syndrome (CRS)",
+   "context": "Monitored toxicity whose severity was compared across prior-treatment subgroups; no new cases were reported after the previous data cutoff."
+  },
+  {
+   "name": "neurologic events",
+   "context": "Monitored adverse events with severity distributions described by prior therapy; no new events were reported after the previous data cutoff."
+  },
+  {
+   "name": "infections",
+   "context": "Safety events monitored during follow-up, with no new cases reported after the previous data cutoff."
+  },
+  {
+   "name": "hypogammaglobulinemia",
+   "context": "Monitored safety condition with no new cases of any grade after the previous data cutoff."
+  },
+  {
+   "name": "myelodysplastic syndrome",
+   "context": "One previously reported secondary malignancy remained ongoing at Grade 4 at data cutoff and was not considered related to brexu-cel."
+  },
+  {
+   "name": "leukemic retinopathy",
+   "context": "Grade 1 and 2 events in one patient resolved with treatment and were reclassified as manifestations of underlying leukemia rather than secondary malignancies."
+  },
+  {
+   "name": "secondary T-cell malignancies",
+   "context": "No cases were reported at any time during ZUMA-3 follow-up."
+  },
+  {
+   "name": "brain herniation",
+   "context": "Cause of a non-PD death on Day 8 considered related to brexu-cel."
+  },
+  {
+   "name": "septic shock",
+   "context": "Cause of a non-PD death on Day 18 considered related to both brexu-cel and lymphodepleting chemotherapy."
+  },
+  {
+   "name": "sepsis",
+   "context": "Reported cause of non-PD mortality."
+  },
+  {
+   "name": "pneumonia",
+   "context": "Reported cause of non-PD mortality."
+  },
+  {
+   "name": "COVID-19",
+   "context": "Reported cause of death among patients who achieved CR/CRi."
+  },
+  {
+   "name": "hypoxia",
+   "context": "Occurred with acute respiratory distress syndrome and hypotension in a death after the previous data cutoff that was not considered related to brexu-cel."
+  },
+  {
+   "name": "acute respiratory distress syndrome",
+   "context": "Accompanied hypoxia and hypotension in a death not considered related to brexu-cel."
+  },
+  {
+   "name": "hypotension",
+   "context": "Accompanied hypoxia and acute respiratory distress syndrome in a death not considered related to brexu-cel."
+  },
+  {
+   "name": "intracranial hemorrhage",
+   "context": "Reported fatal event attributed to relapsed ALL with thrombocytopenia and possible central nervous system involvement, rather than brexu-cel."
+  },
+  {
+   "name": "thrombocytopenia",
+   "context": "Present with relapsed ALL in a patient whose death involved intracranial hemorrhage."
+  },
+  {
+   "name": "central nervous system involvement",
+   "context": "Considered possible in a fatal intracranial hemorrhage associated with relapsed ALL and thrombocytopenia."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "brexucabtagene autoleucel",
+   "mechanism": "Autologous anti-CD19 CAR T-cell therapy.",
+   "context": "Investigational treatment in ZUMA-3, evaluated for sustained efficacy and safety after long-term follow-up."
+  },
+  {
+   "name": "blinatumomab",
+   "mechanism": null,
+   "context": "Targeted salvage treatment discussed as background and a prior therapy used to define efficacy and safety subgroups."
+  },
+  {
+   "name": "inotuzumab ozogamicin",
+   "mechanism": null,
+   "context": "Targeted salvage treatment discussed as background and a prior therapy used to define efficacy and safety subgroups."
+  },
+  {
+   "name": "tisagenlecleucel",
+   "mechanism": "CD19-directed CAR T-cell therapy.",
+   "context": "Approved treatment discussed as background for R/R B-ALL in patients aged <26 years in the United States and European Union."
+  },
+  {
+   "name": "obecabtagene autoleucel",
+   "mechanism": "Anti-CD19 CAR T-cell therapy.",
+   "context": "Therapy described as under investigation for adults with R/R B-ALL."
+  },
+  {
+   "name": "allogeneic hematopoietic stem cell transplant (alloSCT)",
+   "mechanism": null,
+   "context": "Potentially curative consolidation discussed as background; prior exposure and subsequent transplantation were evaluated in ZUMA-3 subgroups."
+  },
+  {
+   "name": "fludarabine",
+   "mechanism": null,
+   "context": "Conditioning chemotherapy administered intravenously at 25 mg/m2 on days −4, −3, and −2."
+  },
+  {
+   "name": "cyclophosphamide",
+   "mechanism": null,
+   "context": "Conditioning chemotherapy administered intravenously at 900 mg/m2 on day −2."
+  },
+  {
+   "name": "dexamethasone",
+   "mechanism": null,
+   "context": "One of the most frequently used bridging chemotherapy agents before brexu-cel infusion."
+  },
+  {
+   "name": "non-liposomal vincristine",
+   "mechanism": null,
+   "context": "One of the most frequently used bridging chemotherapy agents before brexu-cel infusion."
+  },
+  {
+   "name": "cytarabine",
+   "mechanism": null,
+   "context": "One of the most frequently used bridging chemotherapy agents before brexu-cel infusion."
+  },
+  {
+   "name": "liposomal vincristine",
+   "mechanism": null,
+   "context": "One of the most frequently used bridging chemotherapy agents before brexu-cel infusion."
+  },
+  {
+   "name": "tyrosine kinase inhibitor [TKI] therapy",
+   "mechanism": null,
+   "context": "Maintenance treatment permitted for Ph+ patients achieving CR from 2 months after infusion without censoring for subsequent therapy."
+  },
+  {
+   "name": "bridging chemotherapy",
+   "mechanism": null,
+   "context": "Treatment received by most Phase 1 and Phase 2 patients before brexu-cel infusion."
+  },
+  {
+   "name": "lymphodepleting chemotherapy",
+   "mechanism": null,
+   "context": "Preinfusion conditioning implicated together with brexu-cel in one fatal septic shock event."
+  },
+  {
+   "name": "immunosuppressive medication",
+   "mechanism": null,
+   "context": "Required to have been discontinued ≥4 weeks before enrollment in patients with prior alloSCT."
+  },
+  {
+   "name": "leukapheresis",
+   "mechanism": null,
+   "context": "Preinfusion procedure used before brexu-cel manufacturing and conditioning chemotherapy."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "CD19",
+   "role": "Therapeutic target and eligibility biomarker.",
+   "context": "Target of the CAR T-cell therapies discussed; documented tumor expression after prior therapy was required following blinatumomab exposure, with ≥90% CD19-positive blasts required when quantified."
+  },
+  {
+   "name": "Philadelphia chromosome-positive [Ph+]",
+   "role": "Disease-characterization and treatment-eligibility marker.",
+   "context": "Baseline disease feature identifying patients who could receive maintenance TKI therapy after achieving CR without censoring for subsequent therapy."
+  },
+  {
+   "name": "minimal residual disease (MRD)",
+   "role": "Response and prognostic marker.",
+   "context": "Negativity was assessed after treatment; positivity or rising levels prompted subsequent therapy in some responders, and prior studies linked negativity to longer OS."
+  },
+  {
+   "name": "BM blast percentage",
+   "role": "Disease-burden and subgroup marker.",
+   "context": "Used to describe eligibility, baseline disease burden, subgroup outcomes, and imbalances that could confound comparisons by prior therapy."
+  },
+  {
+   "name": "anti-CD19 CAR T-cell levels",
+   "role": "Exploratory pharmacokinetic marker and possible early indicator of remission durability.",
+   "context": "Peak and AUC0-28 levels were higher among evaluable patients with ongoing remission than among those who relapsed or died after remission and non-responders."
+  },
+  {
+   "name": "B cell recovery",
+   "role": "Exploratory follow-up marker.",
+   "context": "All 8 evaluable patients with ongoing remission had full recovery by Year 1 without detectable anti-CD19 CAR T cells."
+  },
+  {
+   "name": "clonoSEQ®",
+   "role": "MRD measurement assay.",
+   "context": "A rising MRD measurement prompted new anticancer treatment before formal relapse in one patient."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "Eastern Cooperative Oncology Group performance status (ECOG PS)",
+   "description": "Baseline functional-status scale used to characterize the treated populations."
+  },
+  {
+   "name": "CR",
+   "description": "Complete-remission category included in the primary response endpoint and used to classify best response."
+  },
+  {
+   "name": "CRi",
+   "description": "Remission category with incomplete hematologic recovery, combined with CR in the primary response endpoint."
+  },
+  {
+   "name": "CRh",
+   "description": "Remission category with partial hematological recovery included in the long-term outcome figure."
+  },
+  {
+   "name": "BFBM",
+   "description": "Blast-free hypoplastic or aplastic bone marrow category included in the long-term outcome figure."
+  },
+  {
+   "name": "partial remission",
+   "description": "Response category reported for one patient who underwent subsequent alloSCT after brexu-cel."
+  },
+  {
+   "name": "PD",
+   "description": "Progressive-disease category used to distinguish PD mortality from non-PD mortality."
+  },
+  {
+   "name": "primary refractory",
+   "description": "Disease-status classification used in baseline comparisons and survival subgroup analyses."
+  },
+  {
+   "name": "Relapsed/refractory post-alloSCT",
+   "description": "Disease-history classification used for survival subgroup analysis."
+  },
+  {
+   "name": "Relapsed/refractory after ≥2 lines of therapy",
+   "description": "Prior-treatment and disease-status classification used for survival subgroup analysis."
+  },
+  {
+   "name": "Ongoing CR/CRi",
+   "description": "Pharmacokinetic analysis category comprising patients in CR or CRi at data cutoff."
+  },
+  {
+   "name": "Relapsed",
+   "description": "Pharmacokinetic analysis category comprising patients whose best response was CR or CRi and who subsequently relapsed or died by data cutoff."
+  },
+  {
+   "name": "Non-CR/CRi",
+   "description": "Pharmacokinetic analysis category comprising patients who had achieved neither CR nor CRi by data cutoff."
+  },
+  {
+   "name": "revised grading system proposed by Lee and colleagues",
+   "description": "System used to grade CRS severity."
+  },
+  {
+   "name": "modification of criteria proposed by Topp and colleagues",
+   "description": "Criteria used to identify neurologic events."
+  },
+  {
+   "name": "Worst grade",
+   "description": "Adverse-event severity classification summarized as grade 1, grade 2, grade ≥3, and grade 5 for brexu-cel–related TEAEs, CRS, and neurologic events."
+  }
+ ],
+ "main_findings": [
+  {
+   "description": "The previously reported primary analysis found substantial remission activity with brexu-cel at the pivotal dose.",
+   "metric": "Overall CR/CRi rate",
+   "value": "73%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Previously reported ZUMA-3 primary analysis; independent review; N = 78. The CR rate was 60%."
+  },
+  {
+   "description": "Updated investigator assessment identified CR/CRi in most patients treated at the pivotal dose.",
+   "metric": "Overall CR/CRi rate",
+   "value": "74%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "58",
+   "context": "Pooled Phase 1 and 2 treated population, N = 78; data cutoff July 23, 2022."
+  },
+  {
+   "description": "Updated investigator assessment classified most remissions as CR.",
+   "metric": "CR rate",
+   "value": "63%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "49",
+   "context": "Pooled Phase 1 and 2 treated population, N = 78."
+  },
+  {
+   "description": "A smaller proportion of treated patients achieved CRi.",
+   "metric": "CRi rate",
+   "value": "12%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "9",
+   "context": "Pooled Phase 1 and 2 treated population, N = 78; investigator assessment."
+  },
+  {
+   "description": "Median OS exceeded 25 months in the overall treated population.",
+   "metric": "Median OS",
+   "value": "25.6 months",
+   "ci_95": "16.2–47.0",
+   "p_value": null,
+   "n_events": null,
+   "context": "All treated patients, N = 78. Median follow-up was 41.6 months, range 32.7–70.3."
+  },
+  {
+   "description": "Responders had a longer median OS than the overall treated population.",
+   "metric": "Median OS",
+   "value": "38.9 months",
+   "ci_95": "25.4–NE",
+   "p_value": null,
+   "n_events": null,
+   "context": "Patients with CR/CRi by investigator assessment, n = 58."
+  },
+  {
+   "description": "Patients without CR/CRi had a short median OS.",
+   "metric": "Median OS",
+   "value": "2.4 months",
+   "ci_95": "1.5–8.2",
+   "p_value": null,
+   "n_events": null,
+   "context": "Patients without CR/CRi, n = 20, in the pooled Phase 1 and 2 treated population."
+  },
+  {
+   "description": "Median OS among enrolled patients was slightly shorter than in the treated population.",
+   "metric": "Median OS",
+   "value": "23.1 months",
+   "ci_95": "14.4–40.2",
+   "p_value": null,
+   "n_events": null,
+   "context": "All Phase 1 and 2 patients aged ≥18 years enrolled at the pivotal dose, N = 99."
+  },
+  {
+   "description": "The estimated OS rate at 36 months was maintained in nearly half of treated patients.",
+   "metric": "36-month OS rate",
+   "value": "46%",
+   "ci_95": "34–57",
+   "p_value": null,
+   "n_events": null,
+   "context": "All treated patients, N = 78."
+  },
+  {
+   "description": "Patients remained alive at or beyond the data cutoff, including predominantly responders.",
+   "metric": "Patients alive on or after data cutoff",
+   "value": "36%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "28",
+   "context": "All treated patients, N = 78; 26 of the surviving patients were responders."
+  },
+  {
+   "description": "Remissions persisted for a median exceeding 14 months when subsequent therapy was censored.",
+   "metric": "Median DOR",
+   "value": "14.6 months",
+   "ci_95": "9.4–23.6",
+   "p_value": null,
+   "n_events": null,
+   "context": "Investigator-assessed responders, n = 58; censored at subsequent therapy including alloSCT. Maintenance TKI therapy was not treated as subsequent therapy."
+  },
+  {
+   "description": "Median RFS was approximately a year in the treated population.",
+   "metric": "Median RFS",
+   "value": "11.6 months",
+   "ci_95": "6.0–15.5",
+   "p_value": null,
+   "n_events": null,
+   "context": "All treated patients, N = 78; investigator assessment with censoring at subsequent therapy including alloSCT."
+  },
+  {
+   "description": "Most treated patients achieved an MRD-negative assessment at some point.",
+   "metric": "Best overall MRD-negative rate at any visit",
+   "value": "79%",
+   "ci_95": "69–88",
+   "p_value": null,
+   "n_events": null,
+   "context": "All treated patients, N = 78."
+  },
+  {
+   "description": "MRD negativity was observed in nearly all responders.",
+   "metric": "Best overall MRD-negative rate at any visit",
+   "value": "98%",
+   "ci_95": "91–100",
+   "p_value": null,
+   "n_events": null,
+   "context": "Patients with CR/CRi by investigator assessment, n = 58."
+  },
+  {
+   "description": "Some responders maintained remission without further anticancer treatment.",
+   "metric": "Ongoing remission without subsequent therapy",
+   "value": "9 patients",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "9",
+   "context": "Among 58 investigator-assessed responders at the data cutoff; no subsequent therapies, including alloSCT."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": "Brexu-cel–related TEAEs were unchanged from the preceding analysis in Phase 1 and 2 patients, N = 78. Any brexu-cel–related TEAE occurred in 35 (92) with prior blinatumomab versus 39 (98) without prior blinatumomab; 17 (100) with prior inotuzumab versus 57 (93) without prior inotuzumab; and 28 (97) with prior alloSCT versus 46 (94) without prior alloSCT. Values are n (%).",
+  "grade_3_4_events": "The reported category was worst grade ≥3, not a separate Grade 3–4 category. Brexu-cel–related TEAEs of worst grade ≥3 occurred in 33 (87) with prior blinatumomab versus 38 (95) without; 16 (94) with prior inotuzumab versus 55 (90) without; and 27 (93) with prior alloSCT versus 44 (90) without. Values are n (%).",
+  "discontinuations": null,
+  "related_deaths": "Among 17 non-PD deaths at the data cutoff, brain herniation on Day 8 was attributed to brexu-cel, and septic shock on Day 18 was attributed to both brexu-cel and lymphodepleting chemotherapy; 15 were considered unrelated to brexu-cel. Of 43 deaths in treated Phase 1 and 2 patients, 5 occurred after the preceding cutoff, and none of these 5 was attributed to brexu-cel. No new Grade 5 adverse events occurred after the preceding cutoff.",
+  "notable_adverse_events": [
+   "For the subgroup safety results, values are n (%), and subgroup denominators are: prior blinatumomab, n = 38; no prior blinatumomab, n = 40; prior inotuzumab, n = 17; no prior inotuzumab, n = 61; prior alloSCT, n = 29; no prior alloSCT, n = 49.",
+   "Brexu-cel–related TEAEs with worst grade 1 occurred in 0 (0) in each prior-treatment subgroup.",
+   "Brexu-cel–related TEAEs with worst grade 2 occurred in 2 (5) with prior blinatumomab versus 1 (3) without; 1 (6) with prior inotuzumab versus 2 (3) without; and 1 (3) with prior alloSCT versus 2 (4) without.",
+   "Brexu-cel–related TEAEs with worst grade 5 occurred in 1 (3) with prior blinatumomab versus 1 (3) without; 1 (6) with prior inotuzumab versus 1 (2) without; and 1 (3) with prior alloSCT versus 1 (2) without.",
+   "Any CRS occurred in 34 (89) with prior blinatumomab versus 38 (95) without; 16 (94) with prior inotuzumab versus 56 (92) without; and 26 (90) with prior alloSCT versus 46 (94) without.",
+   "CRS with worst grade 1 occurred in 4 (11) with prior blinatumomab versus 11 (28) without; 3 (18) with prior inotuzumab versus 12 (20) without; and 6 (21) with prior alloSCT versus 9 (18) without.",
+   "CRS with worst grade 2 occurred in 18 (47) with prior blinatumomab versus 19 (48) without; 7 (41) with prior inotuzumab versus 30 (49) without; and 15 (52) with prior alloSCT versus 22 (45) without.",
+   "CRS with worst grade ≥3 occurred in 12 (32) with prior blinatumomab versus 8 (20) without; 6 (35) with prior inotuzumab versus 14 (23) without; and 5 (17) with prior alloSCT versus 15 (31) without.",
+   "CRS with worst grade 5 occurred in 0 (0) in each prior-treatment subgroup.",
+   "Any neurological events occurred in 24 (63) with prior blinatumomab versus 29 (73) without; 13 (76) with prior inotuzumab versus 40 (66) without; and 18 (62) with prior alloSCT versus 35 (71) without.",
+   "Neurological events with worst grade 1 occurred in 4 (11) with prior blinatumomab versus 5 (13) without; 4 (24) with prior inotuzumab versus 5 (8) without; and 2 (7) with prior alloSCT versus 7 (14) without.",
+   "Neurological events with worst grade 2 occurred in 11 (29) with prior blinatumomab versus 8 (20) without; 3 (18) with prior inotuzumab versus 16 (26) without; and 8 (28) with prior alloSCT versus 11 (22) without.",
+   "Neurological events with worst grade ≥3 occurred in 9 (24) with prior blinatumomab versus 16 (40) without; 6 (35) with prior inotuzumab versus 19 (31) without; and 8 (28) with prior alloSCT versus 17 (35) without.",
+   "Neurological events with worst grade 5 occurred in 0 (0) with prior blinatumomab versus 1 (3) without; 1 (6) with prior inotuzumab versus 0 (0) without; and 0 (0) with prior alloSCT versus 1 (2) without.",
+   "No additional CRS, neurologic events, infections, or hypogammaglobulinemia of any grade were reported after the preceding cutoff.",
+   "One previously reported secondary malignancy, Grade 4 myelodysplastic syndrome, remained ongoing at the data cutoff.",
+   "In 1 patient, 2 previously reported events were reclassified from secondary malignancies to leukemic retinopathy representing the underlying B-ALL: Grade 1 and Grade 2 events, both resolved after treatment. Neither these events nor the myelodysplastic syndrome was considered related to brexu-cel by investigators.",
+   "No secondary T-cell malignancies were reported during ZUMA-3 follow-up.",
+   "The 36-month cumulative incidence of non-PD mortality was 19% (n = 15), compared with PD mortality of 35% (n = 27), in all treated patients.",
+   "The most frequent non-PD causes of death were graft versus host disease, n = 3 on Days 554, 773 and 1429; sepsis, n = 2 on Days 50 and 72; and pneumonia, n = 2 on Days 15 and 46. Among non-PD deaths, 6 occurred after subsequent alloSCT.",
+   "The 5 deaths after the preceding cutoff comprised progressive disease, n = 2 on Day 1036 and Day 1837; hypoxia with acute respiratory distress syndrome and hypotension, n = 1 on Day 778; intracranial hemorrhage attributed to relapsed ALL with thrombocytopenia and possible central nervous system involvement, n = 1 on Day 1183; and a missing cause of death, n = 1 on Day 1184. None was considered related to brexu-cel.",
+   "Among 14 responders receiving subsequent alloSCT, 6 (43%) died from non-PD events, including 2 deaths from graft versus host disease. Patients receiving subsequent alloSCT accounted for 35% of all non-PD mortality events (n = 6)."
+  ]
+ },
+ "subgroup_analyses": [
+  "All subgroup comparisons were retrospective and descriptive, with differences in subgroup sizes and baseline characteristics; no hypotheses were tested.",
+  "Among patients with prior blinatumomab, n = 38, investigator-assessed CR/CRi was 24 (63), CR was 19 (50), and CRi was 5 (13). Without prior blinatumomab, n = 40, the corresponding results were 34 (85), 30 (75), and 4 (10). Values are n (%).",
+  "Median OS was 15.9 months (95% CI: 8.3–26.0) with prior blinatumomab, n = 38, versus 47.0 months (95% CI: 18.6–NE) without prior blinatumomab, n = 40. Differences in previous treatment exposure and other baseline characteristics may have confounded this comparison.",
+  "The 36-month OS rate after prior blinatumomab was 31% (95% CI: 17–47), below the overall treated-population estimate of 46% (95% CI: 34–57).",
+  "Among patients with prior inotuzumab, n = 17, investigator-assessed CR/CRi was 11 (65), CR was 9 (53), and CRi was 2 (12). Without prior inotuzumab, n = 61, the corresponding results were 47 (77), 40 (66), and 7 (11). Values are n (%).",
+  "Median OS was 8.8 months (95% CI: 2.2–34.1) with prior inotuzumab, n = 17, versus 38.9 months (95% CI: 18.6–60.4) without prior inotuzumab, n = 61. The prior-inotuzumab subgroup had greater baseline disease burden, more previous therapies, and a small sample size.",
+  "The 36-month OS rate after prior inotuzumab was 21% (95% CI: 5–44), below the overall treated-population estimate.",
+  "Among patients with prior alloSCT, n = 29, investigator-assessed CR/CRi was 23 (79), CR was 17 (59), and CRi was 6 (21). Without prior alloSCT, n = 49, the corresponding results were 35 (71), 32 (65), and 3 (6). Values are n (%).",
+  "With extended follow-up, median OS was similar with prior alloSCT, 26.0 months (95% CI: 14.2–NE; n = 29), and without prior alloSCT, 25.6 months (95% CI: 10.9–60.4; n = 49). Earlier estimates had appeared higher in patients without prior alloSCT.",
+  "Patients with ≥4 previous therapies had a 36-month OS rate of 33% (95% CI: 11–57), lower than the overall treated-population estimate.",
+  "The authors reported that 36-month OS rates by age category and baseline BM blast percentage were generally comparable with the overall treated population.",
+  "Among Phase 1 and 2 patients aged ≥26 years, N = 63, median follow-up was 41.6 months (range, 32.7–70.3). Median OS was 26.0 months (95% CI: 15.9–60.4) in all treated patients and 47.0 months (95% CI: 25.4–NE) in investigator-assessed responders, n = 47.",
+  "Among enrolled patients aged ≥26 years, N = 81, median OS was 23.1 months (95% CI: 13.5–47.7).",
+  "In responders aged ≥26 years, n = 47, median DOR was 13.7 months (95% CI: 9.4–24.1), with censoring at subsequent therapy including alloSCT.",
+  "Among treated patients aged ≥26 years, n = 63, median RFS was 11.6 months (95% CI: 3.2–14.8), with censoring at subsequent therapy including alloSCT.",
+  "For Phase 1 and 2 patients aged ≥26 years, the best overall MRD-negative rate at any visit was 81% (95% CI: 69–90; n = 63); among responders, it was 100% (95% CI: 92–100; n = 47).",
+  "Among Phase 2 treated patients, N = 55, median follow-up was 38.8 months (range, 32.7–44.6). Median OS was 26.0 months (95% CI: 16.2–NE) overall and 38.9 months (95% CI: 25.4–NE) in investigator-assessed responders, n = 40.",
+  "Among enrolled Phase 2 patients, N = 71, median OS was 23.1 months (95% CI: 10.4–40.5).",
+  "In Phase 2 responders, n = 40, median DOR was 13.7 months (95% CI: 8.7–23.6). In all Phase 2 treated patients, n = 55, median RFS was 11.6 months (95% CI: 2.8–15.5). These analyses censored subsequent therapy including alloSCT.",
+  "The 36-month OS estimates in patients aged ≥26 years and in Phase 2 patients were reported as similar to those of the overall treated population. Subgroup median OS patterns by prior blinatumomab, prior inotuzumab, prior alloSCT, and subsequent alloSCT were also described as largely consistent in these populations.",
+  "A total of 15 patients (19%) aged ≥18 years underwent subsequent alloSCT while responding to brexu-cel: 14 had CR/CRi and 1 had partial remission.",
+  "Among the 14 CR/CRi responders proceeding to subsequent alloSCT, 10 had CR and 4 had CRi as their best response. Median intervals from brexu-cel infusion to alloSCT were 114 days (range, 78–175) in Phase 1 and 101 days (range, 60–390) in Phase 2.",
+  "In the subsequent-alloSCT comparison, median OS was 36.3 months (95% CI: 10.2–NE; n = 14) in responders receiving alloSCT versus 60.4 months (95% CI: 23.2–NE; n = 43) in responders not receiving alloSCT. The corresponding figure uses a responder population of N = 57, with median OS 47.0 months (95% CI: 23.2–NE), whereas the updated investigator-assessed responder population elsewhere in the document is n = 58.",
+  "Both responder groups in the subsequent-alloSCT analysis had numerically longer median OS than the overall treated population, but subsequent alloSCT was not associated with a survival benefit over responders without subsequent alloSCT.",
+  "At cutoff, of the 14 responders who received subsequent alloSCT, 6 remained in remission, 2 had relapsed, including 1 who died after relapse, and 6 died without relapse.",
+  "Responders receiving subsequent alloSCT had fewer previous therapies, median 2 versus 3, and lower baseline BM blast percentages than responders not receiving alloSCT. They were more frequently primary refractory, 43% versus 28%, and less frequently R/R after prior alloSCT, 7% versus 51%. These imbalances and small subgroup sizes limit conclusions about consolidative alloSCT.",
+  "Brexu-cel–related TEAEs, CRS, and neurological events were generally similar across prior-treatment subgroups. Without prior blinatumomab, Grade ≥3 CRS was numerically less frequent but Grade ≥3 neurological events were numerically more frequent. Grade ≥3 CRS was less frequent without prior inotuzumab and with prior alloSCT than in their respective comparison groups.",
+  "A previous ZUMA-3 analysis found no significant differences in median peak or infusion-to-Day 28 CAR T-cell AUC between patients with and without prior blinatumomab or inotuzumab. The authors interpreted this as suggesting that previous targeted treatment did not significantly reduce anti-CD19 T-cell expansion.",
+  "Previously reported ZUMA-3 responses to brexu-cel occurred regardless of the best response to prior blinatumomab. The authors nevertheless considered the effect of prior blinatumomab and prior response on subsequent brexu-cel efficacy unresolved."
+ ],
+ "secondary_results": [
+  "At the July 23, 2022 cutoff, median follow-up for the overall treated population was 41.6 months (range, 32.7–70.3; N = 78).",
+  "Previously reported manufacturing intervals were 13 days (IQR, 11–14) from leukapheresis to manufacturing release for Phase 2 US patients and 15 days (IQR, 14–16) from leukapheresis to delivery at the study site for Phase 1 US patients.",
+  "Previously reported bridging chemotherapy use was 96% in Phase 1 patients and 93% in Phase 2 treated patients. The most frequent agents, each used in >20%, were dexamethasone (49%), non-liposomal vincristine (37%), cytarabine (28%), and liposomal vincristine (21%); patients could receive multiple agents.",
+  "Among patients aged ≥18 years, 38 (49%) had received blinatumomab, 17 (22%) had received inotuzumab, and 29 (37%) had undergone alloSCT before brexu-cel.",
+  "Of 58 investigator-assessed CR/CRi responders, 24 relapsed, 14 underwent subsequent alloSCT, 9 remained in remission without additional therapy, 4 began new anticancer treatment while in remission, 4 died, 2 were lost to follow-up, and 1 withdrew consent.",
+  "Among the 4 responders starting new anticancer treatment while in remission, 2 were MRD-positive; 1 withdrew partial study consent and then had relapse documented by an investigator-performed bone marrow biopsy before starting treatment; and 1 started treatment before formal relapse because clonoSEQ® showed increasing MRD. The Figure 1 caption instead describes the latter 2 patients together as having relapse identified by investigator-performed bone marrow biopsy.",
+  "The 4 deaths listed in the overall CR/CRi responder disposition were attributed to progressive disease, graft versus host disease, COVID-19, and a missing cause of death, n = 1 each.",
+  "Of 58 investigator-assessed responders, 14 were Ph+ at baseline, and 4 (29%) began TKI therapy without censoring, as permitted by the protocol. Subsequently, 1 died without relapse, 1 relapsed and died, 1 underwent alloSCT shortly after starting TKI and was censored at the last disease assessment before TKI initiation, and 1 remained in remission without additional therapy at cutoff.",
+  "In the pharmacokinetic analysis, evaluable patients with ongoing remission, n = 7, had a median peak anti-CD19 CAR T-cell level of 62.97 cells/μL (range, 21.89–83.99) and median AUC0-28 of 698.13 cells/μL×days (range, 185.75–1122.59).",
+  "Evaluable patients who relapsed or died after remission, n = 19, had a median peak anti-CD19 CAR T-cell level of 23.26 cells/μL (range, 2.18–322.24) and median AUC0-28 of 263.13 cells/μL×days (range, 15.29–2624.52).",
+  "Evaluable non-responders, n = 18, had a median peak anti-CD19 CAR T-cell level of 2.45 cells/μL (range, 0.00–183.50) and median AUC0-28 of 32.08 cells/μL×days (range, 0.00–642.25).",
+  "Table 3 reports the pharmacokinetic results at a different precision. For ongoing CR/CRi, n = 9 with 7 evaluable, median AUC0-28 was 698.1 cells/μL×days (range, 185.8–1122.6) and median peak was 63.0 cells/μL (range, 21.9–84.0). For the relapsed category, n = 23 with 19 evaluable, corresponding values were 263.1 cells/μL×days (range, 15.3–2624.5) and 23.3 cells/μL (range, 2.2–322.2). For Non-CR/CRi, n = 21 with 18 evaluable, corresponding values were 32.1 cells/μL×days (range, 0–642.3) and 2.5 cells/μL (range, 0–183.5).",
+  "For pharmacokinetic outcome grouping, the relapsed category included patients who achieved CR/CRi and then relapsed or died. Patients undergoing alloSCT, starting new anticancer treatment, withdrawing consent, or becoming lost to follow-up by cutoff were excluded from this assessment.",
+  "Peak and AUC0-28 anti-CD19 CAR T-cell levels were higher in ongoing responders than in patients who relapsed or died after remission and in non-responders; no significance test was reported for these comparisons.",
+  "Among 9 Phase 1 and 2 patients with ongoing remission, 8 were evaluable for B cell recovery. Full B cell recovery occurred in 7 of 8 at 6 months after infusion and in all 8 by Year 1, when anti-CD19 CAR T cells were undetectable.",
+  "For comparison with the updated analysis, the prior 2-year ZUMA-3 report found median OS of 25.4 months (95% CI: 16.2–NE) in all treated patients and 47.0 months (95% CI: 23.2–NE) in responders, n = 57.",
+  "Earlier ZUMA-3 analyses reported generally consistent outcomes across baseline BM blast categories, although patients with >75% BM blasts had numerically lower CR/CRi rates and median OS.",
+  "External real-world reports cited by the authors described high CR/CRi rates and OS rates at 6 months or 1 year after brexu-cel regardless of prior blinatumomab. One cited real-world study reported lower 1-year OS in patients who had not responded to prior blinatumomab than in prior responders or blinatumomab-naive patients.",
+  "In 2 other cited CAR T-cell studies in R/R B-ALL, treatment-related mortality after consolidative alloSCT was 29–35%; those studies also had small alloSCT samples, n = 17–21."
+ ],
+ "document_sections": [
+  {
+   "heading": null,
+   "content": "Brexucabtagene autoleucel (brexu-cel), an autologous anti-CD19 CAR T-cell therapy, is approved for adults with relapsed/refractory (R/R) B-cell acute lymphoblastic leukemia (B-ALL) aged ≥18 years in the US and ≥26 years in the EU. The earlier 2-year ZUMA-3 analysis of 78 patients reported an overall complete remission (CR)/CR with incomplete hematologic recovery (CRi) rate of 73%, a CR rate of 60%, and median overall survival (OS) of 25.4 months. This report updates outcomes after >3 years of median follow-up. At July 23, 2022, median follow-up was 41.6 months for all patients (N = 78). The abstract gives median OS (95% CI) as 25.6 months (1.247.0; N = 78), whereas the Results section reports the interval as 16.2–47.0. Responders (n = 58) had median OS of 38.9 months (25.4–not estimable), and 9 patients remained in remission without subsequent therapies. Since the previous cutoff, 5 deaths occurred, none considered related to brexu-cel. Benefits persisted across age groups, prior treatment categories, and subsequent allogeneic stem cell transplantation (alloSCT) status. Among responders, subsequent alloSCT was not associated with a survival advantage over no subsequent alloSCT. Long-term ZUMA-3 follow-up identified no secondary T-cell malignancies."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "Targeted therapies have improved outcomes in adults with R/R B-ALL. The cited studies reported overall CR/CRi rates of 44% with blinatumomab and 74% with inotuzumab. Nevertheless, long-term survival remained poor: median OS was < 8 months after these treatments, with median follow-up of 11.7 months for blinatumomab and 29.6 months for inotuzumab. Patients achieving remission with salvage treatment may undergo consolidative allogeneic hematopoietic stem cell transplant (alloSCT), which can be curative for some patients with B-ALL. Its use is constrained by serious toxicity, including graft-versus-host disease, and by difficulty finding matched donors promptly. Fewer than half of patients receiving inotuzumab in INO-VATE or blinatumomab in TOWER subsequently underwent potentially curative alloSCT. Additional salvage options with curative potential are therefore needed. Approved CD19-directed chimeric antigen receptor (CAR) T-cell therapies have improved median OS in this setting. These include tisagenlecleucel, approved in the United States and European Union for patients aged <26 years, and brexucabtagene autoleucel, approved for patients aged ≥18 years in the US and ≥26 years in the EU. Another anti-CD19 CAR T-cell therapy, obecabtagene autoleucel, is under investigation in adults with R/R B-ALL. In the multicenter, single-arm, Phase 1/2 ZUMA-3 study, patients receiving brexu-cel at the pivotal dose of 1 ×106 CAR T cells/kg (N = 78) had a CR/CRi rate of 73% and CR rate of 60%. At 2 years, median OS was 25.4 months (95% confidence interval [CI]: 16.2–not estimable [NE]) in all treated patients and 47.0 months (95% CI: 23.2–NE) in responders (n = 57). Outcomes across baseline bone marrow (BM) blast percentages were generally consistent with the overall cohort, although patients with >75% BM blasts had numerically lower CR/CRi rates and median OS. A previous post hoc analysis after 2 years suggested benefit irrespective of prior treatment or subsequent alloSCT. Survival nevertheless appeared numerically higher with fewer previous treatment lines and without prior blinatumomab or inotuzumab; small subgroup sizes and unmatched baseline characteristics may have influenced those observations. The present report describes outcomes after 3 years in all treated patients and those aged ≥26 years, corresponding to the EU population, and updates subgroups defined by prior blinatumomab, inotuzumab, or alloSCT and by subsequent alloSCT among responders."
+  },
+  {
+   "heading": "METHODS Study design and patients",
+   "content": "The complete ZUMA-3 methodology was published previously. ZUMA-3 was a single-arm, multicenter, Phase 1/2 trial registered as NCT02614066. Eligible participants were aged ≥18 years and had R/R B-ALL with >5% blasts in the BM. Previous alloSCT was permitted when performed ≥100 days before enrollment, provided immunosuppressive medication had been stopped ≥4 weeks before enrollment. Patients previously treated with blinatumomab could participate if CD19 tumor expression was documented in BM or circulating blasts after completion of the preceding treatment line. When expression was quantified, inclusion required ≥90% CD19-positive blasts. Each site's institutional review board or independent ethics committee approved the protocol. All participants gave written informed consent, and conduct followed the principles of the Declaration of Helsinki."
+  },
+  {
+   "heading": "Procedures",
+   "content": "Participants underwent leukapheresis followed by conditioning chemotherapy comprising intravenous fludarabine 25 mg/m2 on days −4, −3, and −2 and intravenous cyclophosphamide 900 mg/m2 on day −2. A single brexu-cel infusion was then administered on Day 0 at a target dose of 1 × 106 CAR T cells/kg. Consolidative alloSCT after brexu-cel was allowed at the treating physician's discretion, but its use was not defined by the protocol."
+  },
+  {
+   "heading": "Outcomes",
+   "content": "The primary ZUMA-3 endpoint was the overall CR/CRi rate assessed by independent review. Secondary endpoints comprised investigator-assessed overall CR/CRi rate, duration of remission (DOR), relapse-free survival (RFS), OS, alloSCT rate, and safety. Patients without CR/CRi by the cutoff were assigned an RFS event at day 0. For DOR and RFS, patients receiving subsequent anticancer treatment, including alloSCT, were censored. Philadelphia chromosome-positive [Ph+] patients achieving CR could start maintenance tyrosine kinase inhibitor [TKI] therapy 2 months after infusion without censoring for subsequent therapy. Long-term follow-up began after the month 3 visit. Survival and, when applicable, disease status were evaluated every 3 months through month 18 and every 6 months thereafter through month 60. Independent disease review continued through month 24 or progression. After month 24, patients without progression underwent investigator disease assessment according to standard care. To incorporate the latest disease assessments, this analysis reports remission rates, DOR, and RFS by investigator review. Blood CAR T-cell levels were an exploratory translational endpoint. Additional analyses addressed outcomes among responders receiving subsequent alloSCT, cumulative incidences of progressive-disease (PD) and non-PD mortality, and causes of non-PD mortality."
+  },
+  {
+   "heading": "Statistical analyses",
+   "content": "Updated endpoints were evaluated in Phase 2-treated patients aged ≥18 years and in pooled Phase 1 and 2 patients, including those aged ≥26 years, who received the pivotal dose of 1 × 106 CAR T cells/kg. OS was also analyzed in all enrolled patients. Exploratory post hoc efficacy and safety analyses compared patients with and without prior blinatumomab, inotuzumab, and/or alloSCT. Additional post hoc analyses examined subsequent alloSCT status. These retrospective subgroup comparisons had inherent differences in sample size and baseline characteristics. No hypotheses were tested; subgroup results were descriptive only. Time-to-event outcomes were estimated using the Kaplan–Meier method."
+  },
+  {
+   "heading": "RESULTS Patients",
+   "content": "Manufacturing results for Phase 1 and Phase 2 had been reported previously. Among Phase 2 US patients, median time from leukapheresis to brexu-cel manufacturing release was 13 days (interquartile range [IQR], 11–14). Among Phase 1 US patients, median time from leukapheresis to delivery at the study site was 15 days (IQR, 14–16). At July 23, 2022, median follow-up was 41.6 months (range, 32.7–70.3; N = 78) for all treated patients, 41.6 months (range, 32.7–70.3; N = 63) for Phase 1 and 2 patients aged ≥26 years, and 38.8 months (range, 32.7–44.6; N = 55) for all Phase 2 patients. Previously published baseline characteristics were broadly similar across these populations. In all treated patients, median age was 42.5 years (range, 18–84), median number of prior therapies was 2 (range, 1–8), 72% had >25% BM blasts at baseline, 22% were Ph+, and 72% had Eastern Cooperative Oncology Group performance status (ECOG PS) 1. Among Phase 1 and 2 patients aged ≥26 years, median age was 47 years (range, 26–84), median number of prior therapies was 2 (range, 1–8), 67% had >25% baseline BM blasts, 25% were Ph+, and 71% had ECOG PS 1. In treated Phase 2 patients (N = 55), median age was 40 years (range, 19-84), median number of prior therapies was 2 (range, 1–8), 73% had >25% baseline BM blasts, 26% were Ph+, and 71% had ECOG PS 1. As reported previously, bridging chemotherapy was given before brexu-cel to 96% of Phase 1 patients and 93% of treated Phase 2 patients. The most frequently used agents, each administered to >20%, were dexamethasone (49%), non-liposomal vincristine (37%), cytarabine (28%), and liposomal vincristine (21%); patients could receive multiple bridging agents. Among patients aged ≥18 years, 38 (49%) had prior blinatumomab, 17 (22%) prior inotuzumab, and 29 (37%) prior alloSCT. Subsequent alloSCT during response after brexu-cel was performed in 15 patients (19%) aged ≥18 years: 14 had CR/CRi and 1 had partial remission. Table 1 presents investigator-assessed remission outcomes and median OS for all treated patients and subgroups defined by prior blinatumomab, inotuzumab, or alloSCT. Previously reported baseline comparisons showed a median of 3 prior therapies with prior blinatumomab versus 2 without it, and numerically higher baseline BM blasts of 70% versus 54%. Prior inotuzumab was likewise associated with more previous therapies (median 3 vs 2) and higher baseline BM blasts (76% vs 52%). Patients with prior alloSCT had more prior therapies than those without it (median 3 vs 2), but similar baseline BM blast percentages. Previously reported comparisons among responders aged ≥18 years showed that patients proceeding to subsequent alloSCT had fewer prior therapies (median 2 vs 3) and lower baseline BM blasts than those not proceeding to alloSCT. Subsequent alloSCT recipients were more often primary refractory (43% vs 28%) and less often R/R after prior alloSCT (7% vs 51%)."
+  },
+  {
+   "heading": "Efficacy update",
+   "content": "Investigator-assessed overall CR/CRi and CR rates in all treated patients (N = 78) were 74% and 63%, respectively, consistent with the primary analysis. Median DOR, censoring at subsequent therapy including alloSCT but not maintenance TKI therapy, was 14.6 months (n = 58; 95% CI, 9.4–23.6). Among the 58 patients with CR/CRi, 24 relapsed, 14 underwent subsequent alloSCT, and 9 remained in remission without additional treatment. Another 4 started new anticancer therapy during remission: 2 were minimal residual disease (MRD)-positive; 1 withdrew partial study consent and subsequently had relapse identified by an investigator-performed bone marrow biopsy before new therapy; and 1 began treatment before formal relapse because clonoSEQ® showed increasing MRD. In addition, 4 died, with n = 1 each attributed to progressive disease, graft versus host disease, COVID-19, and missing cause of death; 2 were lost to follow-up; and 1 had withdrawn consent at cutoff. Of the 58 investigator-assessed CR/CRi patients, 14 were Ph+ at baseline. Among these, 4 patients (29%) initiated TKI therapy without censoring, as allowed by protocol. Subsequently, 1 died without relapse, 1 relapsed and died, 1 underwent alloSCT shortly after starting TKI and was censored at the last disease assessment before TKI initiation according to protocol, and 1 remained in remission without additional therapy at cutoff. In responders aged ≥26 years (n = 47), median DOR with censoring at subsequent treatment including alloSCT was 13.7 months (95% CI: 9.4–24.1). Phase 2 responders (n = 40) had median DOR of 13.7 months (95% CI: 8.7–23.6). In keeping with earlier Phase 2 findings, the best overall MRD-negative rate at any visit was 79% (95% CI: 69–88; N = 78) in all treated patients and 98% (95% CI: 91–100; n = 58) among responders. In Phase 1 and 2 patients aged ≥26 years, the corresponding rates were 81% (95% CI: 69–90; n = 63) overall and 100% (95% CI: 92–100; n = 47) among responders. Median RFS with censoring at subsequent treatment including alloSCT was 11.6 months (N = 78; 95% CI: 6.0–15.5) in all treated patients. Among patients aged ≥26 years, median RFS under the same censoring approach was 11.6 months (n = 63; 95% CI: 3.2–14.8)."
+  },
+  {
+   "heading": "Fig. 1 Outcomes of Phase 1 and 2 responders by investigator review.",
+   "content": "The figure tracks investigator-assessed outcomes from the treated Phase 1 and 2 population through response, subsequent treatment, remission, relapse, and death. Its annotation attributes initiation of subsequent therapy to MRD+ in 2 patients and investigator bone marrow biopsy-confirmed relapse in 2 patients. This differs from the accompanying efficacy narrative, which describes 1 of the latter patients as starting therapy before formal relapse because clonoSEQ® showed rising MRD."
+  },
+  {
+   "heading": "Efficacy update",
+   "content": "In Phase 2 patients, median RFS with censoring at subsequent therapy including alloSCT was 11.6 months (n = 55; 95% CI: 2.8–15.5). Median OS was 25.6 months (95% CI: 16.2–47.0) among all treated patients (n = 78) and 38.9 months (95% CI: 25.4–NE) among investigator-assessed responders (n = 58). On or after the cutoff, 28 patients were alive (36%), including 26 responders. Among treated patients aged ≥26 years (n = 63), median OS was 26.0 months (95% CI: 15.9–60.4); among responders in this age group (n = 47), it was 47.0 months (95% CI: 25.4–NE). Treated Phase 2 patients (n = 55) had median OS of 26.0 months (95% CI: 16.2–NE), and their investigator-assessed responders (n = 40) had median OS of 38.9 months (95% CI: 25.4–NE). Among all patients enrolled at the pivotal dose, median OS was 23.1 months (95% CI, 14.4–40.2) for Phase 1 and 2 patients aged ≥18 years (N = 99), 23.1 months (95% CI, 13.5–47.7) for those aged ≥26 years (N = 81), and 23.1 months (95% CI, 10.4–40.5) for Phase 2 patients (N = 71)."
+  },
+  {
+   "heading": "Cumulative incidence of cause-specific mortality",
+   "content": "Among all treated patients, the 36-month cumulative incidence of non-PD mortality was 19% (n = 15), and that of PD mortality was 35% (n = 27). By cutoff, 17 patients had died from non-PD causes. One death, from brain herniation on Day 8, was attributed to brexu-cel; another, from septic shock on Day 18, was attributed to both brexu-cel and lymphodepleting chemotherapy. The other 15 deaths were considered unrelated to brexu-cel. The most frequent non-PD causes were graft versus host disease (n = 3; Days 554, 773 and 1429), sepsis (n = 2; Days 50 and 72), and pneumonia (n = 2; Days 15 and 46). Among non-PD deaths, 6 occurred in patients who had received subsequent alloSCT."
+  },
+  {
+   "heading": "Survival update in key subgroups",
+   "content": "As in earlier reports, median OS was 15.9 months (95% CI: 8.3–26.0) in patients with prior blinatumomab (n = 38) and 47.0 months (95% CI: 18.6–NE) in those without prior blinatumomab (n = 40). Differences in previous treatment counts and other baseline characteristics may have confounded this comparison. Findings by prior inotuzumab remained consistent with earlier reports: median OS was 8.8 months (95% CI: 2.2–34.1) with prior exposure (n = 17) and 38.9 months (95% CI: 18.6–60.4) without it (n = 61). With extended follow-up, median OS was similar in patients with prior alloSCT, at 26.0 months (n = 29; 95% CI, 14.2–NE), and those without prior alloSCT, at 25.6 months (n = 49; 95% CI: 10.9–60.4). Earlier estimates had appeared higher in patients without prior alloSCT. Most key subgroups had 36-month OS rates broadly comparable to the overall rate of 46% (95% CI: 34–57). Rates by baseline BM blast percentage and age category were also similar to the overall population. Lower 36-month OS was observed with prior blinatumomab, at 31% (95% CI, 17–47), prior inotuzumab, at 21% (95% CI, 5–44), and ≥4 prior therapies, at 33% (95% CI, 11–57). The 36-month OS rates in patients aged ≥26 years and in Phase 2 patients resembled those in the overall treated population."
+  },
+  {
+   "heading": "Fig. 2 Overall survival, and cumulative incidence of cause-specific mortality among Phase 1 and 2 treated patients.",
+   "content": "Panel A displays Kaplan–Meier OS estimates for patients with and without CR/CRi, all treated patients, and all enrolled patients, together with numbers at risk and censoring information. Patients without CR/CRi (n=20) had median OS of 2.4 months (95% CI: 1.5-8.2). Panel B displays cumulative incidence functions for PD-related and non-PD mortality."
+  },
+  {
+   "heading": "Outcomes after subsequent alloSCT",
+   "content": "As previously reported, 14 patients achieving CR/CRi underwent subsequent alloSCT while still in remission after brexu-cel. Their best response was CR in 10 and CRi in 4. Median time from brexu-cel infusion to transplantation was 114 days (range, 78–175) for Phase 1 patients and 101 days (range, 60–390) for Phase 2 patients. As expected and consistent with the 2-year cutoff, responders undergoing subsequent alloSCT (n = 14) and responders not undergoing subsequent alloSCT (n = 43) had numerically longer median OS than the overall population. However, the subsequent alloSCT group appeared to derive less benefit: median OS was 36.3 months (95% CI: 10.2–NE; n = 14), compared with 60.4 months (95% CI: 23.2–NE; n = 43) without subsequent alloSCT. Among the 14 transplanted responders, 6 remained in remission at cutoff, 2 relapsed, including 1 who died after relapse, and 6 died without relapse. Median OS patterns across prior blinatumomab, prior inotuzumab, prior alloSCT, and subsequent alloSCT subgroups were broadly consistent in Phase 1 and 2 patients aged ≥26 years and in Phase 2 patients."
+  },
+  {
+   "heading": null,
+   "content": "The survival figure compares OS according to prior blinatumomab, prior inotuzumab, prior alloSCT, and subsequent alloSCT. Its displayed summaries reiterate the median OS estimates for prior-treatment subgroups and the overall treated population. The accompanying risk displays provide patient counts and censoring information over follow-up."
+  },
+  {
+   "heading": "Fig. 3 Overall survival in Phase 1 and 2 treated patients by prior therapy or subsequent alloSCT.",
+   "content": "The figure presents Kaplan–Meier OS estimates for Phase 1 and 2 treated patients according to prior blinatumomab, prior inotuzumab, prior alloSCT, and subsequent alloSCT. In the subsequent alloSCT comparison, median OS (95% CI), in months, was 36.3 (10.2-NE) for patients receiving subsequent alloSCT (n=14), 60.4 (23.2-NE) for those without subsequent alloSCT (n=43), and 47.0 (23.2-NE) for all patients with CR/CRi in that comparison (N=57). The figure also displays patients at risk and censoring over time."
+  },
+  {
+   "heading": "Safety update",
+   "content": "After 3 years of follow-up, ZUMA-3 safety findings remained broadly aligned with earlier reports. Brexu-cel–related treatment-emergent adverse events (TEAEs) had not changed, and no Grade 5 adverse events had occurred since the preceding data cutoff among Phase 1 and 2 patients (N = 78). There were no newly reported cases of cytokine release syndrome (CRS), neurologic events, infections, or hypogammaglobulinemia of any grade during that interval. As previously reported, one patient had an ongoing secondary malignancy of Grade 4 myelodysplastic syndrome at cutoff. Another patient had 2 events previously classified as secondary malignancies: Grade 1 and 2 leukemic retinopathy, both resolving with treatment. These were subsequently reclassified as manifestations of the underlying B-ALL or leukemia rather than secondary malignancies. None of these events were T-cell malignancies or considered brexu-cel–related by investigators. Across prior-treatment subgroups, brexu-cel–related TEAEs, CRS, and neurologic events were generally similar. Relative to patients previously exposed to blinatumomab, those without prior blinatumomab had numerically less Grade ≥3 CRS but numerically more Grade ≥3 neurologic events. Grade ≥3 CRS was also less frequent in patients without prior inotuzumab and in those with prior alloSCT than in their respective comparison groups. Table 2 summarizes these subgroup safety findings. Among the 43 Phase 1 and 2 treated patients who died, 5 deaths occurred after the preceding cutoff. Causes were progressive disease (n = 2; Day 1036 and Day 1837), hypoxia with acute respiratory distress syndrome and accompanying hypotension (n = 1; Day 778), intracranial hemorrhage attributed to relapsed ALL with thrombocytopenia and possible central nervous system involvement (n = 1; Day 1183), and an unavailable cause of death (n = 1; Day 1184). None of these 5 deaths was judged brexu-cel–related."
+  },
+  {
+   "heading": "Pharmacokinetics update",
+   "content": "As in earlier ZUMA-3 analyses, evaluable pooled Phase 1 and 2 patients with ongoing remission had higher median peak anti-CD19 CAR T-cell levels and median area under the curve from Day 0 to Day 28 (AUC0‑28) than patients who relapsed or died after remission and patients who did not respond. In the ongoing-remission group (n = 7), median peak was 62.97 cells/μL [range, 21.89–83.99] and median AUC0-28 was 698.13 cells/μL×days [range, 185.75–1122.59]. Among patients who relapsed or died after remission (n = 19), median peak was 23.26 cells/μL [range, 2.18–322.24] and median AUC0-28 was 263.13 cells/μL×days [range, 15.29–2624.52]. Non-responders (n = 18) had a median peak of 2.45 cells/μL [range, 0.00–183.50] and median AUC0-28 of 32.08 cells/μL×days [range, 0.00–642.25]. Table 3 presents these measurements by remission status. Patients who had undergone alloSCT, begun another anticancer therapy, withdrawn consent, or been lost to follow-up by cutoff were excluded from this analysis. Consistent with previously reported Phase 2 findings, B cell recovery could be assessed in 8 of the 9 Phase 1 and 2 patients with ongoing remission. At 6 months after infusion, 7 of 8 had complete B cell recovery. By Year 1, all 8 evaluable patients had complete B cell recovery, without detectable anti-CD19 CAR T cells."
+  },
+  {
+   "heading": "DISCUSSION",
+   "content": "With 3.5 years of median follow-up in ZUMA-3, benefit from brexu-cel persisted. Median OS was almost 4 years among 58 responders, including 9 patients who remained in remission without subsequent therapy or alloSCT at cutoff. Responders continued to show a high overall MRD-negative rate of 98%. Earlier studies in adults with B-ALL have associated MRD negativity with longer OS. Across key subgroups, 36-month OS rates and median OS were generally comparable, although patients previously treated with blinatumomab or inotuzumab had numerically lower rates and medians than the overall population. Figure 4 presents Kaplan–Meier OS estimates at Month 36 across key subgroups. As discussed in an earlier analysis, subgroup differences may reflect confounding from baseline characteristics, including prior-treatment burden, and small sample sizes. Patients previously exposed to blinatumomab had higher baseline disease burden, with 70% vs 54% BM blasts, and more previous therapies, with median 3 vs 2, than those without prior blinatumomab. Patients previously treated with inotuzumab likewise had greater disease burden and more prior therapies than those without that exposure; the prior-inotuzumab subgroup was also small (n = 17). Recent real-world brexu-cel reports described high CR/CRi rates and OS rates at 6 months or 1 year irrespective of prior blinatumomab exposure. In one real-world study, however, patients who had not responded to prior blinatumomab had lower 1-year OS after brexu-cel than patients who had responded to blinatumomab or were blinatumomab-naive. Earlier ZUMA-3 findings showed brexu-cel responses regardless of the best response to prior blinatumomab. Further studies are therefore needed to clarify how previous blinatumomab exposure and response influence brexu-cel efficacy. Nevertheless, some previously exposed patients in both ZUMA-3 and the real-world analysis obtained significant benefit from subsequent brexu-cel. Responders without subsequent alloSCT (n= 43) had numerically longer median OS than responders receiving subsequent alloSCT, suggesting that a response to brexu-cel may support long-term survival irrespective of alloSCT consolidation. The comparison groups were not balanced at baseline. Responders without subsequent alloSCT had numerically more prior therapies, higher median baseline BM blasts, and a greater likelihood of prior alloSCT than responders receiving subsequent alloSCT. Figure 5 depicts long-term outcomes in responders who underwent subsequent alloSCT without additional therapies since brexu-cel. Among responders receiving subsequent alloSCT, 6 of 14 (43%) died from non-PD events, including 2 deaths from graft versus host disease. Patients receiving subsequent alloSCT accounted for 35% of all non-PD mortality events (n = 6). In 2 other studies of CAR T-cell therapy for R/R B-ALL, treatment-related mortality after consolidative alloSCT was high at 29–35%, although those studies also involved small samples (n = 17–21). Small subgroup sizes and unbalanced characteristics prevent a full assessment of the risks and benefits of consolidative alloSCT after brexu-cel in ZUMA-3. Nonetheless, median OS of ~5 years among responders without subsequent alloSCT demonstrates that prolonged remissions can occur without that procedure. Larger studies are supported to evaluate the risks and benefits of alloSCT consolidation after CAR T-cell therapy in R/R ALL. No new safety signals or new AEs of interest emerged after the preceding cutoff. This finding is consistent with a single brexu-cel administration and with long-term observations for other CAR T-cell therapies. None of the 5 deaths since the earlier analysis was attributed to brexu-cel. Safety was generally similar across subgroups, although patients without previous blinatumomab or inotuzumab and those with prior alloSCT had fewer Grade ≥3 CRS events. Lower baseline disease burden and fewer prior therapies in these groups may explain this pattern compared with patients previously treated with blinatumomab or inotuzumab and those without prior alloSCT. Conversely, Grade ≥3 NEs were more frequent without prior blinatumomab for reasons that remain uncertain. Baseline and prior-treatment differences limit interpretation, and additional research is needed to clarify how earlier therapies affect adverse events after brexu-cel. Because EU approval is restricted to patients aged ≥26 years with R/R B-ALL, this follow-up assessed efficacy and safety in patients ≥26 years (n = 63). Their outcomes were comparable to the overall ZUMA-3 population, suggesting benefit regardless of age. Median peak CAR T-cell levels were higher in ongoing responders than in patients who relapsed or did not respond, as in previous reports. These measurements may therefore provide an early indication of remission durability. B-cell recovery together with undetectable CAR T cells in ongoing responders suggests, as previously proposed, that persistent circulating CAR T cells are not required to maintain remission after brexu-cel. An earlier analysis compared median peak CAR T-cell levels and area under the curve from infusion to Day 28 according to prior blinatumomab or inotuzumab exposure. Neither measure differed significantly by exposure to either therapy, suggesting that these previous targeted therapies did not significantly reduce anti-CD19 T-cell expansion after brexu-cel. Declared limitations are the single-arm ZUMA-3 design, small numbers in some subgroups, limited independent remission review after 24 months, and unmatched baseline characteristics between corresponding subgroups. With almost 3.5 years of median follow-up, the updated findings support continuing benefit from brexu-cel in adults with R/R B-ALL, including responders who did not receive subsequent alloSCT. At cutoff, investigator assessment identified 9 patients with ongoing remission without subsequent therapies, including alloSCT, suggesting that brexu-cel can yield prolonged remissions that extend survival. Durable efficacy was observed across key subgroups, although survival appeared better without prior blinatumomab or inotuzumab. Small subgroup sizes and unmatched baseline characteristics may have contributed to these differences. No new safety signals were identified, and no secondary T-cell malignancies had been reported at any time in ZUMA-3."
+  },
+  {
+   "heading": "Table 2. Summary of brexu‑cel–related adverse events, cytokine release syndrome, and neurologic events in phase 1 and 2 patients by prior blinatumomab, inotuzumab, and alloSCT.",
+   "content": "The table summarizes the frequencies and worst grades of brexu-cel–related TEAEs, CRS, and neurologic events in Phase 1 and 2 patients with or without previous blinatumomab, inotuzumab, or alloSCT. CRS grading follows the revised system proposed by Lee and colleagues. Neurologic events are identified using modified criteria proposed by Topp and colleagues."
+  },
+  {
+   "heading": "Table 3. Peak and AUC0-28 anti-CD19 CAR T-cell levels by remission status in pooled Phase 1 and 2 patients.",
+   "content": "The table compares peak and AUC0-28 anti-CD19 CAR T-cell measurements across pooled Phase 1 and 2 patients according to remission status, presenting evaluable sample sizes, medians, and ranges. Ongoing CR/CRi means CR or CRi remains present at the analysis cutoff. The relapsed category includes patients whose best response was CR or CRi but who subsequently relapsed or died by cutoff. Non-CR/CRi includes patients who had achieved neither response by cutoff. Patients who had undergone allogeneic stem cell transplantation, initiated new anticancer therapy, withdrawn consent, or been lost to follow-up by cutoff are excluded from the ongoing outcome assessment."
+  },
+  {
+   "heading": "DISCUSSION",
+   "content": "Further studies are needed to fully establish the effects of prior and subsequent therapies in patients with R/R B-ALL treated with brexu-cel."
+  }
+ ],
+ "key_numeric_data": [
+  {
+   "parameter": "Confidence level for the interval accompanying median overall survival",
+   "value": "95%",
+   "context": "Efficacy outcomes in all treated patients, including subgroups defined by previous blinatumomab, inotuzumab, or alloSCT."
+  },
+  {
+   "parameter": "Time threshold defining the first-relapse subgroup",
+   "value": "12 months",
+   "context": "Month 36 overall survival analysis in Phase 1 and 2 treated patients, grouped by whether their first relapse occurred within this interval."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

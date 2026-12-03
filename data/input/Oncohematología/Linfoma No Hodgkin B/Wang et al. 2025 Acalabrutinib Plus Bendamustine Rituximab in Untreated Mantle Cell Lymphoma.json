@@ -1,0 +1,3734 @@
+{
+ "title": "Acalabrutinib Plus Bendamustine-Rituximab in Untreated Mantle Cell Lymphoma",
+ "authors": [
+  "Michael Wang",
+  "David Salek",
+  "David Belada",
+  "Yuqin Song",
+  "Wojciech Jurczak",
+  "Brad S. Kahl",
+  "Jonas Paludo",
+  "Michael P. Chu",
+  "Iryna Kryachok",
+  "Laura Fogliatto",
+  "Chan Y. Cheah",
+  "Marta Morawska",
+  "Juan-Manuel Sancho",
+  "Yufu Li",
+  "Caterina Patti",
+  "Cecily Forsyth",
+  "Jingyang Zhang",
+  "Robin Lesley",
+  "Safaa Ramadan",
+  "Simon Rule",
+  "Martin Dreyling"
+ ],
+ "journal": "Journal of Clinical Oncology",
+ "year": 2025,
+ "doi": "10.1200/JCO-25-00690",
+ "trial_registration": "NCT02972840",
+ "article_type": "rct",
+ "article_subtype": "Phase III multicenter randomized trial with double blinding and placebo control",
+ "medical_specialty": "Hematologic oncology",
+ "keywords": [],
+ "language": "en",
+ "condition_or_topic": "First-line treatment of mantle cell lymphoma (MCL) in older patients.",
+ "clinical_background": "MCL is an aggressive B-cell lymphoma that remains incurable. Chemoimmunotherapy, generally followed by autologous stem-cell transplant, has been standard treatment for younger, fit patients, yielding high response rates and prolonged progression-free survival (PFS). Older or frailer patients tolerate dose-intensive treatment poorly because of toxicity, and bendamustine-rituximab is a standard option for these populations. Bruton tyrosine kinase inhibitors (BTKis) have shown activity in relapsed/refractory MCL, with favorable efficacy when introduced earlier in treatment, prompting investigation of first-line combinations in older patients. In SHINE, adding ibrutinib to bendamustine-rituximab prolonged PFS without improving overall survival (OS), likely because of increased deaths associated with ibrutinib-related toxicity. Acalabrutinib is a second-generation covalent BTKi with greater BTK specificity than ibrutinib. A prospective head-to-head trial in chronic lymphocytic leukemia found better safety with acalabrutinib, including less cardiovascular toxicity. A phase Ib study of acalabrutinib plus bendamustine-rituximab in untreated or relapsed/refractory MCL reported durable responses and tolerable toxicity, supporting evaluation of this combination in older patients with untreated MCL.",
+ "objectives": [
+  "Determine whether adding acalabrutinib to bendamustine-rituximab improves PFS assessed by an independent review committee compared with placebo plus bendamustine-rituximab in older patients with previously untreated MCL; this was the primary end point.",
+  "Evaluate overall response rate, OS, and safety as secondary end points."
+ ],
+ "clinical_question": "In patients 65 years or older with previously untreated MCL, does acalabrutinib plus bendamustine-rituximab, followed by rituximab maintenance in responding patients, improve independently assessed PFS compared with placebo plus the same induction and maintenance treatment, and what are its effects on overall response rate, OS, and safety?",
+ "study_design": "ECHO (NCT02972840) was a randomized, multicenter, double-blind, placebo-controlled, phase III trial. Allocation to acalabrutinib or placebo was 1:1 and concealed from patients and investigators. Randomization was stratified by geographic region (North America, Western Europe, other) and simplified MCL International Prognostic Index score (low [0-3], intermediate [4-5], or high risk [6-11]). An independent data monitoring committee reviewed interim efficacy and overall safety. Each participating site's Institutional Review Board and Independent Ethics Committee approved the protocol, and all participants gave written informed consent.",
+ "population": {
+  "description": "Patients with previously untreated MCL aged 65 years or older. From April 2017 to March 2023, 598 patients were randomized, with 299 assigned to each arm. The median age was 71 years (range, 65-86). Each arm included 297 patients who received study treatment and contributed to the safety analysis.",
+  "inclusion_criteria": [
+   "Age 65 years or older.",
+   "Pathologically established MCL requiring treatment.",
+   "No prior systemic anticancer therapy.",
+   "Adequate organ function.",
+   "Disease measurable by radiologic assessment.",
+   "Eastern Cooperative Oncology Group performance status of 2 or less."
+  ],
+  "exclusion_criteria": [
+   "History of a previous malignancy.",
+   "Planned stem-cell transplant.",
+   "Evidence of CNS involvement.",
+   "Significant cardiovascular disease.",
+   "Concurrent treatment with warfarin or equivalent vitamin K antagonists, or strong CYP3A inhibitors or inducers."
+  ],
+  "n_patients": 598,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [
+  "Acalabrutinib 100 mg twice daily, initiated alongside bendamustine-rituximab and continued until disease progression or unacceptable toxicity.",
+  "Induction comprised six cycles (28 days/cycle) of bendamustine 90 mg/m2 once daily on days 1 and 2 plus rituximab 375 mg/m2 as a single dose on day 1. Patients with partial or complete response subsequently received rituximab maintenance for 2 years, using 375 mg/m2 as a single dose on day 1 of every even cycle from cycles eight through 30."
+ ],
+ "comparators": [
+  "Placebo initiated alongside the same bendamustine-rituximab induction and response-dependent rituximab maintenance, and continued until disease progression or unacceptable toxicity. Patients assigned to placebo could cross over to sponsor-provided acalabrutinib after disease progression."
+ ],
+ "outcomes": {
+  "primary": [
+   "PFS determined by an independent review committee using Lugano classification."
+  ],
+  "secondary": [
+   "Overall response rate, assessed using Lugano classification.",
+   "OS.",
+   "Safety, with adverse events classified and graded using Common Terminology Criteria for Adverse Events version 4.03."
+  ]
+ },
+ "statistical_methods": "The planned sample of at least 546 patients provided approximately 90% power to detect a PFS HR of 0.67, corresponding under the model assumptions to a 49% improvement in median PFS. Kaplan-Meier estimates were used for PFS and OS, with between-arm comparisons by stratified log-rank test. Stratified Cox regression yielded HR estimates and two-sided 95% CIs. Follow-up was estimated by Kaplan-Meier analysis with the censoring indicator reversed. Efficacy analyses included all randomized patients; safety analyses included patients receiving at least one dose of study drug. Prespecified sensitivity analyses censored COVID-19 deaths for PFS and OS. Exposure-adjusted adverse-event incidence was calculated as (number of patients with an event × 100)/(total exposure time among patients at risk in years during the main study period). Disease assessments used computed tomography every 12 weeks for 96 weeks and every 24 weeks thereafter until progression. Positron emission tomography/computed tomography was scheduled at weeks 12 and 24, and subsequently only to verify complete response. Bone marrow assessment or GI endoscopy was repeated to verify complete response only when the corresponding site was involved at baseline. MRD was measured using ClonoSEQ (Adaptive Biotechnologies), with peripheral blood sampling every 24 weeks and at complete response or progressive disease, and bone marrow sampling at screening and complete response. FFPE analyses used a custom next-generation targeted sequencing panel modified from AZHeme600, with median average coverage of 1,394× (range, 332-5,413×). The FFPE variant allele frequency threshold was ≥5%. Germline variants of unknown significance were excluded when their population allele frequency in gnomAD was >0.05%, and a panel of normals was used to remove sequencing artifacts.",
+ "follow_up": "At the February 15, 2024 data cutoff, median follow-up estimated using reverse Kaplan-Meier was 49.8 months. Median time on study was 44.9 months (range, 0.03-81.3). Following crossover, median time on study was 12.0 months (range, 0.7-63.4).",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "interpretation": "Adding acalabrutinib to bendamustine-rituximab produced a clinically meaningful and statistically significant PFS improvement in patients 65 years or older with previously untreated MCL. Although high-risk subgroups were small, the findings did not suggest inferior outcomes in patients with high-risk MCL International Prognostic Index (MIPI) or Ki-67 ≥ 30%. OS was not significantly different between groups. Interpretation of OS should account for subsequent treatment: 75.8% of patients with progression in the placebo arm received further anticancer therapy, including BTKis in 90.7% of those treated. Most placebo-arm patients who died had not received a BTKi. The authors considered toxicity manageable, without a major excess attributable to the combination. Longer treatment exposure likely partly explains higher adverse event frequencies with acalabrutinib, because exposure adjustment reduced between-arm differences. Grade 3 or greater COVID-19–related events, including events causing discontinuation or death, were more frequent with acalabrutinib. Nevertheless, the primary end point was achieved, and the PFS advantage remained statistically significant when COVID-19–related deaths were censored.",
+ "comparison_with_prior_evidence": "ECHO used an approach similar to SHINE, which added ibrutinib to bendamustine-rituximab in older patients with untreated MCL. SHINE reported median PFS of 80.6 months with ibrutinib and 52.9 months with placebo at a median follow-up of 84.7 months, but no OS improvement (HR, 1.07 [95% CI, 0.81 to 1.40]). The authors attributed that absence of OS improvement likely to additional adverse event–related deaths and subsequent antilymphoma treatment. In ECHO, the OS HR was 0.86 (95% CI, 0.65 to 1.13; P = .27), with 97 deaths in the acalabrutinib arm and 106 in the placebo arm, despite a shorter median time on study of 44.9 months and frequent crossover. The authors interpreted acalabrutinib as retaining the PFS benefit while avoiding the serious toxicity associated with combining ibrutinib and chemotherapy in older patients. As supporting background, a head-to-head study in chronic lymphocytic leukemia found better safety with acalabrutinib than ibrutinib, including fewer cardiovascular toxicities, and a phase Ib MCL study found durable responses and tolerable safety with acalabrutinib plus bendamustine-rituximab. In younger patients, TRIANGLE established an ibrutinib-containing induction and maintenance approach as a new standard of care; further analysis suggested that an ibrutinib-containing regimen without ASCT was superior to ASCT without ibrutinib. Chemotherapy-free combinations and first-line BTKi plus rituximab approaches have also shown encouraging efficacy and tolerability in cited studies.",
+ "clinical_implications": [
+  "The authors consider first-line incorporation of an effective, relatively nontoxic BTKi a potential way to improve existing treatment and broaden therapeutic approaches for older patients with MCL.",
+  "Historical concerns about poor outcomes after relapse following first-line BTKi treatment are less consequential in light of newer evidence supporting earlier BTKi use and the substantial activity retained by noncovalent BTKis, BTK protein degraders, CAR-T therapies, and T-cell–engaging bispecific antibodies after covalent BTKi treatment.",
+  "In the accompanying editorial relevance commentary, J.W. Friedberg states that these findings directly supported US Food and Drug Administration approval of acalabrutinib, bendamustine, and rituximab for adults with previously untreated MCL who are ineligible for autologous stem cell transplantation."
+ ],
+ "practice_implications": [],
+ "limitations": [
+  "High-risk subgroup analyses involved small numbers of patients.",
+  "Frequent crossover and subsequent BTKi treatment in the placebo arm complicate interpretation of the absence of a statistically significant OS difference.",
+  "The trial occurred during the COVID-19 pandemic, with more Grade 3 or greater COVID-19–related adverse events, treatment discontinuations, and deaths in the acalabrutinib arm.",
+  "Longer treatment exposure with acalabrutinib likely partly accounts for higher unadjusted adverse event frequencies."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "How acalabrutinib plus bendamustine-rituximab compares with chemotherapy-free combinations remains unresolved.",
+  "The accompanying editorial relevance commentary identifies the optimal duration and sequencing of Bruton tyrosine kinase inhibition in MCL as unresolved.",
+  "The accompanying editorial relevance commentary identifies which patient subsets can forgo chemotherapy as an unanswered question."
+ ],
+ "future_directions": [
+  "Randomized trials are needed to compare acalabrutinib plus bendamustine-rituximab with chemotherapy-free combinations.",
+  "The authors note ongoing randomized comparisons of first-line BTKi-based approaches with standard chemoimmunotherapy in older patients, alongside investigation of triplet combinations incorporating venetoclax.",
+  "The accompanying editorial relevance commentary calls for studies establishing the optimal duration and sequencing of Bruton tyrosine kinase inhibition and defining patient subsets that no longer need chemotherapy."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "mantle cell lymphoma",
+   "context": "Aggressive, incurable B-cell lymphoma studied in previously untreated older patients."
+  },
+  {
+   "name": "chronic lymphocytic leukemia",
+   "context": "Disease in the cited head-to-head comparison of acalabrutinib and ibrutinib."
+  },
+  {
+   "name": "Blastoid/pleomorphic histology",
+   "context": "Baseline MCL feature included in subgroup evaluation."
+  },
+  {
+   "name": "CNS involvement",
+   "context": "An exclusion criterion."
+  },
+  {
+   "name": "significant cardiovascular disease",
+   "context": "An exclusion criterion."
+  },
+  {
+   "name": "previous malignancy",
+   "context": "A history of this condition excluded enrollment."
+  },
+  {
+   "name": "Extranodal disease",
+   "context": "A baseline disease characteristic."
+  },
+  {
+   "name": "bone marrow involvement",
+   "context": "Baseline involvement determined whether marrow reassessment was needed to confirm complete response."
+  },
+  {
+   "name": "GI involvement",
+   "context": "Baseline involvement determined whether endoscopy was repeated to confirm complete response."
+  },
+  {
+   "name": "COVID-19 disease",
+   "context": "An adverse event and cause of treatment discontinuation and death; COVID-19 deaths were censored in prespecified sensitivity analyses."
+  },
+  {
+   "name": "COVID-19 pneumonia",
+   "context": "Reported during treatment and among events causing discontinuation or death."
+  },
+  {
+   "name": "Postacute COVID-19 syndrome",
+   "context": "A fatal adverse event in the acalabrutinib arm."
+  },
+  {
+   "name": "Nausea",
+   "context": "A common treatment-emergent adverse event."
+  },
+  {
+   "name": "Neutropenia",
+   "context": "Reported as an adverse event, an event of clinical interest, and a reason for treatment discontinuation."
+  },
+  {
+   "name": "Diarrhea",
+   "context": "A common treatment-emergent adverse event."
+  },
+  {
+   "name": "Headache",
+   "context": "Reported during treatment and as a reason for acalabrutinib discontinuation."
+  },
+  {
+   "name": "Fatigue",
+   "context": "Reported during treatment and as a reason for placebo discontinuation."
+  },
+  {
+   "name": "Pyrexia",
+   "context": "Reported during treatment and among reasons for discontinuation."
+  },
+  {
+   "name": "Cough",
+   "context": "A common treatment-emergent adverse event."
+  },
+  {
+   "name": "Vomiting",
+   "context": "A common treatment-emergent adverse event."
+  },
+  {
+   "name": "Constipation",
+   "context": "A common treatment-emergent adverse event."
+  },
+  {
+   "name": "Anemia",
+   "context": "Reported during treatment and as a reason for acalabrutinib discontinuation."
+  },
+  {
+   "name": "Rash",
+   "context": "A common treatment-emergent adverse event."
+  },
+  {
+   "name": "Infusion-related reaction",
+   "context": "Reported in the treatment-emergent safety analyses."
+  },
+  {
+   "name": "Thrombocytopenia",
+   "context": "Reported during treatment and as a reason for placebo discontinuation."
+  },
+  {
+   "name": "Atrial fibrillation/flutter",
+   "context": "An event of clinical interest; atrial fibrillation also led to treatment discontinuation."
+  },
+  {
+   "name": "Hypertension",
+   "context": "An event of clinical interest assessed in both arms."
+  },
+  {
+   "name": "Infections",
+   "context": "Events of clinical interest, including severe infections and exposure-adjusted comparisons."
+  },
+  {
+   "name": "Cardiac events",
+   "context": "A grouped category in the clinical-interest safety analysis."
+  },
+  {
+   "name": "Ventricular tachyarrhythmias",
+   "context": "A grouped category encompassing ventricular arrhythmia, ventricular extrasystoles, and ventricular tachycardia."
+  },
+  {
+   "name": "ventricular arrhythmia",
+   "context": "A component of the ventricular tachyarrhythmia safety grouping."
+  },
+  {
+   "name": "ventricular extrasystoles",
+   "context": "A component of the ventricular tachyarrhythmia safety grouping."
+  },
+  {
+   "name": "ventricular tachycardia",
+   "context": "A component of the ventricular tachyarrhythmia safety grouping."
+  },
+  {
+   "name": "Bleeding",
+   "context": "An event of clinical interest."
+  },
+  {
+   "name": "Major bleeding",
+   "context": "A separately reported bleeding category."
+  },
+  {
+   "name": "Interstitial lung disease/pneumonitis",
+   "context": "A grouped event of clinical interest; pneumonitis also caused discontinuation and death, and interstitial lung disease was a fatal event."
+  },
+  {
+   "name": "Second primary malignancies (excluding nonmelanoma skin)",
+   "context": "A category of events of clinical interest."
+  },
+  {
+   "name": "Upper respiratory tract infection",
+   "context": "Reported in safety analyses by treatment period."
+  },
+  {
+   "name": "Pneumonia",
+   "context": "Reported during treatment and among events causing discontinuation or death."
+  },
+  {
+   "name": "Edema peripheral",
+   "context": "Reported in safety analyses by treatment period."
+  },
+  {
+   "name": "Decreased appetite",
+   "context": "Reported in safety analyses by treatment period."
+  },
+  {
+   "name": "Arthralgia",
+   "context": "Reported in safety analyses by treatment period."
+  },
+  {
+   "name": "Dizziness",
+   "context": "Reported in safety analyses by treatment period."
+  },
+  {
+   "name": "Dyspnea",
+   "context": "Reported during treatment and among fatal adverse events."
+  },
+  {
+   "name": "Maculopapular rash",
+   "context": "Reported in safety analyses by treatment period."
+  },
+  {
+   "name": "Pruritus",
+   "context": "Reported in safety analyses by treatment period."
+  },
+  {
+   "name": "Hepatitis B reactivation",
+   "context": "An adverse event leading to treatment discontinuation."
+  },
+  {
+   "name": "Cellulitis",
+   "context": "An adverse event leading to acalabrutinib discontinuation."
+  },
+  {
+   "name": "Cytomegalovirus infection",
+   "context": "An adverse event leading to acalabrutinib discontinuation."
+  },
+  {
+   "name": "Colorectal adenocarcinoma",
+   "context": "An adverse event leading to acalabrutinib discontinuation."
+  },
+  {
+   "name": "Sepsis",
+   "context": "Reported among events leading to discontinuation and among fatal adverse events."
+  },
+  {
+   "name": "Myocardial infarction",
+   "context": "Reported among events leading to discontinuation and as a fatal event in the placebo arm."
+  },
+  {
+   "name": "Clostridium difficile colitis",
+   "context": "A fatal adverse event in the acalabrutinib arm."
+  },
+  {
+   "name": "Intestinal adenocarcinoma",
+   "context": "A fatal adverse event in the acalabrutinib arm."
+  },
+  {
+   "name": "Neuroendocrine carcinoma",
+   "context": "A fatal adverse event in the acalabrutinib arm."
+  },
+  {
+   "name": "Cytomegalovirus pneumonia",
+   "context": "A fatal adverse event in the acalabrutinib arm."
+  },
+  {
+   "name": "Tumor lysis syndrome",
+   "context": "A fatal adverse event reported in both arms."
+  },
+  {
+   "name": "Urosepsis",
+   "context": "A fatal adverse event in the acalabrutinib arm."
+  },
+  {
+   "name": "Aortic aneurysm rupture",
+   "context": "A fatal adverse event in the placebo arm."
+  },
+  {
+   "name": "Cardiac arrest",
+   "context": "A fatal adverse event in the placebo arm."
+  },
+  {
+   "name": "Cardiopulmonary failure",
+   "context": "A fatal adverse event in the placebo arm."
+  },
+  {
+   "name": "Gunshot wound",
+   "context": "A fatal adverse event in the placebo arm."
+  },
+  {
+   "name": "Malignant melanoma",
+   "context": "A fatal adverse event in the placebo arm."
+  },
+  {
+   "name": "Pulmonary embolism",
+   "context": "A fatal adverse event in the placebo arm."
+  },
+  {
+   "name": "Respiratory failure",
+   "context": "A fatal adverse event in the placebo arm."
+  },
+  {
+   "name": "Road traffic accident",
+   "context": "A fatal event in the placebo arm."
+  },
+  {
+   "name": "Transitional cell carcinoma",
+   "context": "A fatal adverse event in the placebo arm."
+  },
+  {
+   "name": "Cachexia",
+   "context": "A fatal adverse event occurring beyond 30 days after the last dose in the acalabrutinib arm."
+  },
+  {
+   "name": "Cholangiocarcinoma",
+   "context": "A fatal adverse event occurring beyond 30 days after the last dose in the acalabrutinib arm."
+  },
+  {
+   "name": "Meningitis",
+   "context": "A fatal adverse event occurring beyond 30 days after the last dose in the acalabrutinib arm."
+  },
+  {
+   "name": "Septic shock",
+   "context": "A fatal adverse event occurring beyond 30 days after the last dose in the acalabrutinib arm."
+  },
+  {
+   "name": "Febrile neutropenia",
+   "context": "A fatal adverse event occurring beyond 30 days after the last dose in the placebo arm."
+  },
+  {
+   "name": "Multiple organ dysfunction syndrome",
+   "context": "A fatal adverse event occurring beyond 30 days after the last dose in the placebo arm."
+  },
+  {
+   "name": "Blood and lymphatic system disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Ear and labyrinth disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Endocrine disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Eye disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "GI disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "General disorders and administration site conditions",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Hepatobiliary disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Immune system disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Injury, poisoning, and procedural complications",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Metabolism and nutrition disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Musculoskeletal and connective tissue disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Neoplasms benign, malignant, and unspecified (including cysts and polyps)",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Nervous system disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Psychiatric disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Renal and urinary disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Reproductive system and breast disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Respiratory, thoracic, and mediastinal disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Skin and subcutaneous tissue disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  },
+  {
+   "name": "Vascular disorders",
+   "context": "A grouped safety category analyzed by treatment period."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "acalabrutinib",
+   "mechanism": "Second-generation covalent BTKi with greater BTK specificity than ibrutinib.",
+   "context": "Investigational addition to bendamustine-rituximab; also available after progression through crossover."
+  },
+  {
+   "name": "bendamustine-rituximab",
+   "mechanism": null,
+   "context": "Shared induction backbone and a standard treatment for older or frailer patients with MCL."
+  },
+  {
+   "name": "bendamustine",
+   "mechanism": null,
+   "context": "Induction component in both arms and a subsequently administered therapy."
+  },
+  {
+   "name": "rituximab",
+   "mechanism": null,
+   "context": "Induction and maintenance treatment in both arms; also discussed in first-line BTKi combinations and subsequent treatment."
+  },
+  {
+   "name": "placebo",
+   "mechanism": null,
+   "context": "Blinded comparator added to the shared treatment backbone."
+  },
+  {
+   "name": "ibrutinib",
+   "mechanism": "Bruton tyrosine kinase inhibition.",
+   "context": "Evaluated in the cited SHINE and TRIANGLE studies and reported among subsequent therapies."
+  },
+  {
+   "name": "Bruton tyrosine kinase inhibitors",
+   "mechanism": "Bruton tyrosine kinase inhibition.",
+   "context": "Treatment class discussed across relapsed/refractory and first-line MCL settings."
+  },
+  {
+   "name": "noncovalent BTKis",
+   "mechanism": "Noncovalent BTK inhibition.",
+   "context": "Discussed as retaining substantial activity after covalent BTKi treatment."
+  },
+  {
+   "name": "BTK protein degraders",
+   "mechanism": "BTK protein degradation.",
+   "context": "Discussed as retaining substantial activity after covalent BTKi treatment."
+  },
+  {
+   "name": "CAR-T therapies",
+   "mechanism": null,
+   "context": "Discussed as active after covalent BTKi treatment and represented among subsequent therapies."
+  },
+  {
+   "name": "T-cell– engaging bispecific antibodies",
+   "mechanism": "T-cell engagement.",
+   "context": "Discussed as retaining substantial activity after covalent BTKi treatment."
+  },
+  {
+   "name": "chemoimmunotherapy",
+   "mechanism": null,
+   "context": "Standard treatment background and comparator for ongoing first-line studies in older patients."
+  },
+  {
+   "name": "autologous stem-cell transplant",
+   "mechanism": null,
+   "context": "Part of standard care described for younger fit patients, excluded as planned therapy in ECHO, and reported among subsequent treatments."
+  },
+  {
+   "name": "venetoclax",
+   "mechanism": null,
+   "context": "Discussed in investigational triplet approaches and reported among subsequent therapies."
+  },
+  {
+   "name": "warfarin",
+   "mechanism": null,
+   "context": "Concurrent use was prohibited."
+  },
+  {
+   "name": "vitamin K antagonists",
+   "mechanism": "Vitamin K antagonism.",
+   "context": "Agents equivalent to warfarin were prohibited concurrently."
+  },
+  {
+   "name": "strong CYP3A inhibitors or inducers",
+   "mechanism": "Strong CYP3A inhibition or induction.",
+   "context": "Concurrent administration was prohibited."
+  },
+  {
+   "name": "Nemtabrutinib",
+   "mechanism": "Bruton tyrosine kinase inhibition.",
+   "context": "Reported as a subsequent BTKi therapy."
+  },
+  {
+   "name": "Pirtobrutinib",
+   "mechanism": "Bruton tyrosine kinase inhibition.",
+   "context": "Reported as a subsequent BTKi therapy."
+  },
+  {
+   "name": "Zanubrutinib",
+   "mechanism": "Bruton tyrosine kinase inhibition.",
+   "context": "Reported as a subsequent BTKi therapy."
+  },
+  {
+   "name": "Ibrutinib/ixazomib",
+   "mechanism": null,
+   "context": "A clinical-trial regimen administered after study treatment."
+  },
+  {
+   "name": "Ibrutinib/obinutuzumab",
+   "mechanism": null,
+   "context": "A subsequently administered regimen."
+  },
+  {
+   "name": "Ibrutinib/pevonedistat",
+   "mechanism": null,
+   "context": "A clinical-trial regimen administered after study treatment."
+  },
+  {
+   "name": "Ibrutinib/R-methotrexate/ Ara-C/dexamethasone",
+   "mechanism": null,
+   "context": "A subsequently administered regimen."
+  },
+  {
+   "name": "Ibrutinib/venetoclax",
+   "mechanism": null,
+   "context": "A subsequently administered regimen."
+  },
+  {
+   "name": "R-Acalabrutinib",
+   "mechanism": null,
+   "context": "A subsequently administered regimen."
+  },
+  {
+   "name": "R-Ibrutinib",
+   "mechanism": null,
+   "context": "A subsequently administered regimen."
+  },
+  {
+   "name": "R-Ibrutinib/venetoclax + IT",
+   "mechanism": null,
+   "context": "A subsequently administered regimen."
+  },
+  {
+   "name": "R-Pirtobrutinib",
+   "mechanism": null,
+   "context": "A subsequently administered regimen."
+  },
+  {
+   "name": "R-Zanubrutinib",
+   "mechanism": null,
+   "context": "A subsequently administered regimen."
+  },
+  {
+   "name": "BEAM",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "Bendamustine/cinobufagin",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "CHOEP",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "CHOP",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "COP",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "Cyclophosphamide",
+   "mechanism": null,
+   "context": "Reported as subsequent treatment and as a component of defined regimens."
+  },
+  {
+   "name": "Cyclophosphamide/etoposide/procarbazine",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "DHAP",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "ESHAP",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "High-dose Ara-C",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy treatment."
+  },
+  {
+   "name": "High-dose methotrexate",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy treatment."
+  },
+  {
+   "name": "Hyper-CVAD",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "ICE",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "Melphalan/fludarabine/ cyclophosphamide",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "Methotrexate",
+   "mechanism": null,
+   "context": "Reported as subsequent chemotherapy and within combination regimens."
+  },
+  {
+   "name": "Mini-R-CHOP",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy regimen."
+  },
+  {
+   "name": "Nordic protocol",
+   "mechanism": null,
+   "context": "A subsequently administered treatment regimen."
+  },
+  {
+   "name": "R-BAC",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-CEOP",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-CHOP",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-CHOP/R-Ara-C",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-CHOP/R-DHAOX",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-CY",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-DA-EPOCH/ high-dose-Ara-C",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-DHAC",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-DHAOX",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-DHAP",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-FGIV",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-GEMOX",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-HD-CY/DEX",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-hyper-CVAD",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "R-Maxi-CHOP-RM",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "TECAM/ASCT",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy and transplantation regimen."
+  },
+  {
+   "name": "VCD",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "VR-CAP",
+   "mechanism": null,
+   "context": "A subsequently administered chemotherapy-based regimen."
+  },
+  {
+   "name": "BGB-11417",
+   "mechanism": null,
+   "context": "A subsequent clinical-trial therapy."
+  },
+  {
+   "name": "BRD",
+   "mechanism": null,
+   "context": "A subsequent regimen listed in the targeted/immune therapy category."
+  },
+  {
+   "name": "Epcoritamab",
+   "mechanism": null,
+   "context": "A subsequent clinical-trial therapy."
+  },
+  {
+   "name": "FLU/CY/CAR-T",
+   "mechanism": null,
+   "context": "A subsequent regimen listed in the targeted/immune therapy category."
+  },
+  {
+   "name": "Glofitamab-obinutuzumab",
+   "mechanism": null,
+   "context": "A subsequently administered targeted/immune regimen."
+  },
+  {
+   "name": "Lenalidomide",
+   "mechanism": null,
+   "context": "A subsequently administered therapy and a component of defined regimens."
+  },
+  {
+   "name": "Mosunetuzumab/polatuzumab vedotin",
+   "mechanism": null,
+   "context": "A subsequent clinical-trial regimen."
+  },
+  {
+   "name": "Obinutuzumab",
+   "mechanism": null,
+   "context": "Reported as subsequent therapy and within combination regimens."
+  },
+  {
+   "name": "R-Lenalidomide",
+   "mechanism": null,
+   "context": "A subsequently administered targeted/immune regimen."
+  },
+  {
+   "name": "TQB3909",
+   "mechanism": null,
+   "context": "A subsequent clinical-trial therapy."
+  },
+  {
+   "name": "Umbralisib/ublituximab",
+   "mechanism": null,
+   "context": "A subsequent clinical-trial regimen."
+  },
+  {
+   "name": "Zilovertamab vedotin",
+   "mechanism": null,
+   "context": "A subsequent clinical-trial therapy."
+  },
+  {
+   "name": "Chinese medicine (unknown active ingredients)",
+   "mechanism": null,
+   "context": "Reported among subsequent anticancer treatments."
+  },
+  {
+   "name": "Radiotherapy",
+   "mechanism": null,
+   "context": "Reported among subsequent anticancer treatments."
+  },
+  {
+   "name": "ixazomib",
+   "mechanism": null,
+   "context": "Named within a subsequent clinical-trial combination with Ibrutinib."
+  },
+  {
+   "name": "pevonedistat",
+   "mechanism": null,
+   "context": "Named within a subsequent clinical-trial combination with Ibrutinib."
+  },
+  {
+   "name": "cinobufagin",
+   "mechanism": null,
+   "context": "Named within a subsequent combination with Bendamustine."
+  },
+  {
+   "name": "procarbazine",
+   "mechanism": null,
+   "context": "Named within a subsequent chemotherapy combination."
+  },
+  {
+   "name": "fludarabine",
+   "mechanism": null,
+   "context": "Named within a subsequent chemotherapy combination."
+  },
+  {
+   "name": "Glofitamab",
+   "mechanism": null,
+   "context": "Named within a subsequent combination with obinutuzumab."
+  },
+  {
+   "name": "Mosunetuzumab",
+   "mechanism": null,
+   "context": "Named within a subsequent clinical-trial combination."
+  },
+  {
+   "name": "polatuzumab vedotin",
+   "mechanism": null,
+   "context": "Named within a subsequent clinical-trial combination with Mosunetuzumab."
+  },
+  {
+   "name": "Umbralisib",
+   "mechanism": null,
+   "context": "Named within a subsequent clinical-trial combination."
+  },
+  {
+   "name": "ublituximab",
+   "mechanism": null,
+   "context": "Named within a subsequent clinical-trial combination with Umbralisib."
+  },
+  {
+   "name": "cytarabine",
+   "mechanism": null,
+   "context": "Identified as Ara-C and as a component of multiple subsequent regimens."
+  },
+  {
+   "name": "carmustine",
+   "mechanism": null,
+   "context": "A component of BEAM in the regimen definitions."
+  },
+  {
+   "name": "etoposide",
+   "mechanism": null,
+   "context": "A component of several subsequent regimens."
+  },
+  {
+   "name": "melphalan",
+   "mechanism": null,
+   "context": "A component of BEAM, TECAM, and a subsequent combination."
+  },
+  {
+   "name": "dexamethasone",
+   "mechanism": null,
+   "context": "A component of several subsequent regimens."
+  },
+  {
+   "name": "vincristine",
+   "mechanism": null,
+   "context": "A component of several defined chemotherapy regimens."
+  },
+  {
+   "name": "prednisone",
+   "mechanism": null,
+   "context": "A component of several defined chemotherapy regimens."
+  },
+  {
+   "name": "doxorubicin",
+   "mechanism": null,
+   "context": "A component of several defined chemotherapy regimens."
+  },
+  {
+   "name": "oxaliplatin",
+   "mechanism": null,
+   "context": "A component of DHAOX and GEMOX in the regimen definitions."
+  },
+  {
+   "name": "carboplatin",
+   "mechanism": null,
+   "context": "A component of DHAC and ICE in the regimen definitions."
+  },
+  {
+   "name": "cisplatin",
+   "mechanism": null,
+   "context": "A component of DHAP and ESHAP in the regimen definitions."
+  },
+  {
+   "name": "methylprednisolone",
+   "mechanism": null,
+   "context": "A component of ESHAP in the regimen definitions."
+  },
+  {
+   "name": "filgrastim",
+   "mechanism": null,
+   "context": "A component of FGIV in the regimen definitions."
+  },
+  {
+   "name": "gemcitabine",
+   "mechanism": null,
+   "context": "A component of FGIV and GEMOX in the regimen definitions."
+  },
+  {
+   "name": "ifosfamide",
+   "mechanism": null,
+   "context": "A component of FGIV and ICE in the regimen definitions."
+  },
+  {
+   "name": "vinorelbine",
+   "mechanism": null,
+   "context": "A component of FGIV in the regimen definitions."
+  },
+  {
+   "name": "thiotepa",
+   "mechanism": null,
+   "context": "A component of TECAM in the regimen definitions."
+  },
+  {
+   "name": "bortezomib",
+   "mechanism": null,
+   "context": "A component of VCD and VR-CAP in the regimen definitions."
+  },
+  {
+   "name": "intrathecal therapy",
+   "mechanism": null,
+   "context": "Identified as IT in a subsequent combination regimen."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "TP53",
+   "role": "Baseline molecular characterization and subgroup assessment.",
+   "context": "Mutation status was characterized at baseline and used in PFS subgroup analyses."
+  },
+  {
+   "name": "Ki-67",
+   "role": "Risk characterization and subgroup assessment.",
+   "context": "The index was recorded at baseline and used to examine PFS across risk-related subgroups."
+  },
+  {
+   "name": "Minimal residual disease (MRD)",
+   "role": "Response monitoring.",
+   "context": "Assessed in peripheral blood and bone marrow using ClonoSEQ; negativity and subsequent status changes were reported."
+  },
+  {
+   "name": "BTK",
+   "role": "Therapeutic target.",
+   "context": "Target of acalabrutinib, ibrutinib, and other discussed treatment classes."
+  },
+  {
+   "name": "CYP3A",
+   "role": "Concomitant-medication eligibility.",
+   "context": "Strong inhibitors or inducers were prohibited during the trial."
+  },
+  {
+   "name": "ALT",
+   "role": "Safety monitoring.",
+   "context": "Increased ALT was reported among events leading to acalabrutinib discontinuation."
+  },
+  {
+   "name": "Hepatitis B DNA",
+   "role": "Safety monitoring.",
+   "context": "Increased Hepatitis B DNA was reported among events leading to placebo discontinuation."
+  },
+  {
+   "name": "Neutrophil count",
+   "role": "Safety monitoring.",
+   "context": "Decreased counts were reported in adverse-event analyses by treatment period."
+  },
+  {
+   "name": "WBC count",
+   "role": "Safety monitoring.",
+   "context": "Decreased counts were reported in adverse-event analyses by treatment period."
+  },
+  {
+   "name": "Lymphocyte count",
+   "role": "Safety monitoring.",
+   "context": "Decreased counts were reported in adverse-event analyses by treatment period."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "Eastern Cooperative Oncology Group performance status",
+   "description": "Used for enrollment eligibility, baseline functional characterization, and PFS subgroup assessment."
+  },
+  {
+   "name": "Simplified MCL International Prognostic Index score",
+   "description": "Used for randomization stratification and risk subgroup assessment, with low risk [0-3], intermediate [4-5], and high risk [6-11]."
+  },
+  {
+   "name": "Ann Arbor staging for lymphoma",
+   "description": "Used to categorize baseline disease stage as I, II, III, or IV."
+  },
+  {
+   "name": "Lugano classification",
+   "description": "Applied to response and PFS assessment."
+  },
+  {
+   "name": "Common Terminology Criteria for Adverse Events version 4.03",
+   "description": "Applied to adverse-event definition and severity grading."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "ABSTRACT",
+   "content": "PURPOSE: In first-line mantle cell lymphoma (MCL), adding the Bruton tyrosine kinase inhibitor ibrutinib to bendamustine-rituximab extended progression-free survival (PFS) without improving overall survival (OS), probably because of toxicity. A head-to-head study in chronic lymphocytic leukemia found acalabrutinib effective and less toxic than ibrutinib, raising the possibility of better outcomes in MCL. METHODS: Patients 65 years and older with previously untreated MCL received acalabrutinib (100 mg twice daily) or placebo until disease progression or unacceptable toxicity. Both groups also received six cycles of bendamustine (90 mg/m2 once daily; days 1 and 2) and rituximab (375 mg/m2 as a single dose; day 1). Responders subsequently received rituximab maintenance for 2 years. Patients could cross over to acalabrutinib after progression. The primary outcome was independent review committee–assessed PFS; secondary outcomes included overall response rate and OS. RESULTS: Random assignment included 598 patients, with 299 per arm. After a median follow-up of 49.8 months calculated by the reverse Kaplan-Meier method, median PFS was 66.4 months with acalabrutinib and 49.6 months with placebo (hazard ratio [HR], 0.73 [95% CI, 0.57 to 0.94]; P = .0160). Benefit extended across all subgroups, including patients with high-risk characteristics. Overall response/complete response rates were 91.0%/66.6% with acalabrutinib and 88.0%/53.5% with placebo. OS did not differ significantly (HR, 0.86 [95% CI, 0.65 to 1.13]; P = .27). Grade 3 or greater adverse events affected 88.9% and 88.2% of the acalabrutinib and placebo groups, respectively. CONCLUSION: Adding acalabrutinib to bendamustine-rituximab significantly prolonged PFS, with clinical benefit accompanied by manageable toxicity."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "MCL is an aggressive B-cell lymphoma that remains incurable. In younger, fit patients, chemoimmunotherapy usually followed by autologous stem-cell transplant has been standard care, yielding high response rates and longer PFS. Older or frailer patients tolerate dose-intensive treatment poorly because of toxicity; bendamustine-rituximab and similar regimens are standard options for these groups. Bruton tyrosine kinase inhibitors (BTKis) have shown benefit in relapsed/refractory MCL. Favorable efficacy has also been observed earlier in treatment, including first-line use in younger patients, prompting interest in first-line combinations for older patients. In SHINE, adding ibrutinib to bendamustine-rituximab prolonged PFS but did not improve OS, likely because deaths associated with ibrutinib-related toxicity increased. Acalabrutinib is a second-generation covalent BTKi with greater BTK specificity than ibrutinib."
+  },
+  {
+   "heading": "CONTEXT",
+   "content": "Key Objective: The trial addressed whether acalabrutinib should be incorporated into frontline bendamustine plus rituximab for older patients with MCL. Knowledge Generated: Compared with placebo plus bendamustine plus rituximab, acalabrutinib significantly improved PFS in previously untreated MCL, including disease with high-risk features. Toxicity was manageable in both arms. Relevance (J.W. Friedberg): The editor states that these findings directly resulted in US Food and Drug Administration approval of acalabrutinib, bendamustine, and rituximab for adults with previously untreated MCL who are ineligible for autologous stem cell transplantation. Future research should establish the best duration and sequencing of Bruton tyrosine kinase inhibition and identify patient subsets that no longer need chemotherapy for MCL."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "In a prospective head-to-head comparison in chronic lymphocytic leukemia, acalabrutinib showed better safety than ibrutinib, including fewer cardiovascular toxicities. A phase Ib study of acalabrutinib plus bendamustine-rituximab reported durable responses and tolerable safety in both untreated and relapsed/refractory MCL. The present report describes ECHO, a randomized, multicenter, double-blind, placebo-controlled, phase III trial (ClinicalTrials.gov identifier: NCT02972840) comparing bendamustine-rituximab without acalabrutinib against the combination with acalabrutinib in older patients with previously untreated MCL."
+  },
+  {
+   "heading": "Patients",
+   "content": "Eligible patients were 65 years or older and had pathologically confirmed MCL requiring treatment, no prior systemic anticancer therapy, adequate organ function, radiologically measurable disease, and an Eastern Cooperative Oncology Group performance status of 2 or less. Exclusions included a history of previous malignancy, planned stem-cell transplant, evidence of CNS involvement, or significant cardiovascular disease. Concomitant warfarin or equivalent vitamin K antagonists and strong CYP3A inhibitors or inducers were prohibited."
+  },
+  {
+   "heading": "Trial Design and Treatment",
+   "content": "Patients were assigned randomly in a 1:1 ratio to acalabrutinib 100 mg twice daily or placebo, with allocation concealed from investigators and patients. Stratification used geographic region (North America, Western Europe, other) and simplified MCL International Prognostic Index score, categorized as low [0-3], intermediate [4-5], or high risk [6-11]. Induction in both arms comprised bendamustine 90 mg/m2 once daily on days 1 and 2 and rituximab 375 mg/m2 as a single dose on day 1 for six cycles (28 days/cycle). Patients attaining partial or complete response received rituximab maintenance, 375 mg/m2 as a single dose on day 1 of every even cycle from cycles eight through 30. Acalabrutinib or placebo began with bendamustine-rituximab and continued without interruption until progression or unacceptable toxicity. Placebo recipients could cross over to sponsor-provided acalabrutinib after progression. The primary end point was PFS evaluated by an independent review committee. Secondary end points included overall response rate, OS, and safety. An independent data monitoring committee reviewed interim efficacy and overall safety. Computed tomography was scheduled every 12 weeks for 96 weeks and every 24 weeks thereafter until progression. Positron emission tomography/computed tomography was performed at weeks 12 and 24, and subsequently only when needed to confirm complete response. Repeat bone marrow assessment or GI endoscopy was required to confirm complete response only when the corresponding site was involved at baseline. Response and PFS were evaluated using Lugano classification. Peripheral-blood minimal residual disease (MRD) was assessed every 24 weeks and at complete response or progressive disease with the ClonoSEQ (Adaptive Biotechnologies) assay. Bone marrow MRD was assessed at screening and complete response. Formalin-fixed paraffin-embedded (FFPE) samples underwent analysis with a custom next-generation targeted sequencing panel modified from AZHeme600. Median average panel coverage was 1,394× (range, 332-5,413×). The FFPE variant allele frequency cutoff was ≥5%. Germline variants of unknown significance were excluded when their population allele frequency in gnomAD was >0.05%. A panel of normals was used to remove sequencing artifacts. Adverse events were identified and graded with Common Terminology Criteria for Adverse Events version 4.03."
+  },
+  {
+   "heading": "Trial Oversight",
+   "content": "The trial followed its protocol, the International Council for Harmonisation Harmonized Tripartite Guidelines for Good Clinical Practices, relevant local regulations, and the ethical principles of the Declaration of Helsinki. Each site's Institutional Review Board and Independent Ethics Committee approved the protocol. Written informed consent was obtained from every patient."
+  },
+  {
+   "heading": "Statistical Analysis",
+   "content": "The planned sample of at least 546 patients provided approximately 90% power to detect a PFS HR of 0.67, corresponding under the model assumptions to a 49% improvement in median PFS. Kaplan-Meier methods estimated PFS and OS, and a stratified log-rank test compared treatment arms. A stratified Cox regression model estimated HRs and two-sided 95% CIs. Median follow-up was calculated with the Kaplan-Meier method using a reversed censoring indicator. Efficacy analyses used the full analysis set, comprising all randomly assigned patients. Safety analyses used the safety analysis set, comprising patients who received at least one dose of study drug."
+  },
+  {
+   "heading": "RESULTS",
+   "content": "Between April 2017 and March 2023, 598 patients at 195 sites in 26 countries across North and South America, Europe, Asia, and Australia were randomly assigned to acalabrutinib (n = 299) or placebo (n = 299). All were included in the full analysis set. In each arm, 297 patients received at least one treatment dose and entered the safety analysis set. Median age was 71 years (range, 65-86). Baseline characteristics, including TP53 mutation, were well balanced. At the February 15, 2024 data cutoff, median time on study was 44.9 months (range, 0.03-81.3). Induction was completed by 74.2% (n = 222) of the acalabrutinib arm and 75.3% (n = 225) of the placebo arm. Protocol-specified rituximab maintenance was completed by 51.5% (n = 154) and 45.8% (n = 137), respectively. Acalabrutinib was discontinued by 202 patients (67.6%), and placebo by 219 patients (73.2%). The leading reasons were adverse events (43.1% and 31.4%, respectively) and PD (12.4% and 28.8%, respectively). Median treatment duration was 28.6 months (range, 0.1-80.1) with acalabrutinib and 24.6 months (range, 0.03-76.4) with placebo. Corresponding median relative dose intensities were 96.3% (range, 36.2%-108.2%) and 97.3% (range, 20.4%-122.1%). Median time on study after crossover was 12.0 months (range, 0.7-63.4). Appendix Table A1 details subsequent anticancer treatments, including 51 patients who crossed over to acalabrutinib within the trial."
+  },
+  {
+   "heading": "FIG 1. CONSORT diagram showing patient disposition.",
+   "content": "The diagram presents random assignment, treatment receipt, continued treatment at the data cutoff, and reasons for discontinuation in the acalabrutinib plus bendamustine-rituximab and placebo plus bendamustine-rituximab arms. In the acalabrutinib arm, 95 patients (31.8%) remained on treatment. Reasons for discontinuation included adverse event (n = 129; 43.1%), objective evidence of progressive disease (n = 37; 12.4%), death (n = 9; 3.0%), withdrawn consent (n = 8; 2.7%), investigator decision (n = 5; 1.7%), clinical progressive disease (n = 2; 0.7%), loss to follow-up (n = 1; 0.3%), and other reasons (n = 11; 3.7%). In the placebo arm, 77 patients (25.8%) remained on treatment. Discontinuation reasons were adverse event (n = 94; 31.4%), objective evidence of progressive disease (n = 86; 28.8%), death (n = 12; 4.0%), withdrawn consent (n = 6; 2.0%), investigator decision (n = 5; 1.7%), clinical progressive disease (n = 3; 1.0%), loss to follow-up (n = 1; 0.3%), and other reasons (n = 12; 4.0%)."
+  },
+  {
+   "heading": "TABLE 1. Demographics and Baseline Characteristics",
+   "content": "The table compares the arms for age, sex, race, time from diagnosis to random assignment, ECOG PS score, Ann Arbor staging for lymphoma, tumor bulk, blastoid/pleomorphic histology, Simplified MCL International Prognostic Index score, extranodal disease, TP53 status, and Ki-67 index. Its footnote identifies missing ECOG PS assessments."
+  },
+  {
+   "heading": "Efficacy",
+   "content": "Progression or death occurred in 110 (36.8%) acalabrutinib recipients and 137 (45.8%) placebo recipients. At a median follow-up of 49.8 months by the reverse Kaplan-Meier method, independent review committee–assessed median PFS was 66.4 months (95% CI, 55.1 to not evaluable) with acalabrutinib and 49.6 months (95% CI, 36.0 to 64.1) with placebo (stratified HR, 0.73 [95% CI, 0.57 to 0.94]; P = .0160). Concordance with investigator-assessed PFS was 94.3% and 95.7%, respectively. Of 137 PFS events in the placebo arm, 99 were PD according to the independent review committee. Among these 99 patients, 75 (75.8%) received at least one subsequent anticancer therapy; 68 (90.7%) of those 75 received BTKis. The PFS advantage was generally consistent across subgroups, including patients at high risk of poor outcomes. In the prespecified analysis censoring COVID-19 deaths, median PFS was not reached with acalabrutinib and was 61.6 months with placebo (HR, 0.64 [95% CI, 0.48 to 0.84]; P = .0017). Independent review committee–assessed overall response rates were 91.0% (95% CI, 87.3 to 93.8) with acalabrutinib and 88.0% (95% CI, 83.9 to 91.3) with placebo. Complete response occurred in 66.6% and 53.5%, respectively. Median response duration was 63.5 months (95% CI, 52.5 to not evaluable) with acalabrutinib and 53.8 months (95% CI, 37.6 to 66.1) with placebo. At the end of six induction cycles (24 weeks), MRD negativity (10−5) occurred in 70.7% (n = 188 of 266) and 67.9% (n = 171 of 252), respectively. Among patients who were MRD-negative after induction, 6% (n = 11 of 188) in the acalabrutinib arm and 15% (n = 26 of 171) in the placebo arm became MRD-positive during maintenance. Among those who were MRD-positive after induction (24 weeks), 37.5% (n = 3 of 8) and 20% (n = 3 of 15), respectively, became MRD-negative during maintenance. Deaths totaled 97 with acalabrutinib and 106 with placebo. Disease progression caused death in 30 (10%) versus 43 (14.4%), and adverse events caused death in 46 (15.4%) versus 41 (13.7%), respectively. Of the 43 progression-related deaths in the placebo arm, 11 occurred within the first 6 months. Among the 106 placebo-arm deaths, 38 occurred in patients who received a BTKi as second-line therapy and 68 in patients who did not. Median OS was not reached in either arm, and the between-arm difference was not significant (HR, 0.86 [95% CI, 0.65 to 1.13]; P = .2743). After progression on placebo, 51 patients crossed over to acalabrutinib, while another 25 switched to a BTKi outside the trial. The trial took place during the COVID-19 pandemic; COVID-19 disease caused 33 deaths in the acalabrutinib arm and 26 in the placebo arm. In the prespecified sensitivity analysis censoring COVID-19 deaths, the OS difference remained statistically nonsignificant (HR, 0.75 [95% CI, 0.53 to 1.04]; P = .0797)."
+  },
+  {
+   "heading": "FIG 2. PFS and OS with and without COVID-19 deaths and PFS by acalabrutinib exposure.",
+   "content": "The figure displays PFS in the full analysis population, PFS with COVID-19 deaths censored, OS in the full analysis population including crossover, and OS with COVID-19 deaths censored. Symbols identify censored observations. In the full analysis population, PD occurred in 57 (19.1%) acalabrutinib recipients and 99 (33.1%) placebo recipients. With COVID-19 deaths censored, PFS events numbered 83 (27.8%) and 117 (39.1%), respectively; the median PFS estimates were NE (66.4 to NE) and 61.6 months (95% CI, 49.6 to 68.9). Full-population OS events numbered 97 (32.4%) and 106 (35.5%), respectively. Median OS estimates were NE (72.1 to NE) with acalabrutinib and NE (73.8 to NE) with placebo. With COVID-19 deaths censored, OS events numbered 64 (21.4%) and 80 (26.8%), respectively; median OS estimates were NE (NE to NE) and NE (73.8 to NE)."
+  },
+  {
+   "heading": "Safety",
+   "content": "Any-grade adverse events occurred in 99.7% of acalabrutinib recipients and 99% of placebo recipients. Grade 3 or greater adverse events occurred in 88.9% versus 88.2%. Grade 3 or greater serious adverse events affected 64.3% versus 55.9%; adjustment for exposure reduced the observed between-arm differences. The most frequent adverse events with acalabrutinib, identified as occurring in >30%, and their corresponding placebo rates were nausea (42.8% and 37.7%), neutropenia (40.1% and 41.4%), diarrhea (37.4% and 27.9%), COVID-19 disease (30.6% and 20.9%), and headache (30.3% and 14.1%). Appendix Tables A3 and A4 show adverse-event incidence during induction (0-6 cycles), maintenance (7-30 cycles), and monotherapy (30+ cycles). Among events of clinical interest, acalabrutinib versus placebo rates were 6.7% versus 4.4% for atrial fibrillation/flutter, 12.5% versus 16.2% for hypertension, and 78.1% versus 71.0% for infections. Grade ≥3 infections occurred in 41.1% versus 34.0%; exposure-adjusted rates were closer, at 17.4 v 16.0 per 100 patientyears. Any-grade COVID-19–related adverse events occurred in 40.7% versus 29.6%. Grade 3 or greater COVID-19 events occurred in 20.2% versus 16.8%, and grade 5 COVID-19 events in 9.4% versus 6.7%. COVID-19 adverse events caused treatment discontinuation in 31 (10.4%) acalabrutinib recipients and 19 (6.4%) placebo recipients. Appendix Table A6 presents COVID-19 incidence with and without adjustment for treatment exposure. Other adverse events causing discontinuation of acalabrutinib/placebo in one or more patients are presented in Appendix Table A7. COVID-19–related events were the most frequent adverse events causing discontinuation. Adverse events with fatal outcomes within 30 days after the last dose affected 36 (12.1%) patients with acalabrutinib and 30 (10.1%) with placebo. Among these fatal events, COVID-19 disease accounted for 24 (8.1%) and 16 (5.4%) patients, respectively. Fatal adverse events beyond 30 days after the last dose occurred in 10 (3.4%) and eight (2.7%) patients, respectively; four patients in each arm had fatal COVID-19 events."
+  },
+  {
+   "heading": "FIG 3. Subgroup analysis of PFS (full analysis population).",
+   "content": "The forest plot compares independent review committee–assessed PFS between treatment arms in the full analysis population and in subgroups defined by sex, age, geographic region, baseline ECOG PS score, tumor bulk, MCL type, Ki-67, Simplified MIPI score, COVID-19 vaccination status, and TP53 mutation. Geographic region and Simplified MIPI score use the interactive voice/web response system record."
+  },
+  {
+   "heading": "DISCUSSION",
+   "content": "In older patients with previously untreated MCL, adding acalabrutinib to bendamustine-rituximab produced a substantial, clinically meaningful PFS improvement over placebo plus bendamustine-rituximab. High-risk subgroups were small, but the findings did not suggest inferior outcomes in these patients, particularly those with high-risk MCL International Prognostic Index (MIPI) or Ki-67 ≥ 30%. OS did not differ significantly. However, most placebo-arm patients who progressed received subsequent anticancer therapy (75.8%), and BTKis were used in 90.7% of these patients at relapse, either within or outside the trial. Most placebo-arm patients who died had not received a BTKi. Clinical benefit was obtained without a major excess of toxicity. The higher adverse-event rates with acalabrutinib were likely partly attributable to longer treatment exposure, as exposure adjustment attenuated between-arm differences. The study overlapped the COVID-19 pandemic. Grade 3 or greater COVID-19–related adverse events, including events causing treatment discontinuation or death, were more frequent with acalabrutinib. Nevertheless, the primary end point was achieved, and PFS remained significantly improved after censoring COVID-19–related deaths. Because chemotherapy-free combinations have also shown good efficacy and tolerability, additional randomized trials will need to compare them with acalabrutinib plus bendamustine-rituximab."
+  },
+  {
+   "heading": "TABLE 2. Summary of Deaths (full analysis set)",
+   "content": "The table summarizes deaths in the full analysis set by treatment arm, with crossover included in the placebo arm. Categories include total deaths, disease progression, adverse events according to time since the last dose, other causes, and unknown causes. The other-cause category includes fatal adverse events occurring >30 days after the last study drug dose that were not considered treatment-related."
+  },
+  {
+   "heading": "TABLE 3. Summary of Adverse Events and Most Common Adverse Events",
+   "content": "The table compares treatment-emergent adverse events, severity categories, serious adverse events, and events causing acalabrutinib/placebo discontinuation between arms. It also lists the most common treatment-emergent adverse events occurring in ≥20% of either arm, with separate frequencies for any grade and Grade ≥3."
+  },
+  {
+   "heading": "DISCUSSION",
+   "content": "Introducing a highly active, relatively nontoxic treatment such as a BTKi into first-line therapy could improve standard care and expand therapeutic approaches. ECHO used an approach similar to SHINE, which tested ibrutinib added to bendamustine-rituximab in older patients with untreated MCL. In SHINE, median PFS was superior with ibrutinib: 80.6 months with ibrutinib versus 52.9 months with placebo, at a median follow-up of 84.7 months. SHINE did not show an OS difference (HR, 1.07 [95% CI, 0.81 to 1.40]), likely because of more adverse-event–related deaths in the ibrutinib arm and subsequent antilymphoma therapy. In ECHO, the OS HR was 0.86 (95% CI, 0.65 to 1.13; P = .27), with 97 deaths in the acalabrutinib arm and 106 in the placebo arm, despite shorter time on study (44.9 months) and frequent crossover. The authors interpret acalabrutinib in this setting as preserving the PFS advantage while avoiding the serious toxicity associated with ibrutinib combined with chemotherapy in older patients. In younger patients with MCL, TRIANGLE added ibrutinib to standard first-line treatment and showed better efficacy than the control without ibrutinib, establishing a new induction and maintenance standard. A further analysis found the ibrutinib-containing regimen without autologous stem-cell transplantation (ASCT) superior to ASCT without ibrutinib, suggesting that ASCT might eventually cease to be used in MCL. In older patients, first-line BTKi plus rituximab has yielded promising results. Randomized comparisons against standard chemoimmunotherapy are ongoing, alongside investigation of triplets containing venetoclax. Historically poor outcomes after relapse have raised concern about first-line BTKi use. The authors consider this less concerning in light of newer evidence for earlier-line BTKi treatment and the substantial activity retained after covalent BTKi therapy by noncovalent BTKis, BTK protein degraders, CAR-T therapies, and T-cell–engaging bispecific antibodies. In conclusion, adding acalabrutinib to bendamustine-rituximab improved PFS in patients 65 years or older with previously untreated MCL. OS was not significantly different, although most patients progressing on placebo subsequently crossed over to a BTKi."
+  },
+  {
+   "heading": "TABLE A1. Subsequent Anticancer Therapy",
+   "content": "The table summarizes anticancer treatments received after study therapy in the acalabrutinib plus bendamustine-rituximab arm and the placebo plus bendamustine-rituximab arm, including crossover. It reports receipt of subsequent treatment, subsequent Bruton tyrosine kinase inhibitors, and individual regimens grouped as BTKi, chemotherapy-based, targeted/immune therapy, or other treatment. Percentages for subsequent Bruton tyrosine kinase inhibitor use are calculated among patients who received at least one subsequent treatment. Percentages for individual subsequent regimens use the full analysis set as the denominator. Individual patients could receive >1 therapy within a therapeutic category."
+  },
+  {
+   "heading": "TABLE A2. Exposure-Adjusted Incidence Rates of Overall Adverse Events",
+   "content": "The table compares exposure-adjusted adverse event rates between the treatment arms, covering grade ≥3 events, grade 5 events, serious adverse events, grade ≥3 serious adverse events, and treatment-emergent adverse events resulting in acalabrutinib/placebo discontinuation. Rates are expressed per 100 person-years. The exposure-adjusted incidence rate is calculated by multiplying the number of patients experiencing an event by 100 and dividing by the total exposure time in years among all patients at risk during the main study period."
+  },
+  {
+   "heading": "TABLE A3. Summary of Adverse Events by Treatment Period (cycles)",
+   "content": "The table summarizes treatment-emergent adverse events by treatment arm and treatment period. It includes events of any grade, grade ≥3 events, grade 5 events, serious adverse events, grade ≥3 serious adverse events, and events resulting in acalabrutinib/placebo discontinuation."
+  },
+  {
+   "heading": "TABLE A4. Most Common Adverse Events by Treatment Period (cycles)",
+   "content": "The table presents adverse events by treatment period and treatment arm, with counts and percentages for events of any grade and grade 3-4. It covers organ-system categories and individual events, including hematologic abnormalities, cardiac disorders, gastrointestinal symptoms, general disorders, infections, infusion-related reactions, laboratory abnormalities, metabolic and nutritional disorders, musculoskeletal disorders, neoplasms, neurologic symptoms, psychiatric disorders, renal and urinary disorders, reproductive disorders, respiratory symptoms, skin disorders, and vascular disorders."
+  },
+  {
+   "heading": "TABLE A5. Events of Clinical Interest",
+   "content": "The table compares events of clinical interest between treatment arms, reporting events of any grade and grade ≥3. Categories include cardiac events, atrial fibrillation/flutter, ventricular tachyarrhythmias, neutropenia, bleeding, major bleeding, hypertension, infections, interstitial lung disease/pneumonitis, and second primary malignancies excluding nonmelanoma skin malignancies. These categories combine related preferred terms. The ventricular tachyarrhythmia category includes ventricular arrhythmia, ventricular extrasystoles, and ventricular tachycardia."
+  },
+  {
+   "heading": "TABLE A6. Impact of COVID-19 Disease",
+   "content": "The table compares COVID-19–related adverse events between treatment arms using patient counts, percentages, and exposure-adjusted incidence rates per 100 person-years. It includes events of any grade, grade ≥3 events, grade 5 events, serious adverse events, grade ≥3 serious adverse events, and events leading to acalabrutinib/placebo discontinuation. Exposure-adjusted incidence is calculated as the number of patients with an event multiplied by 100, divided by the total exposure time in years for all patients at risk during the main study period."
+  },
+  {
+   "heading": "TABLE A7. Adverse Events Leading to Discontinuation of Acalabrutinib/Placebo in >1 Patient",
+   "content": "The table lists adverse events associated with discontinuation of acalabrutinib/placebo in >1 patient and compares treatment arms using counts and percentages for events of any grade and grade ≥3. The listed events include COVID-19 disease, COVID-19 pneumonia, neutropenia, pneumonia, hepatitis B reactivation, pyrexia, pneumonitis, atrial fibrillation, anemia, cellulitis, cytomegalovirus infection, increased ALT, colorectal adenocarcinoma, headache, sepsis, myocardial infarction, thrombocytopenia, fatigue, and increased hepatitis B DNA."
+  },
+  {
+   "heading": "TABLE A8. Adverse Events With Fatal Outcome",
+   "content": "The table compares fatal adverse events between treatment arms, separating those occurring within 30 days after the last dose from those occurring beyond 30 days after the last dose. It provides counts and percentages for individual fatal events, including COVID-19 disease and pneumonia, other infections, respiratory complications, malignancies, cardiovascular events, tumor lysis syndrome, accidents, and other causes."
+  }
+ ],
+ "main_findings": [
+  {
+   "description": "Adding acalabrutinib to bendamustine-rituximab significantly prolonged independent review committee–assessed PFS compared with placebo plus bendamustine-rituximab.",
+   "metric": "Stratified HR",
+   "value": "0.73",
+   "ci_95": "0.57 to 0.94",
+   "p_value": ".0160",
+   "n_events": "Acalabrutinib: 110 (36.8%); placebo: 137 (45.8%)",
+   "context": "The full analysis set included 299 patients per arm. At a median follow-up of 49.8 months calculated by reverse Kaplan-Meier, median PFS was 66.4 months (95% CI, 55.1 to not evaluable) with acalabrutinib and 49.6 months (95% CI, 36.0 to 64.1) with placebo. PD accounted for 57 (19.1%) and 99 (33.1%) patients, respectively."
+  },
+  {
+   "description": "The prespecified analysis censoring deaths from COVID-19 continued to show a significant PFS advantage with acalabrutinib.",
+   "metric": "Stratified HR",
+   "value": "0.64",
+   "ci_95": "0.48 to 0.84",
+   "p_value": ".0017",
+   "n_events": "Acalabrutinib: 83 (27.8%); placebo: 117 (39.1%)",
+   "context": "Median PFS was not reached with acalabrutinib, shown in Figure 2B as NE (95% CI, 66.4 to NE), versus 61.6 months (95% CI, 49.6 to 68.9) with placebo. PD occurred in 57 (19.1%) and 99 (33.1%), respectively."
+  },
+  {
+   "description": "OS did not differ significantly between treatment arms in the analysis that included crossover.",
+   "metric": "Stratified HR",
+   "value": "0.86",
+   "ci_95": "0.65 to 1.13",
+   "p_value": ".2743",
+   "n_events": "Acalabrutinib: 97 (32.4%) deaths; placebo: 106 (35.5%) deaths",
+   "context": "Median OS was not reached in either arm. Figure 2C reports median OS as NE (95% CI, 72.1 to NE) with acalabrutinib and NE (95% CI, 73.8 to NE) with placebo. The abstract and discussion report P = .27."
+  },
+  {
+   "description": "Censoring COVID-19 deaths in the prespecified sensitivity analysis did not produce a statistically significant OS difference.",
+   "metric": "Stratified HR",
+   "value": "0.75",
+   "ci_95": "0.53 to 1.04",
+   "p_value": ".0797",
+   "n_events": "Acalabrutinib: 64 (21.4%); placebo: 80 (26.8%)",
+   "context": "Median OS remained NE in both arms: 95% CI, NE to NE with acalabrutinib and 73.8 to NE with placebo."
+  },
+  {
+   "description": "Independent review committee–assessed overall response was frequent in both arms, with a higher complete response rate in the acalabrutinib arm.",
+   "metric": "Overall response rate; complete response rate",
+   "value": "Acalabrutinib: 91.0%; 66.6%. Placebo: 88.0%; 53.5%.",
+   "ci_95": "Overall response: acalabrutinib, 87.3 to 93.8; placebo, 83.9 to 91.3",
+   "p_value": null,
+   "n_events": null,
+   "context": "Responses were evaluated by the independent review committee."
+  },
+  {
+   "description": "The reported median response duration was longer with acalabrutinib than with placebo.",
+   "metric": "Median duration of response",
+   "value": "Acalabrutinib: 63.5 months; placebo: 53.8 months",
+   "ci_95": "Acalabrutinib: 52.5 to not evaluable; placebo: 37.6 to 66.1",
+   "p_value": null,
+   "n_events": null,
+   "context": null
+  },
+  {
+   "description": "MRD negativity at the end of induction was reported in both treatment arms.",
+   "metric": "MRD negativity rate (10−5)",
+   "value": "Acalabrutinib: 70.7%; placebo: 67.9%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "Acalabrutinib: n = 188 of 266; placebo: n = 171 of 252",
+   "context": "Assessment followed six induction cycles at 24 weeks."
+  },
+  {
+   "description": "Among patients who were MRD-negative after induction, conversion to MRD-positive during maintenance was reported less frequently with acalabrutinib.",
+   "metric": "MRD-negative to MRD-positive conversion rate",
+   "value": "Acalabrutinib: 6%; placebo: 15%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "Acalabrutinib: n = 11 of 188; placebo: n = 26 of 171",
+   "context": "Patients were MRD-negative at the end of induction and were followed during maintenance."
+  },
+  {
+   "description": "Some patients who remained MRD-positive after induction became MRD-negative during maintenance.",
+   "metric": "MRD-positive to MRD-negative conversion rate",
+   "value": "Acalabrutinib: 37.5%; placebo: 20%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "Acalabrutinib: n = 3 of 8; placebo: n = 3 of 15",
+   "context": "Patients were MRD-positive after induction at 24 weeks."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": "Among 297 treated patients per arm, treatment-emergent adverse events occurred in 296 (99.7%) with acalabrutinib plus bendamustine-rituximab and 294 (99.0%) with placebo plus bendamustine-rituximab. Serious adverse events occurred in 205 (69.0%) and 184 (62.0%), respectively.",
+  "grade_3_4_events": "Overall grade ≥3 treatment-emergent adverse events occurred in 264 (88.9%) with acalabrutinib and 262 (88.2%) with placebo; grade ≥3 serious adverse events occurred in 191 (64.3%) and 166 (55.9%), respectively.",
+  "discontinuations": "In the full analysis set, adverse events were recorded as the reason for stopping acalabrutinib in 129 (43.1%) and placebo in 94 (31.4%). In the safety analysis set, treatment-emergent adverse events led to acalabrutinib/placebo discontinuation in 127 (42.8%) versus 92 (31.0%). COVID-19–related adverse events led to discontinuation in 31 (10.4%) versus 19 (6.4%) and were the most frequent adverse events prompting discontinuation. Exposure-adjusted discontinuation incidence was 15.5 versus 12.4 per 100 person-years.",
+  "related_deaths": null,
+  "notable_adverse_events": [
+   "For the following safety comparisons, acalabrutinib plus bendamustine-rituximab is presented before placebo plus bendamustine-rituximab; each safety arm contained 297 patients unless a treatment-period denominator is specified.",
+   "Grade 5 treatment-emergent adverse events: 36 (12.1%) versus 30 (10.1%). Exposure-adjusted grade 5 incidence: 4.2 versus 4.0 per 100 person-years.",
+   "Exposure-adjusted overall grade ≥3 adverse-event incidence: 83.3 versus 106.8 per 100 person-years; serious adverse-event incidence: 40.0 versus 36.3; grade ≥3 serious adverse-event incidence: 32.6 versus 29.3. Adjustment for treatment exposure attenuated the observed between-arm differences.",
+   "Nausea, any grade: 127 (42.8%) versus 112 (37.7%); grade ≥3: 4 (1.3%) versus 4 (1.3%).",
+   "Neutropenia in the common treatment-emergent adverse-event summary, any grade: 119 (40.1%) versus 123 (41.4%); grade ≥3: 105 (35.4%) versus 110 (37.0%).",
+   "Diarrhea, any grade: 111 (37.4%) versus 83 (27.9%); grade ≥3: 9 (3.0%) versus 7 (2.4%).",
+   "COVID-19 disease, any grade: 91 (30.6%) versus 62 (20.9%); grade ≥3: 26 (8.8%) versus 21 (7.1%).",
+   "Headache, any grade: 90 (30.3%) versus 42 (14.1%); grade ≥3: 4 (1.3%) versus 2 (0.7%).",
+   "Fatigue, any grade: 87 (29.3%) versus 72 (24.2%); grade ≥3: 8 (2.7%) versus 11 (3.7%).",
+   "Pyrexia, any grade: 86 (29.0%) versus 72 (24.2%); grade ≥3: 7 (2.4%) versus 4 (1.3%).",
+   "Cough, any grade: 80 (26.9%) versus 60 (20.2%); grade ≥3: 0 versus 1 (0.3%).",
+   "Vomiting, any grade: 76 (25.6%) versus 41 (13.8%); grade ≥3: 2 (0.7%) versus 3 (1.0%).",
+   "Constipation, any grade: 73 (24.6%) versus 75 (25.3%); grade ≥3: 3 (1.0%) versus 1 (0.3%).",
+   "Anemia, any grade: 68 (22.9%) versus 60 (20.2%); grade ≥3: 28 (9.4%) versus 30 (10.1%).",
+   "Rash, any grade: 61 (20.5%) versus 48 (16.2%); grade ≥3: 4 (1.3%) versus 4 (1.3%).",
+   "Infusion-related reaction, any grade: 43 (14.5%) versus 65 (21.9%); grade ≥3: 2 (0.7%) versus 6 (2.0%).",
+   "Grouped events of clinical interest: cardiac events, any grade, 71 (23.9%) versus 55 (18.5%); grade ≥3, 23 (7.7%) versus 18 (6.1%).",
+   "Grouped events of clinical interest: atrial fibrillation/flutter, any grade, 20 (6.7%) versus 13 (4.4%); grade ≥3, 12 (4.0%) versus 5 (1.7%).",
+   "Grouped events of clinical interest: ventricular tachyarrhythmias, any grade, 7 (2.4%) versus 7 (2.4%); grade ≥3, 0 versus 0. Acalabrutinib events comprised ventricular arrhythmia (n = 2, grade 1), ventricular extrasystoles (n = 2, grade 1; n = 2, grade 2), and ventricular tachycardia (n = 1, grade 1). Placebo events comprised ventricular arrhythmia (n = 1, grade 1; n = 1, grade 2), ventricular extrasystoles (n = 3, grade 1; n = 1, grade 2), and ventricular tachycardia (n = 1, grade 2).",
+   "Grouped events of clinical interest: neutropenia, any grade, 163 (54.9%) versus 166 (55.9%); grade ≥3, 149 (50.2%) versus 138 (46.5%).",
+   "Grouped events of clinical interest: bleeding, any grade, 84 (28.3%) versus 51 (17.2%); grade ≥3, 6 (2.0%) versus 10 (3.4%).",
+   "Grouped events of clinical interest: major bleeding, any grade, 7 (2.4%) versus 16 (5.4%); grade ≥3, 6 (2.0%) versus 10 (3.4%).",
+   "Grouped events of clinical interest: hypertension, any grade, 37 (12.5%) versus 48 (16.2%); grade ≥3, 17 (5.7%) versus 25 (8.4%).",
+   "Grouped events of clinical interest: infections, any grade, 232 (78.1%) versus 211 (71.0%); grade ≥3, 122 (41.1%) versus 101 (34.0%). Exposure-adjusted grade ≥3 infection rates were 17.4 versus 16.0 per 100 patientyears.",
+   "Grouped events of clinical interest: interstitial lung disease/pneumonitis, any grade, 10 (3.4%) versus 10 (3.4%); grade ≥3, 2 (0.7%) versus 4 (1.3%).",
+   "Grouped events of clinical interest: second primary malignancies excluding nonmelanoma skin, any grade, 29 (9.8%) versus 32 (10.8%); grade ≥3, 16 (5.4%) versus 20 (6.7%).",
+   "COVID-19–related adverse events, any grade: 121 (40.7%) versus 88 (29.6%); grade ≥3: 60 (20.2%) versus 50 (16.8%); grade 5: 28 (9.4%) versus 20 (6.7%). Table A6 labels the corresponding exposure-adjusted rates per 100 person-years as 0.162 versus 0.129, 0.073 versus 0.069, and 0.033 versus 0.026.",
+   "COVID-19–related serious adverse events: 60 (20.2%) versus 52 (17.5%); grade ≥3 serious events: 58 (19.5%) versus 48 (16.2%). Table A6 labels the corresponding exposure-adjusted rates per 100 person-years as 0.073 versus 0.071 and 0.070 versus 0.066. For COVID-19–related adverse events leading to discontinuation, these rates were 0.036 versus 0.025.",
+   "Fatal adverse events within 30 days after the last dose occurred in 36 (12.1%) versus 30 (10.1%); fatal COVID-19 disease accounted for 24 (8.1%) versus 16 (5.4%) in the narrative. Fatal adverse events beyond 30 days occurred in 10 (3.4%) versus eight (2.7%), including fatal COVID-19 events in four patients in each arm.",
+   "Table A8 fatal adverse events within 30 days after the last dose: COVID-19 pneumonia, 15 (5.1%) versus 10 (3.4%); COVID-19 disease, 8 (2.7%) versus 6 (2.0%); pneumonia, 3 (1.0%) versus 0; Clostridium difficile colitis, 1 (0.3%) versus 0; dyspnea, 1 (0.3%) versus 0; intestinal adenocarcinoma, 1 (0.3%) versus 0; neuroendocrine carcinoma, 1 (0.3%) versus 0; Cytomegalovirus pneumonia, 1 (0.3%) versus 0; pneumonitis, 1 (0.3%) versus 0; postacute COVID-19 syndrome, 1 (0.3%) versus 0.",
+   "Additional Table A8 fatal adverse events within 30 days after the last dose: sepsis, 1 (0.3%) versus 2 (0.7%); tumor lysis syndrome, 1 (0.3%) versus 1 (0.3%); urosepsis, 1 (0.3%) versus 0; aortic aneurysm rupture, 0 versus 1 (0.3%); cardiac arrest, 0 versus 1 (0.3%); cardiopulmonary failure, 0 versus 1 (0.3%); gunshot wound, 0 versus 1 (0.3%); malignant melanoma, 0 versus 1 (0.3%); myocardial infarction, 0 versus 1 (0.3%); pulmonary embolism, 0 versus 2 (0.7%); respiratory failure, 0 versus 1 (0.3%); road traffic accident, 0 versus 1 (0.3%); transitional cell carcinoma, 0 versus 1 (0.3%).",
+   "Table A8 fatal adverse events beyond 30 days after the last dose: COVID-19 disease, 2 (0.7%) versus 1 (0.3%); COVID-19 pneumonia, 2 (0.7%) versus 3 (1.0%); sepsis, 2 (0.7%) versus 1 (0.3%); cachexia, cholangiocarcinoma, meningitis, and septic shock, each 1 (0.3%) versus 0; febrile neutropenia, interstitial lung disease, and multiple organ dysfunction syndrome, each 0 versus 1 (0.3%).",
+   "Table A7 discontinuations, with any grade followed by grade ≥3 for each arm: COVID-19 disease, acalabrutinib 14 (4.7%), 9 (3.0%), versus placebo 9 (3.0%), 6 (2.0%); COVID-19 pneumonia, 13 (4.4%), 11 (3.7%), versus 8 (2.7%), 8 (2.7%); neutropenia, 12 (4.0%), 11 (3.7%), versus 10 (3.4%), 9 (3.0%); pneumonia, 5 (1.7%), 5 (1.7%), versus 1 (0.3%), 1 (0.3%).",
+   "Additional Table A7 discontinuations, with any grade followed by grade ≥3 for each arm: Hepatitis B reactivation, acalabrutinib 4 (1.3%), 1 (0.3%), versus placebo 5 (1.7%), 0; pyrexia, 2 (0.7%), 0, versus 1 (0.3%), 1 (0.3%); pneumonitis, 2 (0.7%), 1 (0.3%), versus 1 (0.3%), 1 (0.3%); atrial fibrillation, 2 (0.7%), 2 (0.7%), versus 1 (0.3%), 0.",
+   "Additional Table A7 discontinuations, with any grade followed by grade ≥3 for each arm: anemia, acalabrutinib 2 (0.7%), 2 (0.7%), versus placebo 0, 0; cellulitis, Cytomegalovirus infection, and colorectal adenocarcinoma, each 2 (0.7%), 1 (0.3%), versus 0, 0; ALT increased, 2 (0.7%), 2 (0.7%), versus 0, 0; headache, 2 (0.7%), 0, versus 0, 0.",
+   "Additional Table A7 discontinuations, with any grade followed by grade ≥3 for each arm: sepsis, acalabrutinib 1 (0.3%), 1 (0.3%), versus placebo 3 (1.0%), 3 (1.0%); myocardial infarction, 1 (0.3%), 1 (0.3%), versus 2 (0.7%), 2 (0.7%); thrombocytopenia, 0, 0, versus 2 (0.7%), 2 (0.7%); fatigue, 0, 0, versus 2 (0.7%), 1 (0.3%); Hepatitis B DNA increased, 0, 0, versus 2 (0.7%), 0.",
+   "During cycles 0-6, with 297 patients per arm, any treatment-emergent adverse event occurred in 287 (96.6%) versus 289 (97.3%); grade ≥3 events in 208 (70.0%) versus 204 (68.7%); grade 5 events in 4 (1.3%) versus 7 (2.4%); serious adverse events in 92 (31.0%) versus 80 (26.9%); grade ≥3 serious events in 80 (26.9%) versus 73 (24.6%); adverse-event discontinuations in 24 (8.1%) versus 26 (8.8%).",
+   "During cycles 7-30, with 259 acalabrutinib and 248 placebo patients, any treatment-emergent adverse event occurred in 249 (96.1%) versus 234 (94.4%); grade ≥3 events in 168 (64.9%) versus 156 (62.9%); grade 5 events in 15 (5.8%) versus 13 (5.2%); serious adverse events in 107 (41.3%) versus 90 (36.3%); grade ≥3 serious events in 95 (36.7%) versus 75 (30.2%); adverse-event discontinuations in 62 (23.9%) versus 47 (19.0%).",
+   "During the later monotherapy period in Table A3, any treatment-emergent adverse event occurred in 143 (90.5%) versus 123 (88.5%); grade ≥3 events in 90 (57.0%) versus 63 (45.3%); grade 5 events in 17 (10.8%) versus 10 (7.2%); serious adverse events in 71 (44.9%) versus 53 (38.1%); grade ≥3 serious events in 67 (42.4%) versus 46 (33.1%); adverse-event discontinuations in 41 (25.9%) versus 19 (13.7%). The acalabrutinib denominator was 158.",
+   "For the following Table A4 treatment-period findings, periods are induction, maintenance, and monotherapy, in that order. Within each period, results are acalabrutinib any grade, grade 3-4, followed by placebo any grade, grade 3-4.",
+   "Blood and lymphatic system disorders by period: induction, 144 (48.5%), 100 (33.7%), versus 128 (43.1%), 97 (32.7%); maintenance, 102 (39.4%), 70 (27.0%), versus 104 (41.9%), 78 (31.5%); monotherapy, 28 (17.7%), 20 (12.7%), versus 20 (14.4%), 12 (8.6%).",
+   "Neutropenia by period: induction, 92 (31.0%), 76 (25.6%), versus 90 (30.3%), 75 (25.3%); maintenance, 74 (28.6%), 62 (23.9%), versus 79 (31.9%), 70 (28.2%); monotherapy, 17 (10.8%), 14 (8.9%), versus 11 (7.9%), 6 (4.3%).",
+   "Anemia by period: induction, 48 (16.2%), 17 (5.7%), versus 39 (13.1%), 18 (6.1%); maintenance, 28 (10.8%), 8 (3.1%), versus 25 (10.1%), 8 (3.2%); monotherapy, 7 (4.4%), 4 (2.5%), versus 11 (7.9%), 7 (5.0%).",
+   "Thrombocytopenia by period: induction, 31 (10.4%), 16 (5.4%), versus 32 (10.8%), 15 (5.1%); maintenance, 11 (4.2%), 3 (1.2%), versus 4 (1.6%), 1 (0.4%); monotherapy, 3 (1.9%), 1 (0.6%), versus 0, 0.",
+   "Cardiac disorders by period: induction, 38 (12.8%), 10 (3.4%), versus 24 (8.1%), 6 (2.0%); maintenance, 26 (10.0%), 8 (3.1%), versus 25 (10.1%), 5 (2.0%); monotherapy, 15 (9.5%), 6 (3.8%), versus 11 (7.9%), 4 (2.9%).",
+   "Ear and labyrinth disorders by period: induction, 14 (4.7%), 1 (0.3%), versus 7 (2.4%), 0; maintenance, 12 (4.6%), 2 (0.8%), versus 8 (3.2%), 0; monotherapy, 8 (5.1%), 0, versus 4 (2.9%), 0.",
+   "Endocrine disorders by period: induction, 2 (0.7%), 0, versus 2 (0.7%), 0; maintenance, 4 (1.5%), 0, versus 2 (0.8%), 0; monotherapy, 0, 0, versus 1 (0.7%), 0.",
+   "Eye disorders by period: induction, 35 (11.8%), 0, versus 22 (7.4%), 0; maintenance, 29 (11.2%), 3 (1.2%), versus 25 (10.1%), 2 (0.8%); monotherapy, 13 (8.2%), 1 (0.6%), versus 13 (9.4%), 5 (3.6%).",
+   "GI disorders by period: induction, 192 (64.6%), 16 (5.4%), versus 192 (64.6%), 19 (6.4%); maintenance, 113 (43.6%), 17 (6.6%), versus 79 (31.9%), 11 (4.4%); monotherapy, 48 (30.4%), 4 (2.5%), versus 32 (23.0%), 2 (1.4%).",
+   "Nausea by period: induction, 117 (39.4%), 4 (1.3%), versus 103 (34.7%), 3 (1.0%); maintenance, 14 (5.4%), 0, versus 19 (7.7%), 2 (0.8%); monotherapy, 10 (6.3%), 0, versus 4 (2.9%), 0.",
+   "Diarrhea by period: induction, 72 (24.2%), 2 (0.7%), versus 60 (20.2%), 6 (2.0%); maintenance, 51 (19.7%), 6 (2.3%), versus 27 (10.9%), 1 (0.4%); monotherapy, 20 (12.7%), 1 (0.6%), versus 7 (5.0%), 0.",
+   "Vomiting by period: induction, 63 (21.2%), 1 (0.3%), versus 33 (11.1%), 3 (1.0%); maintenance, 22 (8.5%), 0, versus 10 (4.0%), 0; monotherapy, 6 (3.8%), 1 (0.6%), versus 0, 0.",
+   "Constipation by period: induction, 58 (19.5%), 3 (1.0%), versus 71 (23.9%), 1 (0.3%); maintenance, 21 (8.1%), 0, versus 7 (2.8%), 0; monotherapy, 6 (3.8%), 0, versus 6 (4.3%), 0.",
+   "General disorders and administration site conditions by period: induction, 144 (48.5%), 15 (5.1%), versus 137 (46.1%), 17 (5.7%); maintenance, 82 (31.7%), 7 (2.7%), versus 67 (27.0%), 3 (1.2%); monotherapy, 40 (25.3%), 2 (1.3%), versus 28 (20.1%), 1 (0.7%).",
+   "Fatigue by period: induction, 77 (25.9%), 7 (2.4%), versus 63 (21.2%), 10 (3.4%); maintenance, 24 (9.3%), 1 (0.4%), versus 18 (7.3%), 1 (0.4%); monotherapy, 11 (7.0%), 1 (0.6%), versus 8 (5.8%), 1 (0.7%).",
+   "Pyrexia by period: induction, 59 (19.9%), 6 (2.0%), versus 54 (18.2%), 4 (1.3%); maintenance, 28 (10.8%), 1 (0.4%), versus 21 (8.5%), 0; monotherapy, 7 (4.4%), 0, versus 5 (3.6%), 0.",
+   "Edema peripheral by period: induction, 24 (8.1%), 0, versus 31 (10.4%), 0; maintenance, 20 (7.7%), 1 (0.4%), versus 16 (6.5%), 0; monotherapy, 7 (4.4%), 0, versus 2 (1.4%), 0.",
+   "Hepatobiliary disorders by period: induction, 6 (2.0%), 3 (1.0%), versus 6 (2.0%), 1 (0.3%); maintenance, 5 (1.9%), 2 (0.8%), versus 6 (2.4%), 3 (1.2%); monotherapy, 2 (1.3%), 2 (1.3%), versus 0, 0.",
+   "Immune system disorders by period: induction, 13 (4.4%), 3 (1.0%), versus 8 (2.7%), 1 (0.3%); maintenance, 13 (5.0%), 0, versus 3 (1.2%), 0; monotherapy, 2 (1.3%), 0, versus 4 (2.9%), 1 (0.7%).",
+   "Infections and infestations by period: induction, 111 (37.4%), 24 (8.1%), versus 114 (38.4%), 31 (10.4%); maintenance, 176 (68.0%), 54 (20.8%), versus 130 (52.4%), 37 (14.9%); monotherapy, 112 (70.9%), 32 (20.3%), versus 85 (61.2%), 23 (16.5%).",
+   "Upper respiratory tract infection by period: induction, 23 (7.7%), 1 (0.3%), versus 23 (7.7%), 0; maintenance, 31 (12.0%), 0, versus 15 (6.0%), 0; monotherapy, 12 (7.6%), 0, versus 18 (12.9%), 0.",
+   "Pneumonia by period: induction, 13 (4.4%), 6 (2.0%), versus 14 (4.7%), 9 (3.0%); maintenance, 31 (12.0%), 15 (5.8%), versus 17 (6.9%), 5 (2.0%); monotherapy, 11 (7.0%), 6 (3.8%), versus 11 (7.9%), 7 (5.0%).",
+   "COVID-19 disease by period: induction, 1 (0.3%), 0, versus 3 (1.0%), 2 (0.7%); maintenance, 38 (14.7%), 13 (5.0%), versus 22 (8.9%), 5 (2.0%); monotherapy, 57 (36.1%), 5 (3.2%), versus 42 (30.2%), 9 (6.5%).",
+   "COVID-19 pneumonia by period: induction, 0, 0, versus 1 (0.3%), 1 (0.3%); maintenance, 19 (7.3%), 6 (2.3%), versus 16 (6.5%), 12 (4.8%); monotherapy, 29 (18.4%), 19 (12.0%), versus 21 (15.1%), 8 (5.8%).",
+   "Injury, poisoning, and procedural complications by period: induction, 75 (25.3%), 3 (1.0%), versus 85 (28.6%), 7 (2.4%); maintenance, 57 (22.0%), 5 (1.9%), versus 35 (14.1%), 3 (1.2%); monotherapy, 23 (14.6%), 5 (3.2%), versus 14 (10.1%), 3 (2.2%).",
+   "Infusion-related reaction by period: induction, 40 (13.5%), 1 (0.3%), versus 63 (21.2%), 6 (2.0%); maintenance, 2 (0.8%), 0, versus 3 (1.2%), 0; monotherapy, 1 (0.6%), 1 (0.6%), versus 1 (0.7%), 0.",
+   "Investigations by period: induction, 113 (38.0%), 58 (19.5%), versus 101 (34.0%), 51 (17.2%); maintenance, 79 (30.5%), 43 (16.6%), versus 80 (32.3%), 37 (14.9%); monotherapy, 33 (20.9%), 11 (7.0%), versus 32 (23.0%), 6 (4.3%).",
+   "Neutrophil count decreased by period: induction, 39 (13.1%), 29 (9.8%), versus 39 (13.1%), 24 (8.1%); maintenance, 38 (14.7%), 29 (11.2%), versus 23 (9.3%), 12 (4.8%); monotherapy, 7 (4.4%), 5 (3.2%), versus 5 (3.6%), 2 (1.4%).",
+   "WBC count decreased by period: induction, 32 (10.8%), 17 (5.7%), versus 25 (8.4%), 7 (2.4%); maintenance, 28 (10.8%), 18 (6.9%), versus 19 (7.7%), 8 (3.2%); monotherapy, 5 (3.2%), 4 (2.5%), versus 4 (2.9%), 2 (1.4%).",
+   "Lymphocyte count decreased by period: induction, 21 (7.1%), 18 (6.1%), versus 25 (8.4%), 24 (8.1%); maintenance, 9 (3.5%), 7 (2.7%), versus 25 (10.1%), 20 (8.1%); monotherapy, 3 (1.9%), 3 (1.9%), versus 6 (4.3%), 3 (2.2%).",
+   "Metabolism and nutrition disorders by period: induction, 107 (36.0%), 25 (8.4%), versus 100 (33.7%), 25 (8.4%); maintenance, 58 (22.4%), 11 (4.2%), versus 58 (23.4%), 12 (4.8%); monotherapy, 25 (15.8%), 8 (5.1%), versus 19 (13.7%), 3 (2.2%).",
+   "Decreased appetite by period: induction, 33 (11.1%), 0, versus 35 (11.8%), 1 (0.3%); maintenance, 13 (5.0%), 0, versus 3 (1.2%), 0; monotherapy, 1 (0.6%), 0, versus 2 (1.4%), 0.",
+   "Musculoskeletal and connective tissue disorders by period: induction, 88 (29.6%), 6 (2.0%), versus 66 (22.2%), 4 (1.3%); maintenance, 81 (31.3%), 7 (2.7%), versus 67 (27.0%), 3 (1.2%); monotherapy, 35 (22.2%), 4 (2.5%), versus 32 (23.0%), 4 (2.9%).",
+   "Arthralgia by period: induction, 19 (6.4%), 2 (0.7%), versus 22 (7.4%), 1 (0.3%); maintenance, 33 (12.7%), 0, versus 23 (9.3%), 1 (0.4%); monotherapy, 6 (3.8%), 0, versus 13 (9.4%), 1 (0.7%).",
+   "Neoplasms benign, malignant, and unspecified, including cysts and polyps, by period: induction, 10 (3.4%), 2 (0.7%), versus 7 (2.4%), 1 (0.3%); maintenance, 36 (13.9%), 12 (4.6%), versus 29 (11.7%), 13 (5.2%); monotherapy, 31 (19.6%), 7 (4.4%), versus 21 (15.1%), 7 (5.0%).",
+   "Nervous system disorders by period: induction, 124 (41.8%), 14 (4.7%), versus 86 (29.0%), 10 (3.4%); maintenance, 51 (19.7%), 7 (2.7%), versus 55 (22.2%), 7 (2.8%); monotherapy, 23 (14.6%), 6 (3.8%), versus 25 (18.0%), 7 (5.0%).",
+   "Headache by period: induction, 84 (28.3%), 4 (1.3%), versus 32 (10.8%), 1 (0.3%); maintenance, 11 (4.2%), 0, versus 11 (4.4%), 0; monotherapy, 2 (1.3%), 0, versus 5 (3.6%), 1 (0.7%).",
+   "Dizziness by period: induction, 31 (10.4%), 1 (0.3%), versus 31 (10.4%), 1 (0.3%); maintenance, 17 (6.6%), 0, versus 16 (6.5%), 0; monotherapy, 3 (1.9%), 1 (0.6%), versus 9 (6.5%), 0.",
+   "Product issues by period: induction, 1 (0.3%), 0, versus 0, 0; maintenance, 0, 0, versus 2 (0.8%), 0; monotherapy, 0, 0, versus 0, 0.",
+   "Psychiatric disorders by period: induction, 35 (11.8%), 0, versus 24 (8.1%), 3 (1.0%); maintenance, 17 (6.6%), 1 (0.4%), versus 13 (5.2%), 0; monotherapy, 8 (5.1%), 1 (0.6%), versus 5 (3.6%), 0.",
+   "Renal and urinary disorders by period: induction, 28 (9.4%), 7 (2.4%), versus 30 (10.1%), 4 (1.3%); maintenance, 28 (10.8%), 5 (1.9%), versus 23 (9.3%), 6 (2.4%); monotherapy, 15 (9.5%), 3 (1.9%), versus 7 (5.0%), 1 (0.7%).",
+   "Reproductive system and breast disorders by period: induction, 9 (3.0%), 0, versus 9 (3.0%), 1 (0.3%); maintenance, 21 (8.1%), 2 (0.8%), versus 16 (6.5%), 0; monotherapy, 9 (5.7%), 1 (0.6%), versus 2 (1.4%), 0.",
+   "Respiratory, thoracic, and mediastinal disorders by period: induction, 98 (33.0%), 10 (3.4%), versus 78 (26.3%), 15 (5.1%); maintenance, 87 (33.6%), 4 (1.5%), versus 71 (28.6%), 10 (4.0%); monotherapy, 36 (22.8%), 4 (2.5%), versus 29 (20.9%), 3 (2.2%).",
+   "Cough by period: induction, 37 (12.5%), 0, versus 36 (12.1%), 0; maintenance, 49 (18.9%), 0, versus 34 (13.7%), 1 (0.4%); monotherapy, 14 (8.9%), 0, versus 12 (8.6%), 0.",
+   "Dyspnea by period: induction, 30 (10.1%), 2 (0.7%), versus 17 (5.7%), 7 (2.4%); maintenance, 15 (5.8%), 0, versus 8 (3.2%), 0; monotherapy, 6 (3.8%), 1 (0.6%), versus 5 (3.6%), 0.",
+   "Skin and subcutaneous tissue disorders by period: induction, 157 (52.9%), 38 (12.8%), versus 106 (35.7%), 8 (2.7%); maintenance, 94 (36.3%), 10 (3.9%), versus 67 (27.0%), 3 (1.2%); monotherapy, 34 (21.5%), 2 (1.3%), versus 27 (19.4%), 1 (0.7%).",
+   "Rash by period: induction, 50 (16.8%), 3 (1.0%), versus 30 (10.1%), 3 (1.0%); maintenance, 16 (6.2%), 1 (0.4%), versus 21 (8.5%), 0; monotherapy, 3 (1.9%), 0, versus 3 (2.2%), 1 (0.7%).",
+   "Maculopapular rash by period: induction, 40 (13.5%), 20 (6.7%), versus 14 (4.7%), 2 (0.7%); maintenance, 7 (2.7%), 1 (0.4%), versus 7 (2.8%), 0; monotherapy, 4 (2.5%), 0, versus 3 (2.2%), 0.",
+   "Pruritus by period: induction, 32 (10.8%), 2 (0.7%), versus 25 (8.4%), 0; maintenance, 19 (7.3%), 0, versus 18 (7.3%), 2 (0.8%); monotherapy, 3 (1.9%), 0, versus 4 (2.9%), 0.",
+   "Vascular disorders by period: induction, 55 (18.5%), 9 (3.0%), versus 52 (17.5%), 14 (4.7%); maintenance, 49 (18.9%), 11 (4.2%), versus 44 (17.7%), 17 (6.9%); monotherapy, 21 (13.3%), 6 (3.8%), versus 17 (12.2%), 3 (2.2%).",
+   "Hypertension by period: induction, 12 (4.0%), 4 (1.3%), versus 16 (5.4%), 9 (3.0%); maintenance, 20 (7.7%), 8 (3.1%), versus 30 (12.1%), 15 (6.0%); monotherapy, 12 (7.6%), 6 (3.8%), versus 6 (4.3%), 2 (1.4%)."
+  ]
+ },
+ "subgroup_analyses": [
+  "Independent review committee–assessed PFS generally favored acalabrutinib across subgroups, including patients with high-risk characteristics. The authors cautioned that high-risk subgroup sizes were small and reported no suggestion of inferior outcomes particularly among patients with high-risk MIPI or Ki-67 ≥ 30%.",
+  "Male patients: PFS events occurred in 93/214 with Acala + BR and 94/209 with placebo + BR; HR, 0.91 (95% CI, 0.68 to 1.21).",
+  "Female patients: PFS events occurred in 17/85 with Acala + BR and 43/90 with placebo + BR; HR, 0.34 (95% CI, 0.19 to 0.58).",
+  "Age <70 years: PFS events occurred in 42/123 with Acala + BR and 57/117 with placebo + BR; HR, 0.65 (95% CI, 0.43 to 0.96).",
+  "Age ≥70 years: PFS events occurred in 68/176 with Acala + BR and 80/182 with placebo + BR; HR, 0.79 (95% CI, 0.57 to 1.09).",
+  "North America: PFS events occurred in 19/82 with Acala + BR and 35/83 with placebo + BR; HR, 0.48 (95% CI, 0.27 to 0.84).",
+  "Western Europe: PFS events occurred in 14/46 with Acala + BR and 24/46 with placebo + BR; HR, 0.51 (95% CI, 0.26 to 0.98).",
+  "Other geographic regions: PFS events occurred in 77/171 with Acala + BR and 78/170 with placebo + BR; HR, 0.90 (95% CI, 0.66 to 1.24).",
+  "Baseline ECOG PS score 0: PFS events occurred in 42/156 with Acala + BR and 60/140 with placebo + BR; HR, 0.57 (95% CI, 0.38 to 0.85).",
+  "Baseline ECOG PS score 1 or 2: PFS events occurred in 68/141 with Acala + BR and 75/155 with placebo + BR; HR, 0.92 (95% CI, 0.66 to 1.28).",
+  "Tumor bulk <5 cm: PFS events occurred in 62/187 with Acala + BR and 68/186 with placebo + BR; HR, 0.89 (95% CI, 0.63 to 1.25).",
+  "Tumor bulk ≥5 cm: PFS events occurred in 48/112 with Acala + BR and 69/113 with placebo + BR; HR, 0.55 (95% CI, 0.38 to 0.80).",
+  "Classic type MCL: PFS events occurred in 82/238 with Acala + BR and 107/243 with placebo + BR; HR, 0.73 (95% CI, 0.54 to 0.97).",
+  "Blastoid variant/pleomorphic variant: PFS events occurred in 21/41 with Acala + BR and 24/38 with placebo + BR; HR, 0.59 (95% CI, 0.33 to 1.07).",
+  "Other MCL types: PFS events occurred in 0/0 with Acala + BR and 2/5 with placebo + BR; HR, NE (95% CI, NE to NE).",
+  "Ki-67 <30%: PFS events occurred in 45/133 with Acala + BR and 47/126 with placebo + BR; HR, 0.90 (95% CI, 0.60 to 1.36).",
+  "Ki-67 ≥30%: PFS events occurred in 56/139 with Acala + BR and 80/147 with placebo + BR; HR, 0.63 (95% CI, 0.45 to 0.89).",
+  "Simplified MIPI low risk (0-3): PFS events occurred in 24/99 with Acala + BR and 39/101 with placebo + BR; HR, 0.60 (95% CI, 0.36 to 0.99).",
+  "Simplified MIPI intermediate risk (4-5): PFS events occurred in 46/128 with Acala + BR and 52/125 with placebo + BR; HR, 0.75 (95% CI, 0.50 to 1.12).",
+  "Simplified MIPI high risk (6-11): PFS events occurred in 40/72 with Acala + BR and 46/73 with placebo + BR; HR, 0.78 (95% CI, 0.51 to 1.19).",
+  "Patients vaccinated against COVID-19: PFS events occurred in 34/164 with Acala + BR and 53/147 with placebo + BR; HR, 0.54 (95% CI, 0.35 to 0.83).",
+  "Patients not vaccinated against COVID-19: PFS events occurred in 39/76 with Acala + BR and 40/79 with placebo + BR; HR, 0.95 (95% CI, 0.61 to 1.49).",
+  "TP53 mutation positive: PFS events occurred in 14/22 with Acala + BR and 17/29 with placebo + BR; HR, 0.88 (95% CI, 0.42 to 1.78).",
+  "TP53 mutation negative: PFS events occurred in 36/97 with Acala + BR and 31/83 with placebo + BR; HR, 0.99 (95% CI, 0.61 to 1.60)."
+ ],
+ "secondary_results": [
+  "Between April 2017 and March 2023, 598 patients at 195 sites in 26 countries were randomized, with 299 per arm. Each safety analysis set contained 297 patients. Median age was 71 years (range, 65-86), and the authors described baseline characteristics, including TP53 mutation, as well balanced.",
+  "At the February 15, 2024 cutoff, median time on study was 44.9 months (range, 0.03-81.3).",
+  "Induction was completed by 222 (74.2%) patients with acalabrutinib and 225 (75.3%) with placebo; protocol-specified rituximab maintenance was completed by 154 (51.5%) and 137 (45.8%), respectively.",
+  "Acalabrutinib was discontinued by 202 (67.6%) patients and placebo by 219 (73.2%). At cutoff, 95 (31.8%) remained on acalabrutinib and 77 (25.8%) remained on placebo.",
+  "Disposition reasons other than adverse events, for acalabrutinib versus placebo: objective PD, 37 (12.4%) versus 86 (28.8%); death, 9 (3.0%) versus 12 (4.0%); consent withdrawal, 8 (2.7%) versus 6 (2.0%); investigator decision, 5 (1.7%) versus 5 (1.7%); clinical PD, 2 (0.7%) versus 3 (1.0%); loss to follow-up, 1 (0.3%) versus 1 (0.3%); other reasons, 11 (3.7%) versus 12 (4.0%).",
+  "Median treatment duration was 28.6 months (range, 0.1-80.1) with acalabrutinib and 24.6 months (range, 0.03-76.4) with placebo. Median relative dose intensity was 96.3% (range, 36.2%-108.2%) and 97.3% (range, 20.4%-122.1%), respectively.",
+  "Independent review committee and investigator PFS assessments agreed in 94.3% of the acalabrutinib arm and 95.7% of the placebo arm.",
+  "Among 137 placebo-arm PFS events, 99 were independent review committee–confirmed PD. Of these 99 patients, 75 (75.8%) received subsequent anticancer therapy; 68 (90.7%) of those 75 received BTKis.",
+  "Following placebo-arm progression, 51 patients crossed over to study-provided acalabrutinib and an additional 25 received BTKi outside the study. Median time on study after crossover was 12.0 months (range, 0.7-63.4).",
+  "Deaths attributed to disease progression numbered 30 (10.0%) with acalabrutinib and 43 (14.4%) with placebo. Of the 43 placebo-arm progression deaths, 11 occurred during the first 6 months.",
+  "Among 106 placebo-arm deaths, 38 occurred in patients who received a BTKi as second-line therapy and 68 in patients who did not.",
+  "COVID-19 disease caused 33 deaths in the acalabrutinib arm and 26 in the placebo arm over study follow-up.",
+  "The full-analysis death summary attributes deaths to adverse events in 46 (15.4%) with acalabrutinib and 41 (13.7%) with placebo. Table 2 classifies these as ≤30 days after the last dose, 27 (9.0%) versus 27 (9.0%), and >30 days after the last dose, 19 (6.4%) versus 14 (4.7%). Other deaths were 14 (4.7%) versus 16 (5.4%), and deaths of unknown cause were 7 (2.3%) versus 6 (2.0%). The other category includes fatal adverse events >30 days after the last study dose that were not considered treatment-related. Table A8 and the safety narrative separately report fatal adverse events within 30 days as 36 (12.1%) versus 30 (10.1%) and beyond 30 days as 10 (3.4%) versus 8 (2.7%).",
+  "Table A1 reports ≥1 subsequent anticancer therapy in 30 (10.0%) acalabrutinib-arm patients versus 88 (29.4%) placebo-arm patients, including crossover.",
+  "Among recipients of subsequent therapy, ≥1 subsequent Bruton tyrosine kinase inhibitor was received by 13 (43.3%) versus 76 (86.4%). Individual subsequent BTKi use was Acalabrutinib, 1 (3.3%) versus 55 (62.5%); Ibrutinib, 7 (23.3%) versus 17 (19.3%); Nemtabrutinib, 1 (3.3%) versus 0; Pirtobrutinib, 2 (6.7%) versus 4 (4.5%); Zanubrutinib, 2 (6.7%) versus 5 (5.7%). These percentages use the number receiving ≥1 subsequent treatment.",
+  "Using all 299 patients per arm as denominators, subsequent treatment categories in Table A1 were BTKi, 13 (4.3%) versus 76 (25.4%); chemotherapy-based, 12 (4.0%) versus 29 (9.7%); targeted/immune therapy, 12 (4.0%) versus 17 (5.7%); and other, 1 (0.3%) versus 3 (1.0%). Patients could receive >1 therapy within a category.",
+  "Subsequent BTKi regimens, acalabrutinib arm versus placebo arm: Acalabrutinib, 1 (0.3%) versus 54 (18.1%); Ibrutinib, 5 (1.7%) versus 11 (3.7%); Ibrutinib/ixazomib, 0 versus 2 (0.7%); Ibrutinib/obinutuzumab, 0 versus 1 (0.3%); Ibrutinib/pevonedistat, 0 versus 1 (0.3%); Ibrutinib/R-methotrexate/Ara-C/dexamethasone, 1 (0.3%) versus 0; Ibrutinib/venetoclax, 0 versus 1 (0.3%). Ibrutinib/ixazomib and Ibrutinib/pevonedistat were identified as clinical-trial treatments.",
+  "Additional subsequent BTKi regimens, acalabrutinib arm versus placebo arm: Nemtabrutinib, 1 (0.3%) versus 0; Pirtobrutinib, 2 (0.7%) versus 3 (1.0%); R-Acalabrutinib, 0 versus 1 (0.3%); R-Ibrutinib, 1 (0.3%) versus 0; R-Ibrutinib/venetoclax + IT, 0 versus 1 (0.3%); R-Pirtobrutinib, 0 versus 1 (0.3%); R-Zanubrutinib, 0 versus 1 (0.3%); Zanubrutinib, 2 (0.7%) versus 4 (1.3%).",
+  "Subsequent chemotherapy-based treatments, acalabrutinib arm versus placebo arm: ASCT, 0 versus 1 (0.3%); BEAM, 1 (0.3%) versus 0; Bendamustine, 1 (0.3%) versus 0; Bendamustine/cinobufagin, 0 versus 1 (0.3%); CHOEP, 0 versus 1 (0.3%); CHOP, 2 (0.7%) versus 4 (1.3%); COP, 1 (0.3%) versus 1 (0.3%); Cyclophosphamide, 0 versus 1 (0.3%); Cyclophosphamide/etoposide/procarbazine, 0 versus 1 (0.3%); DHAP, 0 versus 1 (0.3%); ESHAP, 0 versus 1 (0.3%); High-dose Ara-C, 0 versus 1 (0.3%); High-dose methotrexate, 0 versus 1 (0.3%).",
+  "Additional subsequent chemotherapy-based treatments, acalabrutinib arm versus placebo arm: Hyper-CVAD, 0 versus 1 (0.3%); ICE, 0 versus 1 (0.3%); Melphalan/fludarabine/cyclophosphamide, 1 (0.3%) versus 0; Methotrexate, 1 (0.3%) versus 0; Mini-R-CHOP, 0 versus 1 (0.3%); Nordic protocol, 1 (0.3%) versus 0; R-BAC, 0 versus 2 (0.7%); R-CEOP, 0 versus 1 (0.3%); R-CHOP, 1 (0.3%) versus 5 (1.7%); R-CHOP/R-Ara-C, 1 (0.3%) versus 3 (1.0%); R-CHOP/R-DHAOX, 0 versus 2 (0.7%).",
+  "Further subsequent chemotherapy-based treatments, acalabrutinib arm versus placebo arm: R-CY, 1 (0.3%) versus 0; R-DA-EPOCH/high-dose-Ara-C, 1 (0.3%) versus 0; R-DHAC, 0 versus 1 (0.3%); R-DHAOX, 0 versus 2 (0.7%); R-DHAP, 1 (0.3%) versus 1 (0.3%); R-FGIV, 0 versus 1 (0.3%); R-GEMOX, 0 versus 2 (0.7%); R-HD-CY/DEX, 1 (0.3%) versus 0; R-hyper-CVAD, 0 versus 1 (0.3%); R-Maxi-CHOP-RM, 0 versus 1 (0.3%); TECAM/ASCT, 1 (0.3%) versus 0; VCD, 1 (0.3%) versus 0; VR-CAP, 1 (0.3%) versus 3 (1.0%).",
+  "Subsequent targeted/immune therapies, acalabrutinib arm versus placebo arm: BGB-11417, 1 (0.3%) versus 1 (0.3%); BRD, 0 versus 1 (0.3%); CAR-T, 0 versus 1 (0.3%); Epcoritamab, 0 versus 1 (0.3%); FLU/CY/CAR-T, 1 (0.3%) versus 2 (0.7%); Glofitamab-obinutuzumab, 0 versus 1 (0.3%); Lenalidomide, 1 (0.3%) versus 4 (1.3%); Mosunetuzumab/polatuzumab vedotin, 0 versus 1 (0.3%); Obinutuzumab, 0 versus 1 (0.3%); R-Lenalidomide, 2 (0.7%) versus 2 (0.7%); Rituximab, 3 (1.0%) versus 1 (0.3%); TQB3909, 1 (0.3%) versus 0; Umbralisib/ublituximab, 2 (0.7%) versus 1 (0.3%); Venetoclax, 1 (0.3%) versus 3 (1.0%); Zilovertamab vedotin, 1 (0.3%) versus 0. BGB-11417, Epcoritamab, Mosunetuzumab/polatuzumab vedotin, TQB3909, Umbralisib/ublituximab, and Zilovertamab vedotin were identified as clinical-trial treatments.",
+  "Other subsequent treatments, acalabrutinib arm versus placebo arm: Chinese medicine with unknown active ingredients, 0 versus 1 (0.3%); Radiotherapy, 1 (0.3%) versus 2 (0.7%).",
+  "As external context, SHINE reported median PFS of 80.6 months with ibrutinib and 52.9 months with placebo at median follow-up of 84.7 months, without an OS difference (HR, 1.07 [95% CI, 0.81 to 1.40]). The authors attributed the absence of an OS improvement in that trial likely to additional adverse-event deaths and subsequent antilymphoma treatment.",
+  "As external context, the cited head-to-head chronic lymphocytic leukemia trial reported superior safety, including reduced cardiovascular toxicity, with acalabrutinib compared with ibrutinib. A cited phase Ib MCL trial reported durable responses and tolerable safety with acalabrutinib plus bendamustine-rituximab.",
+  "As external context, TRIANGLE reported superior efficacy when ibrutinib was incorporated into first-line treatment for younger patients with MCL; a further analysis found the ibrutinib-containing regimen without ASCT superior to ASCT without ibrutinib."
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Patient demographics and disease characteristics at enrollment",
+   "data": {
+    "columns": [
+     "Characteristic",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 299)",
+     "Placebo + Bendamustine-Rituximab (n = 299)"
+    ],
+    "rows": [
+     [
+      "Age in years, median (range)",
+      "71 (65-85)",
+      "71 (65-86)"
+     ],
+     [
+      "Age ≥70, No. (%)",
+      "176 (58.9)",
+      "182 (60.9)"
+     ],
+     [
+      "Age ≥75, No. (%)",
+      "84 (28.1)",
+      "77 (25.8)"
+     ],
+     [
+      "Male, No. (%)",
+      "214 (71.6)",
+      "209 (69.9)"
+     ],
+     [
+      "Race, No. (%)",
+      null,
+      null
+     ],
+     [
+      "White",
+      "233 (77.9)",
+      "235 (78.6)"
+     ],
+     [
+      "Asian",
+      "44 (14.7)",
+      "49 (16.4)"
+     ],
+     [
+      "American Indian or Alaska Native",
+      "2 (0.7)",
+      "2 (0.7)"
+     ],
+     [
+      "Black or African American",
+      "1 (0.3)",
+      "2 (0.7)"
+     ],
+     [
+      "Multiple",
+      "5 (1.7)",
+      "0"
+     ],
+     [
+      "Not reported",
+      "14 (4.7)",
+      "11 (3.7)"
+     ],
+     [
+      "Months between diagnosis and random assignment, median (range)",
+      "1.7 (0-116.4)",
+      "1.5 (0.1-142.4)"
+     ],
+     [
+      "ECOG PS score, No. (%)",
+      null,
+      null
+     ],
+     [
+      "0",
+      "156 (52.2)",
+      "140 (46.8)"
+     ],
+     [
+      "1",
+      "129 (43.1)",
+      "132 (44.1)"
+     ],
+     [
+      "2",
+      "12 (4.0)",
+      "23 (7.7)"
+     ],
+     [
+      "3",
+      "0",
+      "2 (0.7)"
+     ],
+     [
+      "Ann Arbor staging for lymphoma, No. (%)",
+      null,
+      null
+     ],
+     [
+      "I",
+      "2 (0.7)",
+      "1 (0.3)"
+     ],
+     [
+      "II",
+      "15 (5.0)",
+      "11 (3.7)"
+     ],
+     [
+      "III",
+      "31 (10.4)",
+      "24 (8.0)"
+     ],
+     [
+      "IV",
+      "251 (83.9)",
+      "263 (88.0)"
+     ],
+     [
+      "Tumor bulk ≥5 cm, No. (%)",
+      "112 (37.5)",
+      "113 (37.8)"
+     ],
+     [
+      "Blastoid/pleomorphic histology, No. (%)",
+      "41 (13.7)",
+      "38 (12.7)"
+     ],
+     [
+      "Simplified MCL International Prognostic Index score, No. (%)",
+      null,
+      null
+     ],
+     [
+      "Low risk",
+      "99 (33.1)",
+      "101 (33.8)"
+     ],
+     [
+      "Intermediate risk",
+      "128 (42.8)",
+      "125 (41.8)"
+     ],
+     [
+      "High risk",
+      "72 (24.1)",
+      "73 (24.4)"
+     ],
+     [
+      "Extranodal involvement",
+      "264 (88.3)",
+      "277 (92.6)"
+     ],
+     [
+      "TP53 status, No. (%)",
+      null,
+      null
+     ],
+     [
+      "Mutated",
+      "22 (7.4)",
+      "29 (9.7)"
+     ],
+     [
+      "Unmutated",
+      "97 (32.4)",
+      "83 (27.8)"
+     ],
+     [
+      "Unknown",
+      "180 (60.2)",
+      "187 (62.5)"
+     ],
+     [
+      "Ki-67 index, No. (%)",
+      null,
+      null
+     ],
+     [
+      "<30%",
+      "133 (44.5)",
+      "126 (42.1)"
+     ],
+     [
+      "≥30%",
+      "139 (46.5)",
+      "147 (49.2)"
+     ]
+    ]
+   },
+   "summary": "Baseline characteristics were broadly balanced between the treatment groups. Most participants had advanced Ann Arbor staging, and TP53 status was unknown in most patients. ECOG PS denotes Eastern Cooperative Oncology Group performance status, and MCL denotes mantle cell lymphoma. Two patients per arm lacked an ECOG PS score."
+  },
+  {
+   "title": "Table 2. Deaths in the full analysis population",
+   "data": {
+    "columns": [
+     "Death category",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 299), No. (%)",
+     "Placebo + Bendamustine-Rituximab including crossover (n = 299), No. (%)"
+    ],
+    "rows": [
+     [
+      "All deaths",
+      "97 (32.4)",
+      "106 (35.5)"
+     ],
+     [
+      "Death attributed to disease progression",
+      "30 (10.0)",
+      "43 (14.4)"
+     ],
+     [
+      "Death attributed to adverse events ≤30 days after the last dose",
+      "27 (9.0)",
+      "27 (9.0)"
+     ],
+     [
+      "Death attributed to adverse events >30 days after the last dose",
+      "19 (6.4)",
+      "14 (4.7)"
+     ],
+     [
+      "Other",
+      "14 (4.7)",
+      "16 (5.4)"
+     ],
+     [
+      "Unknown cause",
+      "7 (2.3)",
+      "6 (2.0)"
+     ]
+    ]
+   },
+   "summary": "The table classifies deaths by cause and timing in the full analysis set, with crossover retained in the placebo group. The other category includes fatal adverse events arising >30 days after the final study-drug dose that were not regarded as treatment-related."
+  },
+  {
+   "title": "Table 3. Overall adverse events and frequently reported treatment-emergent events",
+   "data": {
+    "columns": [
+     "Adverse-event category",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 297), No. (%)"
+    ],
+    "rows": [
+     [
+      "Any treatment-emergent event",
+      "296 (99.7)",
+      "294 (99.0)"
+     ],
+     [
+      "Grade ≥3 treatment-emergent events",
+      "264 (88.9)",
+      "262 (88.2)"
+     ],
+     [
+      "Grade 5 treatment-emergent events",
+      "36 (12.1)",
+      "30 (10.1)"
+     ],
+     [
+      "Serious events",
+      "205 (69.0)",
+      "184 (62.0)"
+     ],
+     [
+      "Grade ≥3 serious events",
+      "191 (64.3)",
+      "166 (55.9)"
+     ],
+     [
+      "Treatment-emergent events causing acalabrutinib/placebo discontinuation",
+      "127 (42.8)",
+      "92 (31.0)"
+     ]
+    ]
+   },
+   "summary": "Overall and severe treatment-emergent event frequencies were similar between groups, whereas serious events and events causing acalabrutinib/placebo discontinuation were more frequent with acalabrutinib. The frequently reported individual events are detailed in the following portion of Table 3."
+  },
+  {
+   "title": "Table 3. Individual treatment-emergent events affecting ≥20% in either group",
+   "data": {
+    "columns": [
+     "Event",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), any grade, No. (%)",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), Grade ≥3, No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 297), any grade, No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 297), Grade ≥3, No. (%)"
+    ],
+    "rows": [
+     [
+      "Nausea",
+      "127 (42.8)",
+      "4 (1.3)",
+      "112 (37.7)",
+      "4 (1.3)"
+     ],
+     [
+      "Neutropenia",
+      "119 (40.1)",
+      "105 (35.4)",
+      "123 (41.4)",
+      "110 (37.0)"
+     ],
+     [
+      "Diarrhea",
+      "111 (37.4)",
+      "9 (3.0)",
+      "83 (27.9)",
+      "7 (2.4)"
+     ],
+     [
+      "COVID-19 disease",
+      "91 (30.6)",
+      "26 (8.8)",
+      "62 (20.9)",
+      "21 (7.1)"
+     ],
+     [
+      "Headache",
+      "90 (30.3)",
+      "4 (1.3)",
+      "42 (14.1)",
+      "2 (0.7)"
+     ],
+     [
+      "Fatigue",
+      "87 (29.3)",
+      "8 (2.7)",
+      "72 (24.2)",
+      "11 (3.7)"
+     ],
+     [
+      "Pyrexia",
+      "86 (29.0)",
+      "7 (2.4)",
+      "72 (24.2)",
+      "4 (1.3)"
+     ],
+     [
+      "Cough",
+      "80 (26.9)",
+      "0",
+      "60 (20.2)",
+      "1 (0.3)"
+     ],
+     [
+      "Vomiting",
+      "76 (25.6)",
+      "2 (0.7)",
+      "41 (13.8)",
+      "3 (1.0)"
+     ],
+     [
+      "Constipation",
+      "73 (24.6)",
+      "3 (1.0)",
+      "75 (25.3)",
+      "1 (0.3)"
+     ],
+     [
+      "Anemia",
+      "68 (22.9)",
+      "28 (9.4)",
+      "60 (20.2)",
+      "30 (10.1)"
+     ],
+     [
+      "Rash",
+      "61 (20.5)",
+      "4 (1.3)",
+      "48 (16.2)",
+      "4 (1.3)"
+     ],
+     [
+      "Infusion-related reaction",
+      "43 (14.5)",
+      "2 (0.7)",
+      "65 (21.9)",
+      "6 (2.0)"
+     ]
+    ]
+   },
+   "summary": "Nausea and neutropenia were common in both groups. Diarrhea, headache, and COVID-19 disease were reported more frequently with acalabrutinib, while infusion-related reactions were more frequent with placebo. Neutropenia accounted for a substantial proportion of Grade ≥3 events."
+  },
+  {
+   "title": "Table A1. Anticancer treatments administered subsequently",
+   "data": {
+    "columns": [
+     "Therapy",
+     "Placebo + Bendamustine-Rituximab including crossover (n = 299), No. (%)",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 299), No. (%)"
+    ],
+    "rows": [
+     [
+      "≥1 subsequent anticancer therapy",
+      "30 (10.0)",
+      "88 (29.4)"
+     ],
+     [
+      "≥1 subsequent Bruton tyrosine kinase inhibitor",
+      "13 (43.3)",
+      "76 (86.4)"
+     ],
+     [
+      "Acalabrutinib",
+      "1 (3.3)",
+      "55 (62.5)"
+     ],
+     [
+      "Ibrutinib",
+      "7 (23.3)",
+      "17 (19.3)"
+     ],
+     [
+      "Nemtabrutinib",
+      "1 (3.3)",
+      "0"
+     ],
+     [
+      "Pirtobrutinib",
+      "2 (6.7)",
+      "4 (4.5)"
+     ],
+     [
+      "Zanubrutinib",
+      "2 (6.7)",
+      "5 (5.7)"
+     ],
+     [
+      "All subsequent regimens",
+      null,
+      null
+     ],
+     [
+      "BTKi",
+      "13 (4.3)",
+      "76 (25.4)"
+     ],
+     [
+      "Acalabrutinib",
+      "1 (0.3)",
+      "54 (18.1)"
+     ],
+     [
+      "Ibrutinib",
+      "5 (1.7)",
+      "11 (3.7)"
+     ],
+     [
+      "Ibrutinib/ixazomib (clinical trial)",
+      "0",
+      "2 (0.7)"
+     ],
+     [
+      "Ibrutinib/obinutuzumab",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Ibrutinib/pevonedistat (clinical trial)",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Ibrutinib/R-methotrexate/Ara-C/dexamethasone",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Ibrutinib/venetoclax",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Nemtabrutinib",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Pirtobrutinib",
+      "2 (0.7)",
+      "3 (1.0)"
+     ],
+     [
+      "R-Acalabrutinib",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "R-Ibrutinib",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "R-Ibrutinib/venetoclax + IT",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "R-Pirtobrutinib",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "R-Zanubrutinib",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Zanubrutinib",
+      "2 (0.7)",
+      "4 (1.3)"
+     ],
+     [
+      "Chemotherapy-based treatments",
+      "12 (4.0)",
+      "29 (9.7)"
+     ],
+     [
+      "ASCT",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "BEAM",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Bendamustine",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Bendamustine/cinobufagin",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "CHOEP",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "CHOP",
+      "2 (0.7)",
+      "4 (1.3)"
+     ],
+     [
+      "COP",
+      "1 (0.3)",
+      "1 (0.3)"
+     ],
+     [
+      "Cyclophosphamide",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Cyclophosphamide/etoposide/procarbazine",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "DHAP",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "ESHAP",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "High-dose Ara-C",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "High-dose methotrexate",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Hyper-CVAD",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "ICE",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Melphalan/fludarabine/cyclophosphamide",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Methotrexate",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Mini-R-CHOP",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Nordic protocol",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "R-BAC",
+      "0",
+      "2 (0.7)"
+     ],
+     [
+      "R-CEOP",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "R-CHOP",
+      "1 (0.3)",
+      "5 (1.7)"
+     ],
+     [
+      "R-CHOP/R-Ara-C",
+      "1 (0.3)",
+      "3 (1.0)"
+     ],
+     [
+      "R-CHOP/R-DHAOX",
+      "0",
+      "2 (0.7)"
+     ],
+     [
+      "R-CY",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "R-DA-EPOCH/high-dose-Ara-C",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "R-DHAC",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "R-DHAOX",
+      "0",
+      "2 (0.7)"
+     ],
+     [
+      "R-DHAP",
+      "1 (0.3)",
+      "1 (0.3)"
+     ],
+     [
+      "R-FGIV",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "R-GEMOX",
+      "0",
+      "2 (0.7)"
+     ],
+     [
+      "R-HD-CY/DEX",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "R-hyper-CVAD",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "R-Maxi-CHOP-RM",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "TECAM/ASCT",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "VCD",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "VR-CAP",
+      "1 (0.3)",
+      "3 (1.0)"
+     ],
+     [
+      "Targeted/immune treatments",
+      "12 (4.0)",
+      "17 (5.7)"
+     ],
+     [
+      "BGB-11417 (clinical trial)",
+      "1 (0.3)",
+      "1 (0.3)"
+     ],
+     [
+      "BRD",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "CAR-T",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Epcoritamab (clinical trial)",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "FLU/CY/CAR-T",
+      "1 (0.3)",
+      "2 (0.7)"
+     ],
+     [
+      "Glofitamab-obinutuzumab",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Lenalidomide",
+      "1 (0.3)",
+      "4 (1.3)"
+     ],
+     [
+      "Mosunetuzumab/polatuzumab vedotin (clinical trial)",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Obinutuzumab",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "R-Lenalidomide",
+      "2 (0.7)",
+      "2 (0.7)"
+     ],
+     [
+      "Rituximab",
+      "3 (1.0)",
+      "1 (0.3)"
+     ],
+     [
+      "TQB3909 (clinical trial)",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Umbralisib/ublituximab (clinical trial)",
+      "2 (0.7)",
+      "1 (0.3)"
+     ],
+     [
+      "Venetoclax",
+      "1 (0.3)",
+      "3 (1.0)"
+     ],
+     [
+      "Zilovertamab vedotin (clinical trial)",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Other treatments",
+      "1 (0.3)",
+      "3 (1.0)"
+     ],
+     [
+      "Chinese medicine with unknown active ingredients",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Radiotherapy",
+      "1 (0.3)",
+      "2 (0.7)"
+     ]
+    ]
+   },
+   "summary": "The table lists subsequent therapies, including individual BTKis, chemotherapy regimens, targeted/immune treatments, and radiotherapy. The displayed column order is inconsistent with the narrative description of placebo-arm crossover; therefore, the arm attribution of these paired table values is uncertain. Percentages in the subsequent-BTKi subsection use patients receiving ≥1 subsequent treatment as the denominator; percentages for all subsequent regimens use the full analysis population. Patients could receive >1 treatment within a category. Abbreviations defined in the table include Ara-C, cytarabine; ASCT, autologous stem-cell transplant; BAC, bendamustine + cytarabine; BEAM, carmustine + etoposide + cytarabine + melphalan; BRD, bendamustine + lenalidomide + dexamethasone; BTK, Bruton tyrosine kinase; CAR-T, chimeric antigen receptor T-cell; CEOP, cyclophosphamide + etoposide + vincristine + prednisone; CHOEP, cyclophosphamide + doxorubicin + vincristine + etoposide + prednisone; CHOP, cyclophosphamide + doxorubicin + vincristine + prednisone; COP, cyclophosphamide + vincristine + prednisone; CVAD, cyclophosphamide + vincristine + doxorubicin + dexamethasone; CY, cyclophosphamide; DEX, dexamethasone; DHAOX, dexamethasone + high-dose cytarabine + oxaliplatin; DHAC, dexamethasone + high-dose cytarabine + carboplatin; DHAP, dexamethasone + high-dose cytarabine + cisplatin; EPOCH, etoposide + prednisone + vincristine + cyclophosphamide + doxorubicin; ESHAP, etoposide + methylprednisolone + high-dose cytarabine + cisplatin; FGIV, filgrastim + gemcitabine + ifosfamide + vinorelbine; GEMOX, gemcitabine + oxaliplatin; ICE, ifosfamide + carboplatin + etoposide; R-, rituximab; IT, intrathecal therapy; Maxi-CHOP-RM, Nordic regimen with rituximab maintenance; TECAM, thiotepa + etoposide + cytarabine + cyclophosphamide + melphalan; VCD, bortezomib + cyclophosphamide + dexamethasone; VR-CAP, bortezomib + rituximab + cyclophosphamide + doxorubicin + prednisone."
+  },
+  {
+   "title": "Table A2. Overall adverse-event incidence adjusted for exposure",
+   "data": {
+    "columns": [
+     "Event category",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), incidence per 100 person-years",
+     "Placebo + Bendamustine-Rituximab (n = 297), incidence per 100 person-years"
+    ],
+    "rows": [
+     [
+      "Grade ≥3 events",
+      "83.3",
+      "106.8"
+     ],
+     [
+      "Grade 5 events",
+      "4.2",
+      "4.0"
+     ],
+     [
+      "Serious events",
+      "40.0",
+      "36.3"
+     ],
+     [
+      "Grade ≥3 serious events",
+      "32.6",
+      "29.3"
+     ],
+     [
+      "Treatment-emergent events causing acalabrutinib/placebo discontinuation",
+      "15.5",
+      "12.4"
+     ]
+    ]
+   },
+   "summary": "Adjustment for exposure attenuated between-group differences in adverse-event incidence. The rate was calculated as patients experiencing an event × 100 divided by total exposure in years among patients at risk during the main study period."
+  },
+  {
+   "title": "Table A3. Adverse events according to treatment period",
+   "data": {
+    "columns": [
+     "0-6 Cycles",
+     "7-30 Cycles",
+     "31"
+    ],
+    "rows": [
+     [
+      "Event category; Acalabrutinib + Bendamustine-Rituximab (n = 297), No. (%); Placebo + Bendamustine-Rituximab (n = 297), No. (%)",
+      "Acalabrutinib + Bendamustine-Rituximab (n = 259), No. (%); Placebo + Bendamustine-Rituximab (n = 248), No. (%)",
+      "Acalabrutinib; Bendamustine-Rituximab (n = 158), No. (%)"
+     ],
+     [
+      "Any treatment-emergent event: 287 (96.6); 289 (97.3)",
+      "249 (96.1); 234 (94.4)",
+      "143 (90.5); 123 (88.5)"
+     ],
+     [
+      "Grade ≥3: 208 (70.0); 204 (68.7)",
+      "168 (64.9); 156 (62.9)",
+      "90 (57.0); 63 (45.3)"
+     ],
+     [
+      "Grade 5: 4 (1.3); 7 (2.4)",
+      "15 (5.8); 13 (5.2)",
+      "17 (10.8); 10 (7.2)"
+     ],
+     [
+      "Serious events: 92 (31.0); 80 (26.9)",
+      "107 (41.3); 90 (36.3)",
+      "71 (44.9); 53 (38.1)"
+     ],
+     [
+      "Grade ≥3 serious events: 80 (26.9); 73 (24.6)",
+      "95 (36.7); 75 (30.2)",
+      "67 (42.4); 46 (33.1)"
+     ],
+     [
+      "Treatment-emergent events causing acalabrutinib/placebo discontinuation: 24 (8.1); 26 (8.8)",
+      "62 (23.9); 47 (19.0)",
+      "41 (25.9); 19 (13.7)"
+     ]
+    ]
+   },
+   "summary": "Adverse-event categories are reported across successive treatment periods. The final period is labeled 31 and has an incomplete group heading; its paired values are retained without assigning a missing placebo denominator."
+  },
+  {
+   "title": "Table A4. Frequently reported adverse events across treatment periods",
+   "data": {
+    "columns": [
+     "Event category",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), any grade, No. (%)",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), Grade 3-4, No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 297), any grade, No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 297), Grade 3-4, No. (%)",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 259), any grade, No. (%)",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 259), Grade 3-4, No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 248), any grade, No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 248), Grade 3-4, No. (%)",
+     "Any Grade, No. (%)",
+     null,
+     null,
+     null
+    ],
+    "rows": [
+     [
+      "Blood and lymphatic disorders",
+      "144 (48.5)",
+      "100 (33.7)",
+      "128 (43.1)",
+      "97 (32.7)",
+      "102 (39.4)",
+      "70 (27.0)",
+      "104 (41.9)",
+      "78 (31.5)",
+      "28 (17.7)",
+      "20 (12.7)",
+      "20 (14.4)",
+      "12 (8.6)"
+     ],
+     [
+      "Neutropenia",
+      "92 (31.0)",
+      "76 (25.6)",
+      "90 (30.3)",
+      "75 (25.3)",
+      "74 (28.6)",
+      "62 (23.9)",
+      "79 (31.9)",
+      "70 (28.2)",
+      "17 (10.8)",
+      "14 (8.9)",
+      "11 (7.9)",
+      "6 (4.3)"
+     ],
+     [
+      "Anemia",
+      "48 (16.2)",
+      "17 (5.7)",
+      "39 (13.1)",
+      "18 (6.1)",
+      "28 (10.8)",
+      "8 (3.1)",
+      "25 (10.1)",
+      "8 (3.2)",
+      "7 (4.4)",
+      "4 (2.5)",
+      "11 (7.9)",
+      "7 (5.0)"
+     ],
+     [
+      "Thrombocytopenia",
+      "31 (10.4)",
+      "16 (5.4)",
+      "32 (10.8)",
+      "15 (5.1)",
+      "11 (4.2)",
+      "3 (1.2)",
+      "4 (1.6)",
+      "1 (0.4)",
+      "3 (1.9)",
+      "1 (0.6)",
+      "0",
+      "0"
+     ],
+     [
+      "Cardiac disorders",
+      "38 (12.8)",
+      "10 (3.4)",
+      "24 (8.1)",
+      "6 (2.0)",
+      "26 (10.0)",
+      "8 (3.1)",
+      "25 (10.1)",
+      "5 (2.0)",
+      "15 (9.5)",
+      "6 (3.8)",
+      "11 (7.9)",
+      "4 (2.9)"
+     ],
+     [
+      "Ear and labyrinth disorders",
+      "14 (4.7)",
+      "1 (0.3)",
+      "7 (2.4)",
+      "0",
+      "12 (4.6)",
+      "2 (0.8)",
+      "8 (3.2)",
+      "0",
+      "8 (5.1)",
+      "0",
+      "4 (2.9)",
+      "0"
+     ],
+     [
+      "Endocrine disorders",
+      "2 (0.7)",
+      "0",
+      "2 (0.7)",
+      "0",
+      "4 (1.5)",
+      "0",
+      "2 (0.8)",
+      "0",
+      "0",
+      "0",
+      "1 (0.7)",
+      "0"
+     ],
+     [
+      "Eye disorders",
+      "35 (11.8)",
+      "0",
+      "22 (7.4)",
+      "0",
+      "29 (11.2)",
+      "3 (1.2)",
+      "25 (10.1)",
+      "2 (0.8)",
+      "13 (8.2)",
+      "1 (0.6)",
+      "13 (9.4)",
+      "5 (3.6)"
+     ],
+     [
+      "GI disorders",
+      "192 (64.6)",
+      "16 (5.4)",
+      "192 (64.6)",
+      "19 (6.4)",
+      "113 (43.6)",
+      "17 (6.6)",
+      "79 (31.9)",
+      "11 (4.4)",
+      "48 (30.4)",
+      "4 (2.5)",
+      "32 (23.0)",
+      "2 (1.4)"
+     ],
+     [
+      "Nausea",
+      "117 (39.4)",
+      "4 (1.3)",
+      "103 (34.7)",
+      "3 (1.0)",
+      "14 (5.4)",
+      "0",
+      "19 (7.7)",
+      "2 (0.8)",
+      "10 (6.3)",
+      "0",
+      "4 (2.9)",
+      "0"
+     ],
+     [
+      "Diarrhea",
+      "72 (24.2)",
+      "2 (0.7)",
+      "60 (20.2)",
+      "6 (2.0)",
+      "51 (19.7)",
+      "6 (2.3)",
+      "27 (10.9)",
+      "1 (0.4)",
+      "20 (12.7)",
+      "1 (0.6)",
+      "7 (5.0)",
+      "0"
+     ],
+     [
+      "Vomiting",
+      "63 (21.2)",
+      "1 (0.3)",
+      "33 (11.1)",
+      "3 (1.0)",
+      "22 (8.5)",
+      "0",
+      "10 (4.0)",
+      "0",
+      "6 (3.8)",
+      "1 (0.6)",
+      "0",
+      "0"
+     ],
+     [
+      "Constipation",
+      "58 (19.5)",
+      "3 (1.0)",
+      "71 (23.9)",
+      "1 (0.3)",
+      "21 (8.1)",
+      "0",
+      "7 (2.8)",
+      "0",
+      "6 (3.8)",
+      "0",
+      "6 (4.3)",
+      "0"
+     ],
+     [
+      "General and administration-site disorders",
+      "144 (48.5)",
+      "15 (5.1)",
+      "137 (46.1)",
+      "17 (5.7)",
+      "82 (31.7)",
+      "7 (2.7)",
+      "67 (27.0)",
+      "3 (1.2)",
+      "40 (25.3)",
+      "2 (1.3)",
+      "28 (20.1)",
+      "1 (0.7)"
+     ],
+     [
+      "Fatigue",
+      "77 (25.9)",
+      "7 (2.4)",
+      "63 (21.2)",
+      "10 (3.4)",
+      "24 (9.3)",
+      "1 (0.4)",
+      "18 (7.3)",
+      "1 (0.4)",
+      "11 (7.0)",
+      "1 (0.6)",
+      "8 (5.8)",
+      "1 (0.7)"
+     ],
+     [
+      "Pyrexia",
+      "59 (19.9)",
+      "6 (2.0)",
+      "54 (18.2)",
+      "4 (1.3)",
+      "28 (10.8)",
+      "1 (0.4)",
+      "21 (8.5)",
+      "0",
+      "7 (4.4)",
+      "0",
+      "5 (3.6)",
+      "0"
+     ],
+     [
+      "Peripheral edema",
+      "24 (8.1)",
+      "0",
+      "31 (10.4)",
+      "0",
+      "20 (7.7)",
+      "1 (0.4)",
+      "16 (6.5)",
+      "0",
+      "7 (4.4)",
+      "0",
+      "2 (1.4)",
+      "0"
+     ],
+     [
+      "Hepatobiliary disorders",
+      "6 (2.0)",
+      "3 (1.0)",
+      "6 (2.0)",
+      "1 (0.3)",
+      "5 (1.9)",
+      "2 (0.8)",
+      "6 (2.4)",
+      "3 (1.2)",
+      "2 (1.3)",
+      "2 (1.3)",
+      "0",
+      "0"
+     ],
+     [
+      "Immune disorders",
+      "13 (4.4)",
+      "3 (1.0)",
+      "8 (2.7)",
+      "1 (0.3)",
+      "13 (5.0)",
+      "0",
+      "3 (1.2)",
+      "0",
+      "2 (1.3)",
+      "0",
+      "4 (2.9)",
+      "1 (0.7)"
+     ],
+     [
+      "Infections and infestations",
+      "111 (37.4)",
+      "24 (8.1)",
+      "114 (38.4)",
+      "31 (10.4)",
+      "176 (68.0)",
+      "54 (20.8)",
+      "130 (52.4)",
+      "37 (14.9)",
+      "112 (70.9)",
+      "32 (20.3)",
+      "85 (61.2)",
+      "23 (16.5)"
+     ],
+     [
+      "Upper respiratory tract infection",
+      "23 (7.7)",
+      "1 (0.3)",
+      "23 (7.7)",
+      "0",
+      "31 (12.0)",
+      "0",
+      "15 (6.0)",
+      "0",
+      "12 (7.6)",
+      "0",
+      "18 (12.9)",
+      "0"
+     ],
+     [
+      "Pneumonia",
+      "13 (4.4)",
+      "6 (2.0)",
+      "14 (4.7)",
+      "9 (3.0)",
+      "31 (12.0)",
+      "15 (5.8)",
+      "17 (6.9)",
+      "5 (2.0)",
+      "11 (7.0)",
+      "6 (3.8)",
+      "11 (7.9)",
+      "7 (5.0)"
+     ],
+     [
+      "COVID-19 disease",
+      "1 (0.3)",
+      "0",
+      "3 (1.0)",
+      "2 (0.7)",
+      "38 (14.7)",
+      "13 (5.0)",
+      "22 (8.9)",
+      "5 (2.0)",
+      "57 (36.1)",
+      "5 (3.2)",
+      "42 (30.2)",
+      "9 (6.5)"
+     ],
+     [
+      "COVID-19 pneumonia",
+      "0",
+      "0",
+      "1 (0.3)",
+      "1 (0.3)",
+      "19 (7.3)",
+      "6 (2.3)",
+      "16 (6.5)",
+      "12 (4.8)",
+      "29 (18.4)",
+      "19 (12.0)",
+      "21 (15.1)",
+      "8 (5.8)"
+     ],
+     [
+      "Injury, poisoning, and procedure-related complications",
+      "75 (25.3)",
+      "3 (1.0)",
+      "85 (28.6)",
+      "7 (2.4)",
+      "57 (22.0)",
+      "5 (1.9)",
+      "35 (14.1)",
+      "3 (1.2)",
+      "23 (14.6)",
+      "5 (3.2)",
+      "14 (10.1)",
+      "3 (2.2)"
+     ],
+     [
+      "Infusion-related reaction",
+      "40 (13.5)",
+      "1 (0.3)",
+      "63 (21.2)",
+      "6 (2.0)",
+      "2 (0.8)",
+      "0",
+      "3 (1.2)",
+      "0",
+      "1 (0.6)",
+      "1 (0.6)",
+      "1 (0.7)",
+      "0"
+     ],
+     [
+      "Investigation findings",
+      "113 (38.0)",
+      "58 (19.5)",
+      "101 (34.0)",
+      "51 (17.2)",
+      "79 (30.5)",
+      "43 (16.6)",
+      "80 (32.3)",
+      "37 (14.9)",
+      "33 (20.9)",
+      "11 (7.0)",
+      "32 (23.0)",
+      "6 (4.3)"
+     ],
+     [
+      "Decreased neutrophil count",
+      "39 (13.1)",
+      "29 (9.8)",
+      "39 (13.1)",
+      "24 (8.1)",
+      "38 (14.7)",
+      "29 (11.2)",
+      "23 (9.3)",
+      "12 (4.8)",
+      "7 (4.4)",
+      "5 (3.2)",
+      "5 (3.6)",
+      "2 (1.4)"
+     ],
+     [
+      "Decreased WBC count",
+      "32 (10.8)",
+      "17 (5.7)",
+      "25 (8.4)",
+      "7 (2.4)",
+      "28 (10.8)",
+      "18 (6.9)",
+      "19 (7.7)",
+      "8 (3.2)",
+      "5 (3.2)",
+      "4 (2.5)",
+      "4 (2.9)",
+      "2 (1.4)"
+     ],
+     [
+      "Decreased lymphocyte count",
+      "21 (7.1)",
+      "18 (6.1)",
+      "25 (8.4)",
+      "24 (8.1)",
+      "9 (3.5)",
+      "7 (2.7)",
+      "25 (10.1)",
+      "20 (8.1)",
+      "3 (1.9)",
+      "3 (1.9)",
+      "6 (4.3)",
+      "3 (2.2)"
+     ],
+     [
+      "Metabolic and nutritional disorders",
+      "107 (36.0)",
+      "25 (8.4)",
+      "100 (33.7)",
+      "25 (8.4)",
+      "58 (22.4)",
+      "11 (4.2)",
+      "58 (23.4)",
+      "12 (4.8)",
+      "25 (15.8)",
+      "8 (5.1)",
+      "19 (13.7)",
+      "3 (2.2)"
+     ],
+     [
+      "Reduced appetite",
+      "33 (11.1)",
+      "0",
+      "35 (11.8)",
+      "1 (0.3)",
+      "13 (5.0)",
+      "0",
+      "3 (1.2)",
+      "0",
+      "1 (0.6)",
+      "0",
+      "2 (1.4)",
+      "0"
+     ],
+     [
+      "Musculoskeletal and connective-tissue disorders",
+      "88 (29.6)",
+      "6 (2.0)",
+      "66 (22.2)",
+      "4 (1.3)",
+      "81 (31.3)",
+      "7 (2.7)",
+      "67 (27.0)",
+      "3 (1.2)",
+      "35 (22.2)",
+      "4 (2.5)",
+      "32 (23.0)",
+      "4 (2.9)"
+     ],
+     [
+      "Arthralgia",
+      "19 (6.4)",
+      "2 (0.7)",
+      "22 (7.4)",
+      "1 (0.3)",
+      "33 (12.7)",
+      "0",
+      "23 (9.3)",
+      "1 (0.4)",
+      "6 (3.8)",
+      "0",
+      "13 (9.4)",
+      "1 (0.7)"
+     ],
+     [
+      "Benign, malignant, and unspecified neoplasms, including cysts and polyps",
+      "10 (3.4)",
+      "2 (0.7)",
+      "7 (2.4)",
+      "1 (0.3)",
+      "36 (13.9)",
+      "12 (4.6)",
+      "29 (11.7)",
+      "13 (5.2)",
+      "31 (19.6)",
+      "7 (4.4)",
+      "21 (15.1)",
+      "7 (5.0)"
+     ],
+     [
+      "Nervous-system disorders",
+      "124 (41.8)",
+      "14 (4.7)",
+      "86 (29.0)",
+      "10 (3.4)",
+      "51 (19.7)",
+      "7 (2.7)",
+      "55 (22.2)",
+      "7 (2.8)",
+      "23 (14.6)",
+      "6 (3.8)",
+      "25 (18.0)",
+      "7 (5.0)"
+     ],
+     [
+      "Headache",
+      "84 (28.3)",
+      "4 (1.3)",
+      "32 (10.8)",
+      "1 (0.3)",
+      "11 (4.2)",
+      "0",
+      "11 (4.4)",
+      "0",
+      "2 (1.3)",
+      "0",
+      "5 (3.6)",
+      "1 (0.7)"
+     ],
+     [
+      "Dizziness",
+      "31 (10.4)",
+      "1 (0.3)",
+      "31 (10.4)",
+      "1 (0.3)",
+      "17 (6.6)",
+      "0",
+      "16 (6.5)",
+      "0",
+      "3 (1.9)",
+      "1 (0.6)",
+      "9 (6.5)",
+      "0"
+     ],
+     [
+      "Product-related issues",
+      "1 (0.3)",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "2 (0.8)",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "Psychiatric disorders",
+      "35 (11.8)",
+      "0",
+      "24 (8.1)",
+      "3 (1.0)",
+      "17 (6.6)",
+      "1 (0.4)",
+      "13 (5.2)",
+      "0",
+      "8 (5.1)",
+      "1 (0.6)",
+      "5 (3.6)",
+      "0"
+     ],
+     [
+      "Renal and urinary disorders",
+      "28 (9.4)",
+      "7 (2.4)",
+      "30 (10.1)",
+      "4 (1.3)",
+      "28 (10.8)",
+      "5 (1.9)",
+      "23 (9.3)",
+      "6 (2.4)",
+      "15 (9.5)",
+      "3 (1.9)",
+      "7 (5.0)",
+      "1 (0.7)"
+     ],
+     [
+      "Reproductive-system and breast disorders",
+      "9 (3.0)",
+      "0",
+      "9 (3.0)",
+      "1 (0.3)",
+      "21 (8.1)",
+      "2 (0.8)",
+      "16 (6.5)",
+      "0",
+      "9 (5.7)",
+      "1 (0.6)",
+      "2 (1.4)",
+      "0"
+     ],
+     [
+      "Respiratory, thoracic, and mediastinal disorders",
+      "98 (33.0)",
+      "10 (3.4)",
+      "78 (26.3)",
+      "15 (5.1)",
+      "87 (33.6)",
+      "4 (1.5)",
+      "71 (28.6)",
+      "10 (4.0)",
+      "36 (22.8)",
+      "4 (2.5)",
+      "29 (20.9)",
+      "3 (2.2)"
+     ],
+     [
+      "Cough",
+      "37 (12.5)",
+      "0",
+      "36 (12.1)",
+      "0",
+      "49 (18.9)",
+      "0",
+      "34 (13.7)",
+      "1 (0.4)",
+      "14 (8.9)",
+      "0",
+      "12 (8.6)",
+      "0"
+     ],
+     [
+      "Dyspnea",
+      "30 (10.1)",
+      "2 (0.7)",
+      "17 (5.7)",
+      "7 (2.4)",
+      "15 (5.8)",
+      "0",
+      "8 (3.2)",
+      "0",
+      "6 (3.8)",
+      "1 (0.6)",
+      "5 (3.6)",
+      "0"
+     ],
+     [
+      "Skin and subcutaneous-tissue disorders",
+      "157 (52.9)",
+      "38 (12.8)",
+      "106 (35.7)",
+      "8 (2.7)",
+      "94 (36.3)",
+      "10 (3.9)",
+      "67 (27.0)",
+      "3 (1.2)",
+      "34 (21.5)",
+      "2 (1.3)",
+      "27 (19.4)",
+      "1 (0.7)"
+     ],
+     [
+      "Rash",
+      "50 (16.8)",
+      "3 (1.0)",
+      "30 (10.1)",
+      "3 (1.0)",
+      "16 (6.2)",
+      "1 (0.4)",
+      "21 (8.5)",
+      "0",
+      "3 (1.9)",
+      "0",
+      "3 (2.2)",
+      "1 (0.7)"
+     ],
+     [
+      "Maculopapular rash",
+      "40 (13.5)",
+      "20 (6.7)",
+      "14 (4.7)",
+      "2 (0.7)",
+      "7 (2.7)",
+      "1 (0.4)",
+      "7 (2.8)",
+      "0",
+      "4 (2.5)",
+      "0",
+      "3 (2.2)",
+      "0"
+     ],
+     [
+      "Pruritus",
+      "32 (10.8)",
+      "2 (0.7)",
+      "25 (8.4)",
+      "0",
+      "19 (7.3)",
+      "0",
+      "18 (7.3)",
+      "2 (0.8)",
+      "3 (1.9)",
+      "0",
+      "4 (2.9)",
+      "0"
+     ],
+     [
+      "Vascular disorders",
+      "55 (18.5)",
+      "9 (3.0)",
+      "52 (17.5)",
+      "14 (4.7)",
+      "49 (18.9)",
+      "11 (4.2)",
+      "44 (17.7)",
+      "17 (6.9)",
+      "21 (13.3)",
+      "6 (3.8)",
+      "17 (12.2)",
+      "3 (2.2)"
+     ],
+     [
+      "Hypertension",
+      "12 (4.0)",
+      "4 (1.3)",
+      "16 (5.4)",
+      "9 (3.0)",
+      "20 (7.7)",
+      "8 (3.1)",
+      "30 (12.1)",
+      "15 (6.0)",
+      "12 (7.6)",
+      "6 (3.8)",
+      "6 (4.3)",
+      "2 (1.4)"
+     ]
+    ]
+   },
+   "summary": "The table provides system-organ categories and individual adverse events across treatment periods, separating any-grade and Grade 3-4 frequencies where headings are specified. The final four numeric columns have incomplete headings, so their exact arm and severity attribution remains uncertain; their values are retained in the original sequence."
+  },
+  {
+   "title": "Table A5. Adverse events of particular clinical interest",
+   "data": {
+    "columns": [
+     "Event",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), any grade, No. (%)",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), Grade ≥3, No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 297), any grade, No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 297), Grade ≥3, No. (%)"
+    ],
+    "rows": [
+     [
+      "Cardiac events",
+      "71 (23.9)",
+      "23 (7.7)",
+      "55 (18.5)",
+      "18 (6.1)"
+     ],
+     [
+      "Atrial fibrillation/flutter",
+      "20 (6.7)",
+      "12 (4.0)",
+      "13 (4.4)",
+      "5 (1.7)"
+     ],
+     [
+      "Ventricular tachyarrhythmias",
+      "7 (2.4)",
+      "0",
+      "7 (2.4)",
+      "0"
+     ],
+     [
+      "Neutropenia",
+      "163 (54.9)",
+      "149 (50.2)",
+      "166 (55.9)",
+      "138 (46.5)"
+     ],
+     [
+      "Bleeding",
+      "84 (28.3)",
+      "6 (2.0)",
+      "51 (17.2)",
+      "10 (3.4)"
+     ],
+     [
+      "Major bleeding",
+      "7 (2.4)",
+      "6 (2.0)",
+      "16 (5.4)",
+      "10 (3.4)"
+     ],
+     [
+      "Hypertension",
+      "37 (12.5)",
+      "17 (5.7)",
+      "48 (16.2)",
+      "25 (8.4)"
+     ],
+     [
+      "Infections",
+      "232 (78.1)",
+      "122 (41.1)",
+      "211 (71.0)",
+      "101 (34.0)"
+     ],
+     [
+      "Interstitial lung disease/pneumonitis",
+      "10 (3.4)",
+      "2 (0.7)",
+      "10 (3.4)",
+      "4 (1.3)"
+     ],
+     [
+      "Second primary malignancies excluding nonmelanoma skin malignancies",
+      "29 (9.8)",
+      "16 (5.4)",
+      "32 (10.8)",
+      "20 (6.7)"
+     ]
+    ]
+   },
+   "summary": "Related preferred terms were grouped for these analyses. Acalabrutinib-arm ventricular tachyarrhythmias comprised ventricular arrhythmia (n = 2, grade 1), ventricular extrasystoles (n = 2, grade 1; n = 2, grade 2), and ventricular tachycardia (n = 1, grade 1). Placebo-arm events comprised ventricular arrhythmia (n = 1, grade 1; n = 1, grade 2), ventricular extrasystoles (n = 3, grade 1; n = 1, grade 2), and ventricular tachycardia (n = 1, grade 2)."
+  },
+  {
+   "title": "Table A6. COVID-19–associated adverse events and exposure-adjusted rates",
+   "data": {
+    "columns": [
+     "COVID-19–associated event category",
+     "Placebo + Bendamustine-Rituximab (n = 297)",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297)"
+    ],
+    "rows": [
+     [
+      "Any event: incidence, No. (%)",
+      "121 (40.7)",
+      "88 (29.6)"
+     ],
+     [
+      "Any event: exposure-adjusted incidence per 100 person-years",
+      "0.162",
+      "0.129"
+     ],
+     [
+      "Grade ≥3: incidence, No. (%)",
+      "60 (20.2)",
+      "50 (16.8)"
+     ],
+     [
+      "Grade ≥3: exposure-adjusted incidence per 100 person-years",
+      "0.073",
+      "0.069"
+     ],
+     [
+      "Grade 5: incidence, No. (%)",
+      "28 (9.4)",
+      "20 (6.7)"
+     ],
+     [
+      "Grade 5: exposure-adjusted incidence per 100 person-years",
+      "0.033",
+      "0.026"
+     ],
+     [
+      "Serious events: incidence, No. (%)",
+      "60 (20.2)",
+      "52 (17.5)"
+     ],
+     [
+      "Serious events: exposure-adjusted incidence per 100 person-years",
+      "0.073",
+      "0.071"
+     ],
+     [
+      "Grade ≥3 serious events: incidence, No. (%)",
+      "58 (19.5)",
+      "48 (16.2)"
+     ],
+     [
+      "Grade ≥3 serious events: exposure-adjusted incidence per 100 person-years",
+      "0.070",
+      "0.066"
+     ],
+     [
+      "Events causing acalabrutinib/placebo discontinuation: incidence, No. (%)",
+      "31 (10.4)",
+      "19 (6.4)"
+     ],
+     [
+      "Events causing acalabrutinib/placebo discontinuation: exposure-adjusted incidence per 100 person-years",
+      "0.036",
+      "0.025"
+     ]
+    ]
+   },
+   "summary": "The table presents COVID-19–associated adverse events by severity, seriousness, and treatment discontinuation, with corresponding exposure-adjusted rates. Its displayed arm-heading order conflicts with the narrative, which attributes the first member of each reported incidence pair to acalabrutinib and the second to placebo. Arm attribution should therefore be interpreted with that inconsistency. Exposure-adjusted incidence was defined as patients with an event × 100 divided by total at-risk exposure in years during the main study period."
+  },
+  {
+   "title": "Table A7. Events causing acalabrutinib/placebo discontinuation in >1 patient",
+   "data": {
+    "columns": [
+     "Event",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), any grade, No. (%)",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), Grade ≥3, No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 297), any grade, No. (%)",
+     "Placebo + Bendamustine-Rituximab (n = 297), Grade ≥3, No. (%)"
+    ],
+    "rows": [
+     [
+      "COVID-19 disease",
+      "14 (4.7)",
+      "9 (3.0)",
+      "9 (3.0)",
+      "6 (2.0)"
+     ],
+     [
+      "COVID-19 pneumonia",
+      "13 (4.4)",
+      "11 (3.7)",
+      "8 (2.7)",
+      "8 (2.7)"
+     ],
+     [
+      "Neutropenia",
+      "12 (4.0)",
+      "11 (3.7)",
+      "10 (3.4)",
+      "9 (3.0)"
+     ],
+     [
+      "Pneumonia",
+      "5 (1.7)",
+      "5 (1.7)",
+      "1 (0.3)",
+      "1 (0.3)"
+     ],
+     [
+      "Hepatitis B reactivation",
+      "4 (1.3)",
+      "1 (0.3)",
+      "5 (1.7)",
+      "0"
+     ],
+     [
+      "Pyrexia",
+      "2 (0.7)",
+      "0",
+      "1 (0.3)",
+      "1 (0.3)"
+     ],
+     [
+      "Pneumonitis",
+      "2 (0.7)",
+      "1 (0.3)",
+      "1 (0.3)",
+      "1 (0.3)"
+     ],
+     [
+      "Atrial fibrillation",
+      "2 (0.7)",
+      "2 (0.7)",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Anemia",
+      "2 (0.7)",
+      "2 (0.7)",
+      "0",
+      "0"
+     ],
+     [
+      "Cellulitis",
+      "2 (0.7)",
+      "1 (0.3)",
+      "0",
+      "0"
+     ],
+     [
+      "Cytomegalovirus infection",
+      "2 (0.7)",
+      "1 (0.3)",
+      "0",
+      "0"
+     ],
+     [
+      "Increased ALT",
+      "2 (0.7)",
+      "2 (0.7)",
+      "0",
+      "0"
+     ],
+     [
+      "Colorectal adenocarcinoma",
+      "2 (0.7)",
+      "1 (0.3)",
+      "0",
+      "0"
+     ],
+     [
+      "Headache",
+      "2 (0.7)",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "Sepsis",
+      "1 (0.3)",
+      "1 (0.3)",
+      "3 (1.0)",
+      "3 (1.0)"
+     ],
+     [
+      "Myocardial infarction",
+      "1 (0.3)",
+      "1 (0.3)",
+      "2 (0.7)",
+      "2 (0.7)"
+     ],
+     [
+      "Thrombocytopenia",
+      "0",
+      "0",
+      "2 (0.7)",
+      "2 (0.7)"
+     ],
+     [
+      "Fatigue",
+      "0",
+      "0",
+      "2 (0.7)",
+      "1 (0.3)"
+     ],
+     [
+      "Increased Hepatitis B DNA",
+      "0",
+      "0",
+      "2 (0.7)",
+      "0"
+     ]
+    ]
+   },
+   "summary": "COVID-19 disease, COVID-19 pneumonia, and neutropenia were prominent causes of acalabrutinib/placebo discontinuation. Other causes included infections, cytopenias, cardiovascular events, liver-related abnormalities, and malignancy."
+  },
+  {
+   "title": "Table A8. Fatal adverse events according to time after the last dose",
+   "data": {
+    "columns": [
+     "Event",
+     "Placebo + Bendamustine-Rituximab (n = 297), No. (%)",
+     "Acalabrutinib + Bendamustine-Rituximab (n = 297), No. (%)"
+    ],
+    "rows": [
+     [
+      "Within 30 days after the final dose",
+      "36 (12.1)",
+      "30 (10.1)"
+     ],
+     [
+      "COVID-19 pneumonia",
+      "15 (5.1)",
+      "10 (3.4)"
+     ],
+     [
+      "COVID-19 disease",
+      "8 (2.7)",
+      "6 (2.0)"
+     ],
+     [
+      "Pneumonia",
+      "3 (1.0)",
+      "0"
+     ],
+     [
+      "Clostridium difficile colitis",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Dyspnea",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Intestinal adenocarcinoma",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Neuroendocrine carcinoma",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Cytomegalovirus pneumonia",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Pneumonitis",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Postacute COVID-19 syndrome",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Sepsis",
+      "1 (0.3)",
+      "2 (0.7)"
+     ],
+     [
+      "Tumor lysis syndrome",
+      "1 (0.3)",
+      "1 (0.3)"
+     ],
+     [
+      "Urosepsis",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Aortic aneurysm rupture",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Cardiac arrest",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Cardiopulmonary failure",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Gunshot wound",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Malignant melanoma",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Myocardial infarction",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Pulmonary embolism",
+      "0",
+      "2 (0.7)"
+     ],
+     [
+      "Respiratory failure",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Road traffic accident",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Transitional cell carcinoma",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Beyond 30 days after the final dose",
+      "10 (3.4)",
+      "8 (2.7)"
+     ],
+     [
+      "COVID-19 disease",
+      "2 (0.7)",
+      "1 (0.3)"
+     ],
+     [
+      "COVID-19 pneumonia",
+      "2 (0.7)",
+      "3 (1.0)"
+     ],
+     [
+      "Sepsis",
+      "2 (0.7)",
+      "1 (0.3)"
+     ],
+     [
+      "Cachexia",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Cholangiocarcinoma",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Meningitis",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Septic shock",
+      "1 (0.3)",
+      "0"
+     ],
+     [
+      "Febrile neutropenia",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Interstitial lung disease",
+      "0",
+      "1 (0.3)"
+     ],
+     [
+      "Multiple organ dysfunction syndrome",
+      "0",
+      "1 (0.3)"
+     ]
+    ]
+   },
+   "summary": "Fatal adverse events are separated by whether they occurred within or beyond 30 days after the final dose. The displayed arm-heading order conflicts with the narrative and Table 3, which attribute the first paired total to acalabrutinib and the second to placebo; individual-event arm assignments therefore carry the same uncertainty."
+  },
+  {
+   "title": "Table A9. ECHO investigators grouped by country",
+   "data": {
+    "columns": [
+     "Country",
+     "Investigators"
+    ],
+    "rows": [
+     [
+      "Argentina",
+      "Nicolas Cazap, Maria Cecilia Foncuberta, Gonzalo Garate, Jarchum Gustavo, Miguel A Pavlovsky, Dardo Riveros"
+     ],
+     [
+      "Australia",
+      "Ross Baker, Jason Butler, Paul Cannell, Chan Cheah, Tara Cochrane, Cecily Forsyth, Pratyush Giri, Amanda Johnston, Denise Lee, Hui-Peng Lee, Sally Mapp, Fernando Roncolato, Aung Thant, Patricia Walker, Nicole Wong Doo"
+     ],
+     [
+      "Belgium",
+      "Hilde Demuynck, Fritz Offner, Vanessa Van Hende, Vibeke Vergote, Ka Lung Wu"
+     ],
+     [
+      "Brazil",
+      "Carlos Chiattone, Sergio de Azevedo, Joao Samuel de Holanda Farias, Laura Fogliatto, Ana Fonseca, Nelson Hamerschlak, Nicolas Lazaretti, Vanderson Rocha, Jose Salvador Rodrigues de Oliveira, Marco Salvino, Rodrigo Santucci, Mariza Schaan, Phillip Scheinberg, Adriana Scheliga, Garles Miller Vieira"
+     ],
+     [
+      "Canada",
+      "Neil Berinstein, Melina Boutin, Michael Chu, Mary-Margaret Keating, Ariah Schattner, Diego Villa Restrepo"
+     ],
+     [
+      "China",
+      "Xinan Cen, Xin Du, Ru Feng, Sujun Gao, Haiwen Huang, Jie Ji, Jie Jin, Xiaoyan Ke, Dengju Li, Fei Li, Jianyong Li, Junmin Li, Yan Li, Yufu Li, Zhenyu Li, Li’e Lin, Tingbo Liu, Fangfang LV, Yuerong Shuang, Yuqin Song, Lan Sun, Xiuhua Sun, Zhao Wang, Huijing Wu, Yaming Xi, Ruixiang Xia, Hongwei Xue, Haiyan Yang, Shuhua Yi, Cheng Zhang, Huilai Zhang, Mingzhi Zhang, Qingyuan Zhang, Xielan Zhao, Hui Zhou"
+     ],
+     [
+      "Czech Republic",
+      "David Belada, Roman Hajek, Pavel Jindra, Jiri Mayer, Jan Novak"
+     ],
+     [
+      "France",
+      "Julie Abraham, Fontanet Bijou, Kamal Bouabdallah, Florence Cymbalista, Sophie de Guilbert, Vincent Delwail, Philippe Genet, Kamel Laribi, Philippe Rodon"
+     ],
+     [
+      "Germany",
+      "Thomas Decker, Peter Dreger, Martin Dreyling, Georg Hess, Georg Lenz, Stephan Stilgenbauer, Dirk Tummes"
+     ],
+     [
+      "Greece",
+      "Konstantinos Anargyrou, Meletios-Athanassios Dimopoulos, Eleni Kapsali, Eirini Katodritou, Despoina Kyriakou, Panayiotis Panayiotidis, Vasiliki Pappa, Niki Stavroyianni, Argiris Symeonidis"
+     ],
+     [
+      "Hong Kong Hungary",
+      "Hoi Ching Cheng, Yok-Lam Kwong, Harold Lee, Ting Ying Ng, Raymond Wong Zita Borbenyi, Árpád Illés, Zsolt Lazar, Ágnes Nagy, Zsolt Nagy, Tamas Schneider"
+     ],
+     [
+      "Israel",
+      "Irit Avivi, Ronit Gurion, Netanel Horowitz, Aaron Ronson"
+     ],
+     [
+      "Italy",
+      "Luca Arcaini, Carola Boccomini, Paolo Ghia, Stefano Luminari, Caterina Patti, Caterina Plenteda, Armando Santoro, Vittorio Ruggero Zilioli, Pier Luigi Zinzani"
+     ],
+     [
+      "Japan",
+      "Ilseung Choi, Daisuke Ennishi, Kentaro Fukushima, Satoshi Ichikawa, Takayuki Ishikawa, Koji Izutsu, Koji Kato, Dai Maruyama, Hirokazu Nagai, Shuichi Ota, Toko Saito, Rika Sakai, Ritsuro Suzuki, Hiro Tatetsu, Nobuhiko Uoshima, Takahiro Yano, Isao Yoshida"
+     ],
+     [
+      "Republic of Korea",
+      "Ki-Seong Eom, Jin Seok Kim, Sang-A Kim, Seok Jin Kim, Jung-Hee Lee, Yeung Chul Mun, Sung Yong Oh, Sung Soo Yoon"
+     ],
+     [
+      "Mexico",
+      "Elsa Veronica Avila Arreguin, Adriana Dominguez Andrade, David Gomez Almaguer, Maria Silvia Rivas Vera, Luis Solis Anaya"
+     ],
+     [
+      "New Zealand",
+      "Leanne Berkahn, Samar Issa, Lucy Pemberton, David Simpson"
+     ],
+     [
+      "Peru",
+      "Brady Beltran, Shirely Quintana, Jose Carlos Revilla, Ernesto Vargas"
+     ],
+     [
+      "Poland",
+      "Sebastian Grosicki, Janusz Halka, Wieslaw Jedrzejczak, Wojciech Jurczak, Wanda Knopinska-Posluszny, Jacek Krzanowski, Ewa Lech-Maranda, Marta Morawska, Tadeusz Robak, Piotr Rzepecki, Tomasz Wróbel"
+     ],
+     [
+      "Romania",
+      "Gabriela Borsaru, Tudor Eliade Ciuleanu, Catalin Danaila, Mihaela Lazaroiu"
+     ],
+     [
+      "Russia",
+      "Julia Alexeeva, Valeriy Chistyakov, Georgy Manikhas, Natalia Mikhailova, Andrey Proydakov, Elena Mikhailovna Volodicheva, Sergey Voloshin"
+     ],
+     [
+      "Spain",
+      "Mariana Bastos, Javier Briones, Raul Cordoba, Jose Gómez Codina, Eva Maria Gonzalez, Ana Marin, Carlos Panizo, Guillermo Rodriguez, Antonio Salar, Juan-Manuel Sancho, Jose A. García-Vela, Victor Jimenez Yuste"
+     ],
+     [
+      "Taiwan",
+      "Chien-Yuan Chen, Chang-Fang Chiu, Liang-Tsai Hsiao, Ching-Yuan Kuo, Tung-Liang Lin"
+     ],
+     [
+      "Ukraine",
+      "Iryna Kryachok, Tamila Lysa, Zvenyslava Maslyak, Larysa Nogaieva, Sergey Polenkov, Ganna Usenko"
+     ],
+     [
+      "United States",
+      "Richie Agajanian, Bertrand Anz, Arvind Chaudhry, Alden Chiu, Jennifer Cultrera, James D’Olimpio, Kieron Dunleavy, Suzanne Fanning, Ian Flinn, Nashat Gabrail, David Gallinson, Alec Goldenberg, Andre Goy, Solomon Graf, Natalie Grover, Brian Hess, Marc Hoffman, Iris Isufi, Brad Kahl, Suman Kambhampati, Dean Kirkel, Guillermo Lazo Diaz, Moshe Levy, Delong Liu, Monica Mead, Jonas Paludo, Anjan Patel, Shachar Peles, Daniel Persky, Craig Portell, Allison Rosenthal, Dahlia Sano, Sonali Smith, Stephen Smith, Stephen Spurgeon, Don Stevens, Jason Tache, Michaela Tsai, Lauren Veltri, Michael Wang, Habte Yimer"
+     ],
+     [
+      "Vietnam",
+      "Quoc Khanh Bach, Huyen Nga Do, Hung Vu Luu, Trong Khoa Mai, Nhu Hiep Pham, Thanh Tung Tran"
+     ]
+    ]
+   },
+   "summary": "This table identifies investigators participating in ECHO by country. Hong Kong and Hungary appear together in a single country entry with their investigator lists retained together."
+  }
+ ],
+ "main_conclusion": "For patients 65 years or older with previously untreated MCL, adding acalabrutinib to bendamustine-rituximab significantly prolonged PFS with manageable toxicity. OS did not differ significantly between groups, although most patients progressing on placebo subsequently received a BTKi.",
+ "narrative_summary": "ECHO was a randomized, multicenter, double-blind, placebo-controlled phase III trial enrolling 598 patients aged 65 years or older with previously untreated MCL. Patients received acalabrutinib 100 mg twice daily or placebo alongside six cycles of bendamustine-rituximab; responders received rituximab maintenance for 2 years. Acalabrutinib or placebo continued until progression or unacceptable toxicity, and crossover was permitted at progression.\n\nAfter a median follow-up of 49.8 months, independent-review median PFS was 66.4 months with acalabrutinib versus 49.6 months with placebo (HR, 0.73 [95% CI, 0.57 to 0.94]; P = .0160). Benefit was generally consistent across subgroups, including high-risk disease, although high-risk subgroup numbers were small. Overall response rates were 91.0% versus 88.0%, and complete response rates were 66.6% versus 53.5%. Median OS was not reached in either group, and the between-group difference was not significant (HR, 0.86 [95% CI, 0.65 to 1.13]; P = .2743). Most placebo-arm progressors subsequently received a BTKi.\n\nGrade 3 or greater adverse events occurred in 88.9% versus 88.2%, while Grade 3 or greater serious adverse events occurred in 64.3% versus 55.9%. Exposure adjustment attenuated observed safety differences. Severe COVID-19–related events were more frequent with acalabrutinib, but censoring COVID-19 deaths preserved the significant PFS benefit. The authors consider the combination clinically beneficial with manageable toxicity; randomized comparisons against chemotherapy-free approaches remain necessary.",
+ "schema_version": "rich-flat-v2"
+}

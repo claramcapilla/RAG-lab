@@ -1,0 +1,759 @@
+{
+ "title": "How I treat diffuse large B-cell lymphoma",
+ "authors": [
+  "T. Melchardt",
+  "A. Egle",
+  "R. Greil"
+ ],
+ "journal": "ESMO Open",
+ "year": 2023,
+ "doi": null,
+ "trial_registration": null,
+ "article_type": "narrative_review",
+ "article_subtype": null,
+ "medical_specialty": "Medical oncology",
+ "keywords": [],
+ "language": "en",
+ "study_design": "Clinical review describing the authors' approach to DLBCL management outside clinical trials, including risk-adapted first-line treatment, special clinical situations, follow-up, and relapsed or refractory disease.",
+ "population": {
+  "description": "Patients with DLBCL across different risk profiles, including newly diagnosed patients, those with severe comorbidities or other special clinical circumstances, and those with relapsed or refractory disease.",
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Risk-adapted management of diffuse large B-cell lymphoma (DLBCL), including initial treatment, challenging clinical presentations, and relapsed or refractory disease.",
+ "clinical_background": "DLBCL is the most frequent aggressive B-cell lymphoma, representing ∼30% of all lymphomas. The median age at diagnosis is about 70 years. Initial treatment generally consists of chemoimmunotherapy with curative intent, and between 50% and 60% of patients are cured with rituximab-based first-line treatment. However, acute and late toxicities cause substantial morbidity, with treatment-related mortality between 2% and 8%. Relapsed or refractory disease generally occurs within the first 2 years after diagnosis and requires more intensive approaches in eligible patients, including high-dose chemotherapy, CD-19-directed chimeric antigen receptor (CAR)-T-cell therapy, or experimental treatment. Recent clinical trials and analyses have expanded treatment options: newer agents have improved outcomes in higher-risk disease, while more precise prognostic assessment supports reduced treatment intensity in low-risk patients without compromising their favorable prognosis.",
+ "objectives": [
+  "Describe and discuss the authors’ management approach to DLBCL outside clinical trials, emphasizing first-line treatment adapted to the patient’s risk profile and common challenges in clinical practice.",
+  "Address the authors’ approach to patients at high risk of subsequent central nervous system involvement, those with leg-type lymphoma, and those with severe comorbidities."
+ ],
+ "clinical_question": null,
+ "main_findings": [
+  {
+   "description": "First-line rituximab-based chemoimmunotherapy cures between 50% and 60% of patients.",
+   "metric": "Cure proportion",
+   "value": "between 50% and 60%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "General treatment outcomes summarized in this review, rather than results from an original study conducted by the authors."
+  },
+  {
+   "description": "Relapsed or refractory disease generally emerges within the first 2 years following diagnosis.",
+   "metric": "Timing of relapsed or refractory disease",
+   "value": "within the first 2 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "General disease-course evidence discussed in the review."
+  },
+  {
+   "description": "In the largest dataset underpinning the CNS-IPI, renal and adrenal gland involvement were the only disease sites independently associated with CNS involvement.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Finding attributed to the dataset used to develop the CNS-IPI."
+  },
+  {
+   "description": "The review identifies a reduction in brain relapse rates with rituximab.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Prior evidence discussed in relation to CNS relapse risk and prophylaxis."
+  },
+  {
+   "description": "A cited meta-analysis did not establish a benefit from intrathecal or intravenous therapy in counteracting CNS involvement risk factors.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The meta-analysis included 36 studies, of which 5 were randomized studies."
+  },
+  {
+   "description": "Several cited randomized clinical trials found four cycles of R-CHOP equivalent to six cycles in patients with limited disease.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Evidence discussed to support abbreviated first-line treatment in limited-stage disease."
+  },
+  {
+   "description": "An interim PET after three cycles yields a Deauville score below 4 in >80% of patients in the limited-stage population discussed for abbreviated treatment.",
+   "metric": "Proportion with Deauville score below 4",
+   "value": ">80%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The treatment discussion concerns patients with limited-stage disease and an age-adjusted IPI of 0, as well as selected patients with limited-stage disease and only slightly elevated LDH."
+  },
+  {
+   "description": "A cited randomized clinical trial found superior progression-free survival when polatuzumab vedotin replaced vincristine in the standard R-CHOP regimen.",
+   "metric": "Progression-free survival",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Patients had newly diagnosed DLBCL and an IPI >2."
+  },
+  {
+   "description": "A randomized clinical trial in lymphoma patients did not establish a better safety profile for liposomal anthracyclines.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited evidence discussed alongside the authors' use of liposomal anthracyclines in patients with cardiovascular risk factors and age >60 years."
+  },
+  {
+   "description": "A phase II trial in patients with an MYC rearrangement and a meta-analysis of 11 retrospective studies reported favorable results with the more intensive dose-adjusted EPOCH regimen.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Cited evidence supporting the authors' approach to double- or triple-hit lymphoma."
+  },
+  {
+   "description": "Some recent retrospective analyses did not show a benefit from the more intensive regimen in double-hit lymphoma.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These findings contrast with the favorable evidence cited for dose-adjusted EPOCH."
+  },
+  {
+   "description": "Evidence supporting a significant benefit from gabapentin or duloxetine for polyneuropathy is described as low-level.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Discussed in the management of persistent symptoms after first-line treatment."
+  },
+  {
+   "description": "Routine CT surveillance in asymptomatic patients is described as having a proven lack of efficacy.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Evidence cited in support of avoiding regular CT scans during follow-up."
+  },
+  {
+   "description": "Two cited randomized clinical trials demonstrated superiority of CAR-T-cell products over autologous stem cell transplant in patients with relapsed or refractory disease within 1 year after first-line treatment.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review presents these trials as changing treatment preferences in this setting without specifying the comparative endpoint."
+  },
+  {
+   "description": "epcoritamab and glofitamab produced overall response rates characterized as impressive in heavily pretreated patients.",
+   "metric": "Overall response rate",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Findings from prior studies discussed in the relapsed or refractory setting."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": "Treatment-related mortality is between 2% and 8% in the review's discussion of first-line chemoimmunotherapy.",
+  "notable_adverse_events": [
+   "Treatment is associated with substantial morbidity from both acute and long-term toxicity.",
+   "The authors report excessive bone pain and marked leucocytosis with filgrastim in very young patients.",
+   "Many patients continue to experience fatigue, polyneuropathy or anxiety despite completion of cytotoxic treatment and achievement of complete remission."
+  ]
+ },
+ "subgroup_analyses": [
+  "Patients with an IPI below 2 have a favorable prognosis when treated with rituximab-based chemoimmunotherapy.",
+  "Double- or triple-hit lymphoma, defined by an MYC rearrangement together with BCL2 and/or BCL6 rearrangement detected by FISH, is associated with a worse prognosis independently of baseline IPI risk.",
+  "For HIV-associated DLBCL with CD4 count >50/μl, the review describes polatuzumab vedotin as having better efficacy, challenging the authors' previous use of R-CHOP or R-EPOCH."
+ ],
+ "secondary_results": [
+  "The randomized clinical trial evaluating substitution of polatuzumab vedotin for vincristine in standard R-CHOP also reported a reduced need for subsequent treatment lines in newly diagnosed DLBCL with an IPI >2."
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Management in selected clinical situations",
+   "data": {
+    "columns": [
+     null
+    ],
+    "rows": [
+     [
+      "High CNS-IPI: For patients with CNS-IPI >10%, MRI and cerebrospinal fluid examination by cytology and flow cytometry are recommended to exclude CNS involvement. When cerebral involvement is present, consider CNS-directed treatment followed by consolidative autologous stem cell transplant. Leg-type lymphoma: Recommend consolidative radiotherapy following systemic therapy and avoid extensive surgery. Frail patients: For patients ineligible for anthracycline-based chemotherapy, consider off-label bendamustine, rituximab and polatuzumab vedotin, or tafasitamab with lenalidomide. Patients with high-volume and symptomatic disease: When high-volume disease causes substantial symptoms, the authors often consider starting polychemotherapy immediately rather than using a corticosteroid pre-phase. Rigorous tumor lysis syndrome prophylaxis and close monitoring of serum parameters are mandatory. Patients with HIV-associated DLBCL: Effective ART should be initiated or maintained, with attention to drug−drug interactions. With CD4 <50/μl, rituximab use is individualized according to lymphoma-related and infection-related risks. With CD4 count >50/μl, the authors' previous standard regimens, R-CHOP or R-EPOCH, are being challenged by the better efficacy of polatuzumab vedotin."
+     ]
+    ]
+   },
+   "summary": "The table outlines the authors' management of elevated CNS risk, leg-type lymphoma, frailty, highly symptomatic high-volume disease and HIV-associated DLBCL. Recommendations cover CNS assessment and treatment, consolidative radiotherapy, alternatives to anthracycline-based chemotherapy, tumor lysis syndrome prevention and treatment selection according to CD4 counts. The table uses CNS-IPI >10%, whereas the main discussion recommends further CNS assessment for a risk of CNS involvement of 10% or higher or for neurological symptoms."
+  }
+ ],
+ "main_conclusion": "The authors favor risk-adapted DLBCL management, using abbreviated chemoimmunotherapy for selected low-risk patients with a negative interim PET and polatuzumab vedotin-containing treatment for higher-risk disease. They recommend CAR-T cells as second-line treatment for suitable patients and alternative antibody-based combinations for those unable to receive intensive therapy, while anticipating further refinement through molecular research and circulating tumor DNA.",
+ "narrative_summary": "This clinical review describes the authors' approach to DLBCL outside clinical trials, integrating published evidence with risk-adapted treatment and supportive care. Initial assessment includes tissue histology, MYC, BCL2 and BCL6 FISH analysis, IPI and CNS-IPI assessment, and evaluation of comorbidities and viral infections.\n\nFor limited-stage disease with an age-adjusted IPI of 0, and selected patients with slightly elevated LDH, the authors recommend abbreviated therapy with interim PET after three cycles. A Deauville score below 4, observed in >80% of patients, supports stopping R-CHOP after four cycles. A cited randomized trial showed improved progression-free survival and less need for subsequent treatment with polatuzumab vedotin replacing vincristine in patients with IPI >2; the authors prefer this approach for these patients. For double- or triple-hit lymphoma, they generally use dose-adjusted EPOCH, while acknowledging conflicting retrospective evidence and the need for individualized discussion.\n\nCNS prophylaxis remains uncertain: a cited meta-analysis of 36 studies including 5 randomized studies did not establish benefit from intrathecal or intravenous therapy. Decisions therefore require case-by-case discussion. Following remission, the authors avoid routine CT in asymptomatic patients because of its proven lack of efficacy. They recommend clinical examination and laboratory assessment every 3 months during the first 2 years after treatment. In relapse or refractory disease, repeat biopsy confirms the diagnosis; CAR-T cells are recommended for suitable second-line candidates, with antibody-based combinations preferred over palliative chemotherapy when comorbidities preclude intensive treatment.",
+ "interpretation": "The authors describe a risk-adapted approach to DLBCL outside clinical trials. Selected low-risk patients can receive shorter chemoimmunotherapy guided by interim PET while preserving favorable outcomes. For higher-risk disease, polatuzumab vedotin provides a new first-line option. CAR-T-cell therapy has changed treatment preferences for early relapsed or refractory disease, while newer antibody-based treatments broaden options for patients unable to undergo intensive therapy. Management also requires attention to comorbidities, CNS risk, treatment toxicity and survivorship.",
+ "comparison_with_prior_evidence": "Randomized trials in limited-stage disease support comparable outcomes with four versus six cycles of R-CHOP, underpinning the authors' abbreviated-treatment approach. A recent randomized trial in newly diagnosed DLBCL with an IPI >2 found better progression-free survival and less need for subsequent therapy when polatuzumab vedotin replaced vincristine in R-CHOP, supporting the authors' preference for this approach. For double- or triple-hit lymphoma, their use of dose-adjusted EPOCH draws on a phase II trial in MYC-rearranged disease and a meta-analysis of 11 retrospective studies; however, some newer retrospective analyses did not demonstrate a benefit from intensification in double-hit lymphoma. A meta-analysis of 36 studies, including 5 randomized studies, did not establish a benefit from intrathecal or intravenous CNS prophylaxis, although NCCN and ESMO guidance continues to recommend prophylaxis in selected circumstances. Two randomized trials favored CAR-T-cell products over autologous stem cell transplant for relapsed or refractory disease within 1 year after first-line treatment. The authors avoid routine surveillance CT in asymptomatic patients because of its demonstrated lack of efficacy, consistent with American Society of Hematology recommendations, whereas NCCN guidance still includes surveillance CT.",
+ "clinical_implications": [
+  "Clinical risk assessment and interim PET can support treatment de-escalation in selected low-risk patients without compromising their favorable prognosis.",
+  "Replacing vincristine with polatuzumab vedotin offers improved progression-free survival and reduces the need for further treatment lines in the higher-risk population described by the cited randomized trial.",
+  "Double- or triple-hit lymphoma carries an unfavorable prognosis independently of baseline IPI, but the benefit of more intensive treatment remains uncertain because the cited evidence is inconsistent.",
+  "CNS risk prediction does not itself establish that prophylaxis improves outcomes; the evidence uncertainty and continuing guideline recommendations make individualized discussion important.",
+  "The randomized evidence supporting CAR-T-cell therapy in early relapsed or refractory disease substantially changes second-line treatment preferences.",
+  "Complete remission does not eliminate the burden of fatigue, polyneuropathy or anxiety, making survivorship care relevant beyond lymphoma control."
+ ],
+ "practice_implications": [
+  "At diagnosis, perform a full physical examination and assess blood count, renal and liver function, albumin, β2-microglobulin and quantitative immunoglobulins. The authors generally omit additional PET outside a trial when CT has already established advanced-stage disease, because it would not change management.",
+  "Perform bone-marrow biopsy with t(14;18) translocation analysis in all patients to evaluate lymphoma infiltration, including an unsuspected low-grade component.",
+  "Use IPI for initial treatment-risk stratification and CNS-IPI to estimate overall prognosis and CNS risk. Patients with a CNS involvement risk of 10% or higher, or neurological symptoms, should undergo cerebral magnetic resonance imaging and cerebrospinal-fluid cytology and flow cytometry. The special-situations table recommends this assessment for CNS-IPI >10%.",
+  "Discuss CNS prophylaxis individually with patients in view of the uncertain benefit and conditional NCCN and ESMO recommendations. For cerebral involvement, consider CNS-directed treatment followed by consolidative autologous stem cell transplant.",
+  "Before considering anthracycline-based chemotherapy, assess cardiac status using echocardiography, electrocardiogram and brain natriuretic peptide. Test all patients for HIV and hepatitis B and C before treatment.",
+  "Use entecavir or tenofovir for patients with positive anti-HBc regardless of quantitative PCR viral load. When quantitative PCR is positive, monitor viral load throughout chemoimmunotherapy and the first year of follow-up.",
+  "Offer psychological support to patients and their families at initial diagnosis.",
+  "Base initial lymphoma classification on tissue histology rather than fine-needle aspiration. Include common B- and T-cell markers, cell-of-origin assessment and MYC, BCL2 and BCL6 FISH analysis according to the World Health Organization classification of lymphoma of 2016. Assess human herpesvirus-8 when pleural or peritoneal effusion is relevant and predominant.",
+  "Recommend abbreviated treatment with interim PET after three cycles for limited-stage disease with an age-adjusted IPI of 0 and for selected limited-stage patients with only slightly elevated LDH. If the Deauville score is below 4, end first-line treatment after four cycles of R-CHOP.",
+  "For a positive interim PET with a morphological CT response, consider consolidative radiotherapy or extend R-CHOP to six cycles followed by another PET, taking the number of involved sites into account. If CT lesion size and PET uptake both increase after three cycles of R-CHOP, repeat biopsy to verify the diagnosis and assess second-line treatment options.",
+  "For low-risk advanced-stage disease with an IPI of 1, the authors give six cycles of CHOP and eight cycles of rituximab, followed by a final PET.",
+  "For newly diagnosed DLBCL with an IPI >2, the authors prefer the regimen in which polatuzumab vedotin replaces vincristine in R-CHOP.",
+  "To improve polychemotherapy tolerability, add a neurokinin 1 receptor antagonist to metoclopramide and serotonin receptor antagonists, and prescribe filgrastim to all patients. The authors often advise shorter filgrastim courses in very young patients because of excessive bone pain and marked leucocytosis.",
+  "Do not routinely use antibiotics for primary prophylaxis in standard-risk patients. Recommend valaciclovir for patients who have experienced herpes zoster reactivation in the last 6 months.",
+  "For patients with cardiovascular risk factors and age >60 years, the authors use liposomal anthracyclines, while acknowledging that a randomized lymphoma trial did not establish a better safety profile.",
+  "Assess clinical response before each cycle, perform CT after three cycles and obtain PET at treatment completion. Obtain PET earlier when early progression is suspected, including absent improvement in lymphoma-related symptoms or initially increased LDH, because alternative strategies such as early CAR-T-cell treatment may be beneficial.",
+  "For a morphological CT response with persistent isolated PET uptake, refer for consolidative radiotherapy or consider biopsy of an accessible residual lesion. Repeat PET after 3 months following radiotherapy. Also assess patients with initially large extranodal masses or bulky disease for consolidative radiotherapy despite PET-negative disease.",
+  "The authors generally use dose-adjusted EPOCH for double- or triple-hit lymphoma defined by MYC and BCL2 and/or BCL6 rearrangements on FISH, but recommend discussing the conflicting evidence for intensification individually with each patient.",
+  "For leg-type lymphoma, recommend consolidative radiotherapy after systemic treatment and avoid extensive surgery.",
+  "For frail patients unable to receive anthracycline-based chemotherapy, consider off-label bendamustine, rituximab and polatuzumab vedotin, or tafasitamab with lenalidomide.",
+  "For highly symptomatic, high-volume disease, the authors often consider immediate polychemotherapy rather than a corticosteroid pre-phase. Strict tumor lysis syndrome prophylaxis and close serum-parameter monitoring are mandatory.",
+  "For HIV-associated DLBCL, initiate or continue effective ART while checking drug−drug interactions. With CD4 <50/μl, individualize rituximab according to lymphoma and infection risks. With CD4 count >50/μl, the authors regard their previous R-CHOP or R-EPOCH standards as challenged by the better efficacy of polatuzumab vedotin.",
+  "During survivorship, refer patients with anxiety promptly for psychological support and initiate psychotropic drugs when needed. For polyneuropathy, recommend vincristine dose reduction and symptomatic gabapentin or duloxetine, while recognizing the low level of evidence for significant benefit. Refer patients to cancer rehabilitation clinics to improve symptoms and quality of life.",
+  "Avoid routine CT surveillance in asymptomatic patients because of its demonstrated lack of efficacy. Perform clinical examination and assess blood count, renal and liver function and LDH every 3 months during the first 2 years after treatment. Use chest Xray and ultrasonography when the original disease predominantly involved mediastinal or retroperitoneal sites, and reserve surveillance CT for selected patients at high relapse risk.",
+  "Repeat biopsy for persistent PET-positive disease or new lymphadenopathy after first-line therapy to confirm malignancy and the previous diagnosis.",
+  "Recommend CAR-T cells as second-line treatment for patients able to tolerate this intensive approach. For patients excluded by comorbidities, prefer polatuzumab vedotin with bendamustine and rituximab, provided polatuzumab vedotin was not used first line, or tafasitamab with lenalidomide, rather than palliative chemotherapy.",
+  "For patients unable to enter trials of novel treatments, the authors use epcoritamab and glofitamab through early access programs outside clinical trials."
+ ],
+ "limitations": [],
+ "strengths": [],
+ "open_questions": [
+  "Whether intensified dose-adjusted EPOCH improves outcomes in double-hit lymphoma remains unresolved because the cited prospective and retrospective evidence is inconsistent.",
+  "The benefit of intrathecal or intravenous CNS prophylaxis remains unestablished despite continued recommendations for its use under selected guideline-defined circumstances.",
+  "The optimal sequence or combination of newer treatments for different molecular subtypes of DLBCL remains to be determined."
+ ],
+ "future_directions": [
+  "The authors anticipate further improvements in routine DLBCL care as newer agents move into first-line treatment and understanding of the disease's molecular background advances.",
+  "Circulating tumor DNA may supplement interim PET for identifying low- and high-risk patients during therapy and may help guide treatment.",
+  "Ongoing clinical and translational research may identify the most suitable treatment sequences or combinations for distinct molecular subtypes."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "Diffuse large B-cell lymphoma (DLBCL)",
+   "context": "Main disease addressed, including risk-adapted initial treatment, follow-up and management after relapse."
+  },
+  {
+   "name": "Relapsed or refractory disease",
+   "context": "Requires confirmation by biopsy and consideration of CAR-T-cell therapy or other subsequent treatments."
+  },
+  {
+   "name": "Double- or triple-hit lymphoma",
+   "context": "Defined by MYC and BCL2 and/or BCL6 rearrangements and associated with an unfavorable prognosis independent of IPI."
+  },
+  {
+   "name": "Low-grade lymphoma",
+   "context": "An unsuspected low-grade component is among the reasons for bone-marrow assessment."
+  },
+  {
+   "name": "Central nervous system involvement",
+   "context": "A complication assessed using CNS-IPI, neurological symptoms, imaging and cerebrospinal fluid studies."
+  },
+  {
+   "name": "Leg-type lymphoma",
+   "context": "The authors recommend radiotherapy after systemic treatment and advise against extensive surgery."
+  },
+  {
+   "name": "HIV-associated DLBCL",
+   "context": "Management includes effective ART, attention to drug interactions and individualized rituximab use when CD4 <50/μl."
+  },
+  {
+   "name": "Hepatitis B",
+   "context": "Pretreatment screening and antiviral management are addressed to guide care during chemoimmunotherapy."
+  },
+  {
+   "name": "Hepatitis C",
+   "context": "Serological assessment is included before treatment."
+  },
+  {
+   "name": "Herpes zoster reactivation",
+   "context": "Reactivation in the last 6 months prompts the authors to recommend valaciclovir."
+  },
+  {
+   "name": "Frailty",
+   "context": "May prevent anthracycline-based chemotherapy and lead to consideration of alternative combinations."
+  },
+  {
+   "name": "Cardiovascular risk factors",
+   "context": "Together with age >60 years, these influence the authors' use of liposomal anthracyclines."
+  },
+  {
+   "name": "High-volume and symptomatic disease",
+   "context": "May prompt immediate polychemotherapy, with mandatory tumor lysis prophylaxis and close laboratory monitoring."
+  },
+  {
+   "name": "Bulky disease",
+   "context": "At diagnosis, it prompts evaluation for consolidative radiotherapy even when subsequent PET is negative."
+  },
+  {
+   "name": "Pleural or peritoneal effusion",
+   "context": "Predominant, clinically relevant effusions prompt assessment of human herpesvirus-8 status."
+  },
+  {
+   "name": "Lymphadenopathy",
+   "context": "New lymphadenopathy after initial therapy prompts another biopsy to establish its nature."
+  },
+  {
+   "name": "Tumor lysis syndrome",
+   "context": "Strict prophylaxis is required when treating highly symptomatic patients with high-volume disease."
+  },
+  {
+   "name": "Nausea",
+   "context": "Supportive treatment during polychemotherapy includes several antiemetic classes."
+  },
+  {
+   "name": "Bone pain",
+   "context": "Excessive symptoms can lead to shorter filgrastim courses in very young patients."
+  },
+  {
+   "name": "Leucocytosis",
+   "context": "Marked increases can lead to shorter filgrastim courses in very young patients."
+  },
+  {
+   "name": "Fatigue",
+   "context": "May persist despite completion of cytotoxic treatment and complete remission."
+  },
+  {
+   "name": "Polyneuropathy",
+   "context": "Management includes vincristine dose reduction, symptomatic medication and rehabilitation."
+  },
+  {
+   "name": "Anxiety",
+   "context": "May persist after remission and prompts early psychological support, with medication when needed."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "Chemoimmunotherapy",
+   "mechanism": null,
+   "context": "The usual initial approach has curative intent; intensity and duration are adapted to clinical risk."
+  },
+  {
+   "name": "rituximab",
+   "mechanism": null,
+   "context": "Used in initial and subsequent regimens; the review also describes reduced brain relapse rates and individualized use in HIV-associated disease with CD4 <50/μl."
+  },
+  {
+   "name": "cyclophosphamide",
+   "mechanism": null,
+   "context": "A component of the combination regimens described for DLBCL."
+  },
+  {
+   "name": "doxorubicin",
+   "mechanism": null,
+   "context": "Included in several initial-treatment regimens discussed in the review."
+  },
+  {
+   "name": "vincristine",
+   "mechanism": null,
+   "context": "A component of R-CHOP; replaced by polatuzumab vedotin in the higher-risk approach and dose-reduced for polyneuropathy."
+  },
+  {
+   "name": "prednisone",
+   "mechanism": null,
+   "context": "Included in the chemotherapy combinations defined in the article."
+  },
+  {
+   "name": "etoposide",
+   "mechanism": null,
+   "context": "Included in EPOCH-based regimens."
+  },
+  {
+   "name": "R-CHOP",
+   "mechanism": null,
+   "context": "For selected patients with limited-stage disease, treatment ends after four cycles when interim PET after three cycles shows a Deauville score below 4."
+  },
+  {
+   "name": "CHOP",
+   "mechanism": null,
+   "context": "The authors give six cycles with eight cycles of rituximab for low-risk advanced-stage disease with an IPI of 1."
+  },
+  {
+   "name": "polatuzumab vedotin",
+   "mechanism": null,
+   "context": "Preferred in place of vincristine for newly diagnosed disease with an IPI >2; also discussed in combinations for frail or previously treated patients."
+  },
+  {
+   "name": "POLA-R-CHP",
+   "mechanism": null,
+   "context": "The treatment algorithm lists this regimen for higher-risk disease, with PET after six cycles."
+  },
+  {
+   "name": "dose-adjusted EPOCH",
+   "mechanism": null,
+   "context": "The authors usually use this approach for double- or triple-hit lymphoma, while acknowledging conflicting retrospective evidence."
+  },
+  {
+   "name": "R-DA-EPOCH",
+   "mechanism": null,
+   "context": "The treatment algorithm presents this as an option to consider for double- or triple-hit disease in patients with higher-risk IPI."
+  },
+  {
+   "name": "R-EPOCH",
+   "mechanism": null,
+   "context": "Described as a former standard option for HIV-associated DLBCL with CD4 count >50/μl."
+  },
+  {
+   "name": "High-dose chemotherapy",
+   "mechanism": null,
+   "context": "An intensive option discussed for eligible patients with relapsed or refractory disease."
+  },
+  {
+   "name": "CAR-T-cell therapy",
+   "mechanism": "Directed against CD-19.",
+   "context": "Recommended as second-line treatment for eligible patients; cited randomized trials showed superiority over autologous stem cell transplant for disease recurring or remaining refractory within 1 year after first-line treatment."
+  },
+  {
+   "name": "Autologous stem cell transplant",
+   "mechanism": null,
+   "context": "Discussed in relapsed disease and as consolidation after CNS-directed treatment in patients with cerebral involvement."
+  },
+  {
+   "name": "Radiotherapy",
+   "mechanism": null,
+   "context": "Considered for residual PET uptake, initial bulky or large extranodal disease, and consolidation after systemic treatment for leg-type lymphoma."
+  },
+  {
+   "name": "Intrathecal or intravenous therapy",
+   "mechanism": null,
+   "context": "A cited meta-analysis could not establish benefit for CNS prophylaxis; NCCN and ESMO still recommend prophylaxis in certain circumstances, requiring individual discussion."
+  },
+  {
+   "name": "CNS-directed treatment",
+   "mechanism": null,
+   "context": "Should be considered before consolidative autologous stem cell transplant when cerebral involvement is present."
+  },
+  {
+   "name": "bendamustine",
+   "mechanism": null,
+   "context": "Discussed with rituximab and polatuzumab vedotin for selected frail patients and in previously treated disease."
+  },
+  {
+   "name": "tafasitamab",
+   "mechanism": null,
+   "context": "Used with lenalidomide in previously treated disease and considered off-label for patients unable to receive anthracycline-based chemotherapy."
+  },
+  {
+   "name": "lenalidomide",
+   "mechanism": null,
+   "context": "Combined with tafasitamab for selected frail or previously treated patients."
+  },
+  {
+   "name": "epcoritamab",
+   "mechanism": null,
+   "context": "A bispecific antibody with encouraging response rates in heavily pretreated patients, used by the authors through early access programs."
+  },
+  {
+   "name": "glofitamab",
+   "mechanism": null,
+   "context": "A bispecific antibody with encouraging response rates in heavily pretreated patients, used by the authors through early access programs."
+  },
+  {
+   "name": "Palliative chemotherapy",
+   "mechanism": null,
+   "context": "The authors prefer specified antibody-based combinations for patients whose comorbidities preclude intensive second-line treatment."
+  },
+  {
+   "name": "Anthracycline-based chemotherapy",
+   "mechanism": null,
+   "context": "Requires cardiac assessment before use and may be unsuitable for frail patients."
+  },
+  {
+   "name": "liposomal anthracyclines",
+   "mechanism": null,
+   "context": "Used by the authors for patients with cardiovascular risk factors and age >60 years, despite a randomized lymphoma trial not establishing improved safety."
+  },
+  {
+   "name": "corticosteroids",
+   "mechanism": null,
+   "context": "A pre-phase option that the authors may bypass in favor of immediate polychemotherapy for highly symptomatic high-volume disease."
+  },
+  {
+   "name": "neurokinin 1 receptor antagonist",
+   "mechanism": null,
+   "context": "Added to other antiemetics to improve tolerance of polychemotherapy."
+  },
+  {
+   "name": "metoclopramide",
+   "mechanism": null,
+   "context": "Included in supportive treatment to reduce nausea."
+  },
+  {
+   "name": "serotonin receptor antagonists",
+   "mechanism": null,
+   "context": "Included in the antiemetic approach during polychemotherapy."
+  },
+  {
+   "name": "filgrastim",
+   "mechanism": null,
+   "context": "Prescribed to all patients in the described polychemotherapy approach, with shorter courses often advised in very young patients because of bone pain and leucocytosis."
+  },
+  {
+   "name": "antibiotics",
+   "mechanism": null,
+   "context": "The authors do not use these for primary prophylaxis in standard-risk patients."
+  },
+  {
+   "name": "valaciclovir",
+   "mechanism": null,
+   "context": "Recommended when herpes zoster has reactivated in the last 6 months."
+  },
+  {
+   "name": "entecavir",
+   "mechanism": null,
+   "context": "An option used for patients with positive anti-HBc, irrespective of quantitative PCR viral load."
+  },
+  {
+   "name": "tenofovir",
+   "mechanism": null,
+   "context": "An option used for patients with positive anti-HBc, irrespective of quantitative PCR viral load."
+  },
+  {
+   "name": "ART",
+   "mechanism": null,
+   "context": "Effective treatment should be started or maintained in HIV-associated DLBCL, with attention to drug interactions."
+  },
+  {
+   "name": "gabapentin",
+   "mechanism": null,
+   "context": "Recommended for symptomatic polyneuropathy despite limited evidence of significant benefit."
+  },
+  {
+   "name": "duloxetine",
+   "mechanism": null,
+   "context": "Recommended for symptomatic polyneuropathy despite limited evidence of significant benefit."
+  },
+  {
+   "name": "psychotropic drugs",
+   "mechanism": null,
+   "context": "Started when necessary for anxiety persisting after treatment."
+  },
+  {
+   "name": "Psychological support",
+   "mechanism": null,
+   "context": "Offered at diagnosis to patients and families and arranged early for patients with anxiety."
+  },
+  {
+   "name": "Cancer rehabilitation",
+   "mechanism": null,
+   "context": "Referral is used to improve persistent symptoms and quality of life."
+  },
+  {
+   "name": "Tumor lysis syndrome prophylaxis",
+   "mechanism": null,
+   "context": "Mandatory alongside close serum monitoring for highly symptomatic patients with high-volume disease."
+  },
+  {
+   "name": "Surgery",
+   "mechanism": null,
+   "context": "Extensive procedures should be avoided in leg-type lymphoma."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "β2-microglobulin",
+   "role": "Baseline assessment",
+   "context": "Included in the initial laboratory evaluation."
+  },
+  {
+   "name": "quantitative immunoglobulins",
+   "role": "Baseline assessment",
+   "context": "Measured during the initial work-up."
+  },
+  {
+   "name": "albumin",
+   "role": "Baseline assessment",
+   "context": "Included in pretreatment laboratory testing."
+  },
+  {
+   "name": "lactate dehydrogenase (LDH)",
+   "role": "Risk assessment and follow-up",
+   "context": "Contributes to risk-adapted management and is measured during follow-up; slightly elevated levels may still permit abbreviated treatment in selected limited-stage cases."
+  },
+  {
+   "name": "t(14;18)",
+   "role": "Diagnostic assessment",
+   "context": "Translocation analysis accompanies bone-marrow biopsy to help exclude infiltration, particularly by an unsuspected low-grade component."
+  },
+  {
+   "name": "B- and T-cell markers",
+   "role": "Diagnostic classification",
+   "context": "Included in the standard immunohistochemistry panel."
+  },
+  {
+   "name": "cell of origin",
+   "role": "Histological classification",
+   "context": "Assessed during the initial tissue evaluation."
+  },
+  {
+   "name": "MYC",
+   "role": "Diagnostic classification and prognosis",
+   "context": "FISH assessment contributes to identifying double- or triple-hit lymphoma; MYC-rearranged disease also underlies cited evidence for intensive treatment."
+  },
+  {
+   "name": "BCL2",
+   "role": "Diagnostic classification and prognosis",
+   "context": "Rearrangement assessed by FISH contributes to defining double- or triple-hit disease together with MYC."
+  },
+  {
+   "name": "BCL6",
+   "role": "Diagnostic classification and prognosis",
+   "context": "Rearrangement assessed by FISH contributes to defining double- or triple-hit disease together with MYC."
+  },
+  {
+   "name": "CD-19",
+   "role": "Therapeutic target",
+   "context": "Named as the target of the CAR-T-cell treatment discussed for relapsed or refractory disease."
+  },
+  {
+   "name": "brain natriuretic peptide",
+   "role": "Pretreatment cardiac assessment",
+   "context": "Measured with echocardiography and electrocardiogram before considering anthracycline-based chemotherapy."
+  },
+  {
+   "name": "human immunodeficiency virus (HIV)",
+   "role": "Pretreatment infection screening",
+   "context": "Serological assessment is performed before treatment."
+  },
+  {
+   "name": "hepatitis B and C serology",
+   "role": "Pretreatment infection screening",
+   "context": "Assessed in all patients before therapy."
+  },
+  {
+   "name": "anti-HBc",
+   "role": "Evidence of previous infection",
+   "context": "Positivity prompts entecavir or tenofovir regardless of quantitative PCR findings."
+  },
+  {
+   "name": "viral load",
+   "role": "Infection monitoring",
+   "context": "A positive quantitative PCR prompts monitoring during chemoimmunotherapy and the first year of follow-up."
+  },
+  {
+   "name": "human herpesvirus-8",
+   "role": "Diagnostic assessment",
+   "context": "Status is established when clinically relevant pleural or peritoneal effusion predominates."
+  },
+  {
+   "name": "CD4",
+   "role": "Treatment selection in HIV-associated DLBCL",
+   "context": "Rituximab is individualized with CD4 <50/μl; the review separately discusses treatment options for CD4 count >50/μl."
+  },
+  {
+   "name": "Circulating tumor DNA",
+   "role": "Potential prognostic assessment",
+   "context": "May complement interim PET for identifying risk groups during treatment and guiding therapy."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "IPI",
+   "description": "The authors' principal clinical risk tool at diagnosis and the basis for treatment escalation or de-escalation; an IPI below 2 defines low-risk disease in the review."
+  },
+  {
+   "name": "National Comprehensive Cancer Network international prognostic index (NCCN-IPI)",
+   "description": "A newer prognostic tool acknowledged by the authors, who continue to use IPI in their practice."
+  },
+  {
+   "name": "CNS-IPI",
+   "description": "Used to estimate overall prognosis and CNS involvement risk; the narrative recommends further evaluation for a risk of 10% or higher or neurological symptoms, whereas Table 1 specifies CNS-IPI >10%."
+  },
+  {
+   "name": "age-adjusted IPI",
+   "description": "A value of 0 in limited-stage disease supports the authors' recommendation for abbreviated treatment."
+  },
+  {
+   "name": "Deauville score",
+   "description": "An interim PET score below 4 after three cycles supports stopping R-CHOP after four cycles in the selected limited-stage population."
+  },
+  {
+   "name": "World Health Organization classification of lymphoma of 2016",
+   "description": "Guides initial histological assessment incorporating cell of origin and double- or triple-hit status."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "How I treat diffuse large B-cell lymphoma",
+   "content": "At initial diagnosis, diffuse large B-cell lymphoma (DLBCL) is generally managed with curative-intent chemoimmunotherapy. New agents have improved outcomes for high-risk patients both initially and after relapse. More precise prognostic assessment allows treatment intensity to be reduced for low-risk patients without compromising their favorable prognosis. The authors describe their first-line management according to risk and address other frequent clinical difficulties. They recommend abbreviated chemoimmunotherapy for low-risk patients whose interim positron emission tomography is negative. A newly approved combination containing polatuzumab vedotin provides another option for higher-risk disease. The review also addresses patients at substantial risk of later central nervous system involvement, those with leg-type lymphoma, and those with major comorbidities."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "Diffuse large B-cell non-Hodgkin’s lymphoma is the most frequent aggressive B-cell lymphoma, representing ∼30% of lymphomas. Median age at diagnosis is about 70 years. First-line rituximab-based chemoimmunotherapy cures between 50% and 60% of patients. Acute and delayed treatment toxicities cause considerable morbidity, and treatment-related mortality is between 2% and 8%. Refractory disease or relapse generally occurs within the first 2 years after diagnosis. Eligible patients then require more intensive approaches, including high-dose chemotherapy, CD-19-directed chimeric antigen receptor (CAR)-T-cell treatment, or experimental therapy. Clinical trials and analyses conducted over the last decade have created additional treatment possibilities. The authors describe their approach to care outside clinical trials."
+  },
+  {
+   "heading": "DIAGNOSIS, STAGING AND TREATMENT PLANNING",
+   "content": "The authors initially perform a full physical examination and obtain a blood count, renal and liver function tests, albumin, β2-microglobulin, and quantitative immunoglobulins. Contrast-enhanced computer tomography (CT) of the neck, thorax, and abdomen is usually available at presentation. When CT has already established advanced-stage disease, they generally omit additional positron emission tomography (PET) outside a clinical trial because it would not add a clinical consequence. All patients undergo bone-marrow biopsy with t(14;18) translocation analysis to exclude lymphoma infiltration, particularly an unsuspected low-grade component. Although newer prognostic systems, including the National Comprehensive Cancer Network international prognostic index (NCCN-IPI), have appeared during the last decade, the authors continue to use the IPI, originally reported in 1993, for baseline risk stratification. Current treatment-escalation and treatment-de-escalation algorithms remain grounded in this clinical assessment. They also use the central nervous system (CNS)-IPI to estimate overall prognosis and CNS involvement risk. Patients whose CNS involvement risk is 10% or higher, or who have neurological symptoms, undergo cerebral magnetic resonance imaging and cerebrospinal fluid cytology and flow cytometry. Several anatomical sites and the number of involved sites have been proposed as CNS risk factors. However, in the largest dataset underlying the CNS-IPI, only renal and adrenal gland involvement independently predicted CNS involvement. These factors predict risk, but preventive efficacy remains uncertain: apart from rituximab lowering brain relapse rates, a cited meta-analysis of 36 studies, including 5 randomized studies, did not establish benefit from intrathecal or intravenous therapy in counteracting these risks. NCCN and European Society for Medical Oncology (ESMO) guidelines nevertheless continue to recommend prophylaxis in certain circumstances, so individual decisions require case-by-case discussion with the patient. Before considering anthracycline-based chemotherapy, the authors assess every patient with echocardiography, an electrocardiogram, and brain natriuretic peptide. They also obtain human immunodeficiency virus (HIV), hepatitis B, and hepatitis C serology before treatment. Patients with positive hepatitis core antibodies (anti-HBc), indicating previous infection, receive entecavir or tenofovir irrespective of viral load measured by quantitative PCR. If quantitative PCR is positive, viral load is monitored throughout chemoimmunotherapy and the first year of follow-up. Psychological support is offered to all patients and their families at diagnosis."
+  },
+  {
+   "heading": "Figure 1. My approach to DLBCL outside a clinical trial.",
+   "content": "The figure outlines the authors’ treatment pathway outside clinical trials. It distinguishes newly diagnosed low-risk disease, higher-risk disease, and DH or TH lymphoma, and also addresses progression or relapse, particularly early after first-line therapy. The pathway includes abbreviated R-CHOP with interim PET, POLA-R-CHP with end-of-treatment PET, consideration of R-DA-EPOCH in higher-risk IPI patients, CAR-T therapy for suitable patients, and newer treatment options for elderly or frail patients."
+  },
+  {
+   "heading": "Histological assessment at first diagnosis",
+   "content": "Diagnosis depends on histological examination of involved tissue; the authors do not use fine-needle aspiration as the basis for lymphoma subtyping. Assessment includes standard immunohistochemistry with common B- and T-cell markers, evaluation of the cell of origin, and MYC, BCL2 and BCL6 FISH analysis. This follows the World Health Organization classification of lymphoma of 2016, which incorporates cell of origin and double- or triple-hit status. When substantial pleural or peritoneal effusion dominates the presentation, human herpesvirus-8 status is also investigated."
+  },
+  {
+   "heading": "First-line treatment of low-risk patients",
+   "content": "An IPI below 2 defines low-risk disease, for which rituximab-based chemoimmunotherapy is associated with a favorable prognosis. Several cited randomized trials in limited disease found four cycles of R-CHOP equivalent to six cycles. The authors recommend abbreviated treatment with interim PET after three cycles for all patients with limited-stage disease and an age-adjusted IPI of 0, as well as selected patients with limited-stage disease and only slightly increased lactate dehydrogenase (LDH). If interim PET has a Deauville score below 4, as occurs in >80% of patients, first-line R-CHOP is stopped after four cycles. With a positive interim PET, the authors distinguish the small subgroup with primary refractory disease despite a low IPI from patients whose lesions respond morphologically on CT but retain PET uptake. For the latter group, depending on the number of involved sites, they consider consolidation radiotherapy or extension of R-CHOP to a total of six cycles followed by another PET. When both lesion size on CT and uptake on PET increase after three cycles of R-CHOP, indicating progression in a small subgroup, they repeat the biopsy to verify the original diagnosis and assess the most appropriate second-line treatment. Patients with low-risk advanced-stage disease and an IPI of 1 receive six cycles of CHOP and eight cycles of rituximab, followed by a final PET."
+  },
+  {
+   "heading": "First-line treatment of higher-risk patients",
+   "content": "Most patients neither qualify for abbreviated therapy nor have low-risk disease. A cited randomized trial in newly diagnosed DLBCL with an IPI >2 found that replacing vincristine in standard R-CHOP with polatuzumab vedotin improved progression-free survival and reduced the need for subsequent treatment lines. This use of polatuzumab vedotin was approved in Europe in 2022 and is the authors’ preferred regimen for these patients. To improve polychemotherapy tolerability, they add a neurokinin 1 receptor antagonist to metoclopramide and serotonin receptor antagonists for nausea prevention, and prescribe filgrastim for every patient. For very young patients, they often advise shorter filgrastim courses because of excessive bone pain and pronounced leucocytosis. They do not prescribe primary antibiotic prophylaxis for standard-risk patients. They recommend valaciclovir for all patients who experienced herpes zoster reactivation within the last 6 months. For patients with cardiovascular risk factors and age >60 years, they use liposomal anthracyclines, although a cited randomized lymphoma trial did not establish a better safety profile. A clinical examination before each cycle assesses response. CT is performed after three cycles, and PET after treatment completion. Although PET access can be difficult, earlier PET is obtained when early progression is suspected, including failure of lymphoma-related symptoms to improve or initially increased LDH. Alternative management, including early CAR-T-cell treatment, may benefit such patients. Patients with morphological CT response but persistent isolated PET uptake are referred for consolidation radiotherapy or considered for biopsy of the residual lesion when feasible. PET is repeated 3 months after radiotherapy. Patients presenting with large extranodal masses or bulky disease are assessed for consolidation radiotherapy even when PET is negative. Double- or triple-hit lymphoma is defined by an MYC rearrangement together with BCL2 and/or BCL6 rearrangement detected by FISH and carries an adverse prognosis independently of baseline IPI. The authors generally use dose-adjusted EPOCH for these patients. Their approach draws on a cited phase II trial involving MYC-rearranged disease and a cited meta-analysis of 11 retrospective studies reporting favorable outcomes with this more intensive regimen. However, some recent retrospective analyses did not show benefit from intensified treatment in double-hit lymphoma. The authors therefore recommend discussing this difficult choice individually with the patient. Other high-risk clinical circumstances include frailty, severe symptoms, leg-type lymphoma, HIV-associated DLBCL, and situations frequently associated with CNS involvement. Table 1 summarizes their management of these circumstances."
+  },
+  {
+   "heading": "Survivorship and follow-up after first-line treatment",
+   "content": "Follow-up is arranged after PET-negative remission following initial therapy. Despite completing cytotoxic treatment and attaining complete remission, many patients continue to experience fatigue, polyneuropathy, or anxiety. Patients with anxiety are referred for psychological support as early as possible, with psychotropic medication initiated when needed. For polyneuropathy, the authors recommend reducing vincristine doses and treating symptoms with gabapentin or duloxetine, while acknowledging the low level of evidence for significant benefit. Referral to cancer rehabilitation clinics aims to improve these symptoms and quality of life. During follow-up, routine CT is avoided in asymptomatic patients because its lack of efficacy has been demonstrated, consistent with American Society of Hematology recommendations. The authors recommend a blood count, renal and liver function tests, LDH, and a clinical examination every 3 months during the first 2 years after treatment. Chest Xray and ultrasonography are used for patients whose disease was predominantly mediastinal or retroperitoneal at diagnosis. Although NCCN guidelines still include surveillance CT during follow-up for aggressive lymphoma, the authors reserve it for selected patients with a high relapse risk."
+  },
+  {
+   "heading": "Table 1. Special situations",
+   "content": "The table summarizes the authors’ management of high CNS-IPI, leg-type lymphoma, frail patients, highly symptomatic high-volume disease, and HIV-associated DLBCL. It covers CNS investigation and treatment, consolidation radiotherapy and avoidance of extensive surgery, consideration of alternative regimens when anthracycline-based chemotherapy is unsuitable, urgent treatment and tumor lysis precautions, and ART, drug interactions, and immune-status-dependent treatment decisions."
+  },
+  {
+   "heading": "Relapsed or refractory disease",
+   "content": "Persistent PET-positive disease or new lymphadenopathy after first-line treatment prompts another biopsy to confirm malignancy and the previous diagnosis. Two cited randomized trials found CAR-T-cell products superior to autologous stem cell transplant in patients whose disease relapsed or was refractory within 1 year after first-line treatment, substantially changing treatment preferences. The authors expected an extension of the existing European Medicines Agency (EMA) approval for these agents in late 2022. Polatuzumab vedotin combined with bendamustine and rituximab, and tafasitamab combined with lenalidomide, were already approved in this setting and were used particularly for patients unsuitable for autologous stem cell transplant or CAR-T-cell therapy. The bispecific antibodies epcoritamab and glofitamab had also produced impressive overall response rates in heavily pretreated patients. For patients unable to enter trials of these or other novel agents, the authors used epcoritamab and glofitamab through early access programs outside clinical trials. On the basis of randomized-trial evidence, they recommend second-line CAR-T cells for patients able to undergo this intensive treatment. When comorbidities make patients ineligible, they prefer polatuzumab vedotin with bendamustine and rituximab, provided polatuzumab vedotin was not used first line, or tafasitamab with lenalidomide, rather than palliative chemotherapy."
+  },
+  {
+   "heading": "OUTLOOK",
+   "content": "The authors anticipate further improvements in routine DLBCL management as new agents become available and move into first-line therapy, alongside continued research into the disease’s molecular basis. Circulating tumor DNA may supplement the prognostic information from interim PET, identify low- and high-risk patients during treatment, and help guide management. Several newer agents have already improved later-line treatment. Ongoing clinical and translational research may establish the best treatment sequences or combinations for distinct molecular subtypes."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

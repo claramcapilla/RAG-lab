@@ -1,0 +1,1809 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Addressing and proposing solutions for unmet clinical needs in the management of myeloproliferative neoplasm-associated thrombosis: A consensus-based position paper",
+  "organization": null,
+  "doi": null,
+  "authors": [
+   {
+    "name": "Tiziano Barbui",
+    "role": "Corresponding author",
+    "affiliation": "FROM Research Foundation, Papa Giovanni XXIII Hospital, Bergamo, Italy"
+   },
+   {
+    "name": "Valerio De Stefano",
+    "role": null,
+    "affiliation": "Fondazione Policlinico Universitario A. Gemelli IRCCS, Roma, Italy; Istituto di Ematologia, Università Cattolica, Roma, Italy"
+   },
+   {
+    "name": "Anna Falanga",
+    "role": null,
+    "affiliation": "Department of Immunohematology and Transfusion Medicine and the Haemostasis and Thrombosis Center, Papa Giovanni XXIII Hospital, Bergamo, Italy; University of Milan Bicocca, Milan, Italy"
+   },
+   {
+    "name": "Guido Finazzi",
+    "role": null,
+    "affiliation": "Hematology Division, Papa Giovanni XXIII Hospital, Bergamo, Italy"
+   },
+   {
+    "name": "Ida Martinelli",
+    "role": null,
+    "affiliation": "Fondazione IRCCS Ca’ Granda Ospedale Maggiore Policlinico, A. Bianchi Bonomi Hemophilia and Thrombosis Center, Milan, Italy"
+   },
+   {
+    "name": "Francesco Rodeghiero",
+    "role": null,
+    "affiliation": "Hematology Project Foundation, affiliated to the Department of Hematology, San Bortolo Hospital, Vicenza, Italy"
+   },
+   {
+    "name": "Alessandro M. Vannucchi",
+    "role": null,
+    "affiliation": "CRIMM-Center of Research and Innovation of Myeloproliferative Neoplasms, Azienda Ospedaliera Universitaria Careggi, Dept Experimental and Clinical medicine, and Denothe Center, University of Florence, Florence, Italy"
+   },
+   {
+    "name": "Giovanni Barosi",
+    "role": null,
+    "affiliation": "Center for the Study of Myelofibrosis, IRCCS Policlinico S. Matteo Foundation, Pavia, Italy"
+   }
+  ],
+  "year": 2019,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Hematology",
+  "jurisdiction": null,
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This consensus-based position paper identifies priority unmet needs in the assessment, prevention, and treatment of thrombosis associated with Philadelphia-negative myeloproliferative neoplasms. It examines anticoagulant selection and duration, cytoreduction for splanchnic vein thrombosis without hypercythemia, aspirin dosing in ET, pregnancy management, mutated endothelium, and molecular and hematological predictors of thrombosis. An expert Panel used Delphi questionnaires and a nominal-group consensus process to develop proposals directed primarily toward research, while also addressing clinical management under conditions of limited evidence.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Philadelphia-negative myeloproliferative neoplasms (Ph-neg MPNs)",
+   "polycythemia vera (PV)",
+   "essential thrombocythemia (ET)",
+   "myelofibrosis (MF)",
+   "arterial thrombosis",
+   "venous thromboembolism (VTE)",
+   "deep vein thrombosis (DVT)",
+   "splanchnic vein thrombosis (SVT)",
+   "cerebral vein thrombosis",
+   "pulmonary embolism"
+  ],
+  "care_settings": [],
+  "target_population": [
+   "Patients with Ph-neg MPNs at risk of thrombosis or with established thrombotic complications",
+   "Patients with Ph-neg MPNs requiring prevention of recurrent VTE",
+   "Patients with SVT without hypercythemia, including JAK2V617F-positive patients with normal blood counts",
+   "Patients with ET undergoing assessment for primary or secondary antithrombotic prophylaxis",
+   "Women with Ph-neg MPNs during pregnancy and puerperium",
+   "Patients with PV undergoing thrombotic risk assessment"
+  ],
+  "therapeutic_areas": [
+   "direct oral anticoagulants (DOACs)",
+   "vitamin K antagonists (VKAs)",
+   "low-molecularweight heparin (LMWH)",
+   "antithrombotic prophylaxis",
+   "cytoreductive therapy",
+   "low-dose-aspirin (LDA)",
+   "hydroxyurea",
+   "anagrelide",
+   "interferon",
+   "ruxolitinib",
+   "JAK2 inhibitors"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Major bleeding during anticoagulation",
+    "associated_therapies": [
+     "VKAs",
+     "VKAs and aspirin"
+    ],
+    "incidence": "The cited studies report major bleeding rates of 1.2–2.2% in non-MPN patients receiving VKAs. In Ph-neg MPN patients, reported incidence is 0.9–2.4% pt-years on VKAs and 0.7–1.5 off VKAs, reaching 2.8% pt-years with combined VKAs and aspirin.",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Intracranial hemorrhage",
+    "associated_therapies": [
+     "DOACs",
+     "warfarin"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "In the general-population settings discussed, DOACs provide efficacy comparable to warfarin with a lower frequency of intracranial hemorrhage; this comparison does not establish their safety in Ph-neg MPN patients."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Potential increase in bleeding with twice-daily aspirin",
+    "associated_therapies": [
+     "aspirin"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": "Although a small proof-of-concept study found improved serum TXB2 inhibition with 100 mg aspirin twice daily, this schedule may increase bleeding and inhibit prostacyclin (PGI2). The Panel calls for dose-finding and randomized clinical-outcome studies rather than establishing a toxicity-based dose-adjustment protocol."
+   },
+   {
+    "event": "Bleeding associated with Ph-neg MPN pregnancy",
+    "associated_therapies": [],
+    "incidence": "The cited pregnancy literature reports bleeding, predominantly postpartum hemorrhage, between 3 and 12.5%.",
+    "recognition": [
+     "Postpartum hemorrhage is the predominant reported bleeding manifestation."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": "Prevention of recurrent VTE",
+    "recommendation": "Pending results from a dedicated comparison of anticoagulants, the Panel recommends basing prevention of recurrent VTE in MPN patients on VKA, unless individual circumstances favor DOACs.",
+    "target_population": "MPN patients requiring prevention of recurrent VTE.",
+    "duration": null
+   },
+   {
+    "type": "Primary prophylaxis of thrombosis",
+    "recommendation": "Observation without LDA is presented as a viable option for very low-risk ET: age <60 years, no history of thrombosis and/or risk factors, and unmutated JAK2V607F. Other ET patients are considered likely to benefit from LDA when contraindications are absent. The evidence supporting this practice is indirect, and definitive efficacy and safety data are limited outside high-risk patients.",
+    "target_population": "Patients with ET, with treatment selection according to thrombotic risk and contraindications.",
+    "duration": null
+   },
+   {
+    "type": "Secondary prophylaxis",
+    "recommendation": "LDA is clearly indicated for secondary prophylaxis in ET; the option of observation for very low-risk patients does not apply in this setting.",
+    "target_population": "Patients with ET requiring secondary prophylaxis.",
+    "duration": null
+   },
+   {
+    "type": "Primary prophylaxis of thrombosis",
+    "recommendation": "The document reports that 100 mg aspirin twice daily is already advised in high-risk ET patients in cited publications. It also cautions that this schedule may impair adherence, inhibit prostacyclin (PGI2), and increase bleeding. The Panel recommends randomized comparisons of once-daily and more frequent LDA schedules, preceded by dose-finding studies assessing efficacy and safety biomarkers.",
+    "target_population": "High-risk patients with ET.",
+    "duration": null
+   },
+   {
+    "type": "Antithrombotic prophylaxis",
+    "recommendation": "In pregnant patients with Ph-neg MPNs who do not have acquired von Willebrand disease or platelet dysfunction, aspirin and/or LMWH prophylaxis is considered alongside cytoreduction with interferon, which the document describes as safe for the fetus.",
+    "target_population": "Pregnant women with Ph-neg MPNs without acquired von Willebrand disease or platelet dysfunction.",
+    "duration": "During pregnancy and puerperium."
+   },
+   {
+    "type": "Antithrombotic prophylaxis",
+    "recommendation": "The cited literature suggests that women with at least one predictor of high-risk pregnancy may warrant more aggressive antithrombotic prophylaxis. The predictors described are a platelet count >1000 × 109/L or previous thrombosis, bleeding, or obstetrical complications. The Panel calls for prospective evidence of the benefits and risks rather than establishing a specific intensified regimen.",
+    "target_population": "Pregnant women with Ph-neg MPNs and at least one of the stated high-risk predictors.",
+    "duration": null
+   },
+   {
+    "type": "Anticoagulant prophylaxis of recurrent VTE",
+    "recommendation": "The document reports that previous consensus statements and expert opinions suggest extending anticoagulation after unprovoked proximal DVT and/or PE, life-threatening VTE, or recurrent VTE. It emphasizes that controlled studies have not addressed this question. The Panel proposes further evidence gathering to support decisions about prophylaxis duration.",
+    "target_population": "Patients with Ph-neg MPNs after unprovoked proximal DVT and/or PE, life-threatening VTE, or recurrent VTE.",
+    "duration": "Prolonged anticoagulation is suggested in the cited consensus statements and expert opinions, without a specified duration."
+   }
+  ],
+  "infection_management": []
+ },
+ "therapies_index": [
+  {
+   "name": "dabigatran",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "In the general population: VTE treatment, perioperative thromboprophylaxis, and prevention of ischemic stroke in atrial fibrillation (AF)."
+   ],
+   "administration": "Oral.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "rivaroxaban",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "In the general population: VTE treatment, perioperative thromboprophylaxis, and prevention of ischemic stroke in atrial fibrillation (AF)."
+   ],
+   "administration": "Oral.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "apixaban",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "In the general population: VTE treatment, perioperative thromboprophylaxis, and prevention of ischemic stroke in atrial fibrillation (AF)."
+   ],
+   "administration": "Oral.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "edoxaban",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "In the general population: VTE treatment, perioperative thromboprophylaxis, and prevention of ischemic stroke in atrial fibrillation (AF)."
+   ],
+   "administration": "Oral.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "warfarin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "In the general-population settings discussed, intracranial hemorrhage occurs more frequently with warfarin than with DOACs."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "DOACs",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "In the general population: VTE treatment, perioperative thromboprophylaxis, and prevention of ischemic stroke in atrial fibrillation (AF)."
+   ],
+   "administration": "Oral.",
+   "key_toxicities": [
+    "Intracranial hemorrhage, occurring less frequently than with warfarin in the general-population settings discussed."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "LMWH",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used as the comparator for cancer-associated VTE treatment in the cited edoxaban and rivaroxaban trials.",
+    "Considered for antithrombotic prophylaxis during pregnancy and puerperium in women with Ph-neg MPNs without acquired von Willebrand disease or platelet dysfunction."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "VKAs",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Treatment of VTE in Ph-neg MPNs.",
+    "The Panel favors VKA-based prevention of recurrent VTE in MPNs while awaiting comparative trial results, unless individual circumstances support DOAC use."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Major bleeding: cited studies report 0.9–2.4% pt-years during VKA treatment in Ph-neg MPNs, compared with 0.7–1.5 off VKAs.",
+    "In non-MPN patients receiving VKAs, the cited major bleeding rate is 1.2–2.2%."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "aspirin",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits platelet COX-1 activity. Increased platelet production in ET accelerates renewal of the target and may impair inhibition across a once-daily dosing interval.",
+   "approved_indications": [
+    "In ET, observation alone is considered an option for very low-risk patients; other patients are thought to benefit from LDA when contraindications are absent.",
+    "LDA is clearly indicated for secondary prophylaxis in ET.",
+    "Considered for antithrombotic prophylaxis during pregnancy and puerperium in women with Ph-neg MPNs without acquired von Willebrand disease or platelet dysfunction."
+   ],
+   "administration": "The document discusses single doses of 70–100 mg nonenteric-coated aspirin. It questions extrapolation of the 100-mg once-daily regimen to ET because of altered pharmacodynamics. A cited small proof-of-concept study found that 100 mg twice daily improved serum TXB2 inhibition; twice-daily administration is described as already advised for high-risk patients, while optimal dosing requires further study.",
+   "key_toxicities": [
+    "Twice-daily administration may increase bleeding.",
+    "Twice-daily administration may inhibit prostacyclin (PGI2)."
+   ],
+   "monitoring": [
+    "For proposed dose-finding research, measure serum TXB2 to assess platelet COX-1 inactivation throughout the dosing interval.",
+    "For proposed dose-finding research, measure urinary 2,3-dinor-6-keto-PGF1a to assess preservation of endothelial COX-2 throughout the dosing interval."
+   ],
+   "pathway_refs": [
+    "path_07",
+    "path_09"
+   ]
+  },
+  {
+   "name": "hydroxyurea",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Discussed as cytoreductive treatment used with LDA in ET; definitive efficacy and safety data are limited outside high-risk patients.",
+    "A cited reappraisal of retrospective cohorts and clinical trials reports significant prevention of arterial thrombosis, whereas efficacy at venous sites remains doubtful."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "anagrelide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Mentioned in combination with LDA for ET, with definitive efficacy and safety data limited outside high-risk patients."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "interferon",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Considered for cytoreduction during pregnancy in women with Ph-neg MPNs; the document describes it as safe for the fetus."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "ruxolitinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "JAK2 inhibitors",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Cytoreductive therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Together with full anticoagulation, constitutes standard care for Ph-neg MPN-associated SVT.",
+    "Its appropriateness in SVT without hypercythemia remains uncertain; two cited treatment algorithms do not recommend it when blood counts are normal."
+   ],
+   "administration": "For proposed experimental treatment of SVT without hypercythemia, the Panel suggests lowering hematological parameters to the boundary at which cytopenia becomes threatening.",
+   "key_toxicities": [
+    "Threatening cytopenia is identified as the limit for hematological parameter reduction in the proposed experimental approach."
+   ],
+   "monitoring": [
+    "Assess hematological parameters during the proposed experimental approach for SVT without hypercythemia.",
+    "Existing response criteria for overt MPN do not apply to patients with normal blood counts, making cytoreductive response difficult to assess in that population."
+   ],
+   "pathway_refs": [
+    "path_03",
+    "path_04"
+   ]
+  },
+  {
+   "name": "anticoagulant therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Full anticoagulation accompanies cytoreduction as standard care for Ph-neg MPN-associated SVT.",
+    "Secondary prevention of VTE in Ph-neg MPNs; the optimal duration remains unresolved."
+   ],
+   "administration": "Cited consensus statements and expert opinions suggest prolonged treatment after unprovoked proximal DVT and/or PE, life-threatening VTE, or recurrent VTE, but controlled studies addressing duration are unavailable.",
+   "key_toxicities": [
+    "Bleeding."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "watch-and-wait",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Considered a reasonable approach for JAK2V617F-positive SVT with normal blood counts, introducing cytoreduction only if an overt myeloproliferative pattern develops."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Follow for development of an overt myeloproliferative blood-count pattern."
+   ],
+   "pathway_refs": [
+    "path_04"
+   ]
+  },
+  {
+   "name": "phlebotomy",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Cucurbitacin E",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A cited reference describes inhibition of tumor angiogenesis through the VEGFR2-mediated Jak2-STAT3 signaling pathway.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Green tea catechins",
+   "type": "other",
+   "components": [],
+   "mechanism": "A cited reference describes inhibition of angiogenesis through suppression of STAT3 activation.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1. Proposed unmet clinical needs (UCNs)",
+   "source_heading": "Results",
+   "data": {
+    "columns": [
+     "No.",
+     "Proposed UCNs"
+    ],
+    "rows": [
+     [
+      "1",
+      "Establish the benefits and risks of DOACs in MPNs."
+     ],
+     [
+      "2",
+      "Determine the optimal duration of anticoagulant therapy for patients with MPN and thrombosis."
+     ],
+     [
+      "3",
+      "Expand evidence concerning the antithrombotic efficacy of ruxolitinib."
+     ],
+     [
+      "4",
+      "Clarify the relationship between driver mutations and thrombosis risk factors in MPNs."
+     ],
+     [
+      "5",
+      "Validate surrogate endpoints for experimental evaluation of the antithrombotic effects of cytoreductive drugs in MPNs."
+     ],
+     [
+      "6",
+      "Establish the benefits and risks of cytoreduction in patients with SVT without hypercythemia."
+     ],
+     [
+      "7",
+      "Establish the benefits and risks of JAK2 inhibitors in MPN-associated SVT."
+     ],
+     [
+      "8",
+      "Clarify risk factors for recurrent thrombosis in MPNs."
+     ],
+     [
+      "9",
+      "Clarify how acquired thrombophilia contributes to thrombosis development in MPNs."
+     ],
+     [
+      "10",
+      "Better characterize the interval between an MPN-associated thrombotic event and MPN diagnosis."
+     ],
+     [
+      "11",
+      "Clarify the contribution of mutated endothelium to thrombosis pathogenesis in MPNs."
+     ],
+     [
+      "12",
+      "Clarify the role of leukocyte number as a risk factor for thrombosis and bleeding in MPNs."
+     ],
+     [
+      "13",
+      "Refine the diagnostic pathway for MPNs in patients with splanchnic vein thrombosis."
+     ],
+     [
+      "14",
+      "Refine the diagnostic pathway for MPNs in patients with cerebral vein thrombosis."
+     ],
+     [
+      "15",
+      "Optimize application of the Willebrand test to assess bleeding risk in MPNs with extreme thrombocytosis."
+     ],
+     [
+      "16",
+      "Improve application of primary antithrombotic prophylaxis in patients with myelofibrosis."
+     ],
+     [
+      "17",
+      "Optimize aspirin dosing regimens in ET."
+     ],
+     [
+      "18",
+      "Improve antithrombotic prophylaxis for pregnant patients with MPN."
+     ]
+    ]
+   },
+   "description": "The Panel's candidate unmet clinical needs are listed in their numbered order. These candidates informed selection of the challenges considered most clinically relevant and urgent.",
+   "summary": "The table lists 18 candidate gaps in evidence and care concerning MPN-associated thrombosis, including anticoagulation, cytoreduction, disease biology, diagnostic pathways, risk assessment, and prophylaxis. It provides the broader agenda from which the Panel selected priority topics for consensus discussion.",
+   "clinical_relevance": "These unmet needs concern improvements in thrombotic risk classification, trial design, and structured care delivery. They identify questions requiring further evidence rather than constituting treatment recommendations."
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "Philadelphia-negative myeloproliferative neoplasms",
+   "setting": "maintenance",
+   "patient_population": "Patients requiring prevention of recurrent VTE.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "While awaiting comparative trial results, use VKA for recurrent VTE prevention unless individual patient factors favor DOACs.",
+    "Balance protection against recurrent thrombosis against bleeding risk."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "VKA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The Panel favors VKA as the basis of secondary VTE prophylaxis pending evidence from a comparative trial.",
+     "key_outcomes": "In a retrospective study, recurrent thrombosis rates were 3.4 on VKAs and 9.4 off VKAs, respectively (p = 0.016). In a cohort of 206 patients with DVT of the legs and/or PE, recurrent thrombosis incidence was 5.3% pt-years on VKAs and 12.8 after discontinuation (p = 0.008); recurrence after stopping VKAs reached 42.3% at 5 years.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "DOACs",
+     "evidence_level": null,
+     "summary": "These agents may offer an alternative to VKA, but evidence specific to Ph-neg MPNs remains limited.",
+     "conditions_for_use": "Individual patient factors that favor DOACs over VKA."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The optimal anticoagulation duration is unresolved, and controlled studies addressing duration are unavailable. Reported major bleeding incidence in Ph-neg MPN patients is 0.9–2.4% pt-years on VKAs and 0.7–1.5 off VKAs, rising to 2.8% pt-years with VKAs and aspirin. Reassessment of retrospective cohorts and clinical trials found significant thrombosis prevention with hydroxyurea at arterial sites, but its efficacy at venous sites remains doubtful; cytoreduction does not eliminate recurrence.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "Philadelphia-negative myeloproliferative neoplasms",
+   "setting": "maintenance",
+   "patient_population": "Patients following unprovoked proximal DVT and/or PE, life-threatening VTE, or recurrent VTE.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Previously published consensus statements and expert opinions suggest extending anticoagulation in these clinical circumstances."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "anticoagulation",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Earlier consensus statements and expert opinions favor prolonged anticoagulation after these higher-risk presentations; this is cited guidance rather than a duration established by the Panel.",
+     "key_outcomes": null,
+     "duration_cycles": "Prolonged treatment; no specific duration is established."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "No controlled study establishes the appropriate duration in these patients. The Panel calls for further evidence linking anticoagulation duration with rethrombosis and bleeding.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "Philadelphia-negative myeloproliferative neoplasms",
+   "setting": "first_line",
+   "patient_population": "Patients with SVT and an overt myeloproliferative blood-count phenotype.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "For Ph-neg MPN-associated SVT, cytoreduction together with full anticoagulation is described as standard care.",
+    "Patients without hypercythemia require separate consideration because the benefit of cytoreduction in that population is uncertain."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Cytoreductive therapy",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use alongside full anticoagulation as the standard approach to Ph-neg MPN-associated SVT with an overt myeloproliferative phenotype.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Full anticoagulation accompanies cytoreductive treatment."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "splanchnic vein thrombosis",
+   "setting": "first_line",
+   "patient_population": "Patients without hypercythemia or with normal blood counts at diagnosis, including JAK2V617F-positive patients without an overt Ph-neg MPN phenotype.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "A watch-and-wait strategy may be reasonable when blood counts are normal, with cytoreduction deferred until a clear myeloproliferative phenotype emerges.",
+    "The Panel considers the benefits and risks of cytoreduction in SVT without hypercythemia an unresolved research question."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "watch-and-wait",
+     "evidence_level": null,
+     "summary": "Observation with initiation of cytoreduction only if an overt myeloproliferative pattern subsequently develops is presented as a reasonable possibility.",
+     "conditions_for_use": "SVT with normal blood counts and no clear myeloproliferative phenotype."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "Cytoreductive therapy",
+     "reason": "Two cited MPN-associated SVT treatment algorithms do not recommend cytoreduction when blood values are normal. Its appropriateness in this population remains uncertain and has not been experimentally evaluated."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Approximately half of JAK2V617F-positive SVT patients with normal blood counts at diagnosis do not develop overt Ph-neg MPN during follow-up, and most have an indolent course. Response criteria developed for overt MPN do not apply to patients with normal counts. The Panel's proposal to lower hematological parameters toward the limit of threatening cytopenia concerns an experimental study, not an established clinical treatment target.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "essential thrombocythemia",
+   "setting": "maintenance",
+   "patient_population": "Very low-risk patients considered for primary thrombosis prevention: aged <60 years, without a history of thrombosis and/or risk factors, and with unmutated JAK2V607F.",
+   "biomarker_condition": "unmutated JAK2V607F",
+   "decision_rules": [
+    "Observation alone is considered an acceptable option for the very low-risk group.",
+    "This observation option does not apply to secondary thrombosis prophylaxis."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "observation",
+     "evidence_level": null,
+     "summary": "Primary prevention may consist of observation without antiplatelet therapy in the very low-risk population.",
+     "conditions_for_use": "Very low-risk ET without an indication for secondary prophylaxis."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Randomized evidence establishing the safety and efficacy of LDA in ET is unavailable; its use draws on indirect evidence and favorable ECLAP results in PV.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "essential thrombocythemia",
+   "setting": "maintenance",
+   "patient_population": "Patients outside the very low-risk group who have no contraindication to LDA.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Patients other than those classified as very low risk are considered likely to benefit from LDA when contraindications are absent.",
+    "The optimal aspirin dose and administration interval remain unresolved; the Panel recommends establishing these through dose-finding research before trials of clinical outcomes."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "LDA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "LDA is considered beneficial for primary thrombosis prophylaxis outside the very low-risk group. Single doses of 70–100 mg nonenteric-coated aspirin are regarded as adequate, but the appropriate dosing interval in ET is uncertain.",
+     "key_outcomes": "A cited biomarker study found inadequate platelet inhibition in 80% of aspirin-treated ET patients receiving the traditional once-daily low-dose schedule; this was a pharmacodynamic finding rather than a clinical thrombosis outcome.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document questions direct adoption of the 100-mg once-daily regimen from PV and cardiovascular disease because aspirin pharmacodynamics differ in ET. More frequent administration requires evaluation of thrombosis and bleeding outcomes. Evidence on LDA alone or with hydroxyurea or anagrelide is not definitive outside high-risk patients.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "essential thrombocythemia",
+   "setting": "maintenance",
+   "patient_population": "High-risk patients receiving aspirin for thrombosis prophylaxis.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The document reports that 100 mg aspirin twice daily is already advised for high-risk patients in cited guidance.",
+    "Potentially improved platelet inhibition must be weighed against poorer adherence, prostacyclin inhibition, and increased bleeding."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "aspirin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Cited guidance advises 100 mg aspirin twice daily in high-risk ET; the Panel itself calls for further dose-finding and clinical-outcome trials.",
+     "key_outcomes": "A small proof-of-concept study found improved inhibition of serum TXB2 with 100 mg aspirin twice daily; clinical thrombosis and bleeding benefits were not established by that finding.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Twice-daily dosing may impair compliance, inhibit prostacyclin (PGI2), and increase bleeding. The Panel proposes serum TXB2 and urinary 2,3-dinor-6-keto-PGF1a as surrogate efficacy and safety measures in dose-finding research, rather than establishing routine clinical monitoring.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "essential thrombocythemia",
+   "setting": "maintenance",
+   "patient_population": "Patients requiring secondary thrombosis prophylaxis.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "LDA is clearly indicated for secondary prophylaxis; the option of observation described for very low-risk primary prevention does not apply."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "LDA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use LDA for secondary thrombosis prophylaxis in ET.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "Philadelphia-negative myeloproliferative neoplasms",
+   "setting": "maintenance",
+   "patient_population": "Pregnant women and women in the puerperium without acquired von Willebrand disease or platelet dysfunction.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "In the absence of acquired von Willebrand disease or platelet dysfunction, consider aspirin and/or LMWH during pregnancy and puerperium, together with interferon cytoreduction."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "aspirin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consider aspirin, alone or with LMWH, for antithrombotic prophylaxis in eligible women.",
+     "key_outcomes": null,
+     "duration_cycles": "During pregnancy and puerperium."
+    },
+    {
+     "name": "LMWH",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consider LMWH, alone or with aspirin, for antithrombotic prophylaxis in eligible women.",
+     "key_outcomes": "The cited meta-analysis reported antepartum VTE risks of 1.3% with LMWH and 2.5% without LMWH, and postpartum risks of 1.8% with LMWH and 4.4% without LMWH.",
+     "duration_cycles": "During pregnancy and puerperium."
+    },
+    {
+     "name": "interferon",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consider interferon cytoreduction alongside antithrombotic prophylaxis; the document describes it as safe for the fetus.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Pregnancy and MPN both increase thrombotic, bleeding, and obstetrical risks. No randomized or controlled study establishes the efficacy or safety of antithrombotic or cytoreductive treatment in pregnant women with MPNs. Thrombotic risk appears greater in PV than ET. Reported bleeding risk, mainly postpartum hemorrhage, ranges between 3 and 12.5%.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "Philadelphia-negative myeloproliferative neoplasms",
+   "setting": "maintenance",
+   "patient_population": "Pregnant women with at least one of the following: platelet count >1000 × 109/L, previous thrombosis, bleeding, or obstetrical complications.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Women with at least one of these predictors are categorized as high risk and may warrant more intensive antithrombotic prophylaxis.",
+    "A specific intensified regimen is not established; the Panel identifies its benefits and risks as requiring prospective investigation."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "antithrombotic prophylaxis",
+     "evidence_level": null,
+     "summary": "More intensive prophylaxis may be appropriate for women classified as high risk, but the document does not establish its efficacy or safety.",
+     "conditions_for_use": "At least one of the specified predictors of obstetrical complications."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The role of JAK2V167F in pregnancy risk is controversial. The Panel favors prospective evidence collection and highlights both feasibility and ethical obstacles to randomizing women to potentially harmful treatments without preliminary evidence of benefit.",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "special_populations": [
+  {
+   "population": "Patients with splanchnic vein thrombosis without hypercythemia",
+   "considerations": "The benefits and risks of cytoreduction in this population remain uncertain and have not been experimentally investigated. In two multicenter cohorts, patients lacking the classical Ph-neg MPN blood-count phenotype at diagnosis accounted for 37.6 and 42.8%, respectively. Approximately half of JAK2V617F-positive patients with SVT and normal blood counts at diagnosis do not develop overt Ph-neg MPN during follow-up, and most have an indolent course. Response criteria developed for overt MPN are not applicable to patients with normal blood counts. The Panel favored prospective observational research as a feasible initial approach to clarify the role of cytoreduction.",
+   "treatment_modifications": "Although cytoreduction together with full anticoagulation is standard care for Ph-neg MPN-associated SVT, observation with initiation of cytoreduction only after a clear myeloproliferative phenotype emerges could be reasonable in patients with normal blood counts. Two cited treatment algorithms do not recommend cytoreduction when blood values are normal.",
+   "conditions": [
+    "Philadelphia-negative myeloproliferative neoplasms",
+    "splanchnic vein thrombosis"
+   ],
+   "condition_refs": [
+    "cond_01",
+    "cond_05"
+   ]
+  },
+  {
+   "population": "Pregnant women with Ph-neg MPNs",
+   "considerations": "Pregnancy and MPN both increase the risks of thrombosis, bleeding, and obstetrical complications. No randomized or controlled studies establish the efficacy or safety of antithrombotic or cytoreductive treatment in this population. A prospective observational study, whose limitations preclude stronger conclusions, reported successful pregnancy in 96% versus 60–80% in previous reports, miscarriages in 1.7% versus 22–40%, and no thrombosis. Cohort studies reported pregnancy-related thrombosis in 11–15%. A cited meta-analysis reported antepartum thrombotic risks of 1.3% with LMWH and 2.5% without LMWH, and postpartum risks of 1.8% with LMWH and 4.4% without LMWH. Thrombotic risk appears greater in PV than ET. Reported bleeding risk, predominantly postpartum hemorrhage, ranges between 3 and 12.5%. Placenta-mediated complications appear more frequent than in the general population: fetal growth restriction is reported in 3–22%, preeclampsia in 4–15%, and stillbirth in 1.5–6%. The predictive role of JAK2V167F is disputed. A platelet count >1000 × 109/L or a history of thrombosis, bleeding, or obstetrical complications appears associated with increased obstetrical risk; women with at least one such predictor are classified as high risk. The document also states that age, parity, leukocyte or platelet count, and hemoglobin levels apparently lack predictive value. Evidence for pregnancy management in PMF is confined to fewer than 20 case reports. The Panel considered prospective observational research feasible, while emphasizing practical and ethical barriers to randomized evaluation of more aggressive prophylaxis.",
+   "treatment_modifications": "In the absence of acquired von Willebrand disease or platelet dysfunction, aspirin or/and LMWH prophylaxis during pregnancy and puerperium is considered alongside cytoreduction with interferon, described as safe for the fetus. Women classified as high risk may warrant more aggressive antithrombotic prophylaxis, but its benefits and risks remain insufficiently established.",
+   "conditions": [
+    "Philadelphia-negative myeloproliferative neoplasms",
+    "polycythemia vera",
+    "essential thrombocythemia",
+    "PMF"
+   ],
+   "condition_refs": [
+    "cond_01",
+    "cond_02",
+    "cond_03"
+   ]
+  }
+ ],
+ "keywords": {
+  "from_document": []
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Philadelphia-negative myeloproliferative neoplasms",
+   "synonyms": [
+    "Ph-neg MPNs"
+   ],
+   "description": "A group of disorders encompassing PV, ET, and MF. Arterial thrombosis and VTE remain leading contributors to morbidity and mortality despite advances in molecular understanding.",
+   "epidemiology": "The incidence of arterial thrombosis or VTE is approximately fivefold to tenfold higher than in the general population.",
+   "clinical_presentation": "Thrombosis may appear early in the disease and may also complicate subsequent follow-up.",
+   "subtypes": [
+    {
+     "name": "polycythemia vera",
+     "distinguishing_features": null
+    },
+    {
+     "name": "essential thrombocythemia",
+     "distinguishing_features": null
+    },
+    {
+     "name": "myelofibrosis",
+     "distinguishing_features": null
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Willebrand test",
+     "purpose": "Assessment of bleeding risk in extreme thrombocytosis.",
+     "when_indicated": "Listed as an unmet need requiring optimization in MPNs with extreme thrombocytosis.",
+     "interpretation": null
+    },
+    {
+     "test": "BM EC culture",
+     "purpose": "Research into the frequency, distribution, functional effects, and clinical relevance of mutated endothelium.",
+     "when_indicated": "Proposed for research in patients at risk of, or already affected by, thrombotic complications.",
+     "interpretation": "Purification and culture require optimization and standardization; contamination by non-EC populations can compromise investigation."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2V617F",
+     "technique": null,
+     "clinical_significance": "A principal driver somatic mutation contributing to disease pathogenesis. Retrospective analyses have linked its presence and/or VAF to thrombosis, although mechanistic explanations remain limited."
+    },
+    {
+     "marker": "DNMT3A",
+     "technique": null,
+     "clinical_significance": "Discussed as a nondriver mutation that may contribute to thrombotic risk; this possibility is supported indirectly by associations between CHIP and atherosclerotic cardiovascular disease in elderly healthy subjects."
+    },
+    {
+     "marker": "TET2",
+     "technique": null,
+     "clinical_significance": "Discussed as a nondriver mutation that may contribute to thrombotic risk; this possibility is supported indirectly by associations between CHIP and atherosclerotic cardiovascular disease in elderly healthy subjects."
+    },
+    {
+     "marker": "ASXL1",
+     "technique": null,
+     "clinical_significance": "Discussed as a nondriver mutation that may contribute to thrombotic risk; this possibility is supported indirectly by associations between CHIP and atherosclerotic cardiovascular disease in elderly healthy subjects."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "polycythemia vera",
+   "synonyms": [
+    "PV"
+   ],
+   "description": "A classical Ph-neg MPN for which thrombotic risk assessment currently separates patients into low- and high-risk categories.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "white blood cell (WBC)",
+     "purpose": "Investigation of leukocyte count as a potential additional predictor of thrombosis.",
+     "when_indicated": "Considered in refinement of thrombotic risk assessment; a validated risk threshold remains a research objective.",
+     "interpretation": "An ECLAP subanalysis independently associated WBC > 17 × 109/L with myocardial infarction. In the high-hematocrit arm of CYTO-PV, thrombotic risk increased with WBC count above 6 × 109/L and became statistically significant above 12 × 109/L (hazard ratio, 4.89; 95% confidence interval (CI), 1.1–22.7; P = 0.04)."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2V617F",
+     "technique": null,
+     "clinical_significance": "VAF is not currently incorporated into PV risk scores. Allele burden is discussed as a potential additional thrombotic risk variable. A cited report found homozygous JAK2V617F in endothelial cells from two patients with Budd-Chiari syndrome and PV."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Current risk stratification in PV",
+     "components": [
+      "Age >60 years",
+      "History of thrombosis"
+     ],
+     "risk_groups": [
+      {
+       "group": "low-risk",
+       "criteria": "Neither age >60 years nor a history of thrombosis is present.",
+       "expected_outcome": null
+      },
+      {
+       "group": "high-risk",
+       "criteria": "Age >60 years or a history of thrombosis is present.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Intended to estimate subsequent arterial and venous thrombosis. The Panel questions whether cardiovascular risk factors, leukocytosis, or JAK2V617F allele burden could improve this framework. Leukocytosis has prognostic evidence, but whether it is a marker or a cause of thrombosis remains debated."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "essential thrombocythemia",
+   "synonyms": [
+    "ET"
+   ],
+   "description": "A classical Ph-neg MPN in which increased platelet production can accelerate renewal of platelet COX-1 and alter the pharmacodynamic response to aspirin.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "serum TXB2",
+     "purpose": "Surrogate measurement of aspirin efficacy and adequacy of platelet COX-1 inactivation across the dosing interval.",
+     "when_indicated": "Discussed for mechanism-based dose-finding research before trials comparing clinical outcomes with different aspirin schedules.",
+     "interpretation": "A cited study found inadequate platelet inhibition in 80% of aspirin-treated ET patients receiving the conventional once-daily low-dose schedule. A small proof-of-concept study improved serum TXB2 inhibition with 100 mg aspirin twice daily."
+    },
+    {
+     "test": "urinary 2,3-dinor-6-keto-PGF1a",
+     "purpose": "Surrogate assessment of endothelial COX-2 sparing during low-dose aspirin administration.",
+     "when_indicated": "Proposed for evaluation of aspirin dosing intervals in dose-finding research.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2V617F",
+     "technique": null,
+     "clinical_significance": "Associated with greater thrombotic risk than CALR mutation or the absence of known driver mutations. Included in IPSET as a thrombotic risk variable (HR 2.0)."
+    },
+    {
+     "marker": "CALR",
+     "technique": null,
+     "clinical_significance": "Patients with this mutation have lower thrombotic risk than those with JAK2V617F in the cited comparisons."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "IPSET",
+     "components": [
+      "JAK2V617F mutation (HR 2.0)"
+     ],
+     "risk_groups": [],
+     "interpretation": "A thrombosis prediction score whose development incorporated the association between JAK2V617F and thrombotic risk."
+    },
+    {
+     "name": "new prognostic scores in ET",
+     "components": [
+      "Age",
+      "History of thrombosis and/or risk factors",
+      "JAK2V607F status"
+     ],
+     "risk_groups": [
+      {
+       "group": "very low-risk",
+       "criteria": "Aged <60 years, without a history of thrombosis and/or risk factors, and with unmutated JAK2V607F.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Observation alone is considered an option for this very low-risk group. Other patients are considered likely to benefit from LDA when no contraindication exists; the observation option does not apply to secondary prophylaxis, for which LDA is clearly indicated."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "myelofibrosis",
+   "synonyms": [
+    "MF"
+   ],
+   "description": "A classical Ph-neg MPN in which mutated endothelial cells have been identified in splenic and BM tissue.",
+   "epidemiology": null,
+   "clinical_presentation": "Marrow fibrosis can limit the availability of BM aspirates for endothelial-cell investigation.",
+   "subtypes": [
+    {
+     "name": "PMF",
+     "distinguishing_features": "Its complex clinical course and treatment-related confounding make it less suitable than PV and ET for prospective investigation of driver mutations as thrombotic predictors."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "BM EC culture",
+     "purpose": "Research characterization of mutated endothelium.",
+     "when_indicated": "Proposed as a research approach in patients at risk of, or with, thrombotic complications.",
+     "interpretation": "Fibrotic marrow restricts access to aspirates, and a standardized technique for isolating single cells from BM biopsies is lacking."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2V617F",
+     "technique": null,
+     "clinical_significance": "A cited study detected the mutation in splenic endothelial cells of MF patients whose granulocytes also carried it; mutated endothelial cells have also been found in BM."
+    },
+    {
+     "marker": "CALR",
+     "technique": null,
+     "clinical_significance": "Detection of CALR-mutated endothelial cells in BM indicates that endothelial involvement is not confined to JAK2V617F."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "splanchnic vein thrombosis",
+   "synonyms": [
+    "SVT"
+   ],
+   "description": "An MPN-associated thrombotic presentation for which cytoreductive therapy together with full anticoagulation is described as standard care. The benefit of cytoreduction is uncertain when hypercythemia is absent.",
+   "epidemiology": "Two cited multicenter cohorts reported that 37.6 and 42.8% of patients, respectively, lacked classical phenotypic Ph-neg MPN blood counts at diagnosis.",
+   "clinical_presentation": "SVT may occur without the blood-count abnormalities characteristic of overt Ph-neg MPN.",
+   "subtypes": [
+    {
+     "name": "Budd-Chiari syndrome",
+     "distinguishing_features": "A cited report identified homozygous JAK2V617F in endothelial cells from two patients who also had PV."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "blood count",
+     "purpose": "Identification of an overt myeloproliferative blood-count pattern.",
+     "when_indicated": "At diagnosis and when assessing whether a clear myeloproliferative phenotype has emerged.",
+     "interpretation": "Normal blood values may be present despite JAK2V617F positivity and SVT."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2V617F",
+     "technique": null,
+     "clinical_significance": "Can be present in patients with SVT and normal blood counts. Approximately half of those positive at diagnosis do not subsequently develop overt Ph-neg MPN."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Recurrent thrombosis"
+    ],
+    "survivorship_notes": "Cited studies indicate greater susceptibility to recurrence after hepatic vein thrombosis. The relationship between mutated endothelium and SVT is identified as a priority for case-control research."
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "splanchnic vein thrombosis without hypercythemia",
+   "synonyms": [],
+   "description": "An SVT presentation without overt hypercythemia, for which the appropriateness of therapy directed at myeloproliferation remains uncertain and has not been experimentally established.",
+   "epidemiology": "Approximately half of JAK2V617F-positive SVT patients whose blood count is normal at diagnosis do not develop overt Ph-neg MPN during follow-up.",
+   "clinical_presentation": "Most patients with JAK2V617F-positive SVT and normal diagnostic blood counts have an indolent clinical course.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "blood count",
+     "purpose": "Recognition of a subsequent clear myeloproliferative pattern.",
+     "when_indicated": "During observation of patients without overt blood-count abnormalities.",
+     "interpretation": "The document considers observation with initiation of cytoreduction only if a clear myeloproliferative pattern emerges a potentially reasonable approach."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2V617F",
+     "technique": null,
+     "clinical_significance": "Positivity does not necessarily predict subsequent overt Ph-neg MPN in patients with SVT and normal blood counts."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "blood count"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Response criteria developed for overt MPN do not apply to patients with normal blood counts, complicating assessment of cytoreductive treatment. Two cited SVT algorithms do not recommend cytoreduction when blood values are normal."
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "venous thromboembolism",
+   "synonyms": [
+    "VTE"
+   ],
+   "description": "A major thrombotic complication of Ph-neg MPNs with substantial recurrence risk. The optimal duration of secondary anticoagulant prophylaxis remains unresolved.",
+   "epidemiology": "Cited retrospective MPN studies reported recurrent thrombosis at 7.6% pt-years and, in another analysis, 3.4 on VKAs versus 9.4 off VKAs (p = 0.016). A single-center study reported recurrent VTE at 6.0% pt-years, with more events off VKAs. Among 206 patients with DVT of the legs and/or PE, recurrent thrombosis occurred at 5.3% pt-years on VKAs and 12.8 after discontinuation (p = 0.008); recurrence after stopping VKAs reached 42.3% at 5 years.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "deep vein thrombosis",
+     "distinguishing_features": "Proximal DVT is among the presentations for which cited consensus statements and expert opinions suggest extended anticoagulation after an unprovoked event."
+    },
+    {
+     "name": "pulmonary embolism",
+     "distinguishing_features": "An unprovoked event is among the presentations for which cited consensus statements and expert opinions suggest extended anticoagulation."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "D-dimer level",
+     "purpose": "Potential identification of patients with differing rethrombosis risk.",
+     "when_indicated": "Proposed for investigation as a risk factor when studying anticoagulation duration.",
+     "interpretation": null
+    },
+    {
+     "test": "residual vein thrombosis",
+     "purpose": "Potential assessment of rethrombosis risk.",
+     "when_indicated": "Proposed as a variable for research into recurrence risk and anticoagulation duration.",
+     "interpretation": null
+    },
+    {
+     "test": "thrombophilia",
+     "purpose": "Potential assessment of rethrombosis risk.",
+     "when_indicated": "Proposed as a variable for research into recurrence risk and anticoagulation duration.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2V617F",
+     "technique": null,
+     "clinical_significance": "Proposed as a disease-related biomarker to investigate when defining categories of rethrombosis and bleeding risk."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Recurrent thrombosis",
+     "Major bleeding during anticoagulation"
+    ],
+    "survivorship_notes": "Cited expert opinions favor prolonged anticoagulation after unprovoked proximal DVT and/or PE, life-threatening VTE, or recurrent VTE, but controlled studies are lacking. Recurrence can occur despite cytoreduction; a cited reassessment found hydroxyurea effective for arterial thrombosis prevention but its efficacy at venous sites doubtful. Reported major bleeding in Ph-neg MPNs is 0.9–2.4% pt-years on VKAs and 0.7–1.5 off VKAs, reaching 2.8% pt-years with combined VKAs and aspirin."
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "cerebral vein thrombosis",
+   "synonyms": [],
+   "description": "An MPN-associated venous thrombosis presentation for which improvement of the MPN diagnostic pathway is identified as an unmet clinical need.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Recurrent thrombosis"
+    ],
+    "survivorship_notes": "A cited study identified patients with cerebral vein thrombosis as more prone to thrombotic recurrence."
+   }
+  },
+  {
+   "condition_id": "cond_09",
+   "name": "Ph-neg MPN-associated pregnancy",
+   "synonyms": [],
+   "description": "A clinical setting in which pregnancy and MPN jointly increase the risks of thrombosis, bleeding, and obstetrical complications.",
+   "epidemiology": "Cohort studies reported pregnancy-related thrombosis in 11–15%. A cited meta-analysis reported antepartum thrombosis risks of 1.3% with LMWH and 2.5% without LMWH, and postpartum risks of 1.8% with LMWH and 4.4% without LMWH. Reported bleeding risk, mainly postpartum hemorrhage, ranges between 3 and 12.5%. Fetal growth restriction occurs in 3–22%, preeclampsia in 4–15%, and stillbirth in 1.5–6%. Thrombotic risk appears higher in PV than ET. Pregnancy data in PMF comprise fewer than 20 case reports.",
+   "clinical_presentation": "Complications include maternal thrombosis, bleeding, pregnancy loss, fetal growth restriction, preeclampsia, and stillbirth. Placenta-mediated complications appear more frequent than in the general population.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "platelet count",
+     "purpose": "Assessment of a potential predictor of obstetrical complications.",
+     "when_indicated": "Risk assessment during MPN-associated pregnancy.",
+     "interpretation": "A platelet count >1000 × 109/L appears associated with increased obstetrical risk. The document also reports that platelet count apparently lacks predictive value in cited analyses."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2V167F",
+     "technique": null,
+     "clinical_significance": "Its predictive role in MPN-associated pregnancy is described as controversial."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "high risk",
+     "components": [
+      "Platelet count >1000 × 109/L",
+      "Previous thrombosis",
+      "Previous bleeding",
+      "Previous obstetrical complications"
+     ],
+     "risk_groups": [
+      {
+       "group": "high risk",
+       "criteria": "At least one of the listed predictors is present.",
+       "expected_outcome": "An increased risk of obstetrical complications appears associated with these predictors."
+      }
+     ],
+     "interpretation": "Women meeting these criteria may warrant more aggressive antithrombotic prophylaxis. Age, parity, leukocyte or platelet count, and hemoglobin levels apparently lack predictive value in the cited studies."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Thrombotic and bleeding risks extend into the puerperium. Evidence for management is largely observational, and no randomized or controlled study of antithrombotic or cytoreductive treatment in pregnant women with MPNs is available."
+   }
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "For Ph-neg MPNs, consider a pragmatic pivotal randomized trial comparing DOACs with standard treatment, using recurrence of any VTE as the primary endpoint.",
+   "context": "Research proposal for preventing recurrent VTE in patients with Ph-neg MPNs.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "A pragmatic design could improve feasibility in these rare diseases, where conventional noninferiority trials would require substantial recruitment.",
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN1: providing evidence of the benefits and risks of direct oral anticoagulants in Ph-neg MPNs — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Pending results from a comparative trial, use VKA as the basis for preventing recurrent VTE in MPN patients, unless individual patient factors favor DOACs.",
+   "context": "Clinical management while evidence on DOACs in MPN patients remains limited.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Evidence defining the benefits and risks of DOACs in this population remains insufficient.",
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN1: providing evidence of the benefits and risks of direct oral anticoagulants in Ph-neg MPNs — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Investigate the benefits and risks of cytoreduction in patients with SVT without hypercythemia through an experimental approach.",
+   "context": "Research recommendation rather than an established indication for cytoreduction.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The appropriateness of targeting myeloproliferation in patients without elevated blood counts is uncertain and has not been experimentally evaluated.",
+   "condition": "splanchnic vein thrombosis",
+   "source_heading": "UCN2: providing evidence of the benefits and risks of cytoreduction in patients with splanchnic vein thrombosis without hypercythemia — Consensus statements",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "A randomized trial of cytoreduction for SVT without hypercythemia should address the uncertainty with the simplest technical design and use the uncertainty principle to determine patient eligibility.",
+   "context": "Proposed trial design for patients with SVT without hypercythemia.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "splanchnic vein thrombosis",
+   "source_heading": "UCN2: providing evidence of the benefits and risks of cytoreduction in patients with splanchnic vein thrombosis without hypercythemia — Consensus statements",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "In the proposed experimental evaluation of cytoreduction for SVT without hypercythemia, treatment should aim to lower hematological parameters to the boundary at which cytopenia becomes a concern.",
+   "context": "Investigational treatment target within the proposed study, not a general clinical treatment instruction.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "splanchnic vein thrombosis",
+   "source_heading": "UCN2: providing evidence of the benefits and risks of cytoreduction in patients with splanchnic vein thrombosis without hypercythemia — Consensus statements",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Use recurrence of thrombotic events as the primary endpoint of the proposed cytoreduction trial in SVT without hypercythemia.",
+   "context": "Research endpoint for the proposed experimental study.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "splanchnic vein thrombosis",
+   "source_heading": "UCN2: providing evidence of the benefits and risks of cytoreduction in patients with splanchnic vein thrombosis without hypercythemia — Consensus statements",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Use a prospective observational study as a feasible initial approach to evaluating cytoreduction in SVT without hypercythemia and to establishing a network of centers for a subsequent formal clinical trial.",
+   "context": "Practical research proposal in view of recruitment constraints.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The need for randomization conflicts with the difficulty of recruiting enough patients to test a clinically meaningful statistical hypothesis.",
+   "condition": "splanchnic vein thrombosis",
+   "source_heading": "UCN2: providing evidence of the benefits and risks of cytoreduction in patients with splanchnic vein thrombosis without hypercythemia — Consensus statements",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Advance research on mutated endothelium in MPNs beyond proof of principle by studying a large, representative patient population.",
+   "context": "Research on the contribution of mutated endothelium to thrombosis.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN3: improving knowledge of the role of mutated endothelium in the pathogenesis of thrombosis in MPNs — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Study human endothelium using a direct ex vivo approach that preserves conditions as close as possible to its natural in vivo environment; endothelial cell purification and culture is proposed as the preferred method.",
+   "context": "Methodological recommendation for investigating mutated endothelium.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "BM EC culture offers accessible and ethically acceptable sampling of relevant diseased organs in patients with, or at risk of, thrombotic complications.",
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN3: improving knowledge of the role of mutated endothelium in the pathogenesis of thrombosis in MPNs — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "Prioritize optimization and standardization of EC cultures derived from BM cells, and use the technique to investigate the frequency, distribution, functional effects, and clinical significance of mutated endothelium in Ph-neg MPNs.",
+   "context": "Research infrastructure and applications for endothelial studies.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN3: improving knowledge of the role of mutated endothelium in the pathogenesis of thrombosis in MPNs — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Give priority to investigating the association between mutated endothelium and splanchnic vein thrombosis; a cross-sectional case-control comparison of patients with and without a thrombotic event is a possible approach.",
+   "context": "Proposed research topic and study design.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "splanchnic vein thrombosis",
+   "source_heading": "UCN3: improving knowledge of the role of mutated endothelium in the pathogenesis of thrombosis in MPNs — Consensus statements",
+   "condition_ref": "cond_05"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Optimize LDA for primary thrombosis prevention in ET through randomized trials comparing once-daily administration with more frequent dosing, assessing both thrombosis and bleeding outcomes.",
+   "context": "Research recommendation for primary prophylaxis rather than an established change in aspirin dosing.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Altered aspirin pharmacodynamics in ET raises uncertainty about the adequacy of conventional once-daily treatment.",
+   "condition": "essential thrombocythemia",
+   "source_heading": "UCN4: improving the dosing regimens of aspirin in ET — Consensus statements",
+   "condition_ref": "cond_03"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Before undertaking a clinical-outcome trial, identify the most appropriate aspirin dose and dosing interval through an adequately sized dose-finding study measuring mechanism-based surrogate biomarkers of efficacy and safety.",
+   "context": "Preparatory research for optimizing LDA primary prophylaxis in ET.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The dose and interval should be established before comparing clinical outcomes between dosing schedules.",
+   "condition": "essential thrombocythemia",
+   "source_heading": "UCN4: improving the dosing regimens of aspirin in ET — Consensus statements",
+   "condition_ref": "cond_03"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Ideally, evaluate more aggressive antithrombotic prophylaxis in pregnant women with Ph-neg MPN through a prospective randomized controlled trial using a composite endpoint of maternal thrombosis, obstetrical complications, and bleeding.",
+   "context": "Preferred experimental design, subject to feasibility and ethical constraints.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Such a trial would require substantial recruitment, and randomization to potentially harmful therapies is ethically constrained without preliminary evidence of benefit.",
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN5: improving antithrombotic management of Ph-neg MPN-associated pregnancy — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Pursue a prospective observational study of antithrombotic prophylaxis in pregnant women with Ph-neg MPN to obtain preliminary evidence and establish a center network for a formal clinical trial, framing hypothesis testing as if participants were randomized.",
+   "context": "Feasible research approach when randomized evaluation is constrained.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Randomized studies face recruitment and ethical barriers, while retrospective comparisons are vulnerable to indication and exclusion biases.",
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN5: improving antithrombotic management of Ph-neg MPN-associated pregnancy — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "For the proposed pregnancy study, investigators should explicitly specify the purpose or main hypotheses, treatments and outcomes, potential confounders, primary analyses, and sample size.",
+   "context": "Design requirements for prospective observational research in Ph-neg MPN-associated pregnancy.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN5: improving antithrombotic management of Ph-neg MPN-associated pregnancy — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Develop further evidence on how anticoagulation duration relates to recurrent thrombosis in Ph-neg MPN patients to support decisions about secondary VTE prophylaxis.",
+   "context": "Research need concerning the duration of anticoagulation.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Additional evidence is needed to support prophylaxis decisions and may help distinguish patients with different risks of recurrent thrombosis and bleeding.",
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN6: providing evidence of the optimal duration of anticoagulant therapy for prophylaxis of recurrent VTE — Consensus statement",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Conduct a systematic review and meta-analysis of existing studies comparing durations of secondary anticoagulant prophylaxis in Ph-neg MPNs, with pooled event rates and subgroup analyses as the primary objectives.",
+   "context": "Evidence synthesis proposed to inform anticoagulation duration.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The available literature consists only of cohort studies; the synthesis could provide a foundation for a prospective observational study informing future duration recommendations.",
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN6: providing evidence of the optimal duration of anticoagulant therapy for prophylaxis of recurrent VTE — Consensus statement",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Use a prospective study to determine the predictive value of driver mutations for thrombosis in Ph-neg MPN.",
+   "context": "Research on mutation-associated thrombotic risk.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The Panel regarded prospective investigation as the most direct approach to establishing this predictive value.",
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN7: improving the knowledge on the association between somatic mutations and risk factors for thrombosis in MPNs — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "In principle, restrict prospective studies of driver mutations as predictors of thrombosis to patients with PV and ET rather than PMF.",
+   "context": "Population selection for the proposed mutation-risk studies.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The complex clinical course of PMF and treatment-related confounding make it unsuitable for this investigation, despite potentially similar thrombosis rates in PMF and ET.",
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN7: improving the knowledge on the association between somatic mutations and risk factors for thrombosis in MPNs — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Conduct prospective observational studies that accept real-life variability, enroll and genotype patients at diagnosis, and follow them according to best practice until a predefined number of events has occurred.",
+   "context": "Proposed design for studying mutation-associated thrombosis risk in PV and ET.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN7: improving the knowledge on the association between somatic mutations and risk factors for thrombosis in MPNs — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "Support the proposed prospective mutation-risk studies with an extensive database containing all currently known potential influences on thrombosis rates for multivariable analysis.",
+   "context": "Data collection and analysis requirements for studies in PV and ET.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Accounting for these variables may require a very large study population.",
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN7: improving the knowledge on the association between somatic mutations and risk factors for thrombosis in MPNs — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "Obtain strong evidence that a leukocyte-count threshold predicts thrombosis before using such a threshold as a thrombotic risk factor in PV.",
+   "context": "Research prerequisite for refining thrombotic risk assessment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Establishing a threshold could support subsequent experimental assessment of the thrombotic risks and benefits of cytoreductive treatment.",
+   "condition": "polycythemia vera",
+   "source_heading": "UCN8: improving the grading system of the risk of thrombosis in PV — Consensus statements",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Undertake a comprehensive systematic review and meta-analysis of observational studies comparing thrombotic event rates across different leukocyte counts.",
+   "context": "Evidence synthesis to assess leukocyte count as a thrombotic risk factor in PV.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The Panel considered this the best approach to summarizing the existing evidence.",
+   "condition": "polycythemia vera",
+   "source_heading": "UCN8: improving the grading system of the risk of thrombosis in PV — Consensus statements",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "Assess study quality as good, fair and poor by assigning domain-specific scores with a validated methodological assessment tool, such as the Newcastle-Ottawa Scale (NOS), and appropriately evaluate publication bias.",
+   "context": "Methodological requirements for the proposed leukocyte-count systematic review and meta-analysis.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "polycythemia vera",
+   "source_heading": "UCN8: improving the grading system of the risk of thrombosis in PV — Consensus statements",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "The proposed review and meta-analysis should estimate leukocyte-count-associated relative risks of major arterial and venous thrombosis in adults with PV, examine the findings in ET and PV subgroups, and assess whether a WBC cut-off can predict vascular complications.",
+   "context": "Prespecified objectives for evidence synthesis on leukocyte count and thrombosis.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN8: improving the grading system of the risk of thrombosis in PV — Consensus statements",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "The meta-analysis findings could provide a basis for testing the prognostic accuracy of the best WBC cut-off in large existing international registries, with possible subsequent incorporation into thrombotic risk grading for PV and ET.",
+   "context": "Proposed validation pathway rather than endorsement of an established WBC threshold.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "Ph-neg MPNs",
+   "source_heading": "UCN8: improving the grading system of the risk of thrombosis in PV — Consensus statements",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "An ad hoc expert Panel examined unmet clinical needs (UCNs) concerning thrombotic risk and thrombotic complications in Philadelphia-negative myeloproliferative neoplasms (Ph-neg MPNs). Priorities were selected using the Delphi technique. The most clinically important issues were: (1) establishing the benefits and risks of direct oral anticoagulants; (2) determining the benefits and risks of cytoreduction for splanchnic vein thrombosis without hypercythemia; (3) clarifying how mutated endothelium contributes to thrombosis; (4) optimizing aspirin schedules in essential thrombocythemia; (5) improving antithrombotic care during Ph-neg MPN-associated pregnancy; (6) establishing the optimal anticoagulation duration for prevention of recurrent VTE; (7) clarifying relationships between somatic gene mutations and thrombotic risk factors; and (8) refining thrombosis risk grading in polycythemia vera. Proposals concerning research and clinical practice were developed for each priority. The overview is intended to support the planning and implementation of further studies."
+  },
+  {
+   "heading": "Introduction",
+   "content": "The classical Philadelphia-negative myeloproliferative neoplasms (Ph-neg MPNs) comprise polycythemia vera (PV), essential thrombocythemia (ET), and myelofibrosis (MF). Recognition of the pathogenic contribution of driver somatic mutations, particularly JAK2V617F, together with additional subclonal mutations, has transformed biological understanding and clinical practice. Progress in molecular pathogenesis has also clarified mechanisms of major arterial and venous thrombosis associated with MPNs, including interactions between blood cells, the endothelium, and coagulation. These developments have improved prognostic classification and generated new therapeutic hypotheses concerning thrombotic risk and events. Nevertheless, arterial thrombosis and venous thromboembolism (VTE) continue to be the leading sources of morbidity and mortality in Ph-neg MPNs. Thrombosis may arise at the earliest disease stages and throughout follow-up. The incidence of arterial thrombosis or VTE is approximately fivefold to tenfold higher than in the general population. The article attributes the persisting excess largely to the limited number of interventional clinical studies from which new management concepts have been translated. This review seeks to identify UCNs, particularly in risk classification, trial design, and organized care delivery. An expert group was assembled for this consensus initiative."
+  },
+  {
+   "heading": "Methods",
+   "content": "Italian experts were selected for the Panel according to their research and clinical experience in Ph-neg MPNs. At an initial meeting in June 2018, participants discussed the project framework and selected the topics forming the document. Successive questionnaires following the Delphi technique were used to identify the principal UCNs. Each panelist subsequently prepared statements about an assigned UCN; the other panelists rated their agreement and suggested revisions. A consensus conference took place in Milano, Italy, in October 2018. Final proposals were developed using the nominal group technique. Participants, including European experts and European Leukemia Net (ELN) members, first described disagreements in a round-robin discussion and then voted on a final statement. The ensuing general discussion contributed substantially to the report."
+  },
+  {
+   "heading": "Results",
+   "content": "The Panel identified numerous UCNs, summarized in Table 1. The review concentrates on the outstanding challenges that panelists ranked as most important and urgent. Table 1 presents candidate needs spanning anticoagulation, cytoreduction and other therapies, thrombotic mechanisms and predictors, diagnostic pathways, bleeding assessment, aspirin schedules, and prophylaxis in selected populations."
+  },
+  {
+   "heading": "UCN1: providing evidence of the benefits and risks of direct oral anticoagulants in Ph-neg MPNs",
+   "content": "In the general population, the direct oral anticoagulants (DOACs) dabigatran, rivaroxaban, apixaban, and edoxaban have approval for VTE treatment, perioperative thromboprophylaxis, and prevention of ischemic stroke in atrial fibrillation (AF). For these indications, their efficacy matches warfarin, while intracranial hemorrhage is less frequent. Two recent prospective RCTs in cancer patients, evaluating edoxaban and rivaroxaban against low-molecularweight heparin (LMWH), demonstrated noninferiority of DOACs for VTE treatment. In Ph-neg MPNs, vitamin K antagonists (VKAs) offer good protection against VTE recurrence, although recurrent thrombosis and major bleeding remain more frequent than in patients without MPN. DOACs could provide an alternative, potentially protecting against both arterial and venous thrombosis and reducing bleeding more effectively than VKAs. However, experience with DOAC treatment of VTE in Ph-neg MPNs is limited. Hematological malignancies accounted for only 10% of participants in the two cancer trials. Among 760 MPN patients in the OBENE registry, only 13 received DOACs for AF and 12 for VTE. In the German MPN registry of the Study Alliance Leukemia, 68 of 454 patients had deep vein thrombosis (DVT) or splanchnic vein thrombosis (SVT), and only eight received rivaroxaban. Feasibility is a major obstacle to DOAC trials in cancer. Hokusai required a sample size of ~1000 patients, whereas SELECT-D required a target sample size of 530."
+  },
+  {
+   "heading": "Consensus statements",
+   "content": "Evidence concerning DOAC benefits and risks in preventing recurrent VTE has so far come from noninferiority designs in the normal population and in cancer patients. Such a design is reasonable for a new treatment expected to offer greater convenience without sacrificing efficacy. Under the most conservative noninferiority margin, the upper limit of the two-sided 95% CIs for the hazard ratio must remain below the prespecified margin of 2.00; this entails approximately 1000 randomized patients. Because Ph-neg MPNs are rare, the Panel considered that a pragmatic pivotal randomized comparison between DOACs and standard treatment, using recurrence of any VTE as the primary end-point, could make a trial more feasible. The investigators hypothesized that DOAC treatment would have a benefit/harm profile noninferior to, or better than, usual LMWH/VKAs care in MPN patients. The resulting information would help patients and physicians choose anticoagulation strategies for VTE. Assuming one-year VTE-free survival of 90% in each arm, corresponding to 10% cumulative incidence, and no true treatment difference, 284 patients would provide 80% certainty that the upper bound of a one-sided 97.5% confidence interval excludes a difference favoring standard treatment greater than 10%. With an allowance for 5% nonevaluable patients, 300 patients would need randomization. Until such trial results become available, the Panel agreed that VKA should remain the basis for prevention of recurrent VTE in MPN patients unless individual circumstances favor DOACs."
+  },
+  {
+   "heading": "UCN2: providing evidence of the benefits and risks of cytoreduction in patients with splanchnic vein thrombosis without hypercythemia",
+   "content": "For Ph-neg MPN patients with SVT, standard care combines cytoreductive treatment with full anticoagulation. However, many patients lack the blood-count phenotype typical of Ph-neg MPN at diagnosis: recent multicenter cohorts reported proportions of 37.6 and 42.8%. Whether treatment directed at myeloproliferation is appropriate in this setting remains uncertain and has not been tested experimentally. Approximately half of patients with JAK2V617F-positive SVT and normal blood counts at diagnosis do not develop overt Ph-neg MPN during follow-up, and most have an indolent course. A watch-and-wait strategy, introducing cytoreduction only if a definite myeloproliferative pattern develops, could therefore be reasonable. Assessing cytoreductive response is difficult when baseline blood counts are normal because existing response criteria were devised for overt MPN and are not applicable. Two recently proposed MPN-associated SVT algorithms advise against cytoreduction when blood values are normal."
+  },
+  {
+   "heading": "Consensus statements",
+   "content": "The Panel agreed that the benefits and risks of cytoreduction for SVT without hypercythemia require experimental investigation. A randomized trial should resolve the uncertainty with the simplest technical design, using the uncertainty principle to determine eligibility. Within that trial, treatment should aim to lower hematological parameters to the boundary at which cytopenia becomes a threat. Recurrence of thrombotic events should be the primary endpoint. The Panel emphasized the conflict between the need for randomization and the difficulty of recruiting enough patients to test a clinically meaningful statistical hypothesis. A prospective observational study was considered a feasible, informative first step that could generate preliminary findings and establish a network of centers for a subsequent formal trial."
+  },
+  {
+   "heading": "UCN3: improving knowledge of the role of mutated endothelium in the pathogenesis of thrombosis in MPNs",
+   "content": "Two independent reports initiated a new line of research into endothelial cells (ECs) in Ph-neg MPN-associated thrombosis. In 2009, Sozer et al. found homozygous JAK2V617F in ECs from two patients with Budd-Chiari syndrome and PV. In 2013, Rosti et al. identified JAK2V617F in splenic ECs from MF patients whose granulocytes carried the same mutation. Subsequent identification of JAK2V617F- or CALR-mutated ECs in the bone marrow (BM) of MF patients indicated that this phenomenon is widespread and not confined to JAK2V617F. The origin of mutated endothelium remains under investigation. Its biological implications are important because the mutation has functional cellular consequences, and mutated endothelium could be the predominant cause of endothelial dysfunction in MPNs. Studies of circulating and tissue-derived ECs are technically difficult and frequently yield conflicting results. BM cultures are particularly affected by overgrowth of pericytes or smooth muscle cells and contamination by fibroblasts, mesenchymal stromal cells, and/or macrophages. Cultures without non-EC contamination should nevertheless be achievable through immunomagnetic removal of monocyte/macrophages, followed by positive selection with antibody-coated beads targeting VE-cadherin, CD31, and CD146, together with EC-specific medium and fibronectin- or collagen-coated flasks. Important obstacles are the limited supply of BM aspirates in patients with fibrotic MF marrow and the absence of a standardized method for isolating single cells from BM biopsies. The very small circulating EC population makes peripheral blood an unattractive source for isolation and purification."
+  },
+  {
+   "heading": "Consensus statements",
+   "content": "The Panel agreed that research on mutated endothelium in MPNs should progress beyond proof of principle to studies involving many well-represented patients. Advancement requires direct ex vivo investigation of human endothelium under conditions resembling its natural in vivo environment as closely as possible. Purification and culture of ECs was proposed as the preferred method. BM EC culture offers straightforward, ethically acceptable access to relevant diseased organs in patients with thrombotic complications or at risk of them. Optimizing and standardizing EC cultures from BM-derived cells should be an urgent research objective. This approach should establish the frequency, distribution, and functional and clinical importance of mutated endothelium in Ph-neg MPNs. Its relationship with splanchnic vein thrombosis is a priority that could be examined through a cross-sectional case-control comparison of patients with and without a thrombotic event."
+  },
+  {
+   "heading": "UCN4: improving the dosing regimens of aspirin in ET",
+   "content": "No randomized trial has evaluated the efficacy and safety of low-dose-aspirin (LDA) in ET. Apart from high-risk patients, definitive evidence is therefore unavailable for LDA alone or combined with hydroxyurea or anagrelide. Its use in ET rests on indirect evidence and favorable findings from ECLAP in PV. New ET prognostic scores support observation alone as a viable option for very low-risk patients, characterized by age <60 years, no history of thrombosis and/or risk factors, and unmutated JAK2V607F. Other patients are thought to benefit from LDA when no contraindication exists. This primary-prophylaxis distinction does not apply to secondary prophylaxis, for which LDA is clearly indicated. Single doses of 70–100 mg nonenteric-coated aspirin are not disputed: even 75 mg is at least twice the minimum dose required and sufficient for complete inhibition of platelet COX-1 activity with repeated daily administration. Preclinical findings nevertheless support more frequent administration because increased platelet production in ET accelerates platelet COX1 renewal, as reflected by immature platelet rates and serum TXB2 measurements. Using serum TXB2 as a surrogate of aspirin efficacy, a cited study found inadequate platelet inhibition in 80% of aspirin-treated ET patients receiving the conventional once-daily low-dose schedule. Given the altered pharmacodynamics in ET, borrowing the 100-mg once-daily regimen from PV and cardiovascular disorders does not appear justified. A small proof-of-concept study found that 100 mg aspirin twice daily improved serum TXB2 inhibition, and this schedule is already advised for high-risk patients. However, twice-daily administration may impair adherence, inhibit prostacyclin (PGI2), and increase bleeding."
+  },
+  {
+   "heading": "Consensus statements",
+   "content": "The Panel agreed that optimizing LDA for primary thrombosis prophylaxis in ET requires randomized comparisons of once daily and more frequent administration, assessing clinical thrombosis and bleeding outcomes. Before such a trial, the most suitable dose and dosing interval should be established. An adequately sized dose-finding study measuring mechanism-based surrogate markers of efficacy and safety could supply this information. Serum TXB2 and urinary 2,3-dinor-6-keto-PGF1a are the most accessible biomarkers for assessing, respectively, adequate platelet COX-1 inactivation and preservation of endothelial COX-2 across different low-dose aspirin intervals. A prospective biomarker-based study designed to identify the most appropriate LDA schedule had recently been published, with results expected soon."
+  },
+  {
+   "heading": "UCN5: improving antithrombotic management of Ph-neg MPN-associated pregnancy",
+   "content": "Pregnancy management in Ph-neg MPNs is difficult because both conditions increase thrombosis, bleeding, and obstetrical complications. When acquired von Willebrand disease or platelet dysfunction is absent, aspirin or/and LMWH prophylaxis during pregnancy and puerperium is considered, together with cytoreduction using interferon, which is described as safe for the fetus. No randomized or controlled study has established the efficacy or safety of antithrombotic or cytoreductive treatment in pregnant women with MPNs. Evidence comes from case reports, small series, and retrospective single-center and multicenter cohorts, frequently combined in reviews. One prospective observational pregnancy study is available, but its several limitations prevent it from providing firmer evidence. That study nevertheless reported fewer complications than earlier reports: successful pregnancy was 96% versus 60–80%, miscarriages were 1.7% versus 22–40%, and thrombosis was absent. Cohorts report pregnancy-associated thrombosis in 11–15%. A meta-analysis estimated antepartum thrombotic risk at 1.3% with LMWH and 2.5% without LMWH, and postpartum risk at 1.8% with LMWH and 4.4% without LMWH. Thrombotic risk appears greater in PV than ET. Bleeding, predominantly postpartum hemorrhage, ranges between 3 and 12.5%. Placenta-mediated complications appear more frequent than in the general population: fetal growth restriction is 3–22%, preeclampsia 4–15%, and stillbirth 1.5–6%. The significance of JAK2V167F remains disputed. Platelets >1000 × 109/L and a history of thrombosis, bleeding, or obstetrical complications appear associated with greater obstetrical risk. Women with at least one such predictor are considered high risk and may warrant more aggressive antithrombotic prophylaxis. Conversely, age, parity, leukocyte or platelet count, and hemoglobin levels apparently lack predictive value. Information on pregnancy management in PMF is restricted to fewer than 20 case reports."
+  },
+  {
+   "heading": "Consensus statements",
+   "content": "Ideally, the benefits and risks of intensified antithrombotic prophylaxis during Ph-neg MPN-associated pregnancy should be established in a prospective randomized controlled trial using a composite endpoint of maternal thrombosis, obstetrical complications, and bleeding. The Panel emphasized that randomization requirements conflict with the large recruitment needed to test a clinically relevant statistical hypothesis. It also noted ethical barriers to assigning women to potentially harmful treatments without preliminary evidence of benefit. Retrospective observational comparisons, including case-control studies of aggressive prophylaxis versus standard care, are vulnerable to indication and exclusion bias, limiting evidence quality. The Panel considered a prospective observational study feasible and potentially useful for preliminary information and development of a center network for a formal clinical trial. Hypothesis testing should be planned as if participants were randomized. Investigators should explicitly define the purpose or principal hypotheses, treatment and outcomes, possible confounders, primary analyses, and sample size."
+  },
+  {
+   "heading": "UCN6: providing evidence of the optimal duration of anticoagulant therapy for prophylaxis of recurrent VTE",
+   "content": "In the general population, recurrent VTE occurs at 5–7% pt-years. After anticoagulation is stopped, recurrence following unprovoked VTE is 10% at 1 year and 30% at 5 years; following VTE provoked by reversible nonsurgical factors, the corresponding rates are 5% and 15%. In patients without MPN, these estimates guide VKA or DOAC duration, from a minimum of 3 months to indefinite treatment. Retrospective Ph-neg MPN studies have estimated recurrent thrombosis at 7.6% pt-years overall, and another reported rates of 3.4 on VKAs and 9.4 off VKAs, respectively (p = 0.016). A single-center study reported recurrent VTE at 6.0% pt-years, with more events among patients off VKAs. Among 206 patients with well-characterized leg DVT and/or PE, recurrent thrombosis occurred at 5.3% pt-years during VKA therapy and 12.8 after discontinuation (p = 0.008). Following VKA withdrawal, recurrence reached 42.3% at 5 years. Patients with hepatic or cerebral vein thrombosis were more susceptible to recurrence. Thrombosis can recur despite cytoreduction. A recent reassessment of retrospective cohorts and clinical trials found significant thrombosis prevention with hydroxyurea at arterial sites, whereas efficacy at venous sites was doubtful. Bleeding is a major concern during anticoagulation. In non-MPN patients taking VKAs, major bleeding occurs at 1.2–2.2%. In Ph-neg MPN patients, major bleeding is reported at 0.9–2.4% pt-years on VKAs and 0.7–1.5 off VKAs, increasing to as high as 2.8% pt-years with VKAs plus aspirin. A recent survey found considerable variation in post-thrombosis treatment practices. Previous consensus statements and expert opinions have suggested extended anticoagulation after unprovoked proximal DVT and/or PE, life-threatening VTE, or recurrent VTE, but controlled studies have not examined this question."
+  },
+  {
+   "heading": "Consensus statement",
+   "content": "The Panel agreed that better understanding of how anticoagulation duration relates to rethrombosis in Ph-neg MPNs is needed to support decisions about prevention of recurrent VTE. Such knowledge might distinguish groups with different risks of recurrence and bleeding. Potential predictors to investigate include previous unprovoked VTE, proximal DVT, pulmonary embolism, male sex, D-dimer level, residual vein thrombosis, and thrombophilia, together with disease-related markers such as JAK2V617F and leukocytosis. The Panel proposed a systematic review and meta-analysis comparing different durations of secondary prophylaxis. Because the available literature consists only of cohort studies, its main objectives would be pooled event rates and subgroup analyses. Findings could underpin a prospective observational study intended to generate evidence for recommendations on anticoagulant prophylaxis duration."
+  },
+  {
+   "heading": "UCN7: improving the knowledge on the association between somatic mutations and risk factors for thrombosis in MPNs",
+   "content": "Several retrospective analyses have proposed an association between thrombosis and JAK2V617F and/or its variant allele frequency (VAF). ET patients carrying JAK2V617F have greater thrombotic risk, particularly relative to CALR-mutated or triple negative patients without known driver mutations. These observations led to the IPSET score, which includes JAK2V617F as a risk variable (HR 2.0). In contrast, current PV risk scores do not incorporate JAK2V617F VAF. Mechanistic explanations remain limited and rely largely on biological plausibility. Persistent JAK2/STAT activation produces erythrocytosis, leukocytosis, and, to a lesser extent, thrombocytosis. Increased red cell mass is a major established determinant of thrombosis, supported by CYTO-PV. Leukocytosis is associated with increased thrombosis, although this relationship has not yet been prospectively validated. Abnormal JAK2V617F-mediated Rap1-GTPase activation in neutrophils, with increased VCAM1/ICAM1-mediated endothelial adhesion, and neutrophil extracellular trap formation may connect mutated JAK2 mechanistically with thrombosis. Selected nondriver mutations associated with myeloid neoplasms, especially DNMT3A, TET2, and ASXL1, may also contribute to greater thrombotic risk, given the association of CHIP (Clonal Hematopoiesis of Indeterminate Potential) with atherosclerotic cardiovascular disease in otherwise healthy elderly people."
+  },
+  {
+   "heading": "Consensus statements",
+   "content": "The Panel considered a prospective study the most direct way to determine whether driver mutations predict thrombosis in Ph-neg MPNs. Although PMF and ET may have similar thrombosis rates, PMF is unsuitable for this investigation because its complex clinical course and treatment effects create confounding. In principle, studies should therefore be restricted to PV and ET. Prospective observational studies should accommodate the inherent variability of real-life care, enroll and genotype patients at diagnosis, and follow them according to best practice until a predefined number of events has occurred. Multivariable analysis should use a comprehensive database containing all currently recognized variables that could affect thrombosis rates. Consequently, a very large patient population may be necessary."
+  },
+  {
+   "heading": "UCN8: improving the grading system of the risk of thrombosis in PV",
+   "content": "Current PV stratification estimates future arterial and venous thrombosis using low- and high-risk categories. Low risk requires absence of both age >60 years and previous thrombosis; either feature places a patient in the high-risk category. Questions remain about whether these definitions retain their predictive validity and whether cardiovascular risk factors, leukocytosis, and JAK2V617F allele burden could improve risk grading. The Panel identified white blood cell (WBC) count as a clinically important candidate predictor. Subanalyses of randomized trials and multicenter observational studies have demonstrated a prognostic role for elevated WBC counts, but not thrombocytosis. In an ECLAP subanalysis, WBC > 17 × 109/L was independently associated with myocardial infarction. Among patients in the high-hematocrit arm of CYTO-PV, thrombosis risk was clearly increased when WBC count was above 6 × 109/L and became statistically significant above 12 × 109/L (hazard ratio, 4.89; 95% confidence interval (CI), 1.1–22.7; P = 0.04). Whether leukocytosis is merely a marker or a cause of thrombosis remains unresolved."
+  },
+  {
+   "heading": "Consensus statements",
+   "content": "The Panel agreed that using leukocyte count to predict thrombosis in PV principally requires strong evidence establishing a risk-associated threshold. Such evidence could support experimental studies assessing thrombotic risks and the benefits of cytoreduction in reducing events. A comprehensive systematic review and meta-analysis of existing observational studies was proposed as the best way to summarize event rates at different leukocyte counts. Study quality should be classified as good, fair and poor through domain scores from a validated assessment instrument, such as the Newcastle-Ottawa Scale (NOS), with appropriate evaluation of publication bias. The review should assess relative risk estimates for leukocyte count in relation to major arterial and venous thrombosis in adults with PV, verify findings in ET and PV subgroups, and examine whether a WBC cut-off can predict vascular complications. Meta-analysis results could then support testing the prognostic accuracy of the best WBC threshold in large existing international registries. That threshold could subsequently be incorporated into thrombosis risk grading for PV and ET."
+  },
+  {
+   "heading": "Conclusion",
+   "content": "The paper identifies clinically important UCNs in Ph-neg MPN-associated thrombosis and presents expert consensus statements directed mainly toward the scientific community. Although discovery of JAK2V617F initiated a molecular revolution and opened multiple research directions, three of the eight selected UCNs concern diagnosis or thrombotic risk stratification. This emphasis supports standardized diagnostic pathways and patient risk stratification as prerequisites for research on new therapies. Discussions about potential solutions were predominantly methodological. Many unmet needs reflect practical obstacles to expanding experimental knowledge, particularly the rarity of Ph-neg MPN patients. This rarity creates a need for nonrandomized designs capable of yielding strong new experimental evidence. The Panel drew on numerous methodological innovations intended to address small populations, especially selection and motivation biases. The overview is intended to guide future research design and implementation and to assist management of special clinical situations."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

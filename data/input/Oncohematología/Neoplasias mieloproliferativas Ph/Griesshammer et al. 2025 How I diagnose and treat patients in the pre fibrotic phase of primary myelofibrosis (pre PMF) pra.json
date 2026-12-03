@@ -1,0 +1,1773 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "How I diagnose and treat patients in the pre-fibrotic phase of primary myelofibrosis (pre-PMF) - practical approaches of a German expert panel discussion in 2024",
+  "organization": null,
+  "doi": "10.1007/s00277-025-06191-7",
+  "authors": [
+   {
+    "name": "Martin Griesshammer",
+    "role": "Data discussion, discussion leadership, and manuscript editing",
+    "affiliation": "Oncology, Haemostaseology and Palliative Care, Johannes Wesling Medical Center Minden, University Clinic for Hematology, University of Bochum, Bochum, Germany"
+   },
+   {
+    "name": "Haifa Kathrin Al-Ali",
+    "role": "Data discussion and manuscript editing",
+    "affiliation": "Krukenberg Cancer Center, University Hospital of Halle, Halle, Germany"
+   },
+   {
+    "name": "Jan-Niklas Eckardt",
+    "role": "Data discussion and manuscript editing",
+    "affiliation": "Department of Internal Medicine I, University Hospital Dresden, Dresden, Germany; Else-Kröner-Fresenius- Center for Digital Health, Dresden University of Technology, Dresden, Germany"
+   },
+   {
+    "name": "Michael Fiegl",
+    "role": "Data discussion and manuscript editing",
+    "affiliation": "Hämatologie Onkologie Germering, Germering, Germany"
+   },
+   {
+    "name": "Joachim Göthert",
+    "role": "Data discussion and manuscript editing",
+    "affiliation": "Department of Hematology and Stem Cell Transplantation, University Hospital Essen, Essen, Germany"
+   },
+   {
+    "name": "Kathleen Jentsch-Ullrich",
+    "role": "Data discussion and manuscript editing",
+    "affiliation": "Gemeinschaftspraxis Hämatologie und Onkologie, Magdeburg, Germany"
+   },
+   {
+    "name": "Steffen Koschmieder",
+    "role": "Data discussion and manuscript editing",
+    "affiliation": "Department of Hematology, Oncology, Hemostaseology, and Stem Cell Transplantation, Faculty of Medicine, RWTH Aachen University, Aachen, Germany; Center for Integrated Oncology Aachen Bonn Cologne Düsseldorf (CIO ABCD), Düsseldorf, Germany"
+   },
+   {
+    "name": "Hans Michael Kvasnicka",
+    "role": "Data discussion and manuscript editing",
+    "affiliation": "Fakultät für Gesundheit (Department für Humanmedizin), Pathologie, Universität Witten/Herdecke, Herdecke, Germany"
+   },
+   {
+    "name": "Andreas Reiter",
+    "role": "Data discussion and manuscript editing",
+    "affiliation": "Department of Hematology and Oncology, University Hospital Mannheim, Mannheim, Germany"
+   },
+   {
+    "name": "Burkhard Schmidt",
+    "role": "Data discussion and manuscript editing",
+    "affiliation": "Hämatologie und Onkologie München Pasing MVZ GmbH, München, Germany"
+   },
+   {
+    "name": "Florian H. Heidel",
+    "role": "Data discussion, manuscript writing, and manuscript editing",
+    "affiliation": "Hematology, Hemostasis, Oncology and Stem Cell Transplantation, Hannover Medical School (MHH), Hannover, Germany; Cellular Therapy Center (CTC), Hannover Medical School (MHH), Hannover, Germany; Leibniz Institute on Aging, Fritz-Lipmann-Institute, Jena, Germany; Hematology, Hemostasis, Oncology and Stem Cell Transplantation, Hannover Medical School (MHH), CarlNeuberg-Str. 1, D-30625 Hannover, Germany"
+   }
+  ],
+  "year": 2025,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Hematology",
+  "jurisdiction": "Germany",
+  "source_pages": null,
+  "quality_flags": [
+   "The document reports reclassification from overt myelofibrosis to pre-PMF as 42% (28/661); the stated percentage and fraction are inconsistent."
+  ],
+  "summary": "This expert-panel position paper addresses the diagnosis, differential diagnosis, risk assessment, and individualized treatment of pre-PMF using WHO and ICC criteria. It emphasizes integrating clinical findings, bone marrow histopathology, and molecular information to distinguish pre-PMF from ET, overt PMF, and other myeloid neoplasms. Management discussions cover observation, thrombosis prevention, cytoreduction, interferon therapy, selected use of JAK inhibitors for splenomegaly or symptoms, and consideration of allogeneic transplantation in patients with molecular high risk and disease progression. The panel also discusses diagnostic applications of artificial intelligence and the limitations of treatment evidence specific to pre-PMF.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "pre-fibrotic phase of primary myelofibrosis (pre-PMF)",
+   "Cytopenic pre-PMF",
+   "proliferative pre-PMF",
+   "essential thrombocythemia (ET)",
+   "overt primary myelofibrosis (PMF)",
+   "polycythemia vera (PV)",
+   "masked polycythemia vera",
+   "CMML (MDS/MPN overlap)",
+   "unclassified MPNs",
+   "blast-phase MPN (BP-MPN)",
+   "secondary acute myeloid leukemia (AML)"
+  ],
+  "care_settings": [],
+  "target_population": [
+   "Patients undergoing evaluation for suspected pre-PMF or differentiation from other MPN subtypes",
+   "Patients with pre-PMF across clinical and molecular risk categories",
+   "Patients with pre-PMF and low symptom burden",
+   "Patients with pre-PMF and thrombocytosis, leukocytosis, or increased thromboembolic risk",
+   "Patients with pre-PMF and splenomegaly or substantial symptoms",
+   "Patients with cytopenic pre-PMF",
+   "Younger patients with pre-PMF and a long life-expectancy",
+   "Patients with pre-PMF, molecular high risk, and evidence of clonal evolution or disease progression"
+  ],
+  "therapeutic_areas": [
+   "observation without active treatment",
+   "low-dose aspirin",
+   "cytoreductive therapies",
+   "hydroxyurea",
+   "anagrelide",
+   "Interferon alfa",
+   "Peg-IFN alfa 2a and 2b",
+   "Ropeginterferon-alpha",
+   "JAK inhibitors",
+   "ruxolitinib",
+   "fedratinib",
+   "pacritinib",
+   "momelotinib",
+   "allogeneic hematopoietic stem cell transplantation (allo-HSCT)",
+   "clinical trials",
+   "symptom-oriented therapy"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Bone marrow fibrosis",
+    "associated_therapies": [
+     "anagrelide"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Reports of anagrelide-induced marrow fibrosis, or at least its inability to prevent progression of BM fibrosis, raise concerns about its use, particularly in younger patients."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Cardiac adverse effects",
+    "associated_therapies": [
+     "anagrelide"
+    ],
+    "incidence": "Described as frequent.",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Cardiac adverse effects warrant caution when considering anagrelide, particularly for younger patients."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Skin cancers",
+    "associated_therapies": [
+     "JAK inhibitors"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Long-term adverse effects require critical consideration, particularly in young patients. Until evidence shows that early treatment prevents progression, JAK inhibitors should be used in pre-PMF only for a clear indication, such as splenomegaly or symptoms."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Complications of severe immunosuppression",
+    "associated_therapies": [
+     "JAK inhibitors"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Potential long-term complications require careful consideration, especially in young patients. In pre-PMF, treatment with JAK inhibitors should be restricted to clear indications, such as splenomegaly or symptoms, while evidence that early treatment prevents progression remains unavailable."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": "Prevention of thrombotic events",
+    "recommendation": "Low-dose aspirin may be prescribed to lower thrombotic risk, with particular relevance for patients who have previously experienced arterial or venous thrombosis.",
+    "target_population": "Patients with pre-PMF, particularly those with a history of arterial or venous thrombosis.",
+    "duration": null
+   },
+   {
+    "type": "Prevention of thromboembolic complications",
+    "recommendation": "A high risk of thromboembolic complications constitutes an indication for cytoreductive or symptom-oriented therapy. For intermediate-1 and intermediate-2 risk patients, treatment is generally guided by symptom severity or the need to prevent thromboembolic complications.",
+    "target_population": "Patients with pre-PMF at high thromboembolic risk, including intermediate-1 and intermediate-2 risk patients requiring prevention of thromboembolic complications.",
+    "duration": null
+   }
+  ],
+  "infection_management": []
+ },
+ "therapies_index": [
+  {
+   "name": "observation without active treatment",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "aspirin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Low-dose treatment may be used to lower thrombotic risk, particularly in patients with previous arterial or venous thrombosis.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "hydroxyurea",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "anagrelide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Reports of treatment-associated marrow fibrosis have raised concerns, particularly for younger patients.",
+    "Frequent cardiac adverse effects."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03",
+    "path_11",
+    "path_12"
+   ]
+  },
+  {
+   "name": "Interferon alfa",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03",
+    "path_04"
+   ]
+  },
+  {
+   "name": "Peg-IFN alfa 2a and 2b",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_04"
+   ]
+  },
+  {
+   "name": "Ropeginterferon-alpha",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_04"
+   ]
+  },
+  {
+   "name": "JAK inhibitors",
+   "type": "other",
+   "components": [],
+   "mechanism": "Inhibition of JAK.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Skin cancers and complications related to severe immunosuppression have been observed in JAK inhibitor studies, particularly with prolonged treatment."
+   ],
+   "monitoring": [
+    "Critically assess adverse effects during long-term treatment, especially in younger patients."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "ruxolitinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibition of JAK.",
+   "approved_indications": [
+    "Approved for myelofibrosis; the supporting COMFORT I and II studies preceded recognition of pre-PMF as a separate WHO category."
+   ],
+   "administration": "Clinical experience suggests that a minimum daily dose of 30 mg RUX may be necessary for a meaningful spleen response.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "fedratinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibition of JAK.",
+   "approved_indications": [
+    "Treatment of disease-associated splenomegaly or symptoms in adults with primary myelofibrosis or secondary myelofibrosis who have not received a JAK inhibitor or have previously received RUX. This indication can, in principle, encompass the prefibrotic phase."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05",
+    "path_07"
+   ]
+  },
+  {
+   "name": "pacritinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibition of JAK.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "momelotinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibition of JAK.",
+   "approved_indications": [
+    "Treatment of disease-associated splenomegaly or symptoms in adults with moderate to severe anemia and primary or secondary myelofibrosis who are treatment naive or have previously received RUX. This indication can, in principle, encompass the prefibrotic phase."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06",
+    "path_07"
+   ]
+  },
+  {
+   "name": "BMS-911,543",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "allogeneic hematopoietic stem cell transplantation",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Use highly sensitive assays to test for JAK2 V617F (sensitivity level<1%) and CALR and MPL (sensitivity level 1–3%). If testing is negative, consider investigating non-canonical JAK2 and MPL mutations.",
+   "context": "Molecular testing accompanying the ICC 2022 diagnostic criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Sensitive mutation testing supports identification of the molecular features required for diagnostic classification.",
+   "condition": "pre-PMF",
+   "source_heading": "ICC 2022 diagnostic criteria for pre-fibrotic myelofibrosis (Pre-PMF) [1]",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Always integrate clinical assessment, laboratory findings, genetic/molecular testing and BM histopathology when diagnosing pre-PMF.",
+   "context": "Diagnostic assessment and differentiation from other MPN subentities.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "An accurate diagnosis depends on considering these findings together rather than interpreting individual features in isolation.",
+   "condition": "pre-PMF",
+   "source_heading": "Review and discussion-based recommendations for the treatment of patients in pre-fibrotic phase of PMF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Consider expert review of BM pathology to improve diagnostic assessment and reduce misclassification of MPN subtypes, particularly pre-PMF.",
+   "context": "Reference pathology in suspected MPN.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The panel agrees that specialist pathological evaluation may help prevent diagnostic errors.",
+   "condition": "pre-PMF",
+   "source_heading": "Review and discussion-based recommendations for the treatment of patients in pre-fibrotic phase of PMF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Assess symptoms systematically with validated instruments such as MPN10 or MPN-SAF, and document them regularly.",
+   "context": "Initial and ongoing assessment of symptom burden.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Unstructured physician assessment may underestimate the range and severity of symptoms.",
+   "condition": "pre-PMF",
+   "source_heading": "Review and discussion-based recommendations for the treatment of patients in pre-fibrotic phase of PMF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Ensure communication between the clinician and pathologist, including the clinical and genetic findings and relevant minor diagnostic criteria, and take updated WHO criteria into account.",
+   "context": "Distinguishing pre-PMF from ET and other MPN subentities.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "BM appearances alone do not establish pre-PMF without the accompanying minor criteria.",
+   "condition": "pre-PMF",
+   "source_heading": "Relevant aspects of the panel discussion",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Do not assign a WHO diagnosis of pre-PMF without a minor criterion. Avoid premature diagnostic labeling; an early form of MPN may instead be described, with comments identifying pre-PMF or ET as possibilities and recommending timely reassessment.",
+   "context": "Patients with suggestive findings who do not fulfill the required minor diagnostic criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Patients without a minor criterion do not qualify as pre-PMF under the WHO classification.",
+   "condition": "pre-PMF",
+   "source_heading": "Relevant aspects of the panel discussion",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "In patients with monocytosis, incorporate molecular findings, particularly TET2, ASXL1, SRSF2 and SF3B1, into the diagnostic assessment rather than attributing the disease to pre-PMF on the basis of atypical megakaryocytes or JAK mutations.",
+   "context": "Differential diagnosis involving CMML and MDS/MPN overlap.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Monocytosis is more suggestive of MDS/MPN and is a prognostic marker, rather than a diagnostic criterion, in PMF.",
+   "condition": "pre-PMF",
+   "source_heading": "Relevant aspects of the panel discussion",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Do not determine the MPN subtype solely from the degree of BM fibrosis; use the overall diagnostic pattern and the WHO/ICC categorization to guide treatment.",
+   "context": "Classification of ET and pre-PMF when individual findings overlap.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Fibrosis grade is only one component of disease classification, and individual parameters may overlap between entities.",
+   "condition": "pre-PMF",
+   "source_heading": "Relevant aspects from the panel discussion",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Base treatment on clinical needs and risk factors. A high risk of thromboembolic complications or substantial symptom burden is an indication for cytoreductive or symptom-directed treatment, as in high-risk ET.",
+   "context": "Treatment goals in ET and pre-PMF.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The disease classification alone does not create different treatment goals for ET and pre-PMF.",
+   "condition": "pre-PMF",
+   "source_heading": "Relevant aspects from the panel discussion",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "For JAK2V617F VAFs of 10–20%, integrate BM histology and co-mutation findings, including CALR or MPL, into diagnostic classification and prognostic assessment.",
+   "context": "Differentiating ET from pre-PMF when VAF findings are intermediate.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "VAF requires interpretation alongside additional diagnostic findings to support accurate classification.",
+   "condition": "pre-PMF",
+   "source_heading": "Relevant aspects from the panel discussion",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Observation without active therapy is often recommended for low-risk pre-PMF with a low symptom burden, for example when risk is assessed using DIPSS or MIPSS70.",
+   "context": "Initial management of low-risk disease.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "These patients have a relatively favorable prognosis, and unnecessary treatment carries potential risks.",
+   "condition": "pre-PMF",
+   "source_heading": "3) What are therapeutic options and how does JAK-inhibitor therapy rank among therapies of pre-PMF? How do I treat pre-PMF?",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Low-dose aspirin may be prescribed to lower thrombotic risk, particularly in patients with previous arterial or venous thrombosis.",
+   "context": "Prevention of thrombotic events.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "pre-PMF",
+   "source_heading": "3) What are therapeutic options and how does JAK-inhibitor therapy rank among therapies of pre-PMF? How do I treat pre-PMF?",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Hydroxyurea is a commonly used first-line cytoreductive option for patients with thrombocytosis or leukocytosis.",
+   "context": "Selection of cytoreductive therapy.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "pre-PMF",
+   "source_heading": "3) What are therapeutic options and how does JAK-inhibitor therapy rank among therapies of pre-PMF? How do I treat pre-PMF?",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Interferon alfa is an alternative to hydroxyurea, particularly for younger patients with a long life-expectancy.",
+   "context": "Control of myeloproliferation.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "It is used to control myeloproliferation and has demonstrated efficacy against disease progression in MPN.",
+   "condition": "pre-PMF",
+   "source_heading": "3) What are therapeutic options and how does JAK-inhibitor therapy rank among therapies of pre-PMF? How do I treat pre-PMF?",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Participation in clinical trials may be an option, especially when standard therapies are ineffective or unsuitable.",
+   "context": "Treatment selection for patients with limited suitable standard options.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "pre-PMF",
+   "source_heading": "3) What are therapeutic options and how does JAK-inhibitor therapy rank among therapies of pre-PMF? How do I treat pre-PMF?",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "For intermediate-1 and intermediate-2 risk disease, generally guide treatment by symptom presence and severity or the need to prevent thromboembolic complications. High-risk patients may need more intensive management.",
+   "context": "Risk-adapted treatment selection.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "High-risk disease is associated with a poorer prognosis.",
+   "condition": "pre-PMF",
+   "source_heading": "3) What are therapeutic options and how does JAK-inhibitor therapy rank among therapies of pre-PMF? How do I treat pre-PMF?",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Consider allogeneic hematopoietic cell transplantation for patients with molecular high risk together with evidence of clonal evolution and disease progression.",
+   "context": "Management of molecularly high-risk, progressing disease.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "pre-PMF",
+   "source_heading": "3) What are therapeutic options and how does JAK-inhibitor therapy rank among therapies of pre-PMF? How do I treat pre-PMF?",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "JAK inhibitors, including RUX or fedratinib, may be considered in selected patients with pre-PMF, particularly those with splenomegaly and symptoms. Until early treatment is shown to prevent progression, restrict JAK-inhibitor therapy to patients with a clear indication, such as splenomegaly or symptoms.",
+   "context": "Role of JAK-inhibitor treatment in pre-PMF.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Evidence that JAK inhibitors alter progression in pre-PMF is lacking, and randomized trials confined to pre-PMF cohorts are unavailable.",
+   "condition": "pre-PMF",
+   "source_heading": "Relevant aspects of the panel discussion",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Critically evaluate the adverse effects of prolonged JAK-inhibitor therapy, particularly in younger patients.",
+   "context": "Long-term treatment decisions.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Although adverse effects were uncommon overall, studies with prolonged exposure have reported severe events, including skin cancers and complications of severe immunosuppression.",
+   "condition": "pre-PMF",
+   "source_heading": "Relevant aspects of the panel discussion",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "checklist",
+   "title": "WHO 2016 criteria for diagnosing pre-fibrotic myelofibrosis",
+   "source_heading": "WHO 2016 diagnostic criteria for pre-fibrotic myelofibrosis (Pre-PMF) [8]",
+   "data": {
+    "columns": [],
+    "rows": []
+   },
+   "description": "Major criteria: megakaryocytic proliferation with atypia, without reticulin fibrosis grade>1; increased age-adjusted BM cellularity, granulocytic proliferation and frequently reduced erythropoiesis. WHO criteria for BCR-ABL1+chronic myeloid leukemia, polycythemia vera, essential thrombocythemia, myelodysplastic syndromes or other myeloid neoplasms must not be fulfilled. Molecular evidence consists of JAK2, CALR, or MPL mutation; when these are absent, another clonal marker or absence of reactive marrow fibrosis is required. At least one minor criterion must be present: anemia unrelated to a comorbid condition, leukocytosis≥11×10^9/L, palpable splenomegaly, or serum lactate dehydrogenase (LDH) exceeding the upper normal limit.",
+   "summary": "This checklist combines the WHO 2016 morphological, exclusionary, molecular and minor clinical criteria for pre-PMF.",
+   "clinical_relevance": "It supports differentiation of pre-PMF from other myeloid neoplasms and requires clinical findings to be considered alongside BM morphology."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "checklist",
+   "title": "WHO 2022 criteria for diagnosing pre-fibrotic myelofibrosis",
+   "source_heading": "WHO 2022 diagnostic criteria for pre-fibrotic myelofibrosis (Pre-PMF) [2]",
+   "data": {
+    "columns": [],
+    "rows": []
+   },
+   "description": "Major criteria comprise megakaryocytic proliferation and atypia with reticulin fibrosis grade 0–1, increased age-adjusted BM cellularity, granulocytic proliferation and frequently reduced erythropoiesis. Diagnoses of BCR-ABL1+chronic myeloid leukemia, polycythemia vera, essential thrombocythemia, myelodysplastic syndromes and other myeloid neoplasms must be excluded. Clonal evidence consists of JAK2, CALR, or MPL mutation; alternatively, another clonal marker supporting a myeloid neoplasm or absence of reactive BM fibrosis is required. The additional clinical criteria listed are anemia unrelated to a comorbid condition, leukocytosis≥11×10^9/L, palpable splenomegaly, and serum lactate dehydrogenase (LDH) above the normal reference range. The panel emphasizes that WHO classification does not permit a pre-PMF diagnosis without a minor criterion.",
+   "summary": "This checklist presents the WHO 2022 diagnostic framework, which remains closely aligned with WHO 2016.",
+   "clinical_relevance": "It helps distinguish pre-PMF from related MPN and avoids assigning the diagnosis solely on the basis of marrow appearances."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "checklist",
+   "title": "ICC 2022 diagnostic criteria and qualifying notes for pre-fibrotic myelofibrosis",
+   "source_heading": "ICC 2022 diagnostic criteria for pre-fibrotic myelofibrosis (Pre-PMF) [1]",
+   "data": {
+    "columns": [],
+    "rows": []
+   },
+   "description": "Diagnosis requires all 3 major criteria plus at least 1 minor criterion confirmed in 2 consecutive determinations. Major criteria: BM biopsy demonstrating megakaryocytic proliferation and atypia, BM fibrosis grade<2, increased age-adjusted cellularity, granulocytic proliferation and frequently reduced erythropoiesis; JAK2, CALR, or MPL mutation, another clonal marker, or absence of reactive BM reticulin fibrosis; and failure to meet diagnostic criteria for BCR::ABL1-positive chronic myeloid leukemia, polycythemia vera, essential thrombocythemia, myelodysplastic syndromes or other myeloid neoplasms. Minor criteria are anemia unrelated to a comorbid condition, leukocytosis≥11×10e9/L, palpable splenomegaly and lactate dehydrogenase above the reference range. Morphological notes describe small to giant megakaryocytes with pronounced maturation abnormalities, including cloud-like, hypolobulated and hyperchromatic nuclei, and unusually large dense clusters, mostly>6 directly adjacent megakaryocytes. Highly sensitive assays are recommended for JAK2 V617F (sensitivity level<1%) and CALR and MPL (sensitivity level 1–3%); negative results should prompt consideration of non-canonical JAK2 and MPL mutation testing. Cytogenetics or sensitive NGS may identify another clonal marker; mutations in ASXL1, EZH2, IDH1, IDH2, SF3B1, SRSF2, and TET2 support clonality. Reactive minimal reticulin fibrosis (grade 1) may occur with infection, autoimmune or other chronic inflammatory conditions, hairy cell leukemia or another lymphoid neoplasm, metastatic malignancy, or toxic (chronic) myelopathies.",
+   "summary": "This checklist brings together the ICC 2022 major and minor criteria, confirmation requirement, and explanatory morphological and molecular notes.",
+   "clinical_relevance": "It specifies the diagnostic combination and repeat confirmation needed for pre-PMF, while highlighting sensitive mutation testing and alternative causes of minimal reticulin fibrosis."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Journal and article identification",
+   "source_heading": "Journal: 277 Article: 6191",
+   "data": {
+    "columns": [
+     "Journal: 277 Article: 6191"
+    ],
+    "rows": []
+   },
+   "description": "The table provides the journal and article identifiers.",
+   "summary": "This administrative table identifies Journal: 277 and Article: 6191.",
+   "clinical_relevance": null
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "table",
+   "title": "Editorial queries and resolution status",
+   "source_heading": "Journal: 277 Article: 6191",
+   "data": {
+    "columns": [
+     "AQ1: Confirmation or correction of the inserted city, author name and corresponding affiliation was requested; resolution status: yes. AQ2: Provision of 5-10 additional keywords was requested for the journal; resolution status: yes."
+    ],
+    "rows": []
+   },
+   "description": "The table records editorial requests concerning author and affiliation details and additional keywords, with both requests marked as resolved.",
+   "summary": "This administrative table documents resolved editorial queries rather than diagnostic or treatment guidance.",
+   "clinical_relevance": null
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": [
+   "Pre-PMF",
+   "Prefibrotic myelofibrosis",
+   "MPN",
+   "Myeloproliferative neoplasm",
+   "Targeted therapy"
+  ]
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "pre-PMF",
+   "setting": "first_line",
+   "patient_population": "Patients with low-risk disease, for example according to DIPSS or MIPSS70, and a low symptom burden.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Observation without active treatment is often recommended when both disease risk and symptom burden are low.",
+    "Base treatment decisions on clinical needs and individual risk factors rather than the disease label alone."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Observation",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Monitor patients without initiating active therapy when their favorable prognosis and limited symptoms do not justify the potential harms of unnecessary treatment.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Low-dose aspirin",
+     "evidence_level": null,
+     "summary": "May be prescribed to lower thrombotic risk.",
+     "conditions_for_use": "Particularly relevant when there is a history of arterial or venous thrombosis."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Clinical risk scores can overlook molecularly high-risk disease; genetic findings should also inform management.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "pre-PMF",
+   "setting": "first_line",
+   "patient_population": "Patients at increased risk of thromboembolic complications, including those with previous arterial or venous thrombosis.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Individualize management to reduce major cardiovascular and thrombotic events.",
+    "The IPSET score has been validated for thrombosis prediction in pre-PMF and can inform risk assessment.",
+    "A high risk of thromboembolic complications provides an indication for cytoreductive or symptom-oriented treatment."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Low-dose aspirin",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "May be used to reduce thrombotic events, with particular relevance in patients who have already experienced arterial or venous thrombosis.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document identifies thrombosis prevention as a principal treatment objective in pre-PMF.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "pre-PMF",
+   "setting": "first_line",
+   "patient_population": "Patients with thrombocytosis or leukocytosis requiring cytoreduction, including those with substantial symptoms or high thromboembolic risk.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Use clinical needs, symptom burden, and thromboembolic risk to determine whether cytoreduction is indicated.",
+    "Hydroxyurea is commonly used as the initial cytoreductive treatment for thrombocytosis or leukocytosis.",
+    "For intermediate-1 and intermediate-2 risk disease, treatment is generally determined by symptom presence and severity or the need to prevent thromboembolic complications."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Hydroxyurea",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Commonly used as first-line cytoreductive therapy to control elevated platelet or white blood cell counts.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Interferon alfa",
+     "evidence_level": null,
+     "summary": "An alternative cytoreductive approach for controlling myeloproliferation.",
+     "conditions_for_use": "Particularly relevant for younger patients with a long life-expectancy."
+    },
+    {
+     "name": "anagrelide",
+     "evidence_level": null,
+     "summary": "Used in clinical practice for pre-PMF accompanied by thrombocytosis.",
+     "conditions_for_use": "Its use raises concerns, particularly in younger patients, because of reports of marrow fibrosis or inability to prevent fibrosis progression and frequent cardiac adverse effects."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document describes anagrelide use in pre-PMF as clinical practice rather than a specific guideline recommendation for this entity. Higher-risk disease may require more intensive management.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "pre-PMF",
+   "setting": "first_line",
+   "patient_population": "Younger patients with a long life-expectancy who require control of myeloproliferation; younger patients with molecularly high-risk disease are also discussed.",
+   "biomarker_condition": "Ropeginterferon-alpha may be particularly beneficial in JAK2-mutated disease; JAK2V617F allele burden is an outcome discussed for Peg-IFN alfa 2a and 2b.",
+   "decision_rules": [
+    "Consider Interferon alfa as an alternative to hydroxyurea, particularly in younger patients with a long life-expectancy.",
+    "Ropeginterferon-alpha is described as a potential treatment option, with ongoing investigation in early/lower risk MF."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Interferon alfa",
+     "evidence_level": null,
+     "summary": "Can control myeloproliferation and has shown activity against disease progression in MPN.",
+     "conditions_for_use": "An alternative to hydroxyurea, particularly in younger patients with a long life-expectancy."
+    },
+    {
+     "name": "Peg-IFN alfa 2a and 2b",
+     "evidence_level": null,
+     "summary": "Described as promising treatments with reported reductions in JAK2V617F allele burden and improvement in progression-free survival. Data cited from Silver et al. and the Mayo Clinic support reduced thrombotic risk and delayed progression.",
+     "conditions_for_use": "Potentially relevant particularly for younger patients with molecularly high-risk disease."
+    },
+    {
+     "name": "Ropeginterferon-alpha",
+     "evidence_level": null,
+     "summary": "Described as a potential treatment option supported by recently published data, with clinical phase III evaluation in pre-PMF and ongoing trials in early/lower risk MF.",
+     "conditions_for_use": "May be particularly beneficial in JAK2-mutated disease."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document presents disease-modifying findings from cited studies and ongoing investigations, rather than a formally graded treatment preference.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "pre-PMF",
+   "setting": "first_line",
+   "patient_population": "Patients with symptomatic disease, particularly disease-related splenomegaly or systemic symptoms.",
+   "biomarker_condition": "RAS/CBL mutations may predict JAK inhibitor resistance. RAS/CBL1 or ASXL1 mutations are associated with impaired spleen response; ASXL1 or EZH2 mutations are associated with less favorable treatment outcomes.",
+   "decision_rules": [
+    "JAK-inhibitor treatment may be considered for symptomatic pre-PMF.",
+    "Restrict JAK-inhibitor use to a clear indication, such as splenomegaly or symptoms, while evidence that early treatment prevents progression remains unavailable.",
+    "In clinical practice, a minimum daily dose of 30 mg RUX may be needed for a meaningful spleen response.",
+    "Consider transfusion dependence before treatment, high DIPSS, and ASXL1 or EZH2 mutations when assessing the likelihood of treatment failure and overall survival."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "ruxolitinib",
+     "evidence_level": null,
+     "summary": "May be considered for clinically significant symptoms or splenomegaly. Cited studies associate initiation within two years of diagnosis with better outcomes in both low-grade and high-grade fibrosis.",
+     "conditions_for_use": "A clear symptom-related or spleen-related indication is required; the document does not support its use solely to prevent progression."
+    },
+    {
+     "name": "fedratinib",
+     "evidence_level": null,
+     "summary": "May be considered for disease-related splenomegaly or symptoms within its approval for adult patients with primary or secondary myelofibrosis who are JAK-inhibitor naive.",
+     "conditions_for_use": "The approved indication can in principle encompass pre-PMF, although defined pre-PMF cohorts have not been formally studied."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "JAK-inhibitors without a clear clinical indication",
+     "reason": "The panel limits treatment to a clear indication such as splenomegaly or symptoms because there is no evidence that early treatment prevents progression, and long-term adverse effects require particular scrutiny in younger patients."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Regularly",
+     "method": "Structured symptom assessment using MPN10 or MPN-SAF.",
+     "interpretation": "Validated questionnaires can reveal symptom burden that physician assessment alone may underestimate."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "A palpable spleen greater than 10 cm below the costal margin was associated with significantly impaired spleen response. The cited analysis reported significantly worse OS during JAK inhibitor treatment in patients with RAS/CBL1 mutations: 30 vs. 91 months. OS was associated with spleen response and its maintenance. Survival benefits cited from RUX studies and ERNEST concern overt PMF. The document emphasizes retrospective evidence and the absence of randomized trials restricted to pre-PMF. Long-term concerns include skin cancers and complications of severe immunosuppression.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "pre-PMF",
+   "setting": "first_line",
+   "patient_population": "Treatment-naive adults with moderate to severe anemia and disease-related splenomegaly or symptoms.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The approved momelotinib indication for primary or secondary myelofibrosis can in principle apply to the prefibrotic phase.",
+    "Consider JAK-inhibitor treatment only when there is a clear indication such as splenomegaly or symptoms."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "momelotinib",
+     "evidence_level": null,
+     "summary": "An approved option for disease-related splenomegaly or symptoms in treatment-naive adults with primary or secondary myelofibrosis and moderate to severe anemia; the document notes potential applicability to pre-PMF.",
+     "conditions_for_use": "Moderate to severe anemia accompanying disease-related splenomegaly or symptoms."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Defined pre-PMF cohorts have not been formally studied with second generation JAK-inhibitors. In a cited retrospective comparison, momelotinib produced better anemia responses than RUX; this was not presented as evidence from a dedicated pre-PMF trial.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "pre-PMF",
+   "setting": "second_line",
+   "patient_population": "Adults previously treated with RUX who have disease-related splenomegaly or symptoms; moderate to severe anemia is additionally required for the momelotinib indication described.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The fedratinib approval includes adults with primary or secondary myelofibrosis previously treated with RUX and disease-related splenomegaly or symptoms.",
+    "The momelotinib approval includes adults previously treated with RUX who have moderate to severe anemia and disease-related splenomegaly or symptoms.",
+    "Both approved indications can in principle encompass the prefibrotic phase."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "fedratinib",
+     "evidence_level": null,
+     "summary": "May be an option after RUX for disease-related splenomegaly or symptoms under its primary or secondary myelofibrosis indication.",
+     "conditions_for_use": "Adult patients previously treated with RUX who have disease-related splenomegaly or symptoms."
+    },
+    {
+     "name": "momelotinib",
+     "evidence_level": null,
+     "summary": "May be an option after RUX when moderate to severe anemia accompanies disease-related splenomegaly or symptoms.",
+     "conditions_for_use": "Adult patients previously treated with RUX who also have moderate to severe anemia."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document does not require RUX resistance or intolerance for the approved indications it describes. It notes that second generation JAK-inhibitors have not been formally evaluated in defined pre-PMF cohorts. A cited retrospective comparison found superior spleen response rates with fedratinib and better anemia responses with momelotinib than with RUX.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "pre-PMF",
+   "setting": "first_line",
+   "patient_population": "Patients with molecular high risk and signs of clonal evolution and disease progression; clinical and genetic/molecular high-risk factors also inform transplantation consideration.",
+   "biomarker_condition": "Molecular high risk with signs of clonal evolution and disease progression.",
+   "decision_rules": [
+    "Allogeneic hematopoietic cell transplantation should be considered in patients with molecular high risk and evidence of clonal evolution and disease progression.",
+    "High-risk patients may need more intensive management because of their poorer prognosis."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "allogeneic hematopoietic cell transplantation",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Should be considered when molecular high risk is accompanied by signs of clonal evolution and disease progression.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "pre-PMF",
+   "setting": "first_line",
+   "patient_population": "Patients for whom standard treatments are unsuitable.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Clinical trial participation may be an option, particularly when standard therapies are unsuitable."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Clinical trials",
+     "evidence_level": null,
+     "summary": "Participation may provide a treatment option when established approaches are not suitable.",
+     "conditions_for_use": "Standard treatments are unsuitable."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document identifies ongoing Ropeginterferon-alpha investigations in pre-PMF and early/lower risk MF without specifying trial eligibility criteria.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "pre-PMF",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients in whom standard treatments are ineffective.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Clinical trial participation may be an option when standard treatment is ineffective."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Clinical trials",
+     "evidence_level": null,
+     "summary": "May be considered when standard therapies fail to provide effective treatment.",
+     "conditions_for_use": "Standard treatment is ineffective."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "ET",
+   "setting": "first_line",
+   "patient_population": null,
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The document cites German MPN guidelines that list anagrelide as a 1st line option in ET."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "anagrelide",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Listed as a 1st line option for ET in the German MPN guidelines cited by the panel.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The panel raises concerns about anagrelide-related marrow fibrosis or inability to prevent marrow fibrosis progression and frequent cardiac adverse effects, especially in younger patients.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "ET",
+   "setting": "second_line",
+   "patient_population": null,
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The document cites German MPN guidelines that also list anagrelide as a 2nd line option in ET."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "anagrelide",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Listed as a 2nd line option for ET in the German MPN guidelines cited by the panel.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The panel raises concerns about anagrelide-related marrow fibrosis or inability to prevent marrow fibrosis progression and frequent cardiac adverse effects, especially in younger patients.",
+   "condition_ref": "cond_03"
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "pre-PMF",
+   "synonyms": [
+    "Prefibrotic myelofibrosis",
+    "pre-fibrotic myelofibrosis",
+    "prefibrotic phase of primary myelofibrosis",
+    "prePMF"
+   ],
+   "description": "A distinct MPN subentity recognized by WHO and ICC, with characteristic marrow morphology and clinical and molecular findings that distinguish it from ET and overt PMF. Diagnosis requires integration of clinical, laboratory, genetic and histopathological information rather than reliance on fibrosis grade alone.",
+   "epidemiology": "In a cited study, detailed clinical and histopathological review reclassified 16% (180/1071) of patients initially diagnosed with ET as pre-PMF.",
+   "clinical_presentation": "Presentations range from clinically silent disease to substantial symptom burden, cytopenias and high thrombotic risk. Findings may include fatigue, night sweats, bone pain, splenomegaly, mild anemia, leukocytosis, thrombocytosis and elevated LDH. Thrombosis and hemorrhage are important complications. Structured questionnaires identify symptoms in over 95% of patients, with fatigue affecting the vast majority at varying severity. Thrombotic risk is higher than in ET.",
+   "subtypes": [
+    {
+     "name": "Cytopenic pre-PMF",
+     "distinguishing_features": "Involvement of one or more lineages by anemia, thrombocytopenia or leukopenia, associated with adverse clinical and molecular findings and poorer outcomes."
+    },
+    {
+     "name": "proliferative pre-PMF",
+     "distinguishing_features": "The comparator subgroup in the cited cytopenic-phenotype study; overall survival was significantly longer than in cytopenic pre-PMF."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Integrated clinical evaluation",
+     "purpose": "Establish the MPN subtype through combined clinical, laboratory, molecular and pathological assessment.",
+     "when_indicated": "At diagnostic assessment of suspected pre-PMF.",
+     "interpretation": "Clinician–pathologist communication is essential. The pathologist needs the minor clinical criteria to establish pre-PMF rather than merely raise it as a possibility."
+    },
+    {
+     "test": "BM biopsy",
+     "purpose": "Assess cellularity, megakaryocyte morphology and distribution, hematopoietic lineages and reticulin fibrosis.",
+     "when_indicated": "For confirmation and differentiation from ET, PV, overt PMF and other myeloid neoplasms.",
+     "interpretation": "Typical findings comprise increased age-adjusted cellularity, granulocytic proliferation, often reduced erythropoiesis, and proliferating atypical megakaryocytes with reticulin fibrosis grade 0–1. The majority of megakaryocytes must be atypical. Abnormalities include hyperchromatic, hypolobulated or cloud-like nuclei, maturation defects and dense clustering. ICC describes clusters mostly>6 adjacent megakaryocytes; the panel considers clusters of 6 or more atypical and supportive of pre-PMF. Erythropoiesis may be dysplastic and left-shifted, with increased immature precursors."
+    },
+    {
+     "test": "Reference pathology",
+     "purpose": "Improve diagnostic accuracy and reduce MPN misclassification.",
+     "when_indicated": "Expert review may be useful in MPN assessment, particularly when pre-PMF is suspected.",
+     "interpretation": "Expert assessment may prevent diagnostic errors; fibrosis grade by itself does not define the MPN subtype."
+    },
+    {
+     "test": "Blood counts",
+     "purpose": "Evaluate anemia, leukocytosis, thrombocytosis, cytopenias and monocytosis.",
+     "when_indicated": "During diagnostic evaluation.",
+     "interpretation": "Anemia unexplained by a comorbid condition and leukocytosis≥11×10^9/L are WHO minor criteria. The ICC list expresses the leukocytosis criterion as ≥11×10e9/L. Monocytosis favors an MDS/MPN differential and is prognostic, not diagnostic, in PMF."
+    },
+    {
+     "test": "Serum lactate dehydrogenase (LDH)",
+     "purpose": "Assess a minor diagnostic criterion.",
+     "when_indicated": "During evaluation of suspected pre-PMF or an uncertain ET diagnosis.",
+     "interpretation": "An LDH result exceeding the laboratory reference range supports a minor criterion. Elevated LDH together with leukocytosis challenges an ET diagnosis when infection, hemolysis or smoking does not explain the findings."
+    },
+    {
+     "test": "Spleen palpation",
+     "purpose": "Identify splenomegaly as a clinical feature and minor diagnostic criterion.",
+     "when_indicated": "During clinical evaluation.",
+     "interpretation": "Palpable splenomegaly fulfills a minor criterion."
+    },
+    {
+     "test": "JAK2 V617F, CALR and MPL mutation testing",
+     "purpose": "Identify MPN driver mutations and support clonality.",
+     "when_indicated": "During diagnostic evaluation.",
+     "interpretation": "ICC recommends highly sensitive JAK2 V617F assays with sensitivity level<1% and CALR and MPL assays with sensitivity level 1–3%. Negative findings should prompt consideration of non-canonical JAK2 and MPL mutations."
+    },
+    {
+     "test": "Cytogenetics",
+     "purpose": "Identify another clonal marker and provide prognostic information.",
+     "when_indicated": "Particularly when the usual driver mutations are absent and when performing genetic risk assessment.",
+     "interpretation": "A clonal abnormality can support the clonal-marker criterion; karyotype information contributes to molecularly informed prognostic systems."
+    },
+    {
+     "test": "Sensitive NGS",
+     "purpose": "Detect additional clonal and prognostically relevant mutations.",
+     "when_indicated": "For assessment of clonality, high molecular risk and differential diagnosis.",
+     "interpretation": "Mutations in ASXL1, EZH2, IDH1, IDH2, SF3B1, SRSF2 and TET2 support a clonal myeloid disorder. Molecular findings must be integrated with morphology and clinical features, particularly when monocytosis raises an MDS/MPN differential."
+    },
+    {
+     "test": "JAK2V617F variant allele frequency (VAF)",
+     "purpose": "Assist distinction from ET.",
+     "when_indicated": "When evaluating a JAK2V617F-positive MPN with uncertain classification.",
+     "interpretation": "A cited study reports a significantly higher median VAF in pre-PMF, approximately 46%, than in ET, around 25%. A JAK2 VAF exceeding 50–60% at an apparent ET diagnosis should prompt reconsideration toward pre-PMF. With intermediate VAFs (10–20%), marrow morphology and co-mutations, including CALR or MPL, must be incorporated."
+    },
+    {
+     "test": "MPN10 or MPN-SAF",
+     "purpose": "Provide structured assessment of disease-related symptoms.",
+     "when_indicated": "At clinical assessment and regularly during follow-up.",
+     "interpretation": "Validated symptom scales are clearly recommended because physician assessment alone may underestimate the extent and complexity of symptoms."
+    },
+    {
+     "test": "Exclusion of alternative myeloid neoplasms",
+     "purpose": "Satisfy the diagnostic exclusion criterion.",
+     "when_indicated": "Before confirming pre-PMF.",
+     "interpretation": "Criteria for BCR-ABL1+chronic myeloid leukemia, PV, ET, myelodysplastic syndromes or other myeloid neoplasms must not be met. ICC uses the designation BCR::ABL1-positive chronic myeloid leukemia."
+    },
+    {
+     "test": "Assessment for reactive BM reticulin fibrosis",
+     "purpose": "Distinguish clonal disease from secondary causes of minimal marrow fibrosis.",
+     "when_indicated": "When assessing the clonal-marker alternative and interpreting minimal reticulin fibrosis.",
+     "interpretation": "Potential causes of grade 1 reactive fibrosis include infection, autoimmune or other chronic inflammatory disorders, hairy cell leukemia or another lymphoid neoplasm, metastatic malignancy and toxic (chronic) myelopathies."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2",
+     "technique": "Mutation testing",
+     "clinical_significance": "An MPN driver mutation that can satisfy the molecular major criterion. The document states a higher prevalence in pre-PMF than ET but presents the pair 50–60% versus 60–70% without a consistent assignment to the two entities."
+    },
+    {
+     "marker": "JAK2 V617F",
+     "technique": "Highly sensitive assay with sensitivity level<1%",
+     "clinical_significance": "Recommended by ICC for driver-mutation assessment."
+    },
+    {
+     "marker": "JAK2V617F",
+     "technique": "Variant allele frequency (VAF) assessment",
+     "clinical_significance": "Allelic burden can assist differentiation from ET. Cited data give median VAF approximately 46% in pre-PMF versus around 25% in ET. Peg-IFN alfa 2a and 2b have been reported to reduce the allele burden."
+    },
+    {
+     "marker": "CALR",
+     "technique": "Mutation assay with sensitivity level 1–3%",
+     "clinical_significance": "An MPN driver mutation that supports the molecular diagnostic criterion."
+    },
+    {
+     "marker": "MPL",
+     "technique": "Mutation assay with sensitivity level 1–3%",
+     "clinical_significance": "An MPN driver mutation that supports the molecular diagnostic criterion; non-canonical variants may be sought when initial testing is negative."
+    },
+    {
+     "marker": "ASXL1",
+     "technique": "Sensitive NGS",
+     "clinical_significance": "Supports clonality and belongs to the adverse molecular spectrum. In pre-PMF, it is associated with worse prognosis, including progression to overt myelofibrosis or AML and reduced survival. The panel also associates ASXL1 mutations with impaired spleen response and poorer JAK1/2 inhibitor treatment outcomes."
+    },
+    {
+     "marker": "SRSF2",
+     "technique": "Sensitive NGS",
+     "clinical_significance": "Supports clonality and is associated with adverse prognosis in pre-PMF. It also contributes to the differential diagnosis when monocytosis is present."
+    },
+    {
+     "marker": "EZH2",
+     "technique": "Sensitive NGS",
+     "clinical_significance": "Supports clonality and identifies adverse molecular features. EZH2 mutations are associated with poorer outcomes, including shorter time to treatment failure and worse OS during JAK1/2 inhibitor therapy."
+    },
+    {
+     "marker": "IDH1",
+     "technique": "Sensitive NGS",
+     "clinical_significance": "Supports the clonal nature of a myeloid disorder."
+    },
+    {
+     "marker": "IDH2",
+     "technique": "Sensitive NGS",
+     "clinical_significance": "Supports the clonal nature of a myeloid disorder."
+    },
+    {
+     "marker": "IDH1/2",
+     "technique": null,
+     "clinical_significance": "Included among mutations more frequent in pre-PMF than ET and associated with worse prognosis, fibrotic or leukemic progression and reduced overall survival."
+    },
+    {
+     "marker": "TP53",
+     "technique": null,
+     "clinical_significance": "Included among mutations more frequent in pre-PMF than ET and associated with adverse prognosis and disease progression."
+    },
+    {
+     "marker": "SF3B1",
+     "technique": "Sensitive NGS",
+     "clinical_significance": "Supports clonality and should be integrated into the differential diagnosis when monocytosis suggests an MDS/MPN."
+    },
+    {
+     "marker": "TET2",
+     "technique": "Sensitive NGS",
+     "clinical_significance": "Supports clonality; molecular interpretation is particularly important in the presence of monocytosis and a possible MDS/MPN."
+    },
+    {
+     "marker": "RAS/CBL",
+     "technique": null,
+     "clinical_significance": "May predict resistance to JAK inhibitor treatment."
+    },
+    {
+     "marker": "RAS/CBL1",
+     "technique": null,
+     "clinical_significance": "Associated in the panel discussion with significantly impaired spleen response and significantly worse OS during JAK inhibitor treatment; the reported OS comparison is 30 vs. 91 months."
+    }
+   ],
+   "staging": {
+    "system": "WHO 2016; WHO 2022; ICC 2022",
+    "definitions": [
+     {
+      "stage": "WHO 2016 pre-PMF",
+      "description": "The major criteria comprise atypical megakaryocytic proliferation without reticulin fibrosis grade>1, increased age-adjusted marrow cellularity with granulocytic proliferation and often reduced erythropoiesis; exclusion of specified alternative myeloid neoplasms; and JAK2, CALR or MPL mutation, another clonal marker or no evidence of reactive marrow fibrosis. At least one minor criterion is required: unexplained anemia, leukocytosis≥11×10^9/L, palpable splenomegaly or LDH above the upper normal limit."
+     },
+     {
+      "stage": "WHO 2022 pre-PMF",
+      "description": "The principal features remain atypical megakaryocytic proliferation with reticulin fibrosis grade 0–1, increased age-adjusted cellularity, granulocytic proliferation and often reduced erythropoiesis; exclusion of alternative myeloid neoplasms; and a driver mutation, another clonal marker or absence of reactive BM fibrosis. The listed minor features are anemia not explained by comorbidity, leukocytosis≥11×10^9/L, palpable splenomegaly and LDH above the reference range."
+     },
+     {
+      "stage": "ICC 2022 pre-PMF",
+      "description": "Requires all 3 major criteria and at least 1 minor criterion confirmed in 2 consecutive determinations. Major criteria are characteristic atypical megakaryocytic proliferation with BM fibrosis grade<2, increased age-adjusted cellularity, granulocytic proliferation and often reduced erythropoiesis; JAK2, CALR or MPL mutation, another clonal marker or absence of reactive reticulin fibrosis; and exclusion of the specified other myeloid neoplasms. Minor criteria are unexplained anemia, leukocytosis≥11×10e9/L, palpable splenomegaly and elevated LDH."
+     }
+    ],
+    "additional_rules": "The panel describes pre-PMF as BM fibrosis grade 0 or 1 on a scale of 0–3. Without a minor criterion, WHO-defined pre-PMF cannot be diagnosed; an unclassified or early MPN designation with timely reassessment is preferable to premature labeling. Fibrosis grade 1 does not establish overt PMF."
+   },
+   "prognostic_tools": [
+    {
+     "name": "IPSET",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "low-risk",
+       "criteria": "Low-risk category assigned by IPSET.",
+       "expected_outcome": "Cited studies report predicted overall thrombosis risk of 0.67% patients/year."
+      },
+      {
+       "group": "intermediate-risk",
+       "criteria": "Intermediate-risk category assigned by IPSET.",
+       "expected_outcome": "Cited studies report predicted overall thrombosis risk of 2.05% patients/year."
+      },
+      {
+       "group": "high-risk",
+       "criteria": "High-risk category assigned by IPSET.",
+       "expected_outcome": "Cited studies report predicted overall thrombosis risk of 2.95% patients/year."
+      }
+     ],
+     "interpretation": "Developed for ET and validated for thrombosis prediction in pre-PMF. It outperformed the conventional 2-tiered score and revised IPSET in cited pre-MF cohorts. Adding leukocytosis or adverse mutation profiles remains a proposal for prospective evaluation."
+    },
+    {
+     "name": "conventional 2-tiered score",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "A comparator thrombosis score that was inferior to IPSET in cited pre-MF cohorts."
+    },
+    {
+     "name": "revised IPSET",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Inferior to IPSET for thrombosis prediction in the cited pre-MF cohorts."
+    },
+    {
+     "name": "GIPSS",
+     "components": [
+      "Genetic mutations",
+      "Karyotype information"
+     ],
+     "risk_groups": [],
+     "interpretation": "A molecularly informed system discussed for assessment of progression risk. Incorporating genetic information may identify risk not captured by clinical scoring."
+    },
+    {
+     "name": "MIPSSv2",
+     "components": [
+      "Genetic mutations",
+      "Karyotype information"
+     ],
+     "risk_groups": [],
+     "interpretation": "Discussed as a modern system that integrates molecular and karyotype data to improve risk assessment."
+    },
+    {
+     "name": "IPSS",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "A cited study found that it separated risk categories in pre-PMF and overt PMF, although recalibration may be needed for pre-PMF."
+    },
+    {
+     "name": "DIPSS",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "low-risk",
+       "criteria": "Low-risk classification according to DIPSS.",
+       "expected_outcome": "With low symptom burden, observation without active treatment is often recommended."
+      }
+     ],
+     "interpretation": "Can be adapted from overt PMF, but may require recalibration for pre-PMF. High DIPSS is associated with poorer time to treatment failure and OS during JAK1/2 inhibitor therapy."
+    },
+    {
+     "name": "DIPSS-Plus",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "The document reports that approximately 40% of IPSS/DIPSS-Plus lower-risk patients have high molecular risk, illustrating potential discordance between clinical and molecular assessment."
+    },
+    {
+     "name": "MIPSS70",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "low-risk",
+       "criteria": "Low-risk classification according to MIPSS70.",
+       "expected_outcome": "Observation without active treatment is often recommended when symptom burden is low."
+      }
+     ],
+     "interpretation": "Listed as a risk-stratification option for pre-PMF management."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Symptoms should be documented regularly and systematically. Timely reassessment is recommended when an early MPN cannot yet be classified definitively.",
+    "recommended_tests": [
+     "Structured symptom assessment using MPN10 or MPN-SAF"
+    ],
+    "long_term_effects": [
+     "Progression to overt PMF",
+     "Progression to blast-phase MPN (BP-MPN) / secondary acute myeloid leukemia (AML)",
+     "Skin cancers and complications of severe immunosuppression reported during prolonged JAK inhibitor treatment"
+    ],
+    "survivorship_notes": "Progression is not inevitable, and the timing of increasing fibrosis is uncertain; no established bona fide predictive biomarker is available. Fibrotic progression may take years, sometimes 10–20 years. Detecting transformation is particularly relevant in younger patients. A cited comparison reported median OS of 14.7 years in pre-PMF versus 7.2 years in overt PMF. Another cited comparison reported pre-PMF OS of 76%, AML progression of 5.8% and fibrotic progression of 12.3%, versus 89%, 0.7% and 0.8% in ET, respectively."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "Cytopenic pre-PMF",
+   "synonyms": [],
+   "description": "A clinically distinct pre-PMF phenotype with cytopenia affecting one or more hematopoietic lineages.",
+   "epidemiology": null,
+   "clinical_presentation": "May present with anemia, thrombocytopenia or leukopenia. A cited study found more peripheral blood blasts, splenomegaly and constitutional symptoms than in the proliferative subgroup.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Blood counts and peripheral blood blast assessment",
+     "purpose": "Recognize the cytopenic phenotype and associated adverse findings.",
+     "when_indicated": "When evaluating pre-PMF with cytopenias.",
+     "interpretation": "One or more lineages may be affected; anemia and thrombocytopenia are particularly associated with progression to overt fibrotic myelofibrosis."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "ASXL1",
+     "technique": null,
+     "clinical_significance": "A cited study found enrichment of this adverse mutation in the cytopenic phenotype."
+    },
+    {
+     "marker": "U2AF1",
+     "technique": null,
+     "clinical_significance": "Included among high-risk molecular abnormalities enriched in cytopenic pre-PMF."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Progression to overt fibrotic myelofibrosis"
+    ],
+    "survivorship_notes": "The cited study associates this phenotype with significantly shorter overall survival than proliferative pre-PMF and a substantially greater risk of fibrotic progression, particularly with anemia and thrombocytopenia. Early recognition and individualized management are emphasized."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "essential thrombocythemia",
+   "synonyms": [
+    "ET",
+    "Essential Thrombocythemia"
+   ],
+   "description": "An MPN entity that can overlap clinically and molecularly with pre-PMF but has a different overall morphological pattern and generally a more indolent course.",
+   "epidemiology": null,
+   "clinical_presentation": "Symptoms and spleen size overlap with pre-PMF. In a cited comparison, palpable splenomegaly occurred in 16% of ET versus 23% of pre-PMF, and LDH was 296 versus 429 mU/mL, respectively.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "BM biopsy and histopathological review",
+     "purpose": "Differentiate true ET from pre-PMF and other MPNs.",
+     "when_indicated": "At diagnostic classification, especially with unexplained leukocytosis or elevated LDH.",
+     "interpretation": "The panel considers a hypercellular marrow inconsistent with classic ET, while concurrent inflammation must also be considered. Clusters of fewer than 6 megakaryocytes can occur in ET, but hypercellular marrow with small megakaryocyte clusters or megakaryocytes encircling adipocytes does not fit ET. A cited comparison found fibrosis grade 1 in 3% of ET versus 24% of pre-PMF."
+    },
+    {
+     "test": "Blood counts and LDH",
+     "purpose": "Identify findings that challenge an ET diagnosis.",
+     "when_indicated": "During initial assessment or diagnostic reconsideration.",
+     "interpretation": "Concurrent leukocytosis and elevated LDH without an explanation such as infection, hemolysis or smoking should raise concern about an ET classification."
+    },
+    {
+     "test": "JAK2V617F variant allele frequency (VAF)",
+     "purpose": "Support differential diagnosis with pre-PMF.",
+     "when_indicated": "In JAK2V617F-positive cases with uncertain classification.",
+     "interpretation": "A cited study reports median VAF around 25% in ET versus approximately 46% in pre-PMF. A JAK2 VAF exceeding 50–60% is concerning for an ET diagnosis. At intermediate VAFs (10–20%), marrow findings and co-mutations, including CALR or MPL, must be integrated."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2V617F",
+     "technique": "Variant allele frequency (VAF) assessment",
+     "clinical_significance": "Lower median allelic burden than pre-PMF in cited data; a high burden can prompt diagnostic reconsideration."
+    },
+    {
+     "marker": "CALR",
+     "technique": null,
+     "clinical_significance": "Mentioned as a co-mutation to incorporate with histology when interpreting intermediate JAK2 VAFs."
+    },
+    {
+     "marker": "MPL",
+     "technique": null,
+     "clinical_significance": "Mentioned as a co-mutation to incorporate with histology when interpreting intermediate JAK2 VAFs."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": "Classification should integrate the overall clinical, molecular and morphological pattern rather than fibrosis grade alone."
+   },
+   "prognostic_tools": [
+    {
+     "name": "IPSET",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Originally developed for ET and subsequently validated for predicting thrombosis in pre-PMF."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Progression to AML",
+     "Progression to the fibrotic phase of myelofibrosis"
+    ],
+    "survivorship_notes": "In the cited study, survival in true ET resembled that of the general population. ET versus pre-PMF outcomes were OS 89% versus 76%, AML progression 0.7% versus 5.8%, and fibrotic progression 0.8% versus 12.3%. Accurate differentiation changes prognosis and management."
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "overt PMF",
+   "synonyms": [
+    "overt-PMF",
+    "overt primary myelofibrosis",
+    "fibrotic phase of PMF"
+   ],
+   "description": "The overt or fibrotic phase of PMF, distinguished from pre-PMF by the integrated diagnostic pattern and degree of marrow fibrosis.",
+   "epidemiology": null,
+   "clinical_presentation": "Splenomegaly and systemic symptoms are clinically important manifestations addressed by JAK inhibitor therapy.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "BM biopsy with standardized fibrosis grading",
+     "purpose": "Separate overt PMF from pre-PMF.",
+     "when_indicated": "At diagnosis and when reviewing a potentially incorrect overt PMF classification.",
+     "interpretation": "BM fibrosis grade 1 does not meet the criteria for overt PMF. Misinterpretation of this grade can produce inappropriate prognostic and therapeutic decisions."
+    },
+    {
+     "test": "Molecular profiling",
+     "purpose": "Inform prognosis together with phenotype.",
+     "when_indicated": "During risk assessment.",
+     "interpretation": "A cited comparison found ASXL1 and EZH2 mutations more frequently in overt PMF than in pre-PMF and associated them with worse outcomes."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "ASXL1",
+     "technique": null,
+     "clinical_significance": "More frequent in overt PMF than pre-PMF in a cited study and associated with adverse outcomes."
+    },
+    {
+     "marker": "EZH2",
+     "technique": null,
+     "clinical_significance": "More frequent in overt PMF than pre-PMF in a cited study and associated with adverse outcomes."
+    }
+   ],
+   "staging": {
+    "system": "2016 WHO",
+    "definitions": [],
+    "additional_rules": "Fibrosis grade 1 should not be classified as overt PMF. The document reports reclassification from overt MF to pre-PMF as 42% (28/661); the stated percentage and fraction are inconsistent."
+   },
+   "prognostic_tools": [
+    {
+     "name": "DIPSS",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Separated risk categories in a cited comparison of pre-PMF and overt PMF."
+    },
+    {
+     "name": "IPSS",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Separated risk categories in a cited comparison of pre-PMF and overt PMF."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "A cited study reported median OS of 7.2 years in overt PMF versus 14.7 years in pre-PMF, with a similar direction of difference in leukemia-free survival."
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "polycythemia vera",
+   "synonyms": [
+    "PV",
+    "Polycythemia vera"
+   ],
+   "description": "An MPN considered in the differential diagnosis of pre-PMF and ET.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "masked polycythemia vera",
+     "distinguishing_features": "Subtle erythrocytosis or hemoglobin suppression from plasma volume expansion may obscure the diagnosis and lead to misclassification as ET or pre-PMF."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "BM histopathology",
+     "purpose": "Differentiate PV from pre-PMF and ET.",
+     "when_indicated": "During MPN classification.",
+     "interpretation": "PV may have a hypercellular marrow and hyperplastic erythropoiesis with abundant mature erythroid precursors, contrasting with the dysplastic, left-shifted erythropoiesis described in pre-PMF."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "masked polycythemia vera",
+   "synonyms": [
+    "masked PV"
+   ],
+   "description": "A PV variant in which the erythrocytosis can be subtle or hemoglobin can be suppressed by expansion of plasma volume, creating diagnostic overlap with ET and pre-PMF.",
+   "epidemiology": null,
+   "clinical_presentation": "May lack conspicuous erythrocytosis despite the underlying PV phenotype.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Integrated clinical, histopathological and molecular assessment",
+     "purpose": "Avoid misclassification as ET or pre-PMF.",
+     "when_indicated": "When a masked PV phenotype is possible.",
+     "interpretation": "Subtle erythrocytosis and plasma volume-related suppression of hemoglobin must be considered in the combined diagnostic assessment."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "CMML",
+   "synonyms": [],
+   "description": "An MDS/MPN overlap disorder that may be mistaken for pre-PMF, particularly when JAK mutations and atypical megakaryocytes are present.",
+   "epidemiology": null,
+   "clinical_presentation": "Monocytosis favors an MDS/MPN diagnosis rather than pre-PMF.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Blood count assessment for monocytosis",
+     "purpose": "Identify a finding that favors the MDS/MPN differential.",
+     "when_indicated": "When reconsidering an apparent pre-PMF diagnosis.",
+     "interpretation": "Monocytosis should prompt integration of the molecular findings rather than classification based on atypical megakaryocytes or JAK mutations alone."
+    },
+    {
+     "test": "Molecular analysis",
+     "purpose": "Support integrated distinction from pre-PMF.",
+     "when_indicated": "In patients with monocytosis.",
+     "interpretation": "Particular attention should be paid to TET2, ASXL1, SRSF2 and SF3B1."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK",
+     "technique": null,
+     "clinical_significance": "The presence of mutations can contribute to erroneous classification as pre-PMF and is not sufficient to establish that diagnosis."
+    },
+    {
+     "marker": "TET2",
+     "technique": null,
+     "clinical_significance": "Must be integrated into the diagnostic interpretation when monocytosis raises an MDS/MPN differential."
+    },
+    {
+     "marker": "ASXL1",
+     "technique": null,
+     "clinical_significance": "Must be integrated into the diagnostic interpretation when monocytosis raises an MDS/MPN differential."
+    },
+    {
+     "marker": "SRSF2",
+     "technique": null,
+     "clinical_significance": "Must be integrated into the diagnostic interpretation when monocytosis raises an MDS/MPN differential."
+    },
+    {
+     "marker": "SF3B1",
+     "technique": null,
+     "clinical_significance": "Must be integrated into the diagnostic interpretation when monocytosis raises an MDS/MPN differential."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "unclassified MPNs",
+   "synonyms": [],
+   "description": "A classification applicable to the few patients with an MPN pattern suggestive of pre-PMF who have none of its required minor criteria.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Integrated assessment of marrow findings and minor clinical criteria",
+     "purpose": "Avoid assigning a premature pre-PMF diagnosis.",
+     "when_indicated": "When marrow morphology suggests pre-PMF but no minor criterion is present.",
+     "interpretation": "Absence of a minor criterion precludes WHO-defined pre-PMF. The panel suggests that an early MPN designation can be accompanied by comments outlining pre-PMF or ET as possibilities."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": "WHO",
+    "definitions": [],
+    "additional_rules": "A pre-PMF diagnosis cannot be made without a minor criterion."
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Timely reassessment is recommended.",
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Diagnostic comments may identify pre-PMF and ET as possibilities to be reassessed according to subsequent clinical findings."
+   }
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "The prefibrotic phase of primary myelofibrosis (pre-PMF) is a separate myeloproliferative neoplasm (MPN) subentity acknowledged by the World Health Organization (WHO) and International Consensus Classification (ICC). Its morphological, clinical, and molecular characteristics distinguish it from essential thrombocythemia (ET) and overt myelofibrosis (overt-PMF). Diagnosis combines bone marrow histology, mutation testing, and exclusion of alternative myeloid neoplasms. Overlapping phenotypes and presentations ranging from no symptoms to severe cytopenias and high thrombotic risk make misclassification a substantial problem. Management seeks to relieve symptoms, decrease thromboembolic events, and prevent progression. Observation or low-dose aspirin often benefits low-risk patients; symptomatic or high-risk patients may receive cytoreduction with hydroxyurea or interferon-alpha. JAK inhibitors such as ruxolitinib appear promising for splenomegaly and systemic symptoms, but their place in pre-PMF needs further study. Artificial intelligence is improving the precision of bone marrow histopathological assessment and may support more accurate classification and individualized therapy. This position paper brings together a German expert panel's discussion and emphasizes multidisciplinary cooperation, use of updated WHO/ICC diagnostic criteria, and personalized management to improve outcomes and quality of life."
+  },
+  {
+   "heading": "Introduction",
+   "content": "The prefibrotic phase of primary myelofibrosis (prePMF) is classified separately within Myeloproliferative Neoplasms (MPN), distinct from Essential Thrombocythemia (ET), early Polycythemia vera (PV), and overt or fibrotic PMF, using criteria established by WHO and ICC [1, 2]. Variation in bone marrow (BM) morphology and inadequate integration of clinical and molecular information frequently cause diagnostic errors [3]. Clinical heterogeneity produces diverse management approaches. Problems include fatigue, night sweats, thrombosis, hemorrhage, cytopenias, and, less frequently, progression to overt PMF or blast-phase MPN (BP-MPN) / secondary acute myeloid leukemia (AML). Correct diagnosis depends on combining clinical, laboratory, genetic, and pathological findings. Frequent misdiagnosis or misclassification makes multidisciplinary assessment and close adherence to WHO/ICC criteria particularly important. No prognostic tools have been developed specifically for pre-PMF, although scores designed for overt disease can be adapted. Compared with ET, pre-PMF carries higher thrombotic risk, and individual patients may develop more advanced disease [4]. Management includes close monitoring, cytoreduction, symptom-directed treatment, and consideration of allogeneic hematopoietic stem cell transplantation (allo-HSCT) when clinical and genetic/molecular high-risk factors are present. Further genetic profiling may improve diagnosis, prognosis, differentiation from other MPN subtypes, and treatment selection. Artificial intelligence (AI) and deep learning (DL) have substantially advanced BM histology assessment [5–7]. Neural networks and support vector machines are increasingly used to detect, recognize, and classify cells, providing image characterization and automatic feature learning. AI can automate detection, segmentation, identification, classification, enumeration, and diagnosis during BM morphology assessment. End-to-end deep learning systems have achieved high accuracy in BM cell detection and classification, supporting rapid and precise diagnosis. Digitized histological slides also permit AI-based pathology applications that may identify subtle phenotypic differences and make diagnosis more objective."
+  },
+  {
+   "heading": "Diagnostic criteria and terminology",
+   "content": "The 2016 WHO classification established pre-PMF as a distinct MPN subentity. This change created challenges in distinguishing it accurately from other MPNs, especially ET and overt PMF and, to a lesser degree, PV. Applying the 2016 WHO criteria is difficult because these entities share clinical, hematological, and molecular features. Accurate classification requires integrated morphological, immunophenotypic, genetic, and cytogenetic assessment. Further refinement of the criteria and greater recognition of the distinguishing characteristics of pre-PMF are essential to improve diagnostic accuracy and outcomes. The 2016 and 2022 WHO criteria and the ICC criteria are broadly alike, with only small differences."
+  },
+  {
+   "heading": "WHO 2016 diagnostic criteria for pre-fibrotic myelofibrosis (Pre-PMF) [8]",
+   "content": "Major criteria cover megakaryocyte morphology, exclusion of alternative myeloid malignancies, and evidence of clonality. The first requires megakaryocyte proliferation and atypia without reticulin fibrosis grade>1, together with increased age-adjusted BM cellularity, granulocytic proliferation, and often reduced erythropoiesis. The second requires that WHO criteria are not fulfilled for BCR-ABL1+chronic myeloid leukemia, polycythemia vera, essential thrombocythemia, myelodysplastic syndromes, or other myeloid neoplasms. The third concerns a JAK2, CALR, or MPL mutation; if these mutations are absent, another clonal marker or lack of evidence for reactive marrow fibrosis is required. At least one minor criterion must be present: anemia unrelated to a comorbid condition; leukocytosis≥11×10^9/L; a palpable spleen; or serum lactate dehydrogenase (LDH) above the upper normal limit."
+  },
+  {
+   "heading": "WHO 2022 diagnostic criteria for pre-fibrotic myelofibrosis (Pre-PMF) [2]",
+   "content": "Major morphological criteria comprise megakaryocyte proliferation and atypia without significant reticulin fibrosis, corresponding to reticulin fibrosis grade 0–1, together with increased age-adjusted BM cellularity, granulocytic proliferation, and frequently diminished erythropoiesis. Diagnoses including BCR-ABL1+chronic myeloid leukemia, polycythemia vera, essential thrombocythemia, myelodysplastic syndromes, and other myeloid neoplasms must be excluded. Clonal evidence consists of a JAK2, CALR, or MPL mutation; when these are absent, another clonal marker supporting a myeloid neoplasm or the absence of reactive BM fibrosis can meet this component. Additional listed criteria are anemia not explained by a comorbid condition, leukocytosis≥11×10^9/L, palpable splenomegaly, and serum LDH above the normal reference range. Both WHO editions emphasize a combined assessment of BM histology, exclusion of other conditions, and specific genetic mutations. Their largely unchanged criteria identify the characteristic pattern of pre-PMF and separate it from related MPN."
+  },
+  {
+   "heading": "ICC 2022 diagnostic criteria for pre-fibrotic myelofibrosis (Pre-PMF) [1]",
+   "content": "The first major criterion is a BM biopsy demonstrating megakaryocytic proliferation and atypia, BM fibrosis grade<2, increased age-adjusted cellularity, granulocytic proliferation, and often reduced erythropoiesis. The second is a JAK2, CALR, or MPL mutation, another clonal marker, or absence of reactive BM reticulin fibrosis. The third requires that criteria for BCR::ABL1-positive chronic myeloid leukemia, polycythemia vera, essential thrombocythemia, myelodysplastic syndromes, or other myeloid neoplasms are not fulfilled. Minor criteria are anemia unrelated to a comorbid condition, leukocytosis≥11×10e9/L, palpable splenomegaly, and LDH above the reference range. Diagnosis requires all 3 major criteria and at least 1 minor criterion, with confirmation in 2 consecutive determinations. Megakaryocytes in pre-PMF and overt PMF generally show more pronounced atypia than in any other MPN-subtype. They range from small to giant forms, with severe maturation abnormalities predominating, including cloud-like, hypolobulated, and hyperchromatic nuclei. Abnormally large, dense clusters, mostly>6 megakaryocytes immediately adjacent to one another, are characteristic. Highly sensitive assays are recommended for JAK2 V617F, with sensitivity level<1%, and for CALR and MPL, with sensitivity level 1–3%. Negative results should prompt consideration of non-canonical JAK2 and MPL mutation testing. Other clonal markers can be assessed through cytogenetics or sensitive NGS techniques. Myeloid neoplasm-associated mutations, including ASXL1, EZH2, IDH1, IDH2, SF3B1, SRSF2, and TET2, support clonality. Reactive minimal reticulin fibrosis, grade 1, may arise with infection, autoimmune disease, other chronic inflammatory conditions, hairy cell leukemia or another lymphoid neoplasm, metastatic malignancy, or toxic (chronic) myelopathies."
+  },
+  {
+   "heading": "1) How do we define and diagnose pre-PMF? What are the clinical characteristics of pre-PMF and how do they separate from other subentities of MPN?",
+   "content": "Pre-PMF is an MPN subentity with increased BM cellularity, relatively reduced erythropoiesis, and dysplastic, clustered megakaryopoiesis, with absent or minimal myelofibrosis: BM fibrosis grade 0 or 1 on a scale of 0–3. Diagnosis should always integrate clinical examination, laboratory testing, genetic/molecular analysis, and BM histopathology; none can be considered successfully in isolation. The panel agrees that expert review through reference pathology may reduce misdiagnosis and improve assessment of all MPN subtypes, especially pre-PMF. Typical laboratory abnormalities include increased white blood cells, platelets, and LDH. BM biopsy is the main diagnostic confirmation, showing hypercellularity, atypical megakaryocyte proliferation, and reticulin fibrosis grade 0–1. Patients commonly have fatigue, night sweats, bone pain, other symptoms, splenomegaly, and mild anemia [3]. Structured symptom assessment with validated instruments such as MPN10 or MPN-SAF is clearly recommended because clinician assessment may underestimate the complexity of symptoms [9, 10]. Genetic testing is essential to identify the MPN driver mutations JAK2, CALR, and MPL. Other somatic mutations, including high-risk mutations, also matter [11, 12] and may help distinguish pre-PMF from MPNs such as ET. Under WHO 2016 and 2022 and ICC 2022 criteria, the characteristic BM abnormalities must coexist with exclusion of other hematological neoplasms."
+  },
+  {
+   "heading": "Relevant aspects of the panel discussion",
+   "content": "An ET diagnosis is problematic when both LDH and leukocytes are elevated without an explanation such as infection, hemolysis, or smoking. The frequently hypercellular BM in such patients is inconsistent with classic ET, although concomitant inflammation can also cause marrow hyperplasia. Without information about minor criteria, a pathologist can suggest pre-PMF but cannot establish it. Clinicians should communicate the clinical and genetic characteristics relevant to WHO-defined pre-PMF and ET, including WBC, LDH, palpable splenomegaly, and fibrosis grade. Clinician–pathologist communication is essential, and updated WHO criteria should be considered [13]. WHO and ICC use similar major and minor criteria, including anemia, leukocytosis, palpable splenomegaly, and LDH. Some patients have only one minor criterion. Only few have none; these fall into unclassified MPNs rather than pre-PMF. WHO classification does not permit a pre-PMF diagnosis without a minor criterion. Premature labeling should be avoided. An early form of MPN can instead be diagnosed, with comments identifying possible pre-PMF or ET, clinically supported differential diagnoses, and a recommendation for timely reassessment. LDH is among the more important pre-PMF parameters. Morphologically, pre-PMF differs from other MPN subentities. The panel states that hypercellular BM does not fit ET, but does fit PV. Most megakaryocytes must be atypical for pre-PMF, with abnormalities such as hyperchromasia, condensed nuclei, MDS-like forms, and altered histotopography with grouping. Loose groups can occur, but clustering favors pre-PMF. Clusters of 6 or more megakaryocytes are considered atypical and more suggestive of pre-PMF [1]; clusters of fewer than 6 can occur in ET. Hypercellular BM with small megakaryocyte clusters cannot be classified as ET, and megakaryocytes encircling adipocytes are also inconsistent with ET. Erythropoiesis in pre-PMF is generally dysplastic and left-shifted, often with more immature erythroid precursors, reflecting ineffective hematopoiesis. PV instead shows hyperplastic erythropoiesis with abundant mature erythroid precursors. CMML, an MDS/MPN overlap condition, has frequently been mistaken for pre-PMF, particularly when JAK mutations and atypical megakaryocytes lead to an MPN interpretation. Monocytosis requires integration of molecular results, especially TET2, ASXL1, SRSF2, and SF3B1, because it favors MDS/MPN rather than pre-PMF [14–16]. In PMF, monocytosis is prognostic, not diagnostic. Progression to overt PMF is not inevitable. Pre-PMF is a distinct MPN subgroup with clinical and genetic differences from ET and overt PMF [17]. Many patients nevertheless progress, but the timing of higher-grade fibrosis is uncertain, and no bona fide biomarkers have been established. Fibrotic progression can take years, sometimes 10–20 years. Recognition is particularly important in younger patients so that transformation is not missed, especially in relation to the probability of transition to overt PMF, blast phase, and death [18]."
+  },
+  {
+   "heading": "2) Are ET and pre-PMF clearly distinguishable entities or rather part of a continuous spectrum?",
+   "content": "A cited study emphasizes that accurate morphological distinction between ET and pre-PMF has major consequences for outcomes [19]. Overt PMF is often incorrectly diagnosed because fibrosis grades are misinterpreted: BM fibrosis grade 1 does not meet overt PMF criteria, yet pathology reports frequently label it as overt disease. Such errors can lead to inappropriate prognostic assessment and therapy, supporting standardized, precise histological evaluation. Masked PV, characterized by subtle erythrocytosis or hemoglobin suppression from plasma volume expansion, is also frequently mistaken for ET or pre-PMF; classification requires combined clinical, histopathological, and molecular information. Detailed histopathological review reclassified many presumed ET cases as pre-PMF. Reclassified patients had worse overall survival than true ET patients. The study found survival in true ET comparable to that of the general population, whereas mortality risk was significantly higher in pre-PMF. Applying strict 2016 WHO criteria reclassified 16% as pre-PMF. For ET versus pre-PMF, respectively, reported overall survival (OS) was 89% versus 76%, progression to AML was 0.7% versus 5.8%, and progression to fibrotic-phase myelofibrosis was 0.8% versus 12.3%. Corresponding diagnostic differences were LDH 296 versus 429 mU/mL, palpable splenomegaly 16% versus 23%, and fibrosis grade 1 in 3% versus 24%. A subsequent chart review of 960 MPN patients documented real-world diagnostic inaccuracies [3]. Among patients diagnosed with ET who met at least one minor WHO criterion for primary myelofibrosis, 39.8% had no histopathological BM examination at diagnosis. Among patients classified as MF, including pre-MF, 63.4% lacked early prognostic risk assessment. More than 50% of patients classified as myelofibrosis had features consistent with the prefibrotic phase. Frequent cytoreductive treatment supported this observation because it is more commonly indicated and used during early proliferative MF. Physicians in that study tended to treat pre-MF more aggressively because of its greater risk of overt MF and blast-phase/secondary AML transformation. ET generally followed a more indolent course and received less intensive treatment. Treatment patterns differed substantially: pre-PMF patients more often received cytoreduction, including hydroxyurea, and needed closer monitoring than patients with true ET. IPSET, originally developed for ET, has been validated for thrombosis prediction in pre-PMF [20]. Studies reported overall thrombosis risks of 0.67%, 2.05%, and 2.95% patients/year in the low-, intermediate-, and high-risk IPSET categories, respectively. In pre-MF cohorts, IPSET performed better than the conventional 2-tiered score and revised IPSET, supporting individualized prevention of major cardiovascular events. Prospective studies could assess whether adding leukocytosis and/or adverse mutation profiles improves IPSET further. Driver mutation patterns are broadly similar between ET and pre-MF, but JAK2 mutations are described as slightly more prevalent in pre-PMF: 50–60% in ET versus 60–70% in pre-PMF [21]. High-Risk Mutations (HMRs) are relatively uncommon in ET compared with pre-MF; when present, they may indicate greater progression risk and potentially worse prognosis. Their lower frequency in ET is consistent with its generally more indolent behavior. ASXL1, SRSF2, EZH2, IDH1/2, and TP53 mutations are significantly more frequent in pre-PMF and are associated with worse prognosis, including more progression to overt myelofibrosis or AML and shorter overall survival [11, 19, 22–24]. Several progression-risk scores exist, each with strengths and limitations. GIPSS, MIPSSv2, and extensive MPN genomic landscape analyses [11] emphasize mutations and karyotype. Including molecular information improves risk assessment and understanding of progression [25]. This is particularly relevant because clinically low- or intermediate-risk prePMF can still be molecularly high risk [12, 26]. Approximately 40% of IPSS/DIPSS-Plus lower-risk patients are classified as high molecular risk [27]."
+  },
+  {
+   "heading": "Relevant aspects from the panel discussion",
+   "content": "Symptoms and spleen size lie on a continuum, as do ET and pre-PMF. Over 95% of patients report symptoms when questionnaires are used for structured assessment. Patients disclose symptoms when given enough time and structured forms. The vast majority have fatigue, although severity varies greatly. Regular, structured documentation with validated scales is important because significantly more patients report symptoms than clinicians perceive, and this discrepancy remains unnoticed without systematic assessment. Fibrosis grade alone cannot establish an MPN subtype; it is only one parameter, and classification represents the best available approximation to clinical problems. ET and pre-PMF are biologically closely related, but their definitions cannot currently be improved. Individual features overlap, whereas the overall patterns differ. Sometimes a prolonged disease course is needed before pre-PMF can be separated from ET. Genetic information may eventually explain morphology and phenotype. WHO/ICC categorization is currently necessary to guide therapy, although future predictive molecular and clinical biomarkers may permit phenotype-agnostic treatment. Classification alone does not create different treatment goals for ET and pre-PMF. High thromboembolic risk or substantial symptoms indicate cytoreductive or symptom-directed therapy, similarly to high-risk ET. Clinical needs and risk factors should guide care. Drug labels and guidelines permit treatment within approved indications and beyond them, but most approvals preceded separation of PMF into prefibrotic and overt phases. Certain subgroups may therefore have been inadequately represented in the original trials. MPN share genomic mechanisms with similar functional effects [28], providing common therapeutic targets and opportunities for future personalized treatment. Detailed clinical and histopathological reassessment in a cited study reclassified 16% (180/1071) of initially diagnosed ET as pre-PMF [19]. The different clinical courses and prognoses make careful use of BM morphology and minor clinical features important for classification and management. Another cited report is described as reclassifying 42% (28/661) of initially diagnosed overt MF as pre-PMF under updated WHO criteria [26]. The percentage and patient fraction are inconsistent as presented in the document. The finding illustrates clinical and morphological overlap, especially early in disease, and the importance of BM histopathology and accurate diagnostic frameworks because prognosis and therapy differ. Intra- and interprofessional reproducibility is low, at 53–88%. JAK2V617F variant allele frequency (VAF) helps distinguish ET from pre-PMF. Median JAK2 VAF is around 25% in ET, compared with a significantly higher median of approximately 46% in pre-PMF. A JAK2 VAF exceeding 50–60% at an ET diagnosis should raise concern and often prompts reconsideration toward pre-PMF. For intermediate VAFs of 10–20%, BM histology and co-mutations, including CALR or MPL, must be integrated into classification and prognostic assessment [29]. Cytopenic pre-PMF is a distinct phenotype involving one or more lineages, with anemia, thrombocytopenia, or leukopenia. Compared with proliferative pre-PMF, these patients more often have increased peripheral blood blasts, splenomegaly, constitutional symptoms, and molecular abnormalities, including ASXL1, U2AF1, and other high molecular risk genes. Overall survival is significantly shorter. Progression to overt fibrotic myelofibrosis is substantially more likely, especially with anemia and thrombocytopenia, supporting early recognition and tailored management [30]. Recent data suggest substantial therapeutic potential for early ruxolitinib (RUX), with clinical benefits regardless of fibrosis grade [31]. Patients with low-grade fibrosis (LGF) had better spleen responses, overall survival, and progression-free survival than those with high-grade fibrosis (HGF). Starting RUX within two years of diagnosis was associated with markedly better outcomes in both LGF and HGF, supporting the progressive nature of disease and timely intervention. The cited findings also describe manageable RUX safety, including in advanced disease, and emphasize accurate staging and early treatment. A study using 2016 WHO criteria reported major survival and disease-characteristic differences between pre-PMF and overt PMF [26]. Median OS was 14.7 years in prePMF versus 7.2 years in overt PMF, with a similar pattern for leukemia-free survival (LFS). ASXL1 and EZH2 were more frequent in overt PMF and associated with worse outcomes, supporting molecular risk profiling. DIPSS and IPSS distinguished risk groups effectively but may need recalibration for pre-PMF. These observations support a continuum between pre-PMF and overt PMF and integration of phenotype with genotype for diagnosis and prognosis. The study also reported significantly higher JAK2V617F allelic burden, or VAF, in pre-PMF than ET, consistent with a more advanced myeloproliferative phenotype, aiding differential diagnosis and illustrating progression of clonal hematopoiesis from ET to pre-PMF."
+  },
+  {
+   "heading": "3) What are therapeutic options and how does JAK-inhibitor therapy rank among therapies of pre-PMF? How do I treat pre-PMF?",
+   "content": "Observation without active therapy is often recommended for low-risk pre-PMF, for example by DIPSS- or MIPSS70-scoring, when symptom burden is low. This reflects relatively favorable prognosis and the risks of unnecessary treatment. Low-dose aspirin may be used to reduce thrombosis risk, particularly in patients with previous arterial or venous thrombosis. Hydroxyurea is commonly the first-line cytoreductive treatment for thrombocytosis or leukocytosis. German MPN guidelines recommend anagrelide as a 1st or 2nd line option for ET [32], and clinical practice also uses it for pre-PMF with thrombocytosis [3]. However, reports of anagrelide-induced marrow fibrosis [28], or at least failure to prevent BM fibrosis progression, together with frequent cardiac adverse effects, raise concerns, particularly in younger patients. Interferon alfa is an alternative to hydroxyurea, especially for younger people with long life expectancy. It controls myeloproliferation and has shown efficacy against disease progression in MPN [33]. Ropeginterferon-alpha is being evaluated in clinical phase III trials in ET [34] and pre-PMF [35]. JAK inhibitors, including RUX and fedratinib, are approved for myelofibrosis and may be considered in selected pre-PMF, especially with splenomegaly and symptoms. Clinical trials may be an option, particularly when standard treatments are ineffective or unsuitable. Risk stratification commonly guides management. In intermediate-1 and intermediate-2 risk disease, treatment usually depends on symptom presence and severity or the need to prevent thromboembolic complications. High-risk patients may need more intensive care because prognosis is poorer [36]. Allogeneic hematopoietic cell transplantation should be considered when molecular high risk coexists with evidence of clonal evolution and disease progression."
+  },
+  {
+   "heading": "Relevant aspects of the panel discussion",
+   "content": "JAK inhibitors such as ruxolitinib effectively treat manifestations such as splenomegaly in overt PMF, but their role in pre-PMF is limited, where principal goals are thrombosis prevention and disease modification. Evidence supporting an effect on progression is lacking, creating a need for alternative targeted approaches. JAK-inhibitor treatment may be considered for symptomatic pre-PMF. RUX studies [37–40] and prospective real-world findings from ERNEST [41] indicate an OS benefit in overt PMF. Earlier RUX use may provide greater benefit [31]. RAS/CBL mutations may predict JAK inhibitor resistance [42], and spleens in low-fibrosis disease respond better to early RUX [31]. Clinical experience suggests that a minimum daily dose of 30 mg RUX may be necessary for a meaningful spleen response. Spleen response was significantly impaired with RAS/CBL1 or ASXL1 mutations, or a palpable spleen extending greater than 10 cm below the costal margin. During JAK inhibitor treatment, OS was significantly worse with RAS/CBL1 mutations: 30 vs. 91 months for patients with versus without these mutations. OS correlates with both achievement and maintenance of spleen response. Early RUX offers comparable benefit in low- and high-fibrosis groups, and both fare better when treatment starts early [31]. Transfusion dependence before JAK-inhibitor initiation, high DIPSS, and ASXL1 or EZH2 mutations adversely affect time to treatment failure and OS with JAK1/2 inhibitors [43]. Second generation agents fedratinib, pacritinib, and momelotinib have not formally been studied in specifically defined pre-PMF cohorts. Nevertheless, trials and retrospective cohorts variably included prefibrotic myelofibrosis because of clinical heterogeneity. In a retrospective comparison of trial participants receiving momelotinib, RUX, fedratinib, or BMS-911,543, fedratinib had superior spleen response rates, while momelotinib produced better anemia responses than RUX. Fedratinib is formally approved for disease-related splenomegaly or symptoms in adults with primary or secondary myelofibrosis who are JAK-inhibitor naive or previously received RUX. Momelotinib is approved for disease-related splenomegaly or symptoms in adults with moderate to severe anemia and primary or secondary myelofibrosis who are treatment naive or previously received RUX. In principle, either indication can include patients in the prefibrotic phase. The preceding studies are limited by their retrospective nature, and randomized trials restricted to pre-PMF cohorts are unavailable. Early-stage patients are generally younger, whereas later-stage patients are generally older. Younger patients often receive an earlier diagnosis at a less advanced stage and frequently have many symptoms. Older patients may be diagnosed later because they had fewer symptoms, by which time disease is more advanced. JAK inhibitor studies, especially those involving prolonged treatment, have observed severe adverse effects such as skin cancers and complications of severe immunosuppression. Although adverse effects were few overall, long-term toxicity warrants critical consideration, especially in younger patients. Until evidence shows that early treatment prevents progression, JAK-inhibitors should therefore be used in pre-PMF only for a clear indication, such as splenomegaly or symptoms. ReThink could have addressed the progression-prevention question. Formal approvals rely on COMFORT I and II, conducted before prePMF had been defined in WHO classifications. Peg-IFN alfa 2a and 2b have shown promise in pre-PMF and MPNs, with disease-modifying benefits through reduced JAK2V617F allele burden and improved progression-free survival. Findings from Silver et al. and the Mayo Clinic support reduced thrombotic risk and delayed progression, particularly in younger patients with molecular high risk [23, 25, 33, 35, 44, 45]. Ropeginterferon-alpha is a potential, credible pre-PMF treatment option that may be particularly beneficial in JAK2-mutated disease [46], supported by recently published data [47]. Trials in early/lower risk MF are ongoing [35]."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

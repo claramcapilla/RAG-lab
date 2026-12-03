@@ -1,0 +1,3082 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Management of relapsed or refractory large B-cell lymphoma: A British Society for Haematology Guideline",
+  "organization": "British Society for Haematology",
+  "doi": "10.1111/bjh.20129",
+  "authors": [
+   {
+    "name": "Sridhar Chaganti",
+    "role": "Corresponding author; manuscript preparation and critical revision",
+    "affiliation": "Centre for Clinical Haematology, University Hospitals Birmingham, Birmingham, United Kingdom"
+   },
+   {
+    "name": "Christopher P. Fox",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "School of Medicine, University of Nottingham, Nottingham, United Kingdom"
+   },
+   {
+    "name": "Bernard D. Maybury",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "Centre for Clinical Haematology, University Hospitals Birmingham, Birmingham, United Kingdom"
+   },
+   {
+    "name": "Cathy Burton",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "Department of Haematology, The Leeds Teaching Hospitals, Leeds, United Kingdom"
+   },
+   {
+    "name": "Sally F. Barrington",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "King's College London and Guy's and St Thomas' PET Centre, School of Biomedical Engineering and Imaging Sciences, King's College London, London, United Kingdom"
+   },
+   {
+    "name": "Timothy Illidge",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "Manchester NIHR Biomedical Research Centre, Division of Cancer Sciences, University of Manchester, Manchester, United Kingdom"
+   },
+   {
+    "name": "Nagesh Kalakonda",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "Department of Molecular and Clinical Cancer Medicine, University of Liverpool, Liverpool, United Kingdom"
+   },
+   {
+    "name": "Toby A. Eyre",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "Oxford Cancer and Haematology Centre, Oxford University Hospitals, Oxford, United Kingdom"
+   },
+   {
+    "name": "Pam McKay",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "Department of Haematology, Beatson West of Scotland Cancer Centre, Glasgow, United Kingdom"
+   },
+   {
+    "name": "Andrea Kuhnl",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "Department of Haematology, King's College Hospital, London, United Kingdom"
+   },
+   {
+    "name": "Kate Cwynarski",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "Department of Haematology, University College London Hospitals, London, United Kingdom"
+   },
+   {
+    "name": "Andrew J. Davies",
+    "role": "Manuscript preparation and critical revision",
+    "affiliation": "Cancer Sciences Divisions, Centre for Cancer Immunology, University of Southampton, Southampton, United Kingdom"
+   }
+  ],
+  "year": 2025,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Haematology",
+  "jurisdiction": "United Kingdom",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This guideline addresses investigation, prognostic assessment and second-line and subsequent treatment of relapsed or refractory large B-cell lymphoma, with treatment selection informed by fitness, previous therapy and disease response. It covers selection for CAR T-cell therapy, holding and bridging treatment, relapse after CAR T-cell therapy, and integration of supportive and palliative care. Newly diagnosed disease, primary or secondary CNS lymphoma, primary mediastinal large B-cell lymphoma, mediastinal grey-zone lymphoma and Burkitt lymphoma are excluded; CAR T-cell administration and toxicity management are addressed elsewhere. Clinical trial options are outside its scope but should be considered when available, and treatment licensing and funding may differ between territories.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "relapsed or refractory large B-cell lymphoma (LBCL)",
+   "diffuse large B-cell lymphoma (DLBCL)"
+  ],
+  "care_settings": [
+   "Second-line treatment",
+   "Third-line and subsequent treatment",
+   "CAR T-cell centre",
+   "Multidisciplinary care",
+   "Supportive and palliative care"
+  ],
+  "target_population": [
+   "Patients with primary refractory LBCL",
+   "Patients with relapsed LBCL",
+   "Patients being assessed for CAR T-cell therapy or HDT-auto",
+   "Patients unsuitable for CAR T-cell therapy or HDT-auto",
+   "Patients requiring holding or bridging treatment before CAR T-cell infusion",
+   "Patients with relapse after CAR T-cell therapy",
+   "Frail patients requiring palliative treatment"
+  ],
+  "therapeutic_areas": [
+   "Chemoimmunotherapy (CIT)",
+   "High-dose therapy (HDT)-auto",
+   "CD19-targeting CAR T-cell therapy",
+   "Anti-CD3xCD20 bispecific antibody (BsAb) therapy",
+   "Antibody drug conjugates",
+   "tafasitamab and lenalidomide",
+   "Radiotherapy",
+   "Holding and bridging therapy",
+   "Allogeneic stem cell transplant (allograft)",
+   "Oral chemotherapy",
+   "Corticosteroids",
+   "Supportive and palliative care"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Tumour lysis",
+    "associated_therapies": [],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [
+     {
+      "severity": null,
+      "actions": "Assess tumour lysis risk in every patient with rrLBCL and manage according to the current BSH GPP. (1B)"
+     }
+    ],
+    "prevention": [
+     "Undertake tumour lysis risk assessment in all patients with rrLBCL. (1B)"
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Cytokine release syndrome (CRS)",
+    "associated_therapies": [
+     "CAR T-cell therapy",
+     "anti-CD3xCD20 BsAb"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "For anti-CD3xCD20 BsAb treatment, step-up dosing and corticosteroid prophylaxis are used to lower risk.",
+     "Higher disease burden is associated with increased risk of severe CRS after CAR T-cell therapy; effective bridging may therefore reduce toxicity.",
+     "CAR T-cell candidates require adequate organ function because severe CRS and ICANS can occur; risk differs between products."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Immune effector cell-associated neurotoxicity syndrome (ICANS)",
+    "associated_therapies": [
+     "CAR T-cell therapy",
+     "anti-CD3xCD20 BsAb"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Step-up dosing and corticosteroid prophylaxis are used with anti-CD3xCD20 BsAb to reduce risk; CRS and ICANS occur significantly less frequently than after CAR T-cell therapy.",
+     "Adequate organ function is required before CAR T-cell therapy because of the potential for severe CRS and ICANS. Physiological assessment may influence product selection according to toxicity profile."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Non-relapse mortality (NRM)",
+    "associated_therapies": [
+     "CAR T-cell therapy"
+    ],
+    "incidence": "Real-world cohorts reported 12-month NRM of 5%–7%, increasing to 10% in patients aged >70 years. The US Lymphoma CAR T Consortium reported 5-year NRM of 16.2%.",
+    "recognition": [
+     "Performance status ≥2 was associated with significantly higher treatment-related mortality.",
+     "Some evidence suggests greater NRM risk and poorer outcomes in patients aged >75 years."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "There is no upper age limit for CAR T-cell therapy, but physiological fitness and organ function should inform selection.",
+     "Generally, candidates should have estimated glomerular filtration rate >30 mL/min, left ventricular ejection fraction >40% without clinical cardiac failure, adequate liver function, blood counts and marrow function unless impaired by marrow lymphoma infiltration, resting oxygen saturation >92%, and ECOG performance status 0–1 at apheresis. ECOG performance status can be ≤2 before lymphodepletion, although outcomes appear inferior."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Deranged liver function or oedema",
+    "associated_therapies": [
+     "Loncastuximab tesirine"
+    ],
+    "incidence": "In the single-arm third-line study, treatment was discontinued in 19% of patients because of deranged liver function or oedema; this percentage describes discontinuation for the combined reasons.",
+    "recognition": [
+     "Abnormal liver function",
+     "Oedema"
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": "The third-line study reported treatment discontinuation for deranged liver function or oedema, without specifying toxicity-grade thresholds."
+   },
+   {
+    "event": "Persistent cytopenias and impaired performance status",
+    "associated_therapies": [
+     "CAR T-cell therapy"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Ongoing cytopenias",
+     "Persistent impairment of performance status"
+    ],
+    "grading": null,
+    "management": [
+     {
+      "severity": null,
+      "actions": "After CAR T-cell relapse, select further therapy according to ongoing cytopenias or other toxicities, patient fitness, previous treatment and response, disease stage and progression rate. (1C)"
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Infections",
+    "associated_therapies": [
+     "anti-CD3xCD20 BsAb",
+     "CAR T-cell therapy",
+     "allograft"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [
+     {
+      "severity": null,
+      "actions": "Persistent infections after CAR T-cell therapy may influence the choice of subsequent treatment."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Graft-versus-host disease and treatment-related morbidity and mortality",
+    "associated_therapies": [
+     "allograft"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Allograft consolidation may be an option for selected young, fit patients who relapse after third-line CAR T-cell therapy and achieve another remission, but substantial uncertainty and toxicity concerns remain. (2C)",
+     "Any reduction in relapse risk may be partly counterbalanced by significant treatment-related mortality and morbidity from infections and graft-versus-host disease."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Increased toxicity with high-dose therapy intensification",
+    "associated_therapies": [
+     "total body irradiation"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Intensification of high-dose therapy using total body irradiation increases toxicity without improving efficacy."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": "corticosteroid prophylaxis",
+    "recommendation": "Anti-CD3xCD20 BsAb studies use corticosteroid prophylaxis together with differing step-up dosing approaches to reduce CRS and ICANS risk.",
+    "target_population": "Patients receiving anti-CD3xCD20 BsAb for rrLBCL.",
+    "duration": null
+   }
+  ],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "COVID-19",
+    "prevention": null,
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "Infections",
+    "prevention": null,
+    "management": "Infections are commonly reported with anti-CD3xCD20 BsAb. Persistent infections following CAR T-cell therapy may affect subsequent treatment selection. Infections also contribute to the significant treatment-related morbidity and mortality associated with allograft."
+   }
+  ]
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "refractory or relapsed large B-cell lymphoma",
+   "synonyms": [
+    "rrLBCL",
+    "relapsed or refractory large B-cell lymphoma"
+   ],
+   "description": "LBCL comprise clinically aggressive, biologically diverse malignancies derived from mature B lymphocytes. Relapsed or refractory disease requires reassessment because histology, antigen expression and treatment sensitivity may differ from those at diagnosis.",
+   "epidemiology": "Following first-line treatment, around 10%–15% of patients have primary refractory disease, while a further 20%–30% subsequently relapse.",
+   "clinical_presentation": "Persistent FDG-PET uptake without enlarging soft tissue lesions or new disease sites can represent immune or reactive changes rather than viable lymphoma. Histology at relapse usually resembles the original biopsy, although discordant findings occur, particularly after a long interval or when low-grade disease was also present at diagnosis.",
+   "subtypes": [
+    {
+     "name": "Primary refractory disease or early relapse",
+     "distinguishing_features": "Primary refractory disease or relapse ≤12 months from completing first-line CIT constitutes a treatment group in which CD19-targeting CAR T-cell therapy is the standard second-line approach for suitable patients."
+    },
+    {
+     "name": "Relapse >12 months after 1st-line CIT",
+     "distinguishing_features": "Patients fit for HDT-auto generally receive platinum-based CIT, with consolidation determined by treatment response."
+    },
+    {
+     "name": "post CAR T-cell relapse",
+     "distinguishing_features": "Further assessment includes repeat biopsy with CD19 and CD20 evaluation, alongside appraisal of persistent treatment toxicity, fitness and disease progression."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Repeat tissue biopsy",
+     "purpose": "Verify recurrent or refractory lymphoma, exclude alternative pathology and reassess CD20 expression.",
+     "when_indicated": "Before each treatment line, unless obtaining tissue would be clinically unsafe.",
+     "interpretation": "Histological confirmation is important because persistent FDG-PET avidity may occur without viable lymphoma. Discordant histology is encountered more often in late relapse and in patients with dual pathology at diagnosis."
+    },
+    {
+     "test": "PET-CT",
+     "purpose": "Restage disease, identify otherwise occult advanced involvement and establish a basis for response assessment.",
+     "when_indicated": "At relapse.",
+     "interpretation": "Restaging improves detection of occult advanced disease. Metabolic response assessment predicts survival across different treatments."
+    },
+    {
+     "test": "CD20 expression",
+     "purpose": "Assess the target relevant to CD20-directed treatment.",
+     "when_indicated": "On repeat tissue biopsy before each treatment line.",
+     "interpretation": "Expression is frequent but not universal at relapse; loss of expression can confer resistance to anti-CD3xCD20 BsAb therapy."
+    },
+    {
+     "test": "CD19 expression",
+     "purpose": "Reassess antigen expression following CD19-directed treatment.",
+     "when_indicated": "Consider at relapse after CD19-targeting therapy.",
+     "interpretation": "CD19-negative relapse is documented after CAR T-cell therapy. The relationship between expression intensity and treatment outcomes differed between ZUMA-1 and ZUMA-7."
+    },
+    {
+     "test": "Investigation for secondary CNS involvement",
+     "purpose": "Assess possible secondary CNS disease.",
+     "when_indicated": "Consider when there is clinical suspicion, following the relevant BSH Good Practice Paper.",
+     "interpretation": null
+    },
+    {
+     "test": "Performance status",
+     "purpose": "Document functional status and inform treatment suitability.",
+     "when_indicated": "For every patient with rrLBCL.",
+     "interpretation": "For CAR T-cell therapy, performance status ≥2 was associated with significantly increased treatment-related mortality."
+    },
+    {
+     "test": "Tumour lysis risk assessment",
+     "purpose": "Identify patients requiring tumour lysis prevention or management under the current BSH GPP.",
+     "when_indicated": "For all patients with rrLBCL.",
+     "interpretation": null
+    },
+    {
+     "test": "PET-CT",
+     "purpose": "Assess response to reinduction and guide the decision about HDT-auto or third-line treatment.",
+     "when_indicated": "After two to three cycles of reinduction.",
+     "interpretation": "Offer HDT-auto to patients attaining CMR. Individualise management for PMR, including consideration of HDT-auto for a low tumour burden Deauville 4 response. An inadequate response or stable or progressive metabolic disease warrants third-line therapy, preferably after another biopsy."
+    },
+    {
+     "test": "Repeat PET-CT",
+     "purpose": "Check that the response remains adequate before HDT-auto.",
+     "when_indicated": "For patients with PMR if delivery of HDT is significantly delayed.",
+     "interpretation": "Reassessment is important because of the high risk of progression."
+    },
+    {
+     "test": "Metabolic tumour volume and maximum standardised uptake value",
+     "purpose": "Provide additional quantitative PET information.",
+     "when_indicated": "In the assessment of response before HDT-auto.",
+     "interpretation": "These measurements may improve prediction of PFS."
+    },
+    {
+     "test": "Estimated glomerular filtration rate",
+     "purpose": "Assess renal suitability for CAR T-cell therapy.",
+     "when_indicated": "During CAR T-cell eligibility assessment.",
+     "interpretation": "Patients should generally have an estimated glomerular filtration rate >30 mL/min."
+    },
+    {
+     "test": "Left ventricular ejection fraction",
+     "purpose": "Assess cardiac suitability for CAR T-cell therapy.",
+     "when_indicated": "During CAR T-cell eligibility assessment.",
+     "interpretation": "Patients should generally have left ventricular ejection fraction >40% and no clinical evidence of cardiac failure."
+    },
+    {
+     "test": "Liver function",
+     "purpose": "Assess organ suitability for CAR T-cell therapy.",
+     "when_indicated": "During CAR T-cell eligibility assessment.",
+     "interpretation": "Adequate liver function is required."
+    },
+    {
+     "test": "Blood counts and marrow function",
+     "purpose": "Assess haematological suitability for CAR T-cell therapy.",
+     "when_indicated": "During CAR T-cell eligibility assessment.",
+     "interpretation": "Blood counts and marrow function should be adequate unless impairment is attributable to lymphoma infiltration of the marrow."
+    },
+    {
+     "test": "Resting oxygen saturation",
+     "purpose": "Assess respiratory suitability for CAR T-cell therapy.",
+     "when_indicated": "During CAR T-cell eligibility assessment.",
+     "interpretation": "Patients should generally have resting oxygen saturation >92%."
+    },
+    {
+     "test": "ECOG performance status",
+     "purpose": "Assess fitness at apheresis and before lymphodepletion.",
+     "when_indicated": "During preparation for CAR T-cell therapy.",
+     "interpretation": "ECOG performance status should generally be 0–1 at apheresis; it can be ≤2 before lymphodepletion, although outcomes appear worse."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD20",
+     "expected_result": "Often expressed at relapse, but expression is not universal.",
+     "clinical_significance": "Loss of CD20 expression or of the rituximab-binding site is more frequent in relapse samples after rituximab than in diagnostic samples (6.7% vs. 1.6%). Loss of CD20 expression has been shown to confer resistance to anti-CD3xCD20 BsAb therapy."
+    },
+    {
+     "marker": "CD19",
+     "expected_result": "Frequently expressed at relapse, although CD19-negative relapse can occur after CAR T-cell therapy.",
+     "clinical_significance": "CD19 expression was not an eligibility requirement in pivotal anti-CD19 CAR T-cell trials. Expression intensity was not associated with response in ZUMA-1, whereas expression correlated significantly with response and outcomes in ZUMA-7. Limited evidence suggests at least partial preservation after relapse following tafasitamab."
+    },
+    {
+     "marker": "CD79b",
+     "expected_result": "Expression is very common in LBCL.",
+     "clinical_significance": "The amount of membrane expression and the sialylation of CD79b influence in vitro sensitivity to polatuzumab vedotin."
+    },
+    {
+     "marker": "CD30",
+     "expected_result": null,
+     "clinical_significance": "A randomised trial found that adding brentuximab vedotin to lenalidomide and rituximab significantly improved OS, PFS and response rates regardless of lymphoma CD30 expression."
+    }
+   ],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": "Use PET-CT to restage disease at relapse because it improves recognition of occult advanced involvement."
+   },
+   "prognostic_tools": [
+    {
+     "name": "rrLBCL international prognostic index (IPI)",
+     "components": [
+      "Time to progression",
+      "Age"
+     ],
+     "risk_groups": [],
+     "interpretation": "This index predicts overall survival using two variables. In patients receiving second-line platinum-based CIT, time to progression is the strongest prognostic factor."
+    },
+    {
+     "name": "IPI",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "Although validated at diagnosis, it retains some ability to predict response and progression at relapse, with lower sensitivity in that setting."
+    },
+    {
+     "name": "age-adjusted IPI",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "This diagnosis-validated score has some predictive value for response and progression at relapse, but is less sensitive when applied there."
+    },
+    {
+     "name": "Deauville score",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "Deauville score 4",
+       "criteria": "PMR after platinum-based CIT, particularly with low tumour burden.",
+       "expected_outcome": "Patients may still benefit from HDT-auto despite not attaining CMR; management requires individual assessment."
+      }
+     ],
+     "interpretation": "CMR before HDT-auto is associated with better outcomes than a response without CMR. Selected patients with PMR may nevertheless benefit from HDT-auto."
+    },
+    {
+     "name": "ECOG performance status",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "CAR T-cell candidates should generally have a score of 0–1 at apheresis. A score ≤2 can be acceptable before lymphodepletion, but outcomes appear inferior."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "PET-CT response assessment at 30 days after CAR T-cell therapy is predictive of subsequent progression or relapse."
+    ],
+    "long_term_effects": [
+     "Persistent cytopenias, infections and impaired performance status after CAR T-cell therapy may restrict subsequent treatment choices.",
+     "Late non-relapse mortality remains a concern after CAR T-cell therapy; the US Lymphoma CAR T Consortium reported a 5-year NRM of 16.2%."
+    ],
+    "survivorship_notes": "Integrate symptom management and personal care support into ongoing care. Offer opportunities to discuss end-of-life care and explore patient preferences, with support tailored to individual needs."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "Primary refractory disease or early relapse",
+   "synonyms": [],
+   "description": "This second-line treatment group includes patients with primary refractory disease or relapse ≤12 months from completion of first-line CIT. For patients fit for CAR T-cell therapy, axi-cel and liso-cel are the current standard of care.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Assessment of eligibility and fitness for CAR T-cell therapy and HDT-auto",
+     "purpose": "Determine suitability for the available second-line treatment approaches.",
+     "when_indicated": "At assessment for second-line treatment.",
+     "interpretation": "Offer CD19-targeting CAR T-cell therapy to suitable patients with primary refractory disease or relapse ≤12 months after completing first-line CIT."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "Relapse >12 months after 1st-line CIT",
+   "synonyms": [],
+   "description": "For patients fit for HDT-auto whose disease recurs >12 months after first-line CIT ends, the standard approach remains two to three cycles of platinum-based CIT followed by HDT-auto for chemosensitive disease. Late relapses are genetically distinct from the original lymphoma and often retain sensitivity to immunochemotherapy.",
+   "epidemiology": null,
+   "clinical_presentation": "Histological discordance is encountered more often in late relapse, especially when dual pathology, including low-grade disease, was present at diagnosis. Some late relapses are clonally unrelated to the original lymphoma.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Repeat tissue biopsy",
+     "purpose": "Confirm histology, exclude alternative pathology and evaluate CD20 expression.",
+     "when_indicated": "Before the next treatment line, unless clinically unsafe.",
+     "interpretation": "Late recurrence can show discordant histology or represent lymphoma that is not clonally related to the original disease."
+    },
+    {
+     "test": "PET-CT",
+     "purpose": "Determine chemosensitivity and inform HDT-auto consolidation.",
+     "when_indicated": "After two to three cycles of platinum-based reinduction.",
+     "interpretation": "CMR predicts better outcomes and supports proceeding to HDT-auto. PMR requires individualisation; HDT-auto can be considered for low tumour burden Deauville 4 responses. Inadequate response or stable or progressive metabolic disease should prompt third-line treatment, preferably after further biopsy."
+    },
+    {
+     "test": "Repeat PET-CT",
+     "purpose": "Reassess response before delayed HDT-auto.",
+     "when_indicated": "In patients with PMR when there is a significant delay in delivering HDT.",
+     "interpretation": "Patients with PMR have a high risk of progression."
+    },
+    {
+     "test": "Metabolic tumour volume and maximum standardised uptake value",
+     "purpose": "Refine prediction of PFS.",
+     "when_indicated": "As additional quantitative PET parameters in response assessment.",
+     "interpretation": "Their use may improve predictive accuracy."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD20",
+     "expected_result": null,
+     "clinical_significance": "Expression should be assessed on repeat biopsy before each treatment line."
+    }
+   ],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "Deauville score",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "Deauville score 4",
+       "criteria": "PMR after reinduction, particularly when tumour burden is low.",
+       "expected_outcome": "HDT-auto may still provide benefit despite the absence of CMR."
+      }
+     ],
+     "interpretation": "CMR is associated with better outcomes than non-CMR, but the latter does not exclude benefit from HDT-auto."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "post CAR T-cell relapse",
+   "synonyms": [],
+   "description": "Recurrence after CAR T-cell therapy requires renewed confirmation of lymphoma and target antigen expression. Subsequent treatment depends on residual toxicity, patient fitness, previous treatment and response, disease extent and the pace of progression.",
+   "epidemiology": "Most relapses after third-line CAR T-cell therapy occur within 6 months. Among patients still in remission at 6 months, >80% remain in remission at 2 years.",
+   "clinical_presentation": "Persistent cytopenias, infections or impaired performance status after CAR T-cell treatment can affect the choice of further therapy.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Repeat tissue biopsy",
+     "purpose": "Confirm rrLBCL and evaluate CD19 and CD20 expression.",
+     "when_indicated": "At relapse after CAR T-cell therapy, unless clinically unsafe.",
+     "interpretation": "Loss of CD19 expression is a recognised pattern of relapse after CAR T-cell therapy."
+    },
+    {
+     "test": "PET-CT",
+     "purpose": "Assess early response after CAR T-cell therapy.",
+     "when_indicated": "At 30 days.",
+     "interpretation": "Response at this time predicts subsequent progression or relapse."
+    },
+    {
+     "test": "Assessment of cytopenias, other persistent toxicities and patient fitness",
+     "purpose": "Determine suitability for subsequent treatment.",
+     "when_indicated": "When selecting therapy after CAR T-cell relapse.",
+     "interpretation": "Treatment selection should account for persistent toxicity, previous treatments and responses, disease stage and progression rate."
+    },
+    {
+     "test": "C-reactive protein/ferritin",
+     "purpose": "Measure inflammation as a disease-related factor contributing to CAR T-cell treatment failure.",
+     "when_indicated": null,
+     "interpretation": "The guideline identifies inflammation measured by these markers among disease-related contributors to treatment failure."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD19",
+     "expected_result": "Expression may be lost after CAR T-cell therapy.",
+     "clinical_significance": "Assess on relapse biopsy. CD19 expression strength is among the disease-related factors contributing to treatment failure."
+    },
+    {
+     "marker": "CD20",
+     "expected_result": null,
+     "clinical_significance": "Assess on relapse biopsy when planning subsequent therapy."
+    }
+   ],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": "Disease stage and progression rate should inform the choice of further treatment."
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "PET-CT at 30 days provides prognostic information about subsequent progression or relapse."
+    ],
+    "long_term_effects": [
+     "Persistent cytopenias.",
+     "Infections.",
+     "Impaired performance status."
+    ],
+    "survivorship_notes": "Observational studies report poor outcomes after progression following CAR T-cell therapy, particularly when progression occurs within 30–60 days. Consider referral for supportive and palliative care."
+   }
+  }
+ ],
+ "artifacts": [],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Document performance status in every patient with rrLBCL.",
+   "context": "Assessment at relapse.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "DISEASE ASSESSMENT AND PROGNOSTIC FACTORS AT RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Use PET-CT to restage disease.",
+   "context": "Assessment at relapse.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "Restaging can reveal occult advanced disease and establish a basis for response assessment that predicts survival.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "DISEASE ASSESSMENT AND PROGNOSTIC FACTORS AT RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Before each treatment line, obtain another tissue biopsy to verify histology and evaluate CD20 expression, unless biopsy would be clinically unsafe.",
+   "context": "Assessment before further treatment.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Histological confirmation helps exclude other pathologies. Persistent FDG-PET avidity without enlarging soft tissue or new disease sites may represent immune or reactive changes rather than viable lymphoma, and CD20 expression may be lost at relapse.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "DISEASE ASSESSMENT AND PROGNOSTIC FACTORS AT RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Consider testing CD19 expression when relapse follows CD19-targeting therapy.",
+   "context": "Relapse after CD19-targeting treatment.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "CD19-negative relapse is recognised after CAR T-cell therapy.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "DISEASE ASSESSMENT AND PROGNOSTIC FACTORS AT RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Evaluate tumour lysis risk in every patient and manage it according to the current BSH GPP.",
+   "context": "Assessment before further treatment.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Patients with rrLBCL can be at risk of tumour lysis.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "DISEASE ASSESSMENT AND PROGNOSTIC FACTORS AT RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Evaluate every patient with rrLBCL for eligibility and fitness for both CAR T-cell therapy and HDT-auto.",
+   "context": "Selection of second-line treatment.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "SECOND-LINE TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Offer CD19-targeting CAR T-cell therapy to patients fit for this treatment who have primary refractory disease or relapse ≤12 months after completing first-line CIT.",
+   "context": "Second-line treatment for primary refractory disease or early relapse.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "ZUMA-7 demonstrated significant EFS and OS advantages with axi-cel, while TRANSFORM demonstrated a significant EFS advantage, but not an OS advantage, with liso-cel compared with CIT followed by HDT-auto in responding patients.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "SECOND-LINE TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Offer a platinum-based regimen, such as R-ICE, R-GDP, R-DHAP or R-ESHAP, to patients fit for HDT-auto whose relapse occurs >12 months after completion of first-line CIT.",
+   "context": "Second-line treatment for later relapse.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "Platinum-based CIT followed by HDT-auto for chemosensitive disease remains standard care in this setting; the listed regimens have broadly comparable efficacy.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "SECOND-LINE TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Assess reinduction response using PET-CT after two to three cycles, and offer HDT-auto to patients who attain CMR.",
+   "context": "Response assessment following second-line reinduction.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "PET-CT after platinum-based CIT identifies chemosensitive disease and predicts survival following HDT-auto; outcomes are better in patients achieving CMR.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "SECOND-LINE TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "Individualise treatment for patients with PMR; consider HDT-auto when the response is Deauville 4 with low tumour burden.",
+   "context": "Partial metabolic response after reinduction.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Patients without CMR may still benefit from HDT-auto, particularly those with PMR and Deauville score 4.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "SECOND-LINE TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Consider consolidative radiotherapy before or after HDT-auto in patients who remain in PMR following reinduction chemotherapy.",
+   "context": "Consolidation after second-line reinduction.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Most LBCL remains radiosensitive at relapse. A benefit from radiotherapy consolidation is possible, although reported benefits may reflect patient selection.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "SECOND-LINE TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Offer third-line treatment, preferably after another biopsy, when response is inadequate or metabolic disease remains stable or progresses after two to three cycles of reinduction.",
+   "context": "Inadequate response to second-line reinduction.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "SECOND-LINE TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "For patients unsuitable for second-line CAR T-cell therapy or HDT-auto, individualise treatment according to fitness, first-line treatment received, and potential eligibility for third-line CAR T-cell therapy or anti-CD3xCD20 BsAb therapy.",
+   "context": "Second-line treatment when CAR T-cell therapy or HDT-auto is unsuitable.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Second-line treatment choices may affect access to and outcomes from subsequent T-cell-mediated immunotherapies.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "Patients unfit for CAR T or HDT-auto",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Offer glofitamab + GemOx when available.",
+   "context": "Second-line treatment for patients unsuitable for CAR T-cell therapy or HDT-auto.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "In a randomised phase 3 trial involving transplant-ineligible patients, glofitamab combined with GemOx significantly improved OS and PFS compared with R-GemOx.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "Patients unfit for CAR T or HDT-auto",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Consider rituximab-containing regimens that omit bendamustine, such as four to eight cycles of RGemOx, particularly when third-line CAR T-cell therapy or anti-CD3xCD20 BsAb therapy may be appropriate.",
+   "context": "Second-line treatment for patients unsuitable for CAR T-cell therapy or HDT-auto.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Bendamustine exposure before apheresis is associated with manufacturing failure and poorer outcomes after CAR T-cell therapy; its possible adverse effect on subsequent anti-CD3xCD20 BsAb efficacy remains uncertain.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "Patients unfit for CAR T or HDT-auto",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Consider Pola-BR in selected patients who did not receive polatuzumab in first-line treatment, while exercising caution with bendamustine if third-line CAR T-cell therapy, and possibly anti-CD3xCD20 BsAb therapy, may be appropriate.",
+   "context": "Second-line treatment for patients unsuitable for CAR T-cell therapy or HDT-auto.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Bendamustine before apheresis is associated with increased manufacturing failure and inferior CAR T-cell outcomes. Evidence concerning an adverse effect on subsequent CD3xCD20 BsAb treatment is conflicting and not definitive.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "Patients unfit for CAR T or HDT-auto",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Where available, consider tafasitamab and lenalidomide for selected patients, with caution if CD19-targeting CAR T-cell therapy could be used in the third-line setting.",
+   "context": "Second-line treatment for patients unsuitable for CAR T-cell therapy or HDT-auto.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Although limited evidence suggests that CD19 expression can be at least partly retained after tafasitamab, the guideline raises concern about its use before potential CD19-targeting CAR T-cell therapy.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "Patients unfit for CAR T or HDT-auto",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "For frail patients, consider oral etoposide-based chemotherapy with or without rituximab.",
+   "context": "Second-line treatment for frail patients; palliative approaches are detailed under third-line treatment.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "Patients unfit for CAR T or HDT-auto",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Offer referral for supportive and palliative care when appropriate, discussing this with the patient and their carers.",
+   "context": "Third-line and subsequent care.",
+   "strength": "1",
+   "evidence_level": "C",
+   "grading_system": "GRADE",
+   "rationale": "Symptom management and personal care needs should be addressed alongside lymphoma care, with support tailored to individual needs and opportunities to discuss end-of-life preferences.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "THIRD-LINE AND SUBSEQUENT TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "Offer third-line CAR T-cell therapy to fit patients who have not previously received CD19-targeting CAR T-cell therapy.",
+   "context": "Third-line treatment.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "THIRD-LINE AND SUBSEQUENT TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Offer anti-CD3xCD20 BsAb treatment with epcoritamab or glofitamab to patients considered unsuitable for CAR T-cell therapy.",
+   "context": "Third-line and subsequent treatment.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "THIRD-LINE AND SUBSEQUENT TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "For relapse after second-line CD19-targeting CAR T-cell therapy, follow the recommendations under management of post CAR T-cell relapse.",
+   "context": "Selection of third-line treatment following second-line CAR T-cell therapy.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "THIRD-LINE AND SUBSEQUENT TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "For patients unsuitable for both CAR T-cell therapy and anti-CD3xCD20 BsAb therapy, alternatives include Pola-BR, loncastuximab, tafasitamab/lenalidomide, low-dose chemotherapy and supportive care.",
+   "context": "Third-line and subsequent treatment.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "THIRD-LINE AND SUBSEQUENT TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Consider palliative radiotherapy to control symptoms and disease.",
+   "context": "Palliative management in the third-line and subsequent setting.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "THIRD-LINE AND SUBSEQUENT TREATMENT",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "Consider whether holding and/or bridging treatment is needed according to disease features, including tumour burden, distribution and progression rate.",
+   "context": "Disease control before apheresis and/or CAR T-cell infusion.",
+   "strength": "1",
+   "evidence_level": "C",
+   "grading_system": "GRADE",
+   "rationale": "Holding and bridging treatment aim to control disease, relieve symptoms and maintain fitness; reducing pre-infusion tumour burden may also mitigate CAR T-cell toxicity.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "PATIENT SELECTION AND BRIDGING TO CAR T-CELL THERAPY",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "Select holding/bridging treatment with attention to previous treatment, physiological fitness and co-morbidities, alongside required washout periods before apheresis and/or CAR T-cell infusion and possible effects on manufacturing and treatment outcomes.",
+   "context": "Choice of holding or bridging treatment before CAR T-cell therapy.",
+   "strength": "1",
+   "evidence_level": "C",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "PATIENT SELECTION AND BRIDGING TO CAR T-CELL THERAPY",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "Holding/bridging options include involved site radiotherapy, corticosteroids, CIT—typically a single cycle of a non-cross-resistant regimen such as R-GDP or Pola-BR—or radiotherapy to bulky sites combined with systemic corticosteroids or chemotherapy.",
+   "context": "Treatment options before CAR T-cell infusion.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Radiotherapy is particularly suitable for predominantly or entirely localised disease and may also supplement systemic bridging.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "PATIENT SELECTION AND BRIDGING TO CAR T-CELL THERAPY",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "Preferably avoid bendamustine as holding treatment before apheresis.",
+   "context": "Pre-apheresis treatment before CAR T-cell manufacture.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Bendamustine exposure is associated with greater risk of manufacturing failure and inferior outcomes after CAR T-cell therapy.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "PATIENT SELECTION AND BRIDGING TO CAR T-CELL THERAPY",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_29",
+   "statement": "Consider referral for supportive and palliative care.",
+   "context": "Relapse following CAR T-cell therapy.",
+   "strength": "1",
+   "evidence_level": "C",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "MANAGEMENT OF POST CAR T-CELL RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_30",
+   "statement": "Obtain a biopsy to confirm rrLBCL and evaluate CD19 and CD20 expression, unless doing so is clinically unsafe.",
+   "context": "Assessment of relapse following CAR T-cell therapy.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "MANAGEMENT OF POST CAR T-CELL RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_31",
+   "statement": "Base further treatment selection on persistent cytopenias or other CAR T-cell-related toxicities, patient fitness, previous treatment and response, disease stage and progression rate.",
+   "context": "Treatment selection after CAR T-cell relapse.",
+   "strength": "1",
+   "evidence_level": "C",
+   "grading_system": "GRADE",
+   "rationale": "Persistent cytopenias, infections and impaired performance status after CAR T-cell therapy can constrain subsequent treatment choices.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "MANAGEMENT OF POST CAR T-CELL RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_32",
+   "statement": "Offer anti-CD3xCD20 BsAb treatment with epcoritamab or glofitamab to suitable patients.",
+   "context": "Relapse following CAR T-cell therapy.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Prospective and pivotal-trial data demonstrate activity of these treatments after CAR T-cell therapy.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "MANAGEMENT OF POST CAR T-CELL RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_33",
+   "statement": "Consider radiotherapy in selected patients.",
+   "context": "Relapse following CAR T-cell therapy.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Observational evidence reports some activity with radiotherapy after CAR T-cell progression.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "MANAGEMENT OF POST CAR T-CELL RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_34",
+   "statement": "Other treatment options include Pola-BR, platinum-containing regimens and loncastuximab.",
+   "context": "Relapse following CAR T-cell therapy.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "MANAGEMENT OF POST CAR T-CELL RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_35",
+   "statement": "Consider HDT-auto consolidation for eligible patients with chemosensitive disease after progression following second-line CAR T-cell therapy. The role of transplant consolidation following anti-CD3xCD20 BsAb treatment remains unknown.",
+   "context": "Consolidation after response to treatment for progression following second-line CAR T-cell therapy.",
+   "strength": "2",
+   "evidence_level": "C",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "MANAGEMENT OF POST CAR T-CELL RELAPSE",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_36",
+   "statement": "Despite substantial uncertainty and toxicity concerns, allograft consolidation may be an option for selected young, fit patients who relapse after third-line CAR T-cell therapy and subsequently achieve another remission.",
+   "context": "Consolidation after remission following relapse from third-line CAR T-cell therapy.",
+   "strength": "2",
+   "evidence_level": "C",
+   "grading_system": "GRADE",
+   "rationale": "Allograft can be curative despite heavy pretreatment, but any reduction in relapse risk may be partly offset by significant treatment-related mortality and morbidity from infections and graft-versus-host disease.",
+   "condition": "refractory or relapsed large B-cell lymphoma (rrLBCL)",
+   "source_heading": "MANAGEMENT OF POST CAR T-CELL RELAPSE",
+   "condition_ref": null
+  }
+ ],
+ "special_populations": [
+  {
+   "population": "Patients unsuitable for second-line CAR T-cell therapy or HDT-auto",
+   "considerations": "Most treatments evaluated in this population do not produce lasting remissions. Outcomes are more favourable after only one previous treatment line and in relapsed rather than primary refractory disease. Treatment selection should account for physiological fitness, first-line treatment and possible eligibility for third-line CAR T-cell therapy or anti-CD3xCD20 BsAb therapy. (1B)",
+   "treatment_modifications": "Offer glofitamab + GemOx when available. (1A) Consider bendamustine-free rituximab-containing treatment, including four to eight cycles of R-GemOx, particularly if third-line CAR T-cell therapy or anti-CD3xCD20 BsAb therapy may be appropriate. (2B) Consider Pola-BR in selected patients without first-line polatuzumab exposure, with caution about bendamustine if subsequent CAR T-cell therapy, and possibly anti-CD3xCD20 BsAb therapy, is anticipated. (2B) Where available, consider tafasitamab and lenalidomide in selected patients, exercising caution if third-line CD19-targeting CAR T-cell therapy remains an option. (2B)",
+   "conditions": [
+    "refractory or relapsed large B-cell lymphoma (rrLBCL)"
+   ],
+   "condition_refs": []
+  },
+  {
+   "population": "Frail patients",
+   "considerations": "Palliative approaches may be appropriate for patients with greater frailty. Symptom relief and personal care should form part of management, with support matched to individual needs and opportunities to discuss end-of-life preferences. Experience with oral chemotherapy in less fit patients supports choosing treatments intended to minimise cross-resistance with first-line therapy.",
+   "treatment_modifications": "Consider oral etoposide-based chemotherapy, with or without rituximab. (2B) Options described include etoposide alone or etoposide with corticosteroids and cyclophosphamide, lomustine or procarbazine. Consider palliative radiotherapy to control symptoms and disease. (2B) Offer referral for supportive and palliative care when appropriate, following discussion with patients and carers. (1C)",
+   "conditions": [
+    "refractory or relapsed large B-cell lymphoma (rrLBCL)"
+   ],
+   "condition_refs": []
+  },
+  {
+   "population": "Patients being assessed for CAR T-cell therapy, including older patients and those with impaired physiological fitness",
+   "considerations": "CAR T-cell therapy has no upper age limit. Real-world cohorts report 12-month NRM of 5%–7%, increasing to 10% among patients aged >70 years. Outcomes in patients >65 years and those unsuitable for HDT-auto appear broadly comparable, although some evidence suggests greater NRM and poorer outcomes in patients >75 years. Performance status ≥2 was associated with significantly greater treatment-related mortality. Because severe CRS and ICANS can occur, adequate organ function is required. General fitness parameters include estimated glomerular filtration rate >30 mL/min, left ventricular ejection fraction >40% without clinical cardiac failure, adequate liver function, blood counts and marrow function unless affected by lymphoma infiltration, resting oxygen saturation >92%, and ECOG performance status of 0–1 at apheresis. ECOG performance status can be ≤2 before lymphodepletion, although outcomes appear worse.",
+   "treatment_modifications": "Objective physiological assessment may guide selection of the CAR T-cell product according to its toxicity profile. Selection of holding or bridging treatment should incorporate previous therapy, physiological fitness, co-morbidities, required washout periods and possible effects on manufacturing and treatment outcomes. (1C) Preferably avoid bendamustine as holding treatment before apheresis. (2B)",
+   "conditions": [
+    "refractory or relapsed large B-cell lymphoma (rrLBCL)"
+   ],
+   "condition_refs": []
+  }
+ ],
+ "keywords": {
+  "from_document": [
+   "antibody therapy",
+   "B-cell lymphoma",
+   "cellular therapies",
+   "immunotherapies",
+   "non-Hodgkin lymphoma"
+  ]
+ },
+ "therapies_index": [
+  {
+   "name": "chemoimmunotherapy (CIT)",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Most patients with newly diagnosed LBCL receive systemic CIT with curative intent.",
+    "CIT is used in selected patients with rrLBCL, including for holding or bridging before CAR T-cell therapy."
+   ],
+   "administration": "Holding or bridging CIT typically consists of a single cycle of a non-cross-resistant regimen.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "platinum-based CIT",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Standard second-line treatment before HDT-auto for suitable patients relapsing >12 months after first-line CIT.",
+    "An option for sufficiently fit patients unsuitable for second-line CAR T-cell therapy or HDT-auto.",
+    "An option for systemic bridging in patients not previously exposed to these regimens.",
+    "An option after CAR T-cell relapse."
+   ],
+   "administration": "Give two to three cycles before assessing suitability for HDT-auto.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess response using PET-CT after two to three cycles.",
+    "Review response and the decision about HDT-auto within the MDT."
+   ],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "R-GDP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "gemcitabine",
+    "cisplatin",
+    "dexamethasone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Second-line platinum-based treatment for HDT-auto-fit patients relapsing >12 months after first-line CIT.",
+    "Holding or bridging before CAR T-cell therapy, including systemic bridging in patients not previously treated with the regimen."
+   ],
+   "administration": "For second-line reinduction, give two to three cycles before PET-CT assessment. Holding or bridging CIT typically uses a single cycle.",
+   "key_toxicities": [],
+   "monitoring": [
+    "PET-CT after two to three cycles of second-line reinduction."
+   ],
+   "pathway_refs": [
+    "path_02",
+    "path_10",
+    "path_11"
+   ]
+  },
+  {
+   "name": "R-ICE",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "ifosfamide",
+    "carboplatin",
+    "etoposide"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Second-line platinum-based treatment for HDT-auto-fit patients relapsing >12 months after first-line CIT.",
+    "Systemic bridging before CAR T-cell therapy in patients not previously exposed to the regimen."
+   ],
+   "administration": "For second-line reinduction, give two to three cycles before PET-CT assessment.",
+   "key_toxicities": [],
+   "monitoring": [
+    "PET-CT after two to three cycles of second-line reinduction."
+   ],
+   "pathway_refs": [
+    "path_02",
+    "path_10",
+    "path_11"
+   ]
+  },
+  {
+   "name": "R-DHAP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "cisplatin",
+    "cytarabine",
+    "dexamethasone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Second-line platinum-based treatment for HDT-auto-fit patients relapsing >12 months after first-line CIT."
+   ],
+   "administration": "Give two to three cycles before PET-CT assessment.",
+   "key_toxicities": [],
+   "monitoring": [
+    "PET-CT after two to three cycles of second-line reinduction."
+   ],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "R-ESHAP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "etoposide",
+    "cisplatin",
+    "cytarabine",
+    "methylprednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Second-line platinum-based treatment for HDT-auto-fit patients relapsing >12 months after first-line CIT."
+   ],
+   "administration": "Give two to three cycles before PET-CT assessment.",
+   "key_toxicities": [],
+   "monitoring": [
+    "PET-CT after two to three cycles of second-line reinduction."
+   ],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "HDT-auto",
+   "type": "transplant",
+   "components": [],
+   "mechanism": "High-dose chemotherapy followed by rescue with autologous peripheral blood progenitor cells.",
+   "approved_indications": [
+    "Consolidation for eligible patients with chemosensitive relapse >12 months after completing first-line CIT, particularly those achieving CMR.",
+    "May be considered individually for PMR with low tumour burden and a Deauville 4 response.",
+    "May be considered as consolidation for eligible patients with chemosensitive disease progressing after second-line CAR T-cell therapy."
+   ],
+   "administration": "Usually follows two to three cycles of platinum-based reinduction. Conditioning generally uses BEAM or LEAM; BEAC is an option during melphalan shortage.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess reinduction response with PET-CT after two to three cycles.",
+    "For PMR, repeat PET-CT if HDT delivery is significantly delayed.",
+    "Review transplant suitability and reinduction response within the MDT."
+   ],
+   "pathway_refs": [
+    "path_03",
+    "path_04",
+    "path_13"
+   ]
+  },
+  {
+   "name": "BEAM",
+   "type": "regimen",
+   "components": [
+    "carmustine",
+    "etoposide",
+    "cytarabine",
+    "melphalan"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "A usual conditioning regimen for HDT-auto."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "LEAM",
+   "type": "regimen",
+   "components": [
+    "lomustine",
+    "etoposide",
+    "cytarabine",
+    "melphalan"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "A usual conditioning regimen for HDT-auto."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "BEAC",
+   "type": "regimen",
+   "components": [
+    "carmustine",
+    "etoposide",
+    "cytarabine",
+    "cyclophosphamide"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An HDT-auto conditioning alternative in which cyclophosphamide replaces melphalan during drug shortage."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "rituximab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Binds CD20; loss of its binding site can occur at relapse.",
+   "approved_indications": [
+    "A component of several rrLBCL CIT regimens.",
+    "Adding rituximab to platinum-based regimens improved efficacy in rituximab-naïve patients.",
+    "May accompany oral etoposide-based chemotherapy in frail patients."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Before each treatment line, assess CD20 expression on repeat tissue biopsy unless biopsy is clinically unsafe."
+   ],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "gemcitabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of R-GDP and R-GemOx."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cisplatin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of R-GDP, R-DHAP and R-ESHAP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "dexamethasone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of R-GDP and R-DHAP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ifosfamide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of R-ICE."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "carboplatin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of R-ICE."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "etoposide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of R-ICE, R-ESHAP and HDT-auto conditioning regimens.",
+    "May be used alone as oral palliative chemotherapy in less fit patients.",
+    "Oral etoposide-based regimens, with or without rituximab, may be considered for frail patients."
+   ],
+   "administration": "Oral administration is described for palliative treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "cytarabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of R-DHAP, R-ESHAP and HDT-auto conditioning regimens."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "methylprednisolone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of R-ESHAP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "carmustine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of HDT-auto conditioning."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "lomustine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of HDT-auto conditioning.",
+    "May be combined with etoposide and corticosteroids for palliative treatment."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "melphalan",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of BEAM and LEAM conditioning for HDT-auto."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cyclophosphamide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May replace melphalan in HDT-auto conditioning during drug shortage.",
+    "May be combined with etoposide and corticosteroids for palliative treatment."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ofatumumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "radiotherapy",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Consider consolidation before or after HDT-auto for localised FDG-avid residual disease or PMR after reinduction.",
+    "Consider palliative treatment for symptom and disease control.",
+    "An option for holding or bridging before CAR T-cell therapy, especially for predominantly or entirely localised disease; it may also supplement systemic bridging.",
+    "Consider for selected patients relapsing after CAR T-cell therapy."
+   ],
+   "administration": "May be delivered before or after HDT-auto, or as holding or bridging before CAR T-cell infusion.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_04",
+    "path_12"
+   ]
+  },
+  {
+   "name": "involved site radiotherapy",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "An option for holding or bridging before CAR T-cell therapy."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10",
+    "path_11"
+   ]
+  },
+  {
+   "name": "total body irradiation",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Adding total body irradiation to intensify high-dose therapy increases toxicity without improving efficacy."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "radioimmunoconjugates",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "R-GemOx",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "gemcitabine",
+    "oxaliplatin"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Consider for patients unsuitable for second-line CAR T-cell therapy or HDT-auto, particularly when third-line CAR T-cell or anti-CD3xCD20 BsAb therapy may be appropriate."
+   ],
+   "administration": "Consider four to eight cycles.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "GemOx",
+   "type": "regimen",
+   "components": [
+    "gemcitabine",
+    "oxaliplatin"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "The chemotherapy combination used with glofitamab or investigated with epcoritamab in transplant-ineligible rrLBCL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "oxaliplatin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of R-GemOx."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "glofitamab + GemOx",
+   "type": "regimen",
+   "components": [
+    "glofitamab",
+    "gemcitabine",
+    "oxaliplatin"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Offer, if available, to patients unsuitable for second-line CAR T-cell therapy or HDT-auto."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "epcoritamab in combination with GemOx",
+   "type": "regimen",
+   "components": [
+    "epcoritamab",
+    "gemcitabine",
+    "oxaliplatin"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Investigated in a phase Ib/II single-arm study in the setting of patients unsuitable for second-line CAR T-cell therapy or HDT-auto."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "BR",
+   "type": "regimen",
+   "components": [
+    "bendamustine",
+    "rituximab"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Discussed as a treatment with modest efficacy for patients unsuitable for second-line CAR T-cell therapy or HDT-auto.",
+    "Used as a comparator in a phase 3 trial of epcoritamab monotherapy."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Pola-BR",
+   "type": "regimen",
+   "components": [
+    "polatuzumab",
+    "bendamustine",
+    "rituximab"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Consider in selected patients unsuitable for second-line CAR T-cell therapy or HDT-auto who did not receive polatuzumab first line.",
+    "An alternative in later lines when neither CAR T-cell nor anti-CD3xCD20 BsAb therapy is suitable.",
+    "An option for bridging after apheresis and for relapse after CAR T-cell therapy."
+   ],
+   "administration": "When selected for CIT holding or bridging, treatment typically consists of a single cycle. Avoid before apheresis where possible because of bendamustine exposure.",
+   "key_toxicities": [
+    "The bendamustine component raises concern about CAR T-cell manufacturing failure and inferior subsequent CAR T-cell outcomes when given before apheresis.",
+    "Prior bendamustine may adversely affect subsequent CD3xCD20 BsAb efficacy, particularly with a short interval, but the evidence is conflicting and not definitive."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05",
+    "path_08",
+    "path_11",
+    "path_12"
+   ]
+  },
+  {
+   "name": "bendamustine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A component of BR and Pola-BR."
+   ],
+   "administration": "Preferably avoid holding therapy containing bendamustine before apheresis.",
+   "key_toxicities": [
+    "Exposure before apheresis is associated with increased CAR T-cell manufacturing failure and inferior outcomes after CAR T-cell therapy.",
+    "There is uncertain, conflicting evidence that prior exposure may impair subsequent CD3xCD20 BsAb efficacy, especially when the treatment interval is short."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10"
+   ]
+  },
+  {
+   "name": "polatuzumab vedotin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included as polatuzumab in Pola-BR for selected polatuzumab-naïve patients with rrLBCL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Tafa-Len",
+   "type": "regimen",
+   "components": [
+    "tafasitamab",
+    "lenalidomide"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Where available, consider for selected patients unsuitable for second-line CAR T-cell therapy or HDT-auto, with caution if third-line CD19-targeting CAR T-cell therapy may be appropriate.",
+    "An alternative for patients unsuitable for both CAR T-cell and anti-CD3xCD20 BsAb therapies."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "tafasitamab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A monoclonal antibody directed against CD19.",
+   "approved_indications": [
+    "Used with lenalidomide in selected patients with rrLBCL; caution is advised when later CD19-targeting CAR T-cell therapy may be an option."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "lenalidomide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used with tafasitamab in selected patients with rrLBCL.",
+    "Studied with rituximab and brentuximab vedotin.",
+    "Lenalidomide-based treatment showed activity in an observational United States cohort after CAR T-cell therapy."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CAR T-cell therapy",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "Uses CD19-directed autologous CAR T cells.",
+   "approved_indications": [
+    "Offer CD19-targeting therapy to fit patients with primary refractory disease or relapse ≤12 months after completing first-line CIT.",
+    "Offer third-line therapy to fit patients who have not previously received CD19-targeting CAR T-cell therapy."
+   ],
+   "administration": "The treatment sequence includes apheresis, manufacturing, lymphodepletion and CAR T-cell infusion. Holding and bridging may be used to preserve fitness and control disease.",
+   "key_toxicities": [
+    "Cytokine release syndrome (CRS).",
+    "Immune effector cell-associated neurotoxicity syndrome (ICANS).",
+    "Persistent cytopenias, infections and impaired performance status can constrain subsequent treatment.",
+    "Real-world 12-month NRM is 5%–7%, rising to 10% in patients aged >70 years.",
+    "The US Lymphoma CAR T Consortium reported 5-year NRM of 16.2%.",
+    "Performance status ≥2 is associated with significantly higher treatment-related mortality."
+   ],
+   "monitoring": [
+    "PET-CT response at 30 days predicts subsequent progression or relapse."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "axicabtagene ciloleucel (axi-cel)",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "An autologous CAR T-cell product directed against CD19.",
+   "approved_indications": [
+    "A standard second-line treatment for CAR T-cell-fit patients with primary refractory disease or relapse ≤12 months after completing first-line CIT.",
+    "Licensed for third-line treatment of LBCL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "lisocabtagene maraleucel",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "An autologous CAR T-cell product directed against CD19.",
+   "approved_indications": [
+    "A standard second-line treatment for CAR T-cell-fit patients with primary refractory disease or relapse ≤12 months after completing first-line CIT.",
+    "Licensed for third-line treatment of LBCL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "tisagenlecleucel (tisa-cel)",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "An autologous CAR T-cell product directed against CD19.",
+   "approved_indications": [
+    "Licensed for third-line treatment of LBCL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "anti-CD3xCD20 BsAb therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": "Bispecific antibody therapy directed against CD3 and CD20.",
+   "approved_indications": [
+    "Offer epcoritamab or glofitamab to patients unsuitable for CAR T-cell therapy.",
+    "Offer epcoritamab or glofitamab to suitable patients after CAR T-cell relapse."
+   ],
+   "administration": "Step-up dosing and corticosteroid prophylaxis are used in differing schedules to reduce CRS and ICANS.",
+   "key_toxicities": [
+    "CRS and ICANS occur significantly less often than after CAR T-cell therapy.",
+    "Infections, including COVID-19, are commonly reported."
+   ],
+   "monitoring": [
+    "Assess CD20 expression by repeat biopsy before each treatment line, unless biopsy is clinically unsafe."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "epcoritamab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A bispecific antibody directed against CD3 and CD20.",
+   "approved_indications": [
+    "Licensed for third-line treatment.",
+    "Offer to patients unsuitable for CAR T-cell therapy.",
+    "Offer to suitable patients after CAR T-cell relapse.",
+    "Investigated with GemOx and as monotherapy against R-GemOx and BR."
+   ],
+   "administration": "Administer subcutaneously until PD or unacceptable toxicity. Step-up dosing and corticosteroid prophylaxis are used with this therapeutic class.",
+   "key_toxicities": [
+    "The anti-CD3xCD20 BsAb class is associated with CRS, ICANS and infections, including COVID-19; CRS and ICANS are significantly less frequent than after CAR T-cell therapy."
+   ],
+   "monitoring": [
+    "Assess CD20 expression before each treatment line through repeat biopsy unless clinically unsafe."
+   ],
+   "pathway_refs": [
+    "path_07",
+    "path_12"
+   ]
+  },
+  {
+   "name": "glofitamab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A bispecific antibody directed against CD3 and CD20.",
+   "approved_indications": [
+    "Licensed for third-line treatment.",
+    "Offer to patients unsuitable for CAR T-cell therapy.",
+    "Offer to suitable patients after CAR T-cell relapse.",
+    "Used with GemOx for patients unsuitable for second-line CAR T-cell therapy or HDT-auto."
+   ],
+   "administration": "Administer intravenously for a maximum of 12 cycles as monotherapy. Step-up dosing and corticosteroid prophylaxis are used with this therapeutic class.",
+   "key_toxicities": [
+    "The anti-CD3xCD20 BsAb class is associated with CRS, ICANS and infections, including COVID-19; CRS and ICANS are significantly less frequent than after CAR T-cell therapy."
+   ],
+   "monitoring": [
+    "Assess CD20 expression before each treatment line through repeat biopsy unless clinically unsafe."
+   ],
+   "pathway_refs": [
+    "path_07",
+    "path_12"
+   ]
+  },
+  {
+   "name": "mosunetuzumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A bispecific antibody directed against CD3 and CD20.",
+   "approved_indications": [
+    "Evaluated as monotherapy in single-arm studies for rrLBCL after ≥2 prior treatment lines."
+   ],
+   "administration": "The therapeutic class uses differing step-up dosing and corticosteroid prophylaxis approaches.",
+   "key_toxicities": [
+    "The anti-CD3xCD20 BsAb class is associated with CRS, ICANS and infections, including COVID-19; CRS and ICANS are significantly less frequent than after CAR T-cell therapy."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "odronextamab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A bispecific antibody directed against CD3 and CD20.",
+   "approved_indications": [
+    "Evaluated as monotherapy in single-arm studies for rrLBCL after ≥2 prior treatment lines."
+   ],
+   "administration": "The therapeutic class uses differing step-up dosing and corticosteroid prophylaxis approaches.",
+   "key_toxicities": [
+    "The anti-CD3xCD20 BsAb class is associated with CRS, ICANS and infections, including COVID-19; CRS and ICANS are significantly less frequent than after CAR T-cell therapy."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Loncastuximab tesirine",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A CD19-directed antibody drug conjugate carrying a pyrrolobenzodiazepine payload.",
+   "approved_indications": [
+    "An alternative for patients unsuitable for both CAR T-cell and anti-CD3xCD20 BsAb therapies.",
+    "An option after CAR T-cell relapse."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "In the cited third-line single-arm study, 19% discontinued treatment because of deranged liver function or oedema."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "brentuximab vedotin",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An antibody drug conjugate directed against CD30.",
+   "approved_indications": [
+    "Studied as an addition to lenalidomide and rituximab in a randomised trial, irrespective of lymphoma CD30 expression."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "lenalidomide and rituximab",
+   "type": "regimen",
+   "components": [
+    "lenalidomide",
+    "rituximab"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "The treatment combination to which brentuximab vedotin was added in a randomised trial."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "brentuximab vedotin with lenalidomide and rituximab",
+   "type": "regimen",
+   "components": [
+    "brentuximab vedotin",
+    "lenalidomide",
+    "rituximab"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Investigated in a randomised trial irrespective of lymphoma CD30 expression."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "corticosteroids",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Prophylaxis to reduce CRS and ICANS during anti-CD3xCD20 BsAb treatment.",
+    "Holding or bridging before CAR T-cell therapy, alone or with radiotherapy or chemotherapy.",
+    "Combination with etoposide and cyclophosphamide, lomustine or procarbazine for palliative treatment."
+   ],
+   "administration": "Systemic corticosteroids may be used in combined modality bridging.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10",
+    "path_11"
+   ]
+  },
+  {
+   "name": "procarbazine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May be combined with etoposide and corticosteroids for palliative treatment in less fit patients."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "etoposide with corticosteroids and cyclophosphamide",
+   "type": "regimen",
+   "components": [
+    "etoposide",
+    "corticosteroids",
+    "cyclophosphamide"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An oral chemotherapy approach for palliation in less fit patients."
+   ],
+   "administration": "Described among oral palliative chemotherapy approaches.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "etoposide with corticosteroids and lomustine",
+   "type": "regimen",
+   "components": [
+    "etoposide",
+    "corticosteroids",
+    "lomustine"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An oral chemotherapy approach for palliation in less fit patients."
+   ],
+   "administration": "Described among oral palliative chemotherapy approaches.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "etoposide with corticosteroids and procarbazine",
+   "type": "regimen",
+   "components": [
+    "etoposide",
+    "corticosteroids",
+    "procarbazine"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An oral chemotherapy approach for palliation in less fit patients."
+   ],
+   "administration": "Described among oral palliative chemotherapy approaches.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "low-dose chemotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "An alternative for patients unsuitable for both CAR T-cell and anti-CD3xCD20 BsAb therapies."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_08"
+   ]
+  },
+  {
+   "name": "supportive and palliative care",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Offer referral when appropriate, in consultation with patients and carers.",
+    "Consider referral after CAR T-cell relapse.",
+    "An alternative when patients are unsuitable for CAR T-cell and anti-CD3xCD20 BsAb therapies."
+   ],
+   "administration": "Individualise support to symptoms and personal care needs; provide opportunities to discuss end-of-life care and preferences.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "apheresis",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Part of the treatment pathway before CAR T-cell manufacturing and infusion."
+   ],
+   "administration": "Holding therapy precedes apheresis; bridging therapy follows apheresis and precedes CAR T-cell infusion. Treatment selection must account for washout periods.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "lymphodepleting chemotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used before CAR T-cell infusion."
+   ],
+   "administration": "Precedes CAR T-cell infusion.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "holding and/or bridging therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Consider before CAR T-cell therapy according to tumour burden, distribution and progression rate, with the aim of controlling disease, improving symptoms and preserving fitness and performance status."
+   ],
+   "administration": "Holding treatment is given before apheresis; bridging treatment is delivered between apheresis and CAR T-cell infusion. Options include radiotherapy, corticosteroids, CIT and combined modality treatment. Preferably avoid bendamustine before apheresis.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess response and continuing fitness; lack of response does not preclude CAR T-cell infusion if the patient remains fit."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "combined modality bridging",
+   "type": "other",
+   "components": [
+    "radiotherapy",
+    "corticosteroids",
+    "chemotherapy"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An option before CAR T-cell therapy."
+   ],
+   "administration": "Combine radiotherapy to bulky sites with systemic corticosteroids or chemotherapy.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "immune checkpoint inhibitors",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Some activity was reported in an observational Spain and United Kingdom cohort after CAR T-cell relapse."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "allogeneic stem cell transplant (allograft)",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Despite substantial uncertainty and toxicity concerns, consolidation may be considered for selected young, fit patients who relapse after third-line CAR T-cell therapy and achieve another remission."
+   ],
+   "administration": "Consider consolidation only after a further remission in carefully selected patients.",
+   "key_toxicities": [
+    "Considerable toxicity, including significant treatment-related mortality and morbidity.",
+    "Infections.",
+    "Graft-versus-host disease."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_14"
+   ]
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "large B-cell lymphoma",
+   "setting": "second_line",
+   "patient_population": "Patients fit for CAR T-cell therapy who have primary refractory disease or relapse ≤12 months after completing first-line CIT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Evaluate eligibility and physiological fitness for both CAR T-cell therapy and HDT-auto in every patient with rrLBCL. (1A)",
+    "Offer CD19-targeting CAR T-cell therapy to eligible patients with primary refractory disease or relapse ≤12 months after first-line CIT. (1A)",
+    "There is no upper age limit for CAR T-cell therapy, but performance status ≥2 is associated with significantly greater treatment-related mortality.",
+    "Patients should generally have estimated glomerular filtration rate >30 mL/min, left ventricular ejection fraction >40% without clinical cardiac failure, adequate liver function, blood counts and marrow function unless impaired by lymphoma infiltration, resting oxygen saturation >92%, and ECOG performance status 0–1 at apheresis.",
+    "ECOG performance status can be ≤2 before lymphodepletion, although outcomes appear inferior. Physiological assessment may influence product selection because toxicity profiles differ."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "axicabtagene ciloleucel (axi-cel)",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "A current second-line standard for CAR T-cell-fit patients with primary refractory disease or early relapse.",
+     "key_outcomes": "ZUMA-7 demonstrated significant EFS and OS improvements compared with platinum-based CIT followed by HDT-auto in responding patients.",
+     "duration_cycles": null
+    },
+    {
+     "name": "lisocabtagene maraleucel",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "A current second-line standard for CAR T-cell-fit patients with primary refractory disease or early relapse.",
+     "key_outcomes": "TRANSFORM demonstrated a significant EFS benefit, but not an OS benefit, compared with CIT followed by HDT-auto in responding patients. Single-arm studies of axi-cel and liso-cel in patients ineligible for HDT-auto reported comparable responses and survival outcomes.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Assess tumour lysis risk in every patient and manage according to the current BSH GPP. (1B)",
+    "Use multidisciplinary, holistic care, including palliative care when appropriate."
+   ],
+   "special_considerations": "Repeat tissue biopsy before each treatment line unless clinically unsafe, confirming histology and assessing CD20 expression. (1B) Record performance status (1B) and restage with PET-CT. (1A) CD19 expression was not required for entry into the pivotal anti-CD19 CAR T-cell trials. BELINDA did not demonstrate superiority of tisagenlecleucel (tisa-cel) over CIT followed by HDT-auto in responding patients. Trial-design and product differences probably contributed to the differing trial results. Consider available clinical trials; licensing and funding differ between territories.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "large B-cell lymphoma",
+   "setting": "second_line",
+   "patient_population": "Patients fit for HDT-auto who relapse >12 months after completing first-line CIT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Offer platinum-based reinduction to patients eligible for HDT-auto. (1A)",
+    "Assess chemosensitivity after two to three cycles and review both response and the decision about HDT-auto in the MDT.",
+    "Offer HDT-auto for CMR. (1A)",
+    "Individualise management for PMR; consider HDT-auto when tumour burden is low and the Deauville score is 4. (2B)",
+    "If response is inadequate, or metabolic disease is stable or progressive after two to three cycles, offer third-line therapy, preferably following another biopsy. (1A)"
+   ],
+   "recommended_regimens": [
+    {
+     "name": "R-GDP",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "A platinum-based reinduction option with broadly similar efficacy to R-ICE, R-DHAP and R-ESHAP.",
+     "key_outcomes": null,
+     "duration_cycles": "two to three cycles"
+    },
+    {
+     "name": "R-ICE",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "A platinum-based reinduction option before HDT-auto in chemosensitive disease.",
+     "key_outcomes": null,
+     "duration_cycles": "two to three cycles"
+    },
+    {
+     "name": "R-DHAP",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "A platinum-based reinduction option before HDT-auto in chemosensitive disease.",
+     "key_outcomes": null,
+     "duration_cycles": "two to three cycles"
+    },
+    {
+     "name": "R-ESHAP",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "A platinum-based reinduction option before HDT-auto in chemosensitive disease.",
+     "key_outcomes": null,
+     "duration_cycles": "two to three cycles"
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "ofatumumab",
+     "reason": "ORCHARRD found no benefit from replacing rituximab with ofatumumab."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "after two to three cycles",
+     "method": "PET-CT",
+     "interpretation": "Evaluate metabolic response to determine suitability for HDT-auto. CMR predicts better outcomes than non-CMR, although selected patients with PMR may still benefit."
+    }
+   ],
+   "supportive_care": [
+    "Assess tumour lysis risk and manage according to the current BSH GPP. (1B)"
+   ],
+   "special_considerations": "Repeat tissue biopsy before treatment unless clinically unsafe, confirming histology and assessing CD20 expression. (1B) Adding rituximab improved these regimens in rituximab-naïve patients.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "large B-cell lymphoma",
+   "setting": "consolidation",
+   "patient_population": "HDT-auto-fit patients with relapse >12 months after first-line CIT who achieve CMR with platinum-based reinduction.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Offer HDT-auto following CMR after reinduction. (1A)",
+    "Review response and transplant suitability in the MDT.",
+    "BEAM or LEAM is generally used for conditioning.",
+    "If melphalan is unavailable because of a drug shortage, cyclophosphamide can replace it in BEAC."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "HDT-auto",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "Consolidation after successful platinum-based reinduction in transplant-fit patients with late relapse.",
+     "key_outcomes": "PARMA established a survival improvement from high-dose chemotherapy with autologous peripheral blood progenitor cell rescue compared with platinum-based chemotherapy alone in chemotherapy-sensitive disease.",
+     "duration_cycles": null
+    },
+    {
+     "name": "BEAM",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "One of the usual conditioning regimens for HDT-auto.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "LEAM",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "An established conditioning option for HDT-auto.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "BEAC",
+     "evidence_level": null,
+     "summary": "A conditioning alternative in which cyclophosphamide substitutes for melphalan.",
+     "conditions_for_use": "Drug shortage affecting melphalan availability."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "total body irradiation",
+     "reason": "Intensifying high-dose therapy with total body irradiation increases toxicity without improving efficacy."
+    },
+    {
+     "name": "radioimmunoconjugates",
+     "reason": "Trials showed no improvement in efficacy."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "after platinum-based CIT and before HDT-auto",
+     "method": "PET-CT",
+     "interpretation": "CMR identifies patients with more favourable post-transplant outcomes."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Metabolic tumour volume and maximum standardised uptake value may improve the predictive accuracy for PFS beyond the standard PET response assessment.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "large B-cell lymphoma",
+   "setting": "consolidation",
+   "patient_population": "HDT-auto-fit patients with PMR after reinduction for relapse >12 months after first-line CIT, particularly those with low tumour burden and a Deauville 4 response.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Individualise treatment rather than excluding HDT-auto solely because CMR has not been achieved.",
+    "Consider HDT-auto for low-volume disease with a Deauville 4 response. (2B)",
+    "Consider radiotherapy consolidation before or after HDT-auto in patients with PMR following reinduction chemotherapy. (2B)",
+    "For localised FDG-avid residual disease, consider radiotherapy before or after HDT-auto.",
+    "Repeat PET-CT when there is a significant delay before HDT because patients with PMR have a high risk of progression."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "HDT-auto",
+     "evidence_level": null,
+     "summary": "May benefit selected patients without CMR, especially those with PMR and Deauville score 4; the decision should be individualised. (2B)",
+     "conditions_for_use": "Chemosensitive residual disease, particularly low tumour burden with Deauville 4."
+    },
+    {
+     "name": "radiotherapy",
+     "evidence_level": null,
+     "summary": "Consider consolidation either before or after HDT-auto in PMR. (2B)",
+     "conditions_for_use": "Residual disease after reinduction, particularly when localised and FDG-avid."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "after two to three cycles of reinduction",
+     "method": "PET-CT",
+     "interpretation": "Use metabolic response and tumour burden to inform individualised MDT assessment."
+    },
+    {
+     "timepoint": "if delivery of HDT is significantly delayed",
+     "method": "repeat PET-CT",
+     "interpretation": "Reassess response because progression risk is high in PMR."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Patients without CMR may still benefit from HDT-auto compared with alternative management, including CAR T-cell therapy. Apparent benefits of radiotherapy consolidation in observational studies may reflect patient selection.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "large B-cell lymphoma",
+   "setting": "second_line",
+   "patient_population": "Patients unsuitable for second-line CAR T-cell therapy or unfit for HDT-auto.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Individualise treatment according to physiological fitness, first-line treatment and possible eligibility for third-line CAR T-cell therapy or anti-CD3xCD20 BsAb. (1B)",
+    "Offer glofitamab + GemOx where available. (1A)",
+    "For sufficiently fit patients, platinum-based CIT remains an option.",
+    "Consider a rituximab-containing regimen without bendamustine when subsequent T-cell-mediated therapy may be appropriate. (2B)",
+    "Consider Pola-BR only in selected patients not exposed to polatuzumab in first-line therapy, with particular caution about subsequent CAR T-cell therapy and possibly anti-CD3xCD20 BsAb. (2B)",
+    "Consider tafasitamab and lenalidomide where available in selected patients, with caution when third-line CD19-targeting CAR T-cell therapy may be feasible. (2B)",
+    "For frail patients, consider oral etoposide-based treatment with or without rituximab or the palliative approaches described for later lines. (2B)"
+   ],
+   "recommended_regimens": [
+    {
+     "name": "glofitamab + GemOx",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "Offer where available to patients unsuitable for second-line CAR T-cell therapy or HDT-auto.",
+     "key_outcomes": "A randomised phase 3 trial in transplant-ineligible patients showed significant OS and PFS improvements compared with R-GemOx.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "R-GemOx",
+     "evidence_level": null,
+     "summary": "Consider a bendamustine-free rituximab-containing regimen for four to eight cycles. (2B) In a favourable-risk cohort enriched for late relapse and rituximab-naïve patients, ORR was 46% and median PFS was 5 months.",
+     "conditions_for_use": "Especially relevant when third-line CAR T-cell therapy or anti-CD3xCD20 BsAb may be appropriate."
+    },
+    {
+     "name": "platinum-based CIT",
+     "evidence_level": null,
+     "summary": "An option for patients with sufficient physiological fitness.",
+     "conditions_for_use": "Patients fit enough for this approach despite ineligibility for second-line CAR T-cell therapy or HDT-auto."
+    },
+    {
+     "name": "Pola-BR",
+     "evidence_level": null,
+     "summary": "Consider in selected patients without first-line polatuzumab exposure. (2B) In a randomised trial in polatuzumab-naïve patients, CR was 39% and median PFS was 6–9 months. A higher-risk UK real-world cohort, including some post-CAR T-cell relapses, had a CR rate of 32% and PFS of only 4.8 months.",
+     "conditions_for_use": "Selection must account for the potential adverse effect of bendamustine on later CAR T-cell therapy and possibly anti-CD3xCD20 BsAb."
+    },
+    {
+     "name": "tafasitamab and lenalidomide",
+     "evidence_level": null,
+     "summary": "Consider where available in selected patients. (2B) A single-arm study after one to three prior lines reported ORR 58%, CR 41% and median PFS 11.6 months, but excluded high-risk patients. A real-world cohort with more refractory disease reported ORR 31%, CR 19% and median PFS 1.9 months.",
+     "conditions_for_use": "Use caution if subsequent CD19-targeting CAR T-cell therapy is anticipated."
+    },
+    {
+     "name": "oral etoposide-based chemotherapy",
+     "evidence_level": null,
+     "summary": "Consider with or without rituximab in frail patients. (2B)",
+     "conditions_for_use": "Frailty limiting more intensive treatment."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "Pola-BR",
+     "reason": "Avoid where possible when third-line CAR T-cell therapy may be suitable: bendamustine before apheresis is associated with increased manufacturing failure and inferior outcomes after CAR T-cell therapy."
+    },
+    {
+     "name": "tafasitamab",
+     "reason": "May be best avoided when third-line CD19-targeting CAR T-cell therapy is likely, despite limited evidence suggesting at least partial retention of CD19 expression after tafasitamab."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Adopt palliative treatment approaches when appropriate for frailer patients."
+   ],
+   "special_considerations": "Most investigated therapies in this population do not produce durable remissions. Outcomes are better after only one prior line and with relapsed rather than primary refractory disease. There are no data on Pola-BR activity after first-line polatuzumab. Evidence concerning the effect of prior bendamustine on subsequent CD3xCD20 BsAb is conflicting and not definitive, with particular concern for short intervals between therapies. Epcoritamab with GemOx produced encouraging results in a phase Ib/II single-arm study; results of the phase 3 comparison of epcoritamab monotherapy with R-GemOx and BR were awaited.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "large B-cell lymphoma",
+   "setting": "third_line_plus",
+   "patient_population": "Patients fit for CAR T-cell therapy who have not previously received CD19-targeting CAR T-cell therapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Offer third-line CAR T-cell therapy to eligible patients without prior CD19-targeting CAR T-cell treatment. (1B)",
+    "This pathway may follow intensive platinum-based CIT with or without HDT-auto, or less intensive second-line CIT.",
+    "Assess organ function and physiological fitness rather than applying an upper age limit.",
+    "Generally require estimated glomerular filtration rate >30 mL/min, left ventricular ejection fraction >40% without clinical cardiac failure, adequate liver function, blood counts and marrow function unless affected by lymphoma infiltration, resting oxygen saturation >92%, and ECOG performance status 0–1 at apheresis.",
+    "ECOG performance status can be ≤2 before lymphodepletion, but outcomes appear inferior."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "axi-cel",
+     "evidence_level": null,
+     "recommendation_grade": "1B",
+     "summary": "A licensed third-line CD19-directed autologous CAR T-cell option.",
+     "key_outcomes": "In the single-arm ZUMA-1 study, CR was 58% and 5-year PFS was 32%.",
+     "duration_cycles": null
+    },
+    {
+     "name": "tisa-cel",
+     "evidence_level": null,
+     "recommendation_grade": "1B",
+     "summary": "A licensed third-line CD19-directed autologous CAR T-cell option.",
+     "key_outcomes": "In the single-arm JULIET study, CR was 39% and 3-year PFS was 31%.",
+     "duration_cycles": null
+    },
+    {
+     "name": "liso-cel",
+     "evidence_level": null,
+     "recommendation_grade": "1B",
+     "summary": "A licensed third-line CD19-directed autologous CAR T-cell option.",
+     "key_outcomes": "In the single-arm TRANSCEND-NHL-001 study, CR was 53% and 2-year PFS was 41%.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "30 days after CAR T-cell therapy",
+     "method": "PET-CT",
+     "interpretation": "Response predicts subsequent progression or relapse."
+    }
+   ],
+   "supportive_care": [
+    "Offer referral for supportive and palliative care as appropriate, involving the patient and carers. (1C)"
+   ],
+   "special_considerations": "Pivotal trial analyses were per infused patient rather than intention to treat and therefore excluded early drop-out from rapid progression. In a UK series, only 74% of approved patients received infusion, mostly because of PD among those who dropped out. Outcomes in patients >65 years and those unfit for HDT-auto appear comparable, although some evidence suggests increased NRM and inferior outcomes in patients >75 years. Real-world 12-month NRM is 5%–7%, rising to 10% in patients >70 years; the US Lymphoma CAR T Consortium reported 5-year NRM of 16.2%. CAR T-cell administration and toxicity management are addressed in European consensus guidelines.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "large B-cell lymphoma",
+   "setting": "third_line_plus",
+   "patient_population": "Patients considered unsuitable for CAR T-cell therapy after ≥2 prior lines of therapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Offer anti-CD3xCD20 BsAb therapy with epcoritamab or glofitamab when CAR T-cell therapy is unsuitable. (1B)",
+    "Confirm histology and evaluate CD20 expression before each treatment line unless biopsy is clinically unsafe. (1B)"
+   ],
+   "recommended_regimens": [
+    {
+     "name": "epcoritamab",
+     "evidence_level": null,
+     "recommendation_grade": "1B",
+     "summary": "A licensed third-line anti-CD3xCD20 BsAb, administered subcutaneously.",
+     "key_outcomes": "A single-arm study reported ORR 63%, CR 40%, median DoCR 20.8 months and median PFS 4.4 months.",
+     "duration_cycles": "until PD or unacceptable toxicity"
+    },
+    {
+     "name": "glofitamab",
+     "evidence_level": null,
+     "recommendation_grade": "1B",
+     "summary": "A licensed third-line anti-CD3xCD20 BsAb, administered intravenously.",
+     "key_outcomes": "A single-arm study reported ORR 52%, CR 40%, median DoCR 26.9 months and median PFS 4.9 months.",
+     "duration_cycles": "a maximum of 12 cycles"
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Use the relevant step-up dosing and corticosteroid prophylaxis approach to reduce CRS and ICANS risk.",
+    "Offer supportive and palliative care referral when appropriate, in consultation with the patient and carers. (1C)"
+   ],
+   "special_considerations": "Loss of CD20 expression confers resistance to anti-CD3xCD20 BsAb. Infections, including COVID-19, are commonly reported. CRS and ICANS occur significantly less frequently than with CAR T-cell therapy. Mosunetuzumab and odronextamab have also been evaluated as monotherapy in single-arm studies after ≥2 prior lines, but the named recommended third-line agents are epcoritamab and glofitamab.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "large B-cell lymphoma",
+   "setting": "third_line_plus",
+   "patient_population": "Patients unsuitable for both CAR T-cell therapy and anti-CD3xCD20 BsAb therapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider alternative systemic treatment, low-dose chemotherapy or supportive care when both CAR T-cell and anti-CD3xCD20 BsAb approaches are unsuitable. (2B)",
+    "Consider palliative radiotherapy for symptom relief and disease control. (2B)",
+    "Offer referral for supportive and palliative care as appropriate, with the patient and carers involved. (1C)"
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Pola-BR",
+     "evidence_level": null,
+     "summary": "An alternative when neither CAR T-cell therapy nor anti-CD3xCD20 BsAb is suitable. (2B)",
+     "conditions_for_use": "Selected patients unsuitable for both T-cell-mediated treatment approaches."
+    },
+    {
+     "name": "loncastuximab",
+     "evidence_level": null,
+     "summary": "An alternative later-line treatment. (2B) A single-arm third-line study of loncastuximab tesirine reported ORR 48%, CR 25% and median PFS 4.9 months; 19% discontinued because of liver function abnormalities or oedema.",
+     "conditions_for_use": "Patients unsuitable for CAR T-cell therapy and anti-CD3xCD20 BsAb."
+    },
+    {
+     "name": "tafasitamab/lenalidomide",
+     "evidence_level": null,
+     "summary": "A listed alternative when both T-cell-mediated treatment approaches are unsuitable. (2B)",
+     "conditions_for_use": "Selected patients unsuitable for CAR T-cell therapy and anti-CD3xCD20 BsAb."
+    },
+    {
+     "name": "low-dose chemotherapy",
+     "evidence_level": null,
+     "summary": "An alternative later-line treatment. (2B)",
+     "conditions_for_use": "Patients unsuitable for CAR T-cell therapy and anti-CD3xCD20 BsAb."
+    },
+    {
+     "name": "supportive care",
+     "evidence_level": null,
+     "summary": "A listed alternative to further systemic treatment. (2B)",
+     "conditions_for_use": "Patients unsuitable for both CAR T-cell therapy and anti-CD3xCD20 BsAb."
+    },
+    {
+     "name": "palliative radiotherapy",
+     "evidence_level": null,
+     "summary": "Consider for symptom relief and disease control. (2B)",
+     "conditions_for_use": "Symptoms or disease distribution amenable to local treatment."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Integrate active management of symptoms and personal care needs.",
+    "Provide opportunities to discuss end-of-life care and explore patient preferences.",
+    "Tailor the level of support to individual needs."
+   ],
+   "special_considerations": "As trial context rather than a formal treatment recommendation, adding brentuximab vedotin to lenalidomide and rituximab significantly improved OS, PFS and response rates in a randomised trial, regardless of lymphoma CD30 expression.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "large B-cell lymphoma",
+   "setting": "palliative",
+   "patient_population": "Less fit or frail patients requiring symptom-directed treatment, including those unable to receive intensive second-line or later-line therapies.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider oral etoposide-based chemotherapy, with or without rituximab, in frail patients. (2B)",
+    "Choose oral chemotherapy with the aim of minimising cross-resistance to first-line treatment.",
+    "Consider palliative radiotherapy for symptom relief and disease control. (2B)",
+    "Individualise supportive care and discuss end-of-life preferences."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "etoposide",
+     "evidence_level": null,
+     "summary": "May be used alone as oral palliative chemotherapy.",
+     "conditions_for_use": "Less fit patients requiring a lower-intensity approach."
+    },
+    {
+     "name": "etoposide, corticosteroids and cyclophosphamide",
+     "evidence_level": null,
+     "summary": "A described oral chemotherapy combination for palliative treatment.",
+     "conditions_for_use": "Less fit patients, with treatment chosen to minimise cross-resistance to first-line therapy."
+    },
+    {
+     "name": "etoposide, corticosteroids and lomustine",
+     "evidence_level": null,
+     "summary": "A described oral chemotherapy combination for palliative treatment.",
+     "conditions_for_use": "Less fit patients requiring symptom-directed systemic treatment."
+    },
+    {
+     "name": "etoposide, corticosteroids and procarbazine",
+     "evidence_level": null,
+     "summary": "A described oral chemotherapy combination for palliative treatment.",
+     "conditions_for_use": "Less fit patients requiring symptom-directed systemic treatment."
+    },
+    {
+     "name": "rituximab",
+     "evidence_level": null,
+     "summary": "May accompany an oral etoposide-based regimen in frail patients. (2B)",
+     "conditions_for_use": "Optional addition to oral etoposide-based chemotherapy."
+    },
+    {
+     "name": "palliative radiotherapy",
+     "evidence_level": null,
+     "summary": "Consider for local symptom relief and disease control. (2B)",
+     "conditions_for_use": "Disease or symptoms suitable for local treatment."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Offer supportive and palliative care referral as appropriate, after consultation with the patient and carers. (1C)",
+    "Address symptoms and personal care needs throughout treatment.",
+    "Explore preferences regarding end-of-life care and adjust support to need."
+   ],
+   "special_considerations": "Retrospective studies of these oral chemotherapy approaches reported OR rates of 30%–40% and median OS of 3–12 months despite older patient populations than in prospective studies of newer drugs.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "large B-cell lymphoma",
+   "setting": "bridging",
+   "patient_population": "Patients selected for CAR T-cell therapy who need holding treatment before apheresis.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Determine the need for holding therapy from tumour burden, distribution and progression rate. (1C)",
+    "Select treatment according to prior therapies, physiological fitness, comorbidities, washout requirements and potential effects on CAR T-cell manufacture and outcomes. (1C)",
+    "The CAR T-cell centre should guide decisions with radiation oncologist involvement, considering clinical status, time to apheresis, manufacturing turnaround and relevant washout periods.",
+    "Preferably avoid bendamustine before apheresis. (2B)",
+    "Radiotherapy is especially suitable for disease that is mostly or entirely localised and should also be considered alongside systemic treatment."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "involved site radiotherapy",
+     "evidence_level": null,
+     "summary": "An option for holding treatment, particularly for predominantly localised disease. (2B)",
+     "conditions_for_use": "Disease distribution permitting effective local treatment, including bulky sites."
+    },
+    {
+     "name": "corticosteroids",
+     "evidence_level": null,
+     "summary": "A holding option alone or as part of combined-modality treatment. (2B)",
+     "conditions_for_use": "Selection based on disease characteristics, fitness and timing of apheresis."
+    },
+    {
+     "name": "R-GDP",
+     "evidence_level": null,
+     "summary": "An example of non-cross-resistant CIT for holding treatment, typically given as a single cycle. (2B)",
+     "conditions_for_use": "Patients without prior exposure when a platinum-based regimen is appropriate."
+    },
+    {
+     "name": "R-ICE",
+     "evidence_level": null,
+     "summary": "A platinum-based systemic holding option.",
+     "conditions_for_use": "Patients who have not previously received the regimen."
+    },
+    {
+     "name": "radiotherapy plus systemic corticosteroids or chemotherapy",
+     "evidence_level": null,
+     "summary": "Combined-modality holding treatment using radiotherapy for bulky sites and systemic treatment for broader disease control. (2B)",
+     "conditions_for_use": "Patients for whom both local and systemic treatment are appropriate."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "bendamustine",
+     "reason": "Preferably avoid before apheresis because exposure is associated with increased CAR T-cell manufacturing failure and inferior post-CAR T-cell outcomes."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Use holding treatment to control disease, relieve symptoms and maintain fitness and performance status."
+   ],
+   "special_considerations": "Pola-BR appears among the overall holding/bridging options (2B), but the guideline specifically prefers avoiding bendamustine before apheresis. Observational evidence for a survival or toxicity advantage from radiotherapy is mixed.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "large B-cell lymphoma",
+   "setting": "bridging",
+   "patient_population": "Patients awaiting CAR T-cell infusion after apheresis who require disease control.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Base the need for bridging on tumour burden, distribution and progression rate. (1C)",
+    "Account for previous treatment, physiological fitness, comorbidities, infusion washout requirements and potential effects on CAR T-cell outcomes. (1C)",
+    "Coordinate treatment through the CAR T-cell centre, involving radiation oncologists and considering manufacturing turnaround.",
+    "Consider radiotherapy especially for predominantly localised disease, including as an adjunct to systemic bridging.",
+    "Proceed to CAR T-cell infusion despite lack of response to bridging if the patient remains fit."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "involved site radiotherapy",
+     "evidence_level": null,
+     "summary": "A bridging option, particularly for mostly or entirely localised disease. (2B)",
+     "conditions_for_use": "Suitable localised or bulky sites, including alongside systemic treatment."
+    },
+    {
+     "name": "corticosteroids",
+     "evidence_level": null,
+     "summary": "A systemic bridging option. (2B)",
+     "conditions_for_use": "Individualised according to disease and patient factors."
+    },
+    {
+     "name": "Pola-BR",
+     "evidence_level": null,
+     "summary": "A listed CIT bridging option; CIT is typically a single cycle of a non-cross-resistant regimen. (2B)",
+     "conditions_for_use": "Selection according to prior exposure, fitness, washout periods and planned CAR T-cell infusion."
+    },
+    {
+     "name": "R-GDP",
+     "evidence_level": null,
+     "summary": "A non-cross-resistant platinum-based CIT option, typically used as a single cycle. (2B)",
+     "conditions_for_use": "Patients who have not previously received the regimen."
+    },
+    {
+     "name": "R-ICE",
+     "evidence_level": null,
+     "summary": "A platinum-based systemic bridging option.",
+     "conditions_for_use": "Patients who have not previously received the regimen."
+    },
+    {
+     "name": "radiotherapy plus systemic corticosteroids or chemotherapy",
+     "evidence_level": null,
+     "summary": "A combined-modality option pairing treatment of bulky sites with systemic disease control. (2B)",
+     "conditions_for_use": "Patients who may benefit from both local and systemic bridging."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "after bridging and before CAR T-cell infusion",
+     "method": "response assessment",
+     "interpretation": "In the UK series, partial response or better was associated with improved survival after CAR T-cell therapy. Non-response does not preclude benefit from infusion if fitness is maintained."
+    }
+   ],
+   "supportive_care": [
+    "Control disease, improve symptoms and preserve fitness and performance status.",
+    "Reduce pre-infusion tumour burden where possible; greater burden is associated with poorer outcomes and severe CRS, so effective bridging may mitigate toxicity."
+   ],
+   "special_considerations": "Systemic bridging produces overall response rates around 40%–50%, with <20% achieving CR. UK data showed that 20% of apheresed patients were not infused, mainly because of rapid progression. UK and propensity-matched US analyses found no survival difference between patients receiving bridging and those not receiving it. Bridging was used in 54% of apheresed US patients versus 87% of UK patients.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "large B-cell lymphoma",
+   "setting": "third_line_plus",
+   "patient_population": "Patients with relapse or progression after CAR T-cell therapy who are suitable for further treatment.",
+   "biomarker_condition": "Assess CD19 and CD20 expression on repeat biopsy.",
+   "decision_rules": [
+    "Perform biopsy unless clinically unsafe to confirm rrLBCL and assess CD19 and CD20 expression. (1B)",
+    "Choose subsequent treatment according to persistent cytopenias or other CAR T-cell toxicities, fitness, prior treatments and responses, disease stage and progression rate. (1C)",
+    "Offer epcoritamab or glofitamab to suitable patients. (1B)",
+    "Consider radiotherapy in selected patients. (2B)",
+    "Other options include Pola-BR, platinum-containing regimens and loncastuximab. (2B)",
+    "Consider supportive and palliative care referral. (1C)"
+   ],
+   "recommended_regimens": [
+    {
+     "name": "epcoritamab",
+     "evidence_level": null,
+     "recommendation_grade": "1B",
+     "summary": "Offer anti-CD3xCD20 BsAb treatment to suitable patients after CAR T-cell relapse.",
+     "key_outcomes": "Among post-CAR T-cell patients in the pivotal epcoritamab trial, CR was 34%.",
+     "duration_cycles": "until PD or unacceptable toxicity"
+    },
+    {
+     "name": "glofitamab",
+     "evidence_level": null,
+     "recommendation_grade": "1B",
+     "summary": "Offer anti-CD3xCD20 BsAb treatment to suitable patients after CAR T-cell relapse.",
+     "key_outcomes": "Among post-CAR T-cell patients in the pivotal glofitamab trial, CR was 37%. The prospective Bicar study included 44 DLBCL cases after CAR T-cell failure, with ORR 66% and CR 36%.",
+     "duration_cycles": "a maximum of 12 cycles"
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "radiotherapy",
+     "evidence_level": null,
+     "summary": "Consider in selected patients after CAR T-cell relapse. (2B)",
+     "conditions_for_use": "Selected disease distributions and patient circumstances."
+    },
+    {
+     "name": "Pola-BR",
+     "evidence_level": null,
+     "summary": "A further treatment option after CAR T-cell relapse. (2B) A combined Spain and United Kingdom cohort, predominantly polatuzumab-naïve, reported outcomes comparable with anti-CD3xCD20 BsAb.",
+     "conditions_for_use": "Choice depends on ongoing toxicities, fitness, prior treatment and disease characteristics."
+    },
+    {
+     "name": "platinum-containing regimens",
+     "evidence_level": null,
+     "summary": "A listed treatment option after CAR T-cell relapse. (2B)",
+     "conditions_for_use": "Patients whose fitness, previous therapy and residual toxicities permit chemotherapy."
+    },
+    {
+     "name": "loncastuximab",
+     "evidence_level": null,
+     "summary": "A listed treatment option after CAR T-cell relapse. (2B) The guideline describes limited post-CAR T-cell activity for the CD19-targeting therapies tafasitamab and loncastuximab, with ORR 27%.",
+     "conditions_for_use": "Individualised selection based on fitness, ongoing toxicities and prior therapy."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Consider referral for supportive and palliative care. (1C)",
+    "Account for persistent cytopenias, infections and impaired performance status when selecting additional treatment."
+   ],
+   "special_considerations": "Outcomes after CAR T-cell progression are poor, particularly when progression occurs within 30–60 days. Observational cohorts reported some activity with immune checkpoint inhibitors and favourable responses with lenalidomide-based treatment, but these are not the formally recommended post-CAR T-cell options. Most relapses after third-line CAR T-cell therapy occur within 6 months; among patients in remission at 6 months, >80% remain in remission at 2 years.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_13",
+   "condition": "large B-cell lymphoma",
+   "setting": "consolidation",
+   "patient_population": "Eligible patients progressing after second-line CAR T-cell therapy who subsequently have chemosensitive disease.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider HDT-auto consolidation in eligible patients with chemosensitive disease after progression following second-line CAR T-cell therapy. (2C)",
+    "Do not assume a defined transplant-consolidation role after anti-CD3xCD20 BsAb; that role remains unknown."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "HDT-auto",
+     "evidence_level": null,
+     "summary": "Consider as consolidation for eligible patients with chemosensitive disease after second-line CAR T-cell failure. (2C)",
+     "conditions_for_use": "Transplant eligibility and chemotherapy sensitivity after progression."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Evidence after second-line CAR T-cell relapse is sparse. In ZUMA-7, 84 patients received third-line treatment after axi-cel; CR was 13% and median PFS from third-line initiation was 1.7 months. Of 60 patients treated with chemotherapy, nine underwent HDT-auto and one an allograft. Eight received third-line CAR T-cell therapy; six remained in remission, associated with an allograft in 4 patients or HDT-auto in 1 patient.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_14",
+   "condition": "large B-cell lymphoma",
+   "setting": "consolidation",
+   "patient_population": "Selected young, fit patients who relapse after third-line CAR T-cell therapy and achieve a further remission.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "An allograft may be considered for selected young, fit patients who obtain another remission after third-line CAR T-cell relapse. (2C)",
+    "Weigh possible relapse reduction against substantial treatment-related mortality and morbidity, including infections and graft-versushost disease."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "allogeneic stem cell transplant (allograft)",
+     "evidence_level": null,
+     "summary": "A possible consolidation strategy despite substantial uncertainty and toxicity concerns. (2C)",
+     "conditions_for_use": "Carefully selected young, fit patients in a further remission after third-line CAR T-cell relapse."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Allograft has modest efficacy and considerable toxicity but can be curative even after extensive prior treatment. In observational post-CAR T-cell cohorts, 6%–14% underwent allograft consolidation, with 12-month OS of 66%–84%. These selected-cohort outcomes do not resolve the uncertainty about its role.",
+   "condition_ref": null
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "SCOPE",
+   "content": "This British Society of Haematology (BSH) guideline addresses investigation and treatment of relapsed or refractory large B-cell lymphoma (LBCL). Newly diagnosed disease is covered by another guideline. Primary or secondary central nervous system (CNS) lymphoma, primary mediastinal large B-cell lymphoma, mediastinal grey-zone lymphoma and Burkitt lymphoma are excluded from its scope. Topics include selection for CAR T-cell therapy, holding and bridging treatment, and relapse after CAR T-cell therapy. Licensing and funding of the treatments described may differ between territories. Clinical trials are not reviewed, but available trial participation should be considered. Management should incorporate holistic, multidisciplinary care, including palliative care when appropriate."
+  },
+  {
+   "heading": "METHODOLOGY",
+   "content": "The guideline followed the BSH development process described at www.b-s-h.org.uk/guidelines. Development and Evaluation (GRADE) terminology was applied to assess evidence levels and recommendation strength, with reference to www.gradeworkinggroup.org."
+  },
+  {
+   "heading": "REVIEW OF THE MANUSCRIPT",
+   "content": "Review was undertaken by the BSH Guidelines Committee Haemato-Oncology Taskforce, the Guidelines Committee and the Haemato-Oncology Sounding Board. BSH members could comment through the members' website. Patient representatives nominated by Lymphoma Action also reviewed the guideline; their involvement does not necessarily signify the charity's approval or endorsement."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "LBCL comprise biologically diverse, clinically aggressive malignancies derived from mature B lymphocytes. Current classifications distinguish subtypes using morphological, molecular and clinical features. Most patients initially receive systemic chemoimmunotherapy (CIT) with curative intent. Although many are cured, around 10%–15% have primary refractory disease, and a further 20%–30% subsequently relapse. Positron emission tomography-computed tomography (PET-CT) has an established role in staging newly diagnosed LBCL. At relapse, PET-CT restaging improves identification of otherwise occult advanced disease and enables accurate response assessment, which predicts survival across treatment types. Suspected secondary CNS involvement should prompt consideration of investigations in accordance with the relevant BSH Good Practice Paper. In patients receiving second-line platinum-based CIT, time to progression is the strongest prognostic factor in rrLBCL. The rrLBCL international prognostic index (IPI) predicts overall survival using two variables: time to progression and age. Scores validated at diagnosis, including the IPI and age-adjusted IPI, retain some ability to predict response and progression but are less sensitive at relapse."
+  },
+  {
+   "heading": "DISEASE ASSESSMENT AND PROGNOSTIC FACTORS AT RELAPSE",
+   "content": "Before further treatment, histological confirmation of refractory or relapsed large B-cell lymphoma (rrLBCL) and exclusion of alternative pathology should be obtained whenever possible. Persistent fluorodeoxyglucose-positron emission tomography (FDG-PET) uptake without enlarging soft tissue lesions or new disease sites can represent immune or reactive changes rather than viable lymphoma. Relapse usually resembles the original biopsy histologically. Discordant histology is nevertheless encountered, particularly with late relapse or when dual pathology, including low-grade disease, was present initially. Gene expression and genomic classifications also usually remain concordant at relapse. However, mutations accumulate with increasing time from diagnosis. Late relapses may share few mutations with the original lymphoma, consistent with branching evolution, and some are clonally unrelated. Regardless of clonal relationship, late relapses are genetically distinct and often remain responsive to immunochemotherapy. Many rrLBCL treatments target CD20, CD19 or CD79b. These surface antigens are commonly, but not invariably, expressed at relapse. After rituximab, loss of CD20 or of its rituximab-binding site is more frequent in relapse samples than in diagnostic samples (6.7% vs. 1.6%). CD20 loss has been shown to cause resistance to anti-CD3xCD20 bispecific antibody (BsAb) treatment. CD79b is expressed in very many LBCL cases, but membrane expression levels and sialylation influence sensitivity to polatuzumab vedotin in vitro. The pivotal anti-CD19 chimeric antigen receptor (CAR) T-cell trials did not require CD19 expression for enrolment. CD19 expression intensity was unrelated to response in ZUMA-1, whereas CD19 expression correlated significantly with response and outcomes in ZUMA-7. CD19-negative relapse following CAR T-cell therapy is well documented. Patients with rrLBCL may develop tumour lysis; its risk assessment and management are addressed in a separate BSH good practice paper (GPP)."
+  },
+  {
+   "heading": "Recommendations for assessment of rrLBCL:",
+   "content": "Document performance status in every patient with rrLBCL. (1B) Restage with PET-CT. (1A) Before each treatment line, obtain another tissue biopsy, unless clinically unsafe, to establish histology and evaluate CD20 expression. (1B) Consider assessing CD19 expression when relapse follows CD19-targeting therapy. (2B) Evaluate tumour lysis risk in all patients and manage it according to the current BSH GPP. (1B)"
+  },
+  {
+   "heading": "SECOND-LINE TREATMENT Primary refractory disease or early relapse",
+   "content": "In the 1990s, PARMA demonstrated that, for chemotherapy-sensitive disease, adding high-dose chemotherapy with autologous peripheral blood progenitor cell rescue, termed high-dose therapy (HDT)-auto in this guideline, improved survival compared with platinum-based chemotherapy alone. In the rituximab era, relapse after CIT was associated with poor outcomes: 2-year progression-free survival (PFS) was 20%–30%, and survival was worse with primary refractory disease or relapse within 12 months of first-line treatment. CD19-targeting CAR T-cell therapy is superior to CIT in this population. ZUMA-7 demonstrated significantly better event-free survival (EFS) and overall survival (OS) with axicabtagene ciloleucel (axi-cel) than with platinum-based CIT followed by HDT-auto in responding patients. TRANSFORM similarly found a significant EFS benefit with lisocabtagene maraleucel, but not an OS benefit. BELINDA, in contrast, did not establish superiority of tisagenlecleucel (tisa-cel) over CIT followed by HDT-auto in responders. Differences between products and trial designs probably explain these divergent findings. Single-arm studies of axi-cel and liso-cel in patients considered unsuitable for HDT-auto reported comparable response and survival outcomes. Consequently, axi-cel and liso-cel are the current second-line standard for patients fit for CAR T-cell therapy who have primary refractory disease or relapse ≤12 months after completion of first-line CIT."
+  },
+  {
+   "heading": "Relapse >12 months after 1st-line CIT",
+   "content": "For patients fit for HDT-auto who relapse >12 months after completing first-line CIT, the standard remains two to three cycles of platinum-based CIT followed by HDT-auto consolidation if the lymphoma is chemosensitive. Common regimens have broadly similar efficacy: R-GDP comprises rituximab, gemcitabine, cisplatin and dexamethasone; R-ICE comprises rituximab, ifosfamide, carboplatin and etoposide; R-DHAP comprises rituximab, cisplatin, cytarabine and dexamethasone; and R-ESHAP comprises rituximab, etoposide, cisplatin, cytarabine and methylprednisolone. Adding rituximab improved these regimens in patients who had not previously received rituximab. ORCHARRD found no benefit from replacing rituximab with ofatumumab. PET-CT after platinum-based CIT identifies chemosensitivity and predicts survival after subsequent HDT-auto. Complete metabolic response (CMR) is associated with better outcomes than absence of CMR. Nevertheless, patients without CMR may still benefit more from HDT-auto than from alternative management, including CAR T-cell therapy, particularly those with partial metabolic response (PMR) and Deauville score 4. Because progression risk is high in PMR, repeat PET-CT should reassess response if delivery of HDT is substantially delayed. Additional quantitative PET measures, including metabolic tumour volume and maximum standardised uptake value, may improve PFS prediction. The multidisciplinary team (MDT) should review the response to second-line chemotherapy and the decision about HDT-auto. Conditioning usually uses BEAM or LEAM: carmustine or lomustine, together with etoposide, cytarabine and melphalan. During drug shortages, cyclophosphamide can replace melphalan in BEAC. Adding total body irradiation to intensify high-dose therapy increases toxicity without improving efficacy. Trials incorporating radioimmunoconjugates have likewise shown no efficacy improvement. Radiotherapy consolidation at relapse may be beneficial, although patient selection could explain this association. Most relapsed LBCL remains radiosensitive. Consolidative radiotherapy should therefore be considered before or after HDT-auto for localised residual FDG-avid disease."
+  },
+  {
+   "heading": "Patients unfit for CAR T or HDT-auto",
+   "content": "Several treatments have been studied for patients ineligible for second-line CAR T-cell therapy or unfit for HDT-auto, but most do not produce durable remissions. Outcomes are better after only one previous treatment line and in relapsed rather than primary refractory disease. Second-line selection should account for the possibility that many patients may qualify for third-line T-cell-mediated immunotherapy. Platinum-based CIT remains an option for sufficiently fit patients. In a favourable-prognosis cohort enriched for late relapse and rituximab-naïve patients, rituximab, gemcitabine and oxaliplatin (R-GemOx) produced an overall response rate (ORR) of 46% and median PFS of 5 months. A randomised phase 3 trial in transplant-ineligible patients found significantly better OS and PFS with the anti-CD3xCD20 BsAb glofitamab plus GemOx than with R-GemOx. A phase Ib/II single-arm study of epcoritamab with GemOx also reported encouraging outcomes. Bendamustine with rituximab has modest activity. In a randomised trial involving polatuzumab-naïve patients, adding polatuzumab as Pola-BR yielded a CR rate of 39% and median PFS of 6–9 months. A UK real-world cohort reported worse results, with CR of 32% and PFS of only 4.8 months, but included higher-risk patients, including some relapsing after CAR T-cell therapy. There are currently no data establishing Pola-BR activity in rrLBCL after first-line polatuzumab. Where possible, avoid Pola-BR in patients potentially suitable for third-line CAR T-cell therapy: bendamustine before apheresis is associated with more manufacturing failures and worse subsequent CAR T-cell outcomes. Evidence about prior bendamustine and later CD3xCD20 BsAb efficacy remains conflicting and inconclusive. There is nevertheless concern about impaired BsAb efficacy, particularly with a short interval between treatments. In a single-arm study after one to three previous lines, the anti-CD19 monoclonal antibody tafasitamab with lenalidomide (Tafa-Len) achieved ORR of 58%, CR of 41% and median PFS of 11.6 months; patients with high-risk features were excluded. A real-world cohort containing more refractory patients had markedly poorer results: ORR of 31%, CR of 19% and median PFS of 1.9 months. Limited evidence suggests at least partial preservation of CD19 after relapse on tafasitamab, but this antibody may be best avoided when third-line CD19-targeting CAR T-cell therapy is likely. A phase 3 randomised trial has compared epcoritamab monotherapy with R-GemOx and BR; results are awaited. For frailer patients, the palliative approaches described in the third-line section may be considered. Figure 1 presents recommended second- and third-line treatments for rrLBCL."
+  },
+  {
+   "heading": "Recommendations:",
+   "content": "Assess every patient with rrLBCL for eligibility and fitness for both CAR T-cell therapy and HDT-auto. (1A) Offer CD19-targeting CAR T-cell therapy to CAR T-cell-fit patients with primary refractory disease or relapse ≤12 months after completing first-line CIT. (1A) Offer a platinum-based regimen, such as R-ICE, R-GDP, R-DHAP or R-ESHAP, to HDT-auto-fit patients relapsing >12 months after completion of first-line CIT. (1A) Use PET-CT after two to three cycles to assess reinduction response, and offer HDT-auto when CMR is achieved. (1A) Individualise management of PMR; consider HDT-auto for a low-tumour-burden Deauville 4 response. (2B) Consider radiotherapy consolidation before or after HDT-auto for PMR following reinduction chemotherapy. (2B) Offer third-line treatment, preferably after another biopsy, when response is inadequate or metabolic disease remains stable or progresses after two to three reinduction cycles. (1A) For patients unsuitable for second-line CAR T-cell therapy or HDT-auto, individualise treatment according to fitness, first-line exposure and potential third-line eligibility for CAR T-cell therapy or anti-CD3xCD20 BsAb treatment. (1B) Offer glofitamab + GemOx where available. (1A) Consider rituximab-containing regimens that omit bendamustine, including four to eight cycles of RGemOx, particularly when third-line CAR T-cell therapy or anti-CD3xCD20 BsAb treatment may be appropriate. (2B) Consider Pola-BR in selected patients not exposed to first-line polatuzumab, while exercising caution with bendamustine if subsequent CAR T-cell therapy, and possibly anti-CD3xCD20 BsAb treatment, could be appropriate. (2B) Where available, consider tafasitamab and lenalidomide in selected patients, with caution if third-line CD19-targeting CAR T-cell therapy remains an option. (2B) In frail patients, consider oral etoposide-based chemotherapy with or without rituximab, as discussed in the following section. (2B)"
+  },
+  {
+   "heading": "THIRD-LINE AND SUBSEQUENT TREATMENT",
+   "content": "Third-line treatment may be needed after three different pathways: second-line CAR T-cell therapy; intensive second-line platinum-based multiagent CIT, with or without HDT-auto; or less intensive CIT given because the patient was considered unsuitable for both second-line CAR T-cell therapy and HDT-auto."
+  },
+  {
+   "heading": "Anti-CD19 CAR T-cell therapies",
+   "content": "Axi-cel, tisa-cel and liso-cel are autologous CD19-directed CAR T-cell products licensed for third-line LBCL treatment. Their pivotal trials, ZUMA-1, JULIET and TRANSCEND-NHL-001, were single-arm studies. Results were analysed among infused patients rather than by intention to treat, excluding early attrition from rapid progression. ZUMA-1 reported CR in 58% with axi-cel and 5-year PFS of 32%. JULIET reported CR in 39% with tisa-cel and 3-year PFS of 31%. TRANSCEND-NHL-001 reported CR in 53% with liso-cel and 2-year PFS of 41%. Several consortia have published real-world findings broadly consistent with these trials. In the UK series, only 74% of approved patients ultimately underwent infusion; progressive disease (PD) accounted for most attrition. UK data also indicate that dropout, PFS and toxicity rates have improved over time. Outcomes appear comparable in patients >65 years and those deemed unfit for HDT-auto. However, some evidence suggests greater non-relapse mortality (NRM) and poorer outcomes in patients >75 years."
+  },
+  {
+   "heading": "Bispecific antibodies",
+   "content": "Single-arm studies have assessed the anti-CD3xCD20 BsAb agents epcoritamab, glofitamab, mosunetuzumab and odronextamab as monotherapy for rrLBCL after ≥2 previous treatment lines. Step-up dosing and corticosteroid prophylaxis vary between treatments and aim to reduce cytokine release syndrome (CRS) and immune effector cell-associated neurotoxicity syndrome (ICANS). These complications occur significantly less frequently than after CAR T-cell therapy. Infections, including COVID-19, are commonly reported. Epcoritamab and glofitamab have third-line licences. Epcoritamab is administered subcutaneously until PD or unacceptable toxicity, whereas glofitamab is administered intravenously for a maximum of 12 cycles. Epcoritamab achieved ORR of 63%, including 40% CR, median duration of CR (DoCR) of 20.8 months and median PFS of 4.4 months. Glofitamab achieved ORR of 52%, including 40% CR, median DoCR of 26.9 months and median PFS of 4.9 months."
+  },
+  {
+   "heading": "Antibody drug conjugates",
+   "content": "Loncastuximab tesirine targets CD19 and delivers a pyrrolobenzodiazepine payload. In a single-arm third-line study, ORR was 48%, CR was 25% and median PFS was 4.9 months. Abnormal liver function or oedema led to treatment discontinuation in 19% of patients. In a randomised trial, adding brentuximab vedotin (anti-CD30) to lenalidomide and rituximab significantly improved OS, PFS and response rates, regardless of lymphoma CD30 expression."
+  },
+  {
+   "heading": "Palliative therapy and supportive care",
+   "content": "Management of rrLBCL should include active attention to symptoms and personal care requirements. Patients should have opportunities to discuss end-of-life care and express their preferences. Support should be tailored to individual needs. Oral chemotherapy has a long history of use in less fit patients, with regimens chosen to minimise cross-resistance with front-line treatment. Etoposide may be used alone or with corticosteroids plus cyclophosphamide, lomustine or procarbazine. Retrospective studies of these approaches included older patients than prospective studies of newer drugs, yet reported similar outcomes: OR rates of 30%–40% and median OS in the range of 3–12 months."
+  },
+  {
+   "heading": "Recommendations:",
+   "content": "Offer supportive and palliative care referral when appropriate, in discussion with the patient and carers. (1C) Offer third-line CAR T-cell therapy to fit patients who have not previously received CD19-targeting CAR T-cell therapy. (1B) Offer epcoritamab or glofitamab anti-CD3xCD20 BsAb treatment to patients considered unsuitable for CAR T-cell therapy. (1B) For relapse after second-line CD19-targeting CAR T-cell therapy, follow the recommendations in the post-CAR T-cell relapse section. If neither CAR T-cell therapy nor anti-CD3xCD20 BsAb treatment is suitable, alternatives include Pola-BR, loncastuximab, tafasitamab/lenalidomide, low-dose chemotherapy and supportive care. (2B) Consider palliative radiotherapy to control symptoms and disease. (2B)"
+  },
+  {
+   "heading": "PATIENT SELECTION AND BRIDGING TO CAR T-CELL THERAPY",
+   "content": "This section addresses selection of patients and disease management before CAR T-cell therapy. Administration of CAR T-cell therapy and management of its complications are outside this guideline's scope; European consensus guidance is referenced for these aspects."
+  },
+  {
+   "heading": "Patient selection for CAR T-cell therapy",
+   "content": "Real-world cohorts report 12-month NRM of 5%–7% after CAR T-cell therapy, increasing to 10% among patients aged >70 years. Late NRM remains a continuing risk: the US Lymphoma CAR T Consortium reported 5-year NRM of 16.2%. There is no upper age limit, but performance status ≥2 has been associated with significantly greater treatment-related mortality. Adequate organ function is necessary because of severe CRS and ICANS risks, which differ between CAR T-cell products. Patients should generally have estimated glomerular filtration rate >30 mL/min; left ventricular ejection fraction >40% without clinical cardiac failure; adequate liver function, blood counts and marrow function, except where compromised by lymphoma marrow infiltration; resting oxygen saturation >92%; and ECOG performance status of 0–1 at apheresis. ECOG performance status can be ≤2 before lymphodepletion, although outcomes appear worse. Objective physiological assessment may guide product selection according to established toxicity profiles."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "Consider whether holding and/or bridging treatment is needed according to disease factors, including tumour burden, distribution and speed of progression. (1C) Treatment selection should consider previous therapy, physiological fitness and co-morbidities, together with required washout periods before apheresis and/or CAR T-cell infusion and potential effects on manufacturing and treatment outcomes. (1C) Holding/bridging options include involved site radiotherapy, corticosteroids, CIT, usually a single cycle of a non-cross-resistant regimen such as R-GDP or Pola-BR, or combined treatment using radiotherapy for bulky sites plus systemic corticosteroids or chemotherapy. (2B) Preferably avoid bendamustine as holding treatment before apheresis. (2B)"
+  },
+  {
+   "heading": "Holding and bridging prior to CAR T-cell therapy",
+   "content": "Holding therapy, also termed pre-apheresis bridging, is given before apheresis; bridging therapy is given between apheresis and CAR T-cell infusion. Both aim to control lymphoma, relieve symptoms and maintain fitness and performance status. Routine UK data showed that 20% of patients undergoing apheresis did not reach CAR T-cell infusion, mainly because of rapid progression. Another objective is to reduce pre-infusion tumour burden, which is strongly associated with adverse CAR T-cell outcomes. Higher burden is associated with severe CRS, so effective bridging may reduce CAR T-cell toxicity. The UK series found no survival difference between patients receiving and not receiving bridging. US data likewise showed no difference after propensity score matching. Bridging was used in 54% of apheresed US patients versus 87% of UK cases. Among UK patients receiving bridging, achieving at least a partial response was associated with better survival after CAR T-cell therapy. The CAR T-cell centre, with radiation oncologist involvement, should guide the need for and choice of holding/bridging treatment. Decisions should account for clinical status, time until apheresis, manufacturing turnaround and washout requirements before apheresis and/or infusion. Since patients requiring CAR T-cell therapy are likely to have chemotherapy-insensitive disease, radiotherapy is an attractive holding/bridging option. Some observational studies associate radiotherapy with improved survival and lower toxicity, but the evidence is mixed. It is particularly suitable for predominantly or entirely localised disease and should also be considered as an adjunct to planned systemic bridging. Systemic options include glucocorticoids, Pola-BR and, in patients not previously exposed, platinum-based regimens such as R-GDP and R-ICE. Systemic bridging produces overall response rates of around 40%–50%, with <20% achieving CR. Failure to respond to bridging does not preclude benefit from CAR T-cell therapy; patients should proceed to infusion if they remain fit. Where possible, avoid bendamustine during holding therapy because it is associated with more manufacturing failures and poorer outcomes after CAR T-cell therapy."
+  },
+  {
+   "heading": "MANAGEMENT OF POST CAR T-CELL RELAPSE",
+   "content": "Most relapses following third-line CAR T-cell therapy occur within 6 months. Among patients still in remission at 6 months, >80% remain in remission at 2 years. PET-CT response at 30 days predicts later progression or relapse. Treatment failure reflects both disease and product characteristics. Product-related factors include in vivo CAR T-cell expansion pharmacokinetics, associated with CR rate and neurotoxicity, and T-cell fitness and phenotype: a naïve phenotype is favourable, whereas effector memory is unfavourable. Disease-related factors include tumour burden at lymphodepleting chemotherapy, CD19 expression strength, inflammation measured by C-reactive protein/ferritin and features of the lymphoma immune environment. Persistent cytopenias, infections and impaired performance status after CAR T-cell therapy can constrain subsequent treatment choice. Observational studies show poor outcomes after progression, especially when it occurs within 30–60 days. A combined Spanish and UK cohort, composed predominantly of polatuzumab-naïve patients, reported similar outcomes with Pola-BR and anti-CD3xCD20 BsAb; radiotherapy and immune checkpoint inhibitors also showed some activity. In a US cohort, the best responses occurred with Pola-BR, lenalidomide-based therapy and anti-CD3xCD20 BsAb. Across these studies, 6%–14% underwent consolidation with an allogeneic stem cell transplant (allograft), with 12-month OS of 66%–84%. The prospective Bicar study of glofitamab after CAR T-cell failure included 44 diffuse large B-cell lymphoma (DLBCL) cases, with ORR of 66% and CR of 36%. Among post-CAR T-cell patients in the pivotal BsAb trials, CR rates were 37% for glofitamab and 34% for epcoritamab. A retrospective French study reported very poor outcomes after CAR T-cell relapse regardless of treatment. The CD19-targeting agents tafasitamab and loncastuximab have limited activity in this setting, with ORR of 27%. Evidence after second-line CAR T-cell relapse is sparse. In ZUMA-7, 84 patients received third-line treatment after axi-cel; 13% achieved CR, and median PFS from third-line initiation was 1.7 months. Among 60 patients treated with chemotherapy, nine underwent HDT-auto and one received an allograft. Eight received third-line CAR T-cell therapy; six remained in remission, associated with an allograft in 4 patients or HDT-auto in 1 patient. Allograft has modest efficacy and substantial toxicity in LBCL, but can be curative even after extensive prior treatment. Its role remains highly uncertain. It could be considered for a small, selected group who progress after CAR T-cell therapy, obtain another remission and are young and fit. Any reduction in relapse risk may be partly counterbalanced by substantial treatment-related mortality and morbidity from infections and graft-versus-host disease."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "Consider referral for supportive and palliative care. (1C) Unless clinically unsafe, obtain a biopsy to confirm rrLBCL and assess CD19 and CD20 expression. (1B) Base subsequent treatment selection on persistent cytopenias or other post-CAR T-cell toxicities, fitness, previous treatment and response, disease stage and progression rate. (1C) Offer epcoritamab or glofitamab anti-CD3xCD20 BsAb treatment to suitable patients. (1B) Consider radiotherapy in selected patients. (2B) Other options are Pola-BR, platinum-containing regimens and loncastuximab. (2B) Consider HDT-auto consolidation for eligible patients with chemosensitive disease after progression following second-line CAR T-cell therapy. The role of transplant consolidation after anti-CD3xCD20 BsAb treatment is unknown. (2C) Despite substantial uncertainty and toxicity concerns, allograft consolidation may be an option for selected young, fit patients who relapse after third-line CAR T-cell therapy and subsequently achieve another remission. (2C)"
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

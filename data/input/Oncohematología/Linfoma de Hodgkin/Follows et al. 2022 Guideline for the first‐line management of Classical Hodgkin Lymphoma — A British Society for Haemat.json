@@ -1,0 +1,3503 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Guideline for the first-line management of Classical Hodgkin Lymphoma — A British Society for Haematology guideline",
+  "organization": "British Society for Haematology",
+  "doi": null,
+  "authors": [
+   {
+    "name": "George A. Follows",
+    "role": null,
+    "affiliation": "Department of Haematology, Cambridge University Teaching Hospitals NHS Foundation Trust, Cambridge, UK"
+   },
+   {
+    "name": "Sally F. Barrington",
+    "role": null,
+    "affiliation": "King's College London and Guy's and St Thomas' PET Centre, School of Biomedical Engineering and Imaging Sciences, King's College, London, UK"
+   },
+   {
+    "name": "Kaljit S. Bhuller",
+    "role": null,
+    "affiliation": "Paediatric, Teenage & Young Adult (TYA) Haematology, Leicester Royal Infirmary, University Hospitals of Leicester NHS Trust, Leicester, UK"
+   },
+   {
+    "name": "Dominic J. Culligan",
+    "role": null,
+    "affiliation": "Department of Haematology, Aberdeen Royal Infirmary, Aberdeen, UK"
+   },
+   {
+    "name": "David J. Cutter",
+    "role": null,
+    "affiliation": "Department of Oncology, Oxford Cancer and Haematology Centre, University of Oxford, Oxford, UK"
+   },
+   {
+    "name": "Eve Gallop-Evans",
+    "role": null,
+    "affiliation": "Velindre Cancer Centre, Cardiff, UK"
+   },
+   {
+    "name": "Shireen Kassam",
+    "role": null,
+    "affiliation": "Department of Haematology, King's College Hospital NHS Foundation Trust, London, UK"
+   },
+   {
+    "name": "Wendy Osborne",
+    "role": null,
+    "affiliation": "Department of Haematology, Newcastle Upon Tyne Hospitals NHS Trust, Newcastle, UK"
+   },
+   {
+    "name": "Shalal Sadullah",
+    "role": null,
+    "affiliation": "Department of Haematology, James Paget University Hospital, Great Yarmouth, UK"
+   },
+   {
+    "name": "William Townsend",
+    "role": null,
+    "affiliation": "Department of Haematology, University College Hospital London Hospitals NHS Trust, London, UK"
+   },
+   {
+    "name": "Benjamin J. Uttenthal",
+    "role": null,
+    "affiliation": "Department of Haematology, Cambridge University Teaching Hospitals NHS Foundation Trust, Cambridge, UK"
+   },
+   {
+    "name": "Graham P. Collins",
+    "role": null,
+    "affiliation": "Department of Clinical Haematology, Oxford Cancer and Haematology Centre, University of Oxford, Oxford, UK"
+   }
+  ],
+  "year": null,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Haematology",
+  "jurisdiction": "UK",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This guideline addresses first-line care for adults with classical Hodgkin lymphoma, covering pretreatment assessment, prognostic classification, and PET-directed chemotherapy and radiotherapy for early- and advanced-stage disease. It also considers treatment in teenagers and young adults, pregnancy, older patients, and HIV-related HL. Further guidance covers supportive care, fertility preservation, response assessment, follow-up, and the long-term consequences of treatment.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "classical Hodgkin lymphoma (HL)",
+   "Favourable early-stage disease",
+   "Unfavourable early-stage disease",
+   "Advanced-stage disease",
+   "HIV-related HL"
+  ],
+  "care_settings": [],
+  "target_population": [
+   "Adults diagnosed with classical Hodgkin lymphoma",
+   "Teenage and Young Adult (TYA) patients aged 16 to 24",
+   "Patients with HL during pregnancy",
+   "Patients with HL aged over 60",
+   "Patients with HIV-related HL"
+  ],
+  "therapeutic_areas": [
+   "chemotherapy",
+   "radiotherapy",
+   "combined-modality therapy",
+   "fertility preservation",
+   "anti-retroviral therapy",
+   "supportive care",
+   "anti-infection prophylaxis",
+   "irradiated blood products",
+   "follow-up",
+   "late effects",
+   "survivorship"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Neutropenia",
+    "associated_therapies": [
+     "ABVD",
+     "eBEACOPP",
+     "procarbazine"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "G-CSF is seldom needed with ABVD but is required with eBEACOPP.",
+     "A large paediatric trial reported substantially less neutropenia when dacarbazine replaced procarbazine during consolidation chemotherapy."
+    ],
+    "dose_modifications": "For most patients, neutropenia should not postpone ABVD administration (1B). With eBEACOPP, neutropenia on Day 1 of a new cycle generally requires a delay."
+   },
+   {
+    "event": "Thrombocytopenia",
+    "associated_therapies": [
+     "eBEACOPP"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": "Thrombocytopenia on Day 1 of a new eBEACOPP cycle generally requires treatment postponement."
+   },
+   {
+    "event": "Infectious complications and haematological treatment burden",
+    "associated_therapies": [
+     "ABVD",
+     "eBEACOPP",
+     "procarbazine"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Compared with eBEACOPP, ABVD has a more favourable safety profile for infectious complications and blood-product requirements.",
+     "Concerns about gonadal and haematopoietic stem cell toxicity from procarbazine have led to use of escalated BEACOPDac, replacing seven days of oral procarbazine with dacarbazine 250 mg/m2 on Day 2 and Day 3.",
+     "An ongoing audit involving 225 patients across 20 centres suggests similar efficacy to eBEACOPP, with possible reductions in red-cell transfusion requirements and acute hospital admissions after the dacarbazine substitution."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Reduced fertility, gonadal toxicity and early menopause",
+    "associated_therapies": [
+     "ABVD",
+     "eBEACOPP",
+     "procarbazine",
+     "alkylating agents",
+     "radiotherapy"
+    ],
+    "incidence": "In HD15, after 6–8 cycles of eBEACOPP, regular menstrual cycles resumed in 82% of women aged <30 and 45% of those aged >30. In HD14, after four cycles of ABVD, regular menstrual cycles resumed in 100% of women aged <30 and 94% of those aged >30.",
+    "recognition": [
+     "Changes in menstrual regularity or menopausal status."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Offer appropriate patients fertility counselling and preservation, while keeping treatment delays to a minimum (1A). Options include referral for ovarian tissue, oocyte, embryo or semen cryopreservation.",
+     "For TYA patients, referral for fertility specialist advice or preservation should always be offered when time permits before treatment (1A).",
+     "The ability of prophylactic GnRH analogues to preserve female fertility remains uncertain.",
+     "ABVD has a more favourable fertility profile than eBEACOPP.",
+     "A large paediatric trial found substantially less gonadotoxicity when dacarbazine replaced procarbazine during consolidation chemotherapy.",
+     "The escalated BEACOPDac audit suggests earlier return of menstrual periods after chemotherapy with the procarbazine-free regimen.",
+     "Discuss fertility and menopausal effects during follow-up and offer specialist referral when appropriate (1B)."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Secondary myelodysplastic syndrome/acute myeloid leukaemia (MDS/AML)",
+    "associated_therapies": [
+     "ABVD",
+     "eBEACOPP"
+    ],
+    "incidence": "After four cycles of eBEACOPP, the cumulative incidence of MDS/AML was 0.4% (2/501 patients), with a median follow-up of five years.",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "ABVD has a more favourable risk profile for secondary MDS/AML than eBEACOPP."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Pulmonary toxicity",
+    "associated_therapies": [
+     "bleomycin"
+    ],
+    "incidence": "A systematic literature review suggested pulmonary toxicity in 5%–28% of HL patients; this estimate was not attributed solely to bleomycin.",
+    "recognition": [
+     "Dyspnoea",
+     "Pulmonary fibrosis",
+     "Pneumonitis",
+     "Acute respiratory distress syndrome"
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Older patients are particularly vulnerable to bleomycin lung toxicity. In non-frail elderly patients, bleomycin requires extreme caution and AVD is preferred over ABVD (1B).",
+     "In RATHL, omitting bleomycin after a negative interim PET produced significantly less toxicity without a significant difference in three-year PFS or OS.",
+     "Counsel HL patients about their increased lifetime pulmonary disease risk and its implications for lifestyle and prenatal/ante-natal care (1B)."
+    ],
+    "dose_modifications": "For ABVD-treated patients with a negative interim PET (D1–3), omit bleomycin from the remaining four cycles (1A). In usual UK practice, bleomycin is frequently removed from ABVD for older patients because its toxicity is considered to outweigh its potential benefit."
+   },
+   {
+    "event": "Cardiac toxicity and late cardiovascular disease",
+    "associated_therapies": [
+     "ABVD",
+     "eBEACOPP",
+     "doxorubicin"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Myocardial infarction",
+     "Angina pectoris",
+     "Congestive heart failure",
+     "Valvular disorders"
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "The guideline suggests that cardiac toxicity may be lower with eBEACOPP because its cumulative doxorubicin dose is lower than that of ABVD.",
+     "Cardiovascular disease is a major contributor to non-relapse mortality among HL survivors.",
+     "Counsel patients about their increased lifetime cardiovascular risk and the implications for lifestyle and prenatal/ante-natal care (1B).",
+     "For TYA patients, discuss the relative long-term cardiac risks of chemotherapy and radiotherapy when selecting treatment."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Second cancers, including breast cancer",
+    "associated_therapies": [
+     "radiotherapy"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Counsel HL patients about their increased lifetime risk of second neoplasms (1B). Second cancers are a major cause of non-relapse mortality.",
+     "Women whose breast tissue was irradiated under the age of 36 years should be offered breast screening starting eight years after radiotherapy or at age 25, whichever is later (1B). The national screening guidance described uses MRI; practice can differ across UK nations.",
+     "Radiotherapy decisions should balance established relapse reduction against predicted late toxicity, considering disease distribution, age, sex, other risk factors, alternative treatments and patient preferences.",
+     "INRT can reduce the irradiated volume and anticipated toxicity but requires optimal pretreatment imaging. ISRT is the internationally recognised approach for combined-modality treatment (1A).",
+     "When considering radiotherapy omission in early-stage disease, involve a radiation oncologist promptly in an MDT discussion."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Thyroid cancer and hypothyroidism",
+    "associated_therapies": [
+     "radiotherapy"
+    ],
+    "incidence": "The increased risk after thyroid irradiation persists for more than 25 years; younger patients have a higher risk.",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Arrange regular thyroid function testing after radiotherapy to the neck and upper mediastinum (1B)."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Chronic fatigue and associated psychological morbidity",
+    "associated_therapies": [],
+    "incidence": null,
+    "recognition": [
+     "Chronic fatigue is more frequent in HL survivors than in the general population.",
+     "Fatigue is associated with depression and anxiety."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Potential late bone toxicity",
+    "associated_therapies": [
+     "corticosteroids"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "When planning TYA treatment, discuss potential bone toxicity from corticosteroids alongside other long-term organ risks."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Severe and fatal treatment-related toxicity",
+    "associated_therapies": [
+     "eBEACOPP",
+     "ABVD"
+    ],
+    "incidence": "In HD9, patients aged over 60 receiving eBEACOPP had treatment-related mortality of 21%. Among elderly early-stage patients receiving ABVD in HD10 and HD11, treatment-related mortality was 5%. In HD18, there were no fatal events in the four-cycle eBEACOPP cohort versus six in the six-to-eight-cycle cohort.",
+    "recognition": [
+     "Frailty strongly predicts OS in elderly HL.",
+     "The UK Shield registration study found that frail patients consistently could not complete treatment."
+    ],
+    "grading": "grade III/IV",
+    "management": [],
+    "prevention": [
+     "Do not use eBEACOPP in patients aged over 60.",
+     "Assess elderly patients formally with a comorbidity tool to distinguish frail from non-frail patients (2B). CIRS is identified as a prognostic measure of frailty.",
+     "Conventional anthracycline-based combination chemotherapy should generally not be offered to frail patients; ChlVPP may be appropriate (2B).",
+     "More cycles of ABVD have been shown to increase grade III/IV toxicity in older patients.",
+     "HD18 found significantly less toxicity with four cycles of eBEACOPP than with six to eight cycles, with an apparent OS benefit related to fewer fatal toxicities.",
+     "Treatment selection should account for comorbidities, fitness, individual risk and the patient's priorities concerning efficacy and toxicity."
+    ],
+    "dose_modifications": "After two cycles of eBEACOPP, patients with a negative interim PET (D1–3) should receive only two additional cycles; an alternative is de-escalation to ABVD × 4 (1A). In elderly patients with early or advanced disease, stopping ABVD after three cycles may be appropriate if PET negativity has been achieved (2B)."
+   },
+   {
+    "event": "Significant toxicity with BV in elderly HL",
+    "associated_therapies": [
+     "BV"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "BV monotherapy is not recommended for first-line treatment of elderly HL: trials showed encouraging responses but significant toxicity and frequent early relapse."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Potential foetal developmental toxicity and radiation exposure",
+    "associated_therapies": [
+     "chemotherapy",
+     "ABVD",
+     "radiotherapy"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Manage pregnant patients jointly with a specialist obstetric/foetal medicine unit (1B), prioritising maternal health.",
+     "Tailor staging and response assessment with radiology input to minimise foetal radiation exposure (1B); MRI and ultrasound may avoid radiation-based imaging.",
+     "Although ABVD has been used in all three trimesters, the potential developmental risk is likely greatest in the first trimester; avoid chemotherapy exposure then if possible.",
+     "ABVD is preferred unless specifically contra-indicated (1B).",
+     "Postponing chemotherapy until after delivery is not standard practice and requires caution (2B).",
+     "Delay radiotherapy until after delivery where possible (1B)."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Transfusion-associated graft-versus-host disease",
+    "associated_therapies": [
+     "non-irradiated blood products"
+    ],
+    "incidence": "The true risk in HL is considered almost impossible to quantify; many patients have received non-irradiated products without adverse effects.",
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "HL patients should receive irradiated blood products throughout life (1B)."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": "G-CSF support",
+    "recommendation": "G-CSF support is required with BV-AVD and eBEACOPP but is seldom necessary with ABVD.",
+    "target_population": "Patients receiving BV-AVD, eBEACOPP or ABVD.",
+    "duration": null
+   },
+   {
+    "type": "Anti-infection prophylaxis",
+    "recommendation": "Although practice varies, aciclovir and cotrimoxazole are generally recommended alongside eBEACOPP.",
+    "target_population": "Patients receiving eBEACOPP.",
+    "duration": null
+   },
+   {
+    "type": "Fertility preservation",
+    "recommendation": "Offer appropriate patients counselling and fertility preservation, including consideration of ovarian tissue, oocyte, embryo or semen cryopreservation, while minimising treatment delay (1A). For TYA patients, always offer specialist referral or preservation if the time before treatment permits (1A). The value of prophylactic GnRH analogues for preserving female fertility is uncertain.",
+    "target_population": "Appropriate patients before treatment, including TYA patients.",
+    "duration": null
+   },
+   {
+    "type": "Irradiated blood products",
+    "recommendation": "Use irradiated blood products for HL patients (1B).",
+    "target_population": "Patients with HL.",
+    "duration": "lifelong"
+   },
+   {
+    "type": "Breast screening",
+    "recommendation": "Offer screening after breast-tissue irradiation under the age of 36 years, beginning eight years after radiotherapy or at age 25, whichever is later (1B). The national guidance described specifies MRI; screening practice may differ across UK nations.",
+    "target_population": "Women treated with radiotherapy to breast tissue under the age of 36 years.",
+    "duration": null
+   },
+   {
+    "type": "Thyroid function tests",
+    "recommendation": "Perform thyroid function tests regularly after irradiation of the neck and upper mediastinum (1B).",
+    "target_population": "Patients treated with radiotherapy to the neck and upper mediastinum.",
+    "duration": null
+   }
+  ],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "HIV",
+    "prevention": "Include HIV testing in the pretreatment blood evaluation (1A).",
+    "management": "For HIV-related HL, standard treatment remains ABVD together with anti-retroviral therapy."
+   },
+   {
+    "pathogen_or_syndrome": "hepatitis B/C",
+    "prevention": "Include hepatitis B and C serology in the pretreatment blood evaluation (1A).",
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "Infectious complications during eBEACOPP",
+    "prevention": "Aciclovir and cotrimoxazole are generally recommended with eBEACOPP, although anti-infection prophylaxis practice varies.",
+    "management": null
+   }
+  ]
+ },
+ "therapies_index": [
+  {
+   "name": "ABVD",
+   "type": "regimen",
+   "components": [
+    "doxorubicin",
+    "bleomycin",
+    "vinblastine",
+    "dacarbazine"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "First-line treatment of early-stage and advanced-stage classical Hodgkin lymphoma.",
+    "Standard treatment for HIV-related HL when combined with anti-retroviral therapy.",
+    "Preferred multiagent chemotherapy during pregnancy unless specifically contraindicated.",
+    "May be appropriate for non-frail elderly patients, although bleomycin requires extreme caution and AVD is preferred."
+   ],
+   "administration": "For early favourable disease, begin with two cycles and perform interim PET. With a negative scan, standard treatment comprises a total of 2–3 cycles followed by radiotherapy; if radiotherapy is omitted after discussion with a radiation oncologist, give a total of three or four cycles. Six cycles are not recommended for this low-risk group. For early unfavourable disease, the formal recommendations specify two initial cycles followed, if iPET-negative, by 1–2 further cycles with radiotherapy, or a total of six chemotherapy cycles with the last four being AVD and no radiotherapy. For advanced-stage disease, perform interim PET after two cycles; if negative, omit bleomycin from the remaining four cycles. In elderly patients who become PET-negative, limiting treatment to three cycles may be appropriate. Neutropenia should not delay administration for the majority of patients.",
+   "key_toxicities": [
+    "Compared with AVD in RATHL, continued ABVD produced significantly greater toxicity.",
+    "Bleomycin-associated lung toxicity is an important concern in older patients.",
+    "Increasing the number of ABVD cycles increases grade III/IV toxicities in older patients.",
+    "The GHSG analysis of elderly patients in HD10 and HD11 reported treatment-related mortality of 5%."
+   ],
+   "monitoring": [
+    "Use interim PET after two cycles to guide subsequent treatment.",
+    "Consider eBEACOPP intensification for a positive interim PET; progression may require salvage treatment.",
+    "Patients with a positive interim PET should undergo end-of-treatment PET.",
+    "In elderly patients, assess fitness and comorbidity before combination chemotherapy."
+   ],
+   "pathway_refs": [
+    "path_01",
+    "path_03",
+    "path_05",
+    "path_08",
+    "path_11",
+    "path_13",
+    "path_15"
+   ]
+  },
+  {
+   "name": "AVD",
+   "type": "regimen",
+   "components": [
+    "doxorubicin",
+    "vinblastine",
+    "dacarbazine"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Continuation treatment after two cycles of ABVD when interim PET is negative.",
+    "The final four chemotherapy cycles in an early unfavourable H10-based pathway that omits radiotherapy.",
+    "Preferred over ABVD for non-frail elderly patients because of concerns about bleomycin toxicity."
+   ],
+   "administration": "Give four cycles after two cycles of ABVD when interim PET is negative. In the early unfavourable pathway without radiotherapy, the last four of a total of six chemotherapy cycles are AVD.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Selection for continuation with AVD is guided by interim PET after two cycles of ABVD."
+   ],
+   "pathway_refs": [
+    "path_03",
+    "path_06",
+    "path_15"
+   ]
+  },
+  {
+   "name": "eBEACOPP",
+   "type": "regimen",
+   "components": [
+    "bleomycin",
+    "etoposide",
+    "doxorubicin",
+    "cyclophosphamide",
+    "vincristine",
+    "procarbazine",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An initial treatment option for advanced-stage HL in adults aged up to 60 years.",
+    "Part of the 2 + 2 treatment approach for early unfavourable HL.",
+    "Treatment intensification for early-stage disease with a positive PET after two cycles of ABVD.",
+    "An intensification option for advanced-stage disease with a positive interim PET after ABVD and no progression.",
+    "Should not be administered to patients aged over 60 years."
+   ],
+   "administration": "For early unfavourable disease, give two cycles followed by two cycles of ABVD and PET. For early-stage disease with a positive PET after two cycles of ABVD, consider two cycles followed by radiotherapy. For advanced-stage disease starting with eBEACOPP, perform interim PET after two cycles: if negative (D1–3), give only two further cycles, or alternatively de-escalate to ABVD × 4; if positive (D4–5), complete a total of six cycles. For advanced-stage disease with a positive interim PET after ABVD and no progression, consider intensification to four cycles. Neutropenia/thrombocytopenia on Day 1 of a new cycle usually requires treatment delay. G-CSF support is required, and aciclovir and cotrimoxazole are usually recommended.",
+   "key_toxicities": [
+    "Higher rates of significant toxicity than ABVD, including infectious complications, blood-product requirements, impaired fertility and secondary MDS/AML.",
+    "With a median follow-up of five years, the cumulative incidence of MDS/AML after four cycles was 0.4% (2/501 patients).",
+    "In HD9, patients aged over 60 had treatment-related mortality of 21%.",
+    "HD18 found significantly less toxicity with four cycles than with six to eight cycles; there were no fatal events in the four-cycle cohort versus six in the six-to-eight-cycle cohort.",
+    "In HD15 after 6–8 cycles, regular menstrual cycles returned in 82% of women aged <30 and 45% of those aged >30."
+   ],
+   "monitoring": [
+    "Perform interim PET after two cycles to determine treatment duration or de-escalation.",
+    "Assess neutropenia and thrombocytopenia on Day 1 of a new cycle.",
+    "Perform end-of-treatment PET in patients whose interim PET is positive.",
+    "If end-of-treatment PET remains positive, consider biopsy, interval imaging and/or radiotherapy according to the clinical circumstances and MDT discussion."
+   ],
+   "pathway_refs": [
+    "path_04",
+    "path_05",
+    "path_07",
+    "path_08",
+    "path_09",
+    "path_14",
+    "path_15"
+   ]
+  },
+  {
+   "name": "BEACOPP",
+   "type": "regimen",
+   "components": [
+    "bleomycin",
+    "etoposide",
+    "doxorubicin",
+    "cyclophosphamide",
+    "vincristine",
+    "procarbazine",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "2 + 2",
+   "type": "regimen",
+   "components": [
+    "bleomycin",
+    "etoposide",
+    "doxorubicin",
+    "cyclophosphamide",
+    "vincristine",
+    "procarbazine",
+    "prednisolone",
+    "vinblastine",
+    "dacarbazine"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "A standard treatment approach for early unfavourable HL."
+   ],
+   "administration": "Give two cycles of eBEACOPP followed by two cycles of ABVD. The original GHSG standard included 30 Gy IFRT. In the HD17 PET-adapted approach, assess response after chemotherapy; radiotherapy can be omitted for DS1–3, while patients with a positive scan should be offered radiotherapy.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Perform PET at the end of chemotherapy to guide the radiotherapy decision."
+   ],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "escalated BEACOPDac",
+   "type": "regimen",
+   "components": [
+    "bleomycin",
+    "etoposide",
+    "doxorubicin",
+    "cyclophosphamide",
+    "vincristine",
+    "dacarbazine",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Used in UK practice as an eBEACOPP modification that replaces procarbazine with dacarbazine."
+   ],
+   "administration": "Substitute dacarbazine 250 mg/m2 on Day 2 and Day 3 for seven days of oral procarbazine.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_08",
+    "path_09"
+   ]
+  },
+  {
+   "name": "BV-AVD",
+   "type": "regimen",
+   "components": [
+    "brentuximab vedotin",
+    "doxorubicin",
+    "vinblastine",
+    "dacarbazine"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "AVD + BV is licensed for stage 4 HL, but was not funded by the NHS in the UK at the time of the guideline."
+   ],
+   "administration": "ECHELON1 administered six cycles to patients with stage III/IV HL without PET-adapted treatment. G-CSF support is required.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "VEPEM-B",
+   "type": "regimen",
+   "components": [
+    "vinblastine",
+    "cyclophosphamide",
+    "procarbazine",
+    "etoposide",
+    "mitoxantrone",
+    "bleomycin",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Studied in fit elderly patients; the trial findings do not support adopting it as standard treatment for elderly HL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15"
+   ]
+  },
+  {
+   "name": "CHOP",
+   "type": "regimen",
+   "components": [
+    "cyclophosphamide",
+    "doxorubicin",
+    "vincristine",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An alternative anthracycline-containing regimen that may be appropriate for selected elderly patients."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15"
+   ]
+  },
+  {
+   "name": "ACOPP",
+   "type": "regimen",
+   "components": [
+    "doxorubicin",
+    "cyclophosphamide",
+    "vincristine",
+    "procarbazine",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An alternative anthracycline-containing regimen that may be appropriate for selected elderly patients."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15"
+   ]
+  },
+  {
+   "name": "ChlVPP",
+   "type": "regimen",
+   "components": [
+    "chlorambucil",
+    "vinblastine",
+    "procarbazine",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "May be appropriate for frail elderly patients, who should not usually receive conventional anthracycline-based combination chemotherapy; published outcomes in elderly patients are generally poor."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_14"
+   ]
+  },
+  {
+   "name": "doxorubicin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in ABVD, AVD, eBEACOPP, BEACOPP, escalated BEACOPDac, BV-AVD, CHOP and ACOPP."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "The guideline suggests that cardiac toxicity may be lower with eBEACOPP because its cumulative doxorubicin dose is lower than that of ABVD."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "bleomycin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in ABVD, eBEACOPP, BEACOPP, escalated BEACOPDac and VEPEM-B.",
+    "Its use in elderly patients requires extreme caution; AVD is preferred.",
+    "Should be omitted from the remaining four treatment cycles in advanced-stage patients whose interim PET is negative after two cycles of ABVD."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Pulmonary toxicity, including potentially fatal toxicity in older patients."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vinblastine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in ABVD, AVD, BV-AVD, VEPEM-B and ChlVPP.",
+    "Has been used as a single agent during pregnancy."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_13"
+   ]
+  },
+  {
+   "name": "dacarbazine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in ABVD, AVD and BV-AVD.",
+    "Used instead of procarbazine in escalated BEACOPDac.",
+    "A paediatric consolidation trial evaluated replacement of procarbazine with dacarbazine and found considerably less gonadotoxicity and neutropenia."
+   ],
+   "administration": "In escalated BEACOPDac, give 250 mg/m2 on Day 2 and Day 3 instead of seven days of oral procarbazine.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "etoposide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in eBEACOPP, BEACOPP, escalated BEACOPDac and VEPEM-B."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cyclophosphamide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in eBEACOPP, BEACOPP, escalated BEACOPDac, VEPEM-B, CHOP and ACOPP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vincristine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in eBEACOPP, BEACOPP, escalated BEACOPDac, CHOP and ACOPP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "procarbazine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in eBEACOPP, BEACOPP, VEPEM-B, ACOPP and ChlVPP."
+   ],
+   "administration": "The eBEACOPP substitution discussion describes seven days of oral procarbazine.",
+   "key_toxicities": [
+    "Gonadal toxicity.",
+    "Haematopoietic stem cell toxicity."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "prednisolone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in eBEACOPP, BEACOPP, escalated BEACOPDac, VEPEM-B, CHOP, ACOPP and ChlVPP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "mitoxantrone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in VEPEM-B."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "chlorambucil",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in ChlVPP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "brentuximab vedotin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used in place of bleomycin in BV-AVD; the combination is licensed for stage 4 HL but was not funded by the NHS in the UK at the time of the guideline.",
+    "Not recommended as first-line monotherapy for elderly HL because trials reported significant toxicity and high rates of early relapse."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Trials in elderly HL reported significant toxicity."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "gonadotropin-releasing hormone (GnRH) analogues",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Their prophylactic role in preserving female fertility remains uncertain."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "G-CSF",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Support is required with BV-AVD and eBEACOPP.",
+    "Support is rarely necessary with ABVD."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "aciclovir",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Usually recommended as anti-infection prophylaxis with eBEACOPP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cotrimoxazole",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Usually recommended as anti-infection prophylaxis with eBEACOPP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "anti-retroviral therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Combined with ABVD as standard management of HIV-related HL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "corticosteroids",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in the paediatric regimens discussed for teenage and young adult patients."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Potential bone toxicity should be included in discussions of long-term treatment risks."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "radiotherapy",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Combined with chemotherapy to improve tumour control in early-stage HL.",
+    "For early favourable disease with negative interim PET, omission may be appropriate after discussion with a radiation oncologist.",
+    "For early unfavourable disease treated with 2 + 2, patients with positive post-chemotherapy PET should be offered radiotherapy; omission can be considered with DS1–3.",
+    "End-of-treatment radiotherapy should be considered for advanced-stage patients with a positive interim PET after ABVD.",
+    "For advanced-stage patients with a negative interim PET after ABVD, benefit remains uncertain, although radiotherapy may be considered.",
+    "Should be deferred until after delivery during pregnancy if possible."
+   ],
+   "administration": "Use 20 Gy for favourable early-stage disease defined by GHSG criteria and 30 Gy for most other first-line indications. For partial responses, a boost to 36–45 Gy may be considered. In advanced-stage post-chemotherapy consolidation, treatment is usually restricted to the PET-positive residual mass, including any contiguous PET-negative residuum. Decisions to use or omit radiotherapy should reflect individual disease distribution, age, sex, other risk factors, alternatives and patient preferences.",
+   "key_toxicities": [
+    "Late toxicity may outweigh treatment benefit in some patients.",
+    "Chest irradiation increases breast cancer risk.",
+    "Thyroid irradiation increases the risk of thyroid cancer and hypothyroidism, particularly in young patients; risk persists more than 25 years.",
+    "Ovarian radiation exposure contributes to reduced fertility and early menopause."
+   ],
+   "monitoring": [
+    "Women whose breast tissue was irradiated under the age of 36 years should be offered breast screening starting eight years after radiotherapy or at age 25, whichever is later; the cited national guidance uses MRI.",
+    "Perform regular thyroid function tests after irradiation of the neck and upper mediastinum.",
+    "For PET response assessment after radiotherapy, allow at least three months."
+   ],
+   "pathway_refs": [
+    "path_06",
+    "path_10"
+   ]
+  },
+  {
+   "name": "IFRT",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used with ABVD in early favourable HL in GHSG HD10.",
+    "Used with four cycles of ABVD or the 2 + 2 regimen in the pre-PET standards for early unfavourable HL.",
+    "Used after four total cycles of ABVD for iPET-positive patients in RAPID."
+   ],
+   "administration": "GHSG HD10 used 20 Gy after two cycles of ABVD. GHSG HD11 and HD14 established 30 Gy with four cycles of ABVD or two cycles of eBEACOPP followed by two cycles of ABVD.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "INRT",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used in the H10 early-stage treatment pathways, including after chemotherapy intensification for iPET-positive disease.",
+    "Can reduce the irradiated treatment volume and thereby the anticipated toxicity."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Optimal pretreatment imaging is required for treatment planning."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "ISRT",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Internationally recognised standard radiotherapy approach for HL managed with combined-modality treatment."
+   ],
+   "administration": "Uses wider margins than INRT to accommodate uncertainty. Recommended doses are 20 Gy for GHSG-defined early favourable disease and 30 Gy for most other indications; a boost to 36–45 Gy may be considered for partial responses.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "combined-modality therapy",
+   "type": "other",
+   "components": [
+    "chemotherapy",
+    "radiotherapy"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Provides better tumour control than radiotherapy alone in early-stage HL.",
+    "In early-stage ABVD-treated patients, radiotherapy reduces relapse risk, although omission may be appropriate for selected patients after weighing long-term toxicity against efficacy.",
+    "Anthracycline-based combination chemotherapy with or without radiotherapy is recommended for non-frail elderly patients with the aim of complete remission."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "chemotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Combination chemotherapy is standard treatment for stage III/IV HL and is also usually used for stage IIB disease with a large mediastinal mass and/or extranodal involvement.",
+    "Frail elderly patients should not usually receive conventional anthracycline-based combination chemotherapy.",
+    "During pregnancy, postponing chemotherapy until after delivery is not standard practice and requires caution; exposure in the first trimester should be avoided if possible."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "During pregnancy, potential harm to foetal development is likely to be greatest in the first trimester.",
+    "Treatment-related inflammation can produce non-specific FDG uptake."
+   ],
+   "monitoring": [
+    "Use PET for staging and interim response assessment to guide HL treatment.",
+    "Perform interim scans as long after the preceding chemotherapy administration as practicable.",
+    "For end-of-treatment PET, allow a minimum of three weeks, preferably 6–8 weeks, after the last chemotherapy cycle."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "paediatric regimens",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "TYA patients may receive paediatric or adult protocols according to centre expertise and the patient's assessment of the toxicity/efficacy balance."
+   ],
+   "administration": "Compared with ABVD, the paediatric regimens discussed include corticosteroids, greater initial dose intensity, a lower cumulative anthracycline dose and greater vinca alkaloid exposure. Paediatric trials have made greater use of combined-modality treatment.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Discuss long-term effects on fertility, second cancer risk and organ toxicity when selecting treatment."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "modified EuroNet-PHL protocol",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Evaluated in a phase II non-randomised trial in young adults aged 18–30 years."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "high-dose second-line therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Discussed as treatment needed after relapse; the risk of requiring it appears disproportionately higher in IPS3+ and stage 4 patients initially treated with ABVD."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "autologous transplant",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Discussed with high-dose second-line treatment after relapse; need appears disproportionately higher among IPS3+ and stage 4 patients treated initially with ABVD."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "transplantation",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Patients whose disease progresses during therapy should be considered for treatment intensification incorporating transplantation."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ovarian tissue cryopreservation",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A fertility-preservation option for appropriate patients before treatment."
+   ],
+   "administration": "Consider referral while minimising delays to lymphoma treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "oocyte cryopreservation",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A fertility-preservation option for appropriate patients before treatment."
+   ],
+   "administration": "Consider referral while minimising delays to lymphoma treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "embryo cryopreservation",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A fertility-preservation option for appropriate patients before treatment."
+   ],
+   "administration": "Consider referral while minimising delays to lymphoma treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "semen cryopreservation",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A fertility-preservation option for appropriate patients before treatment."
+   ],
+   "administration": "Consider referral while minimising delays to lymphoma treatment.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "irradiated blood products",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "HL patients should receive irradiated blood products for life because the true risk of transfusion-associated graft-versus-host disease is almost impossible to quantify."
+   ],
+   "administration": "Use lifelong.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "live vaccines",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "The guideline states that there are no data supporting lifelong avoidance in HL patients."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "termination of pregnancy",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May need to be considered for individual patients with HL during pregnancy, with maternal health taking priority and specialist obstetric involvement."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "classical Hodgkin lymphoma",
+   "synonyms": [
+    "HL"
+   ],
+   "description": "The guideline addresses initial clinical management in adults, with treatment adapted to disease extent, prognostic features, treatment response and individual circumstances.",
+   "epidemiology": "Patients aged over 60 constitute approximately 20% of HL cases.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "early favourable disease",
+     "distinguishing_features": "Stage I–II disease meeting the favourable-risk criteria of the selected study-group classification."
+    },
+    {
+     "name": "early unfavourable disease",
+     "distinguishing_features": "Stage I–II disease with at least one adverse feature under the selected study-group classification."
+    },
+    {
+     "name": "advanced-stage HL",
+     "distinguishing_features": "Includes stage III/IV disease and usually stage IIB disease accompanied by a large mediastinal mass and/or extranodal involvement."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Full blood count",
+     "purpose": "Baseline blood assessment before treatment.",
+     "when_indicated": "Before treatment.",
+     "interpretation": null
+    },
+    {
+     "test": "erythrocyte sedimentation rate (ESR)",
+     "purpose": "Baseline assessment and early-stage prognostic classification.",
+     "when_indicated": "Before treatment.",
+     "interpretation": "Risk thresholds depend on whether B symptoms are present."
+    },
+    {
+     "test": "Renal function",
+     "purpose": "Baseline organ-function assessment.",
+     "when_indicated": "Before treatment.",
+     "interpretation": null
+    },
+    {
+     "test": "Liver function",
+     "purpose": "Baseline organ-function assessment.",
+     "when_indicated": "Before treatment.",
+     "interpretation": null
+    },
+    {
+     "test": "Bone profile",
+     "purpose": "Baseline blood assessment.",
+     "when_indicated": "Before treatment.",
+     "interpretation": null
+    },
+    {
+     "test": "HIV serology",
+     "purpose": "Pretreatment infection assessment.",
+     "when_indicated": "Before treatment.",
+     "interpretation": null
+    },
+    {
+     "test": "Hepatitis B and C serology",
+     "purpose": "Pretreatment infection assessment.",
+     "when_indicated": "Before treatment.",
+     "interpretation": null
+    },
+    {
+     "test": "positron emission tomography (PET)",
+     "purpose": "Establish disease extent and assess interim metabolic response to guide treatment.",
+     "when_indicated": "At staging and during treatment; an end-of-treatment examination is indicated for iPET-positive patients.",
+     "interpretation": "Reports should provide DS and a metabolic response category. DS 1, 2 and 3 represent CMR. In UK trials, DS 4 indicated uptake above the maximum SUV in a large normal-liver region; score 5 indicated uptake three or more times the maximum SUV in liver and/or new lesions. High physiological uptake, including chemotherapy-stimulated bone marrow, does not prevent classification as CMR if uptake at an original disease site is no greater than surrounding normal tissue. Diffuse marrow uptake commonly reflects a reactive process rather than HL involvement."
+    },
+    {
+     "test": "computed tomography scan (CT) with contrast",
+     "purpose": "Can assist subsequent radiotherapy planning when used with PET.",
+     "when_indicated": "During pretreatment assessment when radiotherapy planning may be required.",
+     "interpretation": null
+    },
+    {
+     "test": "Bone-marrow biopsy",
+     "purpose": "Assess marrow involvement.",
+     "when_indicated": "Usually unnecessary when PET staging has been performed because PET can accurately identify marrow involvement.",
+     "interpretation": null
+    },
+    {
+     "test": "Biopsy",
+     "purpose": "Confirm residual disease before second-line treatment.",
+     "when_indicated": "Residual DS 4 or 5 uptake after treatment; biopsy or interval imaging is advised before proceeding to second-line therapy.",
+     "interpretation": null
+    },
+    {
+     "test": "Interval imaging",
+     "purpose": "Clarify whether residual abnormalities represent persistent disease.",
+     "when_indicated": "Residual DS 4 or 5 uptake before second-line treatment.",
+     "interpretation": null
+    },
+    {
+     "test": "magnetic resonance imaging (MRI)",
+     "purpose": "Help establish CMR when isolated marrow abnormalities persist.",
+     "when_indicated": "Isolated bone-marrow changes that may resolve more slowly than other sites.",
+     "interpretation": null
+    },
+    {
+     "test": "Interval PET",
+     "purpose": "Help confirm CMR in persistent isolated marrow abnormalities.",
+     "when_indicated": "When isolated bone-marrow changes remain uncertain.",
+     "interpretation": null
+    },
+    {
+     "test": "PET acquisition and reporting",
+     "purpose": "Reduce variation in response assessment and avoid overcalling positive findings.",
+     "when_indicated": "For staging and response examinations.",
+     "interpretation": "Use standardised acquisition and reporting, supplementing visual DS assessment with semiquantitative measurements. Standard iterative reconstructions such as ordered-subset-expectation-maximisation (OSEM) are recommended instead of point-spreadfunction (PSF) reconstructions for DS reporting. Interim scans should be obtained as long after chemotherapy as practicable. After the final chemotherapy cycle, wait a minimum of three weeks, preferably 6–8 weeks; after radiotherapy, wait at least three months. Treatment-related inflammation may cause non-specific fluorodeoxyglucose (FDG) uptake."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [
+     {
+      "stage": "I–II",
+      "description": "Classified as early-stage disease, with further allocation to favourable or unfavourable risk."
+     },
+     {
+      "stage": "III/IV",
+      "description": "Classified as advanced-stage disease."
+     },
+     {
+      "stage": "IIB",
+      "description": "Usually managed as advanced-stage disease if accompanied by a large mediastinal mass and/or extranodal involvement."
+     }
+    ],
+    "additional_rules": "Staging should use PET. Early-stage cases require favourable/unfavourable categorisation, while advanced-stage cases require an International Prognostic Score (IPS). The mediastinal thoracic ratio defining large mediastinal adenopathy/bulky disease is >0.35 at T5/6 for EORTC and >0.33 for UK National Cancer Research Institute (NCRI) and GHSG."
+   },
+   "prognostic_tools": [
+    {
+     "name": "Deauville score (DS)",
+     "components": [
+      "Visual uptake assessment supplemented by semiquantitative measurements.",
+      "Comparison with normal liver and surrounding normal tissue.",
+      "Assessment for new lesions."
+     ],
+     "risk_groups": [
+      {
+       "group": "DS 1–3",
+       "criteria": "Considered a negative PET response and CMR.",
+       "expected_outcome": null
+      },
+      {
+       "group": "DS 4",
+       "criteria": "In UK trials, uptake above the maximum SUV in a large normal-liver region.",
+       "expected_outcome": null
+      },
+      {
+       "group": "DS 5",
+       "criteria": "In UK trials, uptake three or more times the maximum SUV in liver and/or new lesions.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Trial analyses support DS 4 or 5 rather than DS 3, 4 or 5 as the threshold for PET positivity. Residual DS 4 or 5 findings should be confirmed by biopsy or interval imaging before second-line treatment."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Follow-up usually continues for at least two years after first-line treatment; its timing may reflect patient and clinician preferences.",
+    "recommended_tests": [
+     "Routine surveillance CT or PET has no proven role.",
+     "Offer breast screening to women irradiated to breast tissue under the age of 36 years, beginning eight years after radiotherapy or at age 25, whichever is later. The cited national guidance uses MRI; practice may differ across UK nations.",
+     "Perform regular thyroid function tests after radiotherapy to the neck and upper mediastinum.",
+     "Revisit fertility and/or menopausal status and offer specialist referral when appropriate."
+    ],
+    "long_term_effects": [
+     "Survivors have significantly greater early morbidity and mortality than the general population.",
+     "Second cancers and cardiovascular disease are the leading causes of mortality unrelated to relapse.",
+     "Chest irradiation increases subsequent breast cancer risk.",
+     "After thyroid irradiation, younger patients have increased risks of thyroid cancer and hypothyroidism, persisting more than 25 years.",
+     "Excess clinically significant cardiac disease includes myocardial infarction, angina pectoris, congestive heart failure and valvular disorders.",
+     "A systematic literature review reported pulmonary toxicity in 5%–28% of HL patients, ranging from dyspnoea, pulmonary fibrosis and pneumonitis to acute respiratory distress syndrome.",
+     "Reduced fertility and early menopause depend on cumulative alkylating-agent exposure, age at treatment and ovarian irradiation.",
+     "Chronic fatigue is more frequent than in the general population and is associated with depression and anxiety."
+    ],
+    "survivorship_notes": "Counsel patients about lifelong risks of second neoplasms and cardiovascular and pulmonary disease, including implications for lifestyle and prenatal/ante-natal care. Offer appropriate fertility counselling and preservation while limiting treatment delays; the fertility-preserving role of prophylactic gonadotropin-releasing hormone (GnRH) analogues remains uncertain. Teenage and young adult treatment discussions should address fertility, second cancers and organ toxicity involving gonads, heart, lungs and potentially bones with corticosteroid exposure. Irradiated blood products are recommended for life. Lifelong avoidance of live vaccines is not supported by data."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "early favourable disease",
+   "synonyms": [
+    "Favourable prognosis stage I–II Hodgkin lymphoma"
+   ],
+   "description": "An early-stage risk category defined by the absence of the adverse features specified by EORTC or GHSG; the two classifications are not identical.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "ESR",
+     "purpose": "Determine favourable-risk eligibility together with B-symptom status.",
+     "when_indicated": "Initial early-stage risk assessment.",
+     "interpretation": "Both EORTC and GHSG favourable classifications require ESR <50 without B symptoms or ESR <30 with B symptoms."
+    },
+    {
+     "test": "PET",
+     "purpose": "Assess interim response after initial ABVD and inform further chemotherapy and radiotherapy decisions.",
+     "when_indicated": "After two cycles of ABVD in the standard recommended approach.",
+     "interpretation": "DS1–3 is treated as CMR. RAPID, H10 and HD16 used DS 1 or 2 for a negative scan; H10 additionally required any lesion with uptake above adjacent background to be smaller than 2 cm."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [
+     {
+      "stage": "I–II",
+      "description": "Early-stage disease assigned to the favourable category using a defined prognostic classification."
+     }
+    ],
+    "additional_rules": "Initial assessment should establish the applicable favourable/unfavourable risk group. EORTC defines large mediastinal disease by a mediastinal thoracic ratio >0.35 at T5/6, whereas NCRI and GHSG use >0.33."
+   },
+   "prognostic_tools": [
+    {
+     "name": "EORTC",
+     "components": [
+      "Mediastinal adenopathy.",
+      "ESR and B symptoms.",
+      "Age.",
+      "Number of involved lymph node sites."
+     ],
+     "risk_groups": [
+      {
+       "group": "Favourable prognosis",
+       "criteria": "No large mediastinal adenopathy; ESR <50 without B symptoms or ESR <30 with B symptoms; age ≤50; 1–3 involved lymph node sites.",
+       "expected_outcome": null
+      }
+     ],
+     "interpretation": "Use the EORTC criteria consistently when assigning the early favourable category."
+    },
+    {
+     "name": "GHSG",
+     "components": [
+      "Mediastinal adenopathy.",
+      "ESR and B symptoms.",
+      "Extranodal involvement.",
+      "Number of involved lymph node sites."
+     ],
+     "risk_groups": [
+      {
+       "group": "Favourable prognosis",
+       "criteria": "No large mediastinal adenopathy; ESR <50 without B symptoms or ESR <30 with B symptoms; no extranodal disease; 1–2 involved lymph node sites.",
+       "expected_outcome": "In GHSG HD10, two cycles of ABVD with 20 Gy involved-field radiotherapy produced a 10-year PFS of 87%."
+      }
+     ],
+     "interpretation": "GHSG favourable criteria differ from EORTC in their use of extranodal involvement, age and lymph node site counts."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "When considering omission of radiotherapy, weigh the reduced tumour control against potential late benefits that depend on age, sex and disease distribution, with early radiation-oncology input in an MDT."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "early unfavourable disease",
+   "synonyms": [
+    "early-stage intermediate",
+    "Unfavourable prognosis stage I–II Hodgkin lymphoma"
+   ],
+   "description": "Stage I–II disease with one or more unfavourable prognostic features. Risk-stratified early-stage protocols can yield excellent long-term outcomes despite these adverse characteristics.",
+   "epidemiology": null,
+   "clinical_presentation": "Features prompting adverse-risk classification can include B symptoms, bulky disease or multiple involved nodal sites.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "ESR",
+     "purpose": "Identify an unfavourable early-stage prognostic feature.",
+     "when_indicated": "Initial early-stage risk assessment.",
+     "interpretation": "Both EORTC and GHSG use ESR ≥50 without B symptoms or ESR ≥30 with B symptoms as an unfavourable feature."
+    },
+    {
+     "test": "PET",
+     "purpose": "Guide treatment adaptation and the need for radiotherapy.",
+     "when_indicated": "After two cycles of ABVD in the H10 approach, or after two cycles of eBEACOPP and two cycles of ABVD in the HD17 approach.",
+     "interpretation": "DS1–3 can be regarded as CMR. HD17 originally defined a negative scan as DS 1 or 2; its results also support regarding DS3 as CMR."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [
+     {
+      "stage": "I–II",
+      "description": "Early-stage disease classified as unfavourable when at least one criterion from the chosen risk system is present."
+     },
+     {
+      "stage": "IIB",
+      "description": "GHSG assigns cases with large mediastinal adenopathy or extranodal disease to the advanced-stage category rather than early-stage unfavourable protocols."
+     }
+    ],
+    "additional_rules": "EORTC uses a mediastinal thoracic ratio >0.35 at T5/6 for large mediastinal disease; NCRI and GHSG use >0.33."
+   },
+   "prognostic_tools": [
+    {
+     "name": "EORTC",
+     "components": [
+      "Mediastinal adenopathy.",
+      "ESR and B symptoms.",
+      "Age.",
+      "Number of involved lymph node sites."
+     ],
+     "risk_groups": [
+      {
+       "group": "Unfavourable prognosis",
+       "criteria": "At least one of: large mediastinal adenopathy; ESR ≥50 without B symptoms; ESR ≥30 with B symptoms; age >50; ≥4 involved lymph node sites.",
+       "expected_outcome": "In the H10 unfavourable iPET-negative group, five-year PFS was 92.1% with two further cycles of ABVD and INRT versus 89.6% with four further cycles of ABVD without radiotherapy, after two initial ABVD cycles."
+      }
+     ],
+     "interpretation": "A single listed adverse factor is sufficient for the unfavourable category."
+    },
+    {
+     "name": "GHSG",
+     "components": [
+      "Mediastinal adenopathy.",
+      "ESR and B symptoms.",
+      "Extranodal involvement.",
+      "Number of involved lymph node sites."
+     ],
+     "risk_groups": [
+      {
+       "group": "Unfavourable prognosis",
+       "criteria": "At least one of: large mediastinal adenopathy; ESR ≥50 without B symptoms; ESR ≥30 with B symptoms; extranodal disease; ≥3 involved lymph node sites. Stage IIB with large mediastinal adenopathy or extranodal disease is instead considered advanced stage.",
+       "expected_outcome": "In GHSG HD17, PET-stratified patients had a five-year PFS of 95%. Five-year PFS was 81.6% for DS4 patients, all of whom received radiotherapy, and 98% for DS 1–3 patients."
+      }
+     ],
+     "interpretation": "GHSG would not recommend early-stage unfavourable protocols for stage IIB disease with large mediastinal adenopathy or extranodal involvement."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "The alternative label early-stage intermediate may be preferable because patients can find the term early-stage unfavourable difficult."
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "advanced-stage HL",
+   "synonyms": [],
+   "description": "Disease generally treated with combination chemotherapy, with interim PET used to adjust treatment intensity. Initial treatment selection requires individual assessment of risk, comorbidities, fitness and patient priorities.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "PET",
+     "purpose": "Assess early response and guide escalation or de-escalation of chemotherapy.",
+     "when_indicated": "After two cycles of initial ABVD or eBEACOPP.",
+     "interpretation": "D1–3 is negative and D4–5 is positive. Progression during treatment may require a direct move to salvage treatment rather than the non-progressing PET-positive pathway."
+    },
+    {
+     "test": "End-of-treatment PET",
+     "purpose": "Determine final response in patients with positive interim PET.",
+     "when_indicated": "For all interim PET-positive patients with D4–5.",
+     "interpretation": "A positive result warrants consideration of biopsy, interval scanning and/or radiotherapy according to clinical circumstances and MDT discussion."
+    },
+    {
+     "test": "Biopsy or interval scanning",
+     "purpose": "Clarify suspected residual disease after treatment.",
+     "when_indicated": "Positive end-of-treatment PET, according to the clinical setting and MDT assessment.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [
+     {
+      "stage": "III/IV",
+      "description": "Advanced-stage disease."
+     },
+     {
+      "stage": "IIB",
+      "description": "Usually treated as advanced-stage disease when a large mediastinal mass and/or extranodal disease is present."
+     }
+    ],
+    "additional_rules": "Assign an IPS to advanced-stage patients."
+   },
+   "prognostic_tools": [
+    {
+     "name": "International Prognostic Score (IPS)",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "IPS 0–2",
+       "criteria": "IPS 0–2.",
+       "expected_outcome": "In a RATHL subanalysis, the iPET-positive rate was 12.9% and the five-year relapse rate was 15.9%."
+      },
+      {
+       "group": "IPS3+",
+       "criteria": "IPS3+.",
+       "expected_outcome": "In a RATHL subanalysis, the iPET-positive rate was 22.1% and the five-year relapse rate was 23.7%."
+      }
+     ],
+     "interpretation": "IPS3+ patients treated with ABVD appear to have disproportionately greater risks of relapse and subsequent high-dose second-line therapy/autologous transplant and may benefit most from an initial eBEACOPP strategy."
+    },
+    {
+     "name": "Deauville score (DS)",
+     "components": [
+      "Metabolic response on interim PET after two chemotherapy cycles."
+     ],
+     "risk_groups": [
+      {
+       "group": "D1–3",
+       "criteria": "Negative interim PET.",
+       "expected_outcome": "In HD18, iPET-negative patients receiving four total cycles of eBEACOPP had a five-year PFS of 92.2%; a post-hoc analysis supported D1–3 as negative without loss of efficacy."
+      },
+      {
+       "group": "D4–5",
+       "criteria": "Positive interim PET.",
+       "expected_outcome": "In HD18, iPET-positive patients treated with six to eight cycles of eBEACOPP in the standard arm had a five-year PFS of 89.7%."
+      }
+     ],
+     "interpretation": "Response thresholds vary between trials. In AHL2011, iPET2 positivity required SUV greater than 140% compared to the liver, representing a higher uptake threshold than DS 4."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "With median follow-up of five years, cumulative MDS/AML incidence after four cycles of eBEACOPP was 0.4% (2/501 patients).",
+     "In HD15 after 6–8 cycles of eBEACOPP, regular menstrual cycles returned in 82% of women aged <30 and 45% of those aged >30."
+    ],
+    "survivorship_notes": "Balance improved disease control with eBEACOPP against its greater toxicity, including effects on fertility and secondary MDS/AML. Stage 4 patients in the RATHL subanalysis had a five-year relapse rate of 23% and may particularly benefit from an initial eBEACOPP approach."
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "HIV-related HL",
+   "synonyms": [],
+   "description": "The guideline identifies ABVD with anti-retroviral therapy as the standard approach for this clinical setting.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "HODGKIN LYMPHOMA IN PREGNANCY",
+   "synonyms": [],
+   "description": "Maternal health takes priority, and care should be coordinated with a specialist obstetric/foetal medicine team. Evidence comes from published case reports, series and cohorts rather than prospective trials. Treatment during pregnancy can be followed by excellent maternal and foetal outcomes in many patients.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "magnetic resonance imaging (MRI)",
+     "purpose": "Stage disease and assess response while potentially avoiding radiation-based imaging.",
+     "when_indicated": "During pregnancy, with investigation tailored to presentation and radiology advice.",
+     "interpretation": null
+    },
+    {
+     "test": "Ultrasound",
+     "purpose": "Support staging and response assessment while limiting foetal radiation exposure.",
+     "when_indicated": "During pregnancy, according to the clinical presentation.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": "Adapt staging investigations and response evaluation to the clinical presentation, using radiology input to minimise foetal radiation exposure."
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "HODGKIN LYMPHOMA IN ELDERLY PATIENTS",
+   "synonyms": [
+    "elderly HL"
+   ],
+   "description": "Older patients have poorer outcomes, particularly with advanced disease, and greater difficulty tolerating ABVD and eBEACOPP. Fitness assessment should distinguish frail from nonfrail patients before combination chemotherapy is selected.",
+   "epidemiology": "Patients aged over 60 represent approximately 20% of HL cases. Outcomes in older patients have not improved with time.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "frail",
+     "distinguishing_features": "Frailty predicts reduced OS, and the UK Shield registration study found that frail patients were consistently unable to finish treatment."
+    },
+    {
+     "name": "nonfrail",
+     "distinguishing_features": "Patients assessed as fit for anthracycline-based combination chemotherapy, with or without radiotherapy, directed toward complete remission."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Formal comorbidity assessment",
+     "purpose": "Determine fitness for combination chemotherapy and distinguish frail from nonfrail patients.",
+     "when_indicated": "Before treatment selection in elderly patients.",
+     "interpretation": "Frailty is a strong predictor of OS."
+    },
+    {
+     "test": "PET",
+     "purpose": "Assess response and whether chemotherapy duration may be limited.",
+     "when_indicated": "During response-adapted treatment of early- or advanced-stage elderly patients.",
+     "interpretation": "If PET negativity is achieved, limiting ABVD to three cycles may be appropriate."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "cumulative illness rating score (CIRS)",
+     "components": [],
+     "risk_groups": [],
+     "interpretation": "The guideline cites this as a formal measure of frailty, which strongly predicts OS in elderly HL."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Older patients have a greater likelihood of death from causes other than lymphoma, including bleomycin lung toxicity."
+    ],
+    "survivorship_notes": "Bleomycin requires extreme caution in non-frail elderly patients and AVD is preferred. eBEACOPP should not be used in patients aged over 60; in HD9, this age group experienced treatment-related mortality of 21%."
+   }
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1. Criteria for favourable stage I–II Hodgkin lymphoma",
+   "source_heading": "PRE-TREATMENT EVALUATION",
+   "data": {
+    "columns": [
+     "EORTC",
+     "GHSG"
+    ],
+    "rows": [
+     [
+      "Absence of large mediastinal adenopathy",
+      "Absence of large mediastinal adenopathy"
+     ],
+     [
+      "ESR <50 when B symptoms are absent",
+      "ESR <50 when B symptoms are absent"
+     ],
+     [
+      "ESR <30 when B symptoms are present",
+      "ESR <30 when B symptoms are present"
+     ],
+     [
+      "Age ≤50",
+      "Absence of extranodal disease"
+     ],
+     [
+      "Involvement of 1–3 lymph node sites",
+      "Involvement of 1–2 lymph node sites"
+     ]
+    ]
+   },
+   "description": "The EORTC and GHSG definitions share mediastinal adenopathy and ESR criteria but differ in their age, extranodal disease and lymph node site requirements. EORTC denotes European Organisation for the Research and Treatment of Cancer; GHSG denotes German Hodgkin Study Group; ESR denotes erythrocyte sedimentation rate.",
+   "summary": "Compares the EORTC and GHSG criteria used to identify favourable stage I–II Hodgkin lymphoma. These criteria support risk classification before treatment.",
+   "clinical_relevance": "Favourable versus unfavourable classification informs the early-stage treatment pathway. The selected classification matters because EORTC and GHSG do not use identical criteria."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Table 2. Criteria for unfavourable stage I–II Hodgkin lymphoma",
+   "source_heading": "PRE-TREATMENT EVALUATION",
+   "data": {
+    "columns": [
+     "EORTC",
+     "GHSG"
+    ],
+    "rows": [
+     [
+      "At least one of the criteria below is present:",
+      "At least one of the criteria below is present:"
+     ],
+     [
+      "Presence of large mediastinal adenopathy",
+      "Presence of large mediastinal adenopathy"
+     ],
+     [
+      "ESR ≥50 when B symptoms are absent",
+      "ESR ≥50 when B symptoms are absent"
+     ],
+     [
+      "ESR ≥30 when B symptoms are present",
+      "ESR ≥30 when B symptoms are present"
+     ],
+     [
+      "Age >50",
+      "Presence of extranodal disease"
+     ],
+     [
+      "Involvement of ≥4 lymph node sites",
+      "Involvement of ≥3 lymph node sites"
+     ]
+    ]
+   },
+   "description": "Either classification identifies unfavourable disease when at least one listed adverse criterion is present. GHSG classifies stage IIB disease with large mediastinal adenopathy or extranodal disease as advanced-stage disease and does not recommend early-stage unfavourable protocols for these patients.",
+   "summary": "Sets out the EORTC and GHSG adverse criteria for stage I–II Hodgkin lymphoma. The accompanying qualification identifies stage IIB presentations that GHSG assigns to advanced-stage management.",
+   "clinical_relevance": "These criteria distinguish patients requiring an unfavourable early-stage pathway from those with favourable disease. The GHSG stage IIB exception is important when choosing between early-stage and advanced-stage treatment."
+  }
+ ],
+ "special_populations": [
+  {
+   "population": "Teenage and Young Adult (TYA) patients",
+   "considerations": "Whether patients aged 16 to 24 benefit from TYA-specific treatment rather than adult protocols remains uncertain. No prospective randomised trials have directly compared paediatric and adult treatment strategies. Relative to ABVD, paediatric regimens use corticosteroids, greater initial dose intensity, a lower cumulative anthracycline dose and more vinca alkaloids, with greater reliance on combined-modality treatment. Treatment planning should include discussion of long-term organ injury, second cancers and fertility effects (1A), including potential effects on the gonads, heart, lungs and bones when corticosteroids are used. Fertility specialist referral or preservation should always be offered when feasible before treatment (1A).",
+   "treatment_modifications": "Either paediatric or adult protocols may be used, taking account of centre expertise and the patient's preferences regarding efficacy and toxicity (2B).",
+   "conditions": [
+    "classical Hodgkin lymphoma (HL)"
+   ],
+   "condition_refs": []
+  },
+  {
+   "population": "Patients with HL during pregnancy",
+   "considerations": "Evidence comes from case reports, series and cohorts rather than prospective trials. Maternal health must take priority, with joint care involving a specialist obstetric/foetal medicine unit (1B). Pregnancy termination may require consideration in selected patients, although maternal and foetal outcomes after treatment appear excellent for many. Staging and response assessment should be individualised with radiology input to minimise foetal radiation exposure (1B); MRI and ultrasound may avoid radiation-based imaging. Postponing chemotherapy until after delivery is not standard practice and requires caution (2B).",
+   "treatment_modifications": "ABVD is preferred unless specifically contraindicated (1B). Although it has been administered in all three trimesters, foetal developmental risk is likely greatest in the first trimester, when chemotherapy exposure should be avoided if possible. Single-agent vinblastine has also been used. Radiotherapy should be deferred until after delivery whenever possible (1B).",
+   "conditions": [
+    "classical Hodgkin lymphoma (HL)"
+   ],
+   "condition_refs": []
+  },
+  {
+   "population": "Elderly patients aged over 60",
+   "considerations": "This population represents approximately 20% of HL cases and has poorer outcomes, particularly with advanced-stage disease. Death from causes other than lymphoma, including bleomycin lung toxicity, is more frequent. Older patients have been underrepresented in major trials. Frailty measured with tools such as the cumulative illness rating score (CIRS) strongly predicts OS, and the UK Shield registration study found that frail patients consistently could not complete treatment. Fitness for combination chemotherapy should be formally assessed using a comorbidity tool that separates ‘frail’ from ‘nonfrail’ patients (2B).",
+   "treatment_modifications": "eBEACOPP should not be used in patients aged over 60; HD9 reported treatment-related mortality of 21% in this group. ‘Frail’ patients should generally not receive conventional anthracycline-based combination chemotherapy, and ChlVPP may be suitable (2B), although published outcomes are generally poor. ‘Non-frail’ patients should receive anthracycline-based combination chemotherapy, with or without radiotherapy, aiming for complete remission (1B). ABVD may be reasonable in non-frail patients, but bleomycin requires extreme caution and AVD is preferred (1B). For early or advanced disease, restricting ABVD to three cycles may be appropriate if PET negativity is achieved (2B). CHOP or ACOPP may suit selected patients (2B). The small, prematurely closed randomised comparison of VEPEM-B with ABVD does not support adopting VEPEM-B as standard treatment. BV monotherapy is not recommended as first-line treatment because of significant toxicity and frequent early relapse despite encouraging response rates.",
+   "conditions": [
+    "classical Hodgkin lymphoma (HL)"
+   ],
+   "condition_refs": []
+  },
+  {
+   "population": "Patients with HIV-related HL",
+   "considerations": "The guideline reports no published evidence for eBEACOPP in HIV-related HL.",
+   "treatment_modifications": "ABVD together with anti-retroviral therapy remains the standard approach.",
+   "conditions": [
+    "HIV-related HL"
+   ],
+   "condition_refs": [
+    "cond_05"
+   ]
+  },
+  {
+   "population": "Patients for whom fertility preservation is appropriate",
+   "considerations": "Appropriate patients should be offered fertility counselling and preservation (1A), while keeping treatment delays to a minimum. The value of prophylactic gonadotropin-releasing hormone (GnRH) analogues for preserving female fertility remains uncertain.",
+   "treatment_modifications": "Consider referral for ovarian tissue, oocyte, embryo or semen cryopreservation.",
+   "conditions": [
+    "classical Hodgkin lymphoma (HL)"
+   ],
+   "condition_refs": []
+  },
+  {
+   "population": "HL survivors",
+   "considerations": "Survivors have significantly greater risks of early morbidity and mortality than the general population, with second cancers and cardiovascular disease accounting for the largest share of non-relapse deaths. Pulmonary disease, impaired fertility, early menopause and chronic fatigue are also concerns; fatigue is associated with depression and anxiety. Patients should receive counselling on lifelong second-neoplasm, cardiovascular and pulmonary risks, including implications for lifestyle and prenatal/ante-natal care (1B). Follow-up should address fertility and menopausal status, with specialist referral when appropriate (1B). Follow-up generally continues for at least two years after first-line treatment (2C), but surveillance CT or PET has no proven role (1B).",
+   "treatment_modifications": "Irradiated blood products should be provided for life (1B). The guideline identifies no evidence supporting lifelong avoidance of live vaccines.",
+   "conditions": [
+    "classical Hodgkin lymphoma (HL)"
+   ],
+   "condition_refs": []
+  },
+  {
+   "population": "Women who received radiotherapy to breast tissue under the age of 36 years",
+   "considerations": "Chest irradiation increases subsequent breast cancer risk. Breast screening should be offered from eight years after radiotherapy or at age 25, whichever occurs later (1B). The cited national guidance specifies MRI screening, although practice may differ between UK nations.",
+   "treatment_modifications": null,
+   "conditions": [
+    "classical Hodgkin lymphoma (HL)"
+   ],
+   "condition_refs": []
+  },
+  {
+   "population": "Patients who received radiotherapy to the neck and upper mediastinum",
+   "considerations": "Regular thyroid function testing is recommended (1B). Younger patients have increased risks of thyroid cancer and hypothyroidism, with risk continuing more than 25 years after thyroid irradiation.",
+   "treatment_modifications": null,
+   "conditions": [
+    "classical Hodgkin lymphoma (HL)"
+   ],
+   "condition_refs": []
+  }
+ ],
+ "keywords": {
+  "from_document": [
+   "chemotherapy",
+   "Hodgkin",
+   "Hodgkin's lymphoma",
+   "radiotherapy",
+   "treatment"
+  ]
+ },
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Perform pretreatment blood testing, including HIV, hepatitis B and C serology.",
+   "context": "Pretreatment evaluation.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "PRE-TREATMENT EVALUATION — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Use PET for staging; bone-marrow biopsy is generally unnecessary.",
+   "context": "Pretreatment staging.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "PET can reliably identify bone-marrow involvement.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "PRE-TREATMENT EVALUATION — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Assign patients with early-stage disease to favourable or unfavourable categories.",
+   "context": "Pretreatment risk classification.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "PRE-TREATMENT EVALUATION — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Determine the IPS for patients with advanced-stage disease.",
+   "context": "Pretreatment risk assessment.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "PRE-TREATMENT EVALUATION — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Offer fertility counselling and preservation when appropriate.",
+   "context": "Before treatment.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "PRE-TREATMENT EVALUATION — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Assess prognostic factors to assign early-stage patients to favourable or unfavourable subgroups.",
+   "context": "Early-stage treatment selection.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF EARLY-STAGE DISEASE (STAGE I AND II) — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "For early favourable disease, standard initial management consists of two cycles of ABVD followed by interim PET.",
+   "context": "Initial treatment of early favourable disease.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF EARLY-STAGE DISEASE (STAGE I AND II) — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "For early favourable disease with negative interim PET, standard management is a total of 2–3 cycles of ABVD followed by radiotherapy.",
+   "context": "Early favourable disease with negative interim PET.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "Combined-modality treatment provides better relapse control than omission of radiotherapy.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF EARLY-STAGE DISEASE (STAGE I AND II) — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "In early favourable disease with negative interim PET, radiotherapy may appropriately be omitted after discussion with a radiation oncologist; these patients should receive three or four cycles of ABVD in total.",
+   "context": "An alternative for selected patients with early favourable disease.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "Avoiding radiotherapy may offer longer-term benefits that depend on the patient's age, sex and disease distribution.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF EARLY-STAGE DISEASE (STAGE I AND II) — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "For early unfavourable disease, one standard approach is two cycles of eBEACOPP followed by two cycles of ABVD and then PET; offer radiotherapy if that scan is positive.",
+   "context": "Early unfavourable disease.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF EARLY-STAGE DISEASE (STAGE I AND II) — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "An alternative standard for early unfavourable disease is two cycles of ABVD followed by interim PET. If iPET is negative, give 1–2 additional cycles of ABVD with radiotherapy, or complete six cycles of chemotherapy in total, using AVD for the last four and omitting radiotherapy.",
+   "context": "The formal recommendation permits 1–2 additional ABVD cycles with radiotherapy, whereas the accompanying discussion describes a total of four ABVD cycles for that option.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF EARLY-STAGE DISEASE (STAGE I AND II) — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Consider two cycles of eBEACOPP followed by radiotherapy for early-stage patients whose PET remains positive after two cycles of ABVD.",
+   "context": "Positive interim PET during initial ABVD treatment.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "H10 provides randomised evidence supporting chemotherapy intensification in early-stage patients with positive interim PET after ABVD.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF EARLY-STAGE DISEASE (STAGE I AND II) — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Classify DS1–3 as complete metabolic response.",
+   "context": "PET response interpretation in early-stage disease.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF EARLY-STAGE DISEASE (STAGE I AND II) — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Adults aged up to 60 years with advanced-stage HL should begin either ABVD or eBEACOPP, with interim PET performed after two cycles.",
+   "context": "Initial management of advanced-stage disease.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Select between ABVD and eBEACOPP using the patient's individual risk profile and other relevant factors, particularly their views on the balance between efficacy and toxicity.",
+   "context": "Shared selection of first-line treatment for advanced-stage disease.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "eBEACOPP improves disease control but carries greater treatment-related toxicity.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "For patients receiving ABVD whose interim PET is negative (D1–3), remove bleomycin from the remaining four treatment cycles.",
+   "context": "PET-adapted treatment after initial ABVD in advanced-stage disease.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "RATHL found significantly less toxicity with AVD, without significant differences in PFS or OS.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Radiotherapy may be considered for ABVD-treated patients with negative iPET (D1–3), although its benefit remains uncertain.",
+   "context": "Advanced-stage disease with negative interim PET after ABVD.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Consider intensification to four cycles of eBEACOPP when interim PET after ABVD is positive (D4–5) but disease has not progressed.",
+   "context": "Advanced-stage disease with positive interim PET after ABVD and no progression.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Consider radiotherapy at treatment completion for patients receiving ABVD whose iPET is positive (D4–5).",
+   "context": "Advanced-stage disease with positive interim PET after ABVD.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "After negative interim PET (D1–3) during eBEACOPP treatment, administer only two additional cycles of eBEACOPP; alternatively, de-escalate to ABVD × 4. Consolidation radiotherapy is not required.",
+   "context": "PET-adapted management after initial eBEACOPP in advanced-stage disease.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "Trials support reduced chemotherapy exposure in interim PET-negative patients while maintaining disease control and reducing toxicity.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "For patients receiving eBEACOPP with positive interim PET (D4–5), complete six cycles of eBEACOPP in total.",
+   "context": "Advanced-stage disease with positive interim PET during eBEACOPP.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "For patients being considered for eBEACOPP, replacing dacarbazine with procarbazine is regarded as reasonable.",
+   "context": "The formal recommendation describes replacing dacarbazine with procarbazine, whereas the section on escalated BEACOPDac describes the opposite substitution: replacing procarbazine with dacarbazine.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "Perform end-of-treatment PET for every patient with positive interim PET (D4–5). If positivity persists, consider biopsy or interval imaging and/or radiotherapy according to the clinical circumstances and MDT discussion.",
+   "context": "Response assessment following positive interim PET in advanced-stage disease.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Consider treatment intensification with transplantation for patients whose disease progresses during therapy, referring to the separate guidelines.",
+   "context": "Disease progression during treatment.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "Use involved-site radiotherapy (ISRT) as the internationally accepted standard for HL managed with combined-modality treatment.",
+   "context": "Radiotherapy technique within combined-modality treatment.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "RADIOTHERAPY FOR HODGKIN LYMPHOMA — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "Prescribe 20 Gy for favourable early-stage disease defined by GHSG criteria.",
+   "context": "Radiotherapy dose for favourable early-stage disease.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "RADIOTHERAPY FOR HODGKIN LYMPHOMA — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "Use 30 Gy for most other radiotherapy indications; a boost to 36–45 Gy may be considered for partial responses.",
+   "context": "Radiotherapy dosing outside favourable early-stage disease.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "RADIOTHERAPY FOR HODGKIN LYMPHOMA — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "Base the decision to include or omit radiotherapy in early- or advanced-stage HL on individual risk and the acceptable balance between treatment toxicity and efficacy.",
+   "context": "Individualised radiotherapy decision-making.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "The established disease-control benefit must be weighed against predicted late toxicity.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "RADIOTHERAPY FOR HODGKIN LYMPHOMA — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_29",
+   "statement": "TYA patients may receive paediatric or adult protocols, guided by local expertise and the patient's views on the efficacy–toxicity balance.",
+   "context": "Treatment selection for teenagers and young adults.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "There are no prospective randomised comparisons of paediatric and adult treatment strategies.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGING TEENAGER AND YOUNG ADULTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_30",
+   "statement": "Discuss long-term organ toxicity, secondary cancer risk and potential fertility effects with TYA patients when planning treatment.",
+   "context": "Treatment planning for teenagers and young adults.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": "Late treatment effects are particularly important in this population.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGING TEENAGER AND YOUNG ADULTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_31",
+   "statement": "Always offer referral to a fertility specialist or for fertility preservation when this can be arranged before treatment begins.",
+   "context": "Pretreatment care for teenagers and young adults, provided timing permits.",
+   "strength": "1",
+   "evidence_level": "A",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGING TEENAGER AND YOUNG ADULTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_32",
+   "statement": "Provide joint care with a specialist obstetric/foetal medicine unit.",
+   "context": "HL during pregnancy.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN PREGNANCY — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_33",
+   "statement": "Adapt staging and response investigations to the clinical presentation, involving radiology to minimise foetal radiation exposure.",
+   "context": "Imaging and response assessment during pregnancy.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN PREGNANCY — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_34",
+   "statement": "Deferring chemotherapy initiation until after delivery is not standard practice and should only be undertaken cautiously.",
+   "context": "Timing of treatment during pregnancy.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN PREGNANCY — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_35",
+   "statement": "Prefer ABVD during pregnancy unless a specific contraindication exists.",
+   "context": "Chemotherapy selection during pregnancy.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN PREGNANCY — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_36",
+   "statement": "Postpone radiotherapy until after delivery whenever possible.",
+   "context": "Radiotherapy timing during pregnancy.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN PREGNANCY — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_37",
+   "statement": "Formally evaluate older patients' fitness for combination chemotherapy using a comorbidity assessment tool that differentiates frail from nonfrail patients.",
+   "context": "Pretreatment fitness assessment in elderly patients.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Frailty strongly predicts OS, and frail patients consistently cannot complete treatment.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN ELDERLY PATIENTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_38",
+   "statement": "Conventional anthracycline-based combination chemotherapy should generally not be offered to frail patients; ChlVPP may be suitable.",
+   "context": "Treatment selection for frail elderly patients.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN ELDERLY PATIENTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_39",
+   "statement": "Offer non-frail elderly patients anthracycline-based combination chemotherapy, with or without radiotherapy, aiming for complete remission.",
+   "context": "Treatment selection for non-frail elderly patients.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN ELDERLY PATIENTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_40",
+   "statement": "ABVD may be reasonable for non-frail elderly patients, but bleomycin requires extreme caution and AVD is preferred.",
+   "context": "Chemotherapy choice in non-frail elderly patients.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Bleomycin-related lung toxicity is a particular concern in older patients.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN ELDERLY PATIENTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_41",
+   "statement": "Limiting ABVD to three cycles may be appropriate for elderly patients with early- or advanced-stage disease if PET negativity is achieved.",
+   "context": "Response-adapted limitation of treatment in elderly patients.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN ELDERLY PATIENTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_42",
+   "statement": "Alternative anthracycline-containing regimens, including CHOP and ACOPP, may be suitable for selected elderly patients.",
+   "context": "Alternative chemotherapy options for elderly patients.",
+   "strength": "2",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN ELDERLY PATIENTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_43",
+   "statement": "Report PET response using DS together with metabolic response categories.",
+   "context": "Standardised PET response reporting.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "POSITRON EMISSION TOMOGRAPHY IN HODGKIN LYMPHOMA — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_44",
+   "statement": "Interpret DS 1, 2 and 3 as CMR.",
+   "context": "General PET response interpretation.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "POSITRON EMISSION TOMOGRAPHY IN HODGKIN LYMPHOMA — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_45",
+   "statement": "Obtain end-of-treatment PET in iPET-positive patients to establish their response status.",
+   "context": "Response assessment following positive interim PET.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "POSITRON EMISSION TOMOGRAPHY IN HODGKIN LYMPHOMA — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_46",
+   "statement": "Before starting second-line therapy for residual findings with DS 4 or 5, confirm residual disease through biopsy or interval imaging.",
+   "context": "Confirmation of suspected residual disease before second-line treatment.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "POSITRON EMISSION TOMOGRAPHY IN HODGKIN LYMPHOMA — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_47",
+   "statement": "Use standard PET reconstruction methods, such as OSEM, for reporting.",
+   "context": "PET reconstruction for response reporting.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Newer reconstruction methods can increase lesion maximum SUV and produce more positive PET reports than the methods used in earlier HL trials.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "POSITRON EMISSION TOMOGRAPHY IN HODGKIN LYMPHOMA — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_48",
+   "statement": "For most patients, neutropenia should not postpone ABVD administration.",
+   "context": "Maintaining ABVD dose intensity.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Maintaining dose intensity is important in HL.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "SUPPORTIVE CARE, FOLLOWUP, LATE EFFECTS AND SURVIVORSHIP ISSUES — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_49",
+   "statement": "Patients are generally followed for at least two years after first-line treatment.",
+   "context": "Post-treatment follow-up.",
+   "strength": "2",
+   "evidence_level": "C",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "SUPPORTIVE CARE, FOLLOWUP, LATE EFFECTS AND SURVIVORSHIP ISSUES — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_50",
+   "statement": "Routine surveillance with CT or PET has no established role.",
+   "context": "Imaging surveillance after treatment.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Evidence does not support CT or PET surveillance.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "SUPPORTIVE CARE, FOLLOWUP, LATE EFFECTS AND SURVIVORSHIP ISSUES — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_51",
+   "statement": "Counsel patients about their increased lifetime risks of second neoplasms and cardiovascular and pulmonary disease, including implications for lifestyle choices and optimisation of prenatal/ante-natal care.",
+   "context": "Survivorship counselling.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "HL survivors face significantly greater early morbidity and mortality than the general population.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "SUPPORTIVE CARE, FOLLOWUP, LATE EFFECTS AND SURVIVORSHIP ISSUES — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_52",
+   "statement": "Offer breast screening to women who received radiotherapy involving breast tissue under the age of 36 years, beginning eight years after radiotherapy or at age 25, whichever occurs later.",
+   "context": "Breast screening after radiotherapy involving breast tissue.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Chest-area radiotherapy is associated with increased breast cancer risk.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "SUPPORTIVE CARE, FOLLOWUP, LATE EFFECTS AND SURVIVORSHIP ISSUES — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_53",
+   "statement": "Arrange regular thyroid function testing after radiotherapy to the neck and upper mediastinum.",
+   "context": "Long-term monitoring following neck and upper mediastinal radiotherapy.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "Thyroid irradiation carries a persistent risk of hypothyroidism.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "SUPPORTIVE CARE, FOLLOWUP, LATE EFFECTS AND SURVIVORSHIP ISSUES — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_54",
+   "statement": "Discuss treatment effects on fertility and/or menopausal status during follow-up, offering specialist referral when appropriate.",
+   "context": "Reproductive and menopausal survivorship care.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": null,
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "SUPPORTIVE CARE, FOLLOWUP, LATE EFFECTS AND SURVIVORSHIP ISSUES — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_55",
+   "statement": "Provide irradiated blood products throughout the patient's lifetime.",
+   "context": "Lifelong transfusion precautions.",
+   "strength": "1",
+   "evidence_level": "B",
+   "grading_system": "GRADE",
+   "rationale": "The UK retains lifelong irradiation because the true risk of transfusion-associated graft-versus-host disease in HL is almost impossible to quantify.",
+   "condition": "classical Hodgkin lymphoma",
+   "source_heading": "SUPPORTIVE CARE, FOLLOWUP, LATE EFFECTS AND SURVIVORSHIP ISSUES — Recommendations",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "first_line",
+   "patient_population": "Adults with favourable early-stage disease, stage I–II.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Establish favourable or unfavourable risk status before choosing treatment.",
+    "Begin with two cycles of ABVD and obtain an interim PET scan.",
+    "For a negative interim PET, the standard approach is a total of 2–3 cycles of ABVD followed by radiotherapy.",
+    "Radiotherapy may be omitted after discussion with a radiation oncologist; patients following this approach should receive a total of three or four cycles of ABVD.",
+    "Discuss any proposed omission of radiotherapy early within the MDT, considering individual relapse risk, late toxicity, age, sex and disease distribution.",
+    "A positive PET after two cycles of ABVD leads to consideration of chemotherapy intensification followed by radiotherapy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "Use ABVD initially, with interim PET determining subsequent management. For patients with a negative scan, combined-modality treatment remains the standard approach.",
+     "key_outcomes": "In GHSG HD10, two cycles of ABVD with 20 Gy involved-field radiotherapy produced a 10-year PFS of 87%. Across RAPID, H10 and HD16, radiotherapy improved PFS by between 7% and 12%, without an overall survival advantage to date. In the H10 favourable group, five-year PFS fell from 99% to 87.1% when radiotherapy was omitted.",
+     "duration_cycles": "Two initial cycles; a total of 2–3 cycles followed by radiotherapy when interim PET is negative."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "summary": "Chemotherapy alone may be appropriate for selected interim PET-negative patients after an individualised discussion about omitting radiotherapy.",
+     "conditions_for_use": "Give a total of three or four cycles when radiotherapy is omitted. In Canadian HD6, patients with CT complete remission after two cycles received an additional two cycles, with 94% failure-free survival with 11.3 years follow-up."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "Six cycles of chemotherapy",
+     "reason": "The guideline advises against this duration for the low-risk, interim PET-negative favourable group."
+    },
+    {
+     "name": "Radiotherapy alone",
+     "reason": "Randomised trials demonstrated better tumour control with combined-modality treatment."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "After two cycles of ABVD.",
+     "method": "Interim PET reported using DS and metabolic response categories.",
+     "interpretation": "DS1–3 represents complete metabolic response (1B). RAPID, H10 and HD16 used DS 1 or 2 as their negative threshold; H10 additionally required any lesion with uptake above adjacent background to be smaller than 2 cm. RAPID performed interim PET after three cycles rather than two."
+    }
+   ],
+   "supportive_care": [
+    "Offer fertility counselling and preservation when appropriate while minimising treatment delay (1A).",
+    "Neutropenia should not delay ABVD for most patients (1B); G-CSF support is rarely needed."
+   ],
+   "special_considerations": "Use ISRT for combined-modality treatment (1A). For favourable disease meeting GHSG criteria, the recommended radiotherapy dose is 20 Gy (1A). The balance between radiotherapy toxicity and efficacy should be individualised (2B).",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "first_line",
+   "patient_population": "Adults with unfavourable early-stage disease suitable for an HD17 approach.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "An accepted standard is two cycles of eBEACOPP followed by two cycles of ABVD and then PET.",
+    "Offer radiotherapy if the post-chemotherapy PET is positive.",
+    "For DS1–3 after this more intensive initial chemotherapy, radiotherapy can be omitted.",
+    "GHSG classifies stage IIB with large mediastinal adenopathy or extranodal disease as advanced disease and does not recommend early-stage unfavourable protocols for these patients."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "2 + 2",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "Give eBEACOPP followed by ABVD, using the PET result after chemotherapy to determine the need for radiotherapy.",
+     "key_outcomes": "In GHSG HD17, the PET-stratified strategy was non-inferior and achieved a five-year PFS of 95%. Patients with DS4, all of whom received radiotherapy, had a five-year PFS of 81.6%; those with DS 1–3 had a five-year PFS of 98%. Approximately 90% achieve DS1–3 with an HD17 approach and can avoid radiotherapy.",
+     "duration_cycles": "Two cycles of eBEACOPP followed by two cycles of ABVD."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Early-stage unfavourable protocols",
+     "reason": "GHSG does not recommend these protocols for stage IIB with large mediastinal adenopathy or extranodal disease, which it categorises as advanced disease."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "After completion of 2 + 2.",
+     "method": "PET with DS and metabolic response classification.",
+     "interpretation": "DS1–3 may be considered CMR. HD17 originally defined a negative scan as DS 1 or 2, but its DS3 results support omission of radiotherapy for DS1–3."
+    }
+   ],
+   "supportive_care": [
+    "G-CSF support is required with eBEACOPP.",
+    "Aciclovir and cotrimoxazole are usually recommended during eBEACOPP.",
+    "A new eBEACOPP cycle usually requires delay for neutropenia/thrombocytopenia on Day 1.",
+    "Offer fertility counselling and preservation where appropriate (1A)."
+   ],
+   "special_considerations": "The term early-stage intermediate may be preferable when discussing this risk group with patients. For most radiotherapy indications outside GHSG favourable disease, use 30 Gy (1A).",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "first_line",
+   "patient_population": "Adults with unfavourable early-stage disease starting an ABVD-based, H10-type approach.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Give two cycles of ABVD before interim PET.",
+    "For a negative interim PET, the formal recommendation allows 1–2 further cycles of ABVD with radiotherapy, or a total of six cycles of chemotherapy without radiotherapy, with the last four being AVD.",
+    "For a positive interim PET after two cycles of ABVD, consider two cycles of eBEACOPP followed by radiotherapy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "ABVD followed by interim PET is an alternative standard for early unfavourable disease; PET-negative patients may continue ABVD and receive radiotherapy.",
+     "key_outcomes": "In the H10 unfavourable group, the control approach of two initial cycles followed by two further cycles of ABVD and INRT achieved five-year PFS of 92.1%.",
+     "duration_cycles": "Two initial cycles, then 1–2 further cycles with radiotherapy according to the formal recommendation; the narrative describes a total of four cycles with radiotherapy."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "AVD",
+     "evidence_level": null,
+     "summary": "After two cycles of ABVD and a negative interim PET, complete the remaining four cycles with AVD and omit radiotherapy.",
+     "conditions_for_use": "For interim PET-negative patients choosing a total of six chemotherapy cycles without radiotherapy. In H10, the chemotherapy-only experimental group instead received four additional ABVD cycles and had five-year PFS of 89.6%, compared with 92.1% in the radiotherapy group; the guideline applies the RATHL findings to omit bleomycin from the last four cycles."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After two cycles of ABVD.",
+     "method": "Interim PET.",
+     "interpretation": "DS1–3 is considered CMR (1B); a positive scan prompts consideration of intensification."
+    }
+   ],
+   "supportive_care": [
+    "Do not delay ABVD for neutropenia in most patients (1B).",
+    "G-CSF is rarely required with ABVD.",
+    "Offer fertility counselling and preservation where appropriate (1A)."
+   ],
+   "special_considerations": "ISRT is the recognised standard when radiotherapy is included (1A), usually at 30 Gy in this population (1A). The document's formal recommendation allows 1–2 additional ABVD cycles with radiotherapy, whereas its narrative describes four ABVD cycles in total.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "first_line",
+   "patient_population": "Adults with favourable or unfavourable early-stage disease and a positive PET after two cycles of ABVD.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider intensification to two cycles of eBEACOPP followed by radiotherapy rather than continuing the originally allocated ABVD course."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "eBEACOPP",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "Consider eBEACOPP followed by radiotherapy for early-stage disease that remains PET-positive after two ABVD cycles.",
+     "key_outcomes": "In H10, combining favourable and unfavourable interim PET-positive patients, five-year PFS increased from 77.4% with continued ABVD and INRT to 90.6% with eBEACOPP and INRT. Five-year OS was 89.3% in the control arm versus 96.0% in the experimental arm; the difference did not reach statistical significance (p = 0.062). Short-term toxicity was greater with intensification.",
+     "duration_cycles": "Two cycles of eBEACOPP after two cycles of ABVD, followed by radiotherapy."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After two cycles of ABVD.",
+     "method": "Interim PET.",
+     "interpretation": "Persistent PET positivity identifies patients at higher relapse risk."
+    },
+    {
+     "timepoint": "End of treatment.",
+     "method": "PET.",
+     "interpretation": "For residual DS 4 or 5, obtain biopsy or interval imaging to confirm residual disease before second-line therapy (1B)."
+    }
+   ],
+   "supportive_care": [
+    "Use G-CSF with eBEACOPP.",
+    "Aciclovir and cotrimoxazole are usually recommended with eBEACOPP.",
+    "A new eBEACOPP cycle usually requires delay for neutropenia/thrombocytopenia on Day 1."
+   ],
+   "special_considerations": "RAPID provides contextual results for a different approach: interim PET-positive patients received one additional ABVD cycle, four in total, and IFRT, with three-year PFS of 85.9% and OS of 94.5%. Do not use eBEACOPP in patients aged over 60 years.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "first_line",
+   "patient_population": "Adults aged up to 60 years with advanced-stage HL, generally stage III/IV; stage IIB with a large mediastinal mass and/or extranodal disease is also usually managed as advanced disease.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Start either ABVD or eBEACOPP and perform interim PET after two cycles (1A).",
+    "Choose between these regimens through a detailed discussion of individual risk, comorbidities, fitness, personal priorities and the toxicity/efficacy balance (2B).",
+    "IPS3+ and stage 4 patients may derive the greatest benefit from starting with eBEACOPP because relapse and subsequent high-dose therapy/autologous transplant appear disproportionately more frequent after ABVD.",
+    "Modify subsequent treatment according to interim PET."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "An accepted initial regimen for advanced-stage disease, offering a more favourable toxicity profile than eBEACOPP but a greater likelihood of later intensification in some risk groups.",
+     "key_outcomes": "In SWOG S0816, five-year PFS was 74% with 5.9 years follow-up. In RATHL, patients aged 18–59 had PFS of 81.4% with median 69 months follow-up. RATHL included early-stage unfavourable patients, who constituted 41% of participants, whereas SWOG was restricted to stage III/IV. RATHL subanalysis found interim PET positivity of 22.1% in IPS3+ versus 12.9% in IPS 0–2, and five-year relapse rates of 23.7% versus 15.9%, respectively. Stage 4 patients had a five-year relapse rate of 23%.",
+     "duration_cycles": "Two initial cycles before interim PET; subsequent treatment is response-adapted."
+    },
+    {
+     "name": "eBEACOPP",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "An accepted initial regimen with greater efficacy but more significant toxicity than ABVD; selection requires individual assessment.",
+     "key_outcomes": "In HD18, patients with negative interim PET who received four cycles had five-year PFS of 92.2%, non-inferior to six to eight cycles. Interim PET-positive patients receiving six to eight cycles had five-year PFS of 89.7%.",
+     "duration_cycles": "Two initial cycles before interim PET; four cycles in total for a negative scan or six cycles in total for a positive scan."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "AVD + BV",
+     "evidence_level": null,
+     "summary": "Replacing bleomycin with brentuximab vedotin is another initial treatment approach discussed in the guideline.",
+     "conditions_for_use": "Licenced for stage 4 HL but not currently funded by the NHS in the UK. ECHELON1 randomised 1334 stage III/IV patients to six cycles of BV-AVD or six cycles of ABVD and found a 4.9% improvement in two-year modified PFS in the experimental arm. The trial was not PET-adapted, and continuation of bleomycin for six cycles in the standard arm raised concern."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "eBEACOPP",
+     "reason": "It should not be administered to patients aged over 60 years because of significant toxicity."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Before treatment.",
+     "method": "PET staging and IPS determination.",
+     "interpretation": "PET generally removes the need for bone-marrow biopsy; diffuse marrow uptake usually represents a reactive process."
+    },
+    {
+     "timepoint": "After two cycles.",
+     "method": "Interim PET reported with DS and metabolic response categories.",
+     "interpretation": "D1–3 is negative/CMR; D4–5 is positive. In UK trials, DS 4 meant uptake greater than the maximum SUV in normal liver, and score 5 meant uptake three or more times the maximum SUV in liver and/or new lesions."
+    }
+   ],
+   "supportive_care": [
+    "Offer fertility counselling and preservation where appropriate while minimising treatment delays (1A).",
+    "G-CSF is required with BV-AVD and eBEACOPP, but rarely with ABVD.",
+    "Aciclovir and cotrimoxazole are usually recommended with eBEACOPP."
+   ],
+   "special_considerations": "ABVD has fewer infectious complications, lower blood-product requirements and less adverse impact on fertility and secondary MDS/AML than eBEACOPP. Cardiac toxicity may be lower with eBEACOPP because its cumulative doxorubicin dose is lower. In HD15 after 6–8 eBEACOPP cycles, regular menstruation returned in 82% of women aged <30 and 45% aged >30; in HD14 after four ABVD cycles, the corresponding proportions were 100% and 94%.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "first_line",
+   "patient_population": "Adults with advanced-stage disease who have a negative interim PET, D1–3, after two cycles of ABVD.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Omit bleomycin from the remaining four cycles (1A).",
+    "The benefit of radiotherapy remains uncertain, although it may be considered (2B).",
+    "Initial lymph node masses >5 cm do not by themselves establish a benefit from consolidation radiotherapy when interim PET shows CMR."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "AVD",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "Complete chemotherapy with AVD after a negative PET following two ABVD cycles.",
+     "key_outcomes": "In RATHL, three-year PFS was 85.7% with continued ABVD versus 84.4% with AVD, and OS was 97.2% versus 97.6%; neither difference was significant. Toxicity was significantly lower with AVD.",
+     "duration_cycles": "Four cycles of AVD after two cycles of ABVD."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Radiotherapy",
+     "evidence_level": null,
+     "summary": "Radiotherapy may be considered despite uncertain benefit in interim PET-negative patients.",
+     "conditions_for_use": "Base the decision on individual risk and the acceptable balance between toxicity and efficacy (2B)."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After two cycles of ABVD.",
+     "method": "Interim PET.",
+     "interpretation": "D1–3 permits omission of bleomycin."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "In GITL/FIL HD0607, patients with initial masses >5 cm and CMR after two ABVD cycles received four further ABVD cycles before randomisation to radiotherapy or observation. Six-year PFS did not differ significantly, supporting omission of radiotherapy, but the study was underpowered and could not exclude a potentially meaningful PFS difference in some patients.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "first_line",
+   "patient_population": "Adults with advanced-stage disease, positive interim PET D4–5 after two ABVD cycles, and no disease progression; intensification must be clinically appropriate.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider intensification to four cycles of eBEACOPP (1B).",
+    "Consider radiotherapy at the end of treatment (2B).",
+    "Perform end-of-treatment PET; if it remains positive, consider biopsy, interval scanning and/or radiotherapy according to clinical circumstances and MDT discussion (1B).",
+    "Patients with progression during treatment may need to proceed directly to salvage strategies."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "eBEACOPP",
+     "evidence_level": null,
+     "recommendation_grade": "1B",
+     "summary": "Consider escalation from ABVD to eBEACOPP for persistent interim PET positivity without progression.",
+     "key_outcomes": "RATHL and SWOG identified interim PET-positive proportions of 16% and 18%, respectively. Despite escalation, PFS in interim PET-positive patients remained 10% to 17% inferior to that in interim PET-negative patients.",
+     "duration_cycles": "Four cycles after two cycles of ABVD."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After two cycles of ABVD.",
+     "method": "Interim PET.",
+     "interpretation": "D4–5 without progression supports consideration of intensification."
+    },
+    {
+     "timepoint": "End of treatment.",
+     "method": "PET, with biopsy or interval imaging where indicated.",
+     "interpretation": "Confirm residual disease with DS 4 or 5 by biopsy or interval imaging before second-line therapy (1B)."
+    }
+   ],
+   "supportive_care": [
+    "Use G-CSF with eBEACOPP.",
+    "Aciclovir and cotrimoxazole are usually recommended with eBEACOPP.",
+    "Delay a new eBEACOPP cycle when required for neutropenia/thrombocytopenia on Day 1."
+   ],
+   "special_considerations": "Escalation after a positive interim PET is accepted practice but has not been tested in a randomised trial restricted to advanced HL. eBEACOPP should not be used in patients aged over 60 years.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "first_line",
+   "patient_population": "Adults with advanced-stage disease and negative interim PET, D1–3, after two cycles of eBEACOPP.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Give only two additional eBEACOPP cycles, for four cycles in total (1A).",
+    "Alternatively, de-escalate to ABVD × 4 without consolidation radiotherapy (1A).",
+    "The HD18 strategy allows most responding patients to finish treatment without consolidation radiotherapy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "eBEACOPP",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "Limit total eBEACOPP exposure to four cycles when interim PET is negative after two cycles.",
+     "key_outcomes": "In HD18, five-year PFS with four cycles was 92.2%, non-inferior to six to eight cycles. Four cycles caused significantly less toxicity, with no fatal events versus six in the six-to-eight-cycle cohort; an OS benefit appeared related to fewer fatal toxicities. This strategy permits 75% of advanced-stage patients to finish treatment within 12 weeks.",
+     "duration_cycles": "Two further cycles, for four cycles in total."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "summary": "De-escalation to ABVD × 4 without consolidation radiotherapy is an alternative supported by the formal recommendation (1A).",
+     "conditions_for_use": "In AHL2011, 823 patients began with two eBEACOPP cycles; interim PET-negative patients in the experimental arm changed to four ABVD cycles. Their five-year PFS was 85.7%, non-inferior to six eBEACOPP cycles. This approach is not commonly used in the UK because of HD18 uptake and the different AHL2011 PET scoring system."
+    },
+    {
+     "name": "escalated BEACOPDac",
+     "evidence_level": null,
+     "summary": "The narrative describes substituting dacarbazine 250 mg/m2 on Day 2 and Day 3 for seven days of oral procarbazine in eBEACOPP.",
+     "conditions_for_use": "Used increasingly in the UK because of concerns about gonadal and haematopoietic stem cell toxicity from procarbazine. An audit of 225 patients in 20 centres suggested similar efficacy to eBEACOPP, with suggestions of fewer red-cell transfusions, fewer acute hospital admissions and earlier return of menstruation."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After two cycles of eBEACOPP.",
+     "method": "Interim PET.",
+     "interpretation": "HD18 post-hoc analysis supports D1–3 as negative without loss of efficacy. AHL2011 instead defined positivity as SUV greater than 140% compared to the liver, a threshold higher than DS 4."
+    }
+   ],
+   "supportive_care": [
+    "G-CSF is required during eBEACOPP.",
+    "Aciclovir and cotrimoxazole are usually recommended during eBEACOPP.",
+    "A new eBEACOPP cycle usually requires delay for neutropenia/thrombocytopenia on Day 1."
+   ],
+   "special_considerations": "After four eBEACOPP cycles, cumulative MDS/AML incidence was 0.4% (2/501 patients) with median follow-up of five years. The narrative describes replacing procarbazine with dacarbazine, whereas the formal recommendation, graded 2B, states the substitution in the opposite direction.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "first_line",
+   "patient_population": "Adults with advanced-stage disease and positive interim PET, D4–5, after two cycles of eBEACOPP.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Complete six cycles of eBEACOPP in total (1A).",
+    "Obtain end-of-treatment PET (1B).",
+    "For persistent PET positivity, consider biopsy, interval imaging and/or radiotherapy after clinical review and MDT discussion (1B)."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "eBEACOPP",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "Continue eBEACOPP to six cycles in patients with a positive interim scan.",
+     "key_outcomes": "In HD18, interim PET-positive patients treated in the standard arm with six to eight cycles had a five-year PFS of 89.7%.",
+     "duration_cycles": "Six cycles in total."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "escalated BEACOPDac",
+     "evidence_level": null,
+     "summary": "The narrative describes an eBEACOPP variant using dacarbazine 250 mg/m2 on Day 2 and Day 3 instead of seven days of oral procarbazine.",
+     "conditions_for_use": "Considered in UK practice because of procarbazine-related gonadal and haematopoietic stem cell toxicity concerns."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After two cycles of eBEACOPP.",
+     "method": "Interim PET.",
+     "interpretation": "D4–5 requires continuation to six cycles in total."
+    },
+    {
+     "timepoint": "End of treatment.",
+     "method": "PET; biopsy or interval imaging for persistent DS 4 or 5.",
+     "interpretation": "Confirm residual disease before second-line therapy (1B). Radiotherapy may be appropriate depending on the clinical situation."
+    }
+   ],
+   "supportive_care": [
+    "G-CSF is required.",
+    "Aciclovir and cotrimoxazole are usually recommended.",
+    "Delay a new cycle when required for neutropenia/thrombocytopenia on Day 1."
+   ],
+   "special_considerations": "Do not use eBEACOPP in patients aged over 60 years. The formal substitution recommendation, graded 2B, reverses the direction of the procarbazine-to-dacarbazine change described in the narrative.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "consolidation",
+   "patient_population": "Patients with advanced-stage HL being considered for radiotherapy after chemotherapy, particularly those with residual PET-positive disease.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Individualise whether to use radiotherapy according to disease distribution, age, sex, relevant risk factors, alternative management options, possible relapse treatment and patient preference (2B).",
+    "Discuss the decision with a radiation oncologist in a timely manner.",
+    "After chemotherapy for advanced disease, radiotherapy is usually directed to the PET-positive residual mass and any contiguous PET-negative residuum, rather than delivered as ISRT."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Radiotherapy",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "For most first-line indications outside favourable GHSG early-stage disease, the recommended dose is 30 Gy; a boost may be considered for partial response.",
+     "key_outcomes": null,
+     "duration_cycles": "30 Gy; for partial responses, a boost to 36–45 Gy may be considered."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "End of chemotherapy.",
+     "method": "PET for patients with positive interim PET.",
+     "interpretation": "Residual positivity may lead to biopsy, interval scanning and/or radiotherapy following MDT discussion (1B)."
+    },
+    {
+     "timepoint": "At least three months after radiotherapy.",
+     "method": "PET when assessing post-radiotherapy response.",
+     "interpretation": "Allow sufficient time to reduce nonspecific FDG uptake from treatment-related inflammation."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Some cited guidelines advocate 36–45 Gy for residual PET-positive components. For combined-modality HL treatment generally, ISRT is internationally recognised as the standard (1A), but post-chemotherapy advanced-stage consolidation commonly targets the residual mass as described above.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "HIV-related HL",
+   "setting": "first_line",
+   "patient_population": "Patients with HIV-related HL.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Standard management remains ABVD combined with anti-retroviral therapy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use ABVD together with anti-retroviral therapy as standard management.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Combine lymphoma treatment with anti-retroviral therapy."
+   ],
+   "special_considerations": "The guideline reports no published data on eBEACOPP use in HIV-related HL.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "first_line",
+   "patient_population": "Teenage and Young Adult (TYA) patients, aged 16 to 24.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Paediatric or adult protocols may be used, depending on centre expertise and the patient's view of the toxicity/efficacy balance (2B).",
+    "Discuss late organ toxicity, second cancers and fertility when developing the treatment plan (1A).",
+    "Always offer fertility specialist referral or fertility preservation when time before treatment permits (1A)."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Paediatric or adult protocols",
+     "evidence_level": null,
+     "recommendation_grade": "2B",
+     "summary": "Either protocol family may be selected after considering local expertise and patient preferences; superiority of TYA-specific treatment remains uncertain.",
+     "key_outcomes": "EuroNet-PHL-C1 included over 2000 patients aged up to 18 and reported six-year EFS of 91.6% for intermediate-stage and 86.6% for advanced-stage disease; 60% received radiotherapy. A phase II non-randomised modified EuroNet-PHL study in patients aged 18–30 years reported 12-month EFS of 91%, with 41/45 receiving radiotherapy. GHSG and BCCA found no outcome difference between adolescents and older adults receiving adult protocols.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Offer fertility specialist referral or preservation if treatment timing permits (1A).",
+    "Discuss potential effects on gonads, heart and lungs, and potentially bones when corticosteroids are used, as well as second cancer risk."
+   ],
+   "special_considerations": "No randomised prospective trial directly compares paediatric and adult strategies. Relative to ABVD, paediatric regimens include corticosteroids, greater initial dose intensity, lower cumulative anthracycline exposure and greater vinca alkaloid exposure. EuroNet-PHL-C2 includes patients up to 25 and uses PET to guide randomised chemotherapy escalation and radiotherapy requirements.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_13",
+   "condition": "Hodgkin lymphoma",
+   "setting": "first_line",
+   "patient_population": "Pregnant patients with HL.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Prioritise maternal health and manage jointly with a specialised obstetric/foetal medicine unit (1B).",
+    "If multiagent chemotherapy is necessary, prefer ABVD unless specifically contraindicated (1B).",
+    "Avoid chemotherapy during the first trimester if possible because potential developmental risk is likely greatest then.",
+    "Deferring chemotherapy until after delivery is not standard practice and requires caution (2B).",
+    "Delay radiotherapy until after delivery where possible (1B).",
+    "Termination may need consideration for selected patients."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "recommendation_grade": "1B",
+     "summary": "Preferred treatment when multiagent chemotherapy is needed during pregnancy, unless specifically contraindicated.",
+     "key_outcomes": "Published reports suggest excellent maternal and foetal outcomes for many patients, but prospective treatment trials are unavailable.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "vinblastine",
+     "evidence_level": null,
+     "summary": "Single-agent vinblastine has been used during pregnancy.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "Routine deferral of chemotherapy until after delivery",
+     "reason": "This is not standard management and should be undertaken only with caution."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Staging and response evaluation.",
+     "method": "Investigations tailored to the clinical presentation with radiology input; MRI and ultrasound may avoid radiation-based imaging.",
+     "interpretation": "Minimise foetal radiation exposure (1B)."
+    }
+   ],
+   "supportive_care": [
+    "Provide joint care with a specialised obstetric/foetal medicine unit (1B)."
+   ],
+   "special_considerations": "ABVD has been used in all three trimesters, but first-trimester exposure should be avoided if possible. Evidence comes from case reports, case series and case cohorts rather than prospective trials.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_14",
+   "condition": "Hodgkin lymphoma",
+   "setting": "first_line",
+   "patient_population": "Elderly patients assessed as frail and less able to tolerate combination chemotherapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Use a formal comorbidity assessment to distinguish frail from nonfrail patients before selecting combination chemotherapy (2B).",
+    "Frail patients should not usually receive conventional anthracycline-based combination chemotherapy.",
+    "ChlVPP may be appropriate (2B)."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "ChlVPP",
+     "evidence_level": null,
+     "recommendation_grade": "2B",
+     "summary": "May be appropriate for frail elderly patients who should not usually receive conventional anthracycline-based combination chemotherapy.",
+     "key_outcomes": "Published outcomes with ChlVPP in elderly patients are generally poor.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Conventional anthracycline-based combination chemotherapy",
+     "reason": "Frail patients should not usually be offered this treatment; the UK Shield registration study found that frail patients were consistently unable to complete treatment."
+    },
+    {
+     "name": "eBEACOPP",
+     "reason": "It should not be used in patients aged over 60; treatment-related mortality in this age group in HD9 was 21%."
+    },
+    {
+     "name": "BV",
+     "reason": "Not recommended as first-line monotherapy in elderly HL because trials showed significant toxicity and high early relapse rates despite encouraging responses."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Before treatment selection.",
+     "method": "Formal fitness and comorbidity assessment, such as CIRS.",
+     "interpretation": "Frailty strongly predicts OS and helps identify patients unlikely to complete conventional treatment."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Older patients have poorer outcomes, particularly with advanced-stage disease, and greater mortality from nonlymphoma causes, including bleomycin lung toxicity.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_15",
+   "condition": "Hodgkin lymphoma",
+   "setting": "first_line",
+   "patient_population": "Elderly non-frail patients suitable for anthracycline-based combination chemotherapy, including early and advanced stages.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Offer anthracycline-based combination chemotherapy, with or without radiotherapy, aiming for complete remission (1B).",
+    "AVD is preferred; ABVD may be reasonable, but bleomycin requires extreme caution (1B).",
+    "For early or advanced disease, limiting ABVD to three cycles may be appropriate if PET negativity is achieved (2B).",
+    "CHOP or ACOPP may be appropriate for selected patients (2B)."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "AVD",
+     "evidence_level": null,
+     "recommendation_grade": "1B",
+     "summary": "Preferred over ABVD in elderly non-frail patients because of concern about bleomycin toxicity; radiotherapy may be included according to the clinical situation.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "ABVD",
+     "evidence_level": null,
+     "summary": "May be reasonable with extreme caution regarding bleomycin (1B). Limiting treatment to three cycles after achieving PET negativity may be appropriate (2B).",
+     "conditions_for_use": "For selected non-frail elderly patients. In elderly patients in HD10 and HD11, CR was 89%, treatment-related mortality was 5%, and estimated five-year PFS was 75% with 92 months median follow-up. In 43 older GATLA-HL05 patients managed with PET-adapted stopping after three ABVD cycles, three-year PFS was 88%, with low toxicity."
+    },
+    {
+     "name": "CHOP",
+     "evidence_level": null,
+     "summary": "An alternative anthracycline-containing regimen that may be appropriate for selected elderly patients (2B).",
+     "conditions_for_use": "Individual clinical selection."
+    },
+    {
+     "name": "ACOPP",
+     "evidence_level": null,
+     "summary": "An alternative anthracycline-containing regimen that may be appropriate for selected elderly patients (2B).",
+     "conditions_for_use": "Individual clinical selection."
+    }
+   ],
+   "not_recommended": [
+    {
+     "name": "eBEACOPP",
+     "reason": "Do not use in patients aged over 60; treatment-related mortality in HD9 was 21%."
+    },
+    {
+     "name": "VEPEM-B",
+     "reason": "A prospective randomised trial closed early after recruiting only 54 patients. PFS and OS appeared inferior to ABVD, although the study was too small for statistical significance; these results do not support adopting VEPEM-B as standard care."
+    },
+    {
+     "name": "BV",
+     "reason": "First-line monotherapy is not recommended in elderly HL because of significant toxicity and high early relapse rates."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "Before treatment.",
+     "method": "Formal comorbidity and fitness assessment.",
+     "interpretation": "Distinguish non-frail from frail patients (2B)."
+    },
+    {
+     "timepoint": "After three cycles of ABVD when considering treatment limitation.",
+     "method": "PET.",
+     "interpretation": "PET negativity may support stopping at three cycles in early or advanced disease (2B)."
+    }
+   ],
+   "supportive_care": [
+    "Apply extreme caution to bleomycin exposure.",
+    "Neutropenia should not delay ABVD for most patients (1B)."
+   ],
+   "special_considerations": "Increasing ABVD cycle numbers increases grade III/IV toxicity in older patients. HD13 found a 3.9% reduction in freedom from treatment failure when bleomycin was removed from two ABVD cycles; the guideline notes that estimated bleomycin-related mortality in elderly populations is of a similar magnitude and that omission is common in UK practice.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_16",
+   "condition": "classical Hodgkin lymphoma (HL)",
+   "setting": "salvage",
+   "patient_population": "Patients who develop progressive disease during first-line therapy, or who have suspected residual disease after treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider treatment intensification with transplantation for progression during therapy (1A).",
+    "Before starting second-line therapy for residual DS 4 or 5, confirm disease using biopsy or interval imaging (1B).",
+    "Manage persistent end-of-treatment PET positivity according to the clinical situation and MDT discussion, with biopsy, interval scanning and/or radiotherapy among the options."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Treatment intensification with transplantation",
+     "evidence_level": null,
+     "recommendation_grade": "1A",
+     "summary": "Consider intensified treatment incorporating transplantation when disease progresses during first-line therapy.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "End of treatment for interim PET-positive patients.",
+     "method": "PET using DS and metabolic response categories.",
+     "interpretation": "DS 1, 2 and 3 represent CMR (1B). Persistent DS 4 or 5 requires confirmation by biopsy or interval imaging before second-line treatment (1B)."
+    },
+    {
+     "timepoint": "As long after the preceding chemotherapy as practicable for interim assessment; a minimum of three weeks, preferably 6–8 weeks, after the last chemotherapy cycle for completion assessment.",
+     "method": "PET with standard iterative reconstruction such as OSEM rather than PSF.",
+     "interpretation": "Treatment-related inflammation can produce nonspecific FDG uptake. Isolated marrow abnormalities may be clarified with MRI or interval PET; uptake at an original disease site not exceeding surrounding normal tissue can represent CMR."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "The guideline refers to separate guidance for transplantation-based treatment and does not specify a salvage regimen.",
+   "condition_ref": null
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Summary",
+   "content": "The guideline followed the British Society for Haematology (BSH) development process described in BSH Guidelines Process 2016. Evidence quality and recommendation strength were assessed using Grading of Recommendations Assessment, Development and Evaluation (GRADE), with criteria available at http://www.gradeworkinggroup.org. Recommendations draw on Medline, PubMed/Medline and Cochrane searches covering 2013 to January 2021. Searches combined Hodgkin lymphoma or Hodgkin disease, excluded non-Hodgkin, and incorporated chemotherapy or radiotherapy, elderly populations, teenage or adolescent or young adult populations, and pregnancy. Eligibility filters restricted results to English-language human research and included clinical conferences, congresses, clinical trials, clinical studies, meta-analyses, multicentre studies and randomised controlled trials. References from pre-2013 were retained from the preceding guideline. The manuscript underwent review by the BSH Guidelines Committee Haematology Oncology Taskforce, the BSH Guidelines Committee and the BSH Haematology Oncology sounding board."
+  },
+  {
+   "heading": "TA BL E 1 Favourable prognosis stage I–II Hodgkin lymphoma",
+   "content": "The table compares the EORTC and GHSG criteria used to identify favourable-prognosis stage I–II Hodgkin lymphoma."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "The earlier guideline described Hodgkin lymphoma epidemiology, pathological characteristics and clinical presentation. This revision concentrates on clinical management in adults diagnosed with classical Hodgkin lymphoma (HL)."
+  },
+  {
+   "heading": "PRE-TREATMENT EVALUATION",
+   "content": "Initial blood investigations should comprise full blood count, erythrocyte sedimentation rate (ESR), renal and liver function, bone profile, and HIV and hepatitis B/C testing. UK practice has historically treated early-stage disease with B symptoms, bulk or multiple involved nodal sites using advanced-stage protocols. However, extended follow-up of large trial populations confirms generally excellent outcomes with risk-adapted early-stage protocols. Initial assessment should therefore establish whether early-stage disease is favourable or unfavourable. GHSG classifies stage IIB with large mediastinal adenopathy or extranodal disease as advanced disease and does not recommend early-stage unfavourable protocols for these patients. The two frequently used prognostic classifications differ slightly, as shown in Tables 1 and 2. Definitions of large mediastinal adenopathy/bulky disease also differ: EORTC uses a mediastinal thoracic ratio >0.35 at T5/6, whereas UK National Cancer Research Institute (NCRI) and GHSG criteria use a ratio >0.33. Staging should use positron emission tomography (PET), which detects HL bone-marrow involvement accurately enough that bone-marrow biopsy is unnecessary in most cases. Diffuse marrow uptake is relatively frequent and generally represents a reactive process. PET together with contrast computed tomography (CT) can assist later radiotherapy planning. Early-stage patients should be assigned favourable or unfavourable status; advanced-stage patients should have their International Prognostic Score (IPS) established. For suitable patients, consider fertility preservation, including referral for ovarian tissue, oocyte, embryo or semen cryopreservation, while keeping treatment delays to a minimum. Whether prophylactic gonadotropin-releasing hormone (GnRH) analogues preserve female fertility remains uncertain."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "Perform blood investigations that include HIV and hepatitis B and C serology (1A). Use PET for staging; bone-marrow biopsy is generally unnecessary (1A). Assign early-stage patients to favourable or unfavourable categories (1A). Establish IPS in advanced-stage disease (1A). Offer fertility preservation and counselling when appropriate (1A)."
+  },
+  {
+   "heading": "MANAGEMENT OF EARLY-STAGE DISEASE (STAGE I AND II)",
+   "content": "Randomised studies demonstrate better tumour control with combined-modality treatment than with radiotherapy alone. Concern about delayed radiotherapy toxicity has led recent stage I–II HL trials to investigate whether interim or end-of-chemotherapy PET can identify low-risk patients who may avoid irradiation."
+  },
+  {
+   "heading": "FAVOURABLE EARLY-STAGE DISEASE",
+   "content": "Before PET-based assessment, GHSG HD10 identified two cycles of doxorubicin, bleomycin, vinblastine and dacarbazine (ABVD), followed by 20 Gy involved-field radiotherapy, as optimal treatment; 10-year progression-free survival (PFS) was 87%. UK-NCRI RAPID, EORTC/LYSA/FIL H10 and GHSG HD16 investigated early PET to determine whether radiotherapy was necessary. Interim PET (iPET) was performed after three ABVD cycles in RAPID and two cycles in H10 and HD16. Patients with negative iPET had better PFS than those with positive iPET. All three studies defined negativity as equivalent to Deauville score (DS) 1 or 2; current international consensus regards DS 1–3 as negative. H10 additionally required any lesion with uptake exceeding adjacent background to measure less than 2 cm. Patients with negative iPET were randomised to receive or omit irradiation. Across the three studies, radiotherapy improved PFS by between 7% and 12%, without an overall survival advantage to date. RAPID excluded bulky disease but did not separate early favourable from early unfavourable disease. HD16 enrolled only favourable-risk patients, whereas H10 separated favourable and unfavourable groups. Among favourable H10 patients, omitting radiotherapy reduced five-year PFS from 99% to 87.1%. Despite the definite relapse-risk advantage of combined-modality treatment, some patients may gain longer-term benefits from avoiding irradiation, depending on age, sex and disease distribution. Any proposed omission should be discussed early with a radiation oncologist at a multidisciplinary team meeting (MDT), balancing benefits and risks. For iPET-negative patients not receiving radiotherapy, a total of three or four ABVD cycles is reasonable; six chemotherapy cycles are not recommended for this low-risk population. Canadian HD6 provides the longest published follow-up for early-stage non-bulky disease treated with ABVD. Patients attaining CT complete remission after two cycles received two further cycles, with 94% failure-free survival at 11.3 years follow-up. All three PET studies consistently found greater relapse risk with positive than negative iPET. In RAPID, iPET-positive patients received one further ABVD cycle, making four in total, plus involved-field radiotherapy (IFRT); three-year PFS was 85.9% and overall survival (OS) was 94.5%. In the experimental H10 arm, both favourable and unfavourable patients with positive iPET received two cycles of escalated bleomycin, etoposide, doxorubicin, cyclophosphamide, vincristine, procarbazine and prednisolone (eBEACOPP), followed by involved-node radiotherapy (INRT). Controls continued their assigned ABVD courses before INRT. Experimental treatment increased five-year PFS from 77.4% to 90.6%, at the cost of more short-term toxicity. Five-year OS was 89.3% in controls and 96.0% with experimental treatment, but the difference did not attain statistical significance (p = 0.062). H10 therefore supplies randomised support for chemotherapy intensification when early-stage patients do not achieve negative iPET with ABVD."
+  },
+  {
+   "heading": "TA BL E 2 Unfavourable prognosis stage I–II Hodgkin lymphoma",
+   "content": "The table contrasts EORTC and GHSG criteria for unfavourable-prognosis stage I–II Hodgkin lymphoma. Its accompanying qualification states that GHSG regards stage IIB with large mediastinal adenopathy or extranodal involvement as advanced disease and does not recommend early-stage unfavourable protocols in this setting."
+  },
+  {
+   "heading": "UNFAVOURABLE EARLY-STAGE DISEASE",
+   "content": "Before PET-guided management, GHSG HD11 and HD14 established two standards for early-stage unfavourable HL: four ABVD cycles with 30 Gy IFRT, or two eBEACOPP cycles followed by two ABVD cycles, termed 2 + 2, with 30 Gy IFRT. GHSG HD17 subsequently assessed PET-adapted 2 + 2. All participants received 2 + 2 and end-of-chemotherapy PET, then were assigned either routine radiotherapy or PET-guided treatment that omitted radiotherapy when PET was negative, defined as DS 1 or 2. Non-inferiority was established, with five-year PFS of 95% in the PET-stratified group. DS4 patients, all of whom received irradiation, had five-year PFS of 81.6%; DS 1–3 patients had five-year PFS of 98%. Favourable DS3 outcomes in this and other studies support considering DS3 a complete metabolic response (CMR). These findings suggest that patients reaching DS1–3 after more intensive initial chemotherapy can safely avoid radiotherapy without compromising tumour control. In the unfavourable H10 group, everyone began with two ABVD cycles followed by iPET. iPET-negative controls received two additional ABVD cycles and INRT; experimental patients received four additional ABVD cycles without irradiation. Omitting irradiation produced a moderate five-year PFS reduction, from 92.1% to 89.6%. Experimental-arm iPET-positive patients received two eBEACOPP cycles followed by INRT; combined favourable and unfavourable iPET-positive results were five-year PFS of 90.6% and five-year OS of 96%. These data make either an eBEACOPP-based HD17 pathway or an ABVD-based H10 pathway reasonable for early unfavourable disease. With HD17, approximately 90% reach DS1–3 on end-of-treatment PET and avoid irradiation. With H10, patients with iPET DS 1–3 may receive four ABVD cycles in total plus radiotherapy, or six chemotherapy cycles without radiotherapy, with the last four now delivered as AVD without bleomycin in accordance with RATHL. Patients still iPET-positive after two ABVD cycles would instead receive two eBEACOPP cycles and radiotherapy. Because patients may find the label early-stage unfavourable difficult, early-stage intermediate may be preferable."
+  },
+  {
+   "heading": "FIGU R E 1 Lymph node sites as defined by the German Hodgkin study group (https://en.ghsg.org/disease-stages)",
+   "content": "The figure depicts lymph node sites according to the German Hodgkin study group definition."
+  },
+  {
+   "heading": "FIGU R E 2 Flow chart for managing early-stage favourable patients.",
+   "content": "The flow chart addresses management of early-stage favourable disease."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "Assess prognostic variables to classify patients into favourable or unfavourable groups (1A). For early favourable disease, standard initial treatment is two ABVD cycles followed by interim PET (1A). If interim PET is negative, the standard is 2–3 ABVD cycles in total followed by radiotherapy (1A). In early favourable disease with negative interim PET, avoiding irradiation may be appropriate after radiation oncology discussion; give three or four ABVD cycles in total in that situation (1A). One standard for early unfavourable disease is two eBEACOPP cycles followed by two ABVD cycles and PET; offer irradiation if PET is positive (1A). Another standard starts with two ABVD cycles and interim PET. If iPET is negative, give 1–2 additional ABVD cycles plus radiotherapy, or six chemotherapy cycles in total without irradiation, using AVD for the last four (1A). For early-stage disease with positive PET after two ABVD cycles, consider two eBEACOPP cycles followed by radiotherapy (1A). Regard DS1–3 as complete metabolic response (1B)."
+  },
+  {
+   "heading": "MANAGEMENT OF ADVANCEDSTAGE DISEASE",
+   "content": "Combination chemotherapy is standard for stage III/IV HL. Stage IIB with a large mediastinal mass and/or extranodal involvement is also generally treated as advanced disease. For ages 16 to 60 years, ABVD and eBEACOPP are the most frequent choices. Earlier guidelines reviewed their historical development and relative advantages and disadvantages. eBEACOPP is more effective but causes more significant toxicity and should not be administered above 60 years. PET is essential for assessing interim response and adapting therapy. Whether patients aged 16 to 24, the Teenage and Young Adult (TYA) group, benefit from dedicated TYA protocols is uncertain. Optimal treatment above 60 also remains uncertain."
+  },
+  {
+   "heading": "Starting with ABVD",
+   "content": "Two large prospective modern-era ABVD studies in advanced HL, UK RATHL and US SWOG S0816, have reported results and updates. Both escalated treatment to eBEACOPP for positive iPET after two ABVD cycles. RATHL included early-stage unfavourable disease, accounting for 41% of participants; SWOG enrolled stage III/IV only. At 5.9 years follow-up, SWOG five-year PFS was 74%. At median 69 months follow-up in RATHL, PFS among patients aged 18–59 was 81.4%. iPET positivity occurred in 16% in RATHL and 18% in SWOG. Even after escalation, PFS in iPET-positive patients remained 10% to 17% below that in iPET-negative patients. Radiotherapy was not obligatory; only 6.5% of RATHL participants received consolidative irradiation. Although not evaluated in a randomised advanced-HL trial, offering eBEACOPP intensification after positive iPET following two ABVD cycles is accepted when clinically appropriate. End-of-treatment irradiation should also be considered for these patients. GITL/FIL HD0607 examined radiotherapy in advanced disease with initial nodal masses >5 cm and negative iPET after two ABVD cycles. Patients in CMR received four further ABVD cycles and were randomised to consolidative irradiation or observation. Six-year PFS did not differ statistically significantly, supporting omission of irradiation. However, the study lacked adequate power and could not exclude a potentially clinically meaningful PFS difference in some patients. A small minority progress during therapy and may require immediate salvage strategies. RATHL randomised iPET-negative patients to four further ABVD or AVD cycles. Three-year PFS was 85.7% with ABVD versus 84.4% with AVD, and OS was 97.2% versus 97.6%; neither difference was significant. Toxicity was significantly lower with AVD. Patients with negative iPET after two ABVD cycles should therefore finish treatment with four AVD cycles. Approximately two-thirds starting ABVD will avoid dose intensification; the remainder will need it after iPET2 or after subsequent relapse. RATHL subgroup analysis found greater iPET positivity in IPS3+ than IPS 0–2, 22.1% versus 12.9%, and higher five-year relapse, 23.7% versus 15.9%. Stage 4 patients also had a high five-year relapse rate of 23%. IPS3+ and stage 4 patients may consequently derive the greatest benefit from starting eBEACOPP. Another option is replacing bleomycin with brentuximab vedotin (BV), as studied in ECHELON1. That trial randomised 1334 stage III/IV patients to six BV-AVD cycles or six ABVD cycles. It was not PET-adapted, and all controls received six bleomycin cycles. Experimental treatment improved two-year modified PFS by 4.9%, although continuing bleomycin through six control-arm cycles raised concern. AVD + BV is licensed for stage 4 HL but is not currently NHS-funded in the UK."
+  },
+  {
+   "heading": "FIGU R E 3 Flow chart for managing early-stage unfavourable patients.",
+   "content": "The flow chart concerns management of early-stage unfavourable disease."
+  },
+  {
+   "heading": "SUBSTITUTING DACARBAZINE FOR PROCARBAZINE IN ESCALATED BEACOPP",
+   "content": "A large paediatric trial found that replacing procarbazine with dacarbazine during consolidation did not compromise event-free survival (EFS), although findings were less clear in the subgroup treated without radiotherapy. The study nevertheless confirmed considerably less gonadotoxicity and neutropenia with dacarbazine. Because of substantial concern about procarbazine toxicity to gonadal and haematopoietic stem cells, UK clinicians increasingly offer eBEACOPP with dacarbazine replacing procarbazine, called escalated BEACOPDac. This uses dacarbazine 250 mg/m2 on Day 2 and Day 3 instead of seven days of oral procarbazine. An ongoing audit has so far reported 225 patients from 20 centres. Findings suggest efficacy similar to eBEACOPP, with possible reductions in red-cell transfusions and acute hospital admissions, and earlier resumption of menstruation after the procarbazine-free regimen."
+  },
+  {
+   "heading": "STARTING WITH ESCALATED BEACOPP",
+   "content": "GHSG developed eBEACOPP and refined it through HD9, HD15 and HD18, progressively reducing chemotherapy cycles and eliminating consolidative irradiation for most patients. HD18 has arguably had the greatest influence on UK practice. Its 2101 advanced-HL participants received two eBEACOPP cycles before iPET. iPET-negative patients were randomised to four or six to eight cycles in total. Four cycles produced five-year PFS of 92.2%, meeting non-inferiority against six to eight cycles. Four cycles caused significantly less toxicity and an apparent OS advantage attributable to fewer fatal toxicities: no fatal events occurred with four cycles, compared with six in the six-to-eight-cycle group. A post-hoc analysis defined iPET D1–3 as negative without loss of efficacy. Accordingly, patients starting eBEACOPP who have negative iPET, D1–3, after two cycles should receive only four cycles in total. This permits 75% of advanced-HL patients to finish treatment within 12 weeks. iPET-positive patients receiving the standard six to eight cycles had five-year PFS of 89.7%."
+  },
+  {
+   "heading": "CHOOSING FIRST-LINE TREATMENT APPROACH IN ADVANCEDSTAGE DISEASE",
+   "content": "Compared with eBEACOPP, ABVD has a more favourable toxicity profile for infections, blood-product support, fertility preservation and secondary myelodysplastic syndrome/acute myeloid leukaemia (MDS/AML). After median five years follow-up, cumulative MDS/AML incidence following four eBEACOPP cycles was 0.4% (2/501 patients). In HD15, after 6–8 eBEACOPP cycles, regular menstruation returned in 82% of women aged <30 and 45% aged >30. In HD14, after four ABVD cycles, corresponding proportions were 100% aged <30 and 94% aged >30. Cardiac toxicity may be less with eBEACOPP because cumulative doxorubicin exposure is lower. AHL2011 provides another de-escalation strategy. Its 823 participants began with two eBEACOPP cycles; experimental-arm iPET-negative patients then changed to four ABVD cycles. Their five-year PFS was 85.7%, non-inferior to the six-cycle eBEACOPP control arm. AHL2011 defined iPET2 positivity as standardised uptake value (SUV) greater than 140% of liver uptake, a higher threshold than DS 4. Despite good disease control and reduced toxicity, this strategy is uncommon in the UK, principally because HD18 is increasingly used and AHL2011 employed different iPET scoring. Relapse and subsequent need for high-dose second-line therapy/autologous transplant appear disproportionately frequent in ABVD-treated IPS3+ and stage 4 patients. eBEACOPP improves EFS but can cause greater treatment toxicity. Selection between ABVD and eBEACOPP requires careful appraisal of risk, comorbidities, fitness and personal priorities, supported by detailed patient–team discussion. For HIV-related HL, published eBEACOPP data are absent; ABVD together with anti-retroviral therapy remains standard management."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "Adults aged up to 60 years with advanced HL should start ABVD or eBEACOPP and undergo interim PET after two cycles (1A). Regimen selection should reflect several factors, especially individual risk and the patient's view of the toxicity/efficacy trade-off (2B). After ABVD, negative interim PET, D1–3, should lead to omission of bleomycin from the remaining four cycles (1A). For ABVD-treated patients with negative iPET, D1–3, radiotherapy benefit remains uncertain, but irradiation may be considered (2B). Positive interim PET, D4–5, without progression after ABVD should prompt consideration of four eBEACOPP cycles (1B). End-of-treatment irradiation should be considered after positive iPET, D4–5, in ABVD-treated patients (2B). After eBEACOPP, negative interim PET, D1–3, requires only two further eBEACOPP cycles; alternatively, de-escalation to ABVD × 4 is acceptable without consolidative irradiation (1A). After eBEACOPP, positive interim PET, D4–5, should lead to six eBEACOPP cycles in total (1A). The recommendation states that substituting procarbazine for dacarbazine is reasonable when considering eBEACOPP (2B); this direction is opposite to the replacement described in the section on escalated BEACOPDac. Everyone with positive interim PET, D4–5, should undergo end-of-treatment PET. If it remains positive, consider biopsy, interval imaging and/or irradiation according to clinical circumstances and MDT discussion (1B). Progression during treatment should prompt consideration of intensification with transplantation, with reference to separate guidance (1A)."
+  },
+  {
+   "heading": "FIGU R E 4 Flow chart for managing advanced-stage patients.",
+   "content": "The flow chart addresses management of advanced-stage disease."
+  },
+  {
+   "heading": "MANAGING TEENAGER AND YOUNG ADULTS",
+   "content": "No prospective randomised trial directly compares paediatric and adult treatment strategies. Relative to ABVD, paediatric regimens contain corticosteroids, use greater initial dose intensity but lower cumulative anthracycline exposure, and deliver more vinca alkaloids. Paediatric studies have also relied more heavily on combined-modality treatment. EuroNet-PHL-C1 enrolled over 2000 patients aged up to 18 and reported six-year EFS of 91.6% for intermediate-stage and 86.6% for advanced-stage disease; 60% received protocol-directed radiotherapy. Children appeared to fare better than adults with equivalent-stage disease receiving ABVD, but it is uncertain whether biology or treatment explains this difference. EuroNet-PHL-C2, the successor study, included patients up to 25 and uses PET to direct randomised chemotherapy escalation and radiotherapy requirements (NCT02684708). GHSG and British Columbia Cancer Agency (BCCA) analyses found no outcome difference between adolescents and older adults receiving adult protocols. A phase II non-randomised study of a modified EuroNet-PHL regimen in adults aged 18–30 years reported 12-month EFS of 91%, but 41/45 patients received irradiation. Late toxicity is especially important in this population. Discussions must cover chemotherapy and radiotherapy risks to fertility, second-cancer risk, and toxicity affecting gonads, heart and lungs, as well as potential bone toxicity when corticosteroids are used."
+  },
+  {
+   "heading": "RADIOTHERAPY FOR HODGKIN LYMPHOMA",
+   "content": "In early-stage HL treated with ABVD, irradiation lowers relapse risk. Involved-node radiotherapy (INRT) can reduce the treated volume and expected toxicity, but requires optimal pretreatment imaging. Involved-site radiotherapy (ISRT) allows larger margins for uncertainty, is more practical and has become the internationally accepted standard. Trial evidence supports 20 Gy for GHSG-defined early favourable disease and 30 Gy for most other first-line indications. In advanced disease receiving post-chemotherapy consolidation, irradiation usually targets only the PET-positive residual mass, including contiguous PET-negative residual tissue, rather than using ISRT. Some guidelines recommend 36–45 Gy for a residual PET-positive component. The central decision is whether predicted late toxicity outweighs established benefit. Individual assessment should consider disease distribution, age, sex, other relevant risks, alternative management including potential relapse treatment, and patient preference. Early consultation with a radiation oncologist is essential."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "TYA patients may receive paediatric or adult protocols according to local expertise and their views on the balance between efficacy and toxicity (2B). Treatment planning should include discussion of long-term organ toxicity, secondary malignancy and fertility effects (1A). Always offer fertility-specialist referral or fertility preservation when pretreatment timing allows (1A).\n\nISRT is the internationally accepted standard for HL receiving combined-modality treatment (1A). Use 20 Gy for GHSG-defined early favourable disease (1A). For most other indications, use 30 Gy; a boost to 36–45 Gy may be considered for partial responses (1A). Whether to deliver or omit irradiation in early or advanced HL should depend on individual risk and an acceptable efficacy/toxicity balance (2B)."
+  },
+  {
+   "heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN PREGNANCY",
+   "content": "Prospective trials in pregnant patients are absent, but published case reports, series and cohorts have been reviewed. Maternal health must take priority, with joint management by a specialist obstetric team. Pregnancy termination may require consideration in selected patients, although maternal and foetal outcomes after HL treatment during pregnancy appear excellent for many. Magnetic resonance imaging (MRI) and ultrasound may permit staging and response assessment without radiation-based imaging. Treatment can sometimes be deferred until after delivery, but only cautiously. If multiagent chemotherapy is required, general consensus favours ABVD. ABVD has been administered in all three trimesters, although developmental risk is likely greatest in the first trimester and chemotherapy exposure should be avoided then if possible. Single-agent vinblastine has also been used. Defer irradiation until after delivery whenever possible."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "Manage pregnant patients jointly with a specialist obstetric/foetal medicine unit (1B). Individualise staging and response investigations to the clinical presentation, using radiology advice to minimise foetal irradiation (1B). Deferring chemotherapy until after delivery is not standard and requires caution (2B). Prefer ABVD unless there is a specific contraindication (1B). Postpone radiotherapy until after delivery where possible (1B)."
+  },
+  {
+   "heading": "MANAGEMENT OF HODGKIN LYMPHOMA IN ELDERLY PATIENTS",
+   "content": "Patients older than 60 account for approximately 20% of HL. Outcomes are poorer in older people, particularly with advanced disease, and have not improved over time. Death from non-lymphoma causes is more likely, including bleomycin pulmonary toxicity, and both ABVD and eBEACOPP are difficult to deliver. Major trials enrolled few elderly patients, and prospective studies dedicated to this population are scarce. Frailty measured with formal tools such as the cumulative illness rating score (CIRS) strongly predicts OS. The UK Shield registration study found that frail patients consistently could not complete treatment. In a non-randomised retrospective study, Bentur et al. reported better five-year OS with ABVD than with non-ABVD regimens. However, HD9 patients older than 60 receiving eBEACOPP had treatment-related mortality of 21%; this regimen should not be used in that age group. GHSG analyses of elderly early-stage patients receiving ABVD in HD10 and HD11 showed excellent response, with complete response (CR) of 89%, but treatment-related mortality of 5%. At median follow-up of 92 months, estimated five-year PFS was 75%. HD13 found a relatively modest 3.9% decrease in freedom from treatment failure when bleomycin was removed from two ABVD cycles. Bleomycin-related mortality in elderly populations is thought to be of this order of magnitude, producing the view that its risks exceed potential benefits. Omitting bleomycin from ABVD is therefore common UK practice in older patients. More ABVD cycles have also been shown to increase grade III/IV toxicity. In GATLA-HL05, analysis of 43 older patients across all stages treated using PET-guided cessation after three ABVD cycles found low toxicity and excellent three-year PFS of 88%, similar to younger participants. A prospective randomised comparison of vinblastine, cyclophosphamide, procarbazine, etoposide, mitoxantrone, bleomycin and prednisolone (VEPEM-B) with ABVD in fit elderly patients stopped early after recruiting only 54 patients. PFS and OS appeared poorer with VEPEM-B. Although the sample was too small for statistical significance, the findings do not support adopting VEPEM-B as standard treatment. Alternative anthracycline-containing regimens, including cyclophosphamide, doxorubicin, vincristine and prednisolone (CHOP) and doxorubicin, cyclophosphamide, vincristine, procarbazine and prednisolone (ACOPP), have been used and may suit selected patients. BV has shown encouraging responses in a few elderly-HL trials, but substantial toxicity and frequent early relapse mean it is not recommended as first-line monotherapy. Non-anthracycline regimens such as chlorambucil, vinblastine, procarbazine and prednisolone (ChlVPP) remain commonly used for less fit elderly patients, although published outcomes are generally poor."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "Formally assess elderly patients' fitness for combination chemotherapy with a comorbidity tool that distinguishes frail from nonfrail patients (2B).\n\nConventional anthracycline-based combination chemotherapy should not usually be offered to frail patients; ChlVPP may be suitable (2B). Offer non-frail patients anthracycline-based combination chemotherapy, with or without irradiation, aiming for complete remission (1B). ABVD may be reasonable for non-frail elderly patients, but bleomycin demands extreme caution and AVD is preferred (1B). Stopping ABVD after three cycles may be appropriate in either early or advanced elderly HL if PET becomes negative (2B). CHOP or ACOPP may be appropriate anthracycline-containing alternatives for selected patients (2B).\n\nReport PET response using DS and metabolic response categories (1B). Interpret DS 1, 2 and 3 as CMR (1B). Patients with positive iPET should undergo end-of-treatment PET to establish response status (1B). Before second-line treatment, confirm residual disease associated with DS 4 or 5 using biopsy or interval imaging (1B). Use standard PET reconstructions, such as OSEM, for reporting (1B)."
+  },
+  {
+   "heading": "SUPPORTIVE CARE, FOLLOWUP, LATE EFFECTS AND SURVIVORSHIP ISSUES",
+   "content": "Maintaining dose intensity matters in HL. Neutropenia does not require ABVD delay, unlike eBEACOPP, for which neutropenia or thrombocytopenia on Day 1 of a new cycle usually necessitates postponement. Granulocyte colony-stimulating factor (G-CSF) is rarely needed with ABVD but is required with BV-AVD and eBEACOPP. Anti-infection prophylaxis varies, although aciclovir and cotrimoxazole are usually recommended with eBEACOPP. Follow-up scheduling can reflect patient and clinician preferences; evidence does not support CT or PET surveillance. Compared with the general population, HL survivors have significantly greater early morbidity and mortality. Second cancers and cardiovascular disease account for the largest share of non-relapse deaths. Chest irradiation is associated with a recognised increase in breast cancer. National guidance recommends MRI breast screening for patients treated under 36, beginning eight years after radiotherapy or at age 25, whichever is later; screening arrangements may differ between UK nations. Young patients have greater risks of thyroid cancer and hypothyroidism, persisting more than 25 years after thyroid irradiation. Clinically significant heart disease is more frequent among HL survivors, including excess myocardial infarction, angina pectoris, congestive heart failure and valvular disease. A systematic review suggested pulmonary toxicity in 5%–28% of HL patients, ranging from dyspnoea, pulmonary fibrosis and pneumonitis to acute respiratory distress syndrome. Reduced fertility and premature menopause depend on cumulative alkylating-agent exposure, age at treatment and ovarian irradiation. Chronic fatigue is more common than in the general population and is associated with depression and anxiety. Guidance on irradiated blood products acknowledges that many HL patients have received non-irradiated products without adverse effects. Nonetheless, because the true risk of transfusion-associated graft-versus-host disease is almost impossible to quantify, the UK retains lifelong blood-product irradiation. There are no data supporting lifelong avoidance of live vaccines in HL."
+  },
+  {
+   "heading": "POSITRON EMISSION TOMOGRAPHY IN HODGKIN LYMPHOMA",
+   "content": "PET is fundamental to HL care and should be used for staging and interim response assessment to guide treatment. Clinical practice should use standardised acquisition and reporting methods. Response reports should include DS and a metabolic response category. DS began as a visual assessment; with greater confidence in quantitative accuracy, semiquantitative measurements should supplement it to improve reporting consistency. Trial analyses suggest that DS 4 or 5 defines positive scans better than DS 3, 4 or 5. UK trials defined DS 4 as uptake exceeding maximum SUV in a large normal-liver region, and score 5 as uptake three or more times maximum liver SUV and/or new lesions. Physiologically active tissue, such as chemotherapy-stimulated marrow, can have uptake exceeding normal liver. If uptake at an initially involved site does not exceed adjacent normal tissue, the finding can represent CMR. Isolated marrow abnormalities can resolve more slowly; MRI or interval PET may help establish CMR. Newer reconstruction techniques that increase contrast can raise lesion maximum SUV and generate more positive reports than the older methods used in HL trials. Current advice favours standard iterative reconstruction, such as ordered-subset-expectation-maximisation (OSEM), over point-spread-function (PSF) reconstruction when assigning DS. Treatment-related inflammation can cause non-specific fluorodeoxyglucose (FDG) uptake. For interim assessment, scan as long after the preceding chemotherapy administration as practicable. After the final chemotherapy cycle, wait a minimum of three weeks and preferably 6–8 weeks; after irradiation, wait at least three months."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "For most patients, neutropenia should not postpone ABVD (1B). Follow-up usually continues for at least two years after first-line treatment (2C). A role for routine CT or PET surveillance has not been proven (1B). Counsel patients about increased lifelong risks of second neoplasms and cardiovascular and pulmonary disease, including implications for lifestyle and optimisation of prenatal/ante-natal care (1B). Offer breast screening to women whose breast tissue was irradiated under 36 years, beginning eight years after radiotherapy or at age 25, whichever is later (1B). Arrange regular thyroid function testing after irradiation of the neck and upper mediastinum (1B). Follow-up should include discussion of treatment effects on fertility and/or menopausal status, with specialist referral where appropriate (1B). Provide irradiated blood products throughout life (1B)."
+  },
+  {
+   "heading": "REVIEW PROCESS",
+   "content": "Writing-group members will alert the Chair when new evidence could change recommendation strength or make the guidance obsolete. The relevant Task Force will review the document regularly, and literature searches will be repeated every three years to identify potentially missed evidence. Obsolete guidance will be archived and removed from the current BSH guidelines website. Any new recommendations will be issued as an addendum on www.b-s-h.org.uk/guidelines."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

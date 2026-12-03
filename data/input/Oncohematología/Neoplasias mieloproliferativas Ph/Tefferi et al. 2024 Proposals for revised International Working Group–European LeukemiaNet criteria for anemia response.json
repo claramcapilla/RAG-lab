@@ -1,0 +1,1210 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Proposals for revised International Working Group– European LeukemiaNet criteria for anemia response in myelofibrosis",
+  "organization": "International Working Group–European LeukemiaNet (IWG-ELN)",
+  "doi": "10.1182/blood.2024025802",
+  "authors": [
+   {
+    "name": "Ayalew Tefferi",
+    "role": "Project lead, corresponding author, and initial manuscript drafter",
+    "affiliation": "Division of Hematology, Department of Medicine, Mayo Clinic, Rochester, MN"
+   },
+   {
+    "name": "Giovanni Barosi",
+    "role": "Initial manuscript drafter",
+    "affiliation": "Department of Hematology, Center for the Study of Myelofibrosis, IRCCS Policlinico S Matteo Foundation, Pavia, Italy"
+   },
+   {
+    "name": "Francesco Passamonti",
+    "role": "Initial manuscript drafter",
+    "affiliation": "Dipartimento di Oncologia ed Onco-Ematologia, Università degli Studi di Milano, Fondazione IRCCS Ca’ Granda Ospedale Maggiore Policlinico, Milan, Italy"
+   },
+   {
+    "name": "Juan-Carlos Hernandez-Boluda",
+    "role": null,
+    "affiliation": "Haematology Department, Hospital Clínico Universitario, Instituto de Investigación Sanitaria, Valencia, Spain"
+   },
+   {
+    "name": "Prithviraj Bose",
+    "role": null,
+    "affiliation": "Department of Leukemia, University of Texas MD Anderson Cancer Center, Houston, TX"
+   },
+   {
+    "name": "Konstanze Döhner",
+    "role": null,
+    "affiliation": "Department of Internal Medicine III, University Hospital of Ulm, Ulm, Germany"
+   },
+   {
+    "name": "Martin Ellis",
+    "role": null,
+    "affiliation": "Department of Hematology, Hematology Institute, Meir Medical Center, Tel Aviv University, Tel Aviv, Israel"
+   },
+   {
+    "name": "Naseema Gangat",
+    "role": null,
+    "affiliation": "Division of Hematology, Department of Medicine, Mayo Clinic, Rochester, MN"
+   },
+   {
+    "name": "Jacqueline S. Garcia",
+    "role": null,
+    "affiliation": "Department of Medical Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, MA"
+   },
+   {
+    "name": "Heinz Gisslinger",
+    "role": null,
+    "affiliation": "Department of Internal Medicine I, Division of Hematology and Blood Coagulation, Medical University of Vienna, Vienna, Austria"
+   },
+   {
+    "name": "Jason Gotlib",
+    "role": null,
+    "affiliation": "Department of Hematology, Stanford Cancer Institute, Stanford University School of Medicine, Stanford, CA"
+   },
+   {
+    "name": "Paola Guglielmelli",
+    "role": null,
+    "affiliation": "Department of Hematology, Center of Research and Innovation of Myeloproliferative Neoplasms, University of Florence, AOU Careggi, Florence, Italy"
+   },
+   {
+    "name": "Vikas Gupta",
+    "role": null,
+    "affiliation": "Medical Oncology and Hematology, Princess Margaret Cancer Centre, Toronto, ON, Canada"
+   },
+   {
+    "name": "Claire Harrison",
+    "role": null,
+    "affiliation": "Department of Haematology, Guy’s and St Thomas’ NHS Foundation Trust, London, United Kingdom"
+   },
+   {
+    "name": "Elizabeth O. Hexner",
+    "role": null,
+    "affiliation": "Cell Therapy and Transplant Program, Division of Hematology-Oncology, Department of Medicine, Philadelphia, PA"
+   },
+   {
+    "name": "Gabriela S. Hobbs",
+    "role": null,
+    "affiliation": "Division of Hematology and Oncology, Department of Medicine, Massachusetts General Hospital, Harvard Medical School, Boston, MA"
+   },
+   {
+    "name": "Jean-Jacques Kiladjian",
+    "role": null,
+    "affiliation": "Department of Hematology, Centre d’Investigations Cliniques Hôpital Saint-Louis, Université Paris Cité, Paris, France"
+   },
+   {
+    "name": "Steffen Koschmieder",
+    "role": null,
+    "affiliation": "Department of Hematology, Oncology, Hemostaseology, and Stem Cell Transplantation, Faculty of Medicine, RWTH Aachen University, Center for Integrated Oncology Aachen Bonn Cologne Duesseldorf, Aachen, Germany"
+   },
+   {
+    "name": "Nicolaus Kroger",
+    "role": null,
+    "affiliation": "Department of Stem Cell Transplantation, University Medical Center Hamburg-Eppendorf, Hamburg, Germany"
+   },
+   {
+    "name": "Andrew T. Kuykendall",
+    "role": null,
+    "affiliation": "Department of Hematology, H. Lee Moffitt Cancer Center, Tampa, FL"
+   },
+   {
+    "name": "Giuseppe G. Loscocco",
+    "role": null,
+    "affiliation": "Department of Hematology, Center of Research and Innovation of Myeloproliferative Neoplasms, University of Florence, AOU Careggi, Florence, Italy"
+   },
+   {
+    "name": "John Mascarenhas",
+    "role": null,
+    "affiliation": "Division of Hematology and Oncology, Department of Internal Medicine, Tisch Cancer Institute, Icahn School of Medicine at Mount Sinai, New York, NY"
+   },
+   {
+    "name": "Lucia Masarova",
+    "role": null,
+    "affiliation": "Department of Leukemia, University of Texas MD Anderson Cancer Center, Houston, TX"
+   },
+   {
+    "name": "Ruben Mesa",
+    "role": null,
+    "affiliation": "Department of Hematology, Levine Cancer Institute, Charlotte, NC"
+   },
+   {
+    "name": "Barbara Mora",
+    "role": null,
+    "affiliation": "Dipartimento di Oncologia ed Onco-Ematologia, Università degli Studi di Milano, Fondazione IRCCS Ca’ Granda Ospedale Maggiore Policlinico, Milan, Italy"
+   },
+   {
+    "name": "Olatoyosi Odenike",
+    "role": null,
+    "affiliation": "Department of Hematology, Leukemia Program, University of Chicago Medicine, University of Chicago Comprehensive Cancer Center, Chicago, IL"
+   },
+   {
+    "name": "Stephen T. Oh",
+    "role": null,
+    "affiliation": "Division of Hematology, Department of Pathology and Immunology, Washington University School of Medicine, St Louis, MO"
+   },
+   {
+    "name": "Animesh Pardanani",
+    "role": null,
+    "affiliation": "Division of Hematology, Department of Medicine, Mayo Clinic, Rochester, MN"
+   },
+   {
+    "name": "Anand Patel",
+    "role": null,
+    "affiliation": "Department of Hematology, Leukemia Program, University of Chicago Medicine, University of Chicago Comprehensive Cancer Center, Chicago, IL"
+   },
+   {
+    "name": "Naveen Pemmaraju",
+    "role": null,
+    "affiliation": "Department of Leukemia, University of Texas MD Anderson Cancer Center, Houston, TX"
+   },
+   {
+    "name": "Alessandro Rambaldi",
+    "role": null,
+    "affiliation": "Department of Oncology and Hematology, University of Milan, Azienda SocioSanitaria Territoriale Papa Giovanni XXIII, Bergamo, Italy"
+   },
+   {
+    "name": "Raajit Rampal",
+    "role": null,
+    "affiliation": "Department of Hematology, Memorial Sloan Kettering Cancer Center, New York, NY"
+   },
+   {
+    "name": "Shireen Sirhan",
+    "role": null,
+    "affiliation": "Department of Hematology, Jewish General Hospital, McGill University, Montreal, QC, Canada"
+   },
+   {
+    "name": "Natasha Szuber",
+    "role": null,
+    "affiliation": "Department of Hematology, Maisonneuve-Rosemont Hospital, University of Montreal, Quebec, QC, Canada"
+   },
+   {
+    "name": "Moshe Talpaz",
+    "role": null,
+    "affiliation": "Department of Hematology-Oncology, University of Michigan, Ann Arbor, MI"
+   },
+   {
+    "name": "Pankit J. Vachhani",
+    "role": null,
+    "affiliation": "Department of Medicine, Division of Hematology and Oncology, The University of Alabama at Birmingham, Birmingham, AL"
+   },
+   {
+    "name": "Alessandro M. Vannucchi",
+    "role": "Senior committee member involved in preparing the initial proposals",
+    "affiliation": "Department of Hematology, Center of Research and Innovation of Myeloproliferative Neoplasms, University of Florence, AOU Careggi, Florence, Italy"
+   },
+   {
+    "name": "Tiziano Barbui",
+    "role": "Chair of the ELN myeloproliferative neoplasm committee and initial manuscript drafter",
+    "affiliation": "Department of Hematology, FROM Research Foundation, Papa Giovanni XXIII Hospital, Bergamo, Italy"
+   }
+  ],
+  "year": 2024,
+  "version": "2024 proposed IWG-ELN criteria",
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Hematology",
+  "jurisdiction": null,
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This expert-consensus report proposes revisions to the 2013 IWG-ELN framework for evaluating anemia in myelofibrosis, principally to harmonize clinical trial eligibility and response assessment. It introduces sex-specific Hb eligibility thresholds, defines TDA as ≥3 units in the 12 weeks before enrollment, and distinguishes major from minor responses in TDA and non-TDA while retaining 12-week assessment periods. It also specifies baseline Hb assessment, response duration, loss of response, progressive anemia, and stable anemia, drawing on comparisons with earlier MF and MDS criteria.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "myelofibrosis (MF)",
+   "transfusion-dependent anemia (TDA)",
+   "non-TDA"
+  ],
+  "care_settings": [
+   "Clinical trials evaluating treatment of anemia in MF"
+  ],
+  "target_population": [
+   "Men and women with MF-associated anemia undergoing clinical trial eligibility assessment or treatment-response evaluation",
+   "Patients with TDA, including those with high transfusion burden",
+   "Patients with non-TDA"
+  ],
+  "therapeutic_areas": [
+   "Anemia-directed drug therapy",
+   "Red cell transfusions",
+   "JAK2 inhibitor (JAKi) therapy",
+   "transforming growth factor β ligand traps",
+   "ACVR1/activin receptor-like kinase-2 inhibitors",
+   "inhibitors of SMAD 1/5/8 signaling",
+   "erythropoiesis stimulating agents",
+   "Allogeneic cell transplantation"
+  ]
+ },
+ "treatment_pathways": [],
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Worsening of anemia",
+    "associated_therapies": [
+     "ruxolitinib",
+     "fedratinib"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [],
+  "infection_management": []
+ },
+ "therapies_index": [
+  {
+   "name": "Allogeneic cell transplantation",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ruxolitinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "JAK2 inhibition.",
+   "approved_indications": [
+    "Food and Drug Administration-approved JAKi for MF."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "More likely to worsen anemia than improve it."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "fedratinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "JAK2 inhibition.",
+   "approved_indications": [
+    "Food and Drug Administration-approved JAKi for MF."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "More likely to worsen anemia than improve it."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "momelotinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "JAK2 inhibition with additional off-target inhibition of activin A receptor, type 1 (ACVR1)/activin receptor-like kinase-2; the latter is cited as an explanation for anemia responses in some patients.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "pacritinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "JAK2 inhibition with additional off-target inhibition of activin A receptor, type 1 (ACVR1)/activin receptor-like kinase-2; the latter is cited as an explanation for anemia responses in some patients.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "luspatercept",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Acts as a transforming growth factor β ligand trap.",
+   "approved_indications": [
+    "MDS; the document links its approval to the cited COMMANDS study in low-risk MDS."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "sotatercept",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Acts as a transforming growth factor β ligand trap.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "elritercept",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Acts as a transforming growth factor β ligand trap.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "zilurgisertib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits ACVR1/activin receptor-like kinase-2.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "roxadustat",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits hypoxia-inducible factor-prolyl hydroxylase.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "danazol",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "epoetin alfa",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Darbepoetin alpha",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "red cell transfusion",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "The proposed criteria require the individual patient's transfusion policy to remain unchanged before and after study enrollment.",
+   "key_toxicities": [],
+   "monitoring": [
+    "For TDA, establish baseline Hb from the average pretransfusion Hb measurements during the 12 wk before enrollment/first dose, using only measurements obtained after completion of the drug washout period.",
+    "For non-TDA patients transfused during the 28 days before enrollment, include pretransfusion rather than post-transfusion Hb measurements when establishing baseline."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "JAK2 inhibitor (JAKi) therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": "Inhibits JAK2.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "transforming growth factor β ligand traps",
+   "type": "other",
+   "components": [],
+   "mechanism": "Trap transforming growth factor β ligands as an approach directed at the BMP-SMAD signaling pathway.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ACVR1/activin receptor-like kinase-2 inhibitors",
+   "type": "other",
+   "components": [],
+   "mechanism": "Inhibit ACVR1/activin receptor-like kinase-2 as an approach directed at the BMP-SMAD signaling pathway.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "inhibitors of SMAD 1/5/8 signaling",
+   "type": "other",
+   "components": [],
+   "mechanism": "Suppress SMAD 1/5/8 signaling.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "monoclonal antibody treatment targeting hemojuvelin",
+   "type": "other",
+   "components": [],
+   "mechanism": "Targets hemojuvelin, a BMP signaling coreceptor, as an approach to inhibiting SMAD 1/5/8 signaling.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "erythropoiesis stimulating agents",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "replacement therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "When replacement therapy is being given for nutritional anemia, including iron or vitamin B12 deficiency, observe for 3 months before establishing baseline Hb."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "combination therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": "Combines drugs with nonoverlapping mechanisms; the authors suggest that this approach might be more effective for the pathogenetically heterogeneous anemia of MF.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "BET inhibitor",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": []
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "myelofibrosis",
+   "synonyms": [
+    "MF"
+   ],
+   "description": "Anemia in MF has multiple contributing mechanisms, including defects intrinsic to the clone, splenic sequestration, and dysregulated or iron-restricted erythropoiesis. Inflammatory cytokines and hepcidin contribute to some of these abnormalities.",
+   "epidemiology": "In a cited large study of primary MF, ~86% of patients had anemia at presentation. Mild anemia accounted for 35%, with Hb ≥10 g/dl, and severe anemia accounted for 37%, with Hb <8 g/dL.",
+   "clinical_presentation": "Disease-associated manifestations include anemia, splenomegaly, and constitutional symptoms.",
+   "subtypes": [
+    {
+     "name": "transfusion-dependent anemia",
+     "distinguishing_features": "The proposed definition requires ≥3 units in the 12 wk before enrollment; ≥6 units during that interval identifies a high transfusion burden."
+    },
+    {
+     "name": "Non-TDA",
+     "distinguishing_features": "Patients fall into this category when they do not fulfill the definition of TDA."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Hb",
+     "purpose": "Determine eligibility for anemia-focused clinical trials and establish the reference for response assessment.",
+     "when_indicated": "Before enrollment or the first dose, with a 12-week screening period.",
+     "interpretation": "The proposed thresholds are <11 g/dL for men and <10 g/dL for women, provided nutritional anemia, including iron or vitamin B12 deficiency, is absent. Using <10 g/dL for both men and women is also considered reasonable for clinical trial eligibility. Patients receiving replacement therapy require an observation period of 3 months before baseline Hb is established."
+    },
+    {
+     "test": "QoL assessment",
+     "purpose": "Assess patient-reported effects in trials targeting anemia in MF.",
+     "when_indicated": "Should be included in drug trials directed at anemia in MF.",
+     "interpretation": "A previously reported study linked anemia response with improved QoL."
+    },
+    {
+     "test": "laboratory correlative studies",
+     "purpose": "Help identify suitable drug candidates for anemia in MF.",
+     "when_indicated": "Should be incorporated into drug trials targeting anemia in MF.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "U2AF1",
+     "technique": null,
+     "clinical_significance": "The document identifies U2AF1 among mutations associated with anemia in MF."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "The proposed framework retains 12-week screening and on-treatment observation periods.",
+    "recommended_tests": [
+     "Hb measurements",
+     "Assessment of transfusion requirements",
+     "QoL assessment in anemia-directed drug trials",
+     "Laboratory correlative studies in anemia-directed drug trials"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Contemporary risk models recognize the prognostic importance of anemia. In a cited Mayo Clinic study, Hb <10 g/dL carried prognostic significance in both men and women, whereas mild anemia, defined as Hb ≥10 g/dL but below the sex-adjusted lower limit of normal, had prognostic significance only in men."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "transfusion-dependent anemia",
+   "synonyms": [
+    "TDA"
+   ],
+   "description": "For MF studies, the proposed definition is receipt of ≥3 units in the 12 wk before enrollment. The latest transfusion episode must fall within the 28 days before enrollment. The proposal removes the previous requirement to count only transfusions triggered by Hb <8.5 g/dL.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "high transfusion burden",
+     "distinguishing_features": "Receipt of ≥6 units in the 12 wk before enrollment."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Assessment of transfusion requirements",
+     "purpose": "Classify transfusion dependence and identify high transfusion burden.",
+     "when_indicated": "During the 12 wk before enrollment, after completion of the drug washout period.",
+     "interpretation": "TDA requires ≥3 units; high transfusion burden requires ≥6 units. The most recent transfusion episode must have occurred in the 28 days before enrollment."
+    },
+    {
+     "test": "Hb",
+     "purpose": "Establish pretreatment baseline Hb for subsequent response assessment.",
+     "when_indicated": "Use pretransfusion measurements from the 12 wk before enrollment/first dose, obtained after completion of the drug washout period.",
+     "interpretation": "Baseline is the average of the pretransfusion Hb measurements during this interval. Nutritional anemia, including iron or vitamin B12 deficiency, must be absent; patients receiving replacement therapy require 3 months of observation before baseline Hb is established."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Evaluate transfusion requirements over 12-week periods before and after enrollment. Major response also requires a rolling 12-wk assessment of mean Hb change.",
+    "recommended_tests": [
+     "Serial Hb measurements",
+     "Assessment of transfusion requirements"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Major response requires no transfusions × 12 wk together with a rolling 12-wk average Hb increase of ≥1.5 g/dL above pretreatment baseline. The patient's transfusion policy must remain unchanged before and after enrollment. Minor response requires a ≥50% reduction in transfusions without fulfilling major-response criteria, assessed over 12-week periods before and after enrollment. Progressive anemia is a ≥50% increase in transfusion requirements, also evaluated over 12-week periods before and after enrollment. Anemia is stable when neither response nor progression criteria are met. Response is lost when even minor-response criteria are no longer fulfilled; brief Hb declines with a clear alternative explanation, such as bleeding or surgery, should not count as response loss. Response duration extends from the first response time point to the first time point of response loss."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "Non-TDA",
+   "synonyms": [
+    "non-TDA"
+   ],
+   "description": "This category comprises patients with MF-associated anemia who do not meet the proposed TDA definition of ≥3 units in the 12 wk before enrollment.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Assessment of transfusion requirements",
+     "purpose": "Determine whether the patient fulfills the TDA definition.",
+     "when_indicated": "During the 12 wk before enrollment, counting only transfusions after completion of the drug washout period.",
+     "interpretation": "Patients who do not fulfill TDA criteria are classified as Non-TDA."
+    },
+    {
+     "test": "Hb",
+     "purpose": "Determine eligibility and establish pretreatment baseline Hb.",
+     "when_indicated": "During the 12 wk before enrollment/first dose, using measurements after completion of the drug washout period and including a measurement in the 28 d before enrollment/first dose.",
+     "interpretation": "Baseline is the average of the lowest 3 Hb measurements in this interval. If transfusion occurred in the 28 days before enrollment, include pretransfusion values rather than post-transfusion values. Proposed eligibility thresholds are <11 g/dL for men and <10 g/dL for women; <10 g/dL for both sexes is also considered reasonable for clinical trials. Nutritional anemia, including iron or vitamin B12 deficiency, must be absent. An observation period of 3 months is required for patients receiving replacement therapy before baseline Hb is established."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": "Assess mean Hb change over rolling 12-wk intervals. Minor response and progression require 12-week assessment periods before and after enrollment.",
+    "recommended_tests": [
+     "Serial Hb measurements",
+     "Assessment of transfusion requirements"
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Major response requires a rolling 12-wk average Hb increase of ≥1.5 g/dL above pretreatment baseline without transfusions. Minor response requires a rolling 12-wk average Hb increase of ≥1.0 g/dL, no transfusions, and failure to fulfill major-response criteria. Progressive anemia is a Hb decrease of >1.5 g/dL from baseline or fulfillment of TDA criteria, assessed over 12-week periods before and after enrollment. Stable anemia fulfills neither response nor progression criteria. Response is lost only when even minor-response criteria cease to be met; a patient maintaining a ≥1.0 g/dL increase above baseline remains a responder despite no longer fulfilling major-response criteria. Brief Hb declines clearly attributable to another cause, including bleeding or surgery, should not be classified as response loss. Response duration runs from the first response time point to the first time point of response loss."
+   }
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "For clinical trial eligibility or anemia response adjudication, use Hb <11 g/dL for men and <10 g/dL for women, provided nutritional anemia, including iron or vitamin B12 deficiency, is absent. For clinical trial inclusion, using Hb <10 g/dL for both men and women is also considered reasonable.",
+   "context": "Proposed 2024 IWG-ELN criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Sex-specific thresholds address physiological differences and the underestimation of anemia severity in men when a common threshold is used.",
+   "condition": "myelofibrosis",
+   "source_heading": "Hb cutoffs used for study inclusion criteria",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "In patients receiving replacement therapy for nutritional anemia, allow an observation period of 3 months before determining baseline Hb.",
+   "context": "Baseline assessment under the proposed 2024 IWG-ELN criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "myelofibrosis",
+   "source_heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Define TDA by receipt of ≥3 units in the 12 wk before enrollment, with the most recent transfusion episode occurring in the 28 days before enrollment. Classify patients receiving ≥6 units in the 12 wk before enrollment as having a high transfusion burden.",
+   "context": "Proposed 2024 IWG-ELN transfusion-status definitions.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The revised threshold reflects more restrictive transfusion practices and aligns the baseline observation period with the response-assessment interval.",
+   "condition": "myelofibrosis",
+   "source_heading": "Definitions of transfusion status",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Remove the requirement that a transfusion be triggered by Hb <8.5 g/dL for it to contribute to the TDA definition.",
+   "context": "Revision of the 2013 IWG-ELN transfusion-status criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Current restrictive transfusion practices and the requirement for a concurrent Hb increase when determining response make this trigger requirement unnecessary.",
+   "condition": "myelofibrosis",
+   "source_heading": "Definitions of transfusion status",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "For TDA, determine baseline Hb from the average of pretransfusion Hb measurements in the 12 wk before enrollment/first dose.",
+   "context": "Proposed 2024 IWG-ELN baseline definition.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "myelofibrosis",
+   "source_heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Classify patients who do not fulfill TDA criteria as non-TDA. Determine their baseline Hb by averaging the lowest 3 Hb measurements in the 12 wk before enrollment/first dose, including a measurement obtained in the 28 d before enrollment/first dose. If transfusion occurred in the 28 days before enrollment, include pretransfusion rather than post-transfusion Hb measurements.",
+   "context": "Proposed 2024 IWG-ELN non-TDA and baseline definitions.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "myelofibrosis",
+   "source_heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Count only transfusions and Hb measurements obtained after the drug washout period has been completed when establishing the relevant baseline criteria.",
+   "context": "Baseline transfusion and Hb assessment under the proposed 2024 IWG-ELN criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "myelofibrosis",
+   "source_heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "For TDA, require absence of transfusions for 12 wk together with a rolling 12-wk average Hb increase of ≥1.5 g/dL relative to pretreatment baseline to establish major response.",
+   "context": "Proposed 2024 IWG-ELN major anemia response criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Requiring a sustained Hb increase in addition to transfusion independence reduces the risk of attributing changes in transfusion practice to treatment efficacy.",
+   "condition": "myelofibrosis",
+   "source_heading": "Response criteria specified by transfusion status",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Keep each patient's transfusion policy unchanged before and after study enrollment.",
+   "context": "Assessment of anemia response, including transfusion independence.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Consistency in transfusion practice helps avoid overestimating response.",
+   "condition": "myelofibrosis",
+   "source_heading": "Response criteria specified by transfusion status",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "For non-TDA, define major response as a rolling 12-wk average Hb increase of ≥1.5 g/dL from pretreatment baseline, with no transfusions.",
+   "context": "Proposed 2024 IWG-ELN major anemia response criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The multifactorial basis of anemia can limit the response achievable with a single anemia-directed drug; the revised threshold also agrees with criteria used in a recent MDS study supporting luspatercept approval.",
+   "condition": "myelofibrosis",
+   "source_heading": "Response criteria specified by transfusion status",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "For TDA, classify a ≥50% reduction in transfusions as minor response when major response criteria are not fulfilled. Require a 12-week assessment period before and after enrollment.",
+   "context": "Proposed 2024 IWG-ELN minor anemia response criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "A minor response category permits recognition of treatment activity that falls short of major response.",
+   "condition": "myelofibrosis",
+   "source_heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "For non-TDA, classify a rolling 12-wk average Hb increase of ≥1.0 g/dL from pretreatment baseline as minor response only when there are no transfusions and major response criteria are not fulfilled. Require a 12-week assessment period before and after enrollment.",
+   "context": "Proposed 2024 IWG-ELN minor anemia response criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "A minor response category permits recognition of treatment activity that falls short of major response.",
+   "condition": "myelofibrosis",
+   "source_heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Define loss of anemia response as failure to retain even minor response criteria. Do not classify brief Hb declines with a clear alternative explanation, such as bleeding or surgery, as loss of response.",
+   "context": "Proposed 2024 IWG-ELN loss-of-response definition.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "myelofibrosis",
+   "source_heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Measure anemia response duration from the first time point at which response is attained to the first time point at which response is lost.",
+   "context": "Proposed 2024 IWG-ELN response-duration definition.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "myelofibrosis",
+   "source_heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "For TDA, define progressive anemia as a ≥50% increase in transfusion requirement. For non-TDA, define progression as an Hb decrease of >1.5 g/dL from baseline or fulfillment of TDA criteria. Require a 12-week assessment period before and after enrollment.",
+   "context": "Proposed 2024 IWG-ELN progressive anemia criteria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "myelofibrosis",
+   "source_heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Classify anemia as stable when neither response nor progression criteria are fulfilled.",
+   "context": "Proposed 2024 IWG-ELN stable anemia definition.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "myelofibrosis",
+   "source_heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Drug trials directed at anemia in MF should incorporate QoL assessment and laboratory correlative studies to help identify suitable drug candidates.",
+   "context": "Design of clinical trials targeting anemia.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": null,
+   "condition": "myelofibrosis",
+   "source_heading": "Results and discussion",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1. Transfusion-dependence definitions and anemia response measures used in MF",
+   "source_heading": "Results and discussion — Definitions of transfusion status",
+   "data": {
+    "columns": [
+     "Clinical trial",
+     "TDA",
+     "TRA",
+     "Non-TDA",
+     "Response criteria for TDA",
+     "Response criteria for non-TDA"
+    ],
+    "rows": [
+     [
+      "SIMPLIFY-1: Phase 3 comparison of momelotinib versus ruxolitinib in JAKi-naïve MF; Mesa et al19",
+      "≥4 units or Hb <8 g/dL during the 8 wk preceding randomization",
+      "No definition specified",
+      "Does not satisfy TDA criteria",
+      "TD rate at week 24, expressed as the proportion of patients with TD; transfusion rate, expressed as mean units per subjectmonth",
+      "TI rate at week 24, expressed as the proportion of patients with TI; no transfusions and all Hb ≥8 g/ dL during the prior 12 wk leading up to week 24"
+     ],
+     [
+      "SIMPLIFY-2: Phase 3 comparison of momelotinib versus best available therapy in JAKi-treated MF; Harrison et al20",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "MOMENTUM: Phase 3 comparison of momelotinib versus danazol in JAKi-treated MF; Verstovsek et al21",
+      "≥4 units during the 8 wk preceding randomization, with Hb ≤9.5 g/dL as the trigger for each transfusion",
+      "1-3 units during the 8 wk preceding randomization",
+      "Hb <10 g/dL and no transfusions during the 8 wk preceding randomization",
+      "TI rate at week 24; no transfusions during the prior 12 wk, with an additional incompletely specified Hb condition; transfusion rate, expressed as mean units per subjectmonth",
+      "Hb increase of ≥2 g/dL over a rolling ≥12 consecutive weeks"
+     ],
+     [
+      "PERSIST-2: Phase 3 comparison of pacritinib versus best available therapy in JAKitreated MF; Mascarenhas et al22",
+      "≥2 units per month during the 12 wk preceding cycle 1 d 1",
+      "No definition specified",
+      "Hb <10 g/dL and no transfusions during the 12 wk preceding cycle 1 d 1",
+      "TI rate at week 24, requiring no transfusions during the prior 12 wk",
+      "Hb increase of ≥2 g/dL maintained for ≥8 wk before week 24; applies to patients whose baseline Hb is <10 g/dL"
+     ],
+     [
+      "ACE-536-MF-001: Phase 2 study of luspatercept for MF-related anemia; Gerds et a11",
+      "4-12 units during the 12 wk preceding cycle 1 d 1; transfusions triggered by symptomatic anemia with Hb ≤9.5 g/dL",
+      "No definition specified",
+      "Hb ≤9.5 g/dL on ≥3 separate days and no transfusions during the 12 wk preceding cycle 1 d 1",
+      "No transfusions for a duration incompletely specified in the document",
+      "Hb increase of ≥1.5 g/dL above baseline for ≥12 wk without transfusion"
+     ],
+     [
+      "Established anemia response criteria: GALE; Gale et al23",
+      "≥2 units per month during the prior 12 wk",
+      "No definition specified",
+      "No transfusions during the prior 12 wk",
+      "No transfusions during any 12-wk interval, without a minimum Hb threshold",
+      "No transfusions during any 12-wk interval, without a minimum Hb threshold"
+     ],
+     [
+      "Established anemia response criteria: IWG-MRT; Tefferi et al18",
+      "≥6 units for Hb <8.5 g/dL during the 12 wk preceding screening; latest transfusion within 28 d before screening",
+      "No definition specified",
+      "Does not satisfy TDA criteria",
+      "No transfusions over a rolling ≥12 consecutive weeks, together with the incompletely specified Hb condition “+Hb ≥8.5 g”",
+      "Hb increase of ≥2 g/dL above baseline; if transfused during the prior month, use pretransfusion Hb as baseline; applies to patients whose baseline Hb is <10 g/dL"
+     ]
+    ]
+   },
+   "description": "The table contrasts trial-specific and established MF definitions rather than presenting all entries as current recommendations. IWG-MRT denotes IWG for Myelofibrosis Research and Treatment; TD denotes transfusion-dependent; TI denotes transfusion independent; TRA denotes transfusion-requiring anemia. In the MOMENTUM TDA response cell, the Hb requirement is incomplete: the document gives “all Hb” followed by “g/dL in the prior 12 wk,” without a threshold. The ACE-536-MF-001 TDA response cell ends with “for wk,” leaving the duration unspecified. The IWG-MRT TDA response cell ends with “+Hb ≥8.5 g”; Table 3 separately gives the 2013 IWG-ELN threshold as ≥8.5 g/dL.",
+   "summary": "This table compares transfusion-status definitions and anemia response endpoints across MF trials and established criteria. It demonstrates the lack of uniformity that motivated revision of the IWG-ELN framework.",
+   "clinical_relevance": "Differences in transfusion burden, screening intervals, Hb thresholds, and response definitions affect eligibility and comparisons of anemia efficacy across MF studies."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Table 2. Transfusion-dependence definitions and anemia response measures used in MDSs",
+   "source_heading": "Results and discussion — Definitions of transfusion status",
+   "data": {
+    "columns": [
+     "Clinical trial",
+     "TDA",
+     null,
+     "TRA",
+     "Non-TDA",
+     "Response criteria for TDA",
+     null,
+     "Response criteria for non-TDA"
+    ],
+    "rows": [
+     [
+      "Epoetin alfa: Phase 3 study in low-risk MDS; Fenaux et al24",
+      "1-4 units during the 8 wk preceding the baseline visit",
+      null,
+      "Not applicable",
+      "Hb ≤10 g/dL and no transfusions during the prior 8 wk",
+      "TI according to IWG-2006: no transfusions for ≥8 consecutive weeks together with an Hb increase of ≥1.5 g/dL; baseline Hb is the value before the last transfusion preceding enrollment",
+      null,
+      "IWG-2006: Hb increase of ≥1.5 g/dL for ≥8 wk. Modified IWG-2006: an Hb increase of ≥1.5 g/dL lasting <8 wk also qualified if epoetin alfa was stopped and restarting at a lower dose produced an Hb increase of ≥1.5 g/ dL"
+     ],
+     [
+      "Darbepoetin alpha: Phase 3 study in low-risk MDS; Platzbecker et al25",
+      "1-4 units in each of 2 consecutive 8-wk periods preceding randomization",
+      null,
+      "Not applicable",
+      "Not applicable",
+      "TI according to IWG-2006: no transfusions over ≥8 consecutive weeks together with an Hb increase of ≥1.5 g/dL",
+      null,
+      "Not applicable"
+     ],
+     [
+      "MEDALIST: Phase 3 comparison of Luspatercept versus placebo in MDS with ring sideroblasts; Fenaux et al26",
+      "≥2 units in 8 wk during the 16 wk preceding randomization",
+      null,
+      "Not applicable",
+      "Not applicable",
+      "TI rate at week 24, requiring no transfusions over ≥8 consecutive weeks",
+      null,
+      "Not applicable"
+     ],
+     [
+      "COMMANDS: Phase 3 comparison of Luspatercept versus epoetin alfa in low-risk MDS; Platzbecker et al27",
+      "2-6 units in 8 wk for ≥8 wk preceding randomization",
+      null,
+      "Not applicable",
+      "Not applicable",
+      "TI rate at week 24, requiring no transfusions over ≥12 consecutive weeks together with a concurrent mean Hb increase ≥1.5 g/dL",
+      null,
+      "Not applicable"
+     ],
+     [
+      "Established anemia response criteria",
+      null,
+      "Definitions",
+      null,
+      null,
+      null,
+      "Erythroid response",
+      null
+     ],
+     [
+      "IWG-2006; Cheson et al28",
+      null,
+      "An 8 wk screening period assesses transfusion burden and baseline Hb. Pretreatment Hb <11 g/dL. TDA: ≥4 units in 8 wk for Hb <9 g/dL. TI: <4 units in 8 wk for Hb <9 g/dL",
+      null,
+      null,
+      null,
+      "Hb increase of ≥1.5 g/dL for ≥8 wk; reduction of ≥4 units transfusions/8 wk relative to pretreatment transfusions during the prior 8 wk",
+      null
+     ],
+     [
+      "Revised IWG-2018; Platzbecker et al29",
+      null,
+      "A 16 wk screening period assesses transfusion burden and baseline Hb. Baseline Hb is the mean of all available Hb measurements during the 16-wk screening period; for TD patients, use pretransfusion measurements separated by ≥7 d. Pretreatment Hb <10 g/dl. NTD: 0 units in 16 wk. LTB: 3-7 units in 16 wk across at least 2 transfusion episodes, with a maximum 3 in 8 wk. HTB: ≥8 units in 16 wk, with ≥4 in 8 wk",
+      null,
+      null,
+      null,
+      "NTD: Hb ≥1.5 g/dL for ≥8 wk over 16-24 wk relative to the lowest mean of 2 Hb values within 16 wk before treatment. LTB: TI, requiring no transfusions for ≥8 wk over 16-24 wk. HTB major response: TI, requiring no transfusions for ≥8 wk over 16-24 wk. HTB minor response: transfusion reduction of ≥50% over a minimum of 16 wk. Maintain the same transfusion policy as during the 16 wk before treatment",
+      null
+     ]
+    ]
+   },
+   "description": "The first part summarizes individual MDS trials; the subsequent part presents established response systems using the separate Definitions and Erythroid response columns. HTB denotes high transfusion burden; LTB denotes low transfusion burden; NTD denotes non–transfusion dependent; TI denotes transfusion independent. The Revised IWG-2018 NTD response entry gives “Hb ≥1.5 g/dL” relative to the specified baseline comparator, without explicitly stating an increase in that cell.",
+   "summary": "This table compares transfusion definitions and erythroid response criteria from MDS trials, IWG-2006, and Revised IWG-2018. These MDS frameworks provide context for the proposed MF revisions.",
+   "clinical_relevance": "The comparison shows how screening duration, transfusion burden categories, Hb improvement, and transfusion independence have been operationalized in MDS studies informing the MF proposals."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Table 3. Proposed revisions to IWG-ELN criteria for anemia response in MF",
+   "source_heading": "Results and discussion — Response criteria specified by transfusion status",
+   "data": {
+    "columns": [
+     null,
+     "2013 IWG-ELN criteria",
+     "2024 proposed IWG-ELN criteria"
+    ],
+    "rows": [
+     [
+      "Definitions",
+      null,
+      null
+     ],
+     [
+      "Hgb thresholds for clinical trial eligibility or response adjudication",
+      "<10 g/dL",
+      "Men <11 g/dL*,†; Women <10 g/dL*"
+     ],
+     [
+      "TDA",
+      "≥6 units during the 12 wk preceding enrollment‡; count only transfusions given for Hb <8.5 g/dL",
+      "≥3 units during the 12 wk preceding enrollment‡,§; high transfusion burden: ≥6 units during the 12 wk preceding enrollment"
+     ],
+     [
+      "Baseline Hgb in TDA",
+      "No clear definition specified",
+      "Mean pretransfusion Hb during the 12 wk preceding enrollment/first dose§"
+     ],
+     [
+      "Non-TDA",
+      "Does not satisfy TDA criteria",
+      "Does not satisfy TDA criteria"
+     ],
+     [
+      "Baseline Hb in non-TDA",
+      "Hb measured at screening",
+      "Mean of the lowest 3 Hb measurements during the 12 wk preceding enrollment/first dose, including one measured during the 28 d preceding enrollment/first dose§,ǁ"
+     ],
+     [
+      "Anemia response criteria",
+      null,
+      null
+     ],
+     [
+      "Major response in TDA",
+      "No transfusions during any rolling 12-wk period together with documented Hb ≥8.5 g/dL",
+      "No transfusions × 12 wk¶ together with a rolling 12-wk mean Hb increase of ≥1.5 g/dL above pretreatment baseline"
+     ],
+     [
+      "Major response in non-TDA",
+      "Rolling 12-wk mean Hb increase of ≥2.0 g/dL above pretreatment baseline#",
+      "Rolling 12-wk mean Hb increase of ≥1.5 g/dL above pretreatment baseline, with no transfusions"
+     ],
+     [
+      "Minor response in TDA",
+      "Not included",
+      "Transfusion reduction of ≥50%**, without satisfying major response criteria"
+     ],
+     [
+      "Minor response in non-TDA",
+      "Not included",
+      "Rolling 12-wk mean Hb increase of ≥1.0 g/dL above pretreatment baseline**, with no transfusions and without satisfying major response criteria"
+     ],
+     [
+      "Loss of response",
+      "Loss of anemia response sustained for ≥1 mo",
+      "Criteria for even minor response are no longer satisfied††"
+     ],
+     [
+      "Anemia response duration",
+      "No definition specified",
+      "Time from the first response time point to the first loss-of-response time point"
+     ],
+     [
+      "Progressive anemia",
+      "No definition specified",
+      "TDA: transfusion requirement increases by ≥50%**. Non-TDA: Hb falls by >1.5 g/dL from baseline or TDA criteria become satisfied**"
+     ],
+     [
+      "Stable anemia",
+      "No definition specified",
+      "Neither response nor progression criteria are satisfied"
+     ]
+    ]
+   },
+   "description": "Footnotes: * Apply the Hb thresholds when nutritional anemia, including iron or vitamin B12 deficiency, is absent; for patients receiving replacement therapy, observe for 3 months before determining baseline Hb. † For clinical trial inclusion, Hb <10 g/dL for both men and women is also considered reasonable. ‡ The latest transfusion episode must fall within the 28 days preceding enrollment. § Count only transfusions or Hb measurements obtained after the drug washout period has ended. ǁ If a transfusion occurred during the 28 days preceding enrollment, include pretransfusion Hb measurements but exclude post-transfusion measurements from baseline. ¶ Keep the transfusion policy unchanged before and after enrollment. # The 2013 non-TDA major response criterion applies only when baseline Hb is <10 g/dL. ** Assess over a 12-week period before enrollment and a 12-week period after enrollment. †† A brief Hb decline clearly attributable to another cause, such as bleeding or surgery, should not be classified as loss of response.",
+   "summary": "This table contrasts the 2013 IWG-ELN framework with the 2024 proposals for MF-associated anemia. It specifies eligibility thresholds, transfusion categories, baseline Hb calculation, major and minor responses, response duration, loss of response, progression, and stable anemia.",
+   "clinical_relevance": "The proposed criteria provide a harmonized framework for trial enrollment and anemia response adjudication while accounting for sex-specific Hb thresholds, restrictive transfusion practice, and durable changes in Hb or transfusion burden."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Proposals for revised International Working Group– European LeukemiaNet criteria for anemia response in myelofibrosis",
+   "content": "New treatments for myelofibrosis (MF) create a need for consistent, reliable definitions of anemia severity and therapeutic response to support clinical research and comparisons across studies. Lead authors of the 2013 International Working Group–European LeukemiaNet (IWG-ELN) response criteria were convened to revise the framework. Their objectives were to incorporate gender-related differences into hemoglobin eligibility thresholds, update transfusion-dependent anemia (TDA) definitions to reflect restrictive transfusion practices, and develop straightforward response criteria that recognize both smaller efficacy signals, classified as minor responses, and major responses. A wider international expert group reviewed the initial 2024 IWG-ELN proposals, and its feedback informed the revisions. The proposed TDA definition is ≥3 units in the 12 weeks before study enrollment. Proposed hemoglobin eligibility thresholds are <10 g/dL for women and <11 g/dL for men. Response assessment distinguishes TDA from non-TDA and major from minor responses, while retaining a 12-week screening period and a 12-week observation period during treatment."
+  },
+  {
+   "heading": "K E Y P O I N T S",
+   "content": "The proposals were developed with participation from an international group of 38 MF experts and clinical trialists. They introduce revised transfusion-status definitions, gender-specific hemoglobin thresholds, and criteria distinguishing major and minor responses."
+  },
+  {
+   "heading": "Introduction",
+   "content": "Anemia is common in MF, has multiple biological causes, and is associated with particular mutations, including U2AF1. In 1 large study of primary MF, ~86% of patients had anemia at presentation. Mild anemia accounted for 35%, with Hb ≥10 g/dl, whereas severe anemia accounted for 37%, with Hb <8 g/dL. Contributing mechanisms include intrinsic abnormalities of the clone, splenic sequestration, and dysregulated or iron-restricted erythropoiesis. An abnormal cytokine environment involving inflammatory cytokines and hepcidin mediates some of these processes. Contemporary prognostic models formally incorporate the prognostic importance of anemia. Previous research has reported an association between anemia response and better quality of life (QoL) in MF. Allogeneic cell transplantation remains the only curative MF treatment. Drug treatment can relieve disease-related manifestations, including splenomegaly. JAK2 inhibitor (JAKi) treatment provides a class-wide reduction in spleen size and improvement in constitutional symptoms, but strategies addressing MF-associated anemia offer limited, short-lived benefit. The first 2 Food and Drug Administration-approved JAKis, ruxolitinib and fedratinib, are more likely to worsen anemia than improve it. The newer JAKis momelotinib and pacritinib have shown less adverse impact on erythropoiesis, with anemia responses documented in some patients. These responses have been attributed to off-target inhibition of activin A receptor, type 1 (ACVR1)/activin receptor-like kinase-2. Recognition that transforming growth factor β–bone morphogenic protein (BMP)–Suppressor of Mothers against Decapentaplegic (SMAD) signaling contributes to ineffective and iron-restricted erythropoiesis has prompted clinical trials targeting different elements of this pathway. Investigational approaches include transforming growth factor β ligand traps such as luspatercept, sotatercept, and elritercept; ACVR1/activin receptor-like kinase-2 inhibitors such as momelotinib, pacritinib, and zilurgisertib; and SMAD 1/5/8 signaling inhibitors, including monoclonal antibody treatment directed against hemojuvelin, a BMP pathway coreceptor. Another relevant pathway involves hypoxia-inducible factor-prolyl hydroxylase. Its inhibition with roxadustat has been reported as potentially useful for anemia associated with myelodysplastic syndrome (MDS). These developments prompted reconsideration of the MF anemia response criteria previously issued by an International Working Group and European LeukemiaNet (IWG-ELN) committee. Inconsistent definitions of transfusion status and anemia response across clinical trials and working groups provided an additional rationale; Table 1 compares these definitions."
+  },
+  {
+   "heading": "Study design",
+   "content": "Senior members of the 2013 IWG-ELN committee, T.B., G.B., A.M.V., F.P., and A.T., reviewed existing MF and MDS anemia definitions and response criteria, summarized in Tables 1 and 2, and developed revision proposals. After the 5 senior authors reached 100% agreement, the initial draft underwent separate review by authors of the 2013 MF IWG-ELN criteria, supervised by project lead A.T.; members of the ELN myeloproliferative neoplasm committee, supervised by its chair T.B.; and a broader international group of MF experts and clinical trialists, supervised by A.T. Discussions and feedback from these groups informed a second draft. The entire panel then reviewed that draft, followed by another circulation of the final version to obtain unanimous agreement on the proposals presented in Table 3."
+  },
+  {
+   "heading": "Hb cutoffs used for study inclusion criteria",
+   "content": "The authors consider the commonly used Hb threshold of <10 g/dL a reasonable principal eligibility criterion for trials treating MF-associated anemia, consistent with many earlier MF and MDS studies summarized in Tables 1 and 2. However, a single threshold does not account for physiological differences between men and women. In a Mayo Clinic study of MF-associated anemia, moderate or severe anemia, defined by Hb <10 g/dL, had prognostic relevance in both sexes. Mild anemia, defined by Hb ≥10 g/dL but below the sex-adjusted lower normal limit, had prognostic relevance only in men. Thus, using an Hb cutoff of 10 g/dL underestimated anemia severity in men. Contemporary primary MF and MDS risk models have addressed this concern by using gender-specific Hb values for risk stratification. The authors therefore regard gender-specific thresholds as reasonable for clinical trials as well. Earlier intervention at Hb <11 g/dL might also protect against cardiac remodeling and adverse effects on QoL."
+  },
+  {
+   "heading": "Definitions of transfusion status",
+   "content": "The 2013 IWG-ELN TDA definition and response criteria were deliberately stringent in anticipation of disease-modifying targeted treatments. Other MF definitions were similar or less restrictive and frequently inconsistent, as compared in Table 1. MDS TDA definitions show a comparable pattern in Table 2. Recent United States transfusion practice has shifted significantly toward more restrictive transfusion triggers and fewer units per episode. Taking these developments into account, the authors agreed to define TDA as ≥3 units per 12 weeks, consistent with definitions used in pivotal trials supporting recent MDS drug approvals. The 12-week observation interval also matches the response-assessment interval. Patients receiving ≥6 units during the 12-week preenrollment period form a high transfusion burden subgroup. The panel voted to remove the requirement that transfusions be triggered by Hb <8.5 g/dL. This decision reflects current restrictive transfusion practice and the additional requirement for an increase from baseline Hb when establishing a TDA response."
+  },
+  {
+   "heading": "Table 1. Definition of red cell transfusion-dependence and anemia response criteria in MF",
+   "content": "The table compares transfusion-dependent, transfusion-requiring, and non-transfusion-dependent anemia definitions and their associated response criteria across MF trials and established frameworks. It includes SIMPLIFY-1, SIMPLIFY-2, MOMENTUM, PERSIST-2, ACE-536-MF-001, GALE, and IWG-MRT. The comparisons illustrate variation in transfusion burden requirements, screening intervals, Hb thresholds, and response endpoints."
+  },
+  {
+   "heading": "Table 2. Definitions of transfusion-dependence and anemia response criteria in MDSs",
+   "content": "The table compares transfusion-status definitions and anemia response criteria used in MDS trials of Epoetin alfa, Darbepoetin alpha, MEDALIST, and COMMANDS, together with the IWG-2006 and Revised IWG-2018 frameworks. It covers screening and baseline Hb assessment, transfusion burden categories, transfusion independence, Hb improvement, and major and minor erythroid responses."
+  },
+  {
+   "heading": "Response criteria specified by transfusion status",
+   "content": "For TDA, the 2013 IWG-ELN criteria required a 12-week transfusion-free interval together with Hb ≥8.5 g/dL. The panel retained the 12-week transfusion-free interval for a major response. To reduce overestimation of response caused by differences in transfusion practice, confirmation of a major response additionally requires a sustained average Hb increase of ≥1.5 g/dL above pretreatment baseline over 12 weeks. The panel emphasizes that an individual patient's transfusion policy must remain unchanged before and after enrollment. For non-TDA, a major response requires a rolling 12-week average Hb increase of ≥1.5 g/dL above pretreatment baseline. The non-TDA baseline is the average of the lowest 3 Hb measurements during the 12 weeks before enrollment, including 1 measurement obtained in the 28 days before enrollment. Reducing the required major-response Hb increment from 2 to 1.5 g/dL reflects growing recognition that MF-associated anemia has multiple causes, making a substantial response to a single anemia-directed drug difficult. The response criteria in the most recent MDS trial supporting luspatercept approval were also consistent with these MF proposals. Responses falling short of major-response criteria are classified as minor: a ≥50% reduction in transfusion burden for TDA, or an Hb increase of ≥1 g/dL but <1.5 g/dL for non-TDA."
+  },
+  {
+   "heading": "Table 3. Proposals for revised IWG-ELN response criteria for anemia in MF",
+   "content": "The table contrasts the 2013 IWG-ELN criteria with the 2024 proposed IWG-ELN criteria. It presents eligibility and response-adjudication Hb thresholds, TDA and non-TDA definitions, baseline Hb determination, major and minor response categories, response loss and duration, progressive anemia, and stable anemia. Accompanying qualifications address nutritional anemia, observation during replacement therapy, an alternative shared Hb eligibility threshold, timing of the most recent transfusion, drug washout, selection of pretransfusion rather than post-transfusion Hb values, consistency of transfusion policy, assessment intervals, and temporary Hb declines caused by clearly identifiable alternative events."
+  },
+  {
+   "heading": "Definitions of response duration and loss of response",
+   "content": "The 2013 IWG response criteria did not provide detailed definitions of anemia response loss. In MDS, loss of response is considered when patients lose transfusion-free status or have an Hb decline of ≥1.5 g/dL. Under the revised IWG-MDS proposal, non-TDA patients who no longer sustain the response threshold of an Hb increase of ≥1.5 g/dL above baseline can still be classified as responders if they maintain an increase of ≥1.0 g/dL. The current authors regard these approaches as reasonable and applicable to MF. The panel also proposes definitions of progressive anemia: a ≥50% increase in transfusion requirement for TDA, and either development of TDA or an Hb decrease of >1.5 g/dL from the study-entry baseline for non-TDA. Both progression definitions require a 12-week assessment period. Given the underlying biological heterogeneity, drugs currently being investigated for MF-associated anemia are unlikely to correct anemia completely. A more effective strategy might require combining agents with nonoverlapping mechanisms. Trials directed at MF-associated anemia should incorporate QoL assessment and laboratory correlative studies to identify suitable drug candidates. The proposed eligibility Hb thresholds represent a change in how treatment-requiring anemia in men is viewed. They might affect current use of erythropoiesis stimulating agents and highlight QoL concerns in men with Hb between 10 and 11 g/dL, who might consequently gain access to clinical trials."
+  }
+ ],
+ "key_numeric_data": [
+  {
+   "parameter": "Hemoglobin threshold for eligibility",
+   "value": "<10 g/ dL",
+   "context": "Proposed eligibility criterion for women entering myelofibrosis studies."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

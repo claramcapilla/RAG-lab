@@ -1,0 +1,2988 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "SEOM‑GOTEL clinical guidelines on diffuse large B cell lymphoma (2022)",
+  "organization": "SEOM (Spanish Society of Medical Oncology); GOTEL (Oncology Group for the Treatment and Study of Lymphomas)",
+  "doi": "10.1007/s12094-023-03206-5",
+  "authors": [
+   {
+    "name": "Josep Gumà",
+    "role": "Equal contributor to manuscript preparation",
+    "affiliation": "Medical Oncology Department, Hospital Universitari Sant Joan de Reus, IISPV, URV, Reus, Tarragona, Spain"
+   },
+   {
+    "name": "Natalia Palazón‑Carrión",
+    "role": "Equal contributor to manuscript preparation",
+    "affiliation": "Medical Oncology Department, Hospital Universitario Virgen de la Macarena, Seville, Spain"
+   },
+   {
+    "name": "Antonio Rueda‑Domínguez",
+    "role": "Equal contributor to manuscript preparation",
+    "affiliation": "UGCI Medical Oncology, Hospitales Universitarios Regional y Virgen de la Victoria, IBIMA, Málaga, Spain"
+   },
+   {
+    "name": "Silvia Sequero",
+    "role": "Equal contributor to manuscript preparation",
+    "affiliation": "Medical Oncology Department, Hospital Universitario San Cecilio, Granada, Spain"
+   },
+   {
+    "name": "Virginia Calvo",
+    "role": "Equal contributor to manuscript preparation",
+    "affiliation": "Medical Oncology Department, Hospital Universitario Puerta de Hierro, Majadahonda, Madrid, Spain"
+   },
+   {
+    "name": "Ramón García‑Arroyo",
+    "role": "Equal contributor to manuscript preparation",
+    "affiliation": "Medical Oncology Department, Complejo Hospitalario Universitario, Pontevedra, Spain"
+   },
+   {
+    "name": "José Gómez‑Codina",
+    "role": "Equal contributor to manuscript preparation",
+    "affiliation": "Medical Oncology Department, Hospital Universitari i Politècnic La Fe, Valencia, Spain"
+   },
+   {
+    "name": "Marta Llanos",
+    "role": "Equal contributor to manuscript preparation",
+    "affiliation": "Medical Oncology Department, Hospital Universitario de Canarias, Tenerife, Spain"
+   },
+   {
+    "name": "Natividad Martínez‑Banaclocha",
+    "role": "Equal contributor to manuscript preparation",
+    "affiliation": "Oncology Department, Hospital General Universitario Dr. Balmis, Institute for Health and Biomedical Research (ISABIAL), Alicante, Spain"
+   },
+   {
+    "name": "Mariano Provencio",
+    "role": "Equal contributor to manuscript preparation",
+    "affiliation": "Medical Oncology Department, Hospital Universitario Puerta de Hierro, Majadahonda, Madrid, Spain"
+   }
+  ],
+  "year": 2023,
+  "version": "2022",
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Medical Oncology",
+  "jurisdiction": "Spain",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This guideline addresses the epidemiology, diagnostic evaluation, pathological and molecular characterization, staging, and prognostic assessment of diffuse large B-cell lymphoma. It covers initial treatment of limited-stage and advanced-stage disease, management of refractory or relapsed disease, and the roles of transplantation, CAR-T therapy, and newer therapeutic agents. It also provides recommendations for follow-up, late treatment effects, and survivorship, drawing on published evidence and expert consensus.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Diffuse large B-cell lymphoma",
+   "Limited-stage DLBCL",
+   "Advanced-stage diffuse large B-cell lymphoma (DLBCL)",
+   "Primary refractory disease",
+   "Refractory-relapsed diffuse large B-cell lymphoma",
+   "Centroblastic",
+   "Immunoblastic",
+   "Anaplastic",
+   "Germinal center B-cell-like (GCB)",
+   "Activated B-cell-like (ABC)",
+   "Type 3",
+   "Highgrade B-cell lymphoma with MYC and BCL2 and/or BCL6 rearrangements",
+   "DLBCL overexpressing MYC and BCL-2 (double expressor)",
+   "Primary testicular and breast DLBCL"
+  ],
+  "care_settings": [],
+  "target_population": [
+   "Patients undergoing evaluation for suspected DLBCL",
+   "Patients with newly diagnosed limited-stage or advanced-stage DLBCL",
+   "Patients with refractory or relapsed DLBCL",
+   "Patients eligible for high-dose chemotherapy and autologous HCT",
+   "Patients unsuitable for high-dose chemotherapy and autologous HCT",
+   "Patients with disease refractory to or relapsing after CAR-T-cell therapy",
+   "Patients in complete response after first-line treatment",
+   "Women previously treated with thoracic radiotherapy"
+  ],
+  "therapeutic_areas": [
+   "Chemoimmunotherapy",
+   "Chemotherapy",
+   "Involved-site radiation therapy (ISRT)",
+   "Salvage chemotherapy",
+   "High-dose chemotherapy (HDC)",
+   "Autologous hematopoietic cell transplantation (HCT)",
+   "CAR-T therapy",
+   "Monoclonal antibodies",
+   "Immunomodulators",
+   "Anti-target agents",
+   "Maintenance therapy",
+   "Anti-CD20/CD3 bispecific antibodies",
+   "Allogeneic transplant",
+   "Monotherapy",
+   "Palliative radiotherapy",
+   "Low-dose palliative conventional chemotherapy",
+   "Fertility preservation",
+   "Smoking cessation counseling"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Neurological toxicity",
+    "associated_therapies": [
+     "CAR-T"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Cytokine release syndrome",
+    "associated_therapies": [
+     "CAR-T"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Potentially life-threatening",
+      "actions": "Account for this risk when considering CAR-T treatment."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Radiation-induced breast cancer",
+    "associated_therapies": [
+     "mediastinal radiotherapy",
+     "thoracic radiotherapy"
+    ],
+    "incidence": null,
+    "recognition": [
+     "Consider annual breast MRI in women previously treated with thoracic radiotherapy, beginning at 8 years after treatment. [IVB]",
+     "The survivorship discussion particularly highlights women who received mediastinal radiotherapy before the age of 25 and describes consideration of breast MRI beginning 8–10 years after treatment."
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "The risk appears lower with modern radiotherapy techniques and small treatment fields (ISRT)."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Late treatment toxicities",
+    "associated_therapies": [],
+    "incidence": null,
+    "recognition": [
+     "Periodic blood testing may help identify delayed treatment toxicity.",
+     "Follow-up blood testing should include complete blood count, LDH, and ESR every 6 months for the first two years and annually thereafter. [IVA]"
+    ],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "When choosing between additional chemotherapy cycles and radiotherapy in limited-stage disease, take account of comorbidities and the likelihood of long-term toxicity."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": null,
+    "recommendation": "Obtain an echocardiogram or radionuclide ventriculogram in patients at risk for heart failure when anthracyclines or mediastinal radiotherapy are planned.",
+    "target_population": "Patients at risk for heart failure who are to receive anthracyclines or mediastinal radiotherapy.",
+    "duration": null
+   },
+   {
+    "type": "Fertility preservation",
+    "recommendation": "Discuss available fertility preservation techniques with the patient before chemotherapy begins.",
+    "target_population": "Patients preparing to receive chemotherapy.",
+    "duration": null
+   },
+   {
+    "type": "Smoking cessation",
+    "recommendation": "Provide smoking cessation advice to all patients, with particular emphasis on those who have received radiotherapy to the head and neck or chest. [IVA]",
+    "target_population": "All patients, particularly recipients of head and neck or chest radiotherapy.",
+    "duration": null
+   }
+  ],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "hepatitis B",
+    "prevention": "Include hepatitis B serology in the initial laboratory evaluation.",
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "hepatitis C",
+    "prevention": "Include hepatitis C serology in the initial laboratory evaluation.",
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "HIV",
+    "prevention": "Include HIV serology in the initial laboratory evaluation.",
+    "management": null
+   }
+  ]
+ },
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Use an excisional or incisional biopsy of an involved lymph node or affected extranodal tissue as the preferred method for diagnosing DLBCL.",
+   "context": "Initial diagnosis.",
+   "strength": "A",
+   "evidence_level": "I",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "Fine-needle aspiration alone is inadequate for the initial diagnosis, and core needle biopsy is less suitable.",
+   "condition": "DLBCL",
+   "source_heading": "Diagnosis, pathology, and molecular biology — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Classify DLBCL using the standard WHO system by integrating clinical findings with histopathological, immunohistochemical, and cytogenetic/molecular findings. Include CD20, CD3, CD5, CD10, CD45, BCL2, BCL6, Ki-67, IRF4/MUM1, and MYC in the basic IHC panel.",
+   "context": "Diagnostic classification.",
+   "strength": "A",
+   "evidence_level": "I",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": null,
+   "condition": "DLBCL",
+   "source_heading": "Diagnosis, pathology, and molecular biology — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Establish COO with an immunophenotyping algorithm such as Hans, although there is currently insufficient clinical evidence to base treatment decisions on COO outside a clinical trial. GEP studies are not considered a standard component of routine DLBCL diagnosis.",
+   "context": "COO assessment and its role in treatment selection.",
+   "strength": "B",
+   "evidence_level": "II",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "Hans’ immunohistochemical algorithm does not identify the entire ABC subgroup, and evidence supporting its use for therapeutic decisions is insufficient.",
+   "condition": "DLBCL",
+   "source_heading": "Diagnosis, pathology, and molecular biology — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Perform FISH for MYC, BCL2, and BCL6 gene rearrangements when tissue shows IHC expression of MYC, BCL2, or BCL6.",
+   "context": "Further characterization of IHC-positive tissue.",
+   "strength": "A",
+   "evidence_level": "II",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "These rearrangements identify a distinct WHO entity associated with particularly poor outcomes with R-CHOP; protein overexpression should not be equated with genetic rearrangements.",
+   "condition": "DLBCL",
+   "source_heading": "Diagnosis, pathology, and molecular biology — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "NGS cannot be recommended for routine clinical practice without prospective evidence that targeted treatment based on its findings improves outcomes.",
+   "context": "Routine molecular assessment.",
+   "strength": "C",
+   "evidence_level": "IV",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "Prospective studies showing improved outcomes from targeted treatment based on these findings are lacking.",
+   "condition": "DLBCL",
+   "source_heading": "Diagnosis, pathology, and molecular biology — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Follow the Lugano Classification for initial evaluation and staging, using PET-CT as the recommended imaging modality for staging and response assessment.",
+   "context": "Initial assessment, staging, and treatment response evaluation.",
+   "strength": "A",
+   "evidence_level": "I",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": null,
+   "condition": "DLBCL",
+   "source_heading": "Staging and risk assessment — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Do not routinely perform bone marrow biopsy.",
+   "context": "Initial staging.",
+   "strength": "A",
+   "evidence_level": "II",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "PET-CT can identify bone marrow involvement in DLBCL.",
+   "condition": "DLBCL",
+   "source_heading": "Staging and risk assessment — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Assess the risk of treatment failure with the original International Prognostic Index (IPI).",
+   "context": "Baseline prognostic assessment.",
+   "strength": "A",
+   "evidence_level": "I",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "IPI improves prognostic assessment compared with stage alone and has been validated in patients receiving chemotherapy plus rituximab.",
+   "condition": "DLBCL",
+   "source_heading": "Staging and risk assessment — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Treat patients with 0–1 mIPI adverse prognostic factors with R-CHOP × 4.",
+   "context": "Early-stage, non-bulky DLBCL.",
+   "strength": "A",
+   "evidence_level": "II",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "The FLYER trial supports abbreviated treatment in its selected population, while the LYSA trial found no benefit from adding radiotherapy in its non-bulky population.",
+   "condition": "DLBCL",
+   "source_heading": "Treatment of early-stage — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "For conventional treatment of patients with ≥ 2 mIPI adverse prognostic factors, use either R-CHOP × 3 followed by RT or R-CHOP × 6.",
+   "context": "Early-stage, non-bulky DLBCL when a risk-adapted approach is not used.",
+   "strength": "A",
+   "evidence_level": "II",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": null,
+   "condition": "DLBCL",
+   "source_heading": "Treatment of early-stage — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "For a risk-adapted approach in patients with ≥ 2 mIPI adverse prognostic factors, give R-CHOP × 4 if PET3-negative; if PET3-positive, use R-CHOP × 6 or R-CHOP × 3 followed by RT.",
+   "context": "Early-stage, non-bulky DLBCL; PET3 assesses response after the third cycle.",
+   "strength": "C",
+   "evidence_level": "II",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "Risk-adapted therapy has not been compared directly with conventional treatment. Comorbidities and the likelihood of long-term toxicities should inform the choice between additional chemotherapy and radiotherapy.",
+   "condition": "DLBCL",
+   "source_heading": "Treatment of early-stage — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "For bulky disease measuring ≥ 7.5–10 cm, use R-CHOP × 6 followed by RT.",
+   "context": "Early-stage DLBCL with bulky disease.",
+   "strength": "A",
+   "evidence_level": "2",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "Bulky disease should be approached similarly to advanced disease, although radiotherapy may have a greater role.",
+   "condition": "DLBCL",
+   "source_heading": "Treatment of early-stage — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Retain six cycles of R-CHOP-21 as standard treatment for advanced-stage DLBCL. Replacement with Polatuzumab-CHP may be considered in the future if the combination receives approval from the Spanish regulatory agencies.",
+   "context": "First-line treatment of advanced-stage disease.",
+   "strength": "A",
+   "evidence_level": "I",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "Trials establish the survival benefit of R-CHOP. In POLARIX, polatuzumab-R-CHP improved PFS compared with R-CHOP, while OS was similar between arms.",
+   "condition": "DLBCL",
+   "source_heading": "Treatment of advanced-stage — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "The benefit of consolidation radiotherapy after immunochemotherapy remains unproven.",
+   "context": "Advanced-stage DLBCL after immunochemotherapy.",
+   "strength": "C",
+   "evidence_level": "IV",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": null,
+   "condition": "DLBCL",
+   "source_heading": "Treatment of advanced-stage — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Treat fit patients experiencing first relapse or refractoriness with second-line chemotherapy, followed by HDC when the disease is chemosensitive.",
+   "context": "First relapsed or refractory episode.",
+   "strength": "A",
+   "evidence_level": "II",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": null,
+   "condition": "DLBCL",
+   "source_heading": "Treatment of refractory-relapsed disease — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Use conventional second-line chemotherapy for patients with first r/r DLBCL who are unsuitable for high-dose chemotherapy.",
+   "context": "First relapsed or refractory episode in patients ineligible for high-dose chemotherapy.",
+   "strength": "A",
+   "evidence_level": "III",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": null,
+   "condition": "DLBCL",
+   "source_heading": "Treatment of refractory-relapsed disease — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "CAR-T therapy is not currently justified for the first recurrence of DLBCL, although this recommendation may change in the near future.",
+   "context": "CAR-T use at first recurrence.",
+   "strength": "C",
+   "evidence_level": "II",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "Phase III studies of second-line CAR-T reported discordant results, potentially related to differences in infusion timing and bridging therapy.",
+   "condition": "DLBCL",
+   "source_heading": "Treatment of refractory-relapsed disease — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Patients with nonresponse or relapse after HDC may be candidates for CAR-T therapy.",
+   "context": "Disease persisting or recurring after HDC.",
+   "strength": "A",
+   "evidence_level": "III",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": null,
+   "condition": "DLBCL",
+   "source_heading": "Treatment of refractory-relapsed disease — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "For relapse after HDC and CAR-T therapy, or when CAR-T is unsuitable, possible treatments include bendamustine-rituximab-polatuzumab, tafasitamab-lenalidomide, pixantrone, or low-dose palliative conventional chemotherapy. Enrollment in a clinical trial of bispecific antibodies or other new drugs is strongly recommended.",
+   "context": "Relapse after HDC and CAR-T therapy, or CAR-T ineligibility.",
+   "strength": "A",
+   "evidence_level": "III",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "There is no optimal standard treatment after CAR-T failure. Early-phase studies of bispecific antibodies show promising efficacy and a favorable safety profile in heavily pretreated patients, including those previously treated with CAR-T.",
+   "condition": "DLBCL",
+   "source_heading": "Treatment of refractory-relapsed disease — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "Conduct history-taking and clinical examination every three months during the first year, every 6 months during the second and third years, and annually thereafter.",
+   "context": "Follow-up after complete response to first-line treatment.",
+   "strength": "A",
+   "evidence_level": "IV",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": null,
+   "condition": "DLBCL",
+   "source_heading": "Follow-up, long-term implications, and survivorship — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Obtain blood tests including complete blood count, LDH, and ESR every 6 months during the first two years and annually thereafter.",
+   "context": "Follow-up after complete response to first-line treatment.",
+   "strength": "A",
+   "evidence_level": "IV",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "Blood testing may assist when recurrence is suspected and may identify late treatment toxicities.",
+   "condition": "DLBCL",
+   "source_heading": "Follow-up, long-term implications, and survivorship — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "Do not perform routine imaging when there is no clinical suspicion of recurrence.",
+   "context": "Surveillance after complete response to first-line treatment.",
+   "strength": "B",
+   "evidence_level": "II",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "Routine imaging in asymptomatic patients has not been shown to improve survival.",
+   "condition": "DLBCL",
+   "source_heading": "Follow-up, long-term implications, and survivorship — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "Consider annual breast MRI for women who received thoracic radiotherapy, beginning 8 years after treatment.",
+   "context": "Long-term surveillance in women previously treated with thoracic radiotherapy.",
+   "strength": "B",
+   "evidence_level": "IV",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": "Breast surveillance addresses radiation-induced breast cancer risk, although this risk appears lower with modern techniques and small radiation fields.",
+   "condition": "DLBCL",
+   "source_heading": "Follow-up, long-term implications, and survivorship — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Provide counseling on smoking cessation.",
+   "context": "Survivorship care for all patients, particularly those who received head and neck or chest radiotherapy.",
+   "strength": "A",
+   "evidence_level": "IV",
+   "grading_system": "Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines",
+   "rationale": null,
+   "condition": "DLBCL",
+   "source_heading": "Follow-up, long-term implications, and survivorship — Recommendations",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Diffuse large B-cell lymphoma",
+   "synonyms": [
+    "DLBCL"
+   ],
+   "description": "The most frequent histological form of NHL and a model for the management of aggressive lymphoma.",
+   "epidemiology": "DLBCL accounts for 30% of NHL in the setting described. In Spain, an estimated 6,933 cases were diagnosed in 2021, with a crude incidence of 5.53 cases/100,000 inhabitants/year. Median age at diagnosis was 68 years, and disease was more frequent in men, with a sex ratio of 1.37. Five-year relative survival in Spain during 2002–2013 was 55.6%, according to unpublished REDECAN data.",
+   "clinical_presentation": "Presentation commonly involves an enlarging nodal mass or manifestations of extranodal organ infiltration. One-third of patients experience systemic B symptoms, including fever, weight loss, and sweats; 40% have extranodal disease.",
+   "subtypes": [
+    {
+     "name": "centroblastic",
+     "distinguishing_features": "A recognized morphological subtype; agreement between pathologists is poor, and its clinical relevance is limited."
+    },
+    {
+     "name": "immunoblastic",
+     "distinguishing_features": "A recognized morphological subtype; agreement between pathologists is poor, and its clinical relevance is limited."
+    },
+    {
+     "name": "anaplastic",
+     "distinguishing_features": "A recognized morphological subtype; agreement between pathologists is poor, and its clinical relevance is limited."
+    },
+    {
+     "name": "germinal center B-cell-like (GCB)",
+     "distinguishing_features": "GEP-defined COO subtype representing 56%. Retrospective studies reported significantly better outcomes than for ABC, but prospective studies did not detect significant survival differences."
+    },
+    {
+     "name": "activated B-cell-like (ABC)",
+     "distinguishing_features": "GEP-defined COO subtype representing 32%. Hans’ algorithm does not identify the entire ABC subgroup. Double expressor disease tends to fall within this group."
+    },
+    {
+     "name": "type 3",
+     "distinguishing_features": "GEP-defined biological subtype representing 11%."
+    },
+    {
+     "name": "double expressor",
+     "distinguishing_features": "DLBCL with MYC and BCL-2 overexpression, generally associated with the ABC group. This phenotype must not be equated with double-hit or triple-hit (DH/TH) lymphomas carrying genetic translocations."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Excisional/incisional biopsy",
+     "purpose": "Obtain tissue for the initial diagnosis.",
+     "when_indicated": "Preferred for an involved lymph node or affected extranodal site. Obtain urgently when aggressive NHL is suspected and ideally before steroid treatment.",
+     "interpretation": "This is the diagnostic method of choice [IA]. A lymph node is preferred when available; extranodal tissue can establish the diagnosis when nodal involvement is absent. Provide fresh and formalin-fixed specimens for assessment by an experienced hematopathologist."
+    },
+    {
+     "test": "Core needle biopsy",
+     "purpose": "Obtain diagnostic tissue.",
+     "when_indicated": "May be used in selected clinical circumstances.",
+     "interpretation": "It is less suitable than excisional or incisional biopsy."
+    },
+    {
+     "test": "Fine-needle aspiration",
+     "purpose": "Assess suspected lymphoma or recurrence.",
+     "when_indicated": "May suffice to establish recurrence.",
+     "interpretation": "Fine-needle aspiration alone is not an acceptable replacement for tissue biopsy at initial diagnosis."
+    },
+    {
+     "test": "Histopathological assessment",
+     "purpose": "Integrate morphology with clinical, immunophenotypic, cytogenetic, and molecular findings to classify disease using WHO.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "Combined clinical and pathological characterization supports WHO classification [IA]."
+    },
+    {
+     "test": "Immunohistochemistry (IHC)",
+     "purpose": "Characterize lymphoma and assist classification.",
+     "when_indicated": "Required in the pathological evaluation.",
+     "interpretation": "The basic panel comprises CD20, CD3, CD5, CD10, CD45, BCL2, BCL6, Ki-67, IRF4/MUM1, and MYC [IA]. CD30, HHV-8, and EBV may also be required for classification."
+    },
+    {
+     "test": "Flow cytometry",
+     "purpose": "Contribute immunophenotypic information to the pathological diagnosis.",
+     "when_indicated": "Included in the required pathological assessment.",
+     "interpretation": null
+    },
+    {
+     "test": "Fluorescent in situ hybridization (FISH)",
+     "purpose": "Identify MYC, BCL2, and BCL6 rearrangements.",
+     "when_indicated": "Tissue expressing MYC, BCL2, or BCL6 by IHC should undergo testing [IIA].",
+     "interpretation": "MYC together with BCL2 and/or BCL6 rearrangements defines a separate WHO entity rather than merely a double expressor phenotype."
+    },
+    {
+     "test": "Hans’ immunohistochemical algorithm",
+     "purpose": "Assign COO using CD10, BCL6, and IRF4/MUM1.",
+     "when_indicated": "An immunophenotyping algorithm is required to determine COO [IIB].",
+     "interpretation": "It offers faster and less costly COO assignment but does not identify all ABC cases. Evidence is insufficient to use COO to direct treatment outside a clinical trial."
+    },
+    {
+     "test": "Gene expression profiling (GEP)",
+     "purpose": "Identify biological subtypes based on COO.",
+     "when_indicated": "Not considered a standard diagnostic investigation in routine clinical practice [IIB].",
+     "interpretation": "Classifies disease as GCB, ABC, or type 3. Up to 20% of DLBCL remains unclassified by this genetic signature, and COO alone does not account for clinical heterogeneity."
+    },
+    {
+     "test": "NGS",
+     "purpose": "Define groups with distinct genetic signatures related to treatment outcomes.",
+     "when_indicated": "Not recommended routinely without prospective evidence that targeted treatment based on these findings improves outcomes [IVC].",
+     "interpretation": "Genomic classification models leave some cases unclassified and are not currently available in routine clinical practice."
+    },
+    {
+     "test": "Medical history and ECOG performance status",
+     "purpose": "Document symptoms and functional status for initial staging and risk assessment.",
+     "when_indicated": "At initial evaluation.",
+     "interpretation": "Assess fever, profuse night sweats, loss of more than 10% of body weight during the last 6 months, and symptoms suggesting extranodal infiltration."
+    },
+    {
+     "test": "Physical examination",
+     "purpose": "Identify clinically apparent disease.",
+     "when_indicated": "At initial staging and during follow-up.",
+     "interpretation": "Initial examination should particularly assess peripheral lymph node regions, Waldeyer’s ring, and skin."
+    },
+    {
+     "test": "Complete blood count, electrolytes, kidney and liver function tests",
+     "purpose": "Establish baseline laboratory status.",
+     "when_indicated": "At initial staging.",
+     "interpretation": null
+    },
+    {
+     "test": "Serum LDH and beta-2-microglobulin",
+     "purpose": "Provide laboratory information needed for prognostic assessment.",
+     "when_indicated": "At initial staging.",
+     "interpretation": null
+    },
+    {
+     "test": "Hepatitis B and C, and HIV serologies",
+     "purpose": "Determine baseline infection status.",
+     "when_indicated": "At initial staging.",
+     "interpretation": null
+    },
+    {
+     "test": "PET-CT with iodinated contrast",
+     "purpose": "Determine disease extent and establish a reference for treatment response.",
+     "when_indicated": "Initial staging and response assessment under the Lugano Classification [IA].",
+     "interpretation": "Preferred imaging investigation for aggressive lymphoma; it can also identify bone marrow involvement."
+    },
+    {
+     "test": "Bone marrow biopsy",
+     "purpose": "Assess bone marrow involvement.",
+     "when_indicated": "Not routinely recommended [IIA].",
+     "interpretation": "PET-CT can detect marrow involvement in DLBCL."
+    },
+    {
+     "test": "Cerebrospinal fluid cytology",
+     "purpose": "Investigate CNS involvement.",
+     "when_indicated": "Patients at risk, including those with High-risk IPI, kidney or adrenal involvement, or primary testicular and breast DLBCL.",
+     "interpretation": null
+    },
+    {
+     "test": "Echocardiogram or radionuclide ventriculogram",
+     "purpose": "Assess cardiac function before potentially relevant treatment.",
+     "when_indicated": "Patients at risk of heart failure when anthracyclines or mediastinal radiotherapy are planned.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CD20",
+     "expected_result": null,
+     "clinical_significance": "Included in the basic diagnostic IHC panel."
+    },
+    {
+     "marker": "CD3",
+     "expected_result": null,
+     "clinical_significance": "Included in the basic diagnostic IHC panel."
+    },
+    {
+     "marker": "CD5",
+     "expected_result": null,
+     "clinical_significance": "Included in the basic diagnostic IHC panel."
+    },
+    {
+     "marker": "CD10",
+     "expected_result": null,
+     "clinical_significance": "Included in the basic IHC panel and used in Hans’ algorithm for COO assignment."
+    },
+    {
+     "marker": "CD45",
+     "expected_result": null,
+     "clinical_significance": "Included in the basic diagnostic IHC panel."
+    },
+    {
+     "marker": "BCL2",
+     "expected_result": null,
+     "clinical_significance": "Included in the basic IHC panel. Expression is an indication for FISH assessment of MYC, BCL2, and BCL6 rearrangements."
+    },
+    {
+     "marker": "BCL6",
+     "expected_result": null,
+     "clinical_significance": "Included in the basic IHC panel and Hans’ algorithm. Expression is an indication for FISH assessment of MYC, BCL2, and BCL6 rearrangements."
+    },
+    {
+     "marker": "Ki-67",
+     "expected_result": null,
+     "clinical_significance": "Included in the basic diagnostic IHC panel."
+    },
+    {
+     "marker": "IRF4/MUM1",
+     "expected_result": null,
+     "clinical_significance": "Included in the basic IHC panel and Hans’ algorithm for COO assignment."
+    },
+    {
+     "marker": "MYC",
+     "expected_result": null,
+     "clinical_significance": "Included in the basic IHC panel. Expression is an indication for FISH assessment of MYC, BCL2, and BCL6 rearrangements."
+    },
+    {
+     "marker": "CD30",
+     "expected_result": null,
+     "clinical_significance": "May be needed for classification."
+    },
+    {
+     "marker": "HHV-8",
+     "expected_result": null,
+     "clinical_significance": "May be needed for classification."
+    },
+    {
+     "marker": "EBV",
+     "expected_result": null,
+     "clinical_significance": "May be needed for classification."
+    },
+    {
+     "marker": "MYC and BCL-2",
+     "expected_result": "Overexpression in double expressor disease.",
+     "clinical_significance": "This phenotype tends to occur within ABC and is distinct from DH/TH disease defined by translocations."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "MYC",
+     "technique": "FISH",
+     "clinical_significance": "Rearrangement together with BCL2 and/or BCL6 identifies a distinct WHO high-grade entity with particularly poor outcomes after R-CHOP."
+    },
+    {
+     "marker": "BCL2",
+     "technique": "FISH",
+     "clinical_significance": "Rearrangement accompanying MYC, with or without BCL6 rearrangement, contributes to identification of the distinct WHO high-grade entity."
+    },
+    {
+     "marker": "BCL6",
+     "technique": "FISH",
+     "clinical_significance": "Rearrangement accompanying MYC, with or without BCL2 rearrangement, contributes to identification of the distinct WHO high-grade entity."
+    }
+   ],
+   "staging": {
+    "system": "Lugano modification of the Ann Arbor classification system",
+    "definitions": [
+     {
+      "stage": "I",
+      "description": "One lymph node or adjacent nodal group; extranodal presentation consists of a single lesion without nodal disease."
+     },
+     {
+      "stage": "II",
+      "description": "At least two nodal groups on the same side of the diaphragm. Limited contiguous extranodal extension may accompany nodal disease otherwise meeting stage I or II criteria."
+     },
+     {
+      "stage": "II bulky",
+      "description": "Stage II nodal distribution with bulky disease; extranodal status is not applicable."
+     },
+     {
+      "stage": "III",
+      "description": "Nodal disease on both sides of the diaphragm, or nodes above the diaphragm together with splenic involvement; extranodal status is not applicable."
+     },
+     {
+      "stage": "IV",
+      "description": "Additional noncontiguous extralymphatic disease; extranodal status is not applicable."
+     }
+    ],
+    "additional_rules": "Use PET-CT to establish disease extent. Tonsils, Waldeyer’s ring, and spleen count as nodal tissue. A and B suffixes are no longer used. No consensus establishes a single bulky-disease threshold; reported cut-offs range from 7.5 to 10 cm. Whether stage II bulky disease is managed as limited or advanced depends on histology and prognostic factors."
+   },
+   "prognostic_tools": [
+    {
+     "name": "International Prognostic Index (IPI)",
+     "components": [
+      "Age > 60",
+      "Serum LDH > normal",
+      "ECOG ≥ 2",
+      "Stage III-IV",
+      "Extranodal involvement > 1 site"
+     ],
+     "risk_groups": [
+      {
+       "group": "Low-risk",
+       "criteria": "0–1 adverse prognostic factors.",
+       "expected_outcome": "Three-year OS was 91 percent in patients receiving CHOP or CHOP-like chemotherapy plus rituximab."
+      },
+      {
+       "group": "Low-intermediate",
+       "criteria": "2 adverse prognostic factors.",
+       "expected_outcome": "Three-year OS was 81 percent in patients receiving CHOP or CHOP-like chemotherapy plus rituximab."
+      },
+      {
+       "group": "High-intermediate",
+       "criteria": "3 adverse prognostic factors.",
+       "expected_outcome": "Three-year OS was 65 percent in patients receiving CHOP or CHOP-like chemotherapy plus rituximab."
+      },
+      {
+       "group": "High",
+       "criteria": "4–5 adverse prognostic factors.",
+       "expected_outcome": "Three-year OS was 59 percent in patients receiving CHOP or CHOP-like chemotherapy plus rituximab."
+      }
+     ],
+     "interpretation": "The original IPI is recommended to estimate treatment-failure risk [IA]. It predicts outcome more accurately than stage alone and has been validated with chemotherapy plus rituximab despite originating before rituximab."
+    }
+   ],
+   "follow_up": {
+    "schedule": "After complete response to first-line therapy, obtain history and perform clinical examination every three months during the first year, every 6 months during the second and third years, and annually thereafter [IVA]. Obtain blood tests every 6 months for the first two years and annually thereafter [IVA]. Consider annual breast MRI in women treated with thoracic radiotherapy, beginning at 8 years post-treatment [IVB].",
+    "recommended_tests": [
+     "History and clinical examination as the main surveillance measures.",
+     "Complete blood count, LDH, and ESR.",
+     "Blood tests to support investigation of suspected recurrence and identify possible late treatment toxicity.",
+     "Do not perform routine imaging without clinical suspicion of recurrence [IIB]; routine CT has not been shown to improve survival in asymptomatic patients.",
+     "Consider yearly breast MRI after thoracic radiotherapy, beginning at 8 years post-treatment [IVB]. The accompanying discussion particularly highlights mediastinal irradiation before the age of 25 and consideration of MRI beginning 8–10 years after treatment."
+    ],
+    "long_term_effects": [
+     "Possible late treatment toxicities.",
+     "Radiation-induced breast cancer after mediastinal radiotherapy; the risk appears lower with modern techniques and smaller ISRT fields."
+    ],
+    "survivorship_notes": "Discuss fertility-preservation options before chemotherapy. Provide smoking-cessation advice [IVA], particularly after irradiation of the head and neck or chest."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "Limited-stage DLBCL",
+   "synonyms": [],
+   "description": "Usually comprises Ann Arbor stages I and II, with disease often confined anatomically to a potential radiation field. Treatment selection incorporates adverse prognostic factors and bulky status.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "Group I",
+     "distinguishing_features": "Non-bulky disease with 0–1 adverse prognostic factors."
+    },
+    {
+     "name": "Group II",
+     "distinguishing_features": "Non-bulky disease with ≥ 2 adverse prognostic factors."
+    },
+    {
+     "name": "Group III",
+     "distinguishing_features": "Bulky disease; management follows the advanced-disease approach, although radiotherapy may have greater relevance."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Interval PET",
+     "purpose": "Guide risk-adapted treatment.",
+     "when_indicated": "After three cycles of R-CHOP when a risk-adapted approach is used for group II.",
+     "interpretation": "PET-negative disease can be treated with one additional R-CHOP cycle. PET-positive disease can be treated with three additional R-CHOP cycles or radiation. No head-to-head comparison of risk-adapted and conventional treatment is available."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": "Ann Arbor",
+    "definitions": [],
+    "additional_rules": "Limited disease generally corresponds to stages I and II. Bulky disease is described as a tumor > 7.5 or 10 cm; the recommendation summary uses ≥ 7.5–10 cm."
+   },
+   "prognostic_tools": [
+    {
+     "name": "mIPI",
+     "components": [
+      "Stage II",
+      "Serum LDH above normal limits",
+      "Age > 60",
+      "ECOG ≥ 2"
+     ],
+     "risk_groups": [
+      {
+       "group": "Group I",
+       "criteria": "0–1 adverse prognostic factors and non-bulky disease.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Group II",
+       "criteria": "≥ 2 adverse prognostic factors and non-bulky disease.",
+       "expected_outcome": null
+      },
+      {
+       "group": "Group III",
+       "criteria": "Bulky disease.",
+       "expected_outcome": "OS falls to 50% at 5 years, resembling advanced-stage outcomes."
+      }
+     ],
+     "interpretation": "The stage-modified IPI substitutes stage II for the stage III-IV adverse factor used in the original IPI. Stage I disease without adverse factors has a reported 5-year median survival > 90%; stages I and II with an adverse factor have a 5-year OS of 70%. Bulky status is considered alongside the score."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "advanced-stage diffuse large B-cell lymphoma (DLBCL)",
+   "synonyms": [
+    "advanced-stage DLBCL"
+   ],
+   "description": "An advanced presentation for which first-line R-CHOP-21 remains the standard treatment.",
+   "epidemiology": "Approximately 70% of patients have advanced-stage disease when diagnosed.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "age-adjusted IPI score (aaIPI)",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "High-risk",
+       "criteria": "IPI 3–5, aaIPI 2–3 in the cited phase II DA-EPOCH-R study.",
+       "expected_outcome": "The phase II study reported DFS of 47.8% and OS of 63.6% at 10 years."
+      }
+     ],
+     "interpretation": "A French randomized study enrolled patients aged 18–59 with aaIPI 1. R-ACVBP followed by consolidation produced 3-year OS of 92% versus 84% with R-CHOP, with substantially greater toxicity."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "r/r DLBCL",
+   "synonyms": [
+    "R/R DLBCL",
+    "refractoryrelapsed diffuse large B-cell lymphoma"
+   ],
+   "description": "Disease that fails to respond to treatment or returns after response. Management distinguishes patients suitable for high-dose therapy and autologous HCT from those requiring other approaches.",
+   "epidemiology": "Primary refractory disease occurs in 10–15% of patients, while 20–30% relapse after attaining a complete response. At least 50% of patients with disease refractory to or relapsing after two or more treatment lines are also refractory to CAR-T-cell therapy or relapse after it.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "primary refractory disease",
+     "distinguishing_features": "Failure to respond to initial treatment."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Fine-needle aspiration",
+     "purpose": "Establish recurrence.",
+     "when_indicated": "May be sufficient when evaluating recurrent lymphoma.",
+     "interpretation": null
+    },
+    {
+     "test": "FDG-PET scan",
+     "purpose": "Evaluate salvage-treatment response.",
+     "when_indicated": "After three to four salvage cycles, before HDC, and again after completion of all therapy.",
+     "interpretation": "Response to salvage treatment informs progression to high-dose therapy and autologous HCT."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "Highgrade B-cell lymphoma with MYC and BCL2 and/or BCL6 rearrangements",
+   "synonyms": [],
+   "description": "A separate entity in the latest WHO classification, defined by MYC rearrangement with BCL2 and/or BCL6 rearrangements. It is distinct from DLBCL showing MYC and BCL-2 protein overexpression alone.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "double-hit or triple-hit (DH/TH)",
+     "distinguishing_features": "High-grade lymphomas carrying genetic translocations rather than only a double expressor phenotype."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "FISH",
+     "purpose": "Detect the defining MYC and BCL2/BCL6 translocations.",
+     "when_indicated": "In aggressive B-cell lymphomas; tissue positive for MYC, BCL2, or BCL6 by IHC should undergo rearrangement testing [IIA].",
+     "interpretation": "The rearrangements identify this WHO entity, which usually belongs to GCB."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "MYC",
+     "technique": "FISH",
+     "clinical_significance": "Rearrangement together with BCL2 and/or BCL6 is disease-defining."
+    },
+    {
+     "marker": "BCL2",
+     "technique": "FISH",
+     "clinical_significance": "Rearrangement with MYC, with or without BCL6 rearrangement, contributes to the defining genetic pattern."
+    },
+    {
+     "marker": "BCL6",
+     "technique": "FISH",
+     "clinical_significance": "Rearrangement with MYC, with or without BCL2 rearrangement, contributes to the defining genetic pattern."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Outcomes with R-CHOP are particularly poor, making these patients appropriate candidates for clinical trials."
+   }
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": [
+   "Diffuse large B-cell lymphoma",
+   "Guideline",
+   "Diagnosis",
+   "Treatment"
+  ]
+ },
+ "therapies_index": [
+  {
+   "name": "R-CHOP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "cyclophosphamide",
+    "doxorubicin",
+    "vincristine",
+    "prednisone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Standard initial chemoimmunotherapy for limited-stage DLBCL, either alone or with ISRT.",
+    "Standard initial treatment for advanced-stage DLBCL."
+   ],
+   "administration": "Cycles are repeated at 21-day intervals. Limited-stage treatment comprises four cycles for group I; for group II, three cycles followed by 30 Gy ISRT or six cycles without radiotherapy. In a PET-adapted approach, PET-negative disease after three cycles receives one additional cycle, whereas PET-positive disease receives three additional cycles or 36–40 Gy of ISR. Bulky disease generally receives six cycles followed by 30–40 Gy ISRT. In FLYER, four cycles were followed by two doses of rituximab alone.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Interim PET after three cycles guides the risk-adapted limited-stage approach."
+   ],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "R-CHOP-21",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "cyclophosphamide",
+    "doxorubicin",
+    "vincristine",
+    "prednisone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Six cycles remain the standard initial treatment for advanced-stage DLBCL."
+   ],
+   "administration": "Six cycles, administered every 21 days.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_07"
+   ]
+  },
+  {
+   "name": "R-CHOP-14",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "cyclophosphamide",
+    "doxorubicin",
+    "vincristine",
+    "prednisone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Evaluated in initial DLBCL treatment; randomized comparisons with R-CHOP-21 showed no survival benefit.",
+    "In the LYSA limited-stage trial, treatment was given with or without 40 Gy ISRT."
+   ],
+   "administration": "Administered every 14 days. LYSA used four cycles for mIPI = 0 and six cycles for mIPI ≥ 1.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CHOP",
+   "type": "regimen",
+   "components": [
+    "cyclophosphamide",
+    "doxorubicin",
+    "vincristine",
+    "prednisone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Historical initial-treatment comparator in DLBCL trials; the GELA study demonstrated superior survival with R-CHOP."
+   ],
+   "administration": "The GELA trial administered 8 cycles to patients > 60 years of age.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CHOP-14",
+   "type": "regimen",
+   "components": [
+    "cyclophosphamide",
+    "doxorubicin",
+    "vincristine",
+    "prednisone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Comparator in RICOVER-60, where R-CHOP-14 significantly improved survival."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CHOP-like",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Initial-treatment comparator in MiNT for patients < 60 years."
+   ],
+   "administration": "6 cycles in MiNT.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "R-CHOP-like",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Evaluated as initial treatment in MiNT for patients < 60 years."
+   ],
+   "administration": "6 cycles in MiNT.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "R-ACVBP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "doxorubicin",
+    "cyclophosphamide",
+    "vindesine",
+    "bleomycin",
+    "prednisone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "A randomized French study evaluated this intensive regimen in patients aged 18–59 with aaIPI 1; survival was superior to R-CHOP, but toxicity was much greater."
+   ],
+   "administration": "Followed by consolidation using methotrexate, rituximab-ifosfamide-etoposide, and cytarabine.",
+   "key_toxicities": [
+    "Much greater toxicity than R-CHOP in the randomized French study."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "rituximab-ifosfamide-etoposide",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "ifosfamide",
+    "etoposide"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Part of consolidation following R-ACVBP in the randomized French study."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "DA-EPOCH-R",
+   "type": "regimen",
+   "components": [
+    "etoposide",
+    "prednisone",
+    "vincristine",
+    "cyclophosphamide",
+    "doxorubicin",
+    "rituximab"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Evaluated in a phase II study for high-risk DLBCL with IPI 3–5 or aaIPI 2–3.",
+    "In ALLIANCE/CALGB50303, comparison with R-CHOP showed greater toxicity without PFS or OS benefit."
+   ],
+   "administration": "Dose-adjusted regimen.",
+   "key_toxicities": [
+    "Greater toxicity than R-CHOP in ALLIANCE/CALGB50303."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "obinutuzumab-CHOP",
+   "type": "regimen",
+   "components": [
+    "obinutuzumab",
+    "cyclophosphamide",
+    "doxorubicin",
+    "vincristine",
+    "prednisone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Studied as initial treatment for advanced-stage DLBCL in GOYA; PFS did not differ from R-CHOP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "polatuzumab-R-CHP",
+   "type": "regimen",
+   "components": [
+    "polatuzumab",
+    "rituximab",
+    "cyclophosphamide",
+    "doxorubicin",
+    "prednisone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "POLARIX evaluated this regimen in previously untreated intermediate-risk or high-risk DLBCL.",
+    "The recommendation refers to possible future replacement of R-CHOP-21 by Polatuzumab-CHP, conditional on approval by Spanish regulatory agencies."
+   ],
+   "administration": "6 cycles in POLARIX.",
+   "key_toxicities": [
+    "POLARIX reported toxicity similar to R-CHOP."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "R-DHAP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "cisplatin",
+    "cytarabine",
+    "dexamethasone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Salvage chemoimmunotherapy for refractory-relapsed DLBCL, followed by HDC and autologous HCT when disease is responsive and the patient is suitable.",
+    "A high-dose cytarabine-based salvage option that may be considered in selected patients with documented CNS involvement.",
+    "An option for patients unsuitable for HDC and autologous HCT."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "LY.12 found greater toxicity with R-DHAP than with R-GDP."
+   ],
+   "monitoring": [
+    "Evaluate response with FDG-PET after three to four salvage cycles, before HDC, and again after all treatment."
+   ],
+   "pathway_refs": [
+    "path_10",
+    "path_11",
+    "path_13"
+   ]
+  },
+  {
+   "name": "R-ICE",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "ifosfamide",
+    "carboplatin",
+    "etoposide"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Salvage chemoimmunotherapy for refractory-relapsed DLBCL, followed by HDC and autologous HCT in responsive, suitable patients.",
+    "An option for patients unsuitable for HDC and autologous HCT."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluate response with FDG-PET after three to four salvage cycles, before HDC, and again after all treatment."
+   ],
+   "pathway_refs": [
+    "path_10",
+    "path_13"
+   ]
+  },
+  {
+   "name": "R-GDP",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "cisplatin",
+    "gemcitabine",
+    "dexamethasone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Salvage chemoimmunotherapy for refractory-relapsed DLBCL, followed by HDC and autologous HCT in responsive, suitable patients.",
+    "An option for patients unsuitable for HDC and autologous HCT."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "LY.12 reported less toxicity than R-DHAP."
+   ],
+   "monitoring": [
+    "Evaluate response with FDG-PET after three to four salvage cycles, before HDC, and again after all treatment."
+   ],
+   "pathway_refs": [
+    "path_10",
+    "path_13"
+   ]
+  },
+  {
+   "name": "R-ESHAP",
+   "type": "regimen",
+   "components": [
+    "etoposide",
+    "methylprednisolone",
+    "cytarabine",
+    "cisplatin"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Salvage regimen listed for refractory-relapsed DLBCL, with HDC and autologous HCT for responsive, suitable patients.",
+    "A high-dose cytarabine-based salvage option that may be considered in selected patients with documented CNS involvement.",
+    "An option for patients unsuitable for HDC and autologous HCT."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Evaluate response with FDG-PET after three to four salvage cycles, before HDC, and again after all treatment."
+   ],
+   "pathway_refs": [
+    "path_10",
+    "path_11",
+    "path_13"
+   ]
+  },
+  {
+   "name": "BEAM",
+   "type": "regimen",
+   "components": [
+    "carmustine",
+    "etoposide",
+    "cytarabine",
+    "melphalan"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "The most frequently used high-dose regimen in the salvage and autologous HCT approach; randomized evidence establishing superiority of a high-dose regimen is absent."
+   ],
+   "administration": "High-dose regimen.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_12"
+   ]
+  },
+  {
+   "name": "R-GEMOX",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "gemcitabine",
+    "oxaliplatin"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An option for refractory-relapsed DLBCL when high-dose therapy and autologous HCT are unsuitable; clinical-trial enrollment is preferred."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_13"
+   ]
+  },
+  {
+   "name": "bendamustine-rituximab-polatuzumab",
+   "type": "regimen",
+   "components": [
+    "bendamustine",
+    "rituximab",
+    "polatuzumab"
+   ],
+   "mechanism": "Combines anti-CD20 treatment with an anti-CD79b antibody and bendamustine.",
+   "approved_indications": [
+    "An option in refractory-relapsed DLBCL for patients unsuitable for HDC and autologous HCT.",
+    "May be used after recurrence following HDC and CAR-T therapy, or when CAR-T therapy is unsuitable."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15"
+   ]
+  },
+  {
+   "name": "tafasitamab-lenalidomide",
+   "type": "regimen",
+   "components": [
+    "tafasitamab",
+    "lenalidomide"
+   ],
+   "mechanism": "Includes an anti-CD19 monoclonal antibody.",
+   "approved_indications": [
+    "An option in refractory-relapsed DLBCL for patients unsuitable for HDC and autologous HCT.",
+    "May be used after recurrence following HDC and CAR-T therapy, or when CAR-T therapy is unsuitable."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15"
+   ]
+  },
+  {
+   "name": "BR",
+   "type": "regimen",
+   "components": [
+    "rituximab",
+    "bendamustine"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "rituximab",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of initial and salvage DLBCL chemoimmunotherapy.",
+    "Two doses alone followed four R-CHOP cycles in FLYER.",
+    "A single-agent option for patients unable to receive combination treatment, with poor response rates but possible symptomatic relief.",
+    "Post-RCHOP maintenance trials failed to demonstrate a survival benefit."
+   ],
+   "administration": "FLYER administered two doses alone after four R-CHOP cycles.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_16"
+   ]
+  },
+  {
+   "name": "cyclophosphamide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-CHOP, R-ACVBP, and DA-EPOCH-R."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "doxorubicin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-CHOP, R-ACVBP, and DA-EPOCH-R."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vincristine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-CHOP and DA-EPOCH-R."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "prednisone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-CHOP, R-ACVBP, and DA-EPOCH-R."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vindesine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-ACVBP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "bleomycin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-ACVBP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "methotrexate",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used in consolidation following R-ACVBP in the randomized French study."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ifosfamide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-ICE and of consolidation following R-ACVBP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "etoposide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of DA-EPOCH-R, R-ICE, R-ESHAP, BEAM, and consolidation following R-ACVBP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cytarabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-DHAP, R-ESHAP, BEAM, and consolidation following R-ACVBP.",
+    "High-dose cytarabine-based salvage regimens may be considered for selected patients with documented CNS involvement."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "obinutuzumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Studied with CHOP in GOYA, without a PFS difference from R-CHOP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "polatuzumab vedotin",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An anti-CD79b antibody conjugated to the anti-tubulin agent monomethyl auristatin.",
+   "approved_indications": [
+    "Included in combination treatment options for refractory-relapsed DLBCL.",
+    "Polatuzumab was studied with R-CHP as initial therapy in POLARIX; future replacement of R-CHOP remained conditional on Spanish regulatory approval."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "monomethyl auristatin",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Anti-tubulin agent.",
+   "approved_indications": [
+    "Conjugated payload of polatuzumab."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "bortezomib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Randomized trials evaluated addition to R-CHOP without statistically significant differences."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ibrutinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Randomized trials evaluated addition to R-CHOP without statistically significant differences."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "venetoclax",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Randomized trials evaluated addition to R-CHOP without statistically significant differences."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "lenalidomide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used with tafasitamab as an option for refractory-relapsed DLBCL.",
+    "Randomized trials evaluated addition to R-CHOP without statistically significant differences.",
+    "Post-RCHOP maintenance trials failed to demonstrate a survival benefit."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "enzastaurin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Post-RCHOP maintenance trials failed to demonstrate a survival benefit."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "everolimus",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Post-RCHOP maintenance trials failed to demonstrate a survival benefit."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cisplatin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-DHAP, R-GDP, and R-ESHAP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "dexamethasone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-DHAP and R-GDP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "carboplatin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-ICE."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "gemcitabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-GDP and R-GEMOX.",
+    "A single-agent option when combination treatment is unsuitable, with poor response rates but possible symptomatic relief."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_16"
+   ]
+  },
+  {
+   "name": "methylprednisolone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Listed as a component of R-ESHAP."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "carmustine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of BEAM."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "melphalan",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of BEAM."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "oxaliplatin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of R-GEMOX.",
+    "A single-agent option when combination treatment is unsuitable, with poor response rates but possible symptomatic relief."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_16"
+   ]
+  },
+  {
+   "name": "bendamustine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Component of bendamustine-rituximab-polatuzumab and BR."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "tafasitamab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Anti-CD19 monoclonal antibody.",
+   "approved_indications": [
+    "Combined with lenalidomide as an option for refractory-relapsed DLBCL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "pixantrone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May be used after recurrence following HDC and CAR-T therapy, or when CAR-T therapy is unsuitable.",
+    "A single-agent option when combination treatment is unsuitable, with poor response rates but possible symptomatic relief."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15",
+    "path_16"
+   ]
+  },
+  {
+   "name": "mosunetuzumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Anti-CD20/CD3 bispecific monoclonal antibody.",
+   "approved_indications": [
+    "Investigational treatment in early phase trials for heavily pretreated refractory-relapsed DLBCL, including patients previously treated with CAR-T cells."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "glofitamab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Anti-CD20/CD3 bispecific monoclonal antibody.",
+   "approved_indications": [
+    "Investigational treatment in early phase trials for heavily pretreated refractory-relapsed DLBCL, including patients previously treated with CAR-T cells."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "epcoritamab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Anti-CD20/CD3 bispecific monoclonal antibody.",
+   "approved_indications": [
+    "Investigational treatment in early phase trials for heavily pretreated refractory-relapsed DLBCL, including patients previously treated with CAR-T cells."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "odronextamab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Anti-CD20/CD3 bispecific monoclonal antibody.",
+   "approved_indications": [
+    "Investigational treatment in early phase trials for heavily pretreated refractory-relapsed DLBCL, including patients previously treated with CAR-T cells."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CAR-T therapy",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "An option for patients with good performance status who relapse or fail to respond after second-line chemotherapy and autologous HCT.",
+    "The guideline does not recommend routine second-line use at first recurrence, except for patients who fail to respond to pre-transplant second-line chemotherapy."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Potentially life-threatening neurological toxicity.",
+    "Potentially life-threatening cytokine release syndrome."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "axicabtagene ciloleucel",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "Anti-CD19 CAR-T product.",
+   "approved_indications": [
+    "Commercially available in Spain for third-line treatment of refractory-relapsed DLBCL.",
+    "Second-line phase III evidence in primary refractory disease or progression within 12 months favored this treatment over HDC; the guideline nevertheless does not recommend routine second-line CAR-T use."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "tisagenlecleucel",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "Anti-CD19 CAR-T product.",
+   "approved_indications": [
+    "Commercially available in Spain for third-line treatment of refractory-relapsed DLBCL.",
+    "A second-line phase III comparison in primary refractory disease or progression within 12 months did not show the advantage over HDC observed with other CAR-T products."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "lisocabtagene maraleucel",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Second-line phase III evidence in primary refractory DLBCL or progression within 12 months favored this treatment over HDC; the guideline nevertheless does not recommend routine second-line CAR-T use."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "HDC",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Recommended after second-line chemotherapy for fit patients with chemosensitive first refractory-relapsed DLBCL, followed by autologous HCT."
+   ],
+   "administration": "Given after responsive salvage chemotherapy and before autologous HCT.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess response with FDG-PET after three to four salvage cycles before HDC and after completion of all treatment."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "autologous hematopoietic cell transplantation",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used after HDC in suitable patients with refractory-relapsed DLBCL that responds to salvage chemotherapy."
+   ],
+   "administration": "Performed after high-dose chemotherapy.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess response with FDG-PET after completion of all treatment."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "allogeneic transplant",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "An experimental alternative only for selected patients after multiple relapses."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15"
+   ]
+  },
+  {
+   "name": "ISRT",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May accompany R-CHOP in limited-stage DLBCL.",
+    "Generally recommended after six R-CHOP cycles for bulky disease."
+   ],
+   "administration": "For conventional group II treatment, 30 Gy follows three R-CHOP cycles. For PET-positive disease after three cycles, the narrative gives 36–40 Gy of ISR as an alternative to further chemotherapy. Bulky disease generally receives 30–40 Gy after six R-CHOP cycles. LYSA evaluated 40 Gy ISRT.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "radiotherapy",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Radiotherapy alone is not an acceptable treatment for limited-stage DLBCL, except in selected stage I patients whose comorbidities may contraindicate chemotherapy.",
+    "A benefit from consolidation after immunochemotherapy in advanced-stage disease has not been proved.",
+    "Palliative radiotherapy is an option when combination treatment is unsuitable."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Radiation-induced breast cancer is a survivorship concern after thoracic irradiation; the risk appears lower with modern techniques and small fields."
+   ],
+   "monitoring": [
+    "Before mediastinal radiotherapy, obtain an echocardiogram or radionuclide ventriculogram in patients at risk for heart failure.",
+    "Consider yearly breast MRI beginning at 8 years after treatment in women who received thoracic radiotherapy."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "anthracyclines",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Before treatment, obtain an echocardiogram or radionuclide ventriculogram in patients at risk for heart failure."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "steroid treatment",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "When aggressive NHL is suspected, diagnostic tissue should ideally be obtained before treatment begins.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "low-dose palliative conventional chemotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May be used for recurrence following HDC and CAR-T therapy, or when CAR-T treatment is unsuitable."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15"
+   ]
+  },
+  {
+   "name": "fertility preservation techniques",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Patients should receive information about available fertility-preservation approaches before chemotherapy begins."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "Smoking cessation counseling",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Recommended for all patients, particularly those previously irradiated to the head and neck or chest."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "DLBCL",
+   "setting": "first_line",
+   "patient_population": "Limited-stage disease with 0–1 mIPI adverse prognostic factors and no bulky disease.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Assess stage II, serum LDH above normal limits, age > 60, and ECOG ≥ 2 as mIPI adverse prognostic factors.",
+    "Consider tumor bulk separately when selecting treatment.",
+    "For group I, four cycles of R-CHOP are generally sufficient."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "R-CHOP",
+     "evidence_level": "II",
+     "recommendation_grade": "A",
+     "summary": "Use an abbreviated course for non-bulky limited-stage disease with 0–1 adverse prognostic factors.",
+     "key_outcomes": "In FLYER, 592 patients ≤ 60 years with stage I-II disease and no adverse prognostic factors received either four cycles of R-CHOP followed by two doses of rituximab or six cycles of R-CHOP. The study found no differences in 5-year OS, PFS, or EFS, with lower toxicity after four cycles. In LYSA, 334 patients with non-bulky disease received four cycles of R-CHOP-14 for mIPI = 0 or six cycles for mIPI ≥ 1, with or without 40 Gy ISRT; EFS and OS did not differ, and adding radiotherapy provided no benefit.",
+     "duration_cycles": "Four cycles."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Radiotherapy alone",
+     "reason": "It is not an acceptable treatment for limited-stage DLBCL, apart from selected patients with stage I disease whose comorbidities may contraindicate chemotherapy."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [
+    "Discuss available fertility preservation techniques before chemotherapy.",
+    "Obtain an echocardiogram or radionuclide ventriculogram in patients at risk for heart failure when anthracyclines or mediastinal radiotherapy are planned."
+   ],
+   "special_considerations": "Limited-stage disease generally corresponds to Ann Arbor stages I and II within an area potentially amenable to radiation. R-CHOP cycles are repeated at 21-day intervals.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "DLBCL",
+   "setting": "first_line",
+   "patient_population": "Non-bulky limited-stage disease with ≥ 2 mIPI adverse prognostic factors, managed without an interim PET-adapted strategy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Either abbreviated chemoimmunotherapy followed by radiotherapy or a longer course of chemoimmunotherapy is acceptable.",
+    "Choose between additional chemotherapy and radiotherapy according to comorbidities and the anticipated risk of late toxicity."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "R-CHOP × 3 + RT",
+     "evidence_level": "II",
+     "recommendation_grade": "A",
+     "summary": "Give three cycles of R-CHOP followed by 30 Gy ISRT.",
+     "key_outcomes": null,
+     "duration_cycles": "Three cycles followed by radiotherapy."
+    },
+    {
+     "name": "R-CHOP × 6",
+     "evidence_level": "II",
+     "recommendation_grade": "A",
+     "summary": "Six cycles of R-CHOP provide another acceptable conventional approach without planned radiotherapy.",
+     "key_outcomes": null,
+     "duration_cycles": "Six cycles."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Radiotherapy alone",
+     "reason": "Radiotherapy as the only treatment is not acceptable for this limited-stage population."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The guideline identifies stage II, elevated serum LDH, age > 60, and ECOG ≥ 2 as the adverse factors used in mIPI.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "DLBCL",
+   "setting": "first_line",
+   "patient_population": "Non-bulky limited-stage disease with ≥ 2 mIPI adverse prognostic factors and PET3-negative findings during risk-adapted treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "After three cycles of R-CHOP, a negative PET supports completing treatment with one further cycle of the same regimen."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "R-CHOP × 4",
+     "evidence_level": "II",
+     "recommendation_grade": "C",
+     "summary": "For PET3-negative disease, give one additional cycle after the initial three cycles.",
+     "key_outcomes": null,
+     "duration_cycles": "Four cycles in total."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After three cycles of R-CHOP.",
+     "method": "PET",
+     "interpretation": "A negative result directs treatment to one additional cycle of R-CHOP."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "These risk-adapted recommendations are proposed by some authors; head-to-head comparisons with conventional treatment are unavailable at any DLBCL stage.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "DLBCL",
+   "setting": "first_line",
+   "patient_population": "Non-bulky limited-stage disease with ≥ 2 mIPI adverse prognostic factors and PET3-positive findings during risk-adapted treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "After three cycles of R-CHOP, a positive PET supports either three further cycles of the same regimen or radiotherapy.",
+    "Select additional chemotherapy or radiotherapy according to comorbidities and the probability of late toxicity."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "R-CHOP × 6",
+     "evidence_level": "II",
+     "recommendation_grade": "C",
+     "summary": "Continue with three additional cycles when PET remains positive after the initial three cycles.",
+     "key_outcomes": null,
+     "duration_cycles": "Six cycles in total."
+    },
+    {
+     "name": "R-CHOP × 3 + RT",
+     "evidence_level": "II",
+     "recommendation_grade": "C",
+     "summary": "Radiotherapy is an alternative to three additional chemotherapy cycles; the narrative specifies 36–40 Gy of ISR.",
+     "key_outcomes": null,
+     "duration_cycles": "Three cycles followed by radiotherapy."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After three cycles of R-CHOP.",
+     "method": "PET",
+     "interpretation": "A positive result leads to either three additional R-CHOP cycles or radiotherapy."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "The guideline notes that risk-adapted and conventional approaches have not been directly compared at any DLBCL stage.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "DLBCL",
+   "setting": "first_line",
+   "patient_population": "Limited-stage disease with bulky disease, classified as group III.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Manage bulky limited-stage disease using an approach comparable to advanced-stage disease, with a potentially greater role for radiotherapy.",
+    "The formal recommendation describes bulky disease as ≥ 7.5–10 cm; the narrative notes that no consensus cutoff exists and gives a range of 7.5 to 10 cm."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "R-CHOP × 6 + RT",
+     "evidence_level": "2",
+     "recommendation_grade": "A",
+     "summary": "Six cycles of R-CHOP followed by 30–40 Gy ISRT are generally recommended.",
+     "key_outcomes": null,
+     "duration_cycles": "Six cycles followed by radiotherapy."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The formal recommendation uses the notation [2A].",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "DLBCL",
+   "setting": "first_line",
+   "patient_population": "Selected patients with stage I disease and comorbidities that may contraindicate chemotherapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Radiotherapy alone may be used only in this selected stage I population as an exception to the usual requirement for chemoimmunotherapy."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Radiotherapy alone",
+     "evidence_level": null,
+     "summary": "A possible treatment for selected stage I patients unable to receive chemotherapy because of comorbidities.",
+     "conditions_for_use": "Stage I disease with comorbidities that may contraindicate chemotherapy."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "DLBCL",
+   "setting": "first_line",
+   "patient_population": "Patients with advanced-stage disease.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "R-CHOP-21 remains the standard first-line regimen.",
+    "Replacement with Polatuzumab-CHP is a future possibility contingent on approval by Spanish regulatory agencies."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "R-CHOP-21",
+     "evidence_level": "I",
+     "recommendation_grade": "A",
+     "summary": "Use six cycles of R-CHOP administered every 21 days for advanced-stage DLBCL.",
+     "key_outcomes": "In the GELA phase III study of patients > 60 years, 8 cycles of R-CHOP improved survival compared with 8 cycles of CHOP; updated 5-year OS was 45% with CHOP and 58% with R-CHOP (p = 0.0073). In MiNT, patients < 60 years received 6 cycles of CHOP-like or R-CHOP-like treatment; six-year EFS was 55.8% vs. 74.3% (p < 0.0001), respectively.",
+     "duration_cycles": "Six cycles, every 21 days."
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Polatuzumab-CHP",
+     "evidence_level": "I",
+     "summary": "The guideline presents this as a potential future replacement, not as the current standard. In POLARIX, 879 previously untreated patients with intermediate-risk or high-risk DLBCL received 6 cycles of R-CHOP or polatuzumab-R-CHP. Two-year PFS was 76.7% with polatuzumab-R-CHP and 70.2% with R-CHOP, HR 0.73 (95% CI, 0.57–0.95); p = 0.02. OS and toxicity were similar, while more control-arm patients required salvage treatment.",
+     "conditions_for_use": "Future consideration if approved by Spanish regulatory agencies."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Discuss fertility preservation options before chemotherapy.",
+    "Perform an echocardiogram or radionuclide ventriculogram in patients at risk for heart failure if anthracyclines or mediastinal radiotherapy are planned."
+   ],
+   "special_considerations": "Consolidative radiotherapy after immunochemotherapy has no proven value [IVC]. Two randomized comparisons found no survival benefit for R-CHOP-14 over R-CHOP-21. In a French randomized study of patients aged 18–59 with aaIPI 1, R-ACVBP followed by methotrexate, rituximab-ifosfamide-etoposide, and cytarabine achieved 3-year OS of 92% vs. 84% with R-CHOP, but with substantially greater toxicity. A phase II study of DA-EPOCH-R in patients with IPI 3–5 or aaIPI 2–3 reported DFS and OS at 10 years of 47.8% and 63.6%, respectively; however, ALLIANCE/CALGB50303 found greater toxicity and no PFS or OS benefit compared with R-CHOP. GOYA found no PFS difference between R-CHOP and obinutuzumab-CHOP. Randomized studies adding bortezomib, ibrutinib, venetoclax, or lenalidomide to R-CHOP found no statistical differences. POLARIX subgroup findings suggested a potentially larger benefit for the activated B-cell-like subtype, HR 0,4, but require caution because randomization was not stratified by this feature.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "Highgrade B-cell lymphoma with MYC and BCL2 and/or BCL6 rearrangements",
+   "setting": "first_line",
+   "patient_population": "Patients with this rearrangement-defined high-grade B-cell lymphoma.",
+   "biomarker_condition": "MYC and BCL2 and/or BCL6 rearrangements",
+   "decision_rules": [
+    "Consider clinical trial enrollment because outcomes with R-CHOP are particularly poor."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Clinical trials",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Patients with these rearrangements are considered good candidates for clinical trials.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "This entity should not be conflated with DLBCL showing MYC and BCL-2 overexpression without the defining genetic translocations.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "DLBCL",
+   "setting": "maintenance",
+   "patient_population": "Patients treated with R-CHOP.",
+   "biomarker_condition": null,
+   "decision_rules": [],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Several phase III studies of maintenance after R-CHOP using rituximab, enzastaurin, everolimus, or lenalidomide have not demonstrated a survival benefit.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "DLBCL",
+   "setting": "second_line",
+   "patient_population": "Fit patients with first relapse or primary refractory disease who are eligible for high-dose chemotherapy and autologous HCT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Use rituximab-containing salvage chemotherapy.",
+    "Proceed to HDC and autologous HCT in patients with chemosensitive disease.",
+    "CAR-T is not currently recommended for first recurrence, except in patients who do not respond to pre-transplant second-line chemotherapy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "R-DHAP",
+     "evidence_level": "II",
+     "recommendation_grade": "A",
+     "summary": "One recommended second-line salvage regimen before HDC and autologous HCT in responding patients.",
+     "key_outcomes": "R-DHAP and R-ICE appear to have similar salvage outcomes.",
+     "duration_cycles": null
+    },
+    {
+     "name": "R-ICE",
+     "evidence_level": "II",
+     "recommendation_grade": "A",
+     "summary": "One recommended second-line salvage regimen before HDC and autologous HCT in responding patients.",
+     "key_outcomes": "R-ICE and R-DHAP appear to have similar salvage outcomes.",
+     "duration_cycles": null
+    },
+    {
+     "name": "R-GDP",
+     "evidence_level": "II",
+     "recommendation_grade": "A",
+     "summary": "One recommended rituximab-containing salvage regimen before HDC and autologous HCT in responding patients.",
+     "key_outcomes": "LY.12 found efficacy similar to R-DHAP with less toxicity.",
+     "duration_cycles": null
+    },
+    {
+     "name": "R-ESHAP",
+     "evidence_level": "II",
+     "recommendation_grade": "A",
+     "summary": "One recommended salvage regimen before HDC and autologous HCT in responding patients.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "CAR-T",
+     "reason": "Its use for first recurrence is not currently justified [IIC], apart from patients who fail pre-transplant second-line chemotherapy; this position may change."
+    }
+   ],
+   "response_assessment": [
+    {
+     "timepoint": "After three to four cycles of salvage treatment, before HDC.",
+     "method": "FDG-PET",
+     "interpretation": "Evaluate response before proceeding to high-dose treatment."
+    },
+    {
+     "timepoint": "After completion of all therapy.",
+     "method": "FDG-PET",
+     "interpretation": "Assess the final treatment response."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "In phase III studies of primary refractory disease or progression within 12 months of first-line treatment, axicabtagene ciloleucel and lisocabtagene maraleucel outperformed standard salvage chemotherapy followed by HDC, whereas tisagenlecleucel did not show that difference. The guideline suggests that discordance may relate to time to infusion, 29 days with axi vs 52 days with tisa, and permitted bridging treatment in the tisagenlecleucel study. It therefore suggests that second-line CAR-T might be limited to early progression without an immediate treatment requirement, while retaining its stated recommendation against routine second-line use.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "DLBCL",
+   "setting": "salvage",
+   "patient_population": "Selected patients with relapsed or refractory disease and documented CNS involvement.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider a high-dose cytarabine-based salvage regimen when CNS involvement is documented."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "R-ESHAP",
+     "evidence_level": null,
+     "summary": "A high-dose cytarabine-based salvage option that may be considered.",
+     "conditions_for_use": "Selected patients with documented CNS involvement."
+    },
+    {
+     "name": "R-DHAP",
+     "evidence_level": null,
+     "summary": "A high-dose cytarabine-based salvage option that may be considered.",
+     "conditions_for_use": "Selected patients with documented CNS involvement."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After three to four cycles of salvage treatment, before HDC.",
+     "method": "FDG-PET",
+     "interpretation": "Evaluate response to salvage treatment."
+    },
+    {
+     "timepoint": "After completion of all therapy.",
+     "method": "FDG-PET",
+     "interpretation": "Assess the final response."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "High-dose cytarabine-based salvage has not been directly compared with other intensive regimens for r/r DLBCL.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "DLBCL",
+   "setting": "consolidation",
+   "patient_population": "Patients with first relapse or refractory disease who respond to salvage chemotherapy and are fit for high-dose treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Chemosensitive disease after second-line treatment should be consolidated with HDC followed by autologous HCT.",
+    "BEAM is the most frequently used high-dose regimen; randomized evidence establishing superiority of a particular high-dose regimen is unavailable."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "HDC and autologous HCT",
+     "evidence_level": "II",
+     "recommendation_grade": "A",
+     "summary": "Consolidate a response to salvage chemotherapy using high-dose chemotherapy and autologous hematopoietic cell transplantation.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "BEAM",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The most commonly used high-dose regimen consists of carmustine, etoposide, cytarabine, and melphalan.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Before HDC, after three to four cycles of salvage chemotherapy.",
+     "method": "FDG-PET",
+     "interpretation": "Determine response before high-dose consolidation."
+    },
+    {
+     "timepoint": "After completion of all therapy.",
+     "method": "FDG-PET",
+     "interpretation": "Evaluate the final treatment response."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_13",
+   "condition": "DLBCL",
+   "setting": "second_line",
+   "patient_population": "Patients with first relapse or refractory disease who are not suitable for high-dose chemotherapy and autologous HCT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Use conventional second-line chemotherapy when high-dose treatment is unsuitable.",
+    "Prefer clinical trial enrollment when available."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Conventional second-line chemotherapy",
+     "evidence_level": "III",
+     "recommendation_grade": "A",
+     "summary": "Conventional salvage chemotherapy is recommended for patients unable to undergo high-dose treatment.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    },
+    {
+     "name": "Clinical trials",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Enrollment in a clinical trial is preferred for patients ineligible for high-dose treatment and autologous HCT.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "R-DHAP",
+     "evidence_level": null,
+     "summary": "One of the previously described salvage regimens that may be used.",
+     "conditions_for_use": "Patients unsuitable for high-dose treatment and autologous HCT."
+    },
+    {
+     "name": "R-ICE",
+     "evidence_level": null,
+     "summary": "One of the previously described salvage regimens that may be used.",
+     "conditions_for_use": "Patients unsuitable for high-dose treatment and autologous HCT."
+    },
+    {
+     "name": "R-GDP",
+     "evidence_level": null,
+     "summary": "One of the previously described salvage regimens that may be used.",
+     "conditions_for_use": "Patients unsuitable for high-dose treatment and autologous HCT."
+    },
+    {
+     "name": "R-ESHAP",
+     "evidence_level": null,
+     "summary": "One of the previously described salvage regimens that may be used.",
+     "conditions_for_use": "Patients unsuitable for high-dose treatment and autologous HCT."
+    },
+    {
+     "name": "R-GEMOX",
+     "evidence_level": null,
+     "summary": "Another conventional treatment option combines rituximab, gemcitabine, and oxaliplatin.",
+     "conditions_for_use": "Patients unsuitable for high-dose treatment and autologous HCT."
+    },
+    {
+     "name": "polatuzumab-rituximab-bendamustine",
+     "evidence_level": null,
+     "summary": "A newer option combining anti-CD20 treatment with an anti-CD79b mAb, with promising activity even after refractory disease on prior CD20-targeted immunochemotherapy.",
+     "conditions_for_use": "Patients unsuitable for high-dose treatment and autologous HCT."
+    },
+    {
+     "name": "tafasitamab + lenalidomide",
+     "evidence_level": null,
+     "summary": "A newer anti-CD19 mAb-containing option with promising activity, including disease refractory to previous CD20-targeted immunochemotherapy.",
+     "conditions_for_use": "Patients unsuitable for high-dose treatment and autologous HCT."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_14",
+   "condition": "DLBCL",
+   "setting": "third_line_plus",
+   "patient_population": "Patients with good performance status whose disease fails to respond to or relapses after second-line chemotherapy and autologous HCT; the narrative also allows CAR-T after failure of pre-transplant second-line chemotherapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider CAR-T for nonresponse or relapse after HDC.",
+    "Preserved performance status supports CAR-T eligibility."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "CAR-T",
+     "evidence_level": "III",
+     "recommendation_grade": "A",
+     "summary": "Patients with nonresponse or recurrence after HDC may be candidates for CAR-T therapy.",
+     "key_outcomes": "Third-line CAR-T treatment in r/r DLBCL produces objective responses in 50–80%, with long-term survival around 40%.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "Axicabtagene ciloleucel (axi-cel)",
+     "evidence_level": null,
+     "summary": "One of the two anti-CD19 CAR-T products commercially available in Spain for this indication.",
+     "conditions_for_use": "Eligible patients receiving CAR-T for relapsed or refractory disease."
+    },
+    {
+     "name": "tisagenlecleucel (tisa-cel)",
+     "evidence_level": null,
+     "summary": "One of the two anti-CD19 CAR-T products commercially available in Spain for this indication.",
+     "conditions_for_use": "Eligible patients receiving CAR-T for relapsed or refractory disease."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Account for potentially life-threatening neurological toxicity and cytokine release syndrome when considering CAR-T."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_15",
+   "condition": "DLBCL",
+   "setting": "third_line_plus",
+   "patient_population": "Patients with relapse after HDC and CAR-T, or patients who are not candidates for CAR-T.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "There is no established optimal standard after CAR-T failure; clinical trial enrollment is advisable.",
+    "Treatment with bispecific antibodies or other novel agents in clinical trials is highly recommended.",
+    "Other listed systemic treatments may be used after HDC and CAR-T or when CAR-T is unsuitable."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Clinical trials",
+     "evidence_level": "III",
+     "recommendation_grade": "A",
+     "summary": "Strongly favor trials evaluating bispecific antibodies or other new drugs.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "bendamustine-rituximab-polatuzumab",
+     "evidence_level": "III",
+     "summary": "A treatment option for recurrence after HDC and CAR-T or when CAR-T cannot be used.",
+     "conditions_for_use": "Relapse after HDC and CAR-T, or CAR-T ineligibility."
+    },
+    {
+     "name": "tafasitamab-lenalidomide",
+     "evidence_level": "III",
+     "summary": "A treatment option for recurrence after HDC and CAR-T or when CAR-T cannot be used.",
+     "conditions_for_use": "Relapse after HDC and CAR-T, or CAR-T ineligibility."
+    },
+    {
+     "name": "pixantrone",
+     "evidence_level": "III",
+     "summary": "A listed option when disease recurs after HDC and CAR-T or CAR-T is unsuitable.",
+     "conditions_for_use": "Relapse after HDC and CAR-T, or CAR-T ineligibility."
+    },
+    {
+     "name": "Low-dose palliative conventional chemotherapy",
+     "evidence_level": "III",
+     "summary": "Conventional chemotherapy at low doses may be used with palliative intent.",
+     "conditions_for_use": "Relapse after HDC and CAR-T, or CAR-T ineligibility."
+    },
+    {
+     "name": "Allogeneic transplant",
+     "evidence_level": null,
+     "summary": "An experimental alternative rather than an established standard.",
+     "conditions_for_use": "Selected patients after multiple relapses."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "At least 50% of patients with relapse or refractory disease after two or more lines also relapse or remain refractory after CAR-T-cell therapy. Early-phase ongoing trials of anti-CD20/CD3 bispecific mAb, including mosunetuzumab, glofitamab, epcoritamab, and odronextamab, show preliminary promising efficacy and favorable safety in heavily pretreated patients, including those previously treated with CAR-T.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_16",
+   "condition": "DLBCL",
+   "setting": "palliative",
+   "patient_population": "Patients with relapsed or refractory disease who are not candidates for combined treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Use single-agent treatment or palliative radiotherapy when combination treatment is unsuitable.",
+    "The listed single agents have poor response rates but may provide symptomatic benefit."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "pixantrone",
+     "evidence_level": null,
+     "summary": "A single-agent option for palliation when combined treatment cannot be given.",
+     "conditions_for_use": "Ineligibility for combined treatment."
+    },
+    {
+     "name": "rituximab",
+     "evidence_level": null,
+     "summary": "A single-agent option for palliation when combined treatment cannot be given.",
+     "conditions_for_use": "Ineligibility for combined treatment."
+    },
+    {
+     "name": "gemcitabine",
+     "evidence_level": null,
+     "summary": "A single-agent option for palliation when combined treatment cannot be given.",
+     "conditions_for_use": "Ineligibility for combined treatment."
+    },
+    {
+     "name": "oxaliplatin",
+     "evidence_level": null,
+     "summary": "A single-agent option for palliation when combined treatment cannot be given.",
+     "conditions_for_use": "Ineligibility for combined treatment."
+    },
+    {
+     "name": "Palliative radiotherapy",
+     "evidence_level": null,
+     "summary": "A local palliative treatment option when combined systemic treatment is unsuitable.",
+     "conditions_for_use": "Ineligibility for combined treatment."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document reports response rates of < 20% for the listed monotherapy options collectively, while noting possible symptomatic benefit.",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1. Lugano classification: revised staging of primary nodal lymphomas",
+   "source_heading": "Staging and risk assessment",
+   "data": {
+    "columns": [
+     "Stage",
+     "Disease distribution",
+     "Extranodal involvement"
+    ],
+    "rows": [
+     [
+      "I",
+      "A single lymph node or adjacent nodal group",
+      "An isolated extranodal lesion without involved lymph nodes"
+     ],
+     [
+      "II",
+      "At least two nodal groups located on the same side of the diaphragm",
+      "Nodal disease meeting stage I or II criteria with localized extension into adjacent extranodal tissue"
+     ],
+     [
+      "II bulky*",
+      "Stage II nodal distribution accompanied by bulky disease",
+      "Not applicable to this stage"
+     ],
+     [
+      "III",
+      "Nodal disease on both sides of the diaphragm, or nodes above the diaphragm together with splenic involvement",
+      "Not applicable to this stage"
+     ],
+     [
+      "IV",
+      "Additional extranodal disease that is not contiguous with the nodal involvement",
+      "Not applicable to this stage"
+     ]
+    ]
+   },
+   "description": "Positron emission tomography–computed tomography establishes disease extent. The tonsils, Waldeyer’s ring, and spleen count as nodal sites. For stage II bulky disease, histology and prognostic factors may determine whether treatment follows a limited-stage or advanced-stage approach. The A and B suffixes are no longer used.",
+   "summary": "Defines stages I, II, II bulky, III, and IV using nodal distribution and extranodal extension. It provides the anatomical framework for staging primary nodal lymphomas.",
+   "clinical_relevance": "Disease stage informs prognosis and the choice between limited-stage and advanced-stage treatment strategies; stage II bulky disease requires additional clinical consideration."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Table 2. International Prognostic Index: adverse factors and risk categories",
+   "source_heading": "Staging and risk assessment",
+   "data": {
+    "columns": [
+     "Adverse prognostic factors",
+     "Risk category"
+    ],
+    "rows": [
+     [
+      "Age > 60",
+      null
+     ],
+     [
+      "Serum LDH > normal",
+      "Low-risk: 0–1"
+     ],
+     [
+      "ECOG ≥ 2",
+      "Low-intermediate: 2"
+     ],
+     [
+      "Stage III-IV",
+      "High-intermediate: 3"
+     ],
+     [
+      "Extranodal disease involving > 1 site",
+      "High: 4–5"
+     ]
+    ]
+   },
+   "description": "The columns independently list adverse factors and categories based on the total number of factors; their horizontal alignment does not pair an individual factor with a particular risk category. The accompanying discussion reports three-year OS of 91, 81, 65, and 59 percent for the Low, Low-intermediate, High-intermediate, and High-risk groups, respectively, among patients receiving CHOP or CHOP-like chemotherapy plus rituximab.",
+   "summary": "Lists the five adverse variables used by the International Prognostic Index and the corresponding risk categories. The index refines prognostic assessment beyond anatomical stage alone.",
+   "clinical_relevance": "The guideline recommends the original International Prognostic Index (IPI) to assess the risk of treatment failure [IA]."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "algorithm",
+   "title": "Treatment decision pathway for newly diagnosed DLBCL",
+   "source_heading": "Treatment algorithm for newly diagnosed DLBCL",
+   "data": null,
+   "description": "Step 1: Distinguish limited-stage disease, generally Ann Arbor stages I and II, from advanced-stage disease. For limited-stage disease, assess bulky status and mIPI adverse factors: stage II, serum LDH above normal limits, age > 60, and ECOG ≥ 2. Step 2: For non-bulky disease with 0–1 adverse prognostic factors, use R-CHOP × 4 [IIA]. Step 3: For non-bulky disease with ≥ 2 adverse prognostic factors, conventional options are R-CHOP × 3 followed by 30 Gy ISRT or R-CHOP × 6 [IIA]. Alternatively, a risk-adapted approach may be used [IIC]: after three cycles of R-CHOP, PET3-negative disease receives one additional cycle; PET3-positive disease receives either three additional cycles or 36–40 Gy of ISR. The choice between additional chemotherapy and radiotherapy should reflect comorbidities and the likelihood of long-term toxicity. Step 4: For bulky disease (≥ 7.5–10 cm), the recommendation is R-CHOP × 6 + RT [2A]; the accompanying discussion generally recommends 30–40 Gy ISRT after six cycles of R-CHOP. Step 5: For advanced-stage disease, six cycles of R-CHOP-21 remain standard [IA]. Replacement with Polatuzumab-CHP is identified as a future possibility conditional on approval by Spanish regulatory agencies. The benefit of consolidative radiation therapy after immunochemotherapy remains unproved [IVC].",
+   "summary": "Organizes initial DLBCL treatment by disease extent, bulky status, mIPI adverse factors, and interim PET findings. It includes conventional and PET-adapted approaches for limited-stage disease and the standard advanced-stage regimen.",
+   "clinical_relevance": "These branches guide the number of R-CHOP cycles and the use of radiotherapy while retaining the guideline’s distinctions between established treatment and conditional future options."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "algorithm",
+   "title": "Treatment decision pathway for R/R DLBCL",
+   "source_heading": "Treatment algorithm for R/R DLBCL",
+   "data": null,
+   "description": "Step 1: At first relapse or primary refractoriness, assess fitness for intensive salvage treatment and autologous HCT. Fit patients should receive second-line chemotherapy, followed by HDC when disease is chemosensitive [IIA]. Salvage options include R-DHAP, R-ICE, R-GDP, and R-ESHAP; responsive patients proceed to HDC and autologous HCT. BEAM is the most frequently used high-dose regimen. Step 2: Evaluate response using FDG-PET after three to four salvage cycles, before HDC, and again after all treatment is completed. In selected patients with documented CNS involvement, high-dose cytarabine-based salvage regimens such as R-ESHAP or R-DHAP may be considered; direct comparisons against other intensive salvage regimens are lacking. Step 3: Patients unsuitable for high-dose chemotherapy should receive conventional second-line chemotherapy [IIIA]; options discussed include the salvage regimens above or R-GEMOX, with clinical-trial participation preferred. Additional options described are polatuzumab-rituximab-bendamustine and tafasitamab + lenalidomide. Step 4: CAR-T therapy is not currently recommended routinely at first recurrence [IIC]. The discussion allows an exception for patients who do not respond to pre-transplant second-line chemotherapy. Patients with nonresponse or relapse after HDC may be candidates for CAR-T therapy [IIIA], provided performance status remains good. Step 5: After HDC and CAR-T therapy, or when CAR-T is unsuitable, options include bendamustine-rituximab-polatuzumab, tafasitamab-lenalidomide, pixantrone, or low-dose palliative conventional chemotherapy. Clinical trials of bispecific antibodies or other new agents are strongly recommended [IIIA]. Following CAR-T failure, no optimal standard is established. Allogeneic transplant is an experimental option only for selected patients after multiple relapses. Patients unable to receive combination treatment may receive single-agent therapy or palliative radiotherapy.",
+   "summary": "Structures treatment of relapsed or refractory DLBCL around fitness for intensive therapy, chemosensitivity, and previous HDC or CAR-T exposure. It incorporates salvage chemotherapy, autologous HCT, later-line CAR-T, and options for patients unable to receive these treatments.",
+   "clinical_relevance": "The pathway separates transplant-eligible patients from those requiring conventional or palliative approaches and preserves the guideline’s restrictions on second-line CAR-T use."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "Diffuse large B-cell lymphoma is the commonest histological form of NHL and serves as a model for treating aggressive lymphomas. Diagnosis should be established through an excisional or incisional lymph node biopsy assessed by an experienced hematopathologist. R-CHOP continues to be the first-line standard Twenty years after its introduction. Increasing chemotherapy dose intensity, changing monoclonal antibodies, or adding immunomodulators or targeted agents has not significantly improved clinical outcomes. In contrast, management of recurrent or progressive disease is changing rapidly. CART cells, polatuzumab vedotin, tafasitamab, and CD20/ CD3 bispecific antibodies are altering outcomes after relapse and are expected to challenge R-CHOP as the reference treatment for newly diagnosed disease."
+  },
+  {
+   "heading": "Methodology",
+   "content": "The guideline draws on relevant published research and consensus among ten oncologists specializing in lymphoma treatment from GOTEL (Oncology Group for the Treatment and Study of Lymphomas) and SEOM (Spanish Society of Medical Oncology). Evidence levels and recommendation grades were assigned using the Infectious Diseases Society of America-US Public Health Service Grading System for Ranking Recommendations in Clinical Guidelines."
+  },
+  {
+   "heading": "Incidence and epidemiology",
+   "content": "In Spain, non-Hodgkin’s lymphoma (NHL) ranks seventh among tumors in men and eighth in women. As elsewhere in Westernized countries, its incidence rose by 6% per year between 1975 and 1995 for reasons that remain unknown, and has subsequently stayed stable. DLBCL is the most common NHL histological subtype in this setting, accounting for 30%, followed by follicular lymphoma and marginal cell lymphoma. It exemplifies aggressive lymphoma. Spain had an estimated 6,933 newly diagnosed DLBCL cases in 2021, corresponding to a crude incidence rate of 5.53 cases/100,000 inhabitants/ year. Median age at diagnosis was 68 years. As with most hematological malignancies, men were affected more often, with a sex ratio 1.37. Unpublished REDECAN data place five-year relative survival for DLBCL in Spain during 2002–2013 at 55.6%."
+  },
+  {
+   "heading": "Diagnosis, pathology, and molecular biology",
+   "content": "Lymphoma diagnosis requires integrated interpretation of histological, immunophenotypic, cytogenetic, and molecular findings in the patient's clinical context. Other disorders producing lymphadenopathy and comparable pathological findings must be considered in the differential diagnosis of DLBCL. The usual presentation is an enlarging mass in a lymph node region or symptoms caused by infiltration of extralymphatic organs. Onethird of patients experience systemic B symptoms, including fever, weight loss, and sweats; 40% have extranodal involvement. A lymph node is generally the preferred diagnostic specimen when available. Both fresh and formalin-fixed tissue should be provided for review by an experienced hematopathologist. Extranodal tissue can establish the diagnosis when nodal disease is not identified. Suspected aggressive NHL warrants urgent tissue sampling, ideally before steroids are started. Excisional or incisional lymph node biopsy is recommended for diagnosing DLBCL. Core needle biopsy is suboptimal but may be used in particular clinical situations. Fine-needle aspiration alone is unsuitable for an initial lymphoma diagnosis, although it may be adequate to establish recurrence. In addition to morphological classification, the pathological assessment must incorporate immunohistochemistry (IHC), flow cytometry, fluorescent in situ hybridization (FISH), and molecular testing. The recognized morphological subtypes are centroblastic, immunoblastic, and anaplastic, but agreement between pathologists is poor and their clinical importance is limited. The core diagnostic IHC panel comprises CD20, CD3, CD5, CD10, CD45, BCL2, BCL6, Ki-67, IRF4/MUM1, and MYC. Classification may additionally require CD30, HHV-8, and EBV. Gene expression profiling (GEP) identifies three biological groups reflecting normal B-cell developmental stages, or cell of origin (COO): germinal center B-cell-like (GCB) (56%), activated B-cell-like (ABC) (32%), and type 3 (11%). Retrospective studies found significantly better outcomes in GCB than ABC, but prospective studies did not identify significant survival differences. COO by itself does not account for clinical heterogeneity, and up to 20% of DLBCL cannot be assigned using this genetic signature. Hans’ immunohistochemical algorithm uses CD10, BCL6, and IRF4/MUM1 to distinguish COO more rapidly and economically. However, it does not capture the entire ABC subgroup, and evidence is insufficient to support its use in treatment selection. Genomic sequencing platforms identify groups with distinct genetic signatures associated with treatment outcomes. These models also leave some cases unclassified and are not currently available for routine clinical practice. FISH is needed in aggressive B-cell lymphomas to identify MYC and BCL2/BCL6 translocations. These alterations define the entity termed “Highgrade B-cell lymphoma with MYC and BCL2 and/or BCL6 rearrangements” in the latest WHO classification, which usually belongs to GCB. Outcomes with R-CHOP are particularly poor in this population, making clinical trial participation appropriate. DLBCL with MYC and BCL-2 overexpression, termed double expressor, tends to fall within ABC and must be distinguished from double-hit or triple-hit (DH/TH) high grade lymphomas, which have genetic translocations."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "For DLBCL diagnosis, the preferred approach is excisional/incisional biopsy of an involved lymph node or affected extranodal site. [IA] Classification according to the standard WHO system requires integration of clinical findings with histopathological, immunohistochemical, and cytogenetic/molecular assessment. The basic IHC panel comprises CD20, CD3, CD5, CD10, CD45, BCL2, BCL6, Ki-67, IRF4/MUM1, and MYC. [IA] An immunophenotyping algorithm, such as Hans, is required to determine COO, but current clinical evidence is insufficient to use COO to select treatment outside a clinical trial. GEP is not considered a standard diagnostic investigation in routine DLBCL practice. [IIB] Tissue expressing MYC, BCL2, or BCL6 on IHC should undergo FISH testing for MYC, BCL2, and BCL6 rearrangements. [IIA] NGS cannot be recommended for routine practice because prospective studies have not shown improved outcomes from targeted treatment selected on this basis. [IVC]"
+  },
+  {
+   "heading": "Staging and risk assessment",
+   "content": "Initial staging should encompass a full medical history, examination, laboratory evaluation, and imaging in accordance with the Recommendations for Initial Evaluation, Staging, and Response Assessment of Hodgkin and Non-Hodgkin Lymphoma of The Lugano Classification. History-taking should specifically address B symptoms—fever, profuse night sweats, and loss of more than 10% of body weight the last 6 months—together with symptoms or signs suggesting extralymphatic disease and ECOG performance status. Examination should be comprehensive, with particular attention to peripheral lymph node regions, Waldeyer’s ring, and the skin. Routine testing should include a complete blood count, electrolytes, renal and hepatic function, serum LDH and beta-2-microglobulin for prognostic assessment, and hepatitis B, hepatitis C, and HIV serology. PET-CT with iodinated contrast is the preferred imaging investigation for staging aggressive lymphomas and provides the baseline for response assessment. Routine bone marrow biopsy is not recommended because PET-CT can detect marrow involvement in DLBCL. Cerebrospinal fluid cytology is indicated for patients at risk of CNS disease, including those with High-risk IPI, kidney or adrenal involvement, or primary testicular and breast DLBCL. Patients at risk of heart failure should have an echocardiogram or radionuclide ventriculogram when anthracyclines or mediastinal radiotherapy are planned. Patients should receive information about possible fertility preservation techniques before chemotherapy begins. Staging uses the Lugano modification of the Ann Arbor classification. Table 1 describes the revised stages for primary nodal lymphomas, including nodal distribution and extranodal status. The A and B suffixes are no longer used. The threshold defining bulky disease remains unsettled and ranges from 7.5 to 10 cm. Disease extent is established using positron emission tomography–computed tomography; tonsils, Waldeyer’s ring, and spleen count as nodal tissue. Whether stage II bulky disease is managed as limited or advanced disease can depend on histology and prognostic factors. The International Prognostic Index (IPI) combines five variables, including stage, and predicts prognosis more accurately than stage alone. Table 2 presents its adverse factors and risk categories. Although developed before rituximab, the original IPI has been validated in patients receiving chemotherapy with rituximab. In a cited study of CHOP or CHOP-like chemotherapy plus rituximab, three-year OS (overall survival) was 91, 81, 65, and 59 percent in the Low, Low-intermediate, High-intermediate, and High-risk groups, respectively. Limited-stage DLBCL has a markedly better prognosis, and a modified IPI is used for this subgroup."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "Initial assessment and staging should follow the Lugano Classification, which recommends PET-CT for both staging and response evaluation. [IA] Bone marrow biopsy should not be performed routinely. [IIA] Risk of treatment failure should be assessed with the original International Prognostic Index (IPI). [IA]"
+  },
+  {
+   "heading": "Treatment of early‑stage",
+   "content": "Limited-stage DLBCL generally refers to Ann Arbor stages I and II, usually involving anatomy that could fit within a radiation field. Standard management is R-CHOP, comprising rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone, either alone or with involved-site radiation therapy (ISRT). Radiotherapy alone is unacceptable except in selected patients with stage I disease and comorbidities that may contraindicate chemotherapy. Treatment selection can be guided by mIPI, the stage-modified version of IPI. Its adverse factors follow those reported by Shipp et al., but stage II replaces stages III-IV as the adverse stage criterion. The factors are Stage II, serum LDH above normal limits, Age > 60, and ECOG ≥ 2. Bulky status must also be considered, with a tumor > 7.5 or 10 cm used to define bulky disease. Stage I without adverse prognostic factors has a 5-year median survival > 90%. Stages I and II with an adverse prognostic factor have a 5-year OS of 70%. In bulky disease, OS falls to 50% at 5 years, resembling advanced-stage outcomes. For practical treatment decisions, Group I comprises non-bulky disease with 0–1 adverse prognostic factors; Group II comprises non-bulky disease with ≥ 2 adverse prognostic factors; and Group III comprises bulky disease. Four cycles of R-CHOP are usually adequate for Group I. Two trials support this approach. The phase 3 non-inferiority FLYER trial enrolled 592 patients ≤ 60 years with stage I-II DLBCL and no adverse prognostic factors. It compared Four cycles of R-CHOP followed by two doses of rituximab alone with six cycles of R-CHOP. No differences were found in 5-year OS, progression-free survival (PFS), or eventfree survival (EFS), while the four-cycle approach caused less toxicity. In LYSA, 334 patients without bulky disease received four cycles of R-CHOP-14 when mIPI = 0 or six cycles when mIPI ≥ 1, with or without 40 Gy ISRT. There were no detected differences in EFS or OS, and adding radiotherapy provided no benefit. Group II can be managed using either a conventional or an interval PET-based risk-adapted approach. Without risk adaptation, acceptable options are three cycles of R-CHOP followed by 30 Gy ISRT or six cycles of R-CHOP. There are no head-to-head studies comparing risk-adapted and conventional treatment at any DLBCL stage. Nevertheless, some authors propose one additional R-CHOP cycle when PET is negative after three cycles, or either three additional cycles or 36–40 Gy of ISR when PET remains positive after three cycles. The choice between additional chemotherapy and radiotherapy should account for individual comorbidities and the likelihood of long-term toxicity. Bulky disease, designated group 3, should be approached like advanced disease, although radiotherapy may have greater importance in this setting. The generally recommended strategy is six cycles of R-CHOP followed by 30–40 Gy ISRT."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "For 0–1 mIPI adverse prognostic factors, use R-CHOP × 4. [IIA] For ≥ 2 mIPI adverse prognostic factors, conventional options are R-CHOP × 3 + RT or R-CHOP × 6. [IIA] A risk-adapted approach is another option [IIC]: use R-CHOP × 4 for PET3-negative disease, and R-CHOP × 6 or R-CHOP × 3 + RT for PET3-positive disease. For bulky disease (≥ 7.5–10 cm), use R-CHOP × 6 + RT. [2A]"
+  },
+  {
+   "heading": "Treatment of advanced‑stage",
+   "content": "Approximately 70% of patients present with advanced-stage disease. First-line standard care remains R-CHOP every 21 days (R-CHOP-21). This standard derives from the GELA phase III study, in which 8 cycles of R-CHOP significantly improved survival over 8 cycles of CHOP in patients > 60 years of age. Later updates confirmed the survival advantage: 5-year OS was 45% with CHOP and 58% with R-CHOP (p = 0.0073). MiNT randomized patients < 60 years to 6 cycles of CHOP-like or 6 cycles of R-CHOP-like treatment; six-year EFS was 55.8% vs. 74.3% (p < 0.0001), respectively. RICOVER-60 showed significantly better survival with R-CHOP every 14 days (R-CHOP-14) than with CHOP-14. However, two subsequent large randomized comparisons of R-CHOP-21 and R-CHOP-14 found no survival benefit. Several studies have explored increased chemotherapy dose intensity. In a French randomized study enrolling patients aged 18–59 with an age-adjusted IPI score (aaIPI) 1, dose-intensive R-ACVBP combined rituximab with doxorubicin, cyclophosphamide, vindesine, bleomycin, and prednisone, followed by consolidation with methotrexate, rituximab-ifosfamide-etoposide, and cytarabine. This was the only regimen to show a survival advantage over R-CHOP: 3-year OS was 92% vs. 84%, at the cost of much greater toxicity. A phase II study treated high-risk patients, defined by IPI 3–5 or aaIPI 2–3, with DA-EPOCH-R, an adjusted-dose combination of etoposide-prednisone-vincristine-cyclophosphamide-doxorubicin-rituximab. DFS and OS at 10 years were 47.8% and 63.6%, respectively. In contrast, the randomized ALLIANCE/CALGB50303 comparison found more toxicity with DA-EPOCH-R than R-CHOP and no benefit in PFS or OS. Substituting the monoclonal antibody accompanying CHOP has also been examined. The randomized phase III GOYA study found no PFS difference between R-CHOP and obinutuzumab-CHOP. Polatuzumab consists of an anti-CD79b antibody linked to the anti-tubulin agent monomethyl auristatin. The randomized phase III POLARIX trial enrolled 879 previously untreated patients with intermediate-risk or high-risk DLBCL and assigned them to 6 cycles of R-CHOP or polatuzumab-R-CHP. Two-year PFS was 76.7% with the experimental regimen and 70.2% in the control arm, HR 0.73 (95% CI, 0.57–0.95); p = 0.02. OS was similar, but more control-arm patients needed salvage treatment. Toxicity was comparable. Subgroup analysis suggested potentially greater benefit in activated B-cell-like disease, with a HR of 0,4, but this finding requires caution because randomization was not stratified by that characteristic. Randomized studies adding bortezomib, ibrutinib, venetoclax, or lenalidomide to R-CHOP did not yield statistical differences. Several phase III trials likewise failed to demonstrate a survival benefit from post-RCHOP maintenance with rituximab, enzastaurin, everolimus, or lenalidomide."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "Six cycles of R-CHOP-21 remain standard care for advanced-stage DLBCL. Replacement with Polatuzumab-CHP may be considered in the future if Spanish regulatory agencies approve that combination. [IA] A benefit from consolidative radiation therapy after immunochemotherapy has not been established. [IVC]"
+  },
+  {
+   "heading": "Treatment algorithm for newly diagnosed DLBCL",
+   "content": "The algorithm addresses treatment of newly diagnosed DLBCL. R-CHOP cycles are repeated at 21-day intervals, and PET3 denotes PET performed after the third chemotherapy cycle."
+  },
+  {
+   "heading": "Treatment of refractory‑relapsed disease",
+   "content": "Initial treatment fails to produce a response in 10–15% of patients, who have primary refractory disease, while 20–30% relapse after a complete response. Recommended salvage treatment combines rituximab with chemotherapy, using R-DHAP, R-ICE, R-GDP, or R-ESHAP, followed in responding patients by high-dose chemotherapy (HDC) and autologous hematopoietic cell transplantation (HCT). R-DHAP, comprising rituximab, cisplatin, cytarabine, and dexamethasone, and R-ICE, comprising rituximab, ifosfamide, carboplatin, and etoposide, appear to produce similar salvage outcomes. In LY.12, R-GDP, comprising rituximab, cisplatin, gemcitabine, and dexamethasone, had similar efficacy but lower toxicity than R-DHAP. High-dose cytarabine-based salvage with R-ESHAP or R-DHAP can be considered in selected patients with documented CNS disease. However, no studies have directly compared these approaches with other intensive salvage regimens in r/r DLBCL. BEAM, comprising carmustine, etoposide, cytarabine, and melphalan, is the most frequently used high-dose regimen, without randomized evidence establishing superiority of a particular regimen. FDG-PET response assessment should be performed after three to four salvage cycles, before HDC, and again after all treatment is completed. Comparisons of second-line CAR-T with salvage chemotherapy followed by HDC have produced inconsistent results. Three published phase III studies enrolled primary refractory disease or DLBCL progressing within 12 months of first-line treatment. Axicabtagene ciloleucel and lisocabtagene maraleucel produced better results than HDC, whereas tisagenlecleucel did not show such differences relative to HDC. Potential explanations include differences in time to CAR-T infusion, 29 days with axi vs 52 days with tisa, and permission for bridging therapy in the tisagenlecleucel trial. Bridging therapy may have allowed enrollment of patients with clinically more aggressive disease and poorer prognosis. Second-line CART therefore appears potentially restricted to early progression without an immediate treatment requirement. At the time of the guideline, second-line CAR-T cannot be recommended except for patients who do not respond to pre-transplant second-line chemotherapy. Patients unsuitable for high-dose therapy and autologous HCT may receive the same salvage regimens or alternatives such as R-GEMOX, comprising rituximab, gemcitabine, and oxaliplatin. Clinical trial enrollment is preferred. Newer options include anti-CD20 combined with anti-CD79b mAbs as polatuzumab-rituximab-bendamustine, and anti-CD19 mAb combinations such as tafasitamab + lenalidomide. These have shown promising activity even after disease refractory to CD20-targeted immunochemotherapy. Patients with relapse or nonresponse after second-line chemotherapy and autologous HCT are candidates for CAR-T if performance status remains good. In third-line r/r DLBCL, CAR-T produces objective responses in 50–80% and long-term survival around 40%. Neurological toxicity and cytokine release syndrome can be life-threatening and must be considered. Axicabtagene ciloleucel (axi-cel) and tisagenlecleucel (tisa-cel) are the two commercially available anti-CD19 CAR-T products for this indication in Spain. At least 50% of patients with relapse or refractoriness after two or more treatment lines also fail to respond to CAR-T-cell therapy or relapse afterward. No optimal standard treatment exists for this population, so trial enrollment is advisable. Preliminary findings from ongoing early phase trials of anti-CD20/ CD3 bispecific mAb—mosunetuzumab, glofitamab, epcoritamab, and odronextamab—suggest promising efficacy and a favorable safety profile in heavily pretreated r/r DLBCL, including after prior CART-cell treatment. Given the activity of newer drugs such as bispecific antibodies, polatuzumab vedotin, and tafasitamab, allogeneic transplant is currently only an experimental option for selected patients after multiple relapses. Patients unable to receive combined treatment may receive pixantrone, rituximab, gemcitabine, oxaliplatin, or other single agents. Response rates are poor (< 20%), although some symptomatic benefit occurs. Palliative radiotherapy is another option."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "A fit patient with first relapse or refractory DLBCL should receive second-line chemotherapy, followed by HDC if the disease is chemosensitive. [IIA] Patients with first r/r DLBCL who cannot receive high-dose chemotherapy should receive conventional second-line chemotherapy. [IIIA] CAR-T in first recurrence is not currently justified, although this recommendation may change in the near future. [IIC] Patients with nonresponse or relapse after HDC may be candidates for CAR-T. [IIIA] After recurrence following HDC and CAR-T, or when CAR-T is unsuitable, options include bendamustine-rituximab-polatuzumab, tafasitamab-lenalidomide, pixantrone, or low-dose palliative conventional chemotherapy. Participation in trials of bispecific antibodies or other new drugs is highly recommended. [IIIA]"
+  },
+  {
+   "heading": "Follow‑up, long‑term implications, and survivorship",
+   "content": "After a complete response to first-line treatment, follow-up should rely mainly on history and clinical examination. Periodic blood testing is also recommended and may assist when relapse is suspected or when evaluating late treatment toxicity. Routine imaging, including CT, has not been shown to improve survival in asymptomatic patients, although many oncology and hematology teams perform it during the first two or three years. Breast MRI may be considered beginning 8–10 years after mediastinal radiotherapy in women, particularly when irradiation occurred before the age of 25. Modern radiotherapy using smaller ISRT fields appears to carry a lower risk of radiation-induced breast cancer. Smoking cessation counseling is important for every patient, especially after irradiation of the head and neck or chest."
+  },
+  {
+   "heading": "Recommendations",
+   "content": "Take a history and perform a clinical examination every three months during the first year, every 6 months during the second and third years, and annually afterward. [IVA] Obtain blood tests, including complete blood count, LDH, and ESR, every 6 months for the first two years and yearly thereafter. [IVA] Do not perform routine imaging without clinical suspicion of recurrence. [IIB] Consider annual breast MRI in women who received thoracic radiotherapy, beginning at 8 years post-treatment. [IVB] Provide smoking cessation advice. [IVA]"
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

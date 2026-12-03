@@ -1,0 +1,2327 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "EORTC cutaneous lymphoma tumour group recommendations on radiotherapy for cutaneous lymphomas",
+  "organization": "European Organization for Research and Treatment of Cancer (EORTC) cutaneous lymphoma tumour group",
+  "doi": null,
+  "authors": [
+   {
+    "name": "Khaled Elsayad",
+    "role": "Corresponding author; initial manuscript preparation, visualization, methodology development, data curation, and conceptual development",
+    "affiliation": "Radiation Oncology, University Hospital of Münster, Münster, Germany; Department of Radiation Oncology, UKGM Marburg, Marburg, Germany; Marburg Ion-Beam Therapy Center (MIT), Department of Radiation Oncology, UKGM Marburg, Marburg, Germany; University Cancer Center (UCT) Frankfurt-Marburg, Marburg, Frankfurt, Germany"
+   },
+   {
+    "name": "Emmanuella Guenova",
+    "role": "Manuscript revision, validation, project coordination, methodology development, and conceptual development",
+    "affiliation": "Department of Dermatology, Lausanne University Hospital and University of Lausanne, Lausanne, Switzerland; University Institute and Clinic for Immunodermatology, Medical Faculty, Johannes Kepler University, Linz, Austria"
+   },
+   {
+    "name": "Chalid Assaf",
+    "role": "Manuscript revision and conceptual development",
+    "affiliation": "Institute for Molecular Medicine, Medical School Hamburg, University of Applied Sciences and Medical University, Hamburg, Germany; Department of Dermatology, HELIOS Klinikum Krefeld, Krefeld, Germany, Medical School Hamburg, University of Applied Sciences and Medical University, Hamburg, Germany"
+   },
+   {
+    "name": "Jan P. Nicolay",
+    "role": "Initial manuscript preparation, validation, and conceptual development",
+    "affiliation": "Department of Dermatology, Venereology and Allergology, University Medical Center Mannheim, Mannheim, Germany"
+   },
+   {
+    "name": "Franz Trautinger",
+    "role": "Manuscript revision, validation, and conceptual development",
+    "affiliation": "Department of Dermatology and Venereology, University Hospital of St. Pölten, Karl Landsteiner University of Health Sciences, St. Pölten, Austria"
+   },
+   {
+    "name": "Rudolf Stadler",
+    "role": "Manuscript revision, validation, supervision, and conceptual development",
+    "affiliation": "Department of Dermatology, Johannes Wesling Medical Centre, University of Bochum, Minden, Germany"
+   },
+   {
+    "name": "Cora Waldstein",
+    "role": "Manuscript revision, validation, methodology development, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, Comprehensive Cancer Center, Medical University Vienna, Austria"
+   },
+   {
+    "name": "Tom Boterberg",
+    "role": "Manuscript revision, methodology development, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, Ghent University Hospital, Belgium"
+   },
+   {
+    "name": "Paul Meijnders",
+    "role": "Manuscript revision, validation, methodology development, and conceptual development",
+    "affiliation": "Iridium Netwerk, University of Antwerp, Antwerp, Belgium"
+   },
+   {
+    "name": "Youlia Kirova",
+    "role": "Manuscript revision, methodology development, data curation, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, Institut Curie, Hopital de Paris, France"
+   },
+   {
+    "name": "Gabor Dobos",
+    "role": "Manuscript revision, supervision, and conceptual development",
+    "affiliation": "Department of Dermatology, Charite - Universitaetsmedizin Berlin - Campus Mitte, Germany"
+   },
+   {
+    "name": "Victor Duque-Santana",
+    "role": "Manuscript revision, validation, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, Quironsalud Madrid University Hospital, Madrid, Spain; Universidad Europea de Madrid, Faculty of Biomedical and Health Sciences, Spain"
+   },
+   {
+    "name": "Elena Riggenbach",
+    "role": "Manuscript revision, validation, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, Inselspital, Bern University Hospital, University of Bern, Bern, Switzerland"
+   },
+   {
+    "name": "Wael Elsheshtawy",
+    "role": "Manuscript revision, validation, supervision, and conceptual development",
+    "affiliation": "Department of Clinical Oncology, Al Azhar University, Cairo, Egypt"
+   },
+   {
+    "name": "Anne Niezink",
+    "role": "Manuscript revision, validation, supervision, data curation, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, University Medical Center Groningen, the Netherlands"
+   },
+   {
+    "name": "Evangelia Papadavid",
+    "role": "Manuscript revision, validation, provision of resources, project coordination, methodology development, and conceptual development",
+    "affiliation": "National and Kapodistrian University of Athens, 2nd Department of Dermatology and Venereology, Attikon General Hospital, University of Athens, Chaidari, Greece"
+   },
+   {
+    "name": "Julia Scarisbrick",
+    "role": "Manuscript revision, validation, provision of resources, methodology development, and conceptual development",
+    "affiliation": "Department of Dermatology, University Hospital Birmingham, Birmingham, UK"
+   },
+   {
+    "name": "Maarten Vermeer",
+    "role": "Manuscript revision, validation, and conceptual development",
+    "affiliation": "Department of Dermatology, Leiden University Medical Center, the Netherlands"
+   },
+   {
+    "name": "Karen J. Neelis",
+    "role": "Manuscript revision, methodology development, data curation, and conceptual development",
+    "affiliation": "Department of radiotherapy, Leiden University Medical Center, the Netherlands"
+   },
+   {
+    "name": "Martine Bagot",
+    "role": "Manuscript revision, validation, supervision, and methodology development",
+    "affiliation": "Department of Dermatology, Hopital Saint Louis, Université Paris Cité, INSERM U976, Paris, France"
+   },
+   {
+    "name": "Maxime Battistella",
+    "role": "Manuscript revision, validation, and conceptual development",
+    "affiliation": "APHP Department of Pathology, INSERM U976, University Paris Cité, Saint-Louis University Hospital, Paris, France"
+   },
+   {
+    "name": "Pietro Quaglino",
+    "role": "Manuscript revision, methodology development, and conceptual development",
+    "affiliation": "Department of Medical Sciences, Section of Dermatology, University of Turin, Turin, Italy"
+   },
+   {
+    "name": "Robert Knobler",
+    "role": "Manuscript revision, validation, supervision, methodology development, and conceptual development",
+    "affiliation": "Department of Dermatology, Medical University of Vienna, Vienna, Austria"
+   },
+   {
+    "name": "Werner Kempf",
+    "role": "Manuscript revision, supervision, and conceptual development",
+    "affiliation": "Kempf und Pfaltz Histologische Diagnostik, Affolternstrasse 56, CH-8050 Zurich, Switzerland; Department of Dermatology, University Hospital Zurich, CH-8091 Zurich, Switzerland"
+   },
+   {
+    "name": "Ahmed Maklad",
+    "role": "Manuscript revision, methodology development, data curation, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, King Fahad Medical City, Riyadh, Saudi Arabia"
+   },
+   {
+    "name": "Sebastian Adeberg",
+    "role": "Manuscript revision, supervision, methodology development, data curation, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, UKGM Marburg, Marburg, Germany; Marburg Ion-Beam Therapy Center (MIT), Department of Radiation Oncology, UKGM Marburg, Marburg, Germany; University Cancer Center (UCT) Frankfurt-Marburg, Marburg, Frankfurt, Germany"
+   },
+   {
+    "name": "Vassilis Kouloulias",
+    "role": "Manuscript revision, data curation, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, National and Kapodistrian University of Athens, Athens, Greece"
+   },
+   {
+    "name": "Gabriele Simontacchi",
+    "role": "Manuscript revision, validation, supervision, data curation, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, DAI Oncologia, Azienda Ospedaliero-Universitaria Careggi, Florence, Italy"
+   },
+   {
+    "name": "Stefanie Corradini",
+    "role": "Manuscript revision, supervision, data curation, and conceptual development",
+    "affiliation": "Radiation Oncology, LMU University of Munich, 81388 Munich, Germany"
+   },
+   {
+    "name": "Laila König",
+    "role": "Manuscript revision, supervision, methodology development, data curation, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, Heidelberg University Hospital, Heidelberg, Germany"
+   },
+   {
+    "name": "Hans Theodor Eich",
+    "role": "Manuscript revision, validation, and conceptual development",
+    "affiliation": "Radiation Oncology, University Hospital of Münster, Münster, Germany"
+   },
+   {
+    "name": "Richard Cowan",
+    "role": "Manuscript revision, validation, methodology development, data curation, and conceptual development",
+    "affiliation": "Department of Clinical Oncology, Christie Hospital, University of Manchester, Manchester, United Kingdom"
+   },
+   {
+    "name": "Dora Correia",
+    "role": "Manuscript revision, supervision, provision of resources, project coordination, methodology development, investigation, data curation, and conceptual development",
+    "affiliation": "Department of Radiation Oncology, Inselspital, Bern University Hospital, University of Bern, Bern, Switzerland; Department of Radiation Oncology, Cantonal Hospital Aarau, Aarau, Aargau, Switzerland"
+   }
+  ],
+  "year": 2024,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Radiation oncology",
+  "jurisdiction": "Europe",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This expert-opinion document reviews the evidence for radiotherapy in primary cutaneous lymphomas and proposes reduced-dose radiation approaches to help standardize practice across EORTC centres. It addresses local irradiation and total skin electron beam treatment for cutaneous T-cell and B-cell lymphomas, including their integration with systemic treatments and transplantation in selected patients. The recommendations consider disease control, symptom relief, toxicity, retreatment, and quality of life, while emphasizing the limited randomized evidence and the need for prospective trials comparing radiation doses.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Primary cutaneous T-cell lymphoma",
+   "Mycosis fungoides",
+   "folliculotropic MF",
+   "large-cell transformed MF",
+   "Sézary syndrome",
+   "Primary cutaneous anaplastic large cell lymphoma",
+   "Primary cutaneous CD4 + small/medium T-cell lymphoproliferative disorder",
+   "subcutaneous panniculitis-like T-cell lymphoma",
+   "primary cutaneous gamma/delta T-cell lymphoma",
+   "primary cutaneous CD8-positive aggressive epidermotropic cytotoxic T-cell lymphoma",
+   "primary cutaneous natural killer cells (NK)/T-cell lymphoma",
+   "Primary cutaneous B-cell lymphomas",
+   "Primary cutaneous marginal zone lymphoma",
+   "primary cutaneous follicle centre lymphoma",
+   "Primary cutaneous DLBCL, leg type"
+  ],
+  "care_settings": [
+   "Radiation oncology practice",
+   "EORTC centres"
+  ],
+  "target_population": [
+   "Patients with primary cutaneous lymphomas, which predominantly affect middle-aged or older adults",
+   "Patients with unilesional, grouped, multiple localised, or extensive cutaneous disease",
+   "Patients with advanced MF or SS",
+   "Patients with relapsed disease, treatment-resistant lesions, or symptomatic skin involvement",
+   "Selected patients receiving radiotherapy before stem cell transplantation",
+   "Elderly patients with primary cutaneous DLBCL, leg type and comorbidities that may prevent conventional chemoimmunotherapy"
+  ],
+  "therapeutic_areas": [
+   "Radiotherapy (RT)",
+   "low-dose RT",
+   "conventionally fractionated RT",
+   "Hypofractionated regimens",
+   "Superficial RT",
+   "local RT",
+   "total skin electron beam treatment (TSEBT)",
+   "electrons",
+   "photons",
+   "kilovoltage X-ray",
+   "brachytherapy",
+   "skin-directed and systemic treatments",
+   "immunomodulatory agents",
+   "targeted therapies",
+   "immunotherapy",
+   "anti-CD20 immunotherapy-integrated regimens",
+   "age-adapted chemotherapy",
+   "chemoimmunotherapy",
+   "stem cell transplantation",
+   "maintenance treatment"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Local RT toxicity in Mycosis Fungoides",
+    "associated_therapies": [
+     "RT"
+    ],
+    "incidence": "Patel et al. [41]: Grade 3/4 toxicity occurred in 27 % following 12 Gy versus 0 % after 4 8Gy, delivered in two to six fractions. The local RT series reported by Micaily et al. [48], Wilson et al. [49], Neelis et al. [42], DeSimone and Guenova et al. [50], Thomas et al. [51], and Wang et al. [52] reported no Grade 3/4 toxicity.",
+    "recognition": [],
+    "grading": "Grade 3/4",
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "TSEBT toxicity in Mycosis Fungoides and SS",
+    "associated_therapies": [
+     "TSEBT"
+    ],
+    "incidence": "Hoppe et al. [43]: Grade 3/4 toxicity in 6 % with 12 Gy in 12 fr. Morris et al. [54]: Grade 3/4 toxicity in 8 % with 12 Gy in 8 fr. Elsayad et al. [56]: Grade 3/4 toxicity in 6 % with 8 Gy in 2 fr. Elsayad et al. [17]: Grade 3/4 toxicity in 0 % following 12 Gy. No Grade 3/4 toxicity was reported by Kamstrup et al. [53] with 4 Gy in 4 fr., Kamstrup et al. [44] with 10 Gy in 10 fr., Song et al. [16] with 12 Gy in 6 fr., Durgin et al. [55] with 8 12 Gy, or Laughlin et al. [57] with 12 Gy schedules.",
+    "recognition": [],
+    "grading": "Grade 3/4",
+    "management": [],
+    "prevention": [
+     "For patients with more than 10 % BSA involvement, low-dose TSEBT is an option intended to lessen toxicity and retain the possibility of retreatment after relapse."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Acute toxicity with TSEBT",
+    "associated_therapies": [
+     "TSEBT"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": "Grade 2",
+    "management": [],
+    "prevention": [
+     "Elsayad et al. [17] reported less acute Grade 2 toxicity following 12 Gy."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "RT toxicity in CD4 + small/medium-sized pleomorphic T-cell lymphoproliferative disorder",
+    "associated_therapies": [
+     "RT"
+    ],
+    "incidence": "Ward et al. [59]: Grade 3/4 toxicity in 0 % with 4 Gy in 2 fr. (N = 10), compared with 7 % with 20 40 Gy (N = 14). Wu et al. [60]: Grade 3/4 toxicity in 0 % across the series receiving 4 Gy in 1–2 fr. (N = 12) or 6 30 Gy (N = 4).",
+    "recognition": [],
+    "grading": "Grade 3/4",
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "RT toxicity in pcMZL/pcFCL",
+    "associated_therapies": [
+     "RT"
+    ],
+    "incidence": "No Grade 3/4 toxicity was reported in the series by Neelis et al. [42], Akhtari et al. [76], Goyal et al. [82], Kasera et al. [77], Heger and Elsayad et al. [24], or Oertel et al. [78].",
+    "recognition": [],
+    "grading": "Grade 3/4",
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Acute and chronic RT toxicity in pcMZL/pcFCL",
+    "associated_therapies": [
+     "RT"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": "Grade 1 2",
+    "management": [],
+    "prevention": [
+     "Goyal et al. [82] reported less acute and chronic Grade 1 2 toxicity with 4 8 Gy in 2 fr. (N=51) than with 24 40 Gy (N= 37)."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "RT toxicity in DLBCL, leg type",
+    "associated_therapies": [
+     "RT"
+    ],
+    "incidence": "Heger and Elsayad et al. [24]: Grade 3/4 toxicity in 14 % among 7 patients receiving 36 Gy (range, 16 45). Eich et al. [84] reported no Grade 3/4 toxicity among 4 patients treated with 45 Gy/1.8 Gy (N = 2) or 45 Gy/3 Gy (N = 2).",
+    "recognition": [],
+    "grading": "Grade 3/4",
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Immune-related toxicity in SS",
+    "associated_therapies": [],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [
+     {
+      "severity": "Severe",
+      "actions": "TSEBT may be used during therapy-free intervals in patients experiencing severe immune-related toxicity."
+     }
+    ],
+    "prevention": [],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": null,
+    "recommendation": "TSEBT may be given before systemic treatment to avert skin flares or deterioration of cutaneous symptoms.",
+    "target_population": "Patients with SS",
+    "duration": null
+   }
+  ],
+  "infection_management": []
+ },
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Reduced-dose RT is an effective treatment option for indolent cutaneous lymphomas, including MF, pcALCL, CD4 + small/medium-sized T-cell lymphoproliferative disorder, pcMZL, and pcFCL.",
+   "context": "Radiation dose recommendations intended to standardize practice across EORTC centres.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "The reviewed evidence supports substantial treatment efficacy, although the evidence remains limited by the absence of prospective randomized trials.",
+   "condition": null,
+   "source_heading": "5.1. Recommendation",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Patients with advanced MF, SS, and DLBCL, leg type may benefit from combined treatment modalities, particularly approaches incorporating modern immunomodulatory agents and immunotherapies.",
+   "context": "Treatment of advanced or more aggressive cutaneous lymphomas.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": "expert_consensus",
+   "rationale": "Treatment outcomes in these patient groups still require improvement.",
+   "condition": null,
+   "source_heading": "5.1. Recommendation",
+   "condition_ref": null
+  }
+ ],
+ "therapies_index": [
+  {
+   "name": "Radiotherapy (RT)",
+   "type": "radiation",
+   "components": [],
+   "mechanism": "Produces direct cytotoxic effects and DNA double-strand breaks. It can modify the tumour microenvironment, promote immune-cell recruitment and increase the expression of inflammatory mediators and immune targets.",
+   "approved_indications": [
+    "A treatment option for several primary cutaneous lymphoma entities.",
+    "Local treatment for unilesional or multiple localised primary cutaneous anaplastic large cell lymphoma lesions.",
+    "An adjunct to systemic therapy in primary cutaneous anaplastic large cell lymphoma with nodal, visceral or diffuse cutaneous involvement.",
+    "Local treatment for primary cutaneous marginal zone lymphoma and primary cutaneous follicle centre lymphoma.",
+    "Consolidation after systemic treatment for localised primary cutaneous DLBCL, leg type.",
+    "Local treatment alone for selected elderly patients with primary cutaneous DLBCL, leg type who cannot tolerate conventional chemoimmunotherapy."
+   ],
+   "administration": "Historical conventionally fractionated schedules used 30 to 40 Gy. For primary cutaneous anaplastic large cell lymphoma, the document describes effective treatment at 20 Gy. For primary cutaneous DLBCL, leg type, 30 Gy may be used after systemic therapy; reported hypofractionation delivers a weekly dose of 4 Gy until response or up to 40 Gy.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "low-dose RT",
+   "type": "radiation",
+   "components": [],
+   "mechanism": "Directly damages tumour cells while favouring proinflammatory M1-like macrophages and natural killer cell infiltration. It also alters the tumour microenvironment and supports immune-cell trafficking and activity.",
+   "approved_indications": [
+    "Reduced-dose treatment for MF, pcALCL, CD4 + small/medium-sized T-cell lymphoproliferative disorder, pcMZL and pcFCL.",
+    "Palliation of cutaneous symptoms in primary cutaneous anaplastic large cell lymphoma.",
+    "Treatment of primary cutaneous CD4 + small/medium T-cell lymphoproliferative disorder when intervention is required.",
+    "Potentially curative local treatment for many pcFCL and pcMZL lesions; lesions larger than 5 cm have poorer outcomes after 4 Gy."
+   ],
+   "administration": "For primary cutaneous anaplastic large cell lymphoma, a palliative schedule is 2×4 Gy. For primary cutaneous CD4 + small/medium T-cell lymphoproliferative disorder, the described schedule is 4 Gy in two fractions. For pcFCL and pcMZL, 4 Gy may be followed by response-adapted escalation to a cumulative dose of 24 Gy for residual disease or local failure.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15",
+    "path_16",
+    "path_18"
+   ]
+  },
+  {
+   "name": "Superficial RT",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Plaques and tumours of MF.",
+    "Sole treatment for limited MF.",
+    "Additional treatment for MF lesions that do not respond to ongoing therapy.",
+    "Palliation of symptomatic MF lesions."
+   ],
+   "administration": "Usually 8–12 Gy in two or three fractions. Large lesions or lesions responding inadequately to low-dose RT can receive 24 Gy. A schedule of 4 Gy in one or two fractions provided inferior local control.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_02",
+    "path_03"
+   ]
+  },
+  {
+   "name": "total skin electron beam treatment (TSEBT)",
+   "type": "radiation",
+   "components": [],
+   "mechanism": "In SS, it can lower circulating Sézary cell counts as well as cutaneous tumour burden. Reduced lymphadenopathy has also been described when treatment starts before or alongside systemic therapy.",
+   "approved_indications": [
+    "MF with more than 10 % BSA involvement.",
+    "Advanced MF.",
+    "Selected patients with SS, although its role remains controversial and durable remissions are uncommon.",
+    "Selected patients with SS receiving immunomodulatory agents or targeted therapies before stem cell transplantation.",
+    "Patients with SS experiencing severe immune-related toxicities, during treatment-free intervals or before systemic treatment to prevent skin flares or worsening cutaneous symptoms."
+   ],
+   "administration": "Patients previously exposed to several systemic treatment lines who have few remaining options may benefit from higher-dose TSEBT.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "low-dose TSEBT",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Palliation of cutaneous lesions in advanced MF.",
+    "A repeatable treatment approach for relapsed MF.",
+    "A potentially useful treatment for large-cell transformed MF.",
+    "An investigational partner for immunotherapy and maintenance treatment."
+   ],
+   "administration": "A typical palliative dose in advanced MF is 8 - 12 Gy. Reported schedules include 4 Gy in 4 fr., 12 Gy in 12 fr., 10 Gy in 10 fr., 12 Gy in 8 fr., 12 Gy in 6 fr., 8 Gy in 2 fr. and 12 Gy in 3 fr.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_04",
+    "path_08"
+   ]
+  },
+  {
+   "name": "electrons",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A commonly used radiation modality for cutaneous T-cell lymphoma."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "photons",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A commonly used radiation modality for cutaneous T-cell lymphoma."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "kilovoltage X-ray",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A commonly used radiation modality for cutaneous T-cell lymphoma."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "brachytherapy",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A commonly used radiation modality for cutaneous T-cell lymphoma."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "conventional-dose RT",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Described with low-dose RT and immunotherapy as an approach that may generate systemic antitumour responses in selected cases."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "stem cell transplantation",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "An exception to the generally palliative treatment approach for selected patients with advanced MF or SS.",
+    "A potential component of treatment for selected patients with SS after immunomodulatory agents, targeted therapies and TSEBT."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "autologous stem cell transplantion",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Advanced MF following radiation-induced remission."
+   ],
+   "administration": "RT doses up to 24 Gy can be used to induce remission before transplantation.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "mogamulizumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An anti-CCR4 Ab.",
+   "approved_indications": [
+    "Studied with low-dose TSEBT in a phase 2 trial, ClinicalTrials.gov ID: NCT04128072."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "brentuximab",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Studied with low-dose TSEBT in a phase 1 trial, ClinicalTrials.gov ID: NCT02822586."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "mechlorethamine gel",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Evaluated as maintenance treatment in a phase 2 study involving low-dose TSEBT at 12 Gy."
+   ],
+   "administration": "Used as maintenance treatment following low-dose TSEBT in a study comparing treatment with or without the gel.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "rituximab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An anti-CD20 immunotherapy agent.",
+   "approved_indications": [
+    "A component of immunotherapy-integrated treatment regimens for primary cutaneous DLBCL, leg type."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "R-CHOP",
+   "type": "regimen",
+   "components": [
+    "cyclophosphamide",
+    "doxorubicin hydrochloride (hydroxydaunomycin)",
+    "vincristine sulfate",
+    "prednisone"
+   ],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cyclophosphamide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "doxorubicin hydrochloride (hydroxydaunomycin)",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vincristine sulfate",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "prednisone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "adoptive cytotoxic T lymphocytes",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": "The cited work describes antitumour activity after irradiation of primary lesions, followed by recruitment of CD4 + and CD8 + cells at both irradiated and non-irradiated sites.",
+   "approved_indications": [],
+   "administration": "The described approach requires preceding RT to the primary lesions.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "immunotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A potential partner for radiation-based treatment in advanced MF, SS and DLBCL, leg type.",
+    "Reported to have clinical activity in relapsed and refractory cutaneous DLBCL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_23"
+   ]
+  },
+  {
+   "name": "immunomodulatory agents",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Combined treatment with targeted therapies and TSEBT before stem cell transplantation in selected patients with SS.",
+    "Potential components of combined-modality approaches for advanced MF, SS and DLBCL, leg type."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "targeted therapies",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Combined treatment with immunomodulatory agents and TSEBT before stem cell transplantation in selected patients with SS."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "chemotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Age-adapted treatment for primary cutaneous DLBCL, leg type, generally alongside anti-CD20 immunotherapy and consolidative RT for localised disease."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "chemoimmunotherapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Conventional systemic treatment for primary cutaneous DLBCL, leg type; many elderly patients with comorbidities may be unable to tolerate it."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "systemic therapies",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Required for primary cutaneous anaplastic large cell lymphoma with nodal or visceral disease or diffuse skin lesions, with or without RT.",
+    "Potential adjuncts to TSEBT in multimodal treatment.",
+    "Treatment preceding consolidation RT in primary cutaneous DLBCL, leg type."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_13"
+   ]
+  },
+  {
+   "name": "skin-directed",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "The usual treatment approach for early-stage cutaneous lymphoma, associated with prolonged remissions despite frequent relapse."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "surgery",
+   "type": "procedure",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "A comparator treatment mentioned in the Ward et al. study of CD4 + small/medium-sized pleomorphic T-cell lymphoproliferative disorder, which reported more relapses after surgery than after RT."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Primary cutaneous lymphomas",
+   "synonyms": [],
+   "description": "A heterogeneous group of nonHodgkin lymphomas arising primarily in the skin.",
+   "epidemiology": "Incidence is increasing. More than two-thirds originate from T lymphocytes, whereas less than one-third originate from B lymphocytes. These diseases predominantly affect middle-aged or older adults.",
+   "clinical_presentation": "Symptoms may substantially impair quality of life. Among patients with cutaneous T-cell lymphoma, most initially have multiple localised lesions, while a minority develop advanced disease.",
+   "subtypes": [
+    {
+     "name": "cutaneous T-cell lymphoma",
+     "distinguishing_features": "Originates from T lymphocytes."
+    },
+    {
+     "name": "Primary cutaneous B-cell lymphomas",
+     "distinguishing_features": "Originates from B lymphocytes."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Histological studies",
+     "purpose": "Establish the specific type of primary cutaneous lymphoma.",
+     "when_indicated": null,
+     "interpretation": null
+    },
+    {
+     "test": "Immunohistochemical studies",
+     "purpose": "Help identify the specific lymphoma entity.",
+     "when_indicated": null,
+     "interpretation": null
+    },
+    {
+     "test": "Molecular studies",
+     "purpose": "Contribute to identification of the specific lymphoma entity.",
+     "when_indicated": null,
+     "interpretation": null
+    },
+    {
+     "test": "Flow cytometric studies",
+     "purpose": "Assist in identifying the specific lymphoma entity.",
+     "when_indicated": "Used in some cases.",
+     "interpretation": null
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Skin-directed treatment in early disease can provide prolonged remission, although recurrence is fairly common."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "Mycosis fungoides",
+   "synonyms": [
+    "MF"
+   ],
+   "description": "A cutaneous T-cell lymphoma discussed in limited, advanced, and variant forms. Most patients with advanced MF ultimately die from their lymphoma.",
+   "epidemiology": null,
+   "clinical_presentation": "Skin manifestations include plaques and tumours; symptomatic lesions may require palliation.",
+   "subtypes": [
+    {
+     "name": "folliculotropic MF",
+     "distinguishing_features": null
+    },
+    {
+     "name": "large-cell transformed MF",
+     "distinguishing_features": null
+    }
+   ],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Low-dose TSEBT can produce good responses, but relapse remains common. The duration of benefit after RT may depend on disease stage, radiation dose, and induction, combination, or maintenance systemic treatments."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "folliculotropic MF",
+   "synonyms": [],
+   "description": "An MF variant for which treatment experience is limited. A retrospective Dutch Cutaneous Lymphoma Registry study involving 203 cases reported greater effectiveness with RT than with other treatment modalities.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "large-cell transformed MF",
+   "synonyms": [],
+   "description": "An MF subtype for which the document identifies low-dose TSEBT as potentially useful, while noting limited treatment experience with MF variants and subtypes.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "Sézary syndrome",
+   "synonyms": [
+    "SS"
+   ],
+   "description": "A lymphoma defined by blood involvement. Most affected patients die from their cutaneous lymphoma, and the role of TSEBT remains debated because sustained remissions are uncommon.",
+   "epidemiology": null,
+   "clinical_presentation": "Manifestations include cutaneous symptoms and circulating Sézary cells; lymphadenopathy may also occur.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [
+    {
+     "marker": "CCR4",
+     "expected_result": "Expression may increase following RT in refractory SS.",
+     "clinical_significance": "The document describes RT-induced increases in targeted receptor expression as part of tumour microenvironment reprogramming in refractory disease."
+    }
+   ],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Long-term remission after TSEBT is uncommon."
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "Primary cutaneous anaplastic large cell lymphoma",
+   "synonyms": [
+    "pcALCL"
+   ],
+   "description": "Oligolesional disease has a very favourable prognosis, and local RT can provide prolonged remission and improve quality of life. Genetic rearrangements occur in some cases but have no significant predictive value.",
+   "epidemiology": null,
+   "clinical_presentation": "Disease may appear as a solitary lesion, grouped lesions, or, rarely, multifocal lesions. Diffuse skin disease and nodal or visceral manifestations are also described.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Local RT in oligolesional disease can be associated with long-lasting remission."
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "Primary cutaneous CD4 + small/medium T-cell lymphoproliferative disorder",
+   "synonyms": [
+    "CD4 + small/medium-sized pleomorphic T-cell lymphoproliferative disorder",
+    "CD4 + small/medium-sized T-cell lymphoproliferative disorder"
+   ],
+   "description": "An indolent cutaneous lymphoproliferative disorder for which low-dose RT is effective when treatment is needed.",
+   "epidemiology": null,
+   "clinical_presentation": "The usual presentation is a solitary plaque or tumour involving the head and neck or the upper half of the body.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "The cited studies reported a 100 % remission rate and no local relapses after 4 Gy in two fractions."
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "Primary cutaneous marginal zone lymphoma",
+   "synonyms": [
+    "pcMZL"
+   ],
+   "description": "An indolent primary cutaneous B-cell lymphoma generally associated with an excellent prognosis.",
+   "epidemiology": "Together with primary cutaneous follicle centre lymphoma, it is among the most common primary cutaneous B-cell lymphoma types.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "For pcMZL and pcFCL, lesions larger than 5 cm in diameter have shown worse outcomes when treated with 4 Gy. A retrospective study by Oertel et al. reported inferior response and more in-field recurrence with 4 Gy than with higher radiation doses."
+   }
+  },
+  {
+   "condition_id": "cond_09",
+   "name": "primary cutaneous follicle centre lymphoma",
+   "synonyms": [
+    "pcFCL",
+    "Primary cutaneous follicular centre lymphoma"
+   ],
+   "description": "An indolent primary cutaneous B-cell lymphoma usually associated with an excellent prognosis.",
+   "epidemiology": "Together with Primary cutaneous marginal zone lymphoma, it is among the most common primary cutaneous B-cell lymphoma types.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "For pcFCL and pcMZL, lesions larger than 5 cm in diameter have shown worse outcomes when treated with 4 Gy. A retrospective study by Oertel et al. reported inferior response and more in-field recurrence with 4 Gy than with higher radiation doses."
+   }
+  },
+  {
+   "condition_id": "cond_10",
+   "name": "Primary cutaneous diffuse large B-cell lymphoma (DLBCL), leg type",
+   "synonyms": [
+    "Primary cutaneous DLBCL, leg type",
+    "DLBCL, leg type",
+    "primary cutaneous DLBCL-leg type"
+   ],
+   "description": "A primary cutaneous B-cell lymphoma with a worse prognosis than the indolent cutaneous B-cell lymphomas. Its treatment approach is adapted from that used for nodal disease.",
+   "epidemiology": "This lymphoma is relatively rare.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_11",
+   "name": "subcutaneous panniculitis-like T-cell lymphoma",
+   "synonyms": [],
+   "description": "Listed among rare aggressive primary CTCL entities with characteristic clinical and immunophenotypic findings and a limited role for low-dose radiation.",
+   "epidemiology": "Rare.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_12",
+   "name": "primary cutaneous gamma/delta T-cell lymphoma",
+   "synonyms": [],
+   "description": "Listed among rare aggressive primary CTCL entities with characteristic clinical and immunophenotypic findings and a limited role for low-dose radiation.",
+   "epidemiology": "Rare.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_13",
+   "name": "primary cutaneous CD8-positive aggressive epidermotropic cytotoxic T-cell lymphoma",
+   "synonyms": [],
+   "description": "Listed among rare aggressive primary CTCL entities with characteristic clinical and immunophenotypic findings and a limited role for low-dose radiation.",
+   "epidemiology": "Rare.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_14",
+   "name": "primary cutaneous natural killer cells (NK)/T-cell lymphoma",
+   "synonyms": [],
+   "description": "Listed among rare aggressive primary CTCL entities with characteristic clinical and immunophenotypic findings and a limited role for low-dose radiation.",
+   "epidemiology": "Rare.",
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": [
+   "Primary cutaneous marginal zone lymphoma",
+   "Primary cutaneous follicular centre lymphoma",
+   "Primary cutaneous diffuse large B-cell lymphoma",
+   "Leg type",
+   "Mycosis fungoides",
+   "S´ezary syndrome",
+   "Total skin electron beam",
+   "Hypofractionation",
+   "Low-dose radiotherapy"
+  ]
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "Mycosis fungoides",
+   "setting": "first_line",
+   "patient_population": "Patients with limited disease presenting with plaques or tumours.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Superficial RT may be used alone when disease is limited."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Superficial RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Local treatment generally delivers 8–12 Gy in two or three fractions.",
+     "key_outcomes": "The cited studies reported a 1-year local control rate of ≥ 92 % following low-dose RT.",
+     "duration_cycles": "two or three fractions"
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The cited studies found inferior local control with 4 Gy RT in one or two fractions; the document does not explicitly prohibit this schedule.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "Mycosis fungoides",
+   "setting": "salvage",
+   "patient_population": "Patients with lesions that have not responded to their current treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Local RT may be added to the current treatment for lesions that remain unresponsive.",
+    "Patients with large lesions or an inadequate response to low-dose RT may receive 24 Gy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Superficial RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use as an adjunct for resistant plaques or tumours; the usual local schedule is 8–12 Gy in two or three fractions.",
+     "key_outcomes": null,
+     "duration_cycles": "two or three fractions"
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "RT",
+     "evidence_level": null,
+     "summary": "A dose of 24 Gy may be given for large lesions or after an insufficient response to low-dose RT.",
+     "conditions_for_use": "Large lesions or inadequate response to low-dose RT."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "Mycosis fungoides",
+   "setting": "palliative",
+   "patient_population": "Patients with symptomatic local lesions.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Superficial RT may be used to relieve symptoms from individual lesions."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Superficial RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "The usual local treatment is 8–12 Gy in two or three fractions.",
+     "key_outcomes": null,
+     "duration_cycles": "two or three fractions"
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Retrospective studies also describe single-fraction local schedules. Thomas et al. reported 7 8 Gy in one fr. with ORR (CR) 96 (94) and a 1.5 % local relapse rate. Wang et al. reported 8 Gy in one fraction with ORR (CR) 99 (85), no local relapses, and less financial toxicity. These are study findings rather than separately designated preferred schedules.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "Mycosis fungoides",
+   "setting": "palliative",
+   "patient_population": "Patients with advanced disease and extensive skin involvement; the document discusses TSEBT for involvement of more than 10 % BSA.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Low-dose TSEBT is generally used to palliate skin lesions in advanced disease.",
+    "Reduced-dose schedules limit toxicity and allow treatment to be repeated after relapse.",
+    "Low-dose TSEBT could be particularly suitable before patients have received numerous treatment lines.",
+    "Adding systemic treatment to TSEBT may provide benefit."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Low-dose TSEBT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use 8 - 12 Gy for palliation of widespread skin disease.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Low-dose TSEBT can produce substantial responses, but relapse remains common. The prospective studies cited used several schedules, including 12 Gy in 12 fr., 10 Gy in 10 fr., 12 Gy in 8 fr., 12 Gy in 6 fr., and 8 Gy in 2 fr.; these studies do not establish a preferred fractionation.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "Mycosis fungoides",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients previously exposed to several systemic treatment lines who have few remaining options.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "A higher TSEBT dose could be beneficial when extensive previous systemic treatment has left few alternatives.",
+    "Combining systemic treatment with TSEBT may be beneficial."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "TSEBT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consider a higher-dose approach in heavily pretreated patients with limited further options.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document does not assign a specific higher-dose schedule to this heavily pretreated population.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "Mycosis fungoides",
+   "setting": "bridging",
+   "patient_population": "Patients requiring remission induction before autologous stem cell transplantion.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Higher RT doses may be used to obtain remission before transplantation."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "TSEBT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Doses up to 24 Gy may be used for remission induction before autologous stem cell transplantion.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "folliculotropic MF",
+   "setting": "first_line",
+   "patient_population": "Patients with folliculotropic MF.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "RT is a treatment option supported by limited subtype-specific experience."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "RT",
+     "evidence_level": null,
+     "summary": "A retrospective Dutch Cutaneous Lymphoma Registry study of 203 cases found RT more effective than other modalities in folliculotropic MF.",
+     "conditions_for_use": null
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "This pathway reflects the cited retrospective evidence rather than a separately defined treatment-line recommendation or dose schedule.",
+   "condition_ref": "cond_03"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "large-cell transformed MF",
+   "setting": "palliative",
+   "patient_population": "Patients with large-cell transformed MF.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Low-dose TSEBT can be useful in this subtype."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Low-dose TSEBT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "May provide benefit in large-cell transformed MF.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Experience with MF variants and subtypes is limited.",
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "Sézary syndrome",
+   "setting": "palliative",
+   "patient_population": "Patients receiving systemic treatment or immunotherapy who may benefit from control of skin disease.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "TSEBT may be integrated with current immunotherapies for rapid improvement of skin symptoms and QoL.",
+    "Starting TSEBT before or at the same time as systemic treatment has been reported to reduce both cutaneous tumour burden and lymphadenopathy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "TSEBT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "May be combined with immunomodulatory agents, targeted therapies, or current immunotherapies in selected patients.",
+     "key_outcomes": "The cited reports describe improvement in skin symptoms and QoL within four to eight weeks of RT initiation, as well as reductions in circulating Sézary cell counts.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "TSEBT remains controversial in Sézary syndrome and seldom produces long-term remission.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "Sézary syndrome",
+   "setting": "bridging",
+   "patient_population": "Selected patients proceeding to stem cell transplantation.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Integration of immunomodulatory agents, targeted treatments, and TSEBT before stem cell transplantation is an encouraging option for selected patients."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "TSEBT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use within a multimodal strategy incorporating immunomodulatory agents and targeted therapies, followed by stem cell transplantation.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The proposed combination is presented as promising rather than an established standard.",
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "Sézary syndrome",
+   "setting": "palliative",
+   "patient_population": "Patients experiencing severe immune-related toxicities who need management during therapy-free intervals or before systemic treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "TSEBT may be used during treatment interruptions or before systemic treatment to prevent skin flares or deterioration of cutaneous symptoms."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "TSEBT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "An option for maintaining cutaneous control when severe immune-related toxicity affects systemic treatment delivery.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_05"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "Primary cutaneous anaplastic large cell lymphoma",
+   "setting": "first_line",
+   "patient_population": "Patients with a single lesion or multiple localised lesions.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "RT may be used for unilesional or multiple localised disease."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Local irradiation is highly effective; the document describes few relapses at doses of 20 Gy.",
+     "key_outcomes": "Million et al. reported ORR (CR) 100 (95) and 2 % local relapses. Melchers et al. reported ORR (CR) 100 (97), with RT dose n.s., and no local relapses.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document also discusses reduced-dose RT as effective for this entity.",
+   "condition_ref": "cond_06"
+  },
+  {
+   "pathway_id": "path_13",
+   "condition": "Primary cutaneous anaplastic large cell lymphoma",
+   "setting": "first_line",
+   "patient_population": "Patients with nodal or visceral disease, or diffuse cutaneous lesions.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Nodal involvement, visceral involvement, or diffuse skin disease requires systemic treatment, with or without RT."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Systemic therapies",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Systemic treatment is required and may be accompanied by RT.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_06"
+  },
+  {
+   "pathway_id": "path_14",
+   "condition": "Primary cutaneous anaplastic large cell lymphoma",
+   "setting": "palliative",
+   "patient_population": "Patients requiring relief of cutaneous symptoms.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "A short RT schedule may provide prompt symptom relief while reducing hospital attendance."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Palliative RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "A schedule of 2×4 Gy might rapidly alleviate skin symptoms.",
+     "key_outcomes": null,
+     "duration_cycles": "2×4 Gy"
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_06"
+  },
+  {
+   "pathway_id": "path_15",
+   "condition": "Primary cutaneous CD4 + small/medium T-cell lymphoproliferative disorder",
+   "setting": "first_line",
+   "patient_population": "Patients requiring treatment, usually for a solitary plaque or tumour on the head and neck or upper half of the body.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "When treatment is needed, low-dose RT is effective and well tolerated."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Low-dose RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Deliver 4 Gy in two fractions when intervention is required.",
+     "key_outcomes": "The cited reports describe a 100 % remission rate and no local relapses.",
+     "duration_cycles": "two fractions"
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_07"
+  },
+  {
+   "pathway_id": "path_16",
+   "condition": "Primary cutaneous marginal zone lymphoma",
+   "setting": "first_line",
+   "patient_population": "Patients with unilesional or multiple localised lesions.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "A dose of 4 Gy can be curative in many patients.",
+    "Lesions larger than 5 cm in diameter have had worse outcomes after 4 Gy.",
+    "A response-adapted strategy with escalation to a cumulative dose of 24 Gy may be beneficial for residual disease or local failure after 4 Gy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Low-dose RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Local RT with 4 Gy is an effective reduced-dose option; cited series used 4 Gy in 2 fr. or 2×2 Gy.",
+     "key_outcomes": "In the combined pcMZL/pcFCL ILROG-register study by Oertel et al., 4 Gy in 2 fr. (N = 51) yielded ORR (CR) 90 (82), versus 97 (94) with 8 50 Gy (N = 389). Local relapse rates were 28 % vs. 5 % (p < 0.001), respectively.",
+     "duration_cycles": "2 fr."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Retrospective evidence is conflicting: some small studies reported comparable response and in-field recurrence rates with ultra-low and higher doses, whereas a longer-follow-up study found inferior responses and more in-field relapse after 4 Gy. The quoted comparative outcomes apply to the combined pcMZL/pcFCL population.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_17",
+   "condition": "Primary cutaneous marginal zone lymphoma",
+   "setting": "salvage",
+   "patient_population": "Patients with residual disease or local failure after 4 Gy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "A response-adapted increase in dose may be beneficial when disease remains or fails locally after 4 Gy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consider escalating RT to a cumulative dose of 24 Gy.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The approach is proposed for exploration, rather than established by prospective randomized evidence.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_18",
+   "condition": "primary cutaneous follicle centre lymphoma",
+   "setting": "first_line",
+   "patient_population": "Patients with unilesional or multiple localised lesions.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "A dose of 4 Gy can be curative in many patients.",
+    "Lesions larger than 5 cm in diameter have had worse outcomes after 4 Gy.",
+    "For residual disease or local failure after 4 Gy, escalation to a cumulative dose of 24 Gy may be beneficial."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Low-dose RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Local RT with 4 Gy is an effective reduced-dose option; cited series used 4 Gy in 2 fr. or 2×2 Gy.",
+     "key_outcomes": "In the combined pcMZL/pcFCL ILROG-register study by Oertel et al., 4 Gy in 2 fr. (N = 51) yielded ORR (CR) 90 (82), versus 97 (94) with 8 50 Gy (N = 389). Local relapse rates were 28 % vs. 5 % (p < 0.001), respectively.",
+     "duration_cycles": "2 fr."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Some small retrospective studies found comparable response and in-field recurrence rates across dose groups. A retrospective study with longer follow-up instead found inferior response and more in-field relapse with 4 Gy. The numerical comparisons apply to the combined pcMZL/pcFCL population.",
+   "condition_ref": "cond_09"
+  },
+  {
+   "pathway_id": "path_19",
+   "condition": "primary cutaneous follicle centre lymphoma",
+   "setting": "salvage",
+   "patient_population": "Patients with residual disease or local failure after 4 Gy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Response-adapted dose escalation may be beneficial after incomplete disease clearance or local failure following 4 Gy."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Consider increasing the cumulative RT dose to 24 Gy.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document proposes exploring this strategy; it is not established by prospective randomized evidence.",
+   "condition_ref": "cond_09"
+  },
+  {
+   "pathway_id": "path_20",
+   "condition": "Primary cutaneous DLBCL, leg type",
+   "setting": "first_line",
+   "patient_population": "Patients suitable for systemic chemoimmunotherapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "The treatment approach is adapted from nodal DLBCL.",
+    "Treatment generally requires anti-CD20 immunotherapy-integrated regimens and age-adapted chemotherapy.",
+    "Localised disease generally also receives consolidation RT."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "rituximab-based",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Use anti-CD20 immunotherapy-integrated treatment with age-adapted chemotherapy, followed by consolidation RT for localised disease.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document reports that adding local RT can improve survival compared with systemic agents alone. Kraft et al. supported an additional benefit from RT after systemic treatment in a small case series.",
+   "condition_ref": "cond_10"
+  },
+  {
+   "pathway_id": "path_21",
+   "condition": "Primary cutaneous DLBCL, leg type",
+   "setting": "consolidation",
+   "patient_population": "Patients with localised disease after systemic therapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consolidation RT is generally part of treatment for localised disease.",
+    "Following systemic treatment, the RT dose may be reduced to 30 Gy with equivalent effectiveness."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "RT",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Local consolidation after systemic therapy may use 30 Gy.",
+     "key_outcomes": "The cited evidence describes equivalent effectiveness with 30 Gy after systemic treatment.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document separately cites consolidative RT with 20 Gy and relatively lower toxicity in responding systemic DLBCL cases; it does not establish that schedule for primary cutaneous DLBCL, leg type.",
+   "condition_ref": "cond_10"
+  },
+  {
+   "pathway_id": "path_22",
+   "condition": "Primary cutaneous DLBCL, leg type",
+   "setting": "first_line",
+   "patient_population": "Elderly patients with comorbidities who may not tolerate conventional chemoimmunotherapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Local radiation alone is used when conventional chemoimmunotherapy is not tolerated.",
+    "A hypofractionated regimen may deliver 4 Gy weekly until response or up to 40 Gy."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Local RT",
+     "evidence_level": null,
+     "summary": "Radiation alone is an option for patients unable to tolerate conventional chemoimmunotherapy.",
+     "conditions_for_use": "Advanced age and comorbidities limiting tolerance of conventional chemoimmunotherapy."
+    },
+    {
+     "name": "Hypofractionated RT",
+     "evidence_level": null,
+     "summary": "A weekly dose of 4 Gy until response or up to 40 Gy has shown comparable efficacy.",
+     "conditions_for_use": "An alternative local radiation schedule."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "In a small retrospective study, Zehnder et al. found RT equally effective as immunochemotherapy alone in selected cases. This finding is not presented as establishing equivalence for all patients.",
+   "condition_ref": "cond_10"
+  },
+  {
+   "pathway_id": "path_23",
+   "condition": "Primary cutaneous DLBCL, leg type",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients with relapsed or refractory cutaneous DLBCL.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Immunotherapy has demonstrated clinical activity in relapsed or refractory cutaneous DLBCL."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Immunotherapy",
+     "evidence_level": null,
+     "summary": "The cited literature reports clinical efficacy in relapsed and refractory cutaneous DLBCL.",
+     "conditions_for_use": "Relapsed or refractory disease."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "The document calls for prospective interdisciplinary trials in this rare lymphoma.",
+   "condition_ref": "cond_10"
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Reported efficacy and toxicity of modern radiation schedules in primary cutaneous T-cell lymphomas",
+   "source_heading": "4.2. S´ezary syndrome",
+   "data": {
+    "columns": [
+     "Study design",
+     "Patients/lesions",
+     "Radiation dose (range)",
+     "ORR (CR), %",
+     "Grade 3/4 toxicity, %",
+     "Reported outcomes",
+     "Reference"
+    ],
+    "rows": [
+     [
+      "Primary cutaneous T-cell lymphoma",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Mycosis Fungoides: single-lesion treatment or local palliative radiation",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Retrospective",
+      "325",
+      "30.6 Gy (22 40)",
+      "100 (100); TTR ≤ 8 months",
+      "None",
+      "Local recurrence: 1 %",
+      "Micaily et al. [48]"
+     ],
+     [
+      "Retrospective",
+      "21/33",
+      "20 Gy (6 40)",
+      "100 (97)",
+      "None",
+      "Local recurrence: 15 % (<20 vs. ≥20 Gy n.s.)",
+      "Wilson et al. [49]"
+     ],
+     [
+      "Retrospective",
+      "31/88",
+      "4 - 8 Gy in two fr.",
+      "NA (30); 98 (92)",
+      "None",
+      "Local recurrence after 8 Gy: 8 %",
+      "Neelis et al. [42]"
+     ],
+     [
+      "Retrospective",
+      "10/23",
+      "8 Gy in two fr.",
+      "100 (57)",
+      "None",
+      "No local recurrence",
+      "DeSimone and Guenova et al. [50]"
+     ],
+     [
+      "Retrospective",
+      "58/270",
+      "7 8 Gy in one fr. (in 260 lesions)",
+      "96 (94)",
+      "None",
+      "Local recurrence rate: 1.5 %",
+      "Thomas et al. [51]"
+     ],
+     [
+      "Retrospective",
+      "41/225",
+      "4, 8, and 12 Gy (in two to six fr.)",
+      "87 (47); n.s. across doses; TTR median: 8 weeks",
+      "27 % following 12 Gy versus 0 % after 4 8Gy",
+      "Local recurrence: 77 %, 91 %, and 96 % (P = .034)",
+      "Patel et al. [41]"
+     ],
+     [
+      "Retrospective",
+      "46/242",
+      "8 Gy in one fraction",
+      "99 (85)",
+      "None",
+      "No local recurrence; reduced financial toxicity",
+      "Wang et al. [52]"
+     ],
+     [
+      "Mycosis Fungoides and SS: TSEBT",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Prospective",
+      "10 MF",
+      "4 Gy in 4 fr.",
+      "90 (20)",
+      "None",
+      "Time to progression, median: 3.5 mo",
+      "Kamstrup et al. [53]"
+     ],
+     [
+      "Prospective",
+      "33 MF",
+      "12 Gy in 12 fr.",
+      "88 (27); TTR median: 8 weeks (3 12)",
+      "6 %",
+      "DOCB median: 18 mo",
+      "Hoppe et al. [43]"
+     ],
+     [
+      "Prospective",
+      "19 MF; 2 SS",
+      "10 Gy in 10 fr.",
+      "95 (29)",
+      "None",
+      "DOR median: 6 mo",
+      "Kamstrup et al. [44]"
+     ],
+     [
+      "Retrospective",
+      "26 MF; 10 SS; 9 non-MF/SS",
+      "12- 36 Gy",
+      "92 (50); 70 (50); 89 (78)",
+      "0 % following 12 Gy; reduced acute Grade 2 toxicity",
+      "Time to progression, median: 5 mo (<30 vs. ≥30 Gy n.s.); reduced time toxicity",
+      "Elsayad et al. [17]"
+     ],
+     [
+      "Prospective",
+      "103 MF",
+      "12 Gy in 8 fr.",
+      "87 (18)",
+      "8 %",
+      "Time to progression, median: 7 mo; DOR median: 12 mo",
+      "Morris et al. [54]"
+     ],
+     [
+      "Prospective",
+      "25 MF patients",
+      "12 Gy in 6 fr.",
+      "88 (24); TTR 8 weeks (4 16)",
+      "None",
+      "DOR median: 17 mo; QoL results available",
+      "Song et al. [16]"
+     ],
+     [
+      "Retrospective",
+      "3 SS",
+      "8 12 Gy",
+      "100 (100)",
+      "None",
+      "DOR range: 24 30 mo",
+      "Durgin et al. [55]"
+     ],
+     [
+      "Prospective",
+      "15 MF; 3 SS",
+      "8 Gy in 2 fr.",
+      "89 (17)",
+      "6 %",
+      "TTNT 12 mo; QoL results available",
+      "Elsayad et al. [56]"
+     ],
+     [
+      "Retrospective",
+      "83 MF; 16 SS",
+      "12 Gy in 12 fr. (N = 28); 12 Gy in 8 fr. (N = 41); 12 Gy in 3 fr. (N = 41)",
+      "90 (33 %); TTR median: 6 weeks",
+      "None",
+      "Time to progression, median: 3.5 months (0 24)",
+      "Laughlin et al. [57]"
+     ],
+     [
+      "Primary Cutaneous Anaplastic Large Cell Lymphoma",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Retrospective",
+      "56/63",
+      "35 (6 45)",
+      "100 (95); radiation dose n.s.",
+      "NA",
+      "Local recurrence: 2 % (RT dose n.s.)",
+      "Million e al. [22]"
+     ],
+     [
+      "Retrospective",
+      "69/114",
+      "8 20 Gy (N = 47); 24 36 Gy (N = 25); ≥ 40 Gy (N = 42)",
+      "100 (97); radiation dose n.s.",
+      "NA",
+      "No local recurrence",
+      "Melchers et al. [58]"
+     ],
+     [
+      "CD4 + small/medium-sized pleomorphic T-cell lymphoproliferative disorder",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Retrospective",
+      "24",
+      "4 Gy in 2 fr. (N = 10); 20 40 Gy (N = 14)",
+      "100 (100); 100 (93)",
+      "0 %; 7 %",
+      "No local recurrence; recurrences were more frequent after surgery",
+      "Ward et al. [59]"
+     ],
+     [
+      "Retrospective",
+      "16",
+      "4 Gy in 1–2 fr. (N = 12); 6 30 Gy (N = 4)",
+      "100 (92); 100 (100)",
+      "0 %",
+      "No local recurrence",
+      "Wu et al. [60]"
+     ]
+    ]
+   },
+   "description": "Table 1 groups the cited studies by lymphoma entity and radiation approach. Abbreviations used in its notes include FU for follow-up, Gy for Gray, DFS for disease-free survival, TTR for time to response, n.s. for non-significant, MF for mycosis fungoides, fr. for fraction, SS for S´ezary syndrome, Tox. for toxicity, DOCB for duration of clinical benefit, Mo. for months, DOR for duration of response, NA for not available, and QoL for quality of life.",
+   "summary": "The table brings together study-level radiation schedules, response rates, severe toxicity, and disease-control outcomes for primary cutaneous T-cell lymphomas. It covers local irradiation and TSEBT, with separate groups for MF, SS, Primary Cutaneous Anaplastic Large Cell Lymphoma, and CD4 + small/medium-sized pleomorphic T-cell lymphoproliferative disorder.",
+   "clinical_relevance": "These results inform individualized consideration of radiation dose and fractionation, including reduced-dose approaches and their toxicity and relapse outcomes. They remain findings from the cited studies rather than randomized comparisons establishing a standard radiation dose."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Reported efficacy and toxicity of modern radiation schedules for single or multiple localized primary cutaneous B-cell lymphoma lesions",
+   "source_heading": "5. Primary cutaneous B-cell lymphomas",
+   "data": {
+    "columns": [
+     "Study design",
+     "Patients/lesions",
+     "Radiation dose",
+     "ORR (CR), %",
+     "Grade 3/4 toxicity, %",
+     "Response duration or TTNT",
+     "Reference"
+    ],
+    "rows": [
+     [
+      "Primary cutaneous B-cell lymphoma: pcMZL/pcFCL",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Retrospective",
+      "29",
+      "20 48 Gy",
+      "100 (100)",
+      "NA",
+      "Local recurrence rate: 25 %; 5-y RFS 62 %, local 8 %",
+      "Smith et al. [80]"
+     ],
+     [
+      "Retrospective",
+      "154",
+      "NA",
+      "(82) (99)",
+      "NA",
+      "5y-DFS ≥ 94 %",
+      "Senff et al. [81]"
+     ],
+     [
+      "Retrospective",
+      "18/44",
+      "4 Gy in 2 fr.",
+      "86 (75); TTR ≤ 6 weeks",
+      "None",
+      "Local recurrence rate: 11 %",
+      "Neelis et al. [42]"
+     ],
+     [
+      "Retrospective",
+      "44",
+      "4 40 Gy",
+      "100 (100); radiation dose n.s.",
+      "None",
+      "No local recurrence",
+      "Akhtari et al. [76]"
+     ],
+     [
+      "Retrospective",
+      "54/88",
+      "4 8 Gy in 2 fr. (N=51); 24 40 Gy (N= 37)",
+      "99 (95)",
+      "None; reduced acute and chronic Grade 1 2 toxicity",
+      "Local recurrence rates: 20 % vs. 8 % (RT dose n.s.)",
+      "Goyal et al. [82]"
+     ],
+     [
+      "Retrospective",
+      "103/124",
+      "≤ 25 Gy (N = 12); > 25 35 Gy (N = 67); > 35 Gy (N = 7)",
+      "97 (94)",
+      "NA",
+      "Local recurrence rate: 2 % (RT dose n. s.); RT prolonged time to progression (P = .02)",
+      "Hamilton et al. [83]"
+     ],
+     [
+      "Retrospective",
+      "43/98",
+      "2×2 Gy",
+      "94 (89)",
+      "None",
+      "Local recurrence rate: 6 %",
+      "Kasera et al. [77]"
+     ],
+     [
+      "Prospective observational",
+      "40",
+      "36 Gy (range, 4 50)",
+      "95 (72)",
+      "None",
+      "Local recurrence rate: 13 %; QoL results available",
+      "Heger and Elsayad et al. [24]"
+     ],
+     [
+      "Retrospective ILROG-register",
+      "440",
+      "4 Gy in 2 fr. (N = 51); 8 50 Gy (N = 389)",
+      "90 (82); 97 (94)",
+      "None",
+      "Local recurrence rate: 28 % vs. 5 % (p < 0.001)",
+      "Oertel et al.[78]"
+     ],
+     [
+      "DLBCL, leg type",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Retrospective",
+      "4",
+      "45 Gy/1.8 Gy (N = 2); 45 Gy/3 Gy (N = 2)",
+      "100 (75)",
+      "No grade 3/4 toxicity",
+      "No local recurrence",
+      "Eich et al. [84]"
+     ],
+     [
+      "Retrospective",
+      "3",
+      "36 Gy (32 40)",
+      "100 (100)",
+      "NA",
+      "Local recurrence rate: 33 %",
+      "Smith et al. [80]"
+     ],
+     [
+      "Retrospective",
+      "18",
+      "≤ 25 Gy (N = 2); > 25 35 Gy (N = 12); > 35 Gy (N = 4)",
+      "96 (92)",
+      "NA",
+      "Local recurrence rate: 4 % (RT dose was n.s.)",
+      "Hamilton et al. [83]"
+     ],
+     [
+      "Retrospective",
+      "15",
+      "16 Gy/4Gy (N = 3); 32 Gy/4 Gy (N = 4); 36 46/2 Gy (N = 3); 24/4 Gy (N = 2); 40/4 Gy (N = 2); 25/5 Gy (N = 1)",
+      "93 (93)",
+      "NA",
+      "No local recurrence",
+      "Zehnder and Guenova et al. [85]"
+     ],
+     [
+      "Prospective observational",
+      "7",
+      "36 Gy (range, 16 45)",
+      "100 (43)",
+      "14 %",
+      "Local recurrence rate: 14 %; QoL results available",
+      "Heger and Elsayad et al. [24]"
+     ]
+    ]
+   },
+   "description": "Table 2 separates pcMZL/pcFCL from DLBCL, leg type and reports the cited studies in sequence. Its notes identify pcMZL as Primary cutaneous marginal zone lymphoma, pcFCL as primary cutaneous follicle centre lymphoma, RFS as relapse-free survival, FU as follow-up, Gy as Gray, DFS as disease-free survival, TTR as time to response, n.s. as non-significant, DLBCL as diffuse large B cell lymphoma, Tox. as toxicity, DOCB as duration of clinical benefit, Mo. as months, DOR as duration of response, NA as not available, and QoL as quality of life. The notes list cyclophosphamide, doxorubicin hydrochloride (hydroxydaunomycin), and vincristine sulfate, prednisone under R-CHOP.",
+   "summary": "The table compiles radiation doses, response rates, severe toxicity, and recurrence or disease-control outcomes from studies of localized primary cutaneous B-cell lymphomas. It includes ultra-low-dose schedules and higher-dose approaches for pcMZL/pcFCL, alongside separate results for DLBCL, leg type.",
+   "clinical_relevance": "The study results support consideration of radiation dose in relation to response, local recurrence, and toxicity. The distinction between indolent pcMZL/pcFCL and DLBCL, leg type is important because the document describes different prognoses and treatment approaches for these groups."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "A B S T R A C T",
+   "content": "Low-dose radiotherapy is being used in an increasing number of patients with primary cutaneous lymphoma. However, controlled clinical trials establishing a standard radiation dose for each entity have not yet been completed. Radiation oncologists therefore make highly individualized treatment decisions that would benefit from stronger clinical evidence. This expert opinion combines a review of the literature with recommendations covering all types of primary cutaneous lymphoma, with the aim of improving radiation oncology practice. A prospective trial is urgently required to determine which factors influence outcomes after different radiation doses."
+  },
+  {
+   "heading": "1. Introduction",
+   "content": "Primary cutaneous lymphomas comprise a heterogeneous group of nonHodgkin lymphomas whose incidence is increasing. More than two-thirds originate from T lymphocytes, whereas less than one-third originate from B lymphocytes. Histological, immunohistochemical and molecular investigations, supplemented in some cases by flow cytometry, establish the specific lymphoma type. These diseases predominantly affect middle-aged or older adults. Most patients with cutaneous T-cell lymphoma initially have multiple localised lesions; a minority progress to advanced disease. Symptoms frequently compromise quality of life and create substantial healthcare needs. Radiotherapy (RT) is probably not offered to some eligible patients because published evidence is scarce, access is sometimes limited, and treating physicians may be insufficiently aware of its role. Nevertheless, RT is effective across many primary cutaneous lymphoma types and is very well tolerated. Early-stage treatment is generally skin-directed and can produce prolonged remissions and disease control, although relapse is fairly common. By contrast, most patients with advanced mycosis fungoides (MF) or S´ezary syndrome (SS) die from their cutaneous lymphoma. Treatment in advanced disease is usually palliative, apart from some patients receiving stem cell transplantation. Recent quality of life (QoL) studies have shown that RT improves symptoms and several health-related QoL domains. Clinical benefit following RT is usually prolonged, although its duration may depend on disease stage, radiation dose, and induction, combination or maintenance systemic treatment. Oligolesional primary cutaneous anaplastic large cell lymphoma (pcALCL) and indolent cutaneous B-cell lymphomas have a very favorable prognosis; local RT improves QoL and can produce long-lasting remissions. Primary cutaneous diffuse large B-cell lymphoma (DLBCL), leg type, has a poorer prognosis, and adding local RT can improve survival relative to systemic agents alone. This expert opinion emphasizes reduced-dose RT and proposes promising dose recommendations for the different cutaneous lymphoma entities."
+  },
+  {
+   "heading": "2. As low as reasonably achievable radiation dose",
+   "content": "European RT practice varies substantially in both total dose and fractionation. Conventionally fractionated treatment with 30 to 40 Gy was regarded as curative over the last century and remained standard care until approximately 20 years ago. Lower doses have subsequently become more common as retrospective case series have accumulated evidence of the safety and efficacy of local RT. Prospective registry evidence for total skin electron beam treatment (TSEBT) in advanced-stage MF has recently become available, but remains limited. Randomized comparisons of different radiation doses are still scarce. Low-dose schedules offer low toxicity and the possibility of repeat treatment while retaining high efficacy because cutaneous lymphoma lesions are highly radiosensitive. For patients and healthcare services, these schedules are more convenient and involve fewer hospital visits, potentially reducing both time requirements and costs."
+  },
+  {
+   "heading": "3. Radiobiological effects of low-dose RT and mode of action",
+   "content": "Low-dose RT directly damages tumour cells and also supports antitumour activity by favoring proinflammatory M1-like macrophage polarization and increasing natural killer cell infiltration. It can reprogram the tumor microenvironment (TME), improving immune-cell trafficking and activity within skin lesions. RT-induced double-stranded DNA damage promotes micronuclear cyclic guanosine monophosphate–adenosine monophosphate (cyclic GMP-AMP) synthase expression and interferon release. Doses above 12–18 Gy increase DNA nuclease three-prime repair exonuclease 1 (TREX1), which degrades cytoplasmic double- and single-stranded DNA and thereby eliminates the RT-induced antitumour immune reaction. RT can increase the expression of molecules, ligands, death receptors, neoantigens, danger signals, exosomes, chemokines and proinflammatory cytokines, including IFN-γ, within the TME. It can also promote proliferation of activated CD8 + T cells. Evidence from selected cases suggests that combining low-dose RT, conventional-dose RT and immunotherapy can generate systemic antitumour responses and reduce transforming growth factor-β, a cytokine that promotes tumour development and progression. Increased natural killer cell activation and infiltration in the TME, together with granzyme B production, increases M1 and decreases M2 macrophage populations. Low-dose RT also activates nodal CD4 + and CD8 + T cells. Its potential to produce systemic responses in combination with immunotherapy is of particular interest. Antitumour immunotherapy using adoptive cytotoxic T lymphocytes is described as becoming involved only when RT to the primary lesions is given first; subsequent CD4 + and CD8 + cell recruitment occurs at both irradiated and non-irradiated sites. Ongoing safety and efficacy studies include a phase 2 trial combining mogamulizumab (anti-CCR4 Ab) with low-dose TSEBT, ClinicalTrials.gov ID: NCT04128072, and a phase 1 trial combining brentuximab with low-dose TSEBT, ClinicalTrials.gov ID: NCT02822586. A recently reported phase 2 trial involving low-dose TSEBT, 12 Gy ± mechlorethamine gel as maintenance treatment, produced encouraging results."
+  },
+  {
+   "heading": "4. Current treatment modalities for cutaneous T-cell lymphoma",
+   "content": "Recent European Organization for Research and Treatment of Cancer (EORTC) consensus recommendations guide treatment selection according to clinical condition and tumour stage. Numerous skin-directed and systemic therapies are available. Interest has increased in low-dose RT, whether used alone or with other treatments, but there are no randomized trials supporting the choice of radiation-based treatment over other modalities. Electrons, photons, kilovoltage X-ray and brachytherapy are the most frequently used forms of radiation. Both local and systemic effects contribute to the importance of RT. Rare aggressive primary CTCL entities, including subcutaneous panniculitis-like T-cell lymphoma, primary cutaneous gamma/delta T-cell lymphoma, primary cutaneous CD8-positive aggressive epidermotropic cytotoxic T-cell lymphoma, and primary cutaneous natural killer cells (NK)/T-cell lymphoma, have characteristic clinical and immunophenotypic findings; low-dose radiation has a limited role in these diseases. The subsequent discussion addresses RT for MF, SS, pcALCL, primary cutaneous CD4 + small/medium T-cell lymphoproliferative disorder and primary cutaneous B-cell lymphomas."
+  },
+  {
+   "heading": "4.1. Mycosis fungoides",
+   "content": "Superficial RT is highly effective against MF plaques and tumours. It can be the sole treatment for limited disease, an adjunct for lesions resistant to ongoing therapy, or palliation for symptomatic lesions. The usual schedule is 8–12 Gy in two or three fractions. Studies of low-dose RT reported high response rates and a 1-year local control rate of ≥ 92 %. In contrast, 4 Gy RT delivered in one or two fractions produced inferior local control. For involvement of more than 10 % BSA, interest in low-dose TSEBT has increased because it can reduce toxicity and permit retreatment after relapse. Low-dose TSEBT at 8 - 12 Gy is generally used to palliate skin lesions in advanced disease. Higher doses, up to 24 Gy, can induce remission before autologous stem cell transplantion. Patients with large lesions or an inadequate response to low-dose RT can receive 24 Gy. Low-dose TSEBT could be preferable before patients have received several treatment lines, whereas patients already exposed to several systemic regimens and with few remaining options could benefit from a higher TSEBT dose. Combining systemic treatment with TSEBT may be beneficial. Experience with MF variants and subtypes is limited. A retrospective study of 203 cases from the Dutch Cutaneous Lymphoma Registry indicated that RT was more effective than other treatment modalities in folliculotropic MF. Low-dose TSEBT can also be useful in large-cell transformed MF."
+  },
+  {
+   "heading": "4.2. S´ezary syndrome",
+   "content": "The role of TSEBT in S´ezary syndrome remains disputed, and durable remissions are uncommon. Although blood involvement defines this disease, TSEBT also has systemic effects and can lower circulating S´ezary cell counts. For selected patients with SS, an integrated approach using immunomodulatory agents, targeted treatments and TSEBT followed by stem cell transplantation is encouraging. Combining TSEBT with current immunotherapies may rapidly improve skin symptoms and QoL within four to eight weeks after RT begins. Reports describe reductions in both cutaneous tumour burden and lymphadenopathy when TSEBT starts before or together with systemic treatment. In refractory SS, RT can modify the TME by increasing expression of target receptors such as CCR4. TSEBT may also be used for patients experiencing severe immune-related toxicities, during treatment-free intervals, or before systemic therapy to prevent skin flares or worsening cutaneous symptoms."
+  },
+  {
+   "heading": "Fig. 1. Forrest plots that summarize treatment effects in each type.",
+   "content": "The figure presents Forrest plots summarizing treatment effects by lymphoma type."
+  },
+  {
+   "heading": "Table 1 Efficacy and toxicity rates of modern-dose radiotherapy regimens for patients with primary cutaneous T-cell lymphomas.",
+   "content": "The table summarizes studies of local RT for unilesional or palliative treatment of Mycosis Fungoides, TSEBT for Mycosis Fungoides and SS, and RT for Primary Cutaneous Anaplastic Large Cell Lymphoma and CD4 + small/medium-sized pleomorphic T-cell lymphoproliferative disorder. It reports study design, patient or lesion counts, radiation schedules, response outcomes, severe toxicity, relapse and progression outcomes, response duration, treatment timing and available QoL information."
+  },
+  {
+   "heading": "4.3. Primary cutaneous anaplastic large cell lymphoma",
+   "content": "pcALCL can present as a single lesion, grouped lesions or, rarely, multifocal disease. Genetic rearrangements occur in some cases but have no significant predictive value. RT may be used for a single lesion or multiple localised lesions. RT is highly effective, with few relapses reported at doses of 20 Gy. Nodal or visceral involvement, or diffuse skin lesions, requires systemic therapy with or without RT. Palliative treatment with 2×4 Gy might quickly relieve cutaneous symptoms while reducing hospital attendance."
+  },
+  {
+   "heading": "4.4. Primary cutaneous CD4 + small/medium T-cell lymphoproliferative disorder",
+   "content": "Patients generally present with a single plaque or tumour involving the head and neck or the upper half of the body. When treatment is necessary, low-dose RT with 4 Gy in two fractions has been shown to be effective and tolerable. The cited studies reported a 100 % remission rate without local relapse."
+  },
+  {
+   "heading": "5. Primary cutaneous B-cell lymphomas",
+   "content": "Primary cutaneous marginal zone lymphoma (pcMZL) and primary cutaneous follicle centre lymphoma (pcFCL) are the most frequent primary cutaneous B-cell lymphoma types and generally have an excellent prognosis. A dose of 4 Gy can be curative in many pcFCL and pcMZL cases. Lesions larger than 5 cm in diameter have shown worse outcomes when treated with 4 Gy. Small retrospective studies indicated similar response and in-field recurrence rates with ultra-low-dose and higher-dose RT. However, a more recent retrospective study with prolonged follow-up found lower response rates and more in-field relapse after ultra-low-dose RT with 4 Gy than after higher doses. It may therefore be beneficial to explore response-adapted treatment, escalating to a cumulative dose of 24 Gy for residual disease or local failure following 4 Gy. Primary cutaneous DLBCL, leg type, is relatively uncommon and has a poorer prognosis. Its treatment algorithm is derived from nodal disease and usually requires anti-CD20 immunotherapy-integrated regimens, such as rituximab-based treatment, age-adapted chemotherapy, and consolidation RT for localised disease. Many older patients with comorbidities cannot tolerate conventional chemoimmunotherapy and instead receive local radiation alone. In a small retrospective study, Zehnder et al. reported identical effectiveness of RT and immunochemotherapy alone in selected cases. A small case series by Kraft et al. confirmed an additional benefit from local RT after systemic therapy. Following systemic treatment, radiation doses may be reduced to 30 Gy with equivalent effectiveness. More recently, responding systemic DLBCL cases have received consolidative RT with 20 Gy and relatively lower toxicity. Hypofractionated schedules delivering a weekly dose of 4 Gy until response or up to 40 Gy provide comparable efficacy. Immunotherapy also has clinical activity in relapsed and refractory cutaneous DLBCL. Prospective interdisciplinary trials are warranted for this rare lymphoma."
+  },
+  {
+   "heading": "Table 2 Efficacy and toxicity rates of modern-dose radiotherapy regimens for patients with primary cutaneous B-cell lymphomas and unilesional or multiple localised lesions.",
+   "content": "The table summarizes RT studies in pcMZL/pcFCL and DLBCL, leg type, involving single lesions or multiple localised lesions. It presents study design, patient or lesion numbers, radiation schedules, response rates, severe toxicity and outcomes including local relapse, survival measures, time to progression and available QoL information."
+  },
+  {
+   "heading": "5.1. Recommendation",
+   "content": "The reviewed evidence supports reduced-dose RT as a very effective treatment for the more indolent cutaneous lymphomas, specifically MF, pcALCL, CD4 + small/medium-sized T-cell lymphoproliferative disorder, pcMZL and pcFCL. Nevertheless, the evidence supporting RT remains low because prospective randomized trials are lacking. Outcomes still need improvement in advanced MF, SS and DLBCL, leg type; these patients could benefit from combined treatment modalities, particularly modern immunomodulatory agents and immunotherapies. The authors developed a treatment algorithm intended to harmonize radiation dose recommendations across EORTC centres. The increasing importance of shared decision-making in RT highlights the critical need for the anticipated ESTRO consensus guideline. That guideline will define patient empowerment from a radiation oncology perspective and help shape future care. Health-related QoL data after modern radiation schedules are also needed to strengthen patient empowerment strategies."
+  },
+  {
+   "heading": "6. Conclusions",
+   "content": "Low-dose local RT is effective for many primary cutaneous lymphoma types. It can rapidly relieve skin lesions and symptoms with low toxicity and a low local relapse rate. Low-dose TSEBT can likewise produce good response rates, but relapse is common, and new strategies are needed to extend remissions. A prospective randomized trial incorporating translational research is urgently needed to identify factors affecting outcomes after different radiation doses in primary cutaneous lymphoma."
+  },
+  {
+   "heading": "Fig. 2. Radiotherapy dose recommendations for primary cutaneous lymphomas with the total radiation dose/fraction dose.",
+   "content": "The figure presents recommended RT schedules for primary cutaneous lymphomas in terms of total radiation dose/fraction dose. The * annotation identifies treatment before stem cell transplant. The ** annotation specifies repeat treatment if complete response has not occurred at 4 months. The *** annotation identifies residual lesions or stable disease at 4 months, or progressive disease at any time."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

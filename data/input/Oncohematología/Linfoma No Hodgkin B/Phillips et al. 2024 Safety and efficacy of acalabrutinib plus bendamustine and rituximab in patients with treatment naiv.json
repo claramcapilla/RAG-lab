@@ -1,0 +1,1262 @@
+{
+ "title": "Safety and efficacy of acalabrutinib plus bendamustine and rituximab in patients with treatment-naïve or relapsed/refractory mantle cell lymphoma: phase Ib trial",
+ "authors": [
+  "Tycel Phillips",
+  "Michael Wang",
+  "Tadeusz Robak",
+  "David Gallinson",
+  "Don Stevens",
+  "Krish Patel",
+  "Safaa Ramadan",
+  "Chuan-Chuan Wun",
+  "Wojciech Jurczak",
+  "Stephen D. Smith"
+ ],
+ "journal": null,
+ "year": 2024,
+ "doi": null,
+ "trial_registration": "NCT02717624",
+ "article_type": "other",
+ "article_subtype": "Phase Ib, open-label, multicenter clinical trial",
+ "medical_specialty": "Oncology",
+ "keywords": [],
+ "language": "en",
+ "study_design": "Part 1 of ACE-LY-106 (NCT02717624), a multicenter, open-label, phase Ib trial evaluating the safety and efficacy of ABR in TN and R/R MCL cohorts. Enrollment occurred from May 2016 through March 2017 at 15 sites across 3 countries (US: N=26; Poland: N=11; Italy: N=1). Institutional review boards approved the protocol, and all participants gave written informed consent. The trial followed the Declaration of Helsinki and International Conference on Harmonization of Good Clinical Practice guidelines.",
+ "population": {
+  "description": "Adults with pathologically confirmed MCL were enrolled into a TN cohort (18 patients) or an R/R cohort (20 patients). Median age was 66.0 years (range: 48-86) in the TN cohort, 65.0 years (range: 47-82) in the R/R cohort, and 65.5 years (range: 47-86) overall.",
+  "inclusion_criteria": [
+   "Adults with a pathologically confirmed diagnosis of MCL.",
+   "TN MCL for the TN cohort.",
+   "MCL that had relapsed after or was refractory to ≥1 prior therapies for the R/R cohort."
+  ],
+  "exclusion_criteria": [
+   "Previous treatment with a BTK inhibitor or BCL-2 inhibitor.",
+   "Significant cardiovascular disease."
+  ],
+  "n_patients": 38,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [
+  "ABR combined acalabrutinib, bendamustine, and rituximab in 28-day cycles.",
+  "acalabrutinib 100 mg orally twice daily, beginning on day 1 of cycle 1 and continuing until disease progression or treatment discontinuation.",
+  "bendamustine 90 mg/m2 by intravenous infusion over 30 minutes on days 1 and 2 of each cycle for up to 6 cycles.",
+  "rituximab 375 mg/m2 on day 1 of each cycle for 6 cycles. Patients in the TN cohort attaining PR or CR continued receiving rituximab every other cycle from cycle 8 for up to 12 additional doses."
+ ],
+ "comparators": [],
+ "outcomes": {
+  "primary": [
+   "Safety of ABR, characterized by the type, frequency, severity, onset, duration, and relationship to study drug of TEAE or laboratory abnormalities, SAE, DLT, and AE resulting in study-treatment discontinuation. A DLT review evaluated combination-regimen toxicity."
+  ],
+  "secondary": [
+   "Investigator-assessed ORR.",
+   "DOR.",
+   "PFS."
+  ]
+ },
+ "statistical_methods": "Descriptive statistics summarized baseline demographic and disease features, study-drug administration, efficacy, and safety. ORR was reported as patient counts and percentages, with a 95% CI obtained using an exact binomial test (Clopper-Pearson). Best response categories under Lugano criteria and PET/CT alone were summarized using counts and percentages. Kaplan-Meier (K-M) curves estimated the distributions of DOR, PFS, and OS. The K-M method also estimated event-free and survival proportions, and two-sided 95% CI were calculated for the medians. Numbers at risk were reported at six months, nine months, and every three months thereafter.",
+ "follow_up": "At the June 15, 2022 data cutoff, median follow-up was 47.6 months (range: 0.6-72.4) in the TN cohort and 20.4 months (range: 1.2-64.2) in the R/R cohort.",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Safety and efficacy of acalabrutinib, bendamustine, and rituximab (ABR) in treatment-naïve (TN) and relapsed or refractory (R/R) mantle cell lymphoma (MCL).",
+ "clinical_background": "MCL is an uncommon non-Hodgkin lymphoma (NHL) subtype representing 5-10% of NHL cases. Bendamustine plus rituximab (BR) is an option for both TN and R/R MCL, particularly in patients >65 years of age who are not eligible for dose-intensified regimens. Real-world evidence identifies BR as the most frequently used front-line regimen. Despite available chemoimmunotherapy options, relapse and refractory disease remain common, creating a need for additional treatments. BTK inhibitors have become standard treatments for R/R MCL. Acalabrutinib is a highly selective, second-generation, covalent BTK inhibitor approved for R/R MCL. The availability of oral targeted therapies prompted studies of earlier BTK inhibitor use alongside standard treatment. An earlier report from this phase Ib trial described acceptable tolerability and high response rates with ABR; the current report provides the final updated safety and efficacy findings.",
+ "objectives": [
+  "Primary objective: characterize ABR safety through the type, frequency, severity, onset, duration, and relationship to study drug of treatment-emergent adverse events (TEAE), laboratory abnormalities, serious AE (SAE), dose-limiting toxicities (DLT), and AE resulting in study treatment discontinuation.",
+  "Secondary objectives: evaluate ABR efficacy in TN and R/R MCL using investigator-assessed overall response rate (ORR), duration of response (DOR), and progression-free survival (PFS)."
+ ],
+ "clinical_question": "In adults with pathologically confirmed TN MCL or MCL that had relapsed after or been refractory to ≥1 prior therapies (population), what are the safety profile and investigator-assessed ORR, DOR, and PFS (outcomes) of acalabrutinib plus bendamustine and rituximab (intervention), evaluated without a comparator arm?",
+ "interpretation": "The authors interpret this phase Ib study as showing that ABR was tolerable and active in both TN MCL and R/R MCL, with toxicity consistent with the established profiles of acalabrutinib, bendamustine, and rituximab individually. Adding acalabrutinib to BR produced durable remissions without new safety signals. Although the small cohorts limit interpretation, the findings suggest high efficacy, with CR achieved in 77.8% of the TN cohort and 70% of the R/R cohort. The authors consider these results supportive of further investigation rather than definitive confirmation of long-term safety and efficacy.",
+ "comparison_with_prior_evidence": "An earlier report from this study described favorable tolerability and high response rates with ABR; the final analysis extends those observations. In a cited phase I/Ib study involving 48 patients with TN MCL or R/R NHL, rituximab, bendamustine, and ibrutinib were associated with grade 3 or 4 lymphopenia (77%), neutropenia (33%), thrombocytopenia (19%), and rash (25%). In the placebo-controlled phase III SHINE trial in older patients with TN MCL (N=523), median follow-up was 84.7 months, and median PFS was longer with BR-ibrutinib than with BR-placebo (80.6 vs. 52.9 months), without an OS benefit. Adding ibrutinib increased toxicity, including pneumonia and atrial fibrillation during maintenance, as well as AE-related discontinuations and deaths. Grade 3 or 4 AE occurred in 81.5% of the ibrutinib-treated group and 77.3% of the placebo-treated group. The authors also cite a phase III head-to-head trial in previously treated chronic lymphocytic leukemia supporting the rationale for using the more selective BTK inhibitor acalabrutinib. Compared with ibrutinib, acalabrutinib was associated with fewer cardiovascular TEAE and lower incidences of hypertension (9.4% vs. 23.2%), arthralgia (15.8% vs. 22.8%), and diarrhea (34.6% vs. 46.0%), but higher incidences of headache (34.6% vs. 20.2%) and cough (28.9% vs. 21.3%). After median follow-up of 40.9 months, all-grade atrial fibrillation / atrial flutter was significantly less frequent with acalabrutinib than with ibrutinib (9.4% vs. 16.0%; P=0.02), and TEAE-related BTK inhibitor discontinuation occurred in 14.7% vs. 21.3%, respectively. These cited findings informed the hypothesis that adding acalabrutinib to BR could provide durable disease control without additional safety signals.",
+ "clinical_implications": [
+  "ABR may provide durable remissions in TN MCL and R/R MCL while retaining a safety profile consistent with its individual components; the limited sample size constrains interpretation.",
+  "The more frequent bendamustine discontinuation in the R/R cohort, together with its lymphodepleting effects, suggests a need to investigate more individualized use of bendamustine in R/R MCL.",
+  "Evidence from studies evaluating first-line BTK inhibitors may change the treatment landscape for MCL."
+ ],
+ "practice_implications": [],
+ "limitations": [
+  "The small sample size restricts interpretation of some observations.",
+  "Variation in the underlying reasons for discontinuation, including PD in 2 patients, complicates interpretation of discontinuations and deaths.",
+  "Of 11 deaths during the study, 6 could not be assigned a specific cause, although 2 of these patients had confirmed progressive disease shortly before death. This uncertainty limits interpretation of mortality and discontinuation findings."
+ ],
+ "strengths": [],
+ "open_questions": [],
+ "future_directions": [
+  "Risk- or response-adapted approaches to bendamustine use in R/R MCL should be investigated.",
+  "The findings support further evaluation of ABR in TN MCL through the randomized, placebo-controlled phase III ECHO trial (NCT02972840), which compares ABR with placebo plus BR in older adults with newly diagnosed MCL and seeks to establish a PFS benefit and confirm long-term safety and efficacy. The authors report that an interim analysis demonstrated clinical benefit with ABR in this population.",
+  "ECHO and other first-line BTK inhibitor studies, including TrAVeRse (NCT05951959), BOVen (NCT03824483), and EA4181 (NCT04115631), are expected to provide important efficacy and safety evidence."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "mantle cell lymphoma",
+   "context": "Disease studied in treatment-naïve and relapsed or refractory cohorts receiving ABR."
+  },
+  {
+   "name": "non-Hodgkin lymphoma",
+   "context": "Broader lymphoma category discussed as background and included in a cited combination-treatment study."
+  },
+  {
+   "name": "Blastoid MCL",
+   "context": "Disease variant recorded among baseline characteristics."
+  },
+  {
+   "name": "chronic lymphocytic leukemia",
+   "context": "Disease population in a cited phase III comparison of acalabrutinib and ibrutinib."
+  },
+  {
+   "name": "significant cardiovascular disease",
+   "context": "Condition excluding patients from enrollment."
+  },
+  {
+   "name": "Bone marrow involvement",
+   "context": "Disease involvement documented at baseline."
+  },
+  {
+   "name": "Bulky lymph nodes",
+   "context": "Baseline disease characteristic categorized using >5 cm and ≥10 cm thresholds."
+  },
+  {
+   "name": "nausea",
+   "context": "Frequently reported treatment-emergent adverse event in both study cohorts."
+  },
+  {
+   "name": "fatigue",
+   "context": "Treatment-emergent adverse event reported in both cohorts."
+  },
+  {
+   "name": "cough",
+   "context": "Adverse event reported in this study and in the cited acalabrutinib–ibrutinib comparison."
+  },
+  {
+   "name": "headache",
+   "context": "Adverse event reported in this study and in the cited acalabrutinib–ibrutinib comparison."
+  },
+  {
+   "name": "Vomiting",
+   "context": "Treatment-emergent adverse event recorded in both cohorts."
+  },
+  {
+   "name": "Constipation",
+   "context": "Treatment-emergent adverse event recorded in both cohorts."
+  },
+  {
+   "name": "diarrhea",
+   "context": "Adverse event recorded in both cohorts and discussed in the cited acalabrutinib–ibrutinib comparison."
+  },
+  {
+   "name": "Upper respiratory tract infection",
+   "context": "Treatment-emergent infection reported in both cohorts."
+  },
+  {
+   "name": "Dizziness",
+   "context": "Treatment-emergent adverse event reported in both cohorts."
+  },
+  {
+   "name": "neutropenia",
+   "context": "Most frequent grade 3 or 4 adverse event in both cohorts; also assessed among events of clinical interest."
+  },
+  {
+   "name": "pyrexia",
+   "context": "Treatment-emergent adverse event and a recurrent serious adverse event in the TN cohort."
+  },
+  {
+   "name": "arthralgia",
+   "context": "Adverse event recorded in this study and discussed in the cited acalabrutinib–ibrutinib comparison."
+  },
+  {
+   "name": "rash",
+   "context": "Adverse event recorded in this study and among grade 3 or 4 toxicities in a cited ibrutinib combination study."
+  },
+  {
+   "name": "Cardiac events",
+   "context": "Category of adverse events of clinical interest assessed in both cohorts."
+  },
+  {
+   "name": "Hypertension",
+   "context": "Event of clinical interest in this study and a comparative safety outcome in a cited trial."
+  },
+  {
+   "name": "Thrombocytopenia",
+   "context": "Event of clinical interest in this study and a toxicity reported in a cited ibrutinib combination study."
+  },
+  {
+   "name": "Hemorrhage",
+   "context": "Adverse event category of clinical interest in both cohorts."
+  },
+  {
+   "name": "Major hemorrhage",
+   "context": "Bleeding outcome of clinical interest recorded in both cohorts."
+  },
+  {
+   "name": "Infections",
+   "context": "Adverse event category of clinical interest in both cohorts."
+  },
+  {
+   "name": "Interstitial lung disease/pneumonitis",
+   "context": "Pulmonary adverse event category assessed in both cohorts; a fatal pneumonitis event in the TN cohort was attributed to acalabrutinib."
+  },
+  {
+   "name": "Second primary malignancies",
+   "context": "Events of clinical interest assessed both overall and after excluding skin cancers."
+  },
+  {
+   "name": "skin cancers",
+   "context": "Malignancy category excluded from a separate analysis of second primary malignancies."
+  },
+  {
+   "name": "pneumonia",
+   "context": "Recurrent serious adverse event in both cohorts; also associated with additional toxicity in the cited SHINE trial."
+  },
+  {
+   "name": "hypoxia",
+   "context": "Recurrent serious adverse event in the TN cohort."
+  },
+  {
+   "name": "atrial fibrillation",
+   "context": "No cases occurred in either study cohort; the condition was also discussed in cited BTK inhibitor safety comparisons."
+  },
+  {
+   "name": "atrial flutter",
+   "context": "Included with atrial fibrillation in a cardiovascular safety outcome from the cited acalabrutinib–ibrutinib trial."
+  },
+  {
+   "name": "ventricular tachyarrhythmias",
+   "context": "No cases occurred in either study cohort."
+  },
+  {
+   "name": "tumor lysis syndrome",
+   "context": "No cases occurred in either study cohort."
+  },
+  {
+   "name": "COVID-19",
+   "context": "Fatal adverse event in the R/R cohort considered unrelated to study medications."
+  },
+  {
+   "name": "cerebrospinal meningitis",
+   "context": "Fatal adverse event in the R/R cohort considered unrelated to study medications."
+  },
+  {
+   "name": "allergic reaction",
+   "context": "Adverse event prompting acalabrutinib discontinuation in a TN patient before completion of BR."
+  },
+  {
+   "name": "lymphopenia",
+   "context": "Grade 3 or 4 toxicity reported in a cited study of rituximab, bendamustine, and ibrutinib."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "acalabrutinib",
+   "mechanism": "Highly selective, second-generation covalent BTK inhibitor designed to reduce the off-target effects observed with ibrutinib.",
+   "context": "Targeted agent added to BR in the study and continued until disease progression or treatment discontinuation."
+  },
+  {
+   "name": "bendamustine",
+   "mechanism": "Described as lymphodepleting.",
+   "context": "ABR component administered for up to 6 cycles; the authors suggest exploring risk- or response-adapted use in R/R MCL."
+  },
+  {
+   "name": "rituximab",
+   "mechanism": null,
+   "context": "ABR component administered during initial treatment and continued as maintenance in responding TN patients."
+  },
+  {
+   "name": "ABR",
+   "mechanism": null,
+   "context": "Investigational combination of acalabrutinib, bendamustine, and rituximab evaluated for safety and efficacy."
+  },
+  {
+   "name": "BR",
+   "mechanism": null,
+   "context": "Bendamustine plus rituximab backbone discussed as an established MCL treatment option and used within ABR."
+  },
+  {
+   "name": "Chemoimmunotherapy",
+   "mechanism": null,
+   "context": "Treatment approach discussed for TN and R/R MCL, frequently using bendamustine-based combinations."
+  },
+  {
+   "name": "R-CHOP",
+   "mechanism": null,
+   "context": "Front-line regimen discussed in the background and compared with VR-CAP in a cited phase III study."
+  },
+  {
+   "name": "HyperCVAD",
+   "mechanism": null,
+   "context": "Front-line regimen described as alternating hyperfractionated combination therapy with high doses of cytarabine and methotrexate."
+  },
+  {
+   "name": "VR-CAP",
+   "mechanism": null,
+   "context": "Regimen replacing vincristine with bortezomib in R-CHOP; a cited trial reported significantly longer median OS with increased hematologic toxicity."
+  },
+  {
+   "name": "cyclophosphamide",
+   "mechanism": null,
+   "context": "Component of background MCL regimens and previous treatments received by R/R patients."
+  },
+  {
+   "name": "doxorubicin",
+   "mechanism": null,
+   "context": "Component of background MCL regimens and previous treatments received by R/R patients."
+  },
+  {
+   "name": "vincristine",
+   "mechanism": null,
+   "context": "Component of background regimens and previous therapy; replaced by bortezomib in VR-CAP."
+  },
+  {
+   "name": "prednisone",
+   "mechanism": null,
+   "context": "R-CHOP component and constituent of previous combination therapy in the R/R cohort."
+  },
+  {
+   "name": "dexamethasone",
+   "mechanism": null,
+   "context": "HyperCVAD component and constituent of a previous cisplatin–cytarabine regimen in the R/R cohort."
+  },
+  {
+   "name": "cytarabine",
+   "mechanism": null,
+   "context": "Component of HyperCVAD and several previous therapies received by R/R patients."
+  },
+  {
+   "name": "methotrexate",
+   "mechanism": null,
+   "context": "Used at high doses with cytarabine in the alternating portion of HyperCVAD."
+  },
+  {
+   "name": "bortezomib",
+   "mechanism": null,
+   "context": "Replaced vincristine in VR-CAP in a cited TN MCL trial."
+  },
+  {
+   "name": "Bruton tyrosine kinase (BTK) inhibitors",
+   "mechanism": "Inhibit BTK.",
+   "context": "Targeted treatments established in R/R MCL and being investigated earlier in the disease course."
+  },
+  {
+   "name": "chimeric antigen receptor (CAR) T-cell therapies",
+   "mechanism": null,
+   "context": "Discussed as effective targeted treatment options for R/R MCL."
+  },
+  {
+   "name": "immunomodulatory agents",
+   "mechanism": null,
+   "context": "Discussed among effective targeted treatment options for R/R MCL."
+  },
+  {
+   "name": "proteasome inhibitors",
+   "mechanism": null,
+   "context": "Discussed among effective targeted treatment options for R/R MCL."
+  },
+  {
+   "name": "BCL-2 inhibitor therapy",
+   "mechanism": null,
+   "context": "Previous exposure was an exclusion criterion."
+  },
+  {
+   "name": "chlorambucil",
+   "mechanism": null,
+   "context": "Previously administered with rituximab to patients in the R/R cohort."
+  },
+  {
+   "name": "cisplatin",
+   "mechanism": null,
+   "context": "Component of previous cytarabine-containing combinations in the R/R cohort."
+  },
+  {
+   "name": "etoposide",
+   "mechanism": null,
+   "context": "Component of a previous cisplatin–cytarabine–methylprednisolone combination in the R/R cohort."
+  },
+  {
+   "name": "methylprednisolone",
+   "mechanism": null,
+   "context": "Component of a previous cisplatin–cytarabine–etoposide combination in the R/R cohort."
+  },
+  {
+   "name": "enzalutamide",
+   "mechanism": null,
+   "context": "Previous treatment received through an MCL clinical trial by a patient in the R/R cohort."
+  },
+  {
+   "name": "lenalidomide",
+   "mechanism": null,
+   "context": "Previous therapy received in the R/R cohort."
+  },
+  {
+   "name": "ONC201",
+   "mechanism": null,
+   "context": "Previous therapy received in the R/R cohort."
+  },
+  {
+   "name": "ibrutinib",
+   "mechanism": "BTK inhibitor.",
+   "context": "Discussed in cited BR combination trials and a direct safety comparison with acalabrutinib."
+  },
+  {
+   "name": "zanubrutinib",
+   "mechanism": "BTK inhibitor.",
+   "context": "Discussed as being investigated in TN MCL with CIT and in chemotherapy-free approaches."
+  },
+  {
+   "name": "rituximab, bendamustine, and ibrutinib",
+   "mechanism": null,
+   "context": "Combination evaluated in a cited phase I/Ib study involving TN MCL or R/R NHL."
+  },
+  {
+   "name": "BR-ibrutinib",
+   "mechanism": null,
+   "context": "SHINE trial regimen that improved median PFS compared with BR-placebo without an OS benefit and with additional toxicity."
+  },
+  {
+   "name": "BR-placebo",
+   "mechanism": null,
+   "context": "Control regimen in the cited SHINE trial."
+  },
+  {
+   "name": "placebo plus BR",
+   "mechanism": null,
+   "context": "Comparator to ABR in the phase III ECHO trial."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "BTK",
+   "role": "Therapeutic target",
+   "context": "Target inhibited by acalabrutinib and other BTK inhibitors discussed in MCL treatment."
+  },
+  {
+   "name": "BCL-2",
+   "role": "Target of a prior therapy class relevant to eligibility",
+   "context": "Previous BCL-2 inhibitor therapy excluded patients from enrollment."
+  },
+  {
+   "name": "lactate dehydrogenase level",
+   "role": "Prognostic score component",
+   "context": "Baseline factor used to derive the Simplified MIPI score."
+  },
+  {
+   "name": "white cell count",
+   "role": "Prognostic score component",
+   "context": "Baseline factor used to derive the Simplified MIPI score."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "ECOG PS",
+   "description": "Performance status measure reported at baseline and used in calculating the Simplified MIPI score."
+  },
+  {
+   "name": "Ann Arbor",
+   "description": "Disease staging classification used to report stage IV involvement at baseline."
+  },
+  {
+   "name": "Simplified MIPI score",
+   "description": "Baseline prognostic classification derived from age, ECOG PS, lactate dehydrogenase level, and white cell count; categories were Low risk (0-3), Intermediate risk (4-5), and High risk (6-11)."
+  },
+  {
+   "name": "Lugano criteria",
+   "description": "Criteria used for investigator-assessed overall response and complete response."
+  },
+  {
+   "name": "complete response (CR)",
+   "description": "Response category contributing to ORR and permitting continued rituximab therapy in the TN cohort."
+  },
+  {
+   "name": "partial response (PR)",
+   "description": "Response category contributing to ORR and permitting continued rituximab therapy in the TN cohort."
+  },
+  {
+   "name": "stable disease",
+   "description": "Disease response category identified in the response and tumor measurement figure legends."
+  },
+  {
+   "name": "progressive disease (PD)",
+   "description": "Disease response category used in reporting progression, tumor measurement exclusions, and deaths."
+  }
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Patient demographics and disease features at baseline",
+   "data": {
+    "columns": [
+     "Characteristic",
+     "TN cohort N=18",
+     "R/R cohort N=20",
+     "Total N=38"
+    ],
+    "rows": [
+     [
+      "Median age, years (range)",
+      "66.0 (48-86)",
+      "65.0 (47-82)",
+      "65.5 (47-86)"
+     ],
+     [
+      "Male sex, N (%)",
+      "11 (61.1)",
+      "13 (65.0)",
+      "24 (63.2)"
+     ],
+     [
+      "ECOG PS ≤1, N (%)",
+      "18 (100.0)",
+      "19 (95.0)",
+      "37 (97.4)"
+     ],
+     [
+      "Bulky lymph nodes, N (%)",
+      null,
+      null,
+      null
+     ],
+     [
+      ">5 cm",
+      "3 (16.7)",
+      "6 (30.0)",
+      "9 (23.7)"
+     ],
+     [
+      "≥10 cm",
+      "1 (5.6)",
+      "2 (10.0)",
+      "3 (7.9)"
+     ],
+     [
+      "Ann Arbor stage IV, N (%)",
+      "16 (88.9)",
+      "19 (95.0)",
+      "35 (92.1)"
+     ],
+     [
+      "Simplified MIPI score, N (%)",
+      null,
+      null,
+      null
+     ],
+     [
+      "Low-risk category (0-3)",
+      "7 (38.9)",
+      "4 (20.0)",
+      "11 (28.9)"
+     ],
+     [
+      "Intermediate-risk category (4-5)",
+      "7 (38.9)",
+      "12 (60.0)",
+      "19 (50.0)"
+     ],
+     [
+      "High-risk category (6-11)",
+      "2 (11.1)",
+      "3 (15.0)",
+      "5 (13.2)"
+     ],
+     [
+      "Unavailable score",
+      "2 (11.1)",
+      "1 (5.0)",
+      "3 (7.9)"
+     ],
+     [
+      "Bone marrow disease involvement, N (%)",
+      "15 (83.3)",
+      "9 (45.0)",
+      "24 (63.2)"
+     ],
+     [
+      "Blastoid MCL, N (%)",
+      "1 (5.6)",
+      "3 (15.0)",
+      "4 (10.5)"
+     ]
+    ]
+   },
+   "summary": "Baseline characteristics are presented for 18 TN and 20 R/R patients. Median age was 66.0 years in TN patients and 65.0 years in R/R patients. Ann Arbor stage IV disease affected 35 (92.1%) overall, and ECOG PS ≤1 was recorded in 37 (97.4%). Bone marrow involvement was more frequent in the TN cohort. Simplified MIPI scores were derived from baseline age, ECOG PS, lactate dehydrogenase level, and white cell count; their possible range depended on these factors."
+  },
+  {
+   "title": "Table 2. Study completion and reasons for discontinuation",
+   "data": {
+    "columns": [
+     "Disposition, N (%)",
+     "TN cohort N=18",
+     "R/R cohort N=20",
+     "Total N=38"
+    ],
+    "rows": [
+     [
+      "Completed the study while continuing acalabrutinib",
+      "6 (33.3)",
+      "4 (20.0)",
+      "10 (26.3)"
+     ],
+     [
+      "Reasons for leaving the study",
+      null,
+      null,
+      null
+     ],
+     [
+      "Death",
+      "5 (27.8)",
+      "5 (25.0)",
+      "10 (26.3)"
+     ],
+     [
+      "Death attributed to disease progression",
+      "0",
+      "1 (5.0)",
+      "1 (2.6)"
+     ],
+     [
+      "Death attributed to AE/SAE",
+      "1 (5.6)",
+      "2 (10.0)",
+      "3 (7.9)"
+     ],
+     [
+      "Death attributed to other or unknown causes",
+      "4 (22.2)",
+      "2 (10.0)",
+      "6 (15.8)"
+     ],
+     [
+      "Objective disease progression documented, for example by PET or CT",
+      "1 (5.6)",
+      "4 (20.0)",
+      "5 (13.2)"
+     ],
+     [
+      "Consent withdrawn",
+      "0",
+      "2 (10.0)",
+      "2 (5.3)"
+     ],
+     [
+      "Investigator-directed withdrawal",
+      "1 (5.6)",
+      "1 (5.0)",
+      "2 (5.3)"
+     ],
+     [
+      "Discontinuation because of AE/SAE",
+      "2 (11.0)",
+      "1 (5.0)",
+      "3 (7.9)"
+     ],
+     [
+      "Other discontinuation reasons",
+      "3 (16.7)",
+      "3 (15.0)",
+      "6 (15.8)"
+     ]
+    ]
+   },
+   "summary": "A total of 10 (26.3%) patients completed the study while remaining on acalabrutinib. Death was the most frequent reason for study discontinuation. The death category includes only deaths occurring before study withdrawal: of 6 deaths in the R/R cohort, 5 caused discontinuation, whereas one occurred after consent withdrawal and was therefore classified under consent withdrawal. Additional information about deaths of unknown cause is referenced in the Online Supplementary Appendix."
+  },
+  {
+   "title": "Table 3. Treatment-emergent AE reported in ≥30% of patients and selected events of clinical interest",
+   "data": {
+    "columns": [
+     "Adverse event",
+     "TN cohort N=18",
+     null,
+     "R/R cohort N=20",
+     null,
+     "Total N=38",
+     null
+    ],
+    "rows": [
+     [
+      "Frequently reported AE, N (%)",
+      "Any grade",
+      "Grade 3/4",
+      "Any grade",
+      "Grade 3/4",
+      "Any grade",
+      "Grade 3/4"
+     ],
+     [
+      "Nausea",
+      "14 (77.8)",
+      "0",
+      "8 (40.0)",
+      "0",
+      "22 (57.9)",
+      "0"
+     ],
+     [
+      "Fatigue",
+      "13 (72.2)",
+      "0",
+      "7 (35.0)",
+      "1 (5.0)",
+      "20 (52.6)",
+      "1 (2.6)"
+     ],
+     [
+      "Cough",
+      "11 (61.1)",
+      "0",
+      "8 (40.0)",
+      "0",
+      "19 (50.0)",
+      "0"
+     ],
+     [
+      "Headache",
+      "11 (61.1)",
+      "0",
+      "4 (20.0)",
+      "0",
+      "15 (39.5)",
+      "0"
+     ],
+     [
+      "Vomiting",
+      "10 (55.6)",
+      "0",
+      "6 (30.0)",
+      "0",
+      "16 (42.1)",
+      "0"
+     ],
+     [
+      "Constipation",
+      "9 (50.0)",
+      "0",
+      "5 (25.0)",
+      "0",
+      "14 (36.8)",
+      "0"
+     ],
+     [
+      "Diarrhea",
+      "9 (50.0)",
+      "0",
+      "8 (40.0)",
+      "3 (15.0)",
+      "17 (44.7)",
+      "3 (7.9)"
+     ],
+     [
+      "Upper respiratory tract infection",
+      "8 (44.4)",
+      "0",
+      "8 (40.0)",
+      "0",
+      "16 (42.1)",
+      "0"
+     ],
+     [
+      "Dizziness",
+      "7 (38.9)",
+      "0",
+      "4 (20.0)",
+      "1 (5.0)",
+      "11 (28.9)",
+      "1 (2.6)"
+     ],
+     [
+      "Neutropenia",
+      "7 (38.9)",
+      "7 (38.9)",
+      "11 (55.0)",
+      "10 (50.0)",
+      "18 (47.4)",
+      "17 (44.7)"
+     ],
+     [
+      "Pyrexia",
+      "7 (38.9)",
+      "0",
+      "3 (15.0)",
+      "0",
+      "10 (26.3)",
+      "0"
+     ],
+     [
+      "Arthralgia",
+      "6 (33.3)",
+      "1 (5.6)",
+      "1 (5.0)",
+      "0",
+      "7 (18.4)",
+      "1 (2.6)"
+     ],
+     [
+      "Rash",
+      "6 (33.3)",
+      "0",
+      "5 (25.0)",
+      "0",
+      "11 (28.9)",
+      "0"
+     ],
+     [
+      "Selected events of clinical interest, N (%)",
+      "Any grade",
+      "Grade ≥3",
+      "Any grade",
+      "Grade ≥3",
+      "Any grade",
+      "Grade ≥3"
+     ],
+     [
+      "Cardiac events",
+      "4 (22.2)",
+      "3 (16.7)",
+      "4 (20.0)",
+      "3 (15.0)",
+      "8 (21.1)",
+      "6 (15.8)"
+     ],
+     [
+      "Hypertension",
+      "3 (16.7)",
+      "3 (16.7)",
+      "2 (10.0)",
+      "2 (10.0)",
+      "5 (13.2)",
+      "5 (13.2)"
+     ],
+     [
+      "Neutropenia",
+      "10 (55.6)",
+      "8 (44.4)",
+      "13 (65.0)",
+      "12 (60.0)",
+      "23 (60.5)",
+      "20 (52.6)"
+     ],
+     [
+      "Thrombocytopenia",
+      "2 (11.1)",
+      "2 (11.1)",
+      "4 (20.0)",
+      "3 (15.0)",
+      "6 (15.8)",
+      "5 (13.2)"
+     ],
+     [
+      "Hemorrhage",
+      "8 (44.4)",
+      "2 (11.1)",
+      "6 (30.0)",
+      "3 (15.0)",
+      "14 (36.8)",
+      "5 (13.2)"
+     ],
+     [
+      "Major hemorrhage",
+      "2 (11.1)",
+      "2 (11.1)",
+      "3 (15.0)",
+      "3 (15.0)",
+      "5 (13.2)",
+      "5 (13.2)"
+     ],
+     [
+      "Infections",
+      "13 (72.2)",
+      "5 (27.8)",
+      "15 (75.0)",
+      "6 (30.0)",
+      "28 (73.7)",
+      "11 (28.9)"
+     ],
+     [
+      "Interstitial lung disease/pneumonitis",
+      "3 (16.7)",
+      "1 (5.6)",
+      "2 (10.0)",
+      "0",
+      "5 (13.2)",
+      "1 (2.6)"
+     ],
+     [
+      "Second primary malignancies",
+      "4 (22.2)",
+      "1 (5.6)",
+      "2 (10.0)",
+      "0",
+      "6 (15.8)",
+      "1 (2.6)"
+     ],
+     [
+      "Second primary malignancies other than skin cancers",
+      "2 (11.1)",
+      "1 (5.6)",
+      "1 (5.0)",
+      "0",
+      "3 (7.9)",
+      "1 (2.6)"
+     ]
+    ]
+   },
+   "summary": "The table separates frequently reported treatment-emergent AE from selected events of clinical interest, with cohort-specific and overall counts by severity. Nausea and fatigue were frequent in TN patients, while neutropenia was frequent in R/R patients. Neutropenia is reported separately in the two sections with different counts: overall grade 3/4 neutropenia among common AE was 17 (44.7%), whereas grade ≥3 neutropenia among events of clinical interest was 20 (52.6%). Overall grade ≥3 infections and major hemorrhage occurred in 11 (28.9%) and 5 (13.2%), respectively. Further details on cardiac events, hemorrhage, and infections are referenced in the Online Supplementary Appendix."
+  }
+ ],
+ "main_conclusion": "The authors conclude that ABR showed high efficacy in TN and R/R MCL, with tolerability consistent with the established safety profiles of its individual components and no new safety signals. The small sample limits interpretation of some observations, but the findings support further evaluation in TN MCL through the placebo-controlled phase III ECHO trial to confirm long-term safety and efficacy.",
+ "narrative_summary": "ACE-LY-106 was a multicenter, open-label phase Ib study evaluating acalabrutinib, bendamustine, and rituximab (ABR) in 18 patients with TN MCL and 20 with R/R MCL. Patients received acalabrutinib 100 mg orally twice daily until progression or discontinuation, with bendamustine and rituximab for up to 6 cycles; responding TN patients could receive additional rituximab. Safety was the primary objective, with investigator-assessed response and time-to-event outcomes also evaluated.\n\nORR by Lugano criteria was 94.4% (95% CI: 72.7, 99.9) in TN patients and 85.0% (95% CI: 62.1, 96.8) in R/R patients; CR rates were 77.8% and 70.0%, respectively. After median follow-up of 47.6 months in the TN cohort, median PFS and OS were not reached. In the R/R cohort, median follow-up was 20.4 months, median PFS was 28.6 months (95% CI: 11.8, non-evaluable [NE]), and median OS was not reached.\n\nMost AE were grades 1 or 2, although grade 3-4 AE affected 72.2% of TN patients and 85.0% of R/R patients, most commonly neutropenia. No DLT, atrial fibrillation, ventricular tachyarrhythmias, or tumor lysis syndrome occurred. Fatal AE comprised acalabrutinib-related pneumonitis in one TN patient and COVID-19 and cerebrospinal meningitis, unrelated to study medications, in R/R patients. Small cohorts and uncertain causes of several deaths limited interpretation. The authors support further ABR evaluation in TN MCL and exploration of risk- or response-adapted bendamustine use in R/R MCL.",
+ "main_findings": [
+  {
+   "description": "The primary safety assessment identified no additional safety signals with ABR; most AE were grades 1 or 2, and no DLT occurred.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Safety was the primary objective in the TN and R/R MCL cohorts."
+  },
+  {
+   "description": "Grade 3-4 AE affected patients in both treatment cohorts.",
+   "metric": "Grade 3-4 AE rate",
+   "value": "TN: 72.2%; R/R: 85.0%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "TN: 13; R/R: 17",
+   "context": "TN cohort N=18; R/R cohort N=20. Neutropenia was the most frequent grade 3-4 AE."
+  },
+  {
+   "description": "Serious AE of any grade were reported in both cohorts.",
+   "metric": "SAE rate",
+   "value": "TN: 61.1%; R/R: 65.0%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "TN: 11 patients; R/R: 13 patients",
+   "context": "TN cohort N=18; R/R cohort N=20."
+  },
+  {
+   "description": "Investigator assessment using Lugano criteria showed a high ORR in the TN cohort.",
+   "metric": "ORR",
+   "value": "94.4%",
+   "ci_95": "72.7, 99.9",
+   "p_value": null,
+   "n_events": "17/18 patients",
+   "context": "TN MCL treated with ABR."
+  },
+  {
+   "description": "Investigator assessment using Lugano criteria showed a high ORR in the R/R cohort.",
+   "metric": "ORR",
+   "value": "85.0%",
+   "ci_95": "62.1, 96.8",
+   "p_value": null,
+   "n_events": "17/20 patients",
+   "context": "R/R MCL treated with ABR."
+  },
+  {
+   "description": "Most patients in the TN cohort achieved CR according to Lugano criteria.",
+   "metric": "CR rate",
+   "value": "77.8%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "14/18 patients",
+   "context": "TN MCL; investigator-assessed response."
+  },
+  {
+   "description": "Most patients in the R/R cohort achieved CR according to Lugano criteria.",
+   "metric": "CR rate",
+   "value": "70.0%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "14/20 patients",
+   "context": "R/R MCL; investigator-assessed response."
+  },
+  {
+   "description": "Assessment based only on PET/CT yielded a high CR rate in the TN cohort.",
+   "metric": "CR rate by PET/CT alone",
+   "value": "88.9%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "16/18 patients",
+   "context": "TN MCL."
+  },
+  {
+   "description": "Assessment based only on PET/CT yielded a high CR rate in the R/R cohort.",
+   "metric": "CR rate by PET/CT alone",
+   "value": "80.0%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "16/20 patients",
+   "context": "R/R MCL."
+  },
+  {
+   "description": "The median duration of response remained unreached in the TN cohort.",
+   "metric": "Median DOR",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "TN MCL; median DOR was not reached."
+  },
+  {
+   "description": "The R/R cohort had a prolonged median duration of response.",
+   "metric": "Median DOR",
+   "value": "43.5 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "R/R MCL."
+  },
+  {
+   "description": "Median PFS remained unreached in the TN cohort.",
+   "metric": "Median PFS",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Median PFS was not reached after median follow-up of 47.6 months (range: 0.6-72.4)."
+  },
+  {
+   "description": "Median OS remained unreached in the TN cohort.",
+   "metric": "Median OS",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Median OS was not reached after median follow-up of 47.6 months (range: 0.6-72.4)."
+  },
+  {
+   "description": "Estimated PFS in the TN cohort remained high at 12 months.",
+   "metric": "12-month PFS rate",
+   "value": "88.5%",
+   "ci_95": "61.4, 97.0",
+   "p_value": null,
+   "n_events": null,
+   "context": "TN MCL; Kaplan-Meier estimate."
+  },
+  {
+   "description": "Estimated PFS in the TN cohort was sustained at 36 months.",
+   "metric": "36-month PFS rate",
+   "value": "68.1%",
+   "ci_95": "39.2, 85.4",
+   "p_value": null,
+   "n_events": null,
+   "context": "TN MCL; Kaplan-Meier estimate."
+  },
+  {
+   "description": "Estimated OS in the TN cohort was high at 12 months.",
+   "metric": "12-month OS rate",
+   "value": "88.9%",
+   "ci_95": "62.4, 97.1",
+   "p_value": null,
+   "n_events": null,
+   "context": "TN MCL; Kaplan-Meier estimate."
+  },
+  {
+   "description": "Estimated OS in the TN cohort remained sustained at 36 months.",
+   "metric": "36-month OS rate",
+   "value": "74.6%",
+   "ci_95": "45.0, 89.8",
+   "p_value": null,
+   "n_events": null,
+   "context": "TN MCL; Kaplan-Meier estimate."
+  },
+  {
+   "description": "Median PFS was estimated in the R/R cohort.",
+   "metric": "Median PFS",
+   "value": "28.6 months",
+   "ci_95": "11.8, non-evaluable [NE]",
+   "p_value": null,
+   "n_events": null,
+   "context": "Median follow-up was 20.4 months (range: 1.2-64.2)."
+  },
+  {
+   "description": "Median OS remained unreached in the R/R cohort.",
+   "metric": "Median OS",
+   "value": null,
+   "ci_95": "16.6, NE",
+   "p_value": null,
+   "n_events": null,
+   "context": "Median OS was not reached after median follow-up of 20.4 months (range: 1.2-64.2)."
+  },
+  {
+   "description": "Estimated PFS in the R/R cohort was assessed at 12 months.",
+   "metric": "12-month PFS rate",
+   "value": "73.0%",
+   "ci_95": "46.7, 87.8",
+   "p_value": null,
+   "n_events": null,
+   "context": "R/R MCL; Kaplan-Meier estimate."
+  },
+  {
+   "description": "Estimated PFS in the R/R cohort was assessed at 36 months.",
+   "metric": "36-month PFS rate",
+   "value": "47.3%",
+   "ci_95": "22.6, 68.6",
+   "p_value": null,
+   "n_events": null,
+   "context": "R/R MCL; Kaplan-Meier estimate."
+  },
+  {
+   "description": "Estimated OS in the R/R cohort was high at 12 months.",
+   "metric": "12-month OS rate",
+   "value": "88.7%",
+   "ci_95": "61.4, 97.1",
+   "p_value": null,
+   "n_events": null,
+   "context": "R/R MCL; Kaplan-Meier estimate."
+  },
+  {
+   "description": "Estimated OS in the R/R cohort remained sustained at 36 months.",
+   "metric": "36-month OS rate",
+   "value": "69.7%",
+   "ci_95": "41.5, 86.2",
+   "p_value": null,
+   "n_events": null,
+   "context": "R/R MCL; Kaplan-Meier estimate."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": "Most AE were grades 1 or 2, with no additional safety signals identified. Any-grade SAE occurred in 11 patients (61.1%) in the TN cohort and 13 patients (65.0%) in the R/R cohort. No DLT occurred.",
+  "grade_3_4_events": "Grade 3-4 AE affected 13 patients (72.2%) in the TN cohort and 17 patients (85.0%) in the R/R cohort. The most frequent was neutropenia: TN, 7 (38.9%); R/R, 10 (50.0%).",
+  "discontinuations": "AE prompted acalabrutinib discontinuation in 6 patients (33.3%) in the TN cohort and 9 patients (45%) in the R/R cohort. One TN patient (6.7%) stopped acalabrutinib because of an allergic reaction before completing 6 cycles of BR. Acalabrutinib dose reductions for AE occurred in 4 (22.2%) TN patients and 2 (10.0%) R/R patients; bendamustine dose reductions for AE occurred in 6 (33.3%) TN patients and 5 (25.0%) R/R patients. Table 2 lists study discontinuation due to AE/SAE separately from deaths: TN, 2 (11.0%); R/R, 1 (5.0%); total, 3 (7.9%).",
+  "related_deaths": "One TN patient died from pneumonitis attributed to acalabrutinib. Fatal AE in the R/R cohort were COVID-19 (N=1) and cerebrospinal meningitis (N=1); both were considered unrelated to study medications.",
+  "notable_adverse_events": [
+   "Nausea: any grade, TN 14 (77.8%), R/R 8 (40.0%), total 22 (57.9%); grade 3/4, TN 0, R/R 0, total 0.",
+   "Fatigue: any grade, TN 13 (72.2%), R/R 7 (35.0%), total 20 (52.6%); grade 3/4, TN 0, R/R 1 (5.0%), total 1 (2.6%).",
+   "Cough: any grade, TN 11 (61.1%), R/R 8 (40.0%), total 19 (50.0%); grade 3/4, TN 0, R/R 0, total 0.",
+   "Headache: any grade, TN 11 (61.1%), R/R 4 (20.0%), total 15 (39.5%); grade 3/4, TN 0, R/R 0, total 0.",
+   "Vomiting: any grade, TN 10 (55.6%), R/R 6 (30.0%), total 16 (42.1%); grade 3/4, TN 0, R/R 0, total 0.",
+   "Constipation: any grade, TN 9 (50.0%), R/R 5 (25.0%), total 14 (36.8%); grade 3/4, TN 0, R/R 0, total 0.",
+   "Diarrhea: any grade, TN 9 (50.0%), R/R 8 (40.0%), total 17 (44.7%); grade 3/4, TN 0, R/R 3 (15.0%), total 3 (7.9%).",
+   "Upper respiratory tract infection: any grade, TN 8 (44.4%), R/R 8 (40.0%), total 16 (42.1%); grade 3/4, TN 0, R/R 0, total 0.",
+   "Dizziness: any grade, TN 7 (38.9%), R/R 4 (20.0%), total 11 (28.9%); grade 3/4, TN 0, R/R 1 (5.0%), total 1 (2.6%).",
+   "Neutropenia in the common-AE category: any grade, TN 7 (38.9%), R/R 11 (55.0%), total 18 (47.4%); grade 3/4, TN 7 (38.9%), R/R 10 (50.0%), total 17 (44.7%).",
+   "Pyrexia: any grade, TN 7 (38.9%), R/R 3 (15.0%), total 10 (26.3%); grade 3/4, TN 0, R/R 0, total 0.",
+   "Arthralgia: any grade, TN 6 (33.3%), R/R 1 (5.0%), total 7 (18.4%); grade 3/4, TN 1 (5.6%), R/R 0, total 1 (2.6%).",
+   "Rash: any grade, TN 6 (33.3%), R/R 5 (25.0%), total 11 (28.9%); grade 3/4, TN 0, R/R 0, total 0.",
+   "Cardiac events of clinical interest: any grade, TN 4 (22.2%), R/R 4 (20.0%), total 8 (21.1%); grade ≥3, TN 3 (16.7%), R/R 3 (15.0%), total 6 (15.8%).",
+   "Hypertension: any grade and grade ≥3, TN 3 (16.7%), R/R 2 (10.0%), total 5 (13.2%).",
+   "Neutropenia in the clinical-interest category: any grade, TN 10 (55.6%), R/R 13 (65.0%), total 23 (60.5%); grade ≥3, TN 8 (44.4%), R/R 12 (60.0%), total 20 (52.6%).",
+   "Thrombocytopenia: any grade, TN 2 (11.1%), R/R 4 (20.0%), total 6 (15.8%); grade ≥3, TN 2 (11.1%), R/R 3 (15.0%), total 5 (13.2%).",
+   "Hemorrhage: any grade, TN 8 (44.4%), R/R 6 (30.0%), total 14 (36.8%); grade ≥3, TN 2 (11.1%), R/R 3 (15.0%), total 5 (13.2%).",
+   "Major hemorrhage: any grade and grade ≥3, TN 2 (11.1%), R/R 3 (15.0%), total 5 (13.2%).",
+   "Infections: any grade, TN 13 (72.2%), R/R 15 (75.0%), total 28 (73.7%); grade ≥3, TN 5 (27.8%), R/R 6 (30.0%), total 11 (28.9%).",
+   "Interstitial lung disease/pneumonitis: any grade, TN 3 (16.7%), R/R 2 (10.0%), total 5 (13.2%); grade ≥3, TN 1 (5.6%), R/R 0, total 1 (2.6%).",
+   "Second primary malignancies: any grade, TN 4 (22.2%), R/R 2 (10.0%), total 6 (15.8%); grade ≥3, TN 1 (5.6%), R/R 0, total 1 (2.6%).",
+   "Second primary malignancies excluding skin cancers: any grade, TN 2 (11.1%), R/R 1 (5.0%), total 3 (7.9%); grade ≥3, TN 1 (5.6%), R/R 0, total 1 (2.6%).",
+   "SAE affecting ≥2 TN patients included pneumonia, N=4 (22.2%), and hypoxia and pyrexia, N=2 each (11.1%). Pneumonia was an SAE in 3 R/R patients (15.0%).",
+   "Neither cohort had atrial fibrillation, ventricular tachyarrhythmias, or tumor lysis syndrome.",
+   "An allergic reaction led one TN patient (6.7%) to discontinue acalabrutinib before completing 6 cycles of BR.",
+   "TN deaths totaled 5 (27.8%): N=1 from pneumonitis related to acalabrutinib and N=4 from unknown causes. The patients with unknown causes of death were aged 65, 79, 81, and 85 years; their respective intervals from the last study-drug dose were 126, 60, 22, and 5 days.",
+   "R/R deaths totaled 6 (30.0%): N=1 from COVID-19 unrelated to study medications, N=1 from cerebrospinal meningitis unrelated to study medications, N=2 from PD, and N=2 from unknown causes.",
+   "Among deaths categorized as unknown, PD had been confirmed 5 days before death in one TN patient and 22 days before death in one R/R patient.",
+   "There were 11 deaths overall, including 6 without a specific attributed cause; 2 of those patients had confirmed progressive disease shortly before death."
+  ]
+ },
+ "subgroup_analyses": [],
+ "secondary_results": [
+  "Enrollment included 38 patients between May 2016 and March 2017 at 15 sites in 3 countries: US, N=26; Poland, N=11; Italy, N=1. The TN cohort included 18 patients and the R/R cohort 20.",
+  "Median age was 66.0 years (48-86) in TN, 65.0 years (47-82) in R/R, and 65.5 years (47-86) overall. The article reports that 55% of participants were ≥65 years old.",
+  "Male participants numbered 11 (61.1%) in TN, 13 (65.0%) in R/R, and 24 (63.2%) overall.",
+  "ECOG PS ≤1 was recorded in 18 (100.0%) TN patients, 19 (95.0%) R/R patients, and 37 (97.4%) overall.",
+  "Lymph nodes >5 cm were present in 3 (16.7%) TN patients, 6 (30.0%) R/R patients, and 9 (23.7%) overall; nodes ≥10 cm were present in 1 (5.6%), 2 (10.0%), and 3 (7.9%), respectively.",
+  "Ann Arbor stage IV disease was recorded in 16 (88.9%) TN patients, 19 (95.0%) R/R patients, and 35 (92.1%) overall.",
+  "Simplified MIPI score low risk (0-3): TN 7 (38.9%), R/R 4 (20.0%), total 11 (28.9%); intermediate risk (4-5): TN 7 (38.9%), R/R 12 (60.0%), total 19 (50.0%); high risk (6-11): TN 2 (11.1%), R/R 3 (15.0%), total 5 (13.2%). Missing scores: TN 2 (11.1%), R/R 1 (5.0%), total 3 (7.9%).",
+  "Bone marrow involvement occurred in 15 (83.3%) TN patients, 9 (45.0%) R/R patients, and 24 (63.2%) overall. Blastoid MCL occurred in 1 (5.6%), 3 (15.0%), and 4 (10.5%), respectively.",
+  "Prior R/R treatments included combinations of antineoplastic agents (45%); cyclophosphamide plus doxorubicin, prednisone, rituximab, and vincristine (45%); bendamustine plus rituximab (25%); cytarabine plus rituximab (15%); rituximab (15%); chlorambucil plus rituximab (5%); cisplatin plus cytarabine and dexamethasone (5%); cisplatin plus cytarabine, etoposide and methylprednisolone (5%); cytarabine (5%); enzalutamide (5%, administered in an earlier MCL clinical trial); lenalidomide (5%); and ONC201 (5%).",
+  "At the June 15, 2022 cutoff, median follow-up was 47.6 months (range: 0.6-72.4) for TN and 20.4 months (range: 1.2-64.2) for R/R.",
+  "The first 6 ABR cycles were completed by 14 (77.8%) TN patients and 10 (50.0%) R/R patients, who subsequently continued acalabrutinib. Failure to complete 6 cycles was most often due to AE, followed by disease progression and investigator withdrawal.",
+  "Median acalabrutinib exposure was 34.0 months in TN and 14.6 months in R/R.",
+  "After the final cutoff, 10 patients judged by investigators to retain treatment benefit entered a post-trial acalabrutinib access program: 6 TN and 4 R/R. Study completion while still receiving acalabrutinib was recorded for TN 6 (33.3%), R/R 4 (20.0%), and total 10 (26.3%).",
+  "Death was the most frequent reason for study discontinuation. Table 2 records discontinuation due to death in TN 5 (27.8%), R/R 5 (25.0%), and total 10 (26.3%). Of the 6 R/R deaths, one occurred after consent withdrawal and was therefore classified as withdrawal of consent rather than death for study disposition; that patient subsequently died from PD.",
+  "Within the death-related study discontinuations in Table 2, disease progression accounted for TN 0, R/R 1 (5.0%), and total 1 (2.6%); AE/SAE accounted for TN 1 (5.6%), R/R 2 (10.0%), and total 3 (7.9%); other/unknown causes accounted for TN 4 (22.2%), R/R 2 (10.0%), and total 6 (15.8%).",
+  "Other study discontinuation reasons in Table 2 were objective evidence of disease progression, such as PET or CT: TN 1 (5.6%), R/R 4 (20.0%), total 5 (13.2%); consent withdrawal: TN 0, R/R 2 (10.0%), total 2 (5.3%); investigator withdrawal: TN 1 (5.6%), R/R 1 (5.0%), total 2 (5.3%); and other reasons: TN 3 (16.7%), R/R 3 (15.0%), total 6 (15.8%).",
+  "The analysis of maximum change in sum of product diameters excluded one TN patient with PD and 2 R/R patients because post-baseline tumor measurements were unavailable.",
+  "The discussion reports more frequent bendamustine discontinuation in R/R patients and describes the ABR toxicity profile as consistent with those of its individual agents.",
+  "As background evidence, a cited phase III study in TN MCL found that replacing vincristine with bortezomib in R-CHOP, producing VR-CAP, significantly improved median OS compared with R-CHOP but increased hematologic toxicity.",
+  "In a cited phase I/Ib study of rituximab, bendamustine, and ibrutinib involving 48 patients with TN MCL or R/R NHL, grade 3 or 4 toxicities included lymphopenia (77%), neutropenia (33%), thrombocytopenia (19%), and rash (25%). These are results of the cited study, not ACE-LY-106.",
+  "In the cited phase III SHINE trial of older TN MCL patients (N=523), median follow-up was 84.7 months and median PFS was 80.6 months with BR-ibrutinib versus 52.9 months with BR-placebo, with no OS benefit. Ibrutinib addition increased pneumonia and atrial fibrillation during maintenance and increased AE-related discontinuations and deaths. Grade 3 or 4 AE occurred in 81.5% with ibrutinib and 77.3% with placebo.",
+  "In a cited phase III comparison in previously treated chronic lymphocytic leukemia, acalabrutinib produced fewer cardiovascular TEAE than ibrutinib. Respective acalabrutinib versus ibrutinib incidences were hypertension 9.4% vs. 23.2%, arthralgia 15.8% vs. 22.8%, diarrhea 34.6% vs. 46.0%, headache 34.6% vs. 20.2%, and cough 28.9% vs. 21.3%. After median follow-up of 40.9 months, all-grade atrial fibrillation / atrial flutter was significantly less frequent with acalabrutinib, 9.4% vs. 16.0% (P=0.02). TEAE-related BTK inhibitor discontinuation occurred in 14.7% versus 21.3%, respectively.",
+  "The discussion reports that an interim analysis of the separate phase III ECHO trial (NCT02972840) showed clinical benefit with ABR in older adults with newly diagnosed MCL."
+ ],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "The multicenter, open-label phase Ib ACE-LY-106 study evaluated the safety and efficacy of acalabrutinib, bendamustine, and rituximab (ABR) in treatment-naïve (TN) and relapsed or refractory (R/R) mantle cell lymphoma (MCL). Acalabrutinib began in cycle 1 and continued until disease progression or treatment discontinuation. Bendamustine was given on days 1 and 2 for up to 6 cycles. Rituximab was administered on day 1 for 6 cycles; in the TN cohort, treatment then continued every other cycle from cycle 8 for 12 additional doses. Enrollment comprised 18 TN patients and 20 R/R patients. Median acalabrutinib exposure was 34.0 months in TN patients and 14.6 months in R/R patients. No additional safety risks emerged, and most adverse events (AE) were grades 1 or 2. Grade 3-4 AE occurred in 13 TN patients (72.2%) and 17 R/R patients (85.0%); neutropenia was the most frequent, affecting 38.9% and 50.0%, respectively. Fatal AE comprised pneumonitis in the TN cohort (N=1) and COVID-19 and cerebrospinal meningitis in the R/R cohort (N=1 each). Overall response rates were 94.4% for TN and 85.0% for R/R patients; complete response rates were 77.8% and 70.0%, respectively. With median follow-up of 47.6 months, median progression-free survival (PFS) and overall survival (OS) remained unreached in the TN cohort. With median follow-up of 20.4 months, the R/R cohort had median PFS of 28.6 months and unreached median OS. The findings indicate that ABR was safe and effective and support additional investigation in TN MCL."
+  },
+  {
+   "heading": "Introduction",
+   "content": "MCL is an uncommon non-Hodgkin lymphoma (NHL) subtype representing 5-10% of NHL cases. Chemoimmunotherapy (CIT) with bendamustine plus rituximab (BR) is an option for TN and R/R MCL, especially in patients >65 years of age who are ineligible for dose-intensified regimens. Real-world evidence identifies BR as the most frequently used first-line regimen, followed by R-CHOP (rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone) and HyperCVAD (hyperfractionated cyclophosphamide, vincristine, doxorubicin, and dexamethasone, alternating with high doses of cytarabine and methotrexate). In a phase III TN MCL study, replacing vincristine in R-CHOP with bortezomib to form VR-CAP significantly prolonged median OS compared with R-CHOP, but increased hematologic toxicity was observed. Relapse and refractory disease remain frequent despite several first-line choices, creating a need for further treatments. Effective targeted options for R/R MCL include Bruton tyrosine kinase (BTK) inhibitors, chimeric antigen receptor (CAR) T-cell therapies, immunomodulatory agents, and proteasome inhibitors. BTK inhibitors have substantially changed MCL management and are standard treatments for R/R disease. Acalabrutinib (A) is a highly selective, second-generation, targeted, covalent BTK inhibitor approved for R/R MCL. The availability of oral targeted agents for relapsed or refractory disease prompted studies of earlier BTK inhibitor use with standard treatment, including this phase Ib ABR trial in TN and R/R MCL. An earlier publication from this multicenter study reported good tolerability and high response rates. The present report provides updated, final safety and efficacy findings after median follow-up of 47.6 months in the TN cohort and 20.4 months in the R/R cohort."
+  },
+  {
+   "heading": "Treatment regimen",
+   "content": "Acalabrutinib was administered orally at 100 mg twice daily beginning on day 1, cycle 1 and continuing until disease progression or treatment discontinuation. Bendamustine 90 mg/m2 was infused intravenously over 30 minutes on days 1 and 2 of each 28-day cycle for up to 6 cycles. Rituximab 375 mg/m2 was administered on day 1 of each cycle for 6 cycles. TN MCL patients achieving partial response (PR) or complete response (CR) continued rituximab every other cycle, beginning with cycle 8, for up to 12 doses."
+  },
+  {
+   "heading": "Study design and population",
+   "content": "This report concerns part 1 of the multicenter, open-label phase Ib ACE-LY-106 trial evaluating ABR safety and efficacy in TN and R/R MCL; its clinicaltrials.gov identifier is NCT02717624. Detailed methods are provided in the Online Supplementary Appendix. Adults with pathologically confirmed MCL entered 2 cohorts: TN MCL or R/R MCL. The R/R cohort required relapse after or refractoriness to ≥1 prior therapies. Previous treatment with a BTK inhibitor or BCL-2 inhibitor, or significant cardiovascular disease as specified in the Online Supplementary Appendix, excluded participation."
+  },
+  {
+   "heading": "Ethical issues",
+   "content": "The trial followed the ethical principles of the Declaration of Helsinki and the International Conference on Harmonization of Good Clinical Practice guidelines. Institutional review boards approved the protocol, and every patient gave written informed consent. The analysis used a data cutoff of June 15, 2022."
+  },
+  {
+   "heading": "Endpoints and assessments",
+   "content": "The primary objective was to characterize ABR safety through the type, frequency, severity, onset, duration, and study-drug relationship of treatment-emergent adverse events (TEAE), laboratory abnormalities, serious AE (SAE), dose-limiting toxicities (DLT), and AE causing study-treatment discontinuation. A DLT review evaluated the combination's toxicity. Secondary efficacy endpoints in TN and R/R MCL were investigator-assessed overall response rate (ORR), duration of response (DOR), and PFS."
+  },
+  {
+   "heading": "Statistical analyses",
+   "content": "Descriptive statistics summarized baseline demographics, disease features, study-drug administration, efficacy, and safety. ORR was expressed as patient counts and percentages, with corresponding 95% Confidence Interval (CI) calculated using the exact binomial Clopper-Pearson method. Best overall responses according to Lugano criteria and PET/CT alone were tabulated as counts and percentages within each response category. Kaplan-Meier (K-M) curves estimated the distributions of DOR, PFS, and OS. K-M methods also estimated the proportions remaining event-free or alive, and two-sided 95% CI were calculated and reported for the median. Numbers at risk were reported at six months, nine months, and every three months thereafter."
+  },
+  {
+   "heading": "Figure 1. Study design.",
+   "content": "The study-design figure describes 28-day cycles. The response-dependent treatment component applied only to patients with PR or better, and continued treatment extended until disease progression or discontinuation for any reason."
+  },
+  {
+   "heading": "Patients and exposure",
+   "content": "From May 2016 through March 2017, 38 patients were enrolled at 15 sites in 3 countries: US, N=26; Poland, N=11; and Italy, N=1. The TN cohort contained 18 patients and the R/R cohort 20 patients. Table 1 summarizes demographics and baseline characteristics. Among all participants, 55% were ≥65 years of age and 92% had Ann Arbor stage IV disease. Previous treatments in the R/R cohort included combinations of antineoplastic agents (45%); cyclophosphamide plus doxorubicin, prednisone, rituximab, and vincristine (45%); bendamustine plus rituximab (25%); cytarabine plus rituximab (15%); rituximab (15%); chlorambucil plus rituximab (5%); cisplatin plus cytarabine and dexamethasone (5%); cisplatin plus cytarabine, etoposide and methylprednisolone (5%); cytarabine (5%); enzalutamide (5%), administered in an earlier MCL clinical trial; lenalidomide (5%); and ONC201 (5%). At cutoff, median follow-up was 47.6 months (range: 0.6-72.4) for TN patients and 20.4 months (range: 1.2-64.2) for R/R patients. Online Supplementary Table S1 provides treatment exposure and disposition details. The first 6 ABR cycles were completed by 14 TN patients (77.8%) and 10 R/R patients (50.0%), who then continued acalabrutinib. AE were the most frequent reason for not completing 6 cycles, followed by disease progression and investigator withdrawal. One TN patient (6.7%) stopped acalabrutinib because of an allergic reaction before completing 6 BR cycles. No DLT occurred. Median acalabrutinib exposure was 34.0 months in TN patients versus 14.6 months in R/R patients. After the final cutoff, 10 patients judged by investigators to be continuing to benefit—6 TN and 4 R/R—received acalabrutinib through a post-trial access program. All remaining patients discontinued the study, most commonly because of death, as detailed in Table 2. AE caused acalabrutinib discontinuation in 6 TN patients (33.3%) and 9 R/R patients (45%), with details in Online Supplementary Tables S2 and S3. AE-related acalabrutinib dose reductions occurred in 4 TN patients (22.2%) and 2 R/R patients (10.0%). AE-related bendamustine dose reductions occurred in 6 TN patients (33.3%) and 5 R/R patients (25.0%)."
+  },
+  {
+   "heading": "Safety",
+   "content": "The most frequent any-grade AE in TN patients were nausea (N=14, 77.8%), fatigue (N=13, 72.2%), cough (N=11, 61.1%), and headache (N=11, 61.1%). In R/R patients, the most frequent were neutropenia (N=11, 55%), upper respiratory infection (N=8, 40.0%), nausea (N=8, 40.0%), cough (N=8, 40.0%), and diarrhea (N=8, 40.0%). Table 3 presents these events and events of clinical interest. Most AE were grades 1 or 2. Grade 3 or 4 AE affected 72.2% of TN patients and 85.0% of R/R patients; neutropenia was the most common, occurring in 38.9% and 50%, respectively. Any-grade SAE occurred in 11 TN patients (61.1%) and 13 R/R patients (65.0%). SAE affecting ≥2 TN patients were pneumonia (N=4, 22.2%), hypoxia (N=2, 11.1%), and pyrexia (N=2, 11.1%). Pneumonia affected 3 R/R patients (15.0%). Neither cohort experienced atrial fibrillation, ventricular tachyarrhythmias, or tumor lysis syndrome. There were 5 deaths (27.8%) in the TN cohort: N=1 from pneumonitis considered related to acalabrutinib and N=4 from unknown causes. The patients with unknown causes of death were aged 65, 79, 81, and 85 years; their last study-drug doses had been 126, 60, 22, and 5 days before death, respectively. In the R/R cohort, 6 patients (30.0%) died: N=2 from AE, comprising COVID-19 (N=1) and cerebrospinal meningitis (N=1), both unrelated to study medications; N=2 from progressive disease (PD); and N=2 from unknown causes. Among deaths classified as unknown, one TN patient had PD confirmed 5 days before death and one R/R patient had PD confirmed 22 days before death. Of the 6 R/R deaths, 5 patients discontinued the study because of death; the other patient first withdrew consent and subsequently died from PD. Table 2 and Online Supplementary Table S4 provide additional disposition and death information."
+  },
+  {
+   "heading": "Table 1. Demographics and baseline characteristics.",
+   "content": "The table compares TN and R/R cohorts and the overall population for age, sex, ECOG PS, bulky lymph nodes, Ann Arbor stage IV disease, Simplified MIPI score risk categories and missing assessments, bone marrow involvement, and blastoid MCL. Simplified MIPI scores were derived from baseline age, ECOG PS, lactate dehydrogenase level, and white cell count; the possible score range depends on the ranges of these factors."
+  },
+  {
+   "heading": "Table 2. Patients’ disposition.",
+   "content": "The table presents study completion while still receiving acalabrutinib and reasons for discontinuation in each cohort and overall. Reasons include death with its associated cause categories, objective evidence of disease progression such as PET or CT, consent withdrawal, investigator withdrawal, AE/SAE, and other reasons. Deaths counted as reasons for discontinuation include only deaths occurring before study discontinuation. Of the 6 R/R deaths, 5 led to study discontinuation; the patient who died after withdrawing consent remained classified under consent withdrawal rather than death. Additional details on deaths from unknown causes are provided in the Online Supplementary Appendix."
+  },
+  {
+   "heading": "Table 3. Treatment-emergent adverse events occurring in ≥30% of patients and events of clinical interest.",
+   "content": "The table compares common treatment-emergent AE of any grade and Grade 3/4 across the TN cohort, R/R cohort, and overall population. It separately presents events of clinical interest of any grade and Grade ≥3, including cardiac events, hypertension, neutropenia, thrombocytopenia, hemorrhage, major hemorrhage, infections, interstitial lung disease/pneumonitis, and second primary malignancies, including a category excluding skin cancers. The Online Supplementary Appendix supplies further information about cardiac events, hemorrhage, and infections."
+  },
+  {
+   "heading": "Efficacy",
+   "content": "Investigator-assessed ORR using Lugano criteria was 94.4% in TN patients (17/18 patients; 95% CI: 72.7, 99.9) and 85.0% in R/R patients (17/20 patients; 95% CI: 62.1, 96.8). Lugano-based CR rates were 77.8% in the TN cohort (14/18 patients) and 70.0% in the R/R cohort (14/20 patients). When assessed by PET/CT alone, CR rates were 88.9% (16/18 patients) and 80.0% (16/20 patients), respectively; these results are also presented in Online Supplementary Figure S1. Median DOR remained unreached in TN patients and was 43.5 months in R/R patients. Figure 3A and B display maximum changes in the sum of product diameters for each cohort. In TN patients, after median follow-up of 47.6 months (range: 0.6-72.4), neither median PFS nor median OS had been reached. Estimated TN PFS was 88.5% at 12 months (95% CI: 61.4, 97.0) and 68.1% at 36 months (95% CI: 39.2, 85.4). Estimated TN OS was 88.9% at 12 months (95% CI: 62.4, 97.1) and 74.6% at 36 months (95% CI: 45.0, 89.8). In R/R patients, after median follow-up of 20.4 months (range: 1.2-64.2), median PFS was 28.6 months (95% CI: 11.8, non-evaluable [NE]) and median OS remained unreached (95% CI: 16.6, NE). Estimated R/R PFS was 73.0% at 12 months (95% CI: 46.7, 87.8) and 47.3% at 36 months (95% CI: 22.6, 68.6). Estimated R/R OS was 88.7% at 12 months (95% CI: 61.4, 97.1) and 69.7% at 36 months (95% CI: 41.5, 86.2)."
+  },
+  {
+   "heading": "Discussion",
+   "content": "The authors interpret this phase Ib study as showing that ABR is tolerable, with toxicity consistent with the established profiles of acalabrutinib, bendamustine, and rituximab individually, and effective in both TN and R/R MCL. Safety and tolerability are important in lymphoma treatment selection. Available MCL treatments depend on age, fitness, baseline comorbidities, disease stage, and other factors, and often use CIT, particularly bendamustine-containing combinations. BTK inhibitors are approved oral targeted options for R/R MCL with acceptable safety profiles. Ibrutinib, acalabrutinib, and zanubrutinib are being studied in TN MCL with CIT and in chemotherapy-free regimens. No BTK inhibitor-based combination was currently approved for MCL, but recent and ongoing trials have yielded important findings. A phase I/Ib study of rituximab, bendamustine, and ibrutinib in 48 patients with TN MCL or R/R NHL reported expected grade 3 or 4 toxicities, including lymphopenia (77%), neutropenia (33%), thrombocytopenia (19%), and rash (25%). The placebo-controlled phase III SHINE trial evaluated ibrutinib plus BR in older TN MCL patients (N=523). At median follow-up of 84.7 months, median PFS was longer with BR-ibrutinib than BR-placebo, at 80.6 vs. 52.9 months, respectively, with no OS benefit. Adding ibrutinib increased toxicity, including pneumonia and atrial fibrillation during maintenance, and produced higher rates of AE-related discontinuation and death than BR-placebo. Grade 3 or 4 AE occurred in 81.5% of ibrutinib-treated patients and 77.3% of placebo-treated patients in SHINE. Acalabrutinib was designed for greater BTK potency and selectivity to reduce the off-target effects observed with ibrutinib. A phase III direct comparison in previously treated chronic lymphocytic leukemia demonstrated differences between acalabrutinib and ibrutinib. Acalabrutinib recipients experienced fewer cardiovascular TEAE and lower rates of hypertension (9.4% vs. 23.2%), arthralgia (15.8% vs. 22.8%), and diarrhea (34.6% vs. 46.0%), but higher rates of headache (34.6% vs. 20.2%) and cough (28.9% vs. 21.3%). After median follow-up of 40.9 months in that study, all-grade atrial fibrillation / atrial flutter was significantly less frequent with acalabrutinib than ibrutinib (9.4% vs. 16.0%, respectively; P=0.02). TEAE-related BTK inhibitor discontinuation was also lower with acalabrutinib (14.7% vs. 21.3%). Acalabrutinib's greater specificity motivated the present study hypothesis, and the authors consider the results to confirm that adding it to BR can yield durable remissions without new safety signals. They regard the trial as establishing ABR's safety profile and suggesting high efficacy despite small sample sizes, with CR in most TN and R/R patients (77.8% and 70%, respectively). More frequent bendamustine discontinuation in R/R patients, together with its lymphodepleting effects, suggests that risk- or response-adapted approaches to bendamustine use in R/R MCL should be investigated. Stated limitations include the small sample size and variable underlying reasons for discontinuation during the study period, including PD in 2 patients. Of 11 deaths during the study, 6 could not be assigned a specific cause, although 2 of these patients had PD confirmed shortly before death. These factors limit interpretation of deaths and discontinuations. Based on these phase I findings, the randomized, placebo-controlled phase III ECHO trial, NCT02972840, is evaluating whether ABR improves PFS compared with placebo plus BR in older adults with newly diagnosed MCL. An interim analysis demonstrated clinical benefit with ABR in that population. ECHO and other first-line BTK inhibitor studies—TrAVeRse, NCT05951959; BOVen, NCT03824483; and EA4181, NCT04115631—are expected to provide important efficacy and safety evidence and may change MCL treatment. In conclusion, ABR's safety profile matches expectations for its individual components, and the regimen showed high efficacy in TN and R/R MCL. However, the limited sample size restricts full interpretation of some observations. The findings support continued evaluation of ABR in TN MCL through the ongoing placebo-controlled phase III ECHO trial, which seeks to confirm long-term ABR safety and efficacy."
+  },
+  {
+   "heading": "Figure 2. Investigator-assessed overall response rate by Lugano criteria.",
+   "content": "The figure presents investigator-assessed ORR using Lugano criteria. ORR comprises CR or PR. Confidence intervals use the 95% exact binomial method. A designated category includes patients lacking an adequate post-baseline response assessment."
+  },
+  {
+   "heading": "Figure 3. Maximum change from baseline in sum of product diameters for each patient cohort.",
+   "content": "Panel A displays changes in sum of product diameters (SPD) for the TN cohort, and panel B displays changes for the R/R cohort. Analyses use best responses. One TN patient, who had PD, and 2 R/R patients were excluded from the SPD analysis because post-baseline tumor measurements were unavailable."
+  },
+  {
+   "heading": "Figure 4. Progression-free survival for each patient cohort.",
+   "content": "Panel A presents the Kaplan-Meier PFS curve for the TN cohort, and panel B presents the corresponding curve for the R/R cohort."
+  },
+  {
+   "heading": "Figure 5. Overall survival for each patient cohort.",
+   "content": "Panel A presents the Kaplan-Meier OS curve for the TN cohort, and panel B presents the corresponding curve for the R/R cohort."
+  }
+ ],
+ "key_numeric_data": [
+  {
+   "parameter": "Treatment cycle duration",
+   "value": "28 days",
+   "context": "ABR treatment schedule for patients with TN or R/R MCL."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

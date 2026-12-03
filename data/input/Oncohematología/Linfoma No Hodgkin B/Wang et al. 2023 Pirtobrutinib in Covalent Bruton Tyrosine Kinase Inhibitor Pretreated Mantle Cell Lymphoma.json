@@ -1,0 +1,1440 @@
+{
+ "title": "Pirtobrutinib in Covalent Bruton Tyrosine Kinase Inhibitor Pretreated Mantle-Cell Lymphoma",
+ "authors": [
+  "Michael L. Wang",
+  "Wojciech Jurczak",
+  "Pier Luigi Zinzani",
+  "Toby A. Eyre",
+  "Chan Y. Cheah",
+  "Chaitra S. Ujjani",
+  "Youngil Koh",
+  "Koji Izutsu",
+  "James N. Gerson",
+  "Ian Flinn",
+  "Benoit Tessoulin",
+  "Alvaro J. Alencar",
+  "Shuo Ma",
+  "David Lewis",
+  "Ewa Lech-Maranda",
+  "Joanna Rhodes",
+  "Krish Patel",
+  "Kami Maddocks",
+  "Nicole Lamanna",
+  "Yucai Wang",
+  "Constantine S. Tam",
+  "Talha Munir",
+  "Hirokazu Nagai",
+  "Francisco Hernandez-Ilizaliturri",
+  "Anita Kumar",
+  "Timothy S. Fenske",
+  "John F. Seymour",
+  "Andrew D. Zelenetz",
+  "Binoj Nair",
+  "Donald E. Tsai",
+  "Minna Balbas",
+  "Richard A. Walgren",
+  "Paolo Abada",
+  "Chunxiao Wang",
+  "Junjie Zhao",
+  "Anthony R. Mato",
+  "Nirav N. Shah"
+ ],
+ "journal": "J Clin Oncol",
+ "year": 2023,
+ "doi": "10.1200/JCO.23.00562",
+ "trial_registration": "NCT03740529",
+ "article_type": "other",
+ "article_subtype": "First-in-human, multicenter, open-label, single-arm phase I/II clinical trial",
+ "medical_specialty": "Hematology and oncology",
+ "keywords": [],
+ "language": "en",
+ "condition_or_topic": "Relapsed/refractory (R/R) mantle-cell lymphoma (MCL) following treatment with a covalent Bruton tyrosine kinase inhibitor (cBTKi).",
+ "clinical_background": "MCL is an uncommon, aggressive B-cell non-Hodgkin lymphoma. Although cBTKi have substantially changed treatment for R/R MCL, resistance and intolerance restrict their benefit. Historical studies report a median overall survival (OS) <10 months after cBTKi therapy. CD19-targeted chimeric antigen receptor (CAR) T-cell therapy offers another treatment option, but access, eligibility restrictions, and severe toxicities limit its use. No cBTKi has demonstrated efficacy when administered after progression on another cBTKi. Unlike chronic lymphocytic leukemia, BTK mutations are uncommon in MCL; resistance mechanisms remain incompletely understood and may involve restoration of BTK signaling or increased BTK protein turnover. Pirtobrutinib is a highly selective, noncovalent (reversible) BTKi that inhibits wild-type and C481-mutant BTK with equal low nM potency. Its oral pharmacology supports continuous BTK inhibition throughout the once daily dosing interval, irrespective of the intrinsic rate of BTK turnover. These properties provide a rationale for investigating pirtobrutinib in patients who need effective, accessible, and tolerable treatment after cBTKi exposure.",
+ "objectives": [
+  "Evaluate the efficacy and safety of pirtobrutinib monotherapy in patients with cBTKi pretreated R/R MCL enrolled in the phase I/II BRUIN trial.",
+  "Assess the primary end point of overall response rate (ORR), as determined by an independent review committee (IRC).",
+  "Assess secondary end points comprising IRC-assessed best overall response (BOR), duration of response (DOR), progression-free survival (PFS), OS, and safety."
+ ],
+ "clinical_question": "In patients with cBTKi pretreated R/R MCL (population), what efficacy and safety does pirtobrutinib monotherapy (intervention) demonstrate in a single-arm trial without a comparator, as measured by ORR, BOR, DOR, PFS, OS, and adverse events (outcomes)?",
+ "study_design": "BRUIN was a first-in-human, open-label, multicenter, single-arm phase I/II trial of pirtobrutinib monotherapy in R/R B-cell malignancies. This analysis evaluated efficacy and safety in MCL after prior cBTKi treatment. The trial was registered as NCT03740529. Institutional review boards approved the protocol, and all participants gave written informed consent.",
+ "population": {
+  "description": "From March 21, 2019, to January 31, 2022, 164 patients with MCL received pirtobrutinib and formed the safety population. The primary efficacy population comprised the first 90 consecutively enrolled eligible patients with cBTKi pretreated MCL. Efficacy was evaluated separately in 14 cBTKi-naïve patients enrolled under earlier protocol versions. In the primary efficacy population, median age was 70 years (range, 46-87), and the median number of previous treatment lines was 3 (range, 1-8).",
+  "inclusion_criteria": [
+   "The trial enrolled patients with R/R MCL or other B-cell malignancies, including patients previously treated with a cBTKi.",
+   "The primary efficacy population required MCL, investigator-confirmed measurable disease, prior receipt of a cBTKi-containing regimen, and consecutive enrollment among the first 90 eligible patients in phase I or II.",
+   "The MCL safety population included patients who had received at least one dose of pirtobrutinib monotherapy by the data cutoff."
+  ],
+  "exclusion_criteria": [
+   "Known central nervous system involvement excluded patients from the primary efficacy population."
+  ],
+  "n_patients": 164,
+  "mean_age": null,
+  "care_setting": "MCL participants were enrolled at 37 sites across eight countries."
+ },
+ "interventions": [
+  "Pirtobrutinib monotherapy was given once daily. Phase I evaluated doses from 25 to 300 mg, while phase II used the recommended phase II dose of 200 mg once daily.",
+  "Treatment continued until disease progression, toxicity requiring discontinuation, or withdrawal by patient/physician decision. Following progression, investigators could continue pirtobrutinib when patients were experiencing clinical benefit."
+ ],
+ "comparators": [],
+ "outcomes": {
+  "primary": [
+   "Overall response rate (ORR), evaluated by an independent review committee (IRC) using Lugano 2014 criteria, with CT measurements integrated with FDG-PET when available."
+  ],
+  "secondary": [
+   "IRC-assessed best overall response (BOR).",
+   "IRC-assessed duration of response (DOR), measured from the first documented response until the earlier occurrence of documented progression or death from any cause.",
+   "IRC-assessed progression-free survival (PFS), measured from the first pirtobrutinib dose until the earlier occurrence of documented progression or death from any cause.",
+   "Overall survival (OS), measured from the first pirtobrutinib dose until death from any cause.",
+   "Safety, including investigator-assessed frequency, attribution, and severity of treatment-emergent adverse events (TEAEs) beginning with the first dose, graded using National Cancer Institute Common Terminology Criteria for Adverse Events, version 5.0 (CTCAE v5.0)."
+  ]
+ },
+ "statistical_methods": "Analyses followed a statistical analysis plan reviewed by global health authorities. The original primary efficacy sample size of 65 patients was estimated to provide approximately 95% power for the lower boundary of a two-sided 95% exact binomial CI to exceed 20%, assuming a true ORR of 40%. Excluding an ORR lower limit of 20% was considered clinically meaningful in MCL after cBTKi discontinuation. Following US regulatory feedback, the primary efficacy sample size increased to 90 patients. Descriptive statistics summarized disposition, demographic and disease characteristics, BOR, and safety. ORR was calculated with an exact two-sided 95% CI. Kaplan-Meier methods were applied to DOR, PFS, and OS. Analyses used SAS version 9.4.",
+ "follow_up": "The January 31, 2022 data cutoff was chosen so that approximately 90% of responders in the primary efficacy population would have at least 9 months of follow-up after response onset. Disease assessments occurred at 8-week intervals during the first year, 12-week intervals during the second year, and every 6 months thereafter. PET-CT was preferred for response assessment when available; otherwise, CT alone was used. Table 2 reports median follow-up in the cBTKi pretreated population of 11.9 months for DOR, 9.2 months for PFS, and 16.6 months for OS; corresponding values in the cBTKi-naïve population were 7.1 months, 8.6 months, and 9.4 months.",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "interpretation": "In the phase I/II BRUIN trial, pirtobrutinib produced durable responses with a favorable safety profile in heavily pretreated patients with MCL previously exposed to cBTKi. The authors interpret these findings as supporting the effectiveness and safety of restoring BTK inhibition with a noncovalent BTKi after cBTKi treatment. The reported ORR of 58%, with 57% of responders retaining their response at 12 months, was considered clinically meaningful. Activity extended across most prespecified subgroups, including blastoid/pleomorphic histologies and previous CAR T-cell therapy or stem-cell transplantation. Similar activity after ibrutinib, acalabrutinib, or zanubrutinib suggests that these agents may not produce distinct patterns of BTK-mediated resistance. The authors describe pirtobrutinib as the first BTKi to show durable efficacy after previous cBTKi therapy in this setting. Its selectivity may help limit off-target adverse events while maintaining target coverage, although the mechanisms underlying its clinical activity remain incompletely understood.",
+ "comparison_with_prior_evidence": "The observed 12-month OS rate of 68% was regarded as encouraging relative to published cohorts with median survival <10 months after cBTKi treatment; this was a contextual comparison rather than a formal treatment comparison. Unlike sequential treatment with another cBTKi after progression, for which efficacy has not been demonstrated, pirtobrutinib showed sustained activity following cBTKi exposure. Its safety findings resembled those in the broader pirtobrutinib-treated population. Atrial fibrillation rates were consistent with those expected in age-matched population controls, despite enrollment of patients with previous atrial fibrillation on cBTKi. No high-grade hypertension occurred, whereas this toxicity has been reported with longer cBTKi follow-up. As context, the authors note that CD19-targeted CAR T-cell therapy has broadened treatment options but can be constrained by rapidly progressive disease, access to tertiary centers, severe adverse events, and the frequent need for effective bridging treatment. Published findings for bispecific antibodies were considered promising but limited by small samples and short follow-up; available Nemtabrutinib data included only six patients with MCL.",
+ "clinical_implications": [
+  "Sequential pirtobrutinib after cBTKi exposure could meaningfully prolong the overall period during which patients benefit from BTK inhibition.",
+  "The combination of durable activity and favorable tolerability may help address the substantial unmet need for effective, broadly accessible, and well-tolerated treatment after cBTKi therapy in MCL."
+ ],
+ "practice_implications": [],
+ "limitations": [
+  "The single-arm design prevents formal comparisons with other treatments used for R/R MCL after cBTKi therapy.",
+  "Several subgroups contained few patients, leading to wide confidence intervals around response estimates.",
+  "Although the median DOR had been reached, the estimate remained incompletely mature and could change with further follow-up.",
+  "Longer follow-up is required to characterize the long-term safety of pirtobrutinib."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "The precise basis for pirtobrutinib activity after cBTKi treatment in MCL remains uncertain, particularly because BTK mutations are uncommon in this disease.",
+  "Features beyond its pharmacologic characteristics and reversible binding may contribute to the distinctive clinical profile of pirtobrutinib."
+ ],
+ "future_directions": [
+  "Ongoing preclinical work is investigating additional features that might explain the clinical activity of pirtobrutinib.",
+  "Further follow-up is needed to refine DOR estimates and evaluate long-term safety.",
+  "Ongoing studies are assessing pirtobrutinib across B-cell malignancies, including the randomized, global phase III BRUIN MCL-321 trial (NCT04662255), which compares pirtobrutinib with investigator-selected cBTKi in previously treated, BTKi-naïve MCL."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "mantle-cell lymphoma (MCL)",
+   "context": "Primary disease studied, particularly relapsed/refractory disease after cBTKi exposure; classic, pleomorphic, and blastoid histologies were represented."
+  },
+  {
+   "name": "B-cell non-Hodgkin lymphoma",
+   "context": "Disease category within which MCL is described as an uncommon, aggressive subtype."
+  },
+  {
+   "name": "chronic lymphocytic leukemia",
+   "context": "Background example in which BTK mutations causing resistance to cBTKi are well characterized."
+  },
+  {
+   "name": "B-cell malignancies",
+   "context": "Broader disease population enrolled in BRUIN and included in the comparison of safety profiles."
+  },
+  {
+   "name": "central nervous system involvement",
+   "context": "Known involvement excluded patients from the primary MCL efficacy cohort."
+  },
+  {
+   "name": "extranodal disease",
+   "context": "Baseline disease characteristic recorded in both MCL efficacy cohorts."
+  },
+  {
+   "name": "bone marrow involvement",
+   "context": "Baseline site of disease involvement recorded in both MCL efficacy cohorts."
+  },
+  {
+   "name": "fatigue",
+   "context": "Most frequent TEAE in the MCL safety cohort; treatment-related events were also reported."
+  },
+  {
+   "name": "diarrhea",
+   "context": "Common TEAE, with a subset considered related to pirtobrutinib."
+  },
+  {
+   "name": "dyspnea",
+   "context": "Common TEAE, with treatment-related events also recorded."
+  },
+  {
+   "name": "contusion",
+   "context": "Reported separately as an adverse event and included within the composite bruising category."
+  },
+  {
+   "name": "anemia",
+   "context": "Hematologic adverse event reported by severity and treatment attribution."
+  },
+  {
+   "name": "back pain",
+   "context": "Adverse event included in the MCL safety analysis."
+  },
+  {
+   "name": "cough",
+   "context": "Adverse event included in the MCL safety analysis."
+  },
+  {
+   "name": "pyrexia",
+   "context": "Adverse event included in the MCL safety analysis."
+  },
+  {
+   "name": "constipation",
+   "context": "Adverse event included in the MCL safety analysis."
+  },
+  {
+   "name": "nausea",
+   "context": "Adverse event included in the MCL safety analysis."
+  },
+  {
+   "name": "pneumonia",
+   "context": "Most frequent infection of any grade; also associated with treatment discontinuation and a grade 5 TEAE."
+  },
+  {
+   "name": "myalgia",
+   "context": "Adverse event included in the MCL safety analysis."
+  },
+  {
+   "name": "infections",
+   "context": "Composite adverse event of special interest and the most frequent grade ≥3 TEAE."
+  },
+  {
+   "name": "bleeding",
+   "context": "Composite adverse event of special interest evaluated in the safety cohort."
+  },
+  {
+   "name": "thrombocytopenia",
+   "context": "Hematologic adverse event of special interest."
+  },
+  {
+   "name": "neutropenia",
+   "context": "Adverse event of special interest and the most common grade ≥3 pirtobrutinib-related adverse event."
+  },
+  {
+   "name": "neutrophil count decreased",
+   "context": "Component of the composite neutropenia category; a neutrophil count decrease also prompted treatment-related discontinuation in the primary efficacy cohort."
+  },
+  {
+   "name": "febrile neutropenia",
+   "context": "Included within the composite neutropenia safety category."
+  },
+  {
+   "name": "neutropenic sepsis",
+   "context": "Included within the composite neutropenia safety category."
+  },
+  {
+   "name": "bruising",
+   "context": "Composite adverse event of special interest, with no grade 3 or higher events reported."
+  },
+  {
+   "name": "petechia",
+   "context": "Included within the composite bruising category."
+  },
+  {
+   "name": "ecchymosis",
+   "context": "Included within the composite bruising category."
+  },
+  {
+   "name": "increased tendency to bruise",
+   "context": "Included within the composite bruising category."
+  },
+  {
+   "name": "hemorrhage",
+   "context": "Adverse event of special interest; a grade 5 event was not considered treatment-related by investigators."
+  },
+  {
+   "name": "atrial fibrillation/atrial flutter",
+   "context": "Adverse event of special interest; patients with a prior history could enroll, and neither grade ≥3 event led to pirtobrutinib discontinuation."
+  },
+  {
+   "name": "hypertension",
+   "context": "Any-grade events were uncommon, and no grade ≥3 TEAEs were observed."
+  },
+  {
+   "name": "COVID-19 disease",
+   "context": "Documented infection assessed in the MCL safety cohort."
+  },
+  {
+   "name": "COVID-19 pneumonia",
+   "context": "Reported infection and a cause of a grade 5 TEAE not considered treatment-related by investigators."
+  },
+  {
+   "name": "weight loss",
+   "context": "Treatment-related adverse event leading to discontinuation in the primary efficacy cohort."
+  },
+  {
+   "name": "cholecystitis",
+   "context": "Treatment-related adverse event leading to discontinuation in the primary efficacy cohort."
+  },
+  {
+   "name": "respiratory failure",
+   "context": "Accounted for two grade 5 TEAEs, neither considered treatment-related by investigators."
+  },
+  {
+   "name": "multiple organ dysfunction syndrome",
+   "context": "Grade 5 TEAE not considered treatment-related by investigators."
+  },
+  {
+   "name": "cardiac arrest",
+   "context": "Grade 5 TEAE not considered treatment-related by investigators."
+  },
+  {
+   "name": "malignant pleural effusion",
+   "context": "Grade 5 TEAE not considered treatment-related by investigators."
+  },
+  {
+   "name": "mucormycosis",
+   "context": "Grade 5 TEAE not considered treatment-related by investigators."
+  },
+  {
+   "name": "streptococcal infection",
+   "context": "Grade 5 TEAE not considered treatment-related by investigators."
+  },
+  {
+   "name": "sudden death",
+   "context": "Grade 5 TEAE not considered treatment-related by investigators."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "pirtobrutinib",
+   "mechanism": "Highly selective, noncovalent, reversible BTK inhibition with equal low nM potency against wild-type and C481-mutant BTK; its oral pharmacology supports sustained inhibition throughout the daily dosing interval regardless of intrinsic BTK turnover.",
+   "context": "Monotherapy evaluated for efficacy and safety in BRUIN, primarily in cBTKi-pretreated R/R MCL."
+  },
+  {
+   "name": "covalent Bruton tyrosine kinase inhibitors (cBTKi)",
+   "mechanism": "Irreversible BTK binding; C481 mutations prevent this binding and confer cross resistance to all cBTKi.",
+   "context": "Prior treatment defining the principal efficacy population; resistance or intolerance limits their use."
+  },
+  {
+   "name": "ibrutinib",
+   "mechanism": "Covalent BTK inhibition.",
+   "context": "Approved R/R MCL therapy previously received by patients; pirtobrutinib activity was similar across the named prior cBTKi."
+  },
+  {
+   "name": "acalabrutinib",
+   "mechanism": "Covalent BTK inhibition.",
+   "context": "Approved R/R MCL therapy previously received by patients; pirtobrutinib activity was similar across the named prior cBTKi."
+  },
+  {
+   "name": "zanubrutinib",
+   "mechanism": "Covalent BTK inhibition.",
+   "context": "Approved R/R MCL therapy previously received by patients; pirtobrutinib activity was similar across the named prior cBTKi."
+  },
+  {
+   "name": "CD19-targeted chimeric antigen receptor (CAR) T-cell therapy",
+   "mechanism": "Targets CD19.",
+   "context": "R/R MCL treatment discussed as limited by access, eligibility, delivery, and severe toxicities; CAR T-cell therapy was received both before and after pirtobrutinib."
+  },
+  {
+   "name": "anti-CD20 antibody",
+   "mechanism": null,
+   "context": "Prior treatment category recorded in both MCL efficacy cohorts."
+  },
+  {
+   "name": "chemotherapy",
+   "mechanism": null,
+   "context": "Prior treatment category recorded in both MCL efficacy cohorts."
+  },
+  {
+   "name": "immunomodulatory drugs",
+   "mechanism": null,
+   "context": "Prior treatment category in the cBTKi-pretreated efficacy cohort."
+  },
+  {
+   "name": "stem-cell transplantation",
+   "mechanism": null,
+   "context": "Prior treatment evaluated in baseline characteristics and efficacy subgroup analyses, including autologous and allogeneic procedures."
+  },
+  {
+   "name": "B-cell lymphoma-2 inhibitor",
+   "mechanism": null,
+   "context": "Prior treatment category in the cBTKi-pretreated efficacy cohort."
+  },
+  {
+   "name": "phosphoinositide 3-kinase inhibitor",
+   "mechanism": null,
+   "context": "Prior treatment category recorded in baseline characteristics."
+  },
+  {
+   "name": "mTOR inhibitors",
+   "mechanism": null,
+   "context": "Additional prior treatment category identified in the baseline table notes."
+  },
+  {
+   "name": "other immunotherapies excluding anti-CD20 antibodies",
+   "mechanism": null,
+   "context": "Additional prior treatment category identified in the baseline table notes."
+  },
+  {
+   "name": "PD/PDL1 immunotherapies",
+   "mechanism": null,
+   "context": "Additional prior treatment category identified in the baseline table notes."
+  },
+  {
+   "name": "proteasome inhibitors",
+   "mechanism": null,
+   "context": "Additional prior treatment category identified in the baseline table notes."
+  },
+  {
+   "name": "other small molecules inhibitors",
+   "mechanism": null,
+   "context": "Additional prior treatment category identified in the baseline table notes."
+  },
+  {
+   "name": "temsirolimus",
+   "mechanism": null,
+   "context": "Cited monotherapy study in cBTKi-naïve advanced MCL informed the historical response-rate context for sample-size planning."
+  },
+  {
+   "name": "bortezomib",
+   "mechanism": null,
+   "context": "Cited monotherapy study in cBTKi-naïve advanced MCL informed the historical response-rate context for sample-size planning."
+  },
+  {
+   "name": "lenalidomide",
+   "mechanism": null,
+   "context": "Cited monotherapy study in cBTKi-naïve advanced MCL informed the historical response-rate context for sample-size planning."
+  },
+  {
+   "name": "bispecific antibodies",
+   "mechanism": null,
+   "context": "Investigational R/R MCL therapies described as promising, although supporting studies had small samples and limited follow-up."
+  },
+  {
+   "name": "Nemtabrutinib",
+   "mechanism": "Noncovalent BTK inhibition.",
+   "context": "Investigational treatment for R/R B-cell malignancies with MCL evidence available for only six patients."
+  },
+  {
+   "name": "venetolcax",
+   "mechanism": null,
+   "context": "Mentioned only in an author's patent disclosure concerning dose escalation and combination treatment."
+  },
+  {
+   "name": "retinoic acid compounds",
+   "mechanism": null,
+   "context": "Mentioned only in an author's patent disclosure."
+  },
+  {
+   "name": "ramucirumab",
+   "mechanism": null,
+   "context": "Mentioned only in an author's disclosure of patents concerning therapeutic applications."
+  },
+  {
+   "name": "merestinib",
+   "mechanism": null,
+   "context": "Mentioned only in an author's disclosure of patents concerning therapeutic applications."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "Bruton tyrosine kinase (BTK)",
+   "role": "Therapeutic target and resistance-related signaling protein.",
+   "context": "Pirtobrutinib restores BTK inhibition after cBTKi treatment; increased protein turnover is proposed as a contributor to incomplete inhibition by cBTKi in MCL."
+  },
+  {
+   "name": "C481",
+   "role": "Resistance-associated mutation position.",
+   "context": "Mutations at this BTK position prevent irreversible inhibitor binding and cause cross resistance to all cBTKi; pirtobrutinib inhibits C481-mutant and wild-type BTK with equal low nM potency."
+  },
+  {
+   "name": "CD19",
+   "role": "Therapeutic target.",
+   "context": "Target of the CAR T-cell therapy discussed as an option for R/R MCL."
+  },
+  {
+   "name": "BCL2",
+   "role": null,
+   "context": "Appears in the baseline classification of previously administered inhibitors."
+  },
+  {
+   "name": "PI3K",
+   "role": null,
+   "context": "Appears in the baseline classification of previously administered inhibitors."
+  },
+  {
+   "name": "mTOR",
+   "role": null,
+   "context": "Appears in the description of additional prior inhibitor therapies."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "ECOG PS",
+   "description": "Baseline performance-status classification reported using categories 0, 1, and 2."
+  },
+  {
+   "name": "simplified MCL International Prognostic Index",
+   "description": "Baseline prognostic classification reported as sMIPI, with low risk (0-3), intermediate risk (4-5), and high risk (6-11)."
+  },
+  {
+   "name": "Lugano 2014 criteria",
+   "description": "Criteria used for MCL response assessment, combining CT measurements with FDG-PET when available."
+  },
+  {
+   "name": "National Cancer Institute Common Terminology Criteria for Adverse Events, version 5.0 (CTCAE v5.0)",
+   "description": "System used to grade the severity of investigator-assessed treatment-emergent adverse events."
+  }
+ ],
+ "main_findings": [
+  {
+   "description": "Pirtobrutinib produced an IRC-assessed overall response in more than half of the cBTKi-pretreated primary efficacy cohort.",
+   "metric": "ORR",
+   "value": "57.8%",
+   "ci_95": "46.9 to 68.1",
+   "p_value": null,
+   "n_events": "52",
+   "context": "Primary efficacy cohort: n = 90; responses were assessed using Lugano 2014 criteria."
+  },
+  {
+   "description": "Complete responses were documented in the cBTKi-pretreated primary efficacy cohort.",
+   "metric": "Complete response rate",
+   "value": "20.0%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "18",
+   "context": "IRC-assessed best overall response among n = 90."
+  },
+  {
+   "description": "Partial responses accounted for the remaining responders in the cBTKi-pretreated primary efficacy cohort.",
+   "metric": "Partial response rate",
+   "value": "37.8%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "34",
+   "context": "IRC-assessed best overall response among n = 90."
+  },
+  {
+   "description": "Stable disease was the best response in a subset of the cBTKi-pretreated primary efficacy cohort.",
+   "metric": "Stable disease rate",
+   "value": "15.6%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "14",
+   "context": "IRC-assessed best overall response among n = 90."
+  },
+  {
+   "description": "Progressive disease was the best response in a subset of the cBTKi-pretreated primary efficacy cohort.",
+   "metric": "Progressive disease rate",
+   "value": "16.7%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "15",
+   "context": "IRC-assessed best overall response among n = 90."
+  },
+  {
+   "description": "Some patients in the cBTKi-pretreated primary efficacy cohort could not be evaluated for response because they lacked a postbaseline disease assessment.",
+   "metric": "Response nonevaluability rate",
+   "value": "10.0%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "9",
+   "context": "Primary efficacy cohort: n = 90."
+  },
+  {
+   "description": "Responses generally appeared early during pirtobrutinib treatment in the cBTKi-pretreated primary efficacy cohort.",
+   "metric": "Median time-to-response",
+   "value": "1.8 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "IQR, 1.0-7.5."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": "In the MCL safety population (n = 164), TEAEs resulted in permanent discontinuation in 15 (9.1%) patients; pneumonia accounted for n = 2, 1.2%, and no other individual event caused more than one discontinuation. Drug-related adverse events led to permanent discontinuation in 5 (3.0%) patients. Adverse events prompted dose interruptions in 42 (25.6%) and dose reductions in 8 (4.9%). In the primary efficacy cohort (n = 90), TEAEs caused discontinuation in 11 (12.2%) patients, including 3 (3.3%) with treatment-related events: weight loss, cholecystitis, and neutrophil count decrease.",
+  "related_deaths": "Investigators classified none of the 11 grade 5 TEAEs as drug-related, although a treatment contribution could not be completely excluded. These events comprised two cases of respiratory failure and one each of pneumonia, COVID-19 pneumonia, multiple organ dysfunction syndrome, cardiac arrest, hemorrhage, malignant pleural effusion, mucormycosis, streptococcal infection, and sudden death.",
+  "notable_adverse_events": [
+   "In the MCL safety population (n = 164), fatigue occurred as an any-grade TEAE in 49 (29.9%) and a grade ≥3 TEAE in 4 (2.4%); corresponding TRAE frequencies were 34 (20.7%) and 4 (2.4%).",
+   "In the MCL safety population (n = 164), diarrhea occurred as an any-grade TEAE in 35 (21.3%), with 0 grade ≥3 events; corresponding TRAE frequencies were 20 (12.2%) and 0.",
+   "In the MCL safety population (n = 164), dyspnea occurred as an any-grade TEAE in 27 (16.5%) and a grade ≥3 TEAE in 3 (1.8%); corresponding TRAE frequencies were 15 (9.1%) and 1 (0.6%).",
+   "In the MCL safety population (n = 164), contusion occurred as an any-grade TEAE in 24 (14.6%), with 0 grade ≥3 events; corresponding TRAE frequencies were 16 (9.8%) and 0.",
+   "In the MCL safety population (n = 164), anemia occurred as an any-grade TEAE in 21 (12.8%) and a grade ≥3 TEAE in 8 (4.9%); corresponding TRAE frequencies were 10 (6.1%) and 4 (2.4%).",
+   "In the MCL safety population (n = 164), back pain occurred as an any-grade TEAE in 21 (12.8%) and a grade ≥3 TEAE in 2 (1.2%); corresponding TRAE frequencies were 2 (1.2%) and 0.",
+   "In the MCL safety population (n = 164), cough occurred as an any-grade TEAE in 20 (12.2%), with 0 grade ≥3 events; corresponding TRAE frequencies were 10 (6.1%) and 0.",
+   "In the MCL safety population (n = 164), pyrexia occurred as an any-grade TEAE in 19 (11.6%), with 0 grade ≥3 events; corresponding TRAE frequencies were 6 (3.7%) and 0.",
+   "In the MCL safety population (n = 164), constipation occurred as an any-grade TEAE in 18 (11.0%), with 0 grade ≥3 events; corresponding TRAE frequencies were 3 (1.8%) and 0.",
+   "In the MCL safety population (n = 164), nausea occurred as an any-grade TEAE in 18 (11.0%), with 0 grade ≥3 events; corresponding TRAE frequencies were 7 (4.3%) and 0.",
+   "In the MCL safety population (n = 164), pneumonia occurred as an any-grade TEAE in 17 (10.4%) and a grade ≥3 TEAE in 14 (8.5%); corresponding TRAE frequencies were 5 (3.0%) and 4 (2.4%).",
+   "In the MCL safety population (n = 164), myalgia occurred as an any-grade TEAE in 17 (10.4%), with 0 grade ≥3 events; corresponding TRAE frequencies were 14 (8.5%) and 0.",
+   "In the MCL safety population (n = 164), infections occurred as any-grade TEAEs in 59 (36.0%) and grade ≥3 TEAEs in 28 (17.1%); corresponding TRAE frequencies were 24 (14.0%) and 5 (3.0%). Infection was the most frequent grade ≥3 TEAE.",
+   "In the MCL safety population (n = 164), bleeding occurred as an any-grade TEAE in 45 (27.4%) and a grade ≥3 TEAE in 6 (3.7%); corresponding TRAE frequencies were 26 (15.9%) and 1 (0.6%).",
+   "In the MCL safety population (n = 164), thrombocytopenia occurred as an any-grade TEAE in 24 (14.6%) and a grade ≥3 TEAE in 11 (6.7%); corresponding TRAE frequencies were 2 (1.2%) and 0.",
+   "In the MCL safety population (n = 164), the composite neutropenia category occurred as an any-grade TEAE in 23 (14.0%) and a grade ≥3 TEAE in 22 (13.4%); corresponding TRAE frequencies were 15 (9.1%) and 14 (8.5%). This category combined neutrophil count decreased, neutropenia, febrile neutropenia, and neutropenic sepsis. Neutropenia was the most frequent grade ≥3 pirtobrutinib-related adverse event.",
+   "In the MCL safety population (n = 164), bruising occurred as an any-grade TEAE in 27 (16.5%), with 0 grade ≥3 events; corresponding TRAE frequencies were 19 (11.6%) and 0 (0.0%). This category included contusion, petechia, ecchymosis, and increased tendency to bruise.",
+   "In the MCL safety population (n = 164), hemorrhage occurred as an any-grade TEAE in 25 (15.2%) and a grade ≥3 TEAE in 6 (3.7%); corresponding TRAE frequencies were 11 (6.7%) and 1 (0.6%).",
+   "In the MCL safety population (n = 164), atrial fibrillation/atrial flutter occurred as an any-grade TEAE in 6 (3.7%) and a grade ≥3 TEAE in 2 (1.2%); corresponding TRAE frequencies were 1 (0.6%) and 0 (0.0%). Three of the six affected patients had prior atrial fibrillation. A history of atrial fibrillation/flutter was present at enrollment in 17 (10.4%) patients. Neither grade ≥3 event caused pirtobrutinib discontinuation.",
+   "No grade ≥3 hypertension TEAEs occurred in the MCL safety population. The authors described any-grade hypertension as infrequent.",
+   "In the MCL safety population (n = 164), COVID-19–related pneumonia occurred in 5 (3%) patients, and documented COVID-19 disease of any grade occurred in 8 (4.9%).",
+   "The safety findings in patients with MCL (n = 164) were consistent with those in the overall pirtobrutinib-treated B-cell malignancy population (N = 725)."
+  ]
+ },
+ "subgroup_analyses": [
+  "Among patients with blastoid histology (n = 8), ORR was 75.0% (95% CI, 34.9 to 96.8); among those with pleomorphic histology (n = 12), ORR was 50.0% (95% CI, 21.1 to 78.9).",
+  "Disease responses occurred in two of four patients previously treated with CAR T-cell therapy.",
+  "Among patients with previous stem-cell transplantation (n = 19), ORR was 57.9% (95% CI, 33.5 to 79.7).",
+  "ORR was generally consistent across other prespecified subgroups defined by demographics, number of previous treatment lines, or prior treatment. Similar ORRs were observed after previous ibrutinib, acalabrutinib, or zanubrutinib.",
+  "Among patients whose most recent treatment line was a BTKi (n = 55), ORR was 52.7% (n = 29), and median DOR was 14.8 months (95% CI, 5.55 to not estimable [NE]).",
+  "Among patients who stopped previous cBTKi treatment because of disease progression (n = 74), ORR was 50% (n = 37; 95% CI, 38.1 to 61.9), median DOR was 14.8 months (95% CI, 5.6 to NE), median PFS was 5.5 months (95% CI, 3.7 to 8.3), and median OS was 23.4 months (95% CI, 10.9 to NE).",
+  "Among patients who stopped previous BTKi treatment because of toxicity (n = 12), ORR was 92% (n = 11). Median DOR was NE (95% CI, 7.5 to NE), median PFS was NE (95% CI, 9.3 to NE), and median OS was NE (95% CI, 13.3 to NE). At 12 months, DOR was 78.8% (95% CI, 38.1 to 94.3), PFS was 82.5% (95% CI, 46.1 to 95.3), and OS was 91.7% (95% CI, 53.9 to 98.8).",
+  "In the separately evaluated cBTKi-naïve MCL cohort (n = 14), IRC-assessed ORR was 85.7% (95% CI, 57.2 to 98.2), including complete responses in 35.7% (5 of 14) and partial responses in 50.0% (7 of 14). Table 2 lists partial responses as 7 (50), stable disease as 0, progressive disease as 1 (7.1), and nonevaluable response as 1 (7.1).",
+  "Among cBTKi-naïve responders (n = 12), median DOR was NR (95% CI, NR to NR) at a median response follow-up of 7.1 months; 12 (100%) had censored DOR data. Estimated DOR at 6 months was 100% (95% CI, NR to NR).",
+  "In the cBTKi-naïve cohort (n = 14), median PFS was NR (95% CI, NR to NR), with median follow-up of 8.6 months and censored data for 13 (92.9%). Median OS was NR (95% CI, NR to NR), with median follow-up of 9.4 months and censored data for 13 (92.9%). At 6 months, both PFS and OS were 92.3% (95% CI, 56.6 to 98.9)."
+ ],
+ "secondary_results": [
+  "Among the 52 responders in the cBTKi-pretreated primary efficacy cohort, IRC-assessed median DOR was 21.6 months (95% CI, 7.5 to not reached [NR]). The narrative reports median response follow-up of 12 months, while Table 2 gives 11.9 months. DOR data were censored for 33 (63.5%) responders.",
+  "Estimated DOR rates in the cBTKi-pretreated cohort were 73.6% (95% CI, 58.0 to 84.2) at 6 months, 57.1% (95% CI, 39.3 to 71.5) at 12 months, and 52.4% (95% CI, 33.9 to 67.9) at 18 months.",
+  "At the data cutoff, 35% of responses in the cBTKi-pretreated cohort remained ongoing; the longest ongoing response had lasted 26.2 months.",
+  "In the cBTKi-pretreated primary efficacy cohort (n = 90), IRC-assessed median PFS was 7.4 months (95% CI, 5.3 to 12.5), with median follow-up of 9.2 months and censored data for 45 (50.0%). Figure 2 reports the median PFS as 7.36 months.",
+  "In the cBTKi-pretreated primary efficacy cohort (n = 90), median OS was NR (95% CI, 14.8 to NR), with median follow-up of 16.6 months and censored data for 60 (66.7%). Estimated OS was 67.6% (95% CI, 55.7 to 77.0) at 12 months and 59.3% (95% CI, 46.1 to 70.2) at 18 months.",
+  "Following pirtobrutinib treatment, 17 (18.9%) patients in the primary efficacy cohort received CAR T-cell therapy.",
+  "Between March 21, 2019, and January 31, 2022, 164 patients with MCL entered the trial and received pirtobrutinib. Efficacy analyses included 90 cBTKi-pretreated patients and a separate group of 14 cBTKi-naïve patients. The remaining 60 patients either did not meet primary efficacy cohort eligibility or had insufficient follow-up.",
+  "In the primary efficacy cohort (n = 90), PET-CT contributed to response assessment in 47% (n = 42); the remaining patients were assessed using CT alone.",
+  "The primary efficacy cohort had a median age of 70 years (range, 46-87) and a median of 3 previous treatment lines (range, 1-8). Intermediate- or high-risk simplified MCL International Prognostic Index disease was present in 77.8% (n = 70).",
+  "In the primary efficacy cohort, sex distribution was female 18 (20.0%) and male 72 (80.0%); race distribution was Asian 6 (6.7%), Black or African American 1 (1.1%), White 76 (84.4%), and Others 7 (7.8%). Histology was classic in 70 (77.8%), pleomorphic in 12 (13.3%), and blastoid in 8 (8.9%).",
+  "In the primary efficacy cohort, ECOG PS was 0 in 61 (67.8%), 1 in 28 (31.1%), and 2 in 1 (1.1%). The sMIPI score indicated low risk (0-3) in 20 (22.2%), intermediate risk (4-5) in 50 (55.6%), and high risk (6-11) in 20 (22.2%).",
+  "In the primary efficacy cohort, the largest lymph-node diameter was <5 cm in 66 (73.3%), ≥5 cm in 24 (26.7%), and ≥10 cm in 3 (3.3%). Extranodal disease was present in 35 (38.9%) and absent in 55 (61.1%); bone marrow involvement was present in 46 (51.1%) and absent in 44 (48.9%).",
+  "Previous therapies in the primary efficacy cohort included a BTK inhibitor in 90 (100.0%), an anti-CD20 antibody in 86 (95.6%), chemotherapy in 79 (87.8%), an immunomodulator in 19 (21.1%), stem-cell transplantation in 19 (21.1%), a BCL2 inhibitor in 14 (15.6%), CAR T-cell therapy in 4 (4.4%), and a PI3K inhibitor in 3 (3.3%). Transplantation categories included autologous in 17 (18.9%) and allogeneic in 4 (4.4%).",
+  "In the primary efficacy cohort, previous cBTKi discontinuation was attributed to progression in 74 (82.2%). The narrative labels the remaining 16 (17.8%) as toxicity/intolerance, while Table 1 labels them toxicity/other; the table's other category includes patient decision, physician decision, and other reasons. Six patients (6.7%) had received only one previous treatment line, consisting of a BTKi; 66 (73.3%) had received one previous cBTKi plus other treatment types, and 18 (20%) had received more than one previous cBTKi.",
+  "In the primary efficacy cohort, 79 (87.8%) received at least one pirtobrutinib dose of 200 mg once daily, and 77 (85.6%) started at 200 mg once daily. Median treatment duration was 5.2 months (range, 0.2-33.7).",
+  "Treatment was discontinued by 72 (80.0%) patients in the primary efficacy cohort. Reasons other than TEAEs were progression in 49 (54.4%), initiation of another therapy in 3 (3.3%), consent withdrawal in 2 (2.2%), death in 5 (5.6%), and other reasons in 2 (2.2%).",
+  "In the MCL safety population (n = 164), 92.1% received at least one pirtobrutinib dose of 200 mg once daily; median treatment duration was 4.5 months.",
+  "In the cBTKi-naïve cohort (n = 14), median age was 67 years (range, 60-86), and the median number of previous systemic treatment lines was 2 (range, 1-3). Sex distribution was female 4 (28.6%) and male 10 (71.4%); race distribution was Asian 2 (14.3%), Black or African American 0, White 9 (64.3%), and Others 3 (21.4%).",
+  "In the cBTKi-naïve cohort, histology was classic in 11 (78.6%), pleomorphic in 2 (14.3%), and blastoid in 1 (7.1%). ECOG PS was 0 in 5 (35.7%), 1 in 8 (57.1%), and 2 in 1 (7.1%). The sMIPI score indicated low risk (0-3) in 3 (21.4%), intermediate risk (4-5) in 5 (35.7%), and high risk (6-11) in 6 (42.9%).",
+  "In the cBTKi-naïve cohort, the largest lymph-node diameter was <5 cm in 9 (64.3%), ≥5 cm in 5 (35.7%), and ≥10 cm in 2 (14.3%). Extranodal disease was present in 6 (42.9%) and absent in 8 (57.1%); bone marrow involvement was present in 4 (28.6%) and absent in 10 (71.4%).",
+  "Previous therapies in the cBTKi-naïve cohort included a BTK inhibitor in 0 (0%), an anti-CD20 antibody in 14 (100.0%), chemotherapy in 14 (100.0%), an immunomodulator in 1 (7.1%), stem-cell transplantation in 7 (50.0%), and a PI3K inhibitor in 1 (7.1%). Transplantation was autologous in 7 (50.0%) and allogeneic in 0 (0%); prior BCL2 inhibitor and CAR T-cell therapy frequencies were each 0 (0%).",
+  "The tumor-burden waterfall analysis omitted 18 patients because no measurable CT target lesion was identified at baseline, treatment ended before the first response assessment, or adequate follow-up imaging was unavailable."
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Baseline demographic, disease, and treatment characteristics",
+   "data": {
+    "columns": [
+     "Baseline variable",
+     "cBTKi-pretreated MCL (n = 90)",
+     "cBTKi-naïve MCL (n = 14)"
+    ],
+    "rows": [
+     [
+      "Age in years, median (range)",
+      "70 (46-87)",
+      "67 (60-86)"
+     ],
+     [
+      "Sex, No. (%)",
+      null,
+      null
+     ],
+     [
+      "Female",
+      "18 (20.0)",
+      "4 (28.6)"
+     ],
+     [
+      "Male",
+      "72 (80.0)",
+      "10 (71.4)"
+     ],
+     [
+      "Race, No. (%)",
+      null,
+      null
+     ],
+     [
+      "Asian",
+      "6 (6.7)",
+      "2 (14.3)"
+     ],
+     [
+      "Black or African American",
+      "1 (1.1)",
+      "0"
+     ],
+     [
+      "White",
+      "76 (84.4)",
+      "9 (64.3)"
+     ],
+     [
+      "Other racial groups",
+      "7 (7.8)",
+      "3 (21.4)"
+     ],
+     [
+      "Histologic subtype, No. (%)",
+      null,
+      null
+     ],
+     [
+      "Classic",
+      "70 (77.8)",
+      "11 (78.6)"
+     ],
+     [
+      "Pleomorphic",
+      "12 (13.3)",
+      "2 (14.3)"
+     ],
+     [
+      "Blastoid",
+      "8 (8.9)",
+      "1 (7.1)"
+     ],
+     [
+      "ECOG PS, No. (%)",
+      null,
+      null
+     ],
+     [
+      "0",
+      "61 (67.8)",
+      "5 (35.7)"
+     ],
+     [
+      "1",
+      "28 (31.1)",
+      "8 (57.1)"
+     ],
+     [
+      "2",
+      "1 (1.1)",
+      "1 (7.1)"
+     ],
+     [
+      "sMIPI score, No. (%)",
+      null,
+      null
+     ],
+     [
+      "Low-risk category (0-3)",
+      "20 (22.2)",
+      "3 (21.4)"
+     ],
+     [
+      "Intermediate-risk category (4-5)",
+      "50 (55.6)",
+      "5 (35.7)"
+     ],
+     [
+      "High-risk category (6-11)",
+      "20 (22.2)",
+      "6 (42.9)"
+     ],
+     [
+      "Tumor bulk in cm, No. (%)",
+      null,
+      null
+     ],
+     [
+      "<5",
+      "66 (73.3)",
+      "9 (64.3)"
+     ],
+     [
+      "≥5",
+      "24 (26.7)",
+      "5 (35.7)"
+     ],
+     [
+      "≥10",
+      "3 (3.3)",
+      "2 (14.3)"
+     ],
+     [
+      "Extranodal involvement, No. (%)",
+      null,
+      null
+     ],
+     [
+      "Present",
+      "35 (38.9)",
+      "6 (42.9)"
+     ],
+     [
+      "Absent",
+      "55 (61.1)",
+      "8 (57.1)"
+     ],
+     [
+      "Bone marrow involvement, No. (%)",
+      null,
+      null
+     ],
+     [
+      "Present",
+      "46 (51.1)",
+      "4 (28.6)"
+     ],
+     [
+      "Absent",
+      "44 (48.9)",
+      "10 (71.4)"
+     ],
+     [
+      "Number of previous systemic treatment lines, median (range)",
+      "3 (1-8)",
+      "2 (1-3)"
+     ],
+     [
+      "Previous treatment, No. (%)",
+      null,
+      null
+     ],
+     [
+      "BTK inhibitor",
+      "90 (100.0)",
+      "0 (0)"
+     ],
+     [
+      "Anti-CD20 antibody",
+      "86 (95.6)",
+      "14 (100.0)"
+     ],
+     [
+      "Chemotherapy",
+      "79 (87.8)",
+      "14 (100.0)"
+     ],
+     [
+      "Immunomodulator",
+      "19 (21.1)",
+      "1 (7.1)"
+     ],
+     [
+      "Stem-cell transplantation",
+      "19 (21.1)",
+      "7 (50.0)"
+     ],
+     [
+      "Autologous transplantation",
+      "17 (18.9)",
+      "7 (50.0)"
+     ],
+     [
+      "Allogeneic transplantation",
+      "4 (4.4)",
+      "0 (0)"
+     ],
+     [
+      "BCL2 inhibitor",
+      "14 (15.6)",
+      "0 (0)"
+     ],
+     [
+      "CAR T-cell",
+      "4 (4.4)",
+      "0 (0)"
+     ],
+     [
+      "PI3K inhibitor",
+      "3 (3.3)",
+      "1 (7.1)"
+     ],
+     [
+      "Reason for stopping any previous cBTKi, No. (%)",
+      null,
+      null
+     ],
+     [
+      "Disease progression",
+      "74 (82.2)",
+      "—"
+     ],
+     [
+      "Toxicity or another reason",
+      "16 (17.8)",
+      "—"
+     ]
+    ]
+   },
+   "summary": "The table describes the cBTKi-pretreated primary efficacy cohort and the separate cBTKi-naïve cohort. In the pretreated cohort, median age was 70 (46-87) years and the median number of previous systemic treatment lines was 3 (1-8); disease progression accounted for previous cBTKi discontinuation in 74 (82.2%). Tumor bulk denotes the greatest lymph-node diameter. Additional previous therapies encompassed mTOR inhibitors, immunotherapies other than anti-CD20 antibodies, PD/PDL1 immunotherapies, proteasome inhibitors, and other small-molecule inhibitors. Percentages for previous cBTKi discontinuation use patients exposed to cBTKi as the denominator; progression took precedence when multiple reasons were recorded. Reasons grouped with toxicity include patient choice, physician choice, and other causes."
+  },
+  {
+   "title": "Table 2. Pirtobrutinib activity in cBTKi-pretreated and cBTKi-naïve MCL",
+   "data": {
+    "columns": [
+     "Efficacy measure",
+     "cBTKi-pretreated MCL (n = 90)",
+     "cBTKi-naïve MCL (n = 14)"
+    ],
+    "rows": [
+     [
+      "Overall response rate, % (95% CI)",
+      "57.8 (46.9 to 68.1)",
+      "85.7 (57.2 to 98.2)"
+     ],
+     [
+      "Best response category, No. (%)",
+      null,
+      null
+     ],
+     [
+      "Response",
+      null,
+      null
+     ],
+     [
+      "Complete response",
+      "18 (20.0)",
+      "5 (35.7)"
+     ],
+     [
+      "Partial response",
+      "34 (37.8)",
+      "7 (50)"
+     ],
+     [
+      "Stable disease",
+      "14 (15.6)",
+      "0"
+     ],
+     [
+      "Disease progression",
+      "15 (16.7)",
+      "1 (7.1)"
+     ],
+     [
+      "Unevaluable",
+      "9 (10.0)",
+      "1 (7.1)"
+     ],
+     [
+      "DOR",
+      null,
+      null
+     ],
+     [
+      "Number of responders",
+      "52",
+      "12"
+     ],
+     [
+      "Patients with censored observations, No. (%)",
+      "33 (63.5)",
+      "12 (100)"
+     ],
+     [
+      "Median DOR in months (95% CI)",
+      "21.6 (7.5 to NR)",
+      "NR (NR to NR)"
+     ],
+     [
+      "Median follow-up in months",
+      "11.9",
+      "7.1"
+     ],
+     [
+      "PFS",
+      null,
+      null
+     ],
+     [
+      "Patients with censored observations, No. (%)",
+      "45 (50.0)",
+      "13 (92.9)"
+     ],
+     [
+      "Median PFS in months (95% CI)",
+      "7.4 (5.3 to 12.5)",
+      "NR (NR to NR)"
+     ],
+     [
+      "Median follow-up in months",
+      "9.2",
+      "8.6"
+     ],
+     [
+      "OS",
+      null,
+      null
+     ],
+     [
+      "Patients with censored observations, No. (%)",
+      "60 (66.7)",
+      "13 (92.9)"
+     ],
+     [
+      "Median OS in months (95% CI)",
+      "NR (14.8 to NR)",
+      "NR (NR to NR)"
+     ],
+     [
+      "Median follow-up in months",
+      "16.6",
+      "9.4"
+     ]
+    ]
+   },
+   "summary": "IRC assessment using the 2014 Lugano criteria yielded an overall response rate of 57.8% (95% CI, 46.9 to 68.1) in the cBTKi-pretreated cohort and 85.7% (95% CI, 57.2 to 98.2) in the cBTKi-naïve cohort. Median DOR was 21.6 months (95% CI, 7.5 to NR) among pretreated responders and NR (95% CI, NR to NR) among cBTKi-naïve responders. Median PFS in the pretreated cohort was 7.4 months (95% CI, 5.3 to 12.5), while median OS was NR (95% CI, 14.8 to NR). Patients lacking a disease assessment after baseline were classified as unevaluable. NR denotes not reached."
+  },
+  {
+   "title": "Table 3. Common adverse events and events of special interest in MCL",
+   "data": {
+    "columns": [
+     "Adverse event",
+     "MCL safety population (n = 164): TEAE (≥10%), any grade, No. (%)",
+     "MCL safety population (n = 164): TEAE (≥10%), grade ≥3, No. (%)",
+     "MCL safety population (n = 164): TRAE, any grade, No. (%)",
+     "MCL safety population (n = 164): TRAE, grade ≥3, No. (%)"
+    ],
+    "rows": [
+     [
+      "Fatigue",
+      "49 (29.9)",
+      "4 (2.4)",
+      "34 (20.7)",
+      "4 (2.4)"
+     ],
+     [
+      "Diarrhea",
+      "35 (21.3)",
+      "0",
+      "20 (12.2)",
+      "0"
+     ],
+     [
+      "Dyspnea",
+      "27 (16.5)",
+      "3 (1.8)",
+      "15 (9.1)",
+      "1 (0.6)"
+     ],
+     [
+      "Contusion",
+      "24 (14.6)",
+      "0",
+      "16 (9.8)",
+      "0"
+     ],
+     [
+      "Anemia",
+      "21 (12.8)",
+      "8 (4.9)",
+      "10 (6.1)",
+      "4 (2.4)"
+     ],
+     [
+      "Back pain",
+      "21 (12.8)",
+      "2 (1.2)",
+      "2 (1.2)",
+      "0"
+     ],
+     [
+      "Cough",
+      "20 (12.2)",
+      "0",
+      "10 (6.1)",
+      "0"
+     ],
+     [
+      "Pyrexia",
+      "19 (11.6)",
+      "0",
+      "6 (3.7)",
+      "0"
+     ],
+     [
+      "Constipation",
+      "18 (11.0)",
+      "0",
+      "3 (1.8)",
+      "0"
+     ],
+     [
+      "Nausea",
+      "18 (11.0)",
+      "0",
+      "7 (4.3)",
+      "0"
+     ],
+     [
+      "Pneumonia",
+      "17 (10.4)",
+      "14 (8.5)",
+      "5 (3.0)",
+      "4 (2.4)"
+     ],
+     [
+      "Myalgia",
+      "17 (10.4)",
+      "0",
+      "14 (8.5)",
+      "0"
+     ],
+     [
+      "Events of special interest",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Infections",
+      "59 (36.0)",
+      "28 (17.1)",
+      "24 (14.0)",
+      "5 (3.0)"
+     ],
+     [
+      "Bleeding",
+      "45 (27.4)",
+      "6 (3.7)",
+      "26 (15.9)",
+      "1 (0.6)"
+     ],
+     [
+      "Thrombocytopenia",
+      "24 (14.6)",
+      "11 (6.7)",
+      "2 (1.2)",
+      "0"
+     ],
+     [
+      "Neutropenia",
+      "23 (14.0)",
+      "22 (13.4)",
+      "15 (9.1)",
+      "14 (8.5)"
+     ],
+     [
+      "Bruising",
+      "27 (16.5)",
+      "0",
+      "19 (11.6)",
+      "0 (0.0)"
+     ],
+     [
+      "Hemorrhage",
+      "25 (15.2)",
+      "6 (3.7)",
+      "11 (6.7)",
+      "1 (0.6)"
+     ],
+     [
+      "Atrial fibrillation/atrial flutter",
+      "6 (3.7)",
+      "2 (1.2)",
+      "1 (0.6)",
+      "0 (0.0)"
+     ]
+    ]
+   },
+   "summary": "The safety cohort comprised 164 patients. Fatigue, diarrhea, and dyspnea were the most frequent TEAEs. Events of special interest are composite categories previously linked to cBTKi. The neutropenia category combines decreased neutrophil count, neutropenia, febrile neutropenia, and neutropenic sepsis; bruising combines contusion, petechia, ecchymosis, and increased bruising tendency. Of six patients with atrial fibrillation/atrial flutter TEAEs, three had previous atrial fibrillation. There were 11 grade 5 events: two respiratory failures and one each of pneumonia, COVID-19 pneumonia, multiple organ dysfunction syndrome, cardiac arrest, hemorrhage, malignant pleural effusion, mucormycosis, streptococcal infection, and sudden death. Investigators judged none treatment-related, although a treatment contribution could not be completely excluded."
+  },
+  {
+   "title": "Table A1. BRUIN investigators and participating institutions",
+   "data": {
+    "columns": [
+     "Investigator",
+     "Participating site"
+    ],
+    "rows": [
+     [
+      "Anthony Mato",
+      "Memorial Sloan Kettering Cancer Center"
+     ],
+     [
+      "Michael Wang",
+      "MD Anderson Cancer Center"
+     ],
+     [
+      "Wojciech Jurczak",
+      "Pratia MCM Kraków"
+     ],
+     [
+      "William Wierda",
+      "MD Anderson"
+     ],
+     [
+      "Nirav Shah",
+      "Medical College Wisconsin"
+     ],
+     [
+      "Toby Eyre",
+      "Oxford University Hospitals National Health Service Trust—Churchill Hospital"
+     ],
+     [
+      "Jennifer Woyach",
+      "The Ohio State University Comprehensive Cancer Center"
+     ],
+     [
+      "Chan Yoon Cheah",
+      "Linear Clinical Research"
+     ],
+     [
+      "Paolo Ghia",
+      "IRCCS Ospedale San Raffaele"
+     ],
+     [
+      "Krish Patel",
+      "Swedish Cancer Institute"
+     ],
+     [
+      "Ewa Lech-Maranda",
+      "Instytut Hematologii i Transfuzjologii, Klinika Hematologii"
+     ],
+     [
+      "Manish Patel",
+      "Florida Cancer Specialists"
+     ],
+     [
+      "Jennifer Brown",
+      "Dana Farber Cancer Institute"
+     ],
+     [
+      "Talha Munir",
+      "Haematology Clinical Trials"
+     ],
+     [
+      "Pier Luigi Zinzani",
+      "Azienda Ospedaliero Universitaria di Bologna-Instituto di Ematologia Loren"
+     ],
+     [
+      "James Gerson",
+      "University of Pennsylvania"
+     ],
+     [
+      "Nicole Lamanna",
+      "Columbia"
+     ],
+     [
+      "Alvaro Alencar",
+      "University of Miami Hospital Sylvester Comprehensive Cancer Center"
+     ],
+     [
+      "Chaitra Ujjani",
+      "University of Washington School of Medicine"
+     ],
+     [
+      "Constantine Tam",
+      "Peter MacCallum Cancer Center"
+     ],
+     [
+      "Catherine Coombs",
+      "University of North Carolina"
+     ],
+     [
+      "David Lewis",
+      "Plymouth Hospitals National Health Service Trust-Derriford Hospital"
+     ],
+     [
+      "Bita Fakhri",
+      "University of California, San Francisco"
+     ],
+     [
+      "Shuo Ma",
+      "Northwestern"
+     ],
+     [
+      "Thomas Gastinne",
+      "Universite De Nantes"
+     ],
+     [
+      "Jonathon Cohen",
+      "Winship Cancer Institute"
+     ],
+     [
+      "Ian Flinn",
+      "Sarah Cannon Research Institute-Nashville"
+     ],
+     [
+      "Joanna Rhodes",
+      "Northwell Health—Centers for Advanced Medicine"
+     ],
+     [
+      "Koji Izutsu",
+      "National Cancer Center Hospital"
+     ],
+     [
+      "Youngil Koh",
+      "Seoul National University Hospital"
+     ],
+     [
+      "Marc Hoffmann",
+      "University of Kansas Cancer Center"
+     ],
+     [
+      "Francisco Hernandez-Ilizaliturri",
+      "Roswell Park"
+     ],
+     [
+      "Bryone Kuss",
+      "Flinders Medical Centre"
+     ],
+     [
+      "Hirokazu Nagai",
+      "Naka-ku, Nagoya-shi"
+     ],
+     [
+      "Yucai Wang",
+      "Mayo Clinic—Minnesota"
+     ],
+     [
+      "Deepa Jagadeesh",
+      "Cleveland Clinic"
+     ],
+     [
+      "Minal Barve",
+      "Mary Crowley Cancer Research"
+     ],
+     [
+      "Noriko Fukuhara",
+      "Aoba-ku, Sendai-shi"
+     ],
+     [
+      "Won Seog Kim",
+      "Samsung Medical Center"
+     ],
+     [
+      "Kiyoshi Ando",
+      "Tokai University Hospital"
+     ],
+     [
+      "Daigo Hashimoto",
+      "Hokkaido University Hospital"
+     ],
+     [
+      "Julie Vose",
+      "University of Nebraska Medical Center"
+     ],
+     [
+      "Kaname Miyashita",
+      "Kyushu Cancer Center"
+     ],
+     [
+      "Anders Osterborg",
+      "Cancerstudieenheten, Centrum för kliniska Cancerstudier"
+     ],
+     [
+      "Scott Huntington",
+      "Smilow Cancer Hospital at Yale—New Haven"
+     ],
+     [
+      "Matthew McKinney",
+      "Duke University Medical Center"
+     ],
+     [
+      "Anastasios Stathis",
+      "Oncology Institute of Southern Switzerland (IOSI)"
+     ],
+     [
+      "Takahiro Kumode",
+      "Department of Orthopedic Surgery, Kindai University Hospital"
+     ],
+     [
+      "Kensuke Kojima",
+      "Kochi Medical School Hospital"
+     ]
+    ]
+   },
+   "summary": "This appendix identifies BRUIN investigators alongside their participating institutions."
+  }
+ ],
+ "main_conclusion": "The authors identify pirtobrutinib as the first noncovalent (reversible) BTK inhibitor to produce clinically meaningful responses with durable activity in heavily pretreated MCL after cBTKi exposure. Treatment was generally well tolerated, with infrequent cBTKi-associated adverse events and few discontinuations attributed to drug-related toxicity.",
+ "narrative_summary": "The open-label, multicenter, single-arm phase I/II BRUIN trial evaluated pirtobrutinib monotherapy in relapsed/refractory MCL, focusing on patients previously exposed to cBTKi. The primary efficacy cohort included 90 consecutively enrolled eligible patients; safety was evaluated in 164 patients with MCL. Phase I doses ranged from 25 to 300 mg once daily, while phase II used 200 mg once daily.\n\nIn the primary efficacy cohort, median age was 70 years (range, 46-87), patients had received a median of 3 previous treatment lines (range, 1-8), and 82.2% had stopped a previous cBTKi because of progression. IRC-assessed ORR was 57.8% (95% CI, 46.9 to 68.1), including 20.0% complete responses. Median DOR was 21.6 months (95% CI, 7.5 to not reached), with a 12-month estimated DOR rate of 57.1% (95% CI, 39.3 to 71.5). Median PFS was 7.4 months (95% CI, 5.3 to 12.5), and median OS was not reached.\n\nThe most frequent TEAEs were fatigue (29.9%), diarrhea (21.3%), and dyspnea (16.5%). Grade ≥3 hemorrhage and atrial fibrillation/flutter occurred in 3.7% and 1.2%, respectively; drug-related adverse events caused permanent discontinuation in 5 (3.0%) patients. The authors suggest that sequential pirtobrutinib may extend clinical benefit from BTK inhibition after cBTKi. However, the uncontrolled design prevents formal treatment comparisons, subgroup estimates are imprecise, DOR remains incompletely mature, and longer follow-up is needed to characterize long-term safety.",
+ "document_sections": [
+  {
+   "heading": "ABSTRACT",
+   "content": "PURPOSE: Pirtobrutinib is a highly selective, noncovalent (reversible) Bruton tyrosine kinase inhibitor (BTKi). This report evaluates its safety and activity in mantle-cell lymphoma (MCL) previously treated with a covalent Bruton tyrosine kinase inhibitor (cBTKi), a setting associated with poor prognosis. METHODS: Patients with cBTKi-pretreated relapsed/refractory (R/R) MCL received pirtobrutinib alone in the multicenter phase I/II BRUIN trial, registered as NCT03740529. The efficacy analysis comprised the first 90 consecutively enrolled patients satisfying the primary cohort criteria. Overall response rate (ORR) was the primary end point; duration of response (DOR) and safety were secondary end points. RESULTS: Median age was 70 years (range, 46-87), and the median number of previous treatment lines was 3 (range, 1-8). Previous cBTKi treatment had been stopped for progression in 82.2%, and 77.8% had intermediate- or high-risk simplified MCL International Prognostic Index scores. ORR was 57.8% (95% CI, 46.9 to 68.1), with complete responses in 20.0% (n = 18). With median follow-up of 12 months, median DOR was 21.6 months (95% CI, 7.5 to not reached). Estimated response persistence at 6- and 12-month assessments was 73.6% and 57.1%, respectively. Among the MCL safety cohort (n = 164), fatigue (29.9%), diarrhea (21.3%), and dyspnea (16.5%) were the leading treatment-emergent adverse events (TEAEs). Grade ≥3 hemorrhage (3.7%) and atrial fibrillation/flutter (1.2%) were less frequent. Treatment-related adverse events caused pirtobrutinib discontinuation in only 3%. CONCLUSION: The authors describe pirtobrutinib as a first-in-class noncovalent (reversible) BTKi and the first BTKi to show durable activity after cBTKi treatment in heavily pretreated R/R MCL. Tolerability was favorable, with few toxicity-related treatment discontinuations."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "MCL is an uncommon, aggressive B-cell non-Hodgkin lymphoma subtype. cBTKi have substantially changed treatment for several B-cell malignancies, including R/R MCL, but resistance and intolerance restrict their effectiveness. Historical studies of R/R MCL after cBTKi treatment reported median overall survival (OS) <10 months. CD19-targeted chimeric antigen receptor (CAR) T-cell therapy has added a treatment option, although access, eligibility restrictions, and severe toxicities limit its use. Effective, widely accessible, and tolerable treatments after cBTKi therefore remain an important unmet need. Mechanisms underlying cBTKi resistance differ between tumor types."
+  },
+  {
+   "heading": "Key Objective",
+   "content": "Although cBTKi are active in MCL, resistance ultimately develops, leaving limited treatment choices and poor outcomes, with median overall survival <10 months. Pirtobrutinib is a highly selective, noncovalent (reversible) BTKi with equally low nM inhibitory potency against wild-type and C481-mutant Bruton tyrosine kinase (BTK). Its oral pharmacology supports sustained BTK inhibition across the daily dosing interval irrespective of the intrinsic BTK turnover rate. This report examines pirtobrutinib safety and efficacy after cBTKi treatment in MCL."
+  },
+  {
+   "heading": "Knowledge Generated",
+   "content": "The authors identify pirtobrutinib as a first-in-class noncovalent (reversible) BTKi and the first BTKi to demonstrate lasting activity in heavily pretreated R/R MCL following cBTKi exposure. Treatment was well tolerated, with low frequencies of cBTKi-associated adverse events and discontinuation for drug-related toxicity."
+  },
+  {
+   "heading": "Relevance (J.W. Friedberg)",
+   "content": "JCO Editor-in-Chief Jonathan W. Friedberg states that these findings directly inform regulatory approval of pirtobrutinib in MCL and support planned and ongoing phase III comparisons of covalent and non-covalent BTKi across several hematological malignancies."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "In chronic lymphocytic leukemia, BTK mutations are well characterized and occur most frequently at C481. These changes block irreversible drug binding and produce cross resistance to all cBTKi. BTK mutations are uncommon in MCL, where resistance is less clearly understood; epigenetic or genetic processes may collectively restore BTK signaling. Increasing proliferation of malignant MCL cells over time may accelerate BTK protein turnover, leaving cBTKi target inhibition incomplete. Although ibrutinib, acalabrutinib, and zanubrutinib are approved for R/R MCL, cited evidence suggests comparable efficacy among them. No cBTKi has demonstrated efficacy when given after progression on another cBTKi."
+  },
+  {
+   "heading": "Patients",
+   "content": "The overall study design and complete eligibility criteria were described previously and are detailed in the protocol. Eligible patients with MCL entered the trial at 37 sites across eight countries."
+  },
+  {
+   "heading": "METHODS",
+   "content": "Institutional review boards responsible for each site approved the protocol. Trial conduct followed the Declaration of Helsinki, Good Clinical Practice guidelines, and applicable local laws. Every patient provided written informed consent. The ClinicalTrials.gov registration is NCT03740529."
+  },
+  {
+   "heading": "Trial Design and Treatment",
+   "content": "Pirtobrutinib is a highly selective, noncovalent (reversible) BTKi that inhibits wild-type and C481-mutant BTK with equal low nM potency. Its oral pharmacology permits continuous inhibition throughout once daily dosing, irrespective of intrinsic BTK turnover. This report presents the primary efficacy and safety analysis of cBTKi-pretreated MCL in phase I/II BRUIN. Patients with R/R MCL received treatment during dose escalation or expansion. Phase I evaluated 25 to 300 mg once daily; phase II used the recommended phase II dose of 200 mg once daily. Treatment continued until progression, toxicity-related discontinuation, or withdrawal decided by the patient or physician. Investigators could permit treatment beyond progression when patients continued to derive clinical benefit."
+  },
+  {
+   "heading": "Patients",
+   "content": "The first-in-human, open-label, multicenter phase I/II BRUIN trial allowed patients with R/R MCL and other B-cell malignancies, including patients previously exposed to a cBTKi, to receive pirtobrutinib monotherapy. Allocation by B-cell malignancy is presented in the Data Supplement."
+  },
+  {
+   "heading": "Trial Assessments",
+   "content": "The safety population comprised all patients with MCL who had received at least one pirtobrutinib monotherapy dose by the data cutoff. The primary efficacy population consisted of the first 90 consecutively enrolled phase I or II patients with MCL who had investigator-assessed measurable disease, previous exposure to a cBTKi-containing regimen, and no known central nervous system involvement. January 31, 2022 was chosen as the cutoff so that the vast majority, approximately 90%, of responders could have at least 9 months of follow-up from response onset. A separate efficacy assessment covered 14 cBTKi-naïve patients with MCL enrolled in phase I and II under earlier protocol versions. PET-CT was the preferred response assessment when available; other patients underwent CT alone. The primary end point was independent review committee (IRC)-assessed ORR. Secondary end points were IRC-assessed best overall response (BOR), DOR, progression-free survival (PFS), OS, and safety. Disease assessments occurred at 8-week intervals during the first year, 12-week intervals during the second year, and every 6 months thereafter. MCL responses were evaluated using Lugano 2014 criteria, combining CT measurements with FDG-PET where available. DOR extended from the first documented response to the earlier occurrence of documented progression or death from any cause. PFS extended from the first pirtobrutinib dose to the earlier occurrence of documented progression or death from any cause. OS extended from the first dose to death from any cause. Investigators assessed TEAE frequency, attribution, and severity beginning with the first dose, using National Cancer Institute Common Terminology Criteria for Adverse Events, version 5.0 (CTCAE v5.0) for grading."
+  },
+  {
+   "heading": "Statistical Analysis",
+   "content": "Analyses followed the statistical analysis plan (SAP) reviewed by global health authorities. The initial SAP estimated that 65 patients in the primary efficacy cohort, also termed the primary analysis set, would provide approximately 95% power for the lower boundary of a two-sided 95% exact binomial CI to exceed 20% if the true ORR were 40%. Excluding a lower ORR limit of 20% was considered clinically meaningful after cBTKi discontinuation in MCL. As context, cited monotherapy studies in cBTKi-naïve advanced MCL reported ORRs of approximately 20%-30%: temsirolimus, 22%; bortezomib, 31%; and lenalidomide, 28%. Following US regulatory feedback, the primary efficacy cohort was increased to 90 patients. Patient disposition, demographics, disease characteristics, BOR, and safety were summarized descriptively. ORR was accompanied by an exact two-sided 95% CI. DOR, PFS, and OS were analyzed with the Kaplan-Meier method. Analyses used SAS version 9.4 (SAS Institute Inc, Cary, NC)."
+  },
+  {
+   "heading": "Baseline Patient and Disease Characteristics",
+   "content": "Between March 21, 2019, and January 31, 2022, 164 patients with MCL entered the trial and received pirtobrutinib. These included 90 cBTKi-pretreated patients in the primary efficacy cohort and 14 cBTKi-naïve patients. Another 60 patients were excluded from efficacy analyses because they did not meet primary cohort criteria or had insufficient follow-up. In the primary cohort (n = 90), PET-CT contributed to response assessment in 47% (n = 42); the remainder underwent CT alone. Median age was 70 (range, 46-87) years, and the median number of prior treatment lines was 3 (range, 1-8). Most patients, 77.8% (n = 70), had intermediate- or high-risk disease according to the simplified MCL International Prognostic Index score. Previous treatments included anti-CD20 antibody in 95.6% (n = 86), chemotherapy in 87.8% (n = 79), immunomodulatory drugs in 21.1% (n = 19), stem-cell transplantation in 21.1% (n = 19), comprising autologous [18.9%] or allogeneic [4.4%] transplantation, B-cell lymphoma-2 inhibitor in 15.6% (n = 14), CAR T-cell therapy in 4.4% (n = 4), and phosphoinositide 3-kinase inhibitor in 3.3% (n = 3). Prior cBTKi discontinuation was attributed to progression in 82.2% (n = 74) and toxicity/intolerance in 17.8% (n = 16). Six patients (6.7%) had received only one previous line, which was a BTKi. Another 66 (73.3%) had received one cBTKi together with other previous treatment lines, whereas 18 (20%) had received more than one cBTKi. At least one dose at the recommended phase II level of 200 mg once daily was administered to 79 patients (87.8%); 77 (85.6%) started at 200 mg once daily. Median treatment duration was 5.2 months (range, 0.2-33.7). Treatment ended in 72 patients (80.0%): progression accounted for 49 (54.4%), TEAEs for 11 (12.2%), alternative therapy initiation for 3 (3.3%), consent withdrawal for 2 (2.2%), death for 5 (5.6%), and other reasons for 2 (2.2%). Of the TEAE-related discontinuations, 3 (3.3%) were considered treatment related and involved weight loss, cholecystitis, and neutrophil count decrease."
+  },
+  {
+   "heading": "Efficacy",
+   "content": "In the primary efficacy cohort (n = 90), IRC-assessed ORR was 57.8% (95% CI, 46.9 to 68.1). Complete responses occurred in 20.0% (n = 18), and partial responses in 37.8% (n = 34). Median time-to-response was 1.8 months (IQR, 1.0-7.5)."
+  },
+  {
+   "heading": "TABLE 1. Patient Characteristics at Baseline",
+   "content": "The table compares baseline demographic features, histology, ECOG PS, sMIPI score, tumor bulk, extranodal disease, bone marrow involvement, previous systemic treatments, and reasons for previous cBTKi discontinuation between cBTKi-pretreated and cBTKi-naïve MCL cohorts. Tumor bulk refers to the largest lymph-node diameter. Other previous treatments encompass mTOR inhibitors, immunotherapies other than anti-CD20 antibodies, PD/PDL1 immunotherapies, proteasome inhibitors, and other small molecule inhibitors. Percentages for cBTKi discontinuation reasons use patients previously exposed to cBTKi as the denominator. Where several discontinuation reasons were recorded, progression took precedence. The other-reason category includes patient decisions, physician decisions, and other reasons."
+  },
+  {
+   "heading": "TABLE 2. Efficacy of Pirtobrutinib in Patients With cBTKi Pre-treated and cBTKi-Na¨ıve MCL",
+   "content": "The table presents ORR, best response categories, DOR, PFS, OS, censoring, and outcome-specific follow-up for cBTKi-pretreated and cBTKi-naïve MCL. Overall and best responses were determined by IRC assessment using the 2014 Lugano criteria. Patients lacking a postbaseline disease assessment were classified as not evaluable."
+  },
+  {
+   "heading": "Efficacy",
+   "content": "ORR was 75.0% (95% CI, 34.9 to 96.8) in blastoid histology (n = 8) and 50.0% (95% CI, 21.1 to 78.9) in pleomorphic histology (n = 12). Two of four patients previously treated with CAR T-cell therapy responded. Among 19 patients with previous stem cell transplantation, ORR was 57.9% (95% CI, 33.5 to 79.7). ORR was generally consistent across other prespecified demographic, prior-treatment-line, and previous-treatment subgroups. Similar ORRs were observed after ibrutinib, acalabrutinib, or zanubrutinib. With median response follow-up of 12 months, the 52 responders had an IRC-assessed median DOR of 21.6 months (95% CI, 7.5 to not reached [NR]). Estimated DOR rates at 6-, 12-, and 18-month assessments were 73.6% (95% CI, 58.0 to 84.2), 57.1% (95% CI, 39.3 to 71.5), and 52.4% (95% CI, 33.9 to 67.9), respectively. At cutoff, 35% of responses remained ongoing; the longest ongoing response was 26.2 months. For patients whose most recent treatment line was a BTKi (n = 55), median DOR was 14.8 months (95% CI, 5.55 to not estimable [NE]), and ORR was 52.7% (n = 29). IRC-assessed median PFS was 7.4 months (95% CI, 5.3 to 12.5). Median OS was NR (95% CI, 14.8 to NR). Estimated OS rates at 12- and 18-month assessments were 67.6% (95% CI, 55.7 to 77.0) and 59.3% (95% CI, 46.1 to 70.2). Subsequent CAR T-cell therapy was received by 17 patients (18.9%). Among 14 cBTKi-naïve patients, IRC-assessed ORR was 85.7% (95% CI, 57.2 to 98.2), comprising complete response in 35.7% (5 of 14) and partial response in 50.0% (7 of 14). With median response follow-up of 7.1 months, median DOR was NR (95% CI, NR to NR). Their estimated DOR rate at 6 months was 100% (95% CI, NR to NR). Median PFS and OS were not reached; both rates at 6 months were 92.3% (95% CI, 56.6 to 98.9). Patients who stopped previous cBTKi for progression (n = 74) had ORR of 50% (n = 37; 95% CI, 38.1 to 61.9), median DOR of 14.8 months (95% CI, 5.6 to NE), median PFS of 5.5 months (95% CI, 3.7 to 8.3), and median OS of 23.4 months (95% CI, 10.9 to NE). Patients who stopped previous BTKi for toxicity (n = 12) had ORR of 92% (n = 11), median DOR of NE (95% CI, 7.5 to NE), median PFS of NE (95% CI, 9.3 to NE), and median OS of NE (95% CI, 13.3 to NE). Their 12-month DOR, PFS, and OS rates were 78.8% (95% CI, 38.1 to 94.3), 82.5% (95% CI, 46.1 to 95.3), and 91.7% (95% CI, 53.9 to 98.8), respectively."
+  },
+  {
+   "heading": "Safety",
+   "content": "Among 164 treated patients with MCL at cutoff, 92.1% received at least one dose at the recommended phase II level of 200 mg once daily. Median treatment duration was 4.5 months. Table 3 summarizes common TEAEs and adverse events of special interest. The most frequent TEAEs irrespective of attribution were fatigue in 29.9% (n = 49), diarrhea in 21.3% (n = 35), and dyspnea in 16.5% (n = 27). Infection was the leading grade ≥3 TEAE, affecting 17.1% (n = 28). Grade ≥3 pirtobrutinib-related events were uncommon; neutropenia was the most frequent at 8.5% (n = 14). No grade ≥3 hypertension TEAEs occurred. Atrial fibrillation/flutter occurred in 6 patients (3.7%), three of whom had previous atrial fibrillation; 17 patients (10.4%) entered with a history of atrial fibrillation/flutter. Only two atrial fibrillation/atrial flutter events were grade ≥3, and neither caused pirtobrutinib discontinuation. Grade ≥3 hemorrhage TEAEs occurred at a low frequency, 3.7% (n = 6)."
+  },
+  {
+   "heading": "FIG 1. Efficacy of pirtobrutinib in patients with relapsed/refractory mantle-cell lymphoma.",
+   "content": "Tumor burden change from baseline was measured using the sum of products of index-lesion diameters on axial CT. The waterfall plot includes patients with a baseline measurement and at least one evaluable postbaseline tumor measurement. It excludes 18 patients because CT identified no measurable target lesion at baseline, treatment ended before the first response assessment, or follow-up imaging was inadequate. A marker identifies patients with >100% increases in SPD. Patients are distinguished by previous cBTKi discontinuation for progression, discontinuation for toxicity/other reasons, or cBTKi-naïve status."
+  },
+  {
+   "heading": "Safety",
+   "content": "No grade 3 or higher bruising events occurred. Grade ≥3 infection TEAEs affected 28 patients (17.1%). The leading infections of any grade were pneumonia, 10.4% (n = 17), and COVID-19–related pneumonia, 3% (n = 5). Documented COVID-19 disease of any grade occurred in 8 patients (4.9%). Adverse events prompted dose interruptions in 42 patients (25.6%) and dose reductions in 8 (4.9%). TEAEs led to permanent discontinuation in 15 patients (9.1%); pneumonia was the most frequent cause (n = 2, 1.2), and no other event caused more than one discontinuation. Drug-related adverse events caused permanent discontinuation in 5 patients (3.0%). There were 11 grade 5 TEAEs. Investigators considered none drug related, although a treatment contribution cannot be completely excluded. Safety in the MCL population (n = 164) was consistent with that of all pirtobrutinib-treated patients across B-cell malignancies (N = 725)."
+  },
+  {
+   "heading": "DISCUSSION",
+   "content": "In phase I/II BRUIN, pirtobrutinib produced durable activity and a favorable safety profile after cBTKi treatment in MCL. The findings suggest that restoring BTK inhibition with this noncovalent BTKi is an effective and safe strategy after previous cBTKi exposure. Sequential use may meaningfully prolong the overall period of clinical benefit from BTK inhibition. Effective and safe treatment after cBTKi remains a major unmet need in MCL. In this trial, pirtobrutinib monotherapy produced a clinically meaningful ORR of 58%, and 57% of responders retained their response at 12 months. Responses were consistent among patients who stopped previous cBTKi for progression or toxicity/other reasons and across most prespecified subgroups, including blastoid/pleomorphic histology, previous CAR T-cell therapy or stem-cell transplantation, and multiple previous treatment lines. Comparable activity after ibrutinib, acalabrutinib, or zanubrutinib suggests that these covalent agents may not produce distinct BTK-mediated resistance patterns. The observed 12-month OS rate of 68% appears promising relative to reports in similar historical cohorts, in which median survival was <10 months. The precise explanation for pirtobrutinib activity after cBTKi in MCL remains incompletely understood because BTK mutations are rarely observed in this disease. Pirtobrutinib has favorable pharmacokinetics and high oral bioavailability."
+  },
+  {
+   "heading": "FIG 2",
+   "content": "The Kaplan-Meier displays describe DOR, PFS, and OS in cBTKi-pretreated MCL. The DOR display reports median DOR of 21.6 months (95% CI, 7.5 to NR), median follow-up of 11.9 months, and censored observations in 33 (64). The PFS display reports median PFS of 7.36 months (95% CI, 5.3 to 12.5), median follow-up of 9.2 months, and censored observations in 45 (50). The OS display reports median OS of NR (95% CI, 14.8 to NR), median follow-up of 16.6 months, and censored observations in 60 (67). The displays also show survival or response probability curves and numbers at risk over time."
+  },
+  {
+   "heading": "FIG 2.",
+   "content": "Kaplan-Meier curves describe DOR, PFS, and OS in patients with cBTKi pretreated MCL receiving pirtobrutinib."
+  },
+  {
+   "heading": "TABLE 3. Adverse Events in At Least 10% of All Patients With MCL",
+   "content": "The table summarizes TEAEs and TRAEs in the MCL safety population, separating events of any grade from those of grade ≥3. It also presents adverse events of special interest previously associated with cBTKi, using composite categories. Notes identify the causes of grade 5 events and their assessed relationship to treatment. The neutropenia composite encompasses neutrophil count decreased, neutropenia, febrile neutropenia, and neutropenic sepsis. The bruising composite encompasses contusion, petechia, ecchymosis, and increased tendency to bruise. The table also identifies the occurrence of atrial fibrillation/atrial flutter in patients with a previous history of atrial fibrillation."
+  },
+  {
+   "heading": "DISCUSSION",
+   "content": "Pirtobrutinib has a 19-hour half-life and maintains BTK inhibition (>IC90) across the dosing interval, irrespective of the intrinsic rate of BTK turnover. Its high selectivity may reduce off-target inhibition, potentially limiting adverse events while allowing maximal coverage of the intended target. Properties beyond its pharmacology and reversible binding may also contribute to its distinctive clinical profile; preclinical investigations are ongoing.\n\nIn patients with R/R MCL, pirtobrutinib had a favorable safety profile resembling that in the broader population treated with the drug. The authors consider this consistent with its high selectivity for BTK. Non-BTK–mediated adverse events of grade 3 or higher and discontinuations attributable to drug-related toxicity were uncommon. Patients with previous atrial fibrillation during cBTKi treatment were eligible, yet observed atrial fibrillation rates resembled those expected in age-matched population controls cited by the authors. Rates of grade ≥3 infection and bleeding were also low despite enrollment of patients who had experienced these events with prior cBTKi. Any-grade hypertension was uncommon, and no high-grade hypertension occurred; the authors note that high-grade hypertension has generally been reported with cBTKi during longer follow-up.\n\nApproval of CD19-targeted CAR T-cell therapy has broadened treatment choices for R/R MCL. Nevertheless, the rapid progression of relapsed MCL often makes its delivery impractical. Access is restricted to patients able to attend tertiary centers, severe adverse events are often associated with treatment, and effective bridging therapy is commonly required. Investigational bispecific antibodies have produced encouraging findings in R/R MCL, including after BTKi exposure, but the supporting evidence involves small samples and limited follow-up. Nemtabrutinib, a noncovalent BTKi, is being investigated in R/R B-cell malignancies; available MCL data cover only six patients.\n\nThe trial has important limitations. Its single-arm design prevents formal comparison with other therapies commonly used after cBTKi treatment in R/R MCL. Numerous subgroups contain few patients, producing wide confidence intervals for response rates. Although the median DOR was reached, it remains incompletely mature and may change with further follow-up. Longer observation is also necessary to characterize the long-term safety of pirtobrutinib.\n\nThe authors conclude that pirtobrutinib is the first noncovalent (reversible) BTK inhibitor to show meaningful response rates and durable activity in heavily pretreated MCL after a prior cBTKi. Treatment was well tolerated, with low rates of cBTKi-associated adverse events and discontinuation from drug-related toxicity. Ongoing studies are investigating pirtobrutinib in B-cell malignancies. These include BRUIN MCL-321, a randomized, global, phase III trial comparing pirtobrutinib with the investigator’s choice of cBTKi in previously treated patients with BTKi-naïve MCL (ClinicalTrials.gov identifier: NCT04662255)."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

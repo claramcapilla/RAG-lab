@@ -1,0 +1,1425 @@
+{
+ "title": "Essential thrombocythaemia: A contemporary approach with new drugs on the horizon",
+ "authors": [
+  "Francisca Ferrer-Marín",
+  "Juan Carlos Hernández-Boluda",
+  "Alberto Alvarez-Larrán"
+ ],
+ "journal": "Br J Haematol.",
+ "year": 2024,
+ "doi": "10.1111/bjh.19403",
+ "trial_registration": null,
+ "article_type": "narrative_review",
+ "article_subtype": null,
+ "medical_specialty": "Hematology",
+ "keywords": [
+  "essential thrombocythaemia",
+  "myeloproliferative neoplasms",
+  "new drugs"
+ ],
+ "language": "en",
+ "study_design": "Clinical review of conventional and emerging treatments for essential thrombocythaemia (ET), incorporating the authors' approach to risk-adapted management and molecularly informed treatment decisions.",
+ "population": {
+  "description": "Patients with ET, including those with CALR or MPL mutations, triple-negative disease, and high-risk mutations.",
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Essential thrombocythaemia (ET): risk-adapted management, molecularly informed treatment and emerging therapies.",
+ "clinical_background": "ET is a clonal myeloproliferative neoplasm associated with thrombotic and haemorrhagic complications and possible progression to myelofibrosis or acute leukaemia. Its pathogenesis involves activation of the JAK–STAT pathway. JAK2V617F occurs in 50%–60% of patients, while CALR and MPL mutations occur in 20%–30% and 5% of cases respectively; the remaining 10%–15% are described as triple-negative. Although ET has the most favourable prognosis among the classical MPN, vascular events and disease progression remain important determinants of survival. Historically, thrombosis risk assessment relied on age older than 60 years and previous thrombosis; revised IPSET-thrombosis also incorporates the risk associated with JAK2 mutation. Increasing evidence indicates that ET comprises molecularly distinct entities with different clinical trajectories, prognoses and responses or toxicities to treatment. Management has changed little over the last decade, with anti-platelet therapy and conventional cytoreductive drugs, principally hydroxycarbamide (hydroxyurea), anagrelide and pegylated interferon, remaining central. Emerging therapies may improve outcomes, but currently available treatments cannot significantly change the disease's natural course by delaying or preventing progression.",
+ "objectives": [
+  "Review conventional treatment and emerging drugs for ET and present the authors' approach to contemporary management in clinical practice.",
+  "Examine how molecular profiling can inform therapeutic decisions in ET.",
+  "Describe evidence-based management according to revised IPSET-thrombosis stratification and provide additional considerations for CALR-mutated, MPL-mutated and triple-negative ET, as well as ET with high-risk mutations."
+ ],
+ "clinical_question": null,
+ "tables": [
+  {
+   "title": "Table 1. Thrombosis incidence by revised IPSET risk category in the original cohort and the Spanish registry",
+   "data": {
+    "columns": [
+     "Risk group",
+     "Original cohort: N",
+     "Original cohort: Events/person years",
+     "Original cohort: Rate %patients/year",
+     "Spanish registry: N",
+     "Spanish registry: Events/person years",
+     "Spanish registry: Rate %patients/year"
+    ],
+    "rows": [
+     [
+      "Very low: Age <60 years, JAK2-, no previous thrombosis",
+      "236",
+      "10/NP",
+      "0.4–1.05",
+      "211",
+      "11/1525",
+      "0.7"
+     ],
+     [
+      "Low: Age <60 years, JAK2+, no previous thrombosis",
+      "265",
+      "29/NP",
+      "1.6–2.6",
+      "319",
+      "16/2188",
+      "0.7"
+     ],
+     [
+      "Intermediate: Age >60 years, JAK2-, no previous thrombosis",
+      "155",
+      "14/NP",
+      "1.4–1.6",
+      "207",
+      "10/1286",
+      "0.8"
+     ],
+     [
+      "High: Age >60 years with JAK2+, or previous thrombosis",
+      "358",
+      "55/NP",
+      "2.4–4.2",
+      "629",
+      "69/3520",
+      "1.96"
+     ]
+    ]
+   },
+   "summary": "The original cohort and Spanish registry are compared across the four revised IPSET categories. Original-cohort rate ranges reflect the absence and presence of cardiovascular risk factors, respectively. NP indicates that time at risk was not provided. In the Spanish registry, the very low-, low- and intermediate-risk groups had similar thrombosis rates, whereas the high-risk group had a higher rate."
+  },
+  {
+   "title": "Table 2. NGS-based genomic subgroups among 1326 patients with essential thrombocythaemia using the Grinfeld et al. algorithm",
+   "data": {
+    "columns": [
+     "Genomic subgroup",
+     "Percentage",
+     "Clinical characteristics"
+    ],
+    "rows": [
+     [
+      "TP53 disruption with aneuploidy",
+      "2",
+      "Elevated risk of AML and early mortality"
+     ],
+     [
+      "Chromatin/spliceosome abnormalities",
+      "8",
+      "Elevated risks of AML, MF and mortality"
+     ],
+     [
+      "CALR mutation",
+      "24",
+      "Favourable prognosis"
+     ],
+     [
+      "MPL mutation",
+      "4",
+      "Reduced survival"
+     ],
+     [
+      "Homozygous JAK2 mutation",
+      "3",
+      "Progression to PV and MF"
+     ],
+     [
+      "Heterozygous JAK2 mutation",
+      "44",
+      "Largest patient subgroup; favourable prognosis"
+     ],
+     [
+      "Other mutation",
+      "2",
+      "Favourable prognosis"
+     ],
+     [
+      "No mutation",
+      "13",
+      "Young women; benign clinical course"
+     ]
+    ]
+   },
+   "summary": "Patients were assigned hierarchically to eight genomic categories. The first category comprised TP53 mutations, chromosome 17p abnormalities or chromosome 5q deletions, irrespective of driver mutation. The second comprised one or more mutations in EZH2, IDH1, IDH2, ASXL1, PHF6, CUX1, ZRSR2, SRSF2, U2AF1, KRAS, NRAS, GNAS or CBL, LOH at chromosome 4q, or abnormalities of chromosomes 7 and 7q, irrespective of driver mutation. Patients outside these categories were classified by the dominant phenotypic driver mutation, CALR, MPL or JAK2. The seventh category included identifiable drivers such as TET2 or DNMT3A without any of the preceding class-defining drivers."
+  },
+  {
+   "title": "Table 3. Authors' treatment approach to essential thrombocythaemia according to revised IPSET-thrombosis",
+   "data": {
+    "columns": [
+     "Clinical feature or treatment",
+     "Very low",
+     "Low",
+     "Intermediate",
+     "High"
+    ],
+    "rows": [
+     [
+      "Risk-defining characteristics",
+      "Age ≤60 years, no previous thrombosis, JAK2V617F unmutated",
+      "Age ≤60 years, no previous thrombosis, JAK2V617F mutated",
+      "Age >60 years, no previous thrombosis, JAK2V617F unmutated",
+      "Age >60 years with JAK2V617F mutated, OR previous thrombosis"
+     ],
+     [
+      "Initial treatment",
+      "Close observation*",
+      "Low-dose aspirin",
+      "Cytoreduction without aspirin",
+      "Cytoreduction with low-dose aspirin"
+     ],
+     [
+      "Additional clinical considerations",
+      "Consider cytoreduction for platelet count >1500 × 109/l, AVWD, bleeding or ongoing microvascular symptoms",
+      null,
+      "Consider low-dose aspirin when CVRF are present",
+      "Use anticoagulation rather than low-dose aspirin for atrial fibrillation or venous thrombosis"
+     ]
+    ]
+   },
+   "summary": "Treatment intensity increases with revised IPSET-thrombosis category, from observation to cytoreduction combined with low-dose aspirin. The asterisk indicates that low-dose aspirin may be considered when CVRF are present. AVWD denotes acquired von Willebrand disease, defined by ristocetin cofactor activity <30%; CVRF denotes uncontrolled cardiovascular risk factors. Cytoreduction should also be considered in very low-, low- and intermediate-risk patients with the specified bleeding or symptom-related indications. The document uses Age ≤60 years for the younger categories in this table, but Age <60 years in Table 1 and the accompanying discussion."
+  },
+  {
+   "title": "Table 4. Conventional cytoreductive drugs for essential thrombocythaemia: dosing and practical precautions",
+   "data": {
+    "columns": [
+     "Treatment characteristic",
+     "Hydroxycarbamide",
+     "Anagrelide",
+     "Peg-interferon"
+    ],
+    "rows": [
+     [
+      "Formulation",
+      "500 mg, oral",
+      "0.5 mg, oral",
+      "90, 135, 180μg; sc"
+     ],
+     [
+      "Starting dose",
+      "500–1000 mg/day",
+      "0.5 mg/12 h",
+      "45–90μg /week"
+     ],
+     [
+      "Maximum dose",
+      "2000 mg/day",
+      "Maximum recommended individual dose: 2.5 mg (5 capsules at a time)a",
+      "180μg/week"
+     ],
+     [
+      "Contraindications and precautions",
+      "Cutaneous ulcers; hepatic/renal insufficiency",
+      "Hepatic/renal insufficiency (Cr <50 mL/min); arrhythmias; heart failure",
+      "Autoimmune disease; severe psychiatric illness; severe cardiac disease; cirrhosis"
+     ],
+     [
+      "Practical advice",
+      "Avoid sun exposure",
+      "Avoid caffeine and theine",
+      "Administer at night with acetaminophen"
+     ],
+     [
+      "Use during pregnancy",
+      "Not permitted",
+      "Not permitted",
+      "Permitted"
+     ]
+    ]
+   },
+   "summary": "The table outlines formulations, initial and maximum doses, contraindications, precautions and pregnancy restrictions for Hydroxycarbamide, Anagrelide and Peg-interferon. Footnote a specifies that doses up to 10 mg/day of Anagrelide were used during clinical development."
+  },
+  {
+   "title": "Table 5. Authors' approach to CALR-mutated essential thrombocythaemia according to clinical presentation",
+   "data": {
+    "columns": [
+     "Treatment consideration",
+     "Previous thrombosis",
+     "Age >60 years, previous bleeding, or platelet count >1500 × 109/l",
+     "Age < 60 years without risk factors: symptomatic",
+     "Age < 60 years without risk factors: asymptomatic"
+    ],
+    "rows": [
+     [
+      "Low-dose aspirin (ASA)",
+      "Recommendeda",
+      "Not recommended",
+      "Preferred to cytoreduction when platelet count <1000 × 109/l",
+      "Not recommended"
+     ],
+     [
+      "Cytoreduction",
+      "Recommended",
+      "Recommended",
+      "Preferred to ASA when platelet count >1000 × 109/l",
+      "Not recommended"
+     ],
+     [
+      "Cytoreductive option",
+      "HC, ANA or Peg-INF",
+      "HC or ANA",
+      "Peg-INF",
+      "—"
+     ],
+     [
+      "Platelet treatment target",
+      "Aim for a normal platelet count; if toxicity develops, a less intensive target may be appropriate, particularly without previous thrombosis or bleeding",
+      null,
+      null,
+      "—"
+     ]
+    ]
+   },
+   "summary": "Adapted from an ELN consensus-based proposal, this approach varies aspirin use, cytoreduction and drug selection according to thrombotic history, age, bleeding history, platelet count and symptoms. Footnote a specifies anticoagulation for venous thrombosis. The platelet-target statement spans clinical categories. ANA denotes anagrelide and HC denotes hydroxycarbamide; the table's abbreviation note uses Peg-IN for pegylated interferon, while its treatment cells use Peg-INF."
+  }
+ ],
+ "main_conclusion": "Discoveries involving JAK2/CALR/MPL have enabled the development of targeted treatments, but well-designed randomized studies must establish whether emerging agents improve on conventional cytoreduction and modify disease rather than merely induce haematological responses. Meanwhile, the authors favour individualized ET management incorporating NGS, established thrombosis and bleeding risk factors, and the effects of molecular subtype on clinical course and treatment response.",
+ "narrative_summary": "This narrative review examines established and emerging treatments for essential thrombocythaemia (ET), emphasizing molecular profiling and risk-adapted care. The authors organize treatment around revised IPSET-thrombosis while recognizing that thrombosis-focused scores do not adequately address bleeding or progression. In the Spanish registry, thrombosis rates were 0.7%, 0.7%, 0.8% and 1.96% patients/year for very low-, low-, intermediate- and high-risk categories, respectively.\n\nTheir general approach favours observation for very low-risk disease, low-dose aspirin for low-risk disease, cytoreduction for intermediate-risk disease, and cytoreduction with low-dose aspirin for high-risk disease, with anticoagulation when indicated. Extreme thrombocytosis, AVWD, bleeding and refractory symptoms can justify cytoreduction outside high-risk categories. CALR-mutated disease requires particular caution with aspirin because observational evidence links treatment to increased bleeding without reduced thrombosis. NGS helps characterize triple-negative disease and identify high-risk mutations warranting close clinical and molecular monitoring.\n\nHC remains a guideline-recommended first-line treatment; peg-INF may be preferred in younger patients. In MPD-RC 112, grade 3 and 4 adverse effects were more frequent with peg-INF than HC (46% vs. 28%), although complete remission at 36 months favoured peg-INF (33% vs. 17%). MAJIC-ET did not demonstrate ruxolitinib superiority over BAT despite symptom improvement. Early studies of imetelstat, bomedemstat and CALR-directed immunotherapies suggest potential activity, but randomized evidence is needed to establish superior outcomes and disease modification.",
+ "interpretation": "The authors view ET as a collection of molecularly distinct disorders rather than a uniform disease, with genotype influencing vascular risk, progression, prognosis and treatment response. They favour individualized management that combines established thrombotic and haemorrhagic risk factors with molecular findings, including NGS characterization. Anti-platelet therapy and conventional cytoreduction remain central to care, but currently available treatments cannot significantly change the natural course of ET by delaying or preventing progression to more advanced forms. Novel agents and mutation-directed immunotherapies offer potential beyond blood-count control, although randomized evidence is needed to establish disease modification.",
+ "comparison_with_prior_evidence": "The revised IPSET-thrombosis identified a very low-risk population in its development studies, but the prospective GEMFIN cohort found that neither IPSET-thrombosis nor revised IPSET-thrombosis distinguished the lower-risk categories or predicted venous thrombosis. Observational anti-platelet studies suggest genotype-dependent effects: protection against venous thrombosis in JAK2-mutated ET contrasts with increased bleeding without reduced thrombosis in CALR-mutated ET. The PT1-intermediate trial did not demonstrate benefit from adding cytoreduction to anti-platelet therapy in a population composed mainly of patients who would be low risk under revised IPSET stratification. Comparisons of cytoreductive drugs are not entirely consistent: PT-1 favoured HC plus ASA over anagrelide plus ASA, whereas a WHO-defined ET non-inferiority trial reported comparable vascular and progression outcomes; EXELS nevertheless found more bleeding and MF transformation with anagrelide. MPD-RC 112 found no difference between peg-INF and HC in vascular events or progression, although later haematological and molecular responses favoured peg-INF and severe adverse effects were more frequent. Benefits reported with ropeginterferon in PROUD-CONTI and with sustained responses in MAJIC-PV concern PV and cannot yet be assumed to apply to ET. MAJIC-ET and preliminary RuxoBEAT findings suggest that ruxolitinib improves symptoms but has not established superiority over BAT for broader disease-control outcomes.",
+ "clinical_implications": [
+  "Thrombosis prevention, bleeding prevention, symptom control and reduction of progression risk are distinct treatment goals; a thrombosis-focused score alone does not encompass all clinically important aspects of ET.",
+  "The molecular classifications could support individualized therapeutic goals, but they have not yet entered routine risk-adjusted treatment selection.",
+  "The effectiveness and toxicity of anti-platelet and cytoreductive therapy vary with molecular subtype, making genotype relevant to treatment selection.",
+  "For JAK2V617F-mutated ET, observational evidence supports a possible role for primary anti-platelet prophylaxis; benefit has not been demonstrated in the very low and intermediate revised IPSET categories.",
+  "CALR-mutated ET generally combines higher platelet counts and lower thrombotic risk with a greater risk of secondary MF than JAK2V617F-mutated ET. Its less favourable response to HC and apparently greater sensitivity to peg-IFN may affect drug selection.",
+  "Reported adverse outcomes in MPL-mutated ET may be influenced by older age and additional mutations. An isolated MPL mutation was not associated with increased MF transformation in the cited NGS study.",
+  "Triple-negative ET is molecularly heterogeneous: NGS can reveal low-burden or non-canonical JAK2 or MPL variants, high-risk mutations, other driver mutations or no identifiable mutation, with different management implications.",
+  "TP53 and spliceosome/chromatin mutations identify patients with increased progression risk and shorter survival. Conventional management remains applicable because specific therapy is unavailable, but resistance and progression create a substantial need for new treatments.",
+  "Ruxolitinib may improve disease-related symptoms and spleen size, but MAJIC-ET did not establish superiority over BAT or significant differences in thrombosis, bleeding or transformation.",
+  "Preliminary bomedemstat findings and the small imetelstat trial indicate haematological and molecular activity, without establishing that either treatment modifies the natural history of ET.",
+  "INCA033989 potentially offers selective treatment of mutated CALR stem cells and progenitors while sparing non-mutated cells, rather than broadly suppressing JAK–STAT signalling.",
+  "The absence of clinical or molecular responses in the CALRLong36 vaccination trial, despite immune responses, suggests that vaccines may require combination with other immunotherapeutic approaches."
+ ],
+ "practice_implications": [
+  "The authors use revised IPSET-thrombosis to guide their general therapeutic approach. European LeukemiaNet recommends IPSET-thrombosis for risk assessment, whereas NCCN recommends revised IPSET-thrombosis for thrombosis-prevention decisions.",
+  "For very low-risk ET, the authors favour careful observation and advise considering low-dose aspirin when uncontrolled cardiovascular risk factors are present.",
+  "For low-risk JAK2V617F-mutated ET without previous thrombosis, the authors consider low-dose aspirin appropriate for primary prophylaxis; its potential benefit includes venous thrombosis prevention and arterial protection in patients with cardiovascular risk factors.",
+  "For intermediate-risk ET, the authors regard cytoreduction as the most pragmatic strategy. They suggest adding low-dose aspirin only when cardiovascular risk factors are present, while acknowledging controversy around this approach.",
+  "High-risk ET warrants cytoreduction with low-dose aspirin, or anticoagulation when indicated, including atrial fibrillation or venous thrombosis.",
+  "The authors support anti-platelet treatment for ET patients with previous thrombosis, drawing on evidence for secondary prevention and for an additional protective effect when combined with cytoreduction.",
+  "Cytoreduction is also recommended outside the high-risk category for platelet count >1500 × 109/l, AVWD, marked myeloproliferation with increasing leucocytosis and/or progressive splenomegaly, major bleeding, or disease-related symptoms that remain uncontrolled with anti-platelet therapy. Their management table also advises considering it for persistent microvascular symptoms.",
+  "The authors do not recommend routine twice-daily aspirin in low-risk patients who are not receiving cytoreduction unless symptoms are present. In high-risk patients, particularly after arterial thrombosis, twice-daily dosing may be considered when cytoreduction inadequately controls thrombocytosis.",
+  "ELN and NCCN recommend HC as first-line cytoreduction. In young patients, peg-INF may be preferred because it lacks teratogenic or carcinogenic effects.",
+  "Patients meeting any stated HC resistance or intolerance criterion should be considered for second-line therapy: platelet count >600 × 109/l despite HC at 2 g/day for 3 months or the maximum tolerated dose; platelets >400 × 109/l with leucocytes <2.5 × 109/l; platelets >400 × 109/l with Hb <10 g/dL; HC-associated fever; or skin ulcers or other unacceptable mucocutaneous toxicity.",
+  "After HC, anagrelide or peg-INF is recommended. The authors prefer Peg-INF in younger patients, particularly women of childbearing age, and in CALR-mutated ET. Anagrelide is a suitable alternative when cardiac contraindications such as arrhythmias or heart failure are absent.",
+  "When anagrelide was the initial treatment, peg-INF or HC is recommended according to patient characteristics and the original reason for treatment selection. HC or anagrelide may replace peg-INF when a change is needed.",
+  "Busulfan may be considered in elderly patients or those with limited life expectancy. Because disease transformation was observed in the cited experience, the authors favour its consideration for HC intolerance, particularly leg ulcers, rather than HC resistance.",
+  "For conventional cytoreduction, the practical table gives initial doses of Hydroxycarbamide 500–1000 mg/day, Anagrelide 0.5 mg/12 h and Peg-interferon 45–90μg /week. It lists Hydroxycarbamide 2000 mg/day and Peg-interferon 180μg/week as maximum doses, and identifies 2.5 mg as the maximum recommended single Anagrelide dose, corresponding to 5 capsules at a time; doses up to 10 mg/day were used during clinical development.",
+  "The drug-management table advises sun avoidance with Hydroxycarbamide, avoidance of caffeine and theine with Anagrelide, and night-time Peg-interferon administration with acetaminophen. Hydroxycarbamide precautions include skin ulcers and hepatic/renal insufficiency; Anagrelide precautions include hepatic/renal insufficiency with Cr <50 mL/min, arrhythmias and heart failure; Peg-interferon precautions include autoimmune disease, severe psychiatric disorders, severe heart disease and cirrhosis.",
+  "For CALR-mutated ET with previous thrombosis, the authors recommend cytoreduction and low-dose aspirin, using anticoagulation for venous thrombosis. HC, ANA or Peg-INF are listed as cytoreductive options.",
+  "For CALR-mutated ET with age >60 years, previous bleeding or platelet count >1500 × 109/l, the authors recommend cytoreduction with HC or ANA rather than low-dose aspirin.",
+  "For symptomatic CALR-mutated patients with age < 60 years and no risk factors, low-dose aspirin is preferred over cytoreduction when platelet count <1000 × 109/l, whereas cytoreduction is preferred over ASA when platelet count >1000 × 109/l; Peg-INF is the listed cytoreductive option. For asymptomatic patients in this category, neither treatment is recommended.",
+  "In CALR-mutated ET, platelet normalization is recommended, but a less intensive target may be appropriate if normalization causes toxicity, particularly without previous thrombosis or bleeding.",
+  "Pending specific evidence or guidelines for MPL-mutated ET, the authors recommend applying the approach used for CALR-mutated ET because of shared pathophysiology.",
+  "NGS is considered essential for correctly characterizing triple-negative ET under the WHO/International Consensus classification. Most patients without a known mutation fall into very low- or intermediate-risk revised IPSET-thrombosis groups and may be managed with careful observation.",
+  "For TET2+/DNMT3A+ triple-negative ET, the authors consider it prudent to emphasize arterial thrombosis prevention through anti-platelet therapy in younger patients, cytoreduction in patients older than 60 years and adequate CVRF control in all patients, while acknowledging limited specific evidence.",
+  "Patients with high-molecular-risk ET are candidates for close clinical and molecular surveillance to identify progression early.",
+  "For women planning pregnancy or already pregnant, the cited recommendations use once-daily aspirin for very low-risk or low-risk disease and pegylated IFN-α for high-risk disease. The article regards aspirin and IFN-α as safe during pregnancy and potentially protective against miscarriage; its drug-management table prohibits Hydroxycarbamide and Anagrelide during pregnancy and allows Peg-interferon.",
+  "The pregnancy recommendations support routine LMWH during fertility treatment and a subsequent pregnancy. Additional LMWH should be considered in patients with previous venous or arterial thromboembolism."
+ ],
+ "limitations": [
+  "The prognostic approaches centred on thrombosis do not adequately address bleeding or progression to advanced disease.",
+  "In the prospective GEMFIN cohort, IPSET-thrombosis and revised IPSET-thrombosis identified high-risk patients but did not distinguish very low-, low- and intermediate-risk categories or predict venous thrombosis.",
+  "Evidence supporting careful observation in intermediate-risk ET is limited, complicating implementation of this category in routine practice.",
+  "Primary anti-platelet prophylaxis in low-risk ET has not been evaluated in randomized trials; recommendations rely on observational ET studies and extrapolation from PV.",
+  "MPD-RC 112 ended prematurely because peg-INF became unavailable, limiting the comparative evidence from that trial.",
+  "Histological response evidence in the cited INF meta-analysis was available in only six studies, and complete and partial molecular response ranges were reported from two studies.",
+  "No direct comparison of anagrelide and peg-INF establishes the preferable second-line option after HC.",
+  "Therapeutic evidence for MPL-mutated ET is scarce: no study has evaluated anti-platelet efficacy in this genotype, and only one assessed haematological responses to conventional cytoreduction.",
+  "There are no clear treatment recommendations for triple-negative ET and insufficient specific information for TET2+/DNMT3A+ triple-negative disease.",
+  "The prognostic literature on MPL-mutated ET contains conflicting thrombosis findings, potentially confounded by the older age of affected patients."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "Can the durable molecular responses observed with ropeginterferon in PV and the association between sustained responses and longer event-free survival in MAJIC-PV be reproduced in ET?",
+  "Does aspirin administration every 12 h improve clinical cardiovascular prevention without increasing bleeding?",
+  "Which second-line treatment is preferable after HC resistance or intolerance: anagrelide or peg-INF?",
+  "Can molecular classifications be translated into effective risk-adjusted treatment strategies in routine ET care?",
+  "Will novel therapies demonstrate superiority over conventional cytoreduction as disease-modifying treatments rather than only as inducers of haematological responses?",
+  "What treatment strategies are most appropriate for the poorly studied MPL-mutated and triple-negative molecular subgroups?"
+ ],
+ "future_directions": [
+  "The authors call for well-designed randomized comparisons of conventional cytoreductive drugs and emerging therapies to determine whether new agents alter the course of ET.",
+  "Further studies should test whether the favourable haematological and molecular response findings from PV can be extended to ET.",
+  "The ongoing randomized SURPASS-ET trial, NCT04285086, compares ropeginterferon alfa-2b with anagrelide in ET resistant or intolerant to HC.",
+  "RESET 272, NCT03123588, is evaluating ruxolitinib against anagrelide as second-line treatment.",
+  "The encouraging preliminary bomedemstat results have led to a randomized comparison with best available therapy in HC-resistant/intolerant ET.",
+  "Phase 1 studies of INCA033989 have begun, extending selective targeting of mutated CALR from preclinical models toward clinical evaluation.",
+  "The CALR neoantigen provides a basis for developing monoclonal antibodies, bispecific antibodies, vaccines and CART approaches.",
+  "The CALRLong36 vaccination findings suggest investigating vaccine combinations, including immune checkpoint inhibitors, to strengthen anti-tumour responses.",
+  "New therapies are particularly needed for high-molecular-risk ET because of resistance to conventional agents and the increased likelihood of progression.",
+  "The authors advocate greater incorporation of NGS into individualized management, integrating molecular subtype with established thrombosis and bleeding risks."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "essential thrombocythaemia",
+   "context": "Central disease reviewed, with management guided by vascular risk, symptoms and molecular subtype."
+  },
+  {
+   "name": "myeloproliferative neoplasms",
+   "context": "Clonal haematopoietic disorders that provide the broader disease context for ET."
+  },
+  {
+   "name": "Philadelphia-negative MPN",
+   "context": "Traditional grouping of ET, PV and MF based on shared clinical and molecular features."
+  },
+  {
+   "name": "polycythaemia vera",
+   "context": "Related neoplasm whose treatment studies inform some ET management strategies, although extrapolation remains uncertain."
+  },
+  {
+   "name": "myelofibrosis",
+   "context": "Related neoplasm and an important form of disease progression in ET."
+  },
+  {
+   "name": "prefibrotic MF",
+   "context": "Excluded from the WHO-defined ET population in a cited comparison of anagrelide with HC."
+  },
+  {
+   "name": "acute myeloid leukaemia",
+   "context": "Less frequent advanced-stage outcome of ET."
+  },
+  {
+   "name": "MDS",
+   "context": "One of the more aggressive myeloid malignancies targeted by further imetelstat development."
+  },
+  {
+   "name": "thrombosis",
+   "context": "Major vascular complication underlying established ET risk stratification and preventive treatment."
+  },
+  {
+   "name": "arterial thrombosis",
+   "context": "Vascular outcome influenced by cardiovascular risk factors and considered in antiplatelet treatment decisions."
+  },
+  {
+   "name": "venous thrombosis",
+   "context": "Vascular complication for which anticoagulation may replace low-dose aspirin."
+  },
+  {
+   "name": "venous or arterial thromboembolism",
+   "context": "Previous events warrant consideration of additional LMWH during pregnancy."
+  },
+  {
+   "name": "occlusive vascular disease",
+   "context": "Established disease in which cited evidence supports a substantial net benefit from aspirin for secondary prevention."
+  },
+  {
+   "name": "bleeding",
+   "context": "Major treatment consideration associated with extreme thrombocytosis, AVWD and antiplatelet exposure."
+  },
+  {
+   "name": "acquired von Willebrand disease",
+   "context": "Bleeding risk condition that supports cytoreduction and is defined in the management table by ristocetin cofactor activity <30%."
+  },
+  {
+   "name": "extreme thrombocytosis",
+   "context": "Platelet count >1500 × 109/l supports cytoreduction to reduce bleeding risk."
+  },
+  {
+   "name": "leucocytosis",
+   "context": "Progressive elevation can support cytoreduction; it also contributes to arterial thrombotic risk in JAK2-mutated ET."
+  },
+  {
+   "name": "progressive splenomegaly",
+   "context": "Manifestation of marked myeloproliferation that can support cytoreductive treatment."
+  },
+  {
+   "name": "microvascular symptoms",
+   "context": "Persistent symptoms may justify cytoreduction beyond conventional risk-based indications."
+  },
+  {
+   "name": "diabetes",
+   "context": "Cardiovascular risk factor included in IPSET-thrombosis."
+  },
+  {
+   "name": "arterial hypertension",
+   "context": "Cardiovascular risk factor included in IPSET-thrombosis."
+  },
+  {
+   "name": "smoking",
+   "context": "Cardiovascular risk factor considered in thrombotic risk assessment."
+  },
+  {
+   "name": "atrial fibrillation",
+   "context": "An indication for anticoagulation instead of low-dose aspirin in the authors' management approach."
+  },
+  {
+   "name": "arrhythmias",
+   "context": "Cardiac condition limiting the suitability of anagrelide."
+  },
+  {
+   "name": "heart failure",
+   "context": "Cardiac condition limiting the suitability of anagrelide."
+  },
+  {
+   "name": "hepatic/renal insufficiency",
+   "context": "Listed among precautions or contraindications for conventional cytoreductive agents."
+  },
+  {
+   "name": "autoimmune disease",
+   "context": "Listed as a contraindication or precaution for Peg-interferon."
+  },
+  {
+   "name": "severe psychiatric disorders",
+   "context": "Listed as a contraindication or precaution for Peg-interferon."
+  },
+  {
+   "name": "severe heart disease",
+   "context": "Listed as a contraindication or precaution for Peg-interferon."
+  },
+  {
+   "name": "cirrhosis",
+   "context": "Listed as a contraindication or precaution for Peg-interferon."
+  },
+  {
+   "name": "skin ulcers",
+   "context": "Unacceptable toxicity that can establish HC intolerance and prompt a treatment change."
+  },
+  {
+   "name": "mucocutaneous toxicity",
+   "context": "Unacceptable manifestations are among the criteria for HC intolerance."
+  },
+  {
+   "name": "fever",
+   "context": "When associated with HC treatment, it constitutes a criterion for changing therapy."
+  },
+  {
+   "name": "cytopenia",
+   "context": "Its development during HC treatment was linked in a cited study to resistance in patients with particular additional mutations."
+  },
+  {
+   "name": "neutropenia",
+   "context": "Reported among severe imetelstat adverse effects; preliminary bomedemstat results described reduced leucocytosis without inducing it."
+  },
+  {
+   "name": "anaemia",
+   "context": "Reported among grade 3 or 4 adverse effects in the cited imetelstat study."
+  },
+  {
+   "name": "headache",
+   "context": "Reported among grade 3 or 4 adverse effects in the cited imetelstat study."
+  },
+  {
+   "name": "syncope",
+   "context": "Reported among grade 3 or 4 adverse effects in the cited imetelstat study."
+  },
+  {
+   "name": "fatigue",
+   "context": "Symptom showing particular improvement in preliminary bomedemstat results."
+  },
+  {
+   "name": "pregnancy",
+   "context": "Requires treatment selection distinct from routine ET management, including aspirin, interferon and selected LMWH use."
+  },
+  {
+   "name": "miscarriage",
+   "context": "Pregnancy outcome whose risk could be reduced by aspirin and IFN-α."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "hydroxycarbamide",
+   "mechanism": null,
+   "context": "Conventional first-line cytoreductive treatment; resistance or intolerance prompts consideration of another agent."
+  },
+  {
+   "name": "anagrelide",
+   "mechanism": null,
+   "context": "Cytoreductive option approved by the EMA after resistance or intolerance to previous treatment, with cardiac precautions."
+  },
+  {
+   "name": "pegylated interferon",
+   "mechanism": null,
+   "context": "Cytoreductive option preferred in selected younger patients and discussed for pregnancy and CALR-mutated ET."
+  },
+  {
+   "name": "busulfan",
+   "mechanism": null,
+   "context": "May be considered in older patients or those with limited life expectancy, with caution because disease transformation was observed."
+  },
+  {
+   "name": "aspirin",
+   "mechanism": null,
+   "context": "Antiplatelet treatment used selectively for primary prevention and supported for secondary prevention; benefit and bleeding risk vary by clinical and molecular setting."
+  },
+  {
+   "name": "anti-platelet therapy",
+   "mechanism": null,
+   "context": "A core preventive strategy whose use is adapted to thrombosis history, molecular genotype and bleeding risk."
+  },
+  {
+   "name": "cytoreduction",
+   "mechanism": null,
+   "context": "Used according to risk and for indications including extreme thrombocytosis, AVWD, bleeding and refractory disease-related symptoms."
+  },
+  {
+   "name": "careful observation",
+   "mechanism": null,
+   "context": "The authors favour this approach for many very low-risk patients and most patients without a known mutation."
+  },
+  {
+   "name": "anticoagulation",
+   "mechanism": null,
+   "context": "Replaces low-dose aspirin when indicated by atrial fibrillation or venous thrombosis."
+  },
+  {
+   "name": "low-molecular-weight heparin",
+   "mechanism": null,
+   "context": "Recommended during fertility treatment and subsequent pregnancy; additional use should be considered after previous venous or arterial thromboembolism."
+  },
+  {
+   "name": "acetaminophen",
+   "mechanism": null,
+   "context": "Included with night-time administration in practical recommendations for Peg-interferon."
+  },
+  {
+   "name": "ruxolitinib",
+   "mechanism": "Inhibits JAK1/JAK2.",
+   "context": "ET trials reported symptom benefits without demonstrating superiority over BAT for the principal response or vascular outcomes described."
+  },
+  {
+   "name": "ropeginterferon alfa-2b",
+   "mechanism": null,
+   "context": "Monopegylated interferon authorized for PV and being compared with anagrelide in HC-resistant or intolerant ET in SURPASS-ET."
+  },
+  {
+   "name": "Imetelstat",
+   "mechanism": "Inhibits telomerase.",
+   "context": "A phase 2 ET study reported haematological and molecular responses, together with clinically important adverse effects."
+  },
+  {
+   "name": "Bomedemstat",
+   "mechanism": "Inhibits lysine-specific demethylase1 (LSD1) and induces cell-cycle arrest and apoptosis in JAK2V617F-mutated cells.",
+   "context": "Investigational oral treatment with preliminary evidence of platelet control, symptom improvement and reductions in driver allele load."
+  },
+  {
+   "name": "INCA033989",
+   "mechanism": "A humanized IgG1 antibody that selectively binds mutated CALR, antagonizes its oncogenic function and normalizes TPO-R downstream signalling.",
+   "context": "Preclinical studies supported selective targeting of mutated CALR cells, and phase 1 trials have begun."
+  },
+  {
+   "name": "monoclonal antibodies",
+   "mechanism": null,
+   "context": "One proposed therapeutic modality targeting the tumour neoantigen shared by mutant CALR proteins."
+  },
+  {
+   "name": "bispecific antibodies",
+   "mechanism": null,
+   "context": "A potential modality for targeting the C-terminal neoantigen of mutant CALR."
+  },
+  {
+   "name": "vaccines",
+   "mechanism": null,
+   "context": "Investigational CALR-directed immunotherapy; the cited peptide vaccine study produced immune responses without clinical or molecular responses."
+  },
+  {
+   "name": "CART",
+   "mechanism": null,
+   "context": "Mentioned as a possible future therapeutic approach against mutant CALR."
+  },
+  {
+   "name": "CALRLong36",
+   "mechanism": "A peptide derived from CALR exon 9 mutations used for therapeutic vaccination.",
+   "context": "Tested in CALR-mutated MPN, including ET, without clinical or molecular responses in the cited phase 1 trial."
+  },
+  {
+   "name": "immune checkpoint inhibitors",
+   "mechanism": null,
+   "context": "Suggested as potential combination partners for vaccines to strengthen antitumour immune responses."
+  },
+  {
+   "name": "hypomethylating agents",
+   "mechanism": null,
+   "context": "Prior treatment defining refractory, intolerant or relapsed populations in further imetelstat development outside ET."
+  },
+  {
+   "name": "best available therapy",
+   "mechanism": null,
+   "context": "Comparator used in trials of emerging ET treatments, including ruxolitinib and bomedemstat."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "JAK2",
+   "role": "Diagnostic, prognostic and treatment-stratifying",
+   "context": "A principal MPN driver whose mutation status informs ET thrombosis risk and treatment selection."
+  },
+  {
+   "name": "JAK2V617F",
+   "role": "Diagnostic, prognostic and response-related",
+   "context": "Major ET driver variant used in thrombotic risk assessment; allele burden is also examined for progression risk and molecular response."
+  },
+  {
+   "name": "CALR",
+   "role": "Diagnostic, prognostic, predictive and therapeutic target",
+   "context": "Driver mutations define a subgroup with lower thrombotic risk than JAK2V617F-mutated ET and distinct responses to antiplatelet and cytoreductive treatment."
+  },
+  {
+   "name": "CALR type 1/1-like",
+   "role": "Prognostic",
+   "context": "Identified as a predictor of fibrotic progression in a cited multicentre study."
+  },
+  {
+   "name": "MPL",
+   "role": "Diagnostic and prognostic",
+   "context": "Driver mutations define a less common ET subtype; associated progression findings vary, and additional mutations may influence outcomes."
+  },
+  {
+   "name": "ASXL1",
+   "role": "Molecular classification and prognostic",
+   "context": "Additional myeloid mutation included in the adverse chromatin/spliceosome genomic group and examined during imetelstat treatment."
+  },
+  {
+   "name": "DNMT3A",
+   "role": "Molecular classification, prognostic and response-related",
+   "context": "An alternative driver in some triple-negative cases, associated with arterial thrombosis and reported more frequently among interferon molecular nonresponders."
+  },
+  {
+   "name": "TET2",
+   "role": "Molecular classification and prognostic",
+   "context": "An alternative driver in some triple-negative cases and associated with arterial thrombosis; mutations were also examined during imetelstat therapy."
+  },
+  {
+   "name": "EZH2",
+   "role": "Molecular classification and prognostic",
+   "context": "Included among mutations defining the adverse chromatin/spliceosome group and among clones reduced during imetelstat treatment."
+  },
+  {
+   "name": "IDH1",
+   "role": "Prognostic and treatment-response-related",
+   "context": "Included in adverse molecular groups and associated in a cited study with HC resistance, especially cytopenia."
+  },
+  {
+   "name": "IDH2",
+   "role": "Prognostic and treatment-response-related",
+   "context": "Included in adverse molecular groups and associated in a cited study with HC resistance, especially cytopenia."
+  },
+  {
+   "name": "RUNX1",
+   "role": "Prognostic and treatment-response-related",
+   "context": "Listed among high-risk mutations and associated with HC resistance, particularly the development of cytopenia."
+  },
+  {
+   "name": "SRSF2",
+   "role": "Prognostic and treatment-response-related",
+   "context": "A high-risk gene incorporated into prognostic assessment and associated with HC resistance in a cited study."
+  },
+  {
+   "name": "SF3B1",
+   "role": "Prognostic and response-related",
+   "context": "Included in high-risk prognostic assessment and associated with poor molecular response in the cited imetelstat analysis."
+  },
+  {
+   "name": "TP53",
+   "role": "Prognostic and response-related",
+   "context": "Mutations identify an adverse subgroup with progression-related shorter survival and were associated with poor molecular response to imetelstat."
+  },
+  {
+   "name": "U2AF1",
+   "role": "Prognostic",
+   "context": "A high-risk gene included in prognostic assessment and among adverse clones reduced during imetelstat therapy."
+  },
+  {
+   "name": "PHF6",
+   "role": "Molecular classification and prognostic",
+   "context": "Included among genes defining the adverse chromatin/spliceosome subgroup."
+  },
+  {
+   "name": "CUX1",
+   "role": "Molecular classification and prognostic",
+   "context": "Included among genes defining the adverse chromatin/spliceosome subgroup."
+  },
+  {
+   "name": "ZRSR2",
+   "role": "Molecular classification and prognostic",
+   "context": "Included among genes defining the adverse chromatin/spliceosome subgroup."
+  },
+  {
+   "name": "KRAS",
+   "role": "Molecular classification and prognostic",
+   "context": "Included among genes defining the adverse chromatin/spliceosome subgroup."
+  },
+  {
+   "name": "NRAS",
+   "role": "Molecular classification and prognostic",
+   "context": "Included among genes defining the adverse chromatin/spliceosome subgroup."
+  },
+  {
+   "name": "GNAS",
+   "role": "Molecular classification and prognostic",
+   "context": "Included among genes defining the adverse chromatin/spliceosome subgroup."
+  },
+  {
+   "name": "CBL",
+   "role": "Molecular classification and prognostic",
+   "context": "Included in the adverse genomic subgroup and among additional mutations evaluated during imetelstat treatment."
+  },
+  {
+   "name": "STAG2",
+   "role": "Prognostic",
+   "context": "Listed among mutations associated with adverse progression and survival outcomes."
+  },
+  {
+   "name": "BCOR",
+   "role": "Prognostic",
+   "context": "Listed among mutations associated with adverse progression and survival outcomes."
+  },
+  {
+   "name": "Chr7/7qLOH",
+   "role": "Prognostic",
+   "context": "Included among high-risk molecular abnormalities."
+  },
+  {
+   "name": "Chr4qLOH",
+   "role": "Prognostic",
+   "context": "Included among high-risk molecular abnormalities."
+  },
+  {
+   "name": "chromosome 17p",
+   "role": "Molecular classification",
+   "context": "Aberrations help define the TP53-disrupted genomic subgroup regardless of the driver mutation."
+  },
+  {
+   "name": "chromosome 5q",
+   "role": "Molecular classification",
+   "context": "Deletions help define the TP53-disrupted genomic subgroup regardless of the driver mutation."
+  },
+  {
+   "name": "JAK1",
+   "role": "Therapeutic target",
+   "context": "One of the kinase targets inhibited by ruxolitinib."
+  },
+  {
+   "name": "JAK–STAT pathway",
+   "role": "Pathogenic signalling pathway",
+   "context": "Its activation contributes to growth-factor and cytokine hypersensitivity and excessive blood-cell production in classical MPN."
+  },
+  {
+   "name": "lysine-specific demethylase1",
+   "role": "Therapeutic target",
+   "context": "Participates in megakaryocytic differentiation and is inhibited by bomedemstat."
+  },
+  {
+   "name": "telomerase",
+   "role": "Therapeutic target",
+   "context": "Enzyme inhibited by imetelstat."
+  },
+  {
+   "name": "trombopoietin receptor",
+   "role": "Pathogenic signalling receptor",
+   "context": "Appears with mutated calreticulin at the cell surface; downstream signalling is normalized by INCA033989 in experimental models."
+  },
+  {
+   "name": "serum thromboxane B2",
+   "role": "Pharmacodynamic",
+   "context": "Used to assess incomplete platelet inhibition with once-daily ASA."
+  },
+  {
+   "name": "ristocetin cofactor activity",
+   "role": "Diagnostic",
+   "context": "Activity <30% defines AVWD in the authors' risk-adapted management table."
+  },
+  {
+   "name": "platelet count",
+   "role": "Risk assessment and treatment monitoring",
+   "context": "Guides bleeding-risk assessment, cytoreduction, dose adjustment and response evaluation."
+  },
+  {
+   "name": "haemoglobin",
+   "role": "Safety and treatment monitoring",
+   "context": "Used in bomedemstat dose adjustment and in evaluating haematological toxicity during cytoreductive treatment."
+  },
+  {
+   "name": "leucocytes",
+   "role": "Risk assessment and treatment monitoring",
+   "context": "Counts contribute to recognition of HC resistance or intolerance and assessment of myeloproliferative control."
+  },
+  {
+   "name": "Cr",
+   "role": "Treatment precaution",
+   "context": "The practical treatment table lists Cr <50 mL/min under anagrelide precautions."
+  },
+  {
+   "name": "IFN-g ELISPOT",
+   "role": "Immune-response assessment",
+   "context": "Used to evaluate cellular immune responses before and after CALRLong36 vaccination."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "IPSET-thrombosis",
+   "description": "Thrombosis score incorporating age, previous thrombosis, cardiovascular risk factors and JAK2V617F, with low-, intermediate- and high-risk groups."
+  },
+  {
+   "name": "revised IPSET-thrombosis",
+   "description": "Four-group thrombosis classification using age, thrombosis history and JAK2 mutation status; it underpins the authors' general treatment approach."
+  },
+  {
+   "name": "MIPSS-ET",
+   "description": "Molecular prognostic approach incorporating high-risk mutations to assess survival and freedom from MF or leukaemia."
+  },
+  {
+   "name": "WHO",
+   "description": "Diagnostic criteria used to define ET populations, including a cited trial that excluded prefibrotic MF."
+  },
+  {
+   "name": "WHO/International Consensus classification",
+   "description": "Classification cited in support of NGS characterization of triple-negative ET, including recognition of low-burden and non-canonical JAK2 or MPL variants."
+  },
+  {
+   "name": "PVSG",
+   "description": "One of the diagnostic criteria sets used to include ET patients in EXELS."
+  },
+  {
+   "name": "Grinfeld et al.",
+   "description": "NGS-based hierarchical algorithm allocating patients to eight genomic groups with differing survival, thrombosis and progression outcomes."
+  },
+  {
+   "name": "triple-negative ET",
+   "description": "Molecular category requiring further NGS characterization because some cases have undetected JAK2 or MPL variants, other drivers, high-risk mutations or no known mutation."
+  }
+ ],
+ "main_findings": [
+  {
+   "description": "ET was described as the most frequent classical MPN and the subtype with the most favourable prognosis.",
+   "metric": "Incidence",
+   "value": "0.6–2.5 cases per 100 000 population/year",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The reported incidence of classical MPN overall was less than 6 per 100 000 person-years."
+  },
+  {
+   "description": "The likelihood of progression to post-ET MF increased with disease duration.",
+   "metric": "Progression rate",
+   "value": "0.8% to 5% at 10 years; up to 15% at 15 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These estimates came from studies cited by the review; progression to AML was less frequent than progression to MF."
+  },
+  {
+   "description": "A study of patients diagnosed with ET at a young age reported a low cumulative incidence of MF.",
+   "metric": "Cumulative incidence of MF",
+   "value": "3% at 10 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study included 126 patients younger than 40 years at diagnosis and had a median follow-up of 10 years."
+  },
+  {
+   "description": "The original IPSET-thrombosis categories separated patients into groups with progressively higher annual thrombosis rates.",
+   "metric": "Annual thrombosis rate",
+   "value": "Low: 1.03%; intermediate: 2.35%; high: 3.56% per year",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The score incorporated cardiovascular risk factors and JAK2V617F in addition to the classical risk factors."
+  },
+  {
+   "description": "The revised IPSET identified a very low-risk category whose thrombosis incidence was comparable to that of the general population.",
+   "metric": "Thrombosis rate",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The revision restricted high-risk status to patients with previous thrombosis at any age or older patients carrying JAK2V617F."
+  },
+  {
+   "description": "Table 1 reported thrombosis incidence in the very low-risk revised IPSET category.",
+   "metric": "Rate %patients/year",
+   "value": "Original cohort: 0.4–1.05; Spanish registry: 0.7",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "Original cohort: 10/NP; Spanish registry: 11/1525",
+   "context": "Age <60 years, JAK2-, no thrombosis. Original cohort N = 236; Spanish registry N = 211. Original-cohort rates corresponded to the absence and presence of cardiovascular risk factors, respectively. NP indicated that time at risk was not provided."
+  },
+  {
+   "description": "Table 1 reported thrombosis incidence in the low-risk revised IPSET category.",
+   "metric": "Rate %patients/year",
+   "value": "Original cohort: 1.6–2.6; Spanish registry: 0.7",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "Original cohort: 29/NP; Spanish registry: 16/2188",
+   "context": "Age <60 years, JAK2+, no thrombosis. Original cohort N = 265; Spanish registry N = 319. Original-cohort rates corresponded to the absence and presence of cardiovascular risk factors, respectively. NP indicated that time at risk was not provided."
+  },
+  {
+   "description": "Table 1 reported thrombosis incidence in the intermediate-risk revised IPSET category.",
+   "metric": "Rate %patients/year",
+   "value": "Original cohort: 1.4–1.6; Spanish registry: 0.8",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "Original cohort: 14/NP; Spanish registry: 10/1286",
+   "context": "Age >60 years, JAK2-, no thrombosis. Original cohort N = 155; Spanish registry N = 207. Original-cohort rates corresponded to the absence and presence of cardiovascular risk factors, respectively. NP indicated that time at risk was not provided."
+  },
+  {
+   "description": "Table 1 reported thrombosis incidence in the high-risk revised IPSET category.",
+   "metric": "Rate %patients/year",
+   "value": "Original cohort: 2.4–4.2; Spanish registry: 1.96",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "Original cohort: 55/NP; Spanish registry: 69/3520",
+   "context": "Age >60 years and JAK2+, or previous thrombosis. Original cohort N = 358; Spanish registry N = 629. Original-cohort rates corresponded to the absence and presence of cardiovascular risk factors, respectively. NP indicated that time at risk was not provided."
+  },
+  {
+   "description": "Prospective follow-up in the GEMFIN cohort showed that IPSET-thrombosis and revised IPSET-thrombosis identified a high-risk group but did not distinguish very low-, low- and intermediate-risk patients or predict venous thrombosis.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Arterial thrombosis rates resembled those of the general population in young JAK2V617F-mutated patients and JAK2V617F-negative patients of any age. Venous thrombosis incidence was elevated across ages, particularly in younger patients."
+  },
+  {
+   "description": "A multicentre study identified molecular predictors of fibrotic progression.",
+   "metric": "Predictive molecular features",
+   "value": "JAK2V617F VAF >35%, CALR type 1/1-like or MPL mutations",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study included 1607 patients."
+  },
+  {
+   "description": "Studies underlying MIPSS-ET linked high-risk mutations to overall survival and survival without MF or leukaemia.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The implicated genes were TP53, SF3B1, SRSF2 and U2AF1."
+  },
+  {
+   "description": "The PT1-intermediate trial did not demonstrate benefit from adding cytoreduction to anti-platelet treatment.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Most participants would have fallen into the low-risk category under revised IPSET stratification."
+  },
+  {
+   "description": "A retrospective study found low-dose aspirin plus cytoreduction more effective for primary prevention than cytoreduction alone.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study included 193 patients with classic high-risk ET, defined here as age >60 years without previous thrombosis. Benefit was greatest among patients with cardiovascular risk factors or JAK2V617F."
+  },
+  {
+   "description": "A retrospective PV/ET study found that adding anti-platelet treatment enhanced the protective effect of cytoreduction against recurrent thrombosis.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study included 494 patients with previous thrombosis. The review also cited substantial net benefit from low-dose aspirin for secondary prevention in patients with established occlusive vascular disease."
+  },
+  {
+   "description": "An observational low-risk ET study associated observation without anti-platelet medication with more venous thrombosis in JAK2V617F-positive patients and more arterial thrombosis in patients with cardiovascular risk factors.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study compared anti-platelet treatment with careful observation in 300 subjects."
+  },
+  {
+   "description": "An international low-risk ET study found that the effects of anti-platelet therapy varied by driver mutation.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Among 433 patients, 271 had CALR mutations and 162 had JAK2V617F. Anti-platelet therapy did not change thrombosis risk in CALR-mutated ET but increased bleeding; in JAK2-mutated ET it reduced venous thrombosis without changing bleeding risk."
+  },
+  {
+   "description": "A meta-analysis of INF treatment reported histopathological normalization in a minority of patients.",
+   "metric": "Histopathological normalization rate",
+   "value": "6% to 30%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Histological response was available in six studies. The meta-analysis covered 30 MPN studies through 2019: 12 phase 2 trials, 1 phase 1 trial and 17 cohort studies, including 13 prospective cohorts, with 730 ET patients overall."
+  },
+  {
+   "description": "Two studies included in the INF evidence synthesis reported complete and partial molecular responses.",
+   "metric": "Molecular response rate",
+   "value": "Complete: 9%–27%; partial: 17%–33%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Complete molecular response meant undetectable JAK2 V617F; partial MR required a ≥50% decrease in allele burden."
+  },
+  {
+   "description": "MPD-RC 112 found no difference between first-line peg-INF and HC in vascular complications or disease progression.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The phase 3 PV/ET trial stopped early because peg-INF became unavailable. It enrolled 160 MPN patients, 48% with ET, and had a median treatment duration of 81 weeks."
+  },
+  {
+   "description": "MPD-RC 112 found similar complete response rates at the earlier assessment but more complete remissions with peg-INF at the later assessment.",
+   "metric": "Complete remission rate",
+   "value": "At 36 months: peg-INF 33% vs. HC 17%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "At 12 months, complete response rates did not differ. At 36 months, complete remissions were twice as frequent with peg-INF."
+  },
+  {
+   "description": "MPD-RC 112 showed a larger reduction in JAK2V617F allele burden with peg-INF than HC, without a corresponding histological difference between arms.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The molecular comparison was reported at 24 months."
+  },
+  {
+   "description": "The Daliah trial linked complete haematological response to a greater decrease in JAK2V617F allele burden, whereas CALR variant allele frequency did not decline significantly with IFN.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Additional reports found mutations outside the JAK pathway, particularly DNMT3A, more frequently in patients who did not achieve molecular response."
+  },
+  {
+   "description": "PT-1 found HC combined with ASA superior to anagrelide combined with ASA in high-risk ET.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Anagrelide plus ASA produced significantly more arterial thrombosis, bleeding and MF transformation, although venous thrombosis occurred less often in that arm."
+  },
+  {
+   "description": "A phase 3 non-inferiority comparison found similar thrombotic and bleeding event-free survival and MF progression with anagrelide and HC.",
+   "metric": "Thrombotic and bleeding event-free survival; MF progression",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The trial enrolled 255 WHO-defined ET patients, excluded prefibrotic MF and reported follow-up of 9 years."
+  },
+  {
+   "description": "EXELS reported a similar thrombotic event rate with anagrelide and other therapies, but more bleeding and MF transformation with anagrelide.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "This phase 4 prospective, non-interventional postauthorization study involved more than 3400 ET patients diagnosed by WHO criteria or PVSG across 13 European countries."
+  },
+  {
+   "description": "A study of CALR-mutated ET treated predominantly with second-line Peg-IFN reported haematological and molecular responses.",
+   "metric": "Response rate",
+   "value": "Complete haematological response: 77%; complete molecular response: 6%; partial molecular response: 35%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study included 31 patients."
+  },
+  {
+   "description": "The GEMFIN analysis found less favourable HC responses in CALR-mutated than JAK2V617-mutated ET.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Among 1446 patients, 267 had CALR mutations. CALR-mutated patients took longer to respond, had fewer complete haematological responses at 12 months, shorter response duration and more HC resistance/intolerance."
+  },
+  {
+   "description": "Studies of CALR-mutated ET found similar complete haematological response rates with HC and anagrelide, while peg-IFN appeared more active.",
+   "metric": "Complete haematological response rate",
+   "value": "HC and anagrelide: 36% to 56%; peg-IFN: up to 77%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These were results from separate cited studies rather than a reported direct comparison of all treatments."
+  },
+  {
+   "description": "A study of MPL-mutated ET reported a limited response to conventional cytoreduction and frequent HC resistance/intolerance.",
+   "metric": "Cumulative haematological response rate",
+   "value": "38% at 12 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review described this as the only study assessing conventional cytoreductive response in this genotype; outcomes resembled those in CALR-mutated ET."
+  },
+  {
+   "description": "TP53-mutated ET was associated with shorter survival because of progression to MF and acute leukaemia.",
+   "metric": "Median survival",
+   "value": "13.8 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "TP53 mutations occurred in < 2% of ET patients overall, compared with 6.4% in the HC-resistant population included in MAJIC."
+  },
+  {
+   "description": "Spliceosome/chromatin-associated mutations were linked to increased MF progression and shorter survival.",
+   "metric": "Median survival",
+   "value": "12 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "One cited study supplied this survival estimate. The mutation group was detected in 8% of patients and included EZH2, IDH1, IDH2, ASXL1, PHF6, CUX1, ZRSR2, SRSF2, U2AF1, KRAS, NRAS, GNAS, CBL, Chr7/7qLOH, Chr4qLOH, RUNX1, SF3B1, STAG2 and BCOR."
+  },
+  {
+   "description": "MAJIC-ET did not establish superiority of ruxolitinib over BAT in HC-resistant/intolerant ET.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The phase 2 trial enrolled 110 patients. Some disease-specific symptoms improved with ruxolitinib, but thrombosis, bleeding and disease transformation rates did not differ significantly."
+  },
+  {
+   "description": "Preliminary RuxoBEAT findings showed better symptom control and spleen reduction with first-line Ruxolitinib than BAT, but no advantage in complete responses.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "This phase 2b trial studied high-risk ET; the review described the findings as consistent with MAJIC-ET."
+  },
+  {
+   "description": "A phase 2 imetelstat trial achieved complete haematological responses in most previously treated ET patients.",
+   "metric": "Complete haematological response rate",
+   "value": "89%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The trial included 18 patients refractory or intolerant to previous treatment."
+  },
+  {
+   "description": "Imetelstat produced significant molecular responses in patients with JAK2, CALR or MPL driver mutations.",
+   "metric": "Molecular response rate",
+   "value": "81%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Responses appeared within 3–6 months of treatment in the phase 2 ET study."
+  },
+  {
+   "description": "Additional analysis of imetelstat-treated ET found that most additional mutant clones declined alongside the MPN driver clone, although some mutations were linked to poor molecular response.",
+   "metric": "Prevalence of additional myeloid mutations",
+   "value": "50%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Additional mutations involved ASXL1, CBL, DNMT3A, EZH2, IDH1, SF3B1, TET2, TP53 and U2AF1. Declining clones included high-risk ASXL1, EZH2 and U2AF1; SF3B1 and TP53 mutations were associated with poor molecular response."
+  },
+  {
+   "description": "A little over half of the participants remained on imetelstat at the reported treatment assessment.",
+   "metric": "Treatment continuation",
+   "value": "10 of the 18 patients (55%)",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The median time was 17 months (range 7–32 months); this continuation measure was not presented as an adverse-event-specific discontinuation rate."
+  },
+  {
+   "description": "Preliminary IMG-7289-CTP-201 findings showed platelet normalization in all evaluated bomedemstat-treated ET patients.",
+   "metric": "Platelet normalization rate",
+   "value": "100%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Participants had failed at least one previous treatment line. Leucocytosis decreased without neutropenia, and haemoglobin remained stable."
+  },
+  {
+   "description": "Bomedemstat significantly improved symptoms, particularly fatigue, and reduced mutant allele load in many patients.",
+   "metric": "Proportion with decreased allele load",
+   "value": "67%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The preliminary IMG-7289-CTP-201 results showed reductions across JAK2, CALR and MPL driver genotypes, with homozygous mutant cells particularly susceptible."
+  },
+  {
+   "description": "The randomized PROUD-PV and CONTINUATION-PV studies supported more durable haematological and molecular remissions with ropeginterferon alfa-2b than standard cytoreductive therapy.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These were PV studies rather than ET studies. The comparison was with HC during the first year and BAT for up to 3 years."
+  },
+  {
+   "description": "Preclinical INCA033989 experiments showed selective binding to mutated CALR and normalization of downstream TPO-R signalling.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Findings came from patient-derived haematopoietic stem cells and an in vivo MPN model, not clinical efficacy results in ET."
+  },
+  {
+   "description": "In a murine MPN model, INCA033989 selectively lowered mutated CALR platelet levels and restored normal megakaryopoiesis while preserving non-mutated haematopoiesis.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Bone marrow cellularity and the proliferative and differentiation capacity of progenitors lacking CALR mutations were maintained."
+  },
+  {
+   "description": "CALRLong36 vaccination elicited cellular immune responses in additional patients but produced no clinical or molecular responses.",
+   "metric": "IFN-g ELISPOT response",
+   "value": "Four patients at baseline; four additional patients after vaccination",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The phase 1 study included 10 CALR-mutated MPN patients, 4 with ET, receiving 15 vaccinations over 1 year. No patient achieved a clinical or molecular response."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": "In MPD-RC 112, grade 3 and 4 adverse effects were more frequent with peg-INF than HC (46% vs. 28%). In the phase 2 imetelstat ET trial, the most frequent grade 3 or 4 effects were neutropenia (22% of patients), with anaemia, headache and syncope reported at 11% of patients.",
+  "discontinuations": "Up to 10% of patients may stop peg-INF because of side effects. In preliminary IMG-7289-CTP-201 findings, 14% of bomedemstat-treated patients discontinued because of adverse effects.",
+  "related_deaths": null,
+  "notable_adverse_events": [
+   "A PT-1 subanalysis associated thrombocytosis during follow-up with the immediate risk of major haemorrhage in high-risk ET.",
+   "The review identified extreme thrombocytosis, AVWD and anti-platelet use as bleeding risk factors.",
+   "In very low-risk ET, primary prophylaxis with low-dose aspirin was associated with increased bleeding.",
+   "In the observational study of 300 low-risk ET subjects, anti-platelet-treated patients with platelet counts greater than 1000 × 109/L had a fivefold increase in major bleeding risk.",
+   "In the international study of 433 low-risk ET patients, anti-platelet treatment increased bleeding in CALR-mutated patients but did not affect bleeding risk in JAK2-mutated patients.",
+   "In PT-1, anagrelide plus ASA caused significantly more bleeding and MF transformation than HC plus ASA.",
+   "Higher cardiovascular adverse-effect rates were reported with anagrelide.",
+   "EXELS associated anagrelide with more bleeding and MF transformation than other treatments.",
+   "Busulfan was effective in elderly ET patients unable to receive HC, but a significant rate of disease transformation was observed.",
+   "In the phase 2 imetelstat trial, grade 3 or 4 neutropenia occurred in 22% of patients; anaemia, headache and syncope were reported at 11% of patients.",
+   "During imetelstat treatment, new TP53, IDH1 and TET2 mutations emerged in a minority of patients (n = 3).",
+   "Preliminary bomedemstat results described most adverse effects as grade 1–2, reported in 30% of patients; leucocytosis declined without inducing neutropenia."
+  ]
+ },
+ "subgroup_analyses": [
+  "The review reported JAK2V617F in 50%–60% of ET patients, CALR mutations in 20%–30%, MPL mutations in 5% and a triple-negative group comprising the remaining 10%–15%.",
+  "Up to 15% of ET patients were younger than 40 years, and nearly 40% were younger than 60 years.",
+  "The NGS classification of 1326 ET patients assigned 2% to TP53 disruption/aneuploidy, associated with high AML risk and early death.",
+  "In the same 1326-patient genomic classification, 8% had chromatin/spliceosome aberrations, associated with high risks of AML, MF and death.",
+  "The genomic classification assigned 24% to CALR mutation, with favourable outcomes, and 4% to MPL mutation, with lower survival.",
+  "Homozygous JAK2 mutation accounted for 3% of the genomic classification and was associated with PV and MF progression.",
+  "Heterozygous JAK2 mutation accounted for 44% of the genomic classification and generally favourable outcomes; other mutations accounted for 2% and also had favourable outcomes.",
+  "The no-mutation genomic subgroup comprised 13%, was characterized by young women and had a benign course.",
+  "Compared with JAK2V617F-mutated ET, CALR-mutated ET tended to have higher platelet counts, lower thrombosis risk and greater risk of secondary MF.",
+  "PT1 found JAK2V617F-negative patients less sensitive to HC, requiring higher doses for platelet control.",
+  "In the international low-risk ET study, cardiovascular risk factors and leucocytosis were associated with arterial thrombosis only in JAK2-mutated patients, but an arterial protective effect from anti-platelet therapy could not be demonstrated in that subgroup.",
+  "Another cited study reported a greater proportion of haematological responses in CALR-mutated ET treated after HC resistance or intolerance.",
+  "MPL-mutated and CALR-mutated ET shared higher platelet counts and more marked megakaryocytic proliferation than JAK2V617F-mutated ET.",
+  "Some studies associated MPL-mutated ET with greater MF progression and mortality, whereas thrombosis findings conflicted; older age in this genotype was identified as a possible confounder.",
+  "In an NGS-characterized cohort of 1321 ET patients, additional mutations occurred in more than 50% of 60 MPL-mutated cases. This genotype had the greatest proportion of additional mutations and was clearly associated with older age.",
+  "The same NGS study did not find increased MF transformation risk in patients with an isolated MPL mutation.",
+  "Triple-negative ET had traditionally been associated with low thrombotic risk and longer survival.",
+  "NGS studies showed that some apparently triple-negative patients could be reclassified as JAK2-mutated or MPL-mutated because conventional testing missed low allele burdens or non-canonical variants.",
+  "TET2 and DNMT3A mutations were associated with increased arterial thrombosis risk in both the general population and MPN.",
+  "A cited study found HC resistance, particularly cytopenia development, more frequently in patients with SRSF2, IDH1, IDH2 or RUNX1 mutations.",
+  "In imetelstat-treated ET, reductions in additional mutant clones included ASXL1, EZH2 and U2AF1, whereas SF3B1 and TP53 were associated with poor molecular response.",
+  "Preliminary bomedemstat molecular responses occurred across JAK2, CALR and MPL genotypes, with particularly marked sensitivity in homozygous mutant cells."
+ ],
+ "secondary_results": [
+  "Once-daily acetylsalicylic acid (ASA) did not completely inhibit platelets, assessed by serum thromboxane B2, particularly in patients not receiving cytoreduction; dosing every 12 h improved laboratory inhibition. Whether this improves cardiovascular prevention without increasing bleeding remained unresolved.",
+  "The review described currently available ET treatments as unable to significantly change the natural disease course by delaying or preventing progression to advanced disease.",
+  "In the PV PROUD-CONTI trial, ropeginterferon produced a high molecular response rate. In MAJIC-PV, complete haematological response and sustained molecular responses were associated with longer event-free survival. The review stated that extrapolation to ET required further study.",
+  "The RESPONSE phase 3 trials established ruxolitinib efficacy in HC-resistant or HC-intolerant PV, supporting second-line approval in PV rather than establishing benefit in ET.",
+  "Phase 2 studies cited in support of peg-IFN alpha-2a showed durable haematological and molecular responses.",
+  "The review characterized hydroxycarbamide (HC), pegylated interferon (peg-INF), anagrelide and busulfan as effective at producing haematological responses in ET.",
+  "The review reported that aspirin and IFN-α had demonstrated safety during pregnancy and might reduce miscarriage risk."
+ ],
+ "document_sections": [
+  {
+   "heading": "Summary",
+   "content": "Essential thrombocythaemia (ET) is a myeloproliferative neoplasm associated with vascular complications and potential evolution to myelofibrosis or acute leukaemia. Traditional thrombosis assessment divided patients into two categories using age older than 60 years and previous thrombosis. Most expert recommendations now incorporate revised IPSET-thrombosis, which recognizes the additional risk associated with JAK2 mutation. Growing evidence indicates that ET comprises genomically distinct entities with different clinical trajectories and prognoses. Molecular genotype also influences the efficacy and toxicity of cytoreductive and anti-platelet therapy. Anti-platelets and established cytoreductive treatments, principally hydroxycarbamide (hydroxyurea), anagrelide and pegylated interferon, remain central to management, although emerging therapies may improve outcomes. This review examines changing ET treatment strategies, particularly molecular profiling as a guide to treatment selection. It presents evidence-based management using revised IPSET-thrombosis and additional considerations for CALR-mutated, MPL-mutated, triple-negative and high-risk-mutated ET."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "Chronic myeloproliferative neoplasms (MPN) are clonal haematopoietic stem-cell disorders involving expansion of one or more granulocytic, erythroid or megakaryocytic lineages in the bone marrow (BM). Polycythaemia vera (PV), essential thrombocythaemia (ET) and myelofibrosis (MF) constitute the classic Philadelphia-negative MPN because they share clinical characteristics and a molecular foundation. Their pathogenesis includes JAK–STAT pathway activation, which heightens stem-cell sensitivity to growth factors and cytokines and produces excess mature, functional blood cells. JAK2V617F occurs in 50%–60% of ET patients; CALR and MPL mutations occur in 20%–30% and 5% respectively. The remaining 10%–15% are termed triple negatives and may carry mutations in other myeloid-disorder-associated genes, including ASXL1, DNMT3A, TET2, EZH2, IDH1/2, RUNX1, SRSF2, SF3B1 and TP53. Classic MPN have an incidence of less than 6 per 100 000 person-years. ET is the most common, at 0.6–2.5 cases per 100 000 population/year, and has the most favourable prognosis. Although these neoplasms generally occur in older people, up to 15% of ET patients are younger than 40 years. Survival depends mainly on thrombotic and haemorrhagic complications and progression to secondary MF or, less often, acute myeloid leukaemia (AML). The risks of MF and AML increase over time. Post-ET MF develops in 0.8% to 5% at 10 years and up to 15% at 15 years. This is particularly important after diagnosis at a young age because of its consequences for life expectancy. In a study of 126 patients diagnosed before 40 years, median follow-up was 10 years and cumulative MF incidence at 10 years was 3%. Despite improved understanding of the genetic and microenvironmental features of ET, management has changed little during the last decade. Evidence increasingly supports several genomic entities within ET, each with its own course and prognosis. The authors discuss conventional treatment, emerging drugs and their approach to current clinical management."
+  },
+  {
+   "heading": "RISK STRATIFICATION",
+   "content": "Traditional thrombosis stratification used two categories determined by age older than 60 years and previous thrombosis. Platelet count >1500 × 109/l also places patients in the high-risk category because extreme thrombocytosis increases bleeding risk. A PT-1 subanalysis linked thrombocytosis during follow-up to the immediate risk of major haemorrhage in high-risk ET. Acquired von Willebrand disease (AVWD) and anti-platelet treatment are additional bleeding risk factors. International Thrombosis Prognostic Score for Essential Thrombocythemia (IPSET-thrombosis) adds diabetes, arterial hypertension, smoking and JAK2V617F to conventional risk factors. Its low-, intermediate- and high-risk groups have thrombosis rates of 1.03%, 2.35% and 3.56% per year respectively. Revised IPSET defines four groups, notably identifying a very low-risk category with thrombosis rates similar to the general population. High risk is restricted to patients with previous thrombosis at any age or those older than 60 carrying JAK2V617. Introducing an intermediate category for JAK2V617F-negative patients older than 60 years without prior thrombosis has been difficult because these patients traditionally received cytoreduction. Table 1 compares revised IPSET thrombosis rates in the original cohort and a large real-world Spanish registry. A GEMFIN study with prospective follow-up found that IPSET-thrombosis and revised IPSET-thrombosis identified high-risk patients but did not distinguish very low-, low- and intermediate-risk categories or predict venous thrombosis. Arterial thrombosis rates in young JAK2V617F-mutated patients and JAK2V617F-negative patients of any age resembled those of the general population. Venous thrombosis was more frequent in ET at any age, particularly among young patients. These approaches are limited by concentrating on thrombosis while overlooking bleeding and progression. MIPSS-ET incorporates high-risk mutations in TP53, SF3B1, SRSF2 and U2AF1 that predict overall survival and MF- or leukaemia-free survival. In a multicentre study of 1607 patients, JAK2V617F VAF >35%, CALR type 1/1-like and MPL mutations predicted fibrotic progression. A molecular MPN classification distinguished eight genomic groups with different survival, thrombosis and progression outcomes. Table 2 presents their frequency and clinical features in 1326 ET patients, together with the hierarchical genomic allocation criteria. Such classifications could individualize treatment goals but have not entered routine risk-adjusted treatment selection. Treatment aims to prevent vascular complications, limit progression to MF or AML and relieve disease-related symptoms. Available therapies cannot significantly change the natural history by delaying or preventing advanced disease. Recent PV findings challenge this position: PROUD-CONTI reported a high molecular response rate with ropeginterferon, and MAJIC-PV associated complete haematological response and sustained molecular responses with longer event-free survival. Whether these findings extend to ET requires further investigation."
+  },
+  {
+   "heading": "RISK-ADAPTED THERAPY",
+   "content": "European LeukemiaNet recommends IPSET-thrombosis for thrombosis assessment, whereas NCCN recommends revised IPSET-thrombosis to guide prevention. The authors use revised IPSET-thrombosis for risk assessment and treatment selection; Table 3 outlines their approach and relevant clinical modifiers. Careful observation appears safe for very low-risk patients with JAK2V617-unmutated disease, age <60 years and no thrombosis history. Their thrombosis incidence resembles that of the general population, while primary prophylaxis with low-dose aspirin has been associated with more bleeding. Low-risk patients with JAK2V617-mutated disease, age <60 years and no prior thrombosis are candidates for low-dose aspirin primary prevention, which might reduce venous thrombosis and arterial thrombosis in those with cardiovascular risk factors. PT1-intermediate did not demonstrate benefit from adding cytoreduction to anti-platelet treatment in a cohort that would predominantly have been low risk under revised IPSET. In a retrospective study of 193 patients considered classically high risk because they were age >60 years without previous thrombosis, low-dose aspirin plus cytoreduction outperformed cytoreduction alone for primary prevention, particularly with cardiovascular risk factors or JAK2V617F. Intermediate-risk patients, defined by age >60 years, JAK2V617-unmutated status and no thrombosis history, have thrombosis rates similar to lower-risk categories, but cytoreduction remains the most pragmatic strategy. Observation data are limited in this group; long-term cytoreductive exposure is not a concern in this older population, and improved blood-count control might reduce symptoms and bleeding. The authors suggest adding low-dose aspirin only when cardiovascular risk factors are present, while acknowledging controversy. High-risk patients are candidates for cytoreduction plus low-dose aspirin, or anticoagulation when indicated, including atrial fibrillation or venous thrombosis. Cytoreduction is also recommended in very low−/low−/intermediate-risk patients with platelet count >1500 × 109/l or AVWD to prevent bleeding, marked myeloproliferation with increasing leucocytosis and/or progressive splenomegaly, major bleeding, or disease-related symptoms unresponsive to anti-platelet treatment."
+  },
+  {
+   "heading": "ANTI-PLATELET THERAPY",
+   "content": "Randomized trials have not evaluated anti-platelet primary thrombosis prevention in low-risk ET. Recommendations derive from PV evidence, including ECLAP, and observational ET studies. Among 300 low-risk ET subjects receiving anti-platelet treatment or observation, JAK2V617F-positive patients without anti-platelet medication had more venous thrombosis, and observed patients with cardiovascular risk factors had more arterial thrombosis. Anti-platelet-treated patients with platelet count greater than 1000 × 109/L had a fivefold increase in major bleeding risk. An international study of 433 low-risk patients, including 271 with CALR mutation and 162 with JAK2V617F, found that anti-platelet treatment did not change thrombosis risk in CALR-mutated disease but increased bleeding. In JAK2-mutated disease, it reduced venous thrombosis without changing bleeding risk. Cardiovascular risk factors (CVRF) and leucocytosis drove arterial thrombosis only in JAK2-mutated patients, but a protective anti-platelet effect against arterial thrombosis could not be demonstrated in that subgroup. These findings support possible primary anti-platelet prophylaxis for JAK2V617F carriers in low- and high-risk revised IPSET-Thrombosis groups; benefit has not been demonstrated in very low- and intermediate-risk groups. Table 3 summarizes the authors' recommendations. Low-dose aspirin provides substantial net benefit for secondary prevention after occlusive vascular disease. A retrospective study of 494 PV/ET patients with previous thrombosis found that adding anti-platelet therapy strengthened the protection provided by cytoreduction against recurrence, supporting anti-platelet use in all ET patients with previous thrombosis. Once-daily acetylsalicylic acid (ASA) can leave platelet inhibition incomplete, as assessed by serum thromboxane B2, particularly without cytoreduction. Administration every 12 h can improve inhibition. Some authors favour broad use of double aspirin in low-risk ET, but whether this improves cardiovascular prevention without increasing bleeding remains uncertain. Without randomized evidence supporting primary anti-platelet prophylaxis in ET, the authors do not recommend this dosing approach for low-risk patients without cytoreduction unless symptoms occur. Twice-daily dosing may be considered for high-risk patients, particularly after arterial thrombosis, when cytoreduction inadequately controls thrombocytosis."
+  },
+  {
+   "heading": "CYTOREDUCTIVE TREATMENT",
+   "content": "Europe has four available cytoreductive drugs for ET: hydroxycarbamide (HC), pegylated interferon (peg-INF), anagrelide and busulfan. All achieve haematological responses, but only HC and busulfan have first-line approval. ELN and NCCN recommend first-line HC. For young patients, pegINF may be preferred because it lacks teratogenic or carcinogenic effects; this recommendation rests on phase 2 evidence of durable haematological and molecular responses with peg-IFN alpha-2a. A meta-analysis examined 30 MPN studies of INF conducted until 2019: 12 phase 2 trials, 1 phase 1 trial and 17 cohort studies, including 13 prospective cohorts, with 730 ET patients overall. Only six studies reported histological responses, with normalization in 6% to 30%. In two studies, complete molecular response, defined by undetectable JAK2 V617F, ranged from 9%–27%, and partial MR, defined by ≥50% allele-burden reduction, ranged from 17%–33%. The phase 3 MPD-RC 112 trial compared first-line peg-INF and HC in PV and ET but closed early because peg-INF became unavailable. It enrolled only 160 MPN patients, 48% with ET, and median treatment duration was 81 weeks. Vascular complications and progression did not differ between arms. Grade 3 and 4 adverse effects were more frequent with peg-INF, at 46% vs. 28%. Complete response rates were similar at 12 months; at 36 months, complete remissions were twice as frequent with peg-INF, at 33% vs. 17% with HC. At 24 months, peg-INF produced a larger JAK2V617F allele-burden reduction, without histological differences between arms. Daliah found greater JAK2V617F allele-burden reduction among MPN patients achieving complete haematological response, while CALR variant allele frequency did not fall significantly with IFN. Failure to achieve molecular response has also been associated with more mutations outside the JAK pathway, particularly DNMT3A. In high-risk ET, PT-1 showed HC plus ASA to be superior to anagrelide plus ASA. The anagrelide combination produced significantly more arterial thrombosis, bleeding and MF transformation, but fewer venous thromboses. A phase 3 non-inferiority comparison of anagrelide and HC enrolled 255 patients meeting WHO ET criteria, excluding prefibrotic MF. After 9 years of follow-up, thrombotic and bleeding event-free survival (EFS) and MF progression were comparable between arms. Cardiovascular adverse effects with anagrelide prompted EXELS, a phase 4 prospective, non-interventional postauthorization study involving more than 3400 ET patients meeting WHO criteria or PVSG across 13 European countries. Anagrelide had a thrombotic event rate similar to other treatments but more bleeding and MF transformation. On this evidence, EMA approved anagrelide as second-line therapy for resistance or intolerance to previous treatment. Table 4 summarizes conventional drugs, formulations, starting and maximum doses, contraindications, precautions, practical administration advice and pregnancy use."
+  },
+  {
+   "heading": "CRITERIA FOR CHANGING TREATMENT AND CHOICE OF SECOND-LINE DRUG",
+   "content": "Any HC resistance or intolerance criterion makes a patient eligible for second-line treatment. Criteria comprise platelet count >600 × 109/l despite HC at 2 g/day for 3 months or the maximum tolerated dose; platelets >400 × 109/l with leucocytes <2.5 × 109/l at any HC dose; platelets >400 × 109/l with Hb <10 g/dL at any HC dose; HC-associated fever; or skin ulcers or other unacceptable mucocutaneous toxicity. Second-line selection depends on initial treatment. After HC, anagrelide or peg-INF is recommended. No direct comparison establishes which is preferable in this setting. The ongoing controlled SURPASS-ET trial (NCT04285086) compares ropeginterferon alfa-2b with anagrelide in HC-resistant or HC-intolerant ET. Pending its results, Peg-INF is preferred in young patients, especially women of childbearing age, and in CALR-mutated ET. Supporting evidence includes a study of 31 CALR-mutated patients, mostly receiving second-line Peg-IFN, with complete haematological, complete molecular and partial molecular response rates of 77%, 6% and 35% respectively. Another study also found a higher proportion of haematological responses in CALR-mutated ET after HC resistance or intolerance. Anagrelide is suitable for other patients without cardiac contraindications such as arrhythmias or heart failure. When anagrelide was used first, peg-INF or HC is recommended, with selection guided by patient characteristics and the reason for the initial choice. Busulfan may be considered in elderly patients or those with limited life expectancy. It is effective in elderly ET patients unable to receive HC, but a significant disease-transformation rate was observed. Accordingly, it could be considered in older patients with HC intolerance, predominantly leg ulcers, rather than HC resistance. Although ET is associated with ageing, up to 15% of patients are younger than 40 years and nearly 40% are younger than 60 years. In these patients, peg-INF is the preferred initial drug and may be replaced with HC or anagrelide. Up to 10% may discontinue peg-INF because of adverse effects."
+  },
+  {
+   "heading": "WITH CALR MUTATIONS",
+   "content": "Compared with JAK2V617F-mutated ET, CALR-mutated disease generally has higher platelet counts, less thrombosis and more progression to secondary MF. Molecular genotype affects both efficacy and toxicity of cytoreductive and anti-platelet treatment. PT1 found that JAK2V617F-negative patients were less sensitive to HC and needed higher doses for platelet control. A GEMFIN study included 1446 ET patients, 267 carrying CALR mutation. Compared with JAK2V617-mutated disease, CALR-mutated ET took longer to respond, had fewer complete haematological responses at 12 months, shorter response duration and more HC resistance/intolerance. Studies in CALR-mutated ET reported similar HC and anagrelide efficacy, with complete haematological response rates of 36% to 56%. Peg-IFN appears more active, achieving complete haematological response in up to 77%. European LeukemiaNet has published a consensus-based management proposal for CALR-mutated ET. Table 5 presents the authors' approach based on those recommendations, covering clinical characteristics, aspirin, cytoreduction, drug selection and platelet targets."
+  },
+  {
+   "heading": "MANAGEMENT OF MPL-MUTATED ET",
+   "content": "MPL-mutated and CALR-mutated ET share clinical and histological features, including higher platelet counts and more pronounced megakaryocytic proliferation than JAK2V617F-mutated ET. Both CALR and MPL mutations selectively activate MPL, providing a possible explanation for increased megakaryocytic proliferation. Some investigators have reported more MF progression and death in MPL-mutated ET, but findings on thrombosis conflict. Older age among MPL-mutated patients may confound these comparisons. In an NGS-characterized study of 1321 ET patients, more than 50% of 60 MPL-mutated cases had additional mutations. MPL-mutated ET had the highest proportion of additional mutations, clearly associated with older age. The same study found no increased MF-transformation risk with an isolated MPL mutation. Treatment evidence is scarce because this genotype is uncommon. Anti-platelet efficacy has not been studied, and only one study evaluated haematological response to conventional cytoreduction. It reported a cumulative response rate of only 38% at 12 months and frequent HC resistance/intolerance, comparable to CALR-mutated ET. Specific MPL-mutated ET guidelines are unavailable. Until they exist, the authors recommend the CALR-mutated ET approach because of shared pathophysiological mechanisms."
+  },
+  {
+   "heading": "WITH HIGH-RISK MUTATIONS",
+   "content": "TP53 mutations occur in a minority of ET patients, < 2%, but are more frequent in HC-resistant disease; MAJIC reported them in 6.4% of its patients. TP53-mutated ET has shorter survival, with a median of 13.8 years, because of progression to MF and acute leukaemia. Mutations involving spliceosome/chromatin genes or abnormalities including EZH2, IDH1, IDH2, ASXL1, PHF6, CUX1, ZRSR2, SRSF2, U2AF1, KRAS, NRAS, GNAS, CBL, Chr7/7qLOH, Chr4qLOH, RUNX1, SF3B1, STAG2 and BCOR have been identified in 8% of patients. Several studies associate these alterations with increased MF progression and shorter survival; one reported median survival of 12 years. Another study found HC resistance, especially cytopenia development, more often in patients with SRSF2, IDH1, IDH2 or RUNX1 mutations. Without specific treatments, these patients receive conventional ET management. Routine NGS will identify high-molecular-risk patients more often. They are candidates for close clinical and molecular surveillance to identify progression early. Their frequent resistance to conventional agents and increased progression risk create a clear need for new treatments."
+  },
+  {
+   "heading": "MANAGEMENT OF TRIPLE-NEGATIVE ET",
+   "content": "The current WHO/International Consensus classification considers NGS essential to characterize triple-negative ET correctly. Some patients should be reclassified as JAK2-mutated or MPLmutated because conventional methods miss low allele burdens or non-canonical variants. Others may have ET with high-risk mutations, another driver mutation, mainly TET2 or DNMT3A, or no known mutation; Table 2 describes the genomic categories. Triple-negative ET has traditionally been associated with low thrombosis risk and longer survival. As with MPL-mutated disease, clear treatment recommendations are lacking. Patients without a known mutation mainly fall into very low- or intermediate-risk revised IPSET-thrombosis groups, and most may be observed carefully. TET2 and DNMT3A mutations have been linked to arterial thrombosis in both the general population and MPN. Given the lack of specific evidence for TET2+/DNMT3A+ triple-negative ET, the authors consider an arterial-prevention strategy prudent: anti-platelet therapy for young patients, cytoreduction for those older than 60 years and appropriate CVRF control for everyone in this subgroup."
+  },
+  {
+   "heading": "PREGNANCY",
+   "content": "For young women planning pregnancy or already pregnant, current recommendations are once-daily aspirin for very low-risk or low-risk disease and pegylated IFN-α for high-risk disease. Aspirin and IFN-α have demonstrated safety during pregnancy and could lower miscarriage risk. Routine low-molecular-weight heparin (LMWH) is recommended during fertility treatment and any subsequent pregnancy. Additional LMWH should be considered after previous venous or arterial thromboembolism. The review directs readers to separate pregnancy-management guidance in the same journal."
+  },
+  {
+   "heading": "NEW DRUGS FOR ET Ruxolitinib",
+   "content": "Ruxolitinib is a JAK1/JAK2 inhibitor. In PV, the two phase 3 RESPONSE studies demonstrated efficacy after HC resistance or intolerance, leading to second-line approval. In ET, the phase 2 MAJIC-ET study enrolled 110 HC-resistant/intolerant patients and did not establish superiority over best available therapy (BAT). Ruxolitinib improved some disease-specific symptoms but did not significantly alter thrombosis, bleeding or transformation rates. Another second-line phase 2 study, RESET 272 (NCT03123588), is comparing ruxolitinib and anagrelide. The phase 2b RuxoBEAT trial compared first-line Ruxolitinib with BAT in high-risk ET. Recently reported preliminary findings agree with MAJIC-ET: Ruxolitinib improved symptom control and spleen-size reduction but was not more effective in achieving complete responses."
+  },
+  {
+   "heading": "Imetelstat",
+   "content": "Imetelstat inhibits telomerase and is administered intravenously once weekly. In a phase 2 trial of 18 ET patients refractory or intolerant to previous treatment, complete haematological response was 89%. Significant molecular responses occurred within 3–6 months in 81% of patients with JAK2, CALR or MPL driver mutations. A subsequent analysis assessed additional myeloid-gene mutations, present in 50% of patients and involving ASXL1, CBL, DNMT3A, EZH2, IDH1, SF3B1, TET2, TP53 and U2AF1. Most clones declined alongside the MPN driver mutation, including high-risk ASXL1, EZH2 and U2AF1 clones. SF3B1 and TP53 mutations were associated with poor molecular response. New TP53, IDH1 and TET2 mutations emerged during treatment in a minority of patients, n = 3. At a median of 17 months, range 7–32 months, only 10 of the 18 patients, 55%, remained on treatment. The commonest grade 3 or 4 adverse effects were neutropenia in 22% of patients, and anaemia, headache and syncope, reported at 11% of patients. To the authors' knowledge, ongoing phase 2 and 3 development excludes ET and instead targets more aggressive myeloid malignancies: MF, MDS or AML refractory/intolerant/relapsed to hypomethylating agents."
+  },
+  {
+   "heading": "Bomedemstat",
+   "content": "Bomedemstat (IMG-7289) inhibits lysine-specific demethylase1 (LSD1). LSD1 participates in differentiation of megakaryocytic-erythroid progenitors into mature megakaryocytes, and loss of LSD1 activity is associated with loss of leukaemic stem-cell self-renewal. Bomedemstat causes cell-cycle arrest and apoptosis in JAK2V617F-mutated cells, reducing bone fibrosis, driver-mutation allele burden and disease-related symptoms. It is administered orally once daily at 0.6 mg/kg/day, with dose adjustment according to haemoglobin and platelet values. Preliminary results from the ongoing IMG-7289-CTP-201 trial concern ET patients who failed at least one previous treatment line. They suggest good tolerability, with predominantly grade 1–2 adverse effects, occurring in 30% of patients, and discontinuation for adverse effects in only 14%. Platelet counts normalized in 100% of evaluated patients. Leucocytosis decreased without neutropenia, haemoglobin remained stable and symptoms improved significantly, particularly fatigue. Allele load fell in 67% of patients regardless of whether the driver was JAK2, CALR or MPL; homozygous mutated cells were especially sensitive to this reduction. These encouraging findings supported initiation of a randomized comparison of bomedemstat and best available therapy in HC-resistant/intolerant ET."
+  },
+  {
+   "heading": "IMMUNOTHERAPIES",
+   "content": "Mutated calreticulin loses its endoplasmic-reticulum anchoring capacity and appears on the cell surface together with the trombopoietin receptor (TPO-R). Every mutant CALR protein carries a C-terminal tumour neoantigen, creating potential targets for monoclonal antibodies, bispecific antibodies, vaccines and CART. INCA033989 is a newly developed humanized IgG1 monoclonal antibody that selectively opposes mutated calreticulin's oncogenic activity. It binds mutated CALR and normalizes downstream TPO-R signalling in patient-derived haematopoietic stem cells and an in vivo MPN model. In the murine model, it selectively reduced mutated CALR platelets and restored normal megakaryopoiesis while retaining bone marrow cellularity and the proliferation and differentiation capacity of progenitors without CALR mutation. Its potential advantage is action at the stem-cell and progenitor level without indiscriminate JAK–STAT inhibition in non-mutated cells. Phase 1 studies have begun. In a phase 1 vaccination trial, 10 CALR-mutated MPN patients, including 4 with ET, received 15 CALRLong36 peptide vaccinations over 1 year. The peptide originated from CALR exon 9 mutations. Four patients already had an in vivo IFN-g ELISPOT response at baseline, and four more developed one after vaccination. No patient achieved a clinical or molecular response. These findings suggest that vaccines should be combined with other modalities, such as immune checkpoint inhibitors, to strengthen anti-tumour immunity."
+  },
+  {
+   "heading": "Ropeginterferon",
+   "content": "Ropeginterferon alfa-2b is a new monopegylated interferon and currently the only interferon authorized for MPN cytoreduction, specifically for PV. The randomized open-label phase 3 PROUD-PV trial compared it with HC during the first year; its CONTINUATION-PV extension compared it with best available treatment (BAT) for up to 3 years. These studies support greater efficacy of ropeginterferon alfa-2b than standard cytoreduction for durable haematological and molecular remissions in PV. The ongoing phase 3 multicentre randomized controlled SURPASS-ET trial (NCT04285086) compares ropeginterferon alfa-2b with anagrelide in ET resistant or intolerant to HC."
+  },
+  {
+   "heading": "CONCLUSION",
+   "content": "Understanding of MPN pathogenesis, including ET, has advanced substantially over the past two decades. Discovery of the JAK2/CALR/MPL driver mutations enabled the development of targeted therapies. Well-designed randomized comparisons of conventional cytoreductive drugs and emerging agents will establish whether the newer treatments are superior and can modify disease rather than merely induce haematological responses. Meanwhile, the authors favour more individualized ET management, with NGS studies playing a central role. This approach combines established thrombosis and haemorrhage risk factors with molecular-subtype effects on clinical course and response to available treatments."
+  }
+ ],
+ "key_numeric_data": [
+  {
+   "parameter": "Frequency of MPL mutations",
+   "value": "5%",
+   "context": "Patients with essential thrombocythaemia."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

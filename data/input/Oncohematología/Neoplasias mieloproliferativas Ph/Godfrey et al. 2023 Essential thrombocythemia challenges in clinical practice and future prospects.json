@@ -1,0 +1,1245 @@
+{
+ "title": "Essential thrombocythemia: challenges in clinical practice and future prospects",
+ "authors": [
+  "Anna L. Godfrey",
+  "Anna C. Green",
+  "Claire N. Harrison"
+ ],
+ "journal": "Blood",
+ "year": 2023,
+ "doi": "10.1182/blood.2022017625",
+ "trial_registration": null,
+ "article_type": "narrative_review",
+ "article_subtype": null,
+ "medical_specialty": "Haematology",
+ "keywords": [],
+ "language": "en",
+ "study_design": "Clinical review addressing the diagnosis and management of ET, with emphasis on difficult clinical scenarios, comprehensive patient care, emerging therapies, and approaches to their evaluation.",
+ "population": {
+  "description": null,
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Essential thrombocythemia (ET): diagnostic challenges, clinical management, comprehensive care, and emerging treatments.",
+ "clinical_background": "ET is a classical Philadelphia-negative myeloproliferative neoplasm (MPN), first described in 1934. Its annual incidence is ~1.5 to 2.0 cases per 100 000 of the population, similar to polycythemia vera (PV). Cancer registry data suggest increasing incidence without improved survival. The median age at presentation is 60 to 70 years, with a smaller second peak among women of reproductive age; childhood disease is rare. ET is often detected incidentally in asymptomatic patients but may present with thrombosis or hemorrhage. Although understanding of its molecular pathogenesis and risk of vascular events or progression has advanced, diagnostic and therapeutic approaches have changed little over the past decade, and no new treatment has been approved in over a decade. Driver mutation status accounts for much of the disease heterogeneity and its differing clinical trajectories. Patient-experience studies have emphasized the effects of ET on employment, family relationships, and quality of life, particularly the burden of fatigue, supporting reconsideration of treatment strategies and care delivery.",
+ "objectives": [
+  "Provide a practical review of ET diagnosis and management, emphasizing difficult clinical scenarios.",
+  "Consider the components of comprehensive care for patients with ET.",
+  "Discuss emerging therapies and approaches to evaluating them."
+ ],
+ "clinical_question": null,
+ "tables": [
+  {
+   "title": "Table 1. Conditions associated with thrombocytosis",
+   "data": {
+    "columns": [
+     "Reactive causes: iron deficiency; blood loss; surgery; acute bacterial infection; chronic inflammation, including vasculitis, rheumatoid arthritis, chronic infection, and inflammatory bowel disease; nonmyeloid malignancies, including lung and colorectal malignancies; splenectomy/hyposplenism"
+    ],
+    "rows": [
+     [
+      "Clonal myeloid disorders: MPNs—ET, PV, primary myelofibrosis, chronic myeloid leukemia, and MPN, not otherwise specified; MDS/MPNs—MDS/MPN with SF3B1 mutation and thrombocytosis, and MDS/MPN, not otherwise specified; myelodysplastic neoplasms—MDS with low blasts and isolated 5q deletion"
+     ]
+    ]
+   },
+   "summary": "The differential diagnosis encompasses reactive thrombocytosis and several clonal myeloid disorders. Reactive explanations include iron deficiency, inflammation, infection, malignancy, blood loss, surgery, and reduced or absent splenic function."
+  },
+  {
+   "title": "Table 2. Comparison of ET diagnostic requirements across WHO, International Consensus Classification, and British Society for Haematology criteria",
+   "data": {
+    "columns": [
+     "WHO fifth edition",
+     null,
+     "ICC 2022",
+     null,
+     "BSH (2014 modification of 2010 criteria)",
+     null
+    ],
+    "rows": [
+     [
+      "Major; Minor",
+      "Major: Platelet count ≥450 × 109/L. Bone marrow biopsy demonstrates predominantly megakaryocytic proliferation, with increased enlarged, mature megakaryocytes showing hyperlobulated nuclei; neutrophil granulopoiesis and erythropoiesis show neither a significant increase nor a left shift; a small reticulin increase (grade 1) occurs only very rarely. Criteria for BCR::ABL1positive CML, PV, PMF, or another myeloid neoplasm are not fulfilled. A JAK2, CALR, or MPL mutation is present. Minor: A clonal marker is identified, or reactive thrombocytosis is excluded.",
+      "Major; Minor",
+      "Major: Platelet count ≥450 × 109/L. Bone marrow biopsy demonstrates predominantly megakaryocytic proliferation, with increased enlarged, mature megakaryocytes bearing hyperlobulated, staghorn-like nuclei and occasional dense clusters; neutrophil granulopoiesis and erythropoiesis show neither a significant increase nor a left shift; relevant BM fibrosis is absent. Criteria for BCR::ABL1positive CML, PV, PMF, or another myeloid neoplasm are not fulfilled. A JAK2, CALR, or MPL mutation is present. Minor: A clonal marker is identified, or evidence supporting reactive thrombocytosis is absent.",
+      "A1; A2; A3; A4; A5",
+      "A1: Persistently elevated platelet count ≥450 × 109/L. A2: An acquired pathogenic mutation is identified (JAK2/CALR/MPL). A3: Another myeloid malignancy is absent, particularly PV, PMF, CML, or MDS. A4: Reactive thrombocytosis is excluded and iron stores are normal. A5: BM aspirate and trephine biopsy demonstrate increased megakaryocytes with varied morphology, predominantly large forms with hyperlobated nuclei and plentiful cytoplasm. Reticulin is usually not increased (grades 0-2/4 or grade 0/3)."
+     ],
+     [
+      "Diagnosis requires every major criterion, or the first 3 major criteria together with the minor criterion.",
+      null,
+      "Diagnosis requires every major criterion, or the first 3 major criteria together with the minor criterion.",
+      null,
+      "Diagnosis requires A1-A3 or A1 + A3-A5.",
+      null
+     ]
+    ]
+   },
+   "summary": "All frameworks require a platelet count ≥450 × 109/L and distinguish ET from other myeloid neoplasms. WHO and ICC combine marrow morphology, driver mutation testing, and a minor criterion addressing clonality or reactive thrombocytosis. BSH permits the combinations A1-A3 or A1 + A3-A5. BM denotes bone marrow; BSH denotes British Society for Haematology; ICC denotes International Consensus Classification; CML denotes chronic myeloid leukemia; PMF denotes primary myelofibrosis; WHO denotes World Health Organization."
+  },
+  {
+   "title": "Table 3. Risk assessment frameworks used in ET",
+   "data": {
+    "columns": [
+     "IPSET (revised)",
+     null,
+     "MIPSS-ET",
+     null,
+     "MPN personalized risk calculator"
+    ],
+    "rows": [
+     [
+      null,
+      null,
+      "Factor",
+      "Points*",
+      null
+     ],
+     [
+      "Very low",
+      "No previous thrombosis; age ≤60 y; JAK2-unmutated",
+      "Adverse mutation†",
+      "2",
+      "Available genomic information together with clinical variables: age, Hb, WBC, plts, sex, previous thrombosis, and splenomegaly"
+     ],
+     [
+      "Low",
+      "No previous thrombosis; age ≤ 60 y; JAK2-mutated",
+      "Age > 60 y",
+      "3",
+      null
+     ],
+     [
+      "Intermediate",
+      "No thrombosis; age >60 y; JAK2-unmutated",
+      "Male sex",
+      "1",
+      null
+     ],
+     [
+      "High",
+      "Previous thrombosis at any age or genotype, or age >60 y with JAK2-mutated disease",
+      "WBC ≥11 × 109/L",
+      "1",
+      null
+     ]
+    ]
+   },
+   "summary": "Revised IPSET categorizes thrombotic risk using previous thrombosis, age, and JAK2 status. MIPSS-ET assigns points for adverse mutations, age, male sex, and WBC; its total-score categories are 0 to 1 for low risk, 2 to 5 for intermediate risk, and ≥6 for high risk. The adverse mutations marked † are SRSF2/SF3B1/U2AF1/TP53. The MPN personalized risk calculator combines genomic and clinical information. Hb denotes hemoglobin; WBC denotes white blood cell count; Plts denotes platelets; MIPSS-ET denotes Mutation-Enhanced International Prognostic Systems for ET."
+  }
+ ],
+ "main_conclusion": "ET care should address patients’ needs comprehensively, particularly fatigue and other symptoms affecting everyday life, while maintaining consistent care standards and prioritizing research into disease progression. Further work is needed to establish clinically meaningful trial endpoints, refine antiplatelet and anticoagulant strategies, and clarify the biology and treatment requirements of triple-negative thrombocytosis.",
+ "narrative_summary": "This practical review examines ET diagnosis, prognosis, risk-adapted treatment, challenging clinical situations, and emerging therapies. Persistent thrombocytosis greater than 450 × 109/L warrants assessment after reactive causes and alternative myeloid neoplasms are excluded. Most patients (85%-90%) carry JAK2, CALR, or MPL mutations; marrow histology remains important, particularly in triple-negative disease.\n\nManagement primarily targets vascular complications. Age >60 years and previous thrombosis identify patients conventionally considered high risk, while revised IPSET adds JAK2 status. Platelet counts >1500 × 109/L also warrant cytoreduction because of hemorrhagic risk. Aspirin remains recommended in JAK2-mutant disease, with caution when platelets exceed >1000 × 109/L; it is generally omitted in young CALR-mutated patients without cardiovascular risk factors. The intermediate-risk PT-1 trial found no difference in vascular events or progression with HC plus aspirin versus aspirin alone, supporting recommendations against routine cytoreduction without high-risk factors.\n\nFor most high-risk patients, HC plus aspirin remains first-line treatment, supported by the high-risk PT-1 trial. PEG is another option, particularly in younger patients. In MPD-RC 112, response rates did not differ between PEG and HC, but grade 3/4 adverse events were more frequent with PEG (46% vs 28%). Emerging treatments require evaluation against clinically meaningful outcomes; reductions in mutant allele burden have not established clinical benefit. The authors emphasize multidisciplinary symptom management, especially for fatigue, alongside cardiovascular risk reduction and individualized support across reproductive and older-age care.",
+ "main_findings": [
+  {
+   "description": "ET has an annual incidence comparable to PV.",
+   "metric": "Annual incidence",
+   "value": "~1.5 to 2.0 cases per 100 000",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Population estimates cited in the review."
+  },
+  {
+   "description": "Cancer registry findings suggest that ET incidence may be rising, without a corresponding improvement in survival.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Registry studies cited by the authors, including US registry data."
+  },
+  {
+   "description": "The median age at ET onset falls within 60 to 70 years, with a smaller additional peak among women of reproductive age; childhood presentation is uncommon.",
+   "metric": "Median age at onset",
+   "value": "60 to 70 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Epidemiological findings summarized in the review."
+  },
+  {
+   "description": "The patient-focused landmark studies identified effects on family relationships, employment, and quality of life, with fatigue emerging as a frequent and consequential problem.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Findings from the cited studies of patients' experiences, rather than original research conducted for this review."
+  },
+  {
+   "description": "Most patients with ET carry a mutation in JAK2, CALR, or MPL.",
+   "metric": "Mutation prevalence",
+   "value": "85%-90%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "JAK2 V617F accounts for 50%-60%, CALR for 25%-30%, and MPL for ~5%. Just over half of CALR mutations are type 1/1-like, with the remainder type 2/2-like."
+  },
+  {
+   "description": "A minority of patients lack a canonical driver mutation and are classified as triple negative.",
+   "metric": "Proportion",
+   "value": "10% to 15%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Extended sequencing occasionally detects noncanonical JAK2 or MPL mutations. Many cases have no detectable genomic alteration and favorable outcomes, suggesting that some may not be clonal disorders."
+  },
+  {
+   "description": "A recent multicenter study found shorter survival in ET than in the age- and sex-matched general population.",
+   "metric": "Median survival",
+   "value": "19.8 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review notes that studies comparing ET life expectancy with the general population have produced variable conclusions."
+  },
+  {
+   "description": "In a multicenter cohort of young patients with MPN, patients classified as high risk by either the original or revised IPSET had a reported median-free survival of 28.5 years.",
+   "metric": "Median-free survival",
+   "value": "28.5 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The cohort comprised 444 patients with MPN, including 318 with ET diagnosed before 26 years of age; median followup was 9.7 years."
+  },
+  {
+   "description": "Post-ET myelofibrosis develops in a minority of patients.",
+   "metric": "Cumulative risk",
+   "value": "<10%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Estimates from studies cited in the review."
+  },
+  {
+   "description": "In the cited young-patient cohort, myelofibrotic progression occurred in 7.5% of the entire cohort, while the ET group had a 5 year rate of 1.89%.",
+   "metric": "Progression frequency and time-specific rate",
+   "value": "7.5% in the entire young patient cohort; 1.89% at 5 year in ET",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Progression was more frequent in patients with splenomegaly."
+  },
+  {
+   "description": "Older age, higher white blood cell counts, lower hemoglobin, and greater bone marrow reticulin at diagnosis were associated with increased risk of myelofibrotic progression.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Prognostic associations reported in cited ET studies."
+  },
+  {
+   "description": "Transformation to myelodysplasia or acute myeloid leukemia is uncommon.",
+   "metric": "Cumulative incidence",
+   "value": "<5%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Transformation estimates summarized from cited studies."
+  },
+  {
+   "description": "Comprehensive genomic studies found that more than half of patients with ET had only a JAK2, CALR, or MPL mutation, while additional recurrent genomic abnormalities occurred in a minority.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Genomic profiling studies cited in the review."
+  },
+  {
+   "description": "Additional mutations in SH2B3, IDH2, SF3B1, U2AF1, EZH2, and TP53 were associated with poorer myelofibrosis-free, leukemia-free, or overall survival.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Associations from cited genomic studies; the review does not assign every survival outcome to each individual mutation."
+  },
+  {
+   "description": "Other studies linked spliceosome mutations to worse overall and myelofibrosis-free survival, whereas TP53 mutations predicted leukemic transformation.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These molecular findings informed the Mutation-Enhanced International Prognostic Systems for ET."
+  },
+  {
+   "description": "Age >60 years and a history of thromboembolism consistently predicted subsequent thrombosis, and JAK2 V617F independently increased vascular event risk.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Risk associations summarized from cited studies and incorporated into clinical risk stratification."
+  },
+  {
+   "description": "Diabetes, hypertension, cigarette smoking, leucocytosis, and bone marrow reticulin at diagnosis have also been reported as thrombosis risk factors.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review states that these factors are generally not used alone to determine individual treatment."
+  },
+  {
+   "description": "Major hemorrhage in ET has been associated with leucocytosis and, more strongly, high platelet counts, potentially reflecting acquired von Willebrand syndrome.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Disease-related bleeding associations summarized from the cited literature."
+  },
+  {
+   "description": "In the MRC intermediate-risk PT-1 trial, adding HC to aspirin did not change vascular event incidence or progression to myelofibrosis or leukemia compared with aspirin alone.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Randomized patients were aged 40 to 59 years and lacked high-risk features. The trial's intermediate-risk definition differed from IPSET."
+  },
+  {
+   "description": "A randomized trial in high-risk ET showed that HC reduced thrombotic events compared with management without cytoreductive therapy.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The cited trial provides the basis for platelet-lowering treatment in high-risk disease."
+  },
+  {
+   "description": "Platelet count was not correlated with thrombotic event risk, and achieving a response under European LeukemiaNet criteria was not correlated with better outcomes.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Findings from cited ET studies; the optimal platelet target remains uncertain."
+  },
+  {
+   "description": "In the MRC high-risk PT-1 trial, patients receiving anagrelide plus low-dose aspirin were more likely than those receiving HC plus low-dose aspirin to reach the composite primary endpoint.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The composite comprised arterial thrombosis, venous thrombosis, or major hemorrhage."
+  },
+  {
+   "description": "Compared with HC plus aspirin, anagrelide plus aspirin produced significantly higher rates of arterial thrombosis, major hemorrhage, and myelofibrotic transformation, but a lower rate of venous thromboembolism.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "MRC high-risk PT-1 trial."
+  },
+  {
+   "description": "Consensus criteria for HC resistance or intolerance identified patients with higher-risk disease; anemia in particular was associated with a high incidence of myelofibrosis and all-cause death.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Clinical evaluations of HC resistance/intolerance criteria cited in the review."
+  },
+  {
+   "description": "The phase IV EXELS study supported the findings of the high-risk PT-1 trial.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "EXELS included >3700 patients with ET."
+  },
+  {
+   "description": "ANAHYDRET reported noninferiority between HC and anagrelide in ET defined strictly by World Health Organization criteria.",
+   "metric": "Noninferiority",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review states that ANAHYDRET lacked sufficient power to detect the differences seen in PT-1, whose participants also received aspirin."
+  },
+  {
+   "description": "Some patients maintained disease control with lower doses of both HC and anagrelide when the agents were combined.",
+   "metric": "Combination-treatment use",
+   "value": "9.5%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The percentage refers to EXELS participants receiving combination therapy; additional case series also described benefit."
+  },
+  {
+   "description": "Pegylated interferon alfa can provide effective platelet control in ET, with supportive findings from several cited studies.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review describes frequent use in younger patients."
+  },
+  {
+   "description": "MPD-RC 112 found no difference in response rates between PEG and HC.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The phase 3 comparative trial included 168 patients with ET or PV, treated for a median of 81.0 weeks."
+  },
+  {
+   "description": "PEG produced a greater reduction in JAK2 V617F allele burden than HC at 24 months.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "MPD-RC 112, which enrolled patients with ET or PV."
+  },
+  {
+   "description": "Thrombosis and disease progression occurred infrequently in both the PEG and HC arms.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "MPD-RC 112."
+  },
+  {
+   "description": "Busulfan achieved effective platelet control in cited ET studies.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review restricts its use to patients with limited life expectancy because of concerns about long-term leukemogenic potential."
+  },
+  {
+   "description": "In MAJIC-ET, ruxolitinib did not improve hematological response rates compared with best-available therapy, although symptoms improved.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Randomized study in patients with ET resistant to or intolerant of HC."
+  },
+  {
+   "description": "Interim bomedemstat findings indicated platelet and leucocyte control in the majority of patients while hemoglobin levels were maintained.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Early results also suggested reduced fatigue; molecular data were being collected."
+  },
+  {
+   "description": "A small proportion of patients with JAK2-mutated ET can progress to PV.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Finding from cited literature addressing the ET/PV interface."
+  },
+  {
+   "description": "Prospective data, large registry analyses, and a meta-analysis suggested favorable pregnancy outcomes in patients with MPNs.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Evidence summarized in the review's discussion of fertility and pregnancy."
+  },
+  {
+   "description": "Splanchnic vein thrombosis occurs almost exclusively in JAK2-mutated disease and is often seen despite normal blood counts.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "In patients with normal blood counts, evidence supporting cytoreduction is more limited."
+  },
+  {
+   "description": "Emerging studies generally suggested that DOACs can be used safely in patients with MPN.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Evidence was mainly observational and retrospective, did not permit comparisons among individual DOACs or against vitamin K antagonists, and was potentially confounded by cytoreduction in some reports. A study in splanchnic thrombosis excluded Budd-Chiari syndrome."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": "In MPD-RC 112, involving patients with ET or PV, grade 3/4 adverse events were more frequent with PEG than HC: 46% vs 28%.",
+  "discontinuations": "In the MRC high-risk PT-1 trial, allocated treatment was discontinued more often with anagrelide plus aspirin than with HC plus aspirin.",
+  "related_deaths": null,
+  "notable_adverse_events": [
+   "In the MRC high-risk PT-1 trial, anagrelide plus aspirin was associated with significantly more arterial thrombosis, major hemorrhage, and myelofibrotic transformation than HC plus aspirin.",
+   "HC intolerance can involve skin ulceration, skin cancers, fever, or pneumonitis.",
+   "In EXELS, alternative cytoreductive therapies, which were used more often in older patients, were associated with more acute leukemia than anagrelide: 0.28 vs 0.07 events per 100 patient-years.",
+   "In EXELS, alternative cytoreductive therapies were associated with more other malignancies than anagrelide: 1.29 vs 0.44 events per 100 patient-years.",
+   "Headache, palpitations, and diarrhea were the most common side effects reported in the cited anagrelide studies.",
+   "Anagrelide has important cardiac toxicity and has been linked to increased myelofibrotic transformation; the review states that, unlike HC, it has no potential risk of leukemia, skin cancer, or leg ulceration.",
+   "Interferon toxicities include flu-like symptoms, usually transient and readily managed, as well as autoimmune disease, anxiety, and depression; all of these can emerge after a long latency.",
+   "Alkylating agents can cause therapy-related myelodysplasia or acute myeloid leukemia. Leukemic risk with HC remains theoretical and unsubstantiated.",
+   "Long-term leukemogenic potential is a concern with Busulfan, other alkylating agents, and radioactive phosphorus (32P).",
+   "Among 36 patients with ET or PV treated with busulfan after HC resistance, 3 developed MDS or acute myeloid leukemia."
+  ]
+ },
+ "subgroup_analyses": [
+  "In the cited multicenter survival study, patients diagnosed with ET before 60 years of age had a median survival of 32.7 years.",
+  "JAK2 V617F variant allele frequency of >35%, CALR type 1/1-like, and MPL mutations were identified as additional adverse factors for myelofibrotic transformation.",
+  "Retrospective low-risk ET data associated antiplatelet treatment with fewer thrombotic events in JAK2-mutated disease, but with more bleeding in CALR-mutant disease.",
+  "A subsequent analysis of the MRC high-risk PT-1 trial found that treatment differences in arterial thrombotic events between HC and anagrelide were confined to JAK2-mutated ET.",
+  "Spanish data suggested that CALR-mutated ET was less likely to respond to treatment and more likely to develop drug resistance.",
+  "Studies of PEG suggested a lower likelihood of molecular response in CALR-mutated ET and in patients with additional mutations; the clinical importance of molecular response remains uncertain.",
+  "Preliminary findings suggested that treatment-related allele burden changes with agents such as PEG may differ between JAK2-mutated ET and CALR-mutated, MPL-mutated, or triple-negative disease.",
+  "Triple-negative ET has shown favorable outcomes and a low reported thrombotic rate. Bleeding risk associated with extreme thrombocytosis in this group has not been quantified.",
+  "Available childhood literature suggested that conventional mutational profiles may be absent and that some children have been diagnosed without bone marrow histology."
+ ],
+ "secondary_results": [],
+ "interpretation": "ET encompasses biologically heterogeneous conditions whose clinical course and vascular risk are influenced by driver mutation status. Improved understanding of this diversity has not yet translated into better population-level survival or a newly approved ET treatment in over a decade. Management must address more than blood counts and thrombosis: fatigue, other symptoms, family life, employment, and emotional well-being can substantially affect patients. Cytoreduction remains appropriate for patients at high vascular risk, but achievement of response according to European LeukemiaNet criteria has not correlated with improved outcomes, while the clinical benefit of reductions in mutant allele burden remains unproven. More comprehensive care, clinically meaningful trial endpoints, and better characterization of triple-negative thrombocytosis are central priorities.",
+ "comparison_with_prior_evidence": "The cited intermediate-risk MRC PT-1 trial found no difference in vascular events or progression to myelofibrosis or leukemia between HC plus aspirin and aspirin alone, supporting consensus advice against routine cytoreduction without high-risk features. Its intermediate-risk definition differed from IPSET. In high-risk PT-1, anagrelide plus aspirin produced significantly more arterial thrombosis, major hemorrhage, and myelofibrotic transformation than HC plus aspirin, although venous thromboembolism was less frequent; these findings established HC plus aspirin as the usual first-line approach for high-risk ET. A subsequent analysis restricted the difference in arterial events to JAK2-mutated ET. EXELS broadly supported the high-risk PT-1 findings. ANAHYDRET reported noninferiority between HC and anagrelide in WHO-defined ET, but lacked sufficient power to identify the differences observed in PT-1, where patients also received aspirin. MPD-RC 112 found similar response rates with PEG and HC, with greater reduction of JAK2 V617F allele burden at 24 months but more grade 3/4 adverse events with PEG. In MAJIC-ET, ruxolitinib did not improve hematological response rates over best-available therapy, although symptoms improved. The recommendation for low-dose aspirin in conventionally high-risk ET relies substantially on extrapolation from ECLAP in PV rather than direct ET trial evidence.",
+ "clinical_implications": [
+  "Driver mutation status distinguishes ET subgroups with different disease trajectories and vascular risks, making a uniform interpretation of prognosis and treatment response inappropriate.",
+  "Some triple-negative cases may not be clonal disorders: many lack detectable genomic abnormalities and have favorable outcomes, despite often being treated with cytoreductive therapy.",
+  "Fatigue and other disease-related symptoms can impair work, relationships, and quality of life even when conventional clinical measures appear satisfactory.",
+  "Platelet count does not correlate with thrombotic risk, and achievement of European LeukemiaNet response criteria has not correlated with improved outcomes; count control alone therefore has uncertain value as a treatment endpoint.",
+  "The clinical importance of molecular response remains uncertain, and reductions in mutant allele burden have not been shown to improve clinical outcomes.",
+  "Additional adverse mutations may identify patients with less favorable myelofibrosis-free, leukemia-free, or overall survival and could help identify groups for future disease-modifying approaches.",
+  "Available data suggest that antiplatelet treatment has different benefit–risk profiles across molecular subgroups: retrospective low-risk data associated antiplatelet use with fewer thrombotic events in JAK2-mutated disease but more bleeding in CALR-mutant disease.",
+  "Anemia developing in the setting of HC resistance or intolerance was associated with frequent myelofibrosis and all-cause death, while other intolerance features may require a change in treatment.",
+  "Symptom improvement without superior hematological response in MAJIC-ET suggests that ruxolitinib could have a role for selected patients with refractory symptoms.",
+  "The potential consequences of ET extend across reproductive health, childhood, older age, and frailty, creating care needs beyond antiplatelet and cytoreductive treatment."
+ ],
+ "practice_implications": [
+  "Investigate persistent thrombocytosis greater than 450 × 109/L for ET after excluding reactive causes and considering abnormalities suggestive of another myeloid neoplasm. Histological assessment is required except in the unusual very frail patient with an established driver mutation.",
+  "Consider extensive myeloid gene profiling in triple-negative disease, recognizing that it occasionally identifies noncanonical JAK2 or MPL mutations. Broader molecular or cytogenetic assessment can assist difficult differential diagnoses and prognosis but is not routinely necessary in uncomplicated ET when it would not change management.",
+  "Provide comprehensive cardiovascular risk assessment and follow-up, potentially using telemedicine, alongside access to relevant specialist services. Assess fatigue objectively with standardized scores and address emotional, financial, relationship, and other holistic needs.",
+  "Do not routinely test for acquired von Willebrand syndrome, but consider testing with atypical bleeding or before major surgery or epidural anesthesia when thrombocytosis is uncontrolled. Some experts also advise testing before aspirin in marked thrombocytosis.",
+  "Offer cytoreductive therapy for conventionally high-risk disease defined by age >60 years or previous thromboembolic events. A platelet count of >1500 × 109/L also warrants cytoreduction because of hemorrhagic risk, including in CALR-positive ET.",
+  "For asymptomatic acquired von Willebrand disease, cytoreduction is probably needed only when preparing for surgery. Evidence is insufficient to manage extreme thrombocytosis differently in triple-negative disease.",
+  "Continue aspirin recommendations for low-risk JAK2-mutant disease, with caution when platelet counts are >1000 × 109/L. Aspirin is generally omitted in young patients with mutated CALR who lack cardiovascular risk factors; the authors consider a similar approach likely appropriate for MPL-mutant and triple-negative disease. Aspirin can also relieve erythromelalgia and migraine.",
+  "Careful observation is reasonable for very-low-risk patients without cardiovascular risk factors, while aspirin is recommended during pregnancy. Optimize cardiovascular risk factors across risk groups. In the setting of platelet counts of 1000-1500 × 109/L, cytoreduction alone may be considered instead of aspirin.",
+  "Do not routinely use cytoreduction in patients without high-risk features. It may occasionally be considered for severe symptoms unresponsive to antiplatelet treatment; in that setting, target symptom relief rather than a specific platelet count and preferably document benefit with standardized symptom scores.",
+  "Recommend low-dose aspirin for conventionally high-risk patients. Twice-daily dosing remains largely experimental. In patients >70 years of age, combine aspirin with a proton pump inhibitor for gastric protection. The role of clopidogrel or equivalent agents remains uncertain despite their interchangeable use in practice.",
+  "For high-risk patients receiving cytoreduction, generally aim for a normal platelet count. A less stringent target such as <600 × 109/L may be appropriate when vascular risk is not very high and first-line therapy is incompletely effective or poorly tolerated.",
+  "Continue cytoreduction for CALR-mutated ET in patients aged >60 years, consistent with consensus guidance. The authors would also use cytoreduction for MPL-mutated ET in this age group. For triple-negative disease, review diagnostic certainty and individual risks carefully before deciding on cytoreduction.",
+  "Use HC plus aspirin as first-line therapy for most conventionally high-risk patients. The risk-stratified treatment approach also includes hydroxycarbamide or PEG-IFN as first-line cytoreduction.",
+  "Use recognized HC resistance and intolerance criteria to help identify higher-risk patients and guide treatment adjustment. Skin ulceration, skin cancers, fever, and pneumonitis are intolerance features that may justify changing the therapeutic approach.",
+  "Anagrelide is a useful second-line option, with attention to cardiac toxicity and its association with myelofibrotic transformation. It may be added to HC, and some patients can remain controlled on lower doses of both agents.",
+  "PEG can provide platelet control and is often used in younger patients, but treatment decisions should account for flu-like symptoms, autoimmune disease, anxiety, and depression, including their potential delayed onset.",
+  "Restrict busulfan to patients with limited life expectancy because of concern about long-term leukemogenic potential. Similar concerns require consideration with other alkylating agents and radioactive phosphorus (32P).",
+  "Consider ruxolitinib as a possible option for refractory symptomatic patients who are resistant to or intolerant of HC, while recognizing that MAJIC-ET did not show superior hematological response over best-available therapy.",
+  "When hematocrit rises above <0.45 in the sense of exceeding that target in JAK2-mutated ET without meeting PV criteria, investigate secondary causes of erythrocytosis; assessment may include an erythropoietin level, red cell mass studies, or repeat bone marrow biopsy. Routine venesection is not recommended without evidence of benefit from hematocrit control in ET cohorts.",
+  "Arrange careful expert evaluation for childhood MPN and prospective data collection. For older patients, address comorbidities, polypharmacy, frailty, and functional fitness, including access to occupational and physical therapy in hospital and community settings.",
+  "Discuss contraception, fertility, pregnancy, and menopause explicitly. Estrogen-containing contraception is generally contraindicated. Estrogen-containing hormonal replacement therapy can be used when indicated for most patients, but previous thrombosis or high thrombotic risk requires individualized discussion.",
+  "Use low molecular weight heparin routinely during fertility treatment and throughout the subsequent pregnancy in patients with MPNs. Aspirin is recommended during pregnancy.",
+  "Maintain a process for evaluating arterial and venous thrombosis and conventional cardiovascular risks, including active smoking. Do not perform thrombophilia testing without another indication.",
+  "Manage splanchnic vein thrombosis collaboratively with gastroenterology and/or hepatology. Anticoagulation is indicated but must be balanced against bleeding risk; cytoreduction in patients with normal blood counts is empirical and has less evidence of benefit.",
+  "Vitamin K antagonists may occasionally be combined with aspirin in patients at the highest thrombotic risk, such as those with stent thrombosis. When a patient receives a DOAC, including for atrial fibrillation, the bleeding risk of continuing aspirin is likely to outweigh its benefit.",
+  "Evaluate fatigue as potentially related to comorbidity, psychological factors, ET itself, or treatment adverse effects; assessment and management often require multidisciplinary care."
+ ],
+ "limitations": [
+  "Studies directly examining survival in ET are few and have produced inconsistent comparisons with the general population.",
+  "The effect of current therapy on later transformation, particularly to myelofibrosis, remains uncertain.",
+  "Randomized treatment evidence was largely generated before molecular subclassification, and there are no data establishing that withholding cytoreduction in CALR-mutated patients aged >60 years is safe or beneficial.",
+  "Bleeding risk associated with extreme thrombocytosis in triple-negative disease has not been quantified.",
+  "ANAHYDRET was underpowered to detect the treatment differences identified in PT-1.",
+  "PEG has been studied less extensively in ET than in PV, with only 1 completed phase 3 comparative trial at the time of the review.",
+  "Available DOAC studies were generally observational and retrospective, do not support comparisons between individual DOACs or against vitamin K antagonists, and may be confounded by cytoreductive therapy. The cited splanchnic thrombosis study excluded Budd-Chiari syndrome.",
+  "A transformation-prevention trial would probably require several thousand years of patient observation, while the low frequency of vascular events also makes randomized prospective studies difficult.",
+  "The benefit of reducing mutant allele burden for clinical outcomes remains unproven.",
+  "Evidence supporting cytoreduction for splanchnic vein thrombosis with normal blood counts is limited."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "What platelet-count target best improves outcomes in high-risk ET?",
+  "Does reducing mutant allele burden improve clinically meaningful outcomes, and is its significance different in JAK2-mutated, CALR-mutated, MPL-mutated, and triple-negative disease?",
+  "Which endpoints should define success for cytoreductive and disease-modifying treatments?",
+  "Can available therapies prevent progression to myelofibrosis or leukemia?",
+  "What are the optimal aspirin dose and administration schedule, and which patients might benefit from twice-daily treatment?",
+  "Could DOACs provide better prophylaxis than antiplatelet therapy in selected ET groups?",
+  "Would high-risk patients with JAK2-mutated ET be better protected by a cytoreductive strategy that includes a hematocrit target of <0.45?",
+  "What are the biology, natural history, and treatment requirements of triple-negative thrombocytosis, particularly when there is no molecular evidence of clonality?",
+  "How should bleeding risk from extreme thrombocytosis in triple-negative disease influence treatment?",
+  "How can fatigue be treated effectively when its contributions from disease, treatment, comorbidity, and psychological factors are difficult to separate?",
+  "How should childhood MPN be diagnosed and managed when mutational profiles and clinical behavior may differ from adult disease?"
+ ],
+ "future_directions": [
+  "Develop and implement comprehensive care models that address fatigue, other daily symptoms, and the broader priorities identified by patients, while promoting consistent care standards across settings.",
+  "Focus research on patient concerns such as disease progression and select clinically meaningful endpoints for trials of cytoreductive and disease-modifying therapies.",
+  "Use available prognostic models to help direct novel agents toward patients at greater risk of progression.",
+  "Evaluate molecular response as a possible surrogate endpoint separately across driver mutation subgroups rather than assuming equivalent meaning.",
+  "Continue assessment of ropeginterferon alfa-2b against anagrelide in SURPASS-ET, pelabresib in MANIFEST, and bomedemstat, whose preliminary findings suggest blood-count control and possible fatigue improvement. Vaccination and recombinant antibodies are also at early stages of investigation.",
+  "Continue evaluation of ruxolitinib in RUXO-BEAT.",
+  "Study optimal antiplatelet and anticoagulant strategies, including aspirin administration and dosing and the possible prophylactic role of DOACs, using international collaboration to obtain large, generalizable datasets.",
+  "Collect prospective childhood MPN data and develop international management guidance suited to the possibility that pediatric disease differs from adult disease.",
+  "Clarify the biology and therapeutic needs of triple-negative thrombocytosis as a diagnostic priority.",
+  "Explore whether artificial intelligence platforms integrating digital histological images and molecular data can improve diagnostic objectivity and potentially risk assessment."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "Essential thrombocythemia (ET)",
+   "context": "Central disease reviewed, with emphasis on diagnosis, vascular risk, symptoms, treatment, and progression."
+  },
+  {
+   "name": "myeloproliferative neoplasm (MPN)",
+   "context": "Disease group encompassing ET and related disorders with overlapping diagnostic and management challenges."
+  },
+  {
+   "name": "polycythemia vera (PV)",
+   "context": "Important differential diagnosis, particularly in JAK2-mutated ET, and a source of evidence extrapolated to ET treatment."
+  },
+  {
+   "name": "reactive thrombocytosis",
+   "context": "Must be excluded when evaluating persistent thrombocytosis and diagnosing ET."
+  },
+  {
+   "name": "thrombocytosis",
+   "context": "Persistent elevation prompts assessment for ET; extreme elevations influence bleeding risk and cytoreduction decisions."
+  },
+  {
+   "name": "Iron deficiency",
+   "context": "Listed as a reactive cause of thrombocytosis and illustrated as a factor complicating recognition of PV."
+  },
+  {
+   "name": "Blood loss",
+   "context": "Included among reactive causes of thrombocytosis."
+  },
+  {
+   "name": "Acute bacterial infection",
+   "context": "Included among reactive causes of thrombocytosis."
+  },
+  {
+   "name": "Chronic inflammation",
+   "context": "Included among reactive causes of thrombocytosis."
+  },
+  {
+   "name": "vasculitis",
+   "context": "Given as an inflammatory condition that can produce reactive thrombocytosis."
+  },
+  {
+   "name": "rheumatoid arthritis",
+   "context": "Given as an inflammatory condition that can produce reactive thrombocytosis."
+  },
+  {
+   "name": "chronic infection",
+   "context": "Given as a cause of inflammation-associated reactive thrombocytosis."
+  },
+  {
+   "name": "inflammatory bowel disease",
+   "context": "Given as an inflammatory cause of reactive thrombocytosis."
+  },
+  {
+   "name": "Nonmyeloid malignancies",
+   "context": "Lung and colorectal malignancies are cited as potential causes of reactive thrombocytosis."
+  },
+  {
+   "name": "hyposplenism",
+   "context": "Listed with splenectomy among causes of reactive thrombocytosis."
+  },
+  {
+   "name": "Primary myelofibrosis",
+   "context": "Clonal cause of thrombocytosis that must be distinguished from ET."
+  },
+  {
+   "name": "prefibrotic myelofibrosis",
+   "context": "Early myelofibrosis presentation requiring distinction from ET through clinical and marrow assessment."
+  },
+  {
+   "name": "post-ET myelofibrosis",
+   "context": "Uncommon later progression associated with clinical, marrow, and molecular risk factors."
+  },
+  {
+   "name": "Chronic myeloid leukemia",
+   "context": "Clonal cause of thrombocytosis whose diagnostic criteria must not be met for ET."
+  },
+  {
+   "name": "MPN, not otherwise specified",
+   "context": "Included among clonal myeloid disorders causing thrombocytosis."
+  },
+  {
+   "name": "myelodysplastic syndromes (MDS)",
+   "context": "Differential diagnosis and possible progression outcome; treatment-related disease is also discussed."
+  },
+  {
+   "name": "MDS/MPN overlap syndromes",
+   "context": "Overlap disorders that can resemble ET."
+  },
+  {
+   "name": "MDS/MPN with SF3B1 mutation and thrombocytosis",
+   "context": "Clonal differential illustrated by anemia, erythroid abnormalities, ring sideroblasts, and concurrent mutations."
+  },
+  {
+   "name": "MDS/MPN, not otherwise specified",
+   "context": "Listed among clonal causes of thrombocytosis."
+  },
+  {
+   "name": "MDS with low blasts and isolated 5q deletion",
+   "context": "Listed as a myelodysplastic cause of thrombocytosis."
+  },
+  {
+   "name": "acute myeloid leukemia",
+   "context": "Rare transformation outcome in ET; leukemogenic concerns influence selection of some cytoreductive therapies."
+  },
+  {
+   "name": "thrombosis",
+   "context": "Major ET complication; previous events guide risk classification and indicate cytoreduction."
+  },
+  {
+   "name": "arterial thrombosis",
+   "context": "Vascular outcome increased with anagrelide plus aspirin relative to HC plus aspirin in high-risk PT-1."
+  },
+  {
+   "name": "venous thromboembolism",
+   "context": "Vascular outcome occurring less often with anagrelide plus aspirin than HC plus aspirin in high-risk PT-1."
+  },
+  {
+   "name": "splanchnic vein thrombosis",
+   "context": "Complex thrombotic presentation occurring almost exclusively in JAK2-mutated disease and requiring coordinated specialist care."
+  },
+  {
+   "name": "Budd-Chiari syndrome",
+   "context": "Excluded from a cited study evaluating direct oral anticoagulants in splanchnic thrombosis."
+  },
+  {
+   "name": "stent thrombosis",
+   "context": "Example of a very high-risk setting in which aspirin may sometimes accompany vitamin K antagonists."
+  },
+  {
+   "name": "major hemorrhage",
+   "context": "Important ET complication associated with leukocytosis and high platelet counts, and a comparative treatment outcome."
+  },
+  {
+   "name": "acquired von Willebrand syndrome",
+   "context": "Potential explanation for bleeding with high platelet counts; testing is considered in selected bleeding and procedural settings."
+  },
+  {
+   "name": "headaches",
+   "context": "Possible presenting symptom; severe symptoms refractory to antiplatelet treatment may justify cytoreduction."
+  },
+  {
+   "name": "erythromelalgia",
+   "context": "Microvascular manifestation that may respond to aspirin."
+  },
+  {
+   "name": "migraine",
+   "context": "Symptom for which aspirin may be helpful."
+  },
+  {
+   "name": "fatigue",
+   "context": "Prominent quality-of-life burden and unmet therapeutic need requiring objective assessment and potentially multidisciplinary care."
+  },
+  {
+   "name": "Splenomegaly",
+   "context": "Usually mild when present in ET and associated with greater risk of myelofibrotic progression."
+  },
+  {
+   "name": "leucocytosis",
+   "context": "Associated with vascular complications and myelofibrotic progression and incorporated into prognostic assessment."
+  },
+  {
+   "name": "anemia",
+   "context": "A diagnostic clue to alternative disorders and, during HC treatment, associated with myelofibrosis and mortality."
+  },
+  {
+   "name": "erythrocytosis",
+   "context": "Secondary causes should be investigated when hematocrit rises in JAK2-mutated ET without meeting PV criteria."
+  },
+  {
+   "name": "diabetes",
+   "context": "Cardiovascular risk factor relevant to vascular assessment and management."
+  },
+  {
+   "name": "hypertension",
+   "context": "Cardiovascular risk factor relevant to vascular assessment and management."
+  },
+  {
+   "name": "hypercholesterolemia",
+   "context": "Included among cardiovascular risk factors in the risk-adapted treatment algorithm."
+  },
+  {
+   "name": "obesity",
+   "context": "Included among cardiovascular risk factors in the risk-adapted treatment algorithm."
+  },
+  {
+   "name": "atrial fibrillation",
+   "context": "May independently require a DOAC; concomitant aspirin is likely to add bleeding risk exceeding its benefit."
+  },
+  {
+   "name": "skin ulceration",
+   "context": "HC intolerance feature that can prompt a change in treatment."
+  },
+  {
+   "name": "skin cancers",
+   "context": "HC intolerance concern; anagrelide is described as lacking this potential risk."
+  },
+  {
+   "name": "fever",
+   "context": "Included among HC intolerance features that may require treatment adjustment."
+  },
+  {
+   "name": "pneumonitis",
+   "context": "Included among HC intolerance features that may require treatment adjustment."
+  },
+  {
+   "name": "palpitations",
+   "context": "Common adverse effect reported in studies discussed under anagrelide."
+  },
+  {
+   "name": "diarrhea",
+   "context": "Common adverse effect reported in studies discussed under anagrelide."
+  },
+  {
+   "name": "cardiac toxicity",
+   "context": "Important safety concern with anagrelide."
+  },
+  {
+   "name": "flu-like symptoms",
+   "context": "Interferon toxicity described as generally transient and readily manageable."
+  },
+  {
+   "name": "autoimmune disease",
+   "context": "Potential interferon toxicity that may develop after a long latency."
+  },
+  {
+   "name": "anxiety",
+   "context": "Psychological concern associated with interferon treatment."
+  },
+  {
+   "name": "depression",
+   "context": "Psychological concern associated with interferon treatment."
+  },
+  {
+   "name": "frailty",
+   "context": "Influences diagnostic and treatment decisions and supports access to coordinated care for older or medically complex patients."
+  },
+  {
+   "name": "pregnancy",
+   "context": "Requires dedicated counseling and management; aspirin is recommended, and anticoagulation is discussed in the setting of fertility treatment."
+  },
+  {
+   "name": "menopause",
+   "context": "Requires individualized discussion of symptoms and hormone replacement, particularly in patients with high thrombotic risk."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "aspirin",
+   "mechanism": null,
+   "context": "Risk-adapted antiplatelet therapy with caution in marked thrombocytosis; usually omitted in young CALR-mutated patients without cardiovascular risk factors, recommended in pregnancy, and generally recommended for conventionally high-risk ET."
+  },
+  {
+   "name": "hydroxycarbamide (HC)",
+   "mechanism": null,
+   "context": "First-line cytoreductive option for most high-risk patients, generally with aspirin; resistance and intolerance may require treatment changes."
+  },
+  {
+   "name": "anagrelide",
+   "mechanism": null,
+   "context": "Useful second-line cytoreductive option, sometimes combined with HC; cardiac toxicity and increased myelofibrotic transformation are important concerns."
+  },
+  {
+   "name": "Pegylated interferon alfa (PEG)",
+   "mechanism": null,
+   "context": "Controls platelet counts and is frequently used in younger patients; MPD-RC 112 found similar response rates to HC but more grade 3/4 adverse events."
+  },
+  {
+   "name": "Ropeginterferon alfa-2b (Besremi)",
+   "mechanism": null,
+   "context": "Approved for PV and being investigated for ET, including comparison with anagrelide in SURPASS-ET."
+  },
+  {
+   "name": "Busulfan",
+   "mechanism": null,
+   "context": "Can control platelet counts but is reserved for patients with limited life expectancy because of long-term leukemogenic concerns."
+  },
+  {
+   "name": "alkylating agents",
+   "mechanism": null,
+   "context": "Associated with treatment-related disease and long-term leukemogenic concerns."
+  },
+  {
+   "name": "radioactive phosphorus (32P)",
+   "mechanism": null,
+   "context": "Long-term leukemogenic potential must be considered when evaluating this treatment."
+  },
+  {
+   "name": "ruxolitinib",
+   "mechanism": "Inhibits JAK 1 and 2.",
+   "context": "MAJIC-ET showed no superior hematological response over best-available therapy, although symptom improvement suggests a possible role in refractory symptomatic patients."
+  },
+  {
+   "name": "pelabresib",
+   "mechanism": "Inhibits bromodomain activity.",
+   "context": "Investigational ET treatment in MANIFEST, without available results at the time of the review."
+  },
+  {
+   "name": "bomedemstat",
+   "mechanism": "Inhibits LSD1.",
+   "context": "Interim findings suggest platelet and leucocyte control in most patients, maintained hemoglobin, and possible improvement in fatigue."
+  },
+  {
+   "name": "clopidogrel",
+   "mechanism": null,
+   "context": "Sometimes substituted for aspirin, although its role in ET remains uncertain."
+  },
+  {
+   "name": "proton pump inhibitor",
+   "mechanism": null,
+   "context": "Recommended alongside aspirin for gastric protection in patients aged >70 years."
+  },
+  {
+   "name": "Estrogen-containing contraception",
+   "mechanism": null,
+   "context": "Generally contraindicated in ET."
+  },
+  {
+   "name": "hormonal replacement therapy",
+   "mechanism": null,
+   "context": "May include estrogen for most patients when indicated, with individualized discussion for prior thrombosis or high thrombotic risk."
+  },
+  {
+   "name": "estrogen",
+   "mechanism": null,
+   "context": "Exposure differs across contraception, menopause treatment, and fertility therapy, requiring attention to thrombotic risk."
+  },
+  {
+   "name": "low molecular weight heparin",
+   "mechanism": null,
+   "context": "Routine use is recommended during fertility therapy and the subsequent pregnancy in patients with MPNs."
+  },
+  {
+   "name": "vitamin K antagonists",
+   "mechanism": null,
+   "context": "Established anticoagulant treatment that may sometimes be combined with aspirin in the highest-risk settings."
+  },
+  {
+   "name": "direct oral anticoagulants (DOACs)",
+   "mechanism": null,
+   "context": "Observational evidence generally suggests safe use in MPN, but comparisons with individual agents or vitamin K antagonists remain unsupported."
+  },
+  {
+   "name": "cytoreductive therapy",
+   "mechanism": null,
+   "context": "Used for high vascular risk, extreme thrombocytosis, and selected refractory symptoms; routine use without high-risk factors is not recommended."
+  },
+  {
+   "name": "antiplatelet therapy",
+   "mechanism": null,
+   "context": "Applied according to thrombotic risk, mutation status, platelet count, and microvascular symptoms."
+  },
+  {
+   "name": "Anticoagulation",
+   "mechanism": null,
+   "context": "Indicated for splanchnic vein thrombosis, with treatment balanced against bleeding risk."
+  },
+  {
+   "name": "venesect",
+   "mechanism": null,
+   "context": "Used by some teams for rising hematocrit in JAK2-mutated ET but not routinely recommended without evidence of benefit in ET cohorts."
+  },
+  {
+   "name": "vaccination",
+   "mechanism": null,
+   "context": "Mentioned as an early-stage investigational treatment strategy."
+  },
+  {
+   "name": "recombinant antibodies",
+   "mechanism": null,
+   "context": "Mentioned as an early-stage investigational treatment strategy."
+  },
+  {
+   "name": "occupational and physical therapy",
+   "mechanism": null,
+   "context": "Supportive services relevant to older patients with frailty and complex comorbidities."
+  },
+  {
+   "name": "fertility treatments",
+   "mechanism": null,
+   "context": "Typically involve higher estrogen doses and warrant anticoagulant prophylaxis as described for MPN patients."
+  },
+  {
+   "name": "Splenectomy",
+   "mechanism": null,
+   "context": "Listed as a potential cause of reactive thrombocytosis."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "JAK2",
+   "role": "Diagnostic and treatment-stratifying marker",
+   "context": "Canonical ET driver gene; expanded profiling can occasionally identify noncanonical mutations."
+  },
+  {
+   "name": "JAK2 V617F",
+   "role": "Diagnostic and prognostic marker; molecular response measure",
+   "context": "Associated with increased vascular risk; variant allele frequency of >35% is an adverse factor for myelofibrotic progression."
+  },
+  {
+   "name": "CALR",
+   "role": "Diagnostic, prognostic, and treatment-stratifying marker",
+   "context": "Canonical driver gene; mutation status informs antiplatelet decisions and may influence treatment response."
+  },
+  {
+   "name": "CALR type 1/1-like",
+   "role": "Prognostic marker",
+   "context": "Associated with greater risk of myelofibrotic transformation."
+  },
+  {
+   "name": "type 2/2-like",
+   "role": "Molecular subtype marker",
+   "context": "Accounts for the remaining CALR mutation group after type 1/1-like variants."
+  },
+  {
+   "name": "MPL",
+   "role": "Diagnostic, prognostic, and treatment-stratifying marker",
+   "context": "Canonical driver gene associated with adverse myelofibrotic transformation risk; noncanonical variants may be found by expanded profiling."
+  },
+  {
+   "name": "triple negative",
+   "role": "Diagnostic and prognostic molecular status",
+   "context": "Absence of canonical driver mutations; histological diagnosis is mandatory, outcomes are often favorable, and some cases may not be clonal."
+  },
+  {
+   "name": "BCR::ABL1",
+   "role": "Differential diagnostic marker",
+   "context": "ET criteria require that diagnostic criteria for BCR::ABL1-positive CML are not fulfilled."
+  },
+  {
+   "name": "SH2B3",
+   "role": "Prognostic marker",
+   "context": "Included among additional mutations associated with less favorable myelofibrosis-free, leukemia-free, or overall survival."
+  },
+  {
+   "name": "IDH2",
+   "role": "Prognostic marker",
+   "context": "Included among additional mutations associated with adverse disease outcomes."
+  },
+  {
+   "name": "SF3B1",
+   "role": "Diagnostic and prognostic marker",
+   "context": "Defines a thrombocytosis-associated MDS/MPN entity and is included among adverse mutations in ET risk assessment."
+  },
+  {
+   "name": "U2AF1",
+   "role": "Prognostic marker",
+   "context": "Adverse mutation included in MIPSS-ET."
+  },
+  {
+   "name": "EZH2",
+   "role": "Prognostic marker",
+   "context": "Included among additional mutations associated with adverse disease outcomes."
+  },
+  {
+   "name": "TP53",
+   "role": "Prognostic marker",
+   "context": "Associated with leukemic transformation and included among adverse mutations in MIPSS-ET."
+  },
+  {
+   "name": "SRSF2",
+   "role": "Prognostic marker",
+   "context": "Included among adverse mutations used in MIPSS-ET."
+  },
+  {
+   "name": "5q deletion",
+   "role": "Diagnostic marker",
+   "context": "Isolated deletion is part of the named MDS entity listed among causes of thrombocytosis."
+  },
+  {
+   "name": "platelet count",
+   "role": "Diagnostic, bleeding-risk, and treatment-monitoring measure",
+   "context": "Used in ET diagnostic criteria and cytoreduction decisions, but does not correlate with thrombotic event risk."
+  },
+  {
+   "name": "white blood cell count",
+   "role": "Prognostic and risk-stratification measure",
+   "context": "Elevated values are associated with vascular complications and myelofibrotic progression and contribute to prognostic models."
+  },
+  {
+   "name": "hemoglobin",
+   "role": "Diagnostic and prognostic measure",
+   "context": "Lower levels are associated with myelofibrotic progression; anemia also helps distinguish some ET mimics."
+  },
+  {
+   "name": "hematocrit",
+   "role": "Diagnostic and potential treatment-target measure",
+   "context": "A rise in JAK2-mutated ET warrants evaluation, but routine control to <0.45 has no demonstrated benefit in ET cohorts."
+  },
+  {
+   "name": "bone marrow reticulin",
+   "role": "Diagnostic and prognostic measure",
+   "context": "Used to distinguish marrow disease patterns and associated with vascular risk and myelofibrotic progression."
+  },
+  {
+   "name": "erythropoietin",
+   "role": "Differential diagnostic measure",
+   "context": "Measurement may be considered when evaluating rising hematocrit and possible secondary erythrocytosis."
+  },
+  {
+   "name": "mutant allele burden",
+   "role": "Investigational response and surrogate endpoint",
+   "context": "Proposed for therapeutic trials, although its relationship to improved clinical outcomes remains unproven."
+  },
+  {
+   "name": "CD68R",
+   "role": "Histological marker",
+   "context": "Illustrates increased macrophage activity in the reactive thrombocytosis example."
+  },
+  {
+   "name": "CD61",
+   "role": "Histological marker",
+   "context": "Appears in the marrow illustration of iron-deficient PV."
+  },
+  {
+   "name": "Alpha-Hb",
+   "role": "Histological marker",
+   "context": "Appears in the marrow illustration of MDS/MPN with SF3B1 mutation and thrombocytosis."
+  },
+  {
+   "name": "ring sideroblasts",
+   "role": "Morphological diagnostic finding",
+   "context": "The illustrated MDS/MPN case had >15% ring sideroblasts on marrow aspirate."
+  },
+  {
+   "name": "iron stores",
+   "role": "Differential diagnostic measure",
+   "context": "Normal stores are required alongside exclusion of reactive causes in BSH criterion A4."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "WHO fifth edition",
+   "description": "ET diagnostic framework incorporating platelet count, marrow morphology, exclusion of alternative myeloid neoplasms, and molecular or minor criteria."
+  },
+  {
+   "name": "ICC 2022",
+   "description": "ET diagnostic framework incorporating platelet count, characteristic megakaryocytes, exclusion of other myeloid neoplasms, and molecular or minor criteria."
+  },
+  {
+   "name": "BSH (2014 modification of 2010 criteria)",
+   "description": "ET criteria designated A1-A5; diagnosis requires A1-A3 or A1 + A3-A5."
+  },
+  {
+   "name": "international prognostic scores for thrombosis in essential thrombocythemia (IPSET)",
+   "description": "Original and revised thrombosis risk scores discussed for vascular risk assessment and long-term outcomes."
+  },
+  {
+   "name": "IPSET (revised)",
+   "description": "Classifies patients as very low, low, intermediate, or high risk using thrombosis history, age, and JAK2 mutation status."
+  },
+  {
+   "name": "MIPSS-ET",
+   "description": "Uses adverse mutations, age, male sex, and WBC; total scores of 0 to 1 indicate low risk, 2 to 5 intermediate risk, and ≥6 high risk."
+  },
+  {
+   "name": "MPN personalized risk calculator",
+   "description": "Combines genomic information with age, Hb, WBC, plts, sex, prior thrombosis, and splenomegaly to generate individualized predictions."
+  },
+  {
+   "name": "European LeukemiaNet criteria",
+   "description": "Response criteria whose achievement has not correlated with better outcomes in ET."
+  },
+  {
+   "name": "Consensus criteria for HC resistance and/or intolerance",
+   "description": "Identify patients with higher-risk disease and intolerance features that can prompt treatment adjustment."
+  },
+  {
+   "name": "WHO classification",
+   "description": "Provides marrow fibrosis grading used in the illustrated PV and prefibrotic primary myelofibrosis cases."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Essential thrombocythemia: challenges in clinical practice and future prospects",
+   "content": "Essential thrombocythemia (ET) was initially characterized in 1934. Subsequent work has clarified its molecular basis and helped identify patients more susceptible to progression or vascular complications. Nevertheless, more than a decade has passed without approval of a new ET treatment. Understanding is expanding regarding disease heterogeneity, much of which reflects driver mutation status, and the burden of symptoms such as fatigue. This review addresses practical diagnosis and management, difficult clinical situations, comprehensive care, emerging treatments, and approaches to evaluating those treatments."
+  },
+  {
+   "heading": "Introduction",
+   "content": "ET is a classical Philadelphia-negative myeloproliferative neoplasm (MPN), originally described by Epstein and Goedel. Its annual incidence resembles that of polycythemia vera (PV), at ~1.5 to 2.0 cases per 100 000 of the population. Cancer registry findings suggest that incidence may be rising, without an accompanying improvement in survival. Median age at presentation is 60 to 70 years, with a smaller additional peak among women of reproductive age. ET can arise at any age but is uncommon in children. It is frequently detected incidentally in an otherwise healthy, asymptomatic individual, although thrombosis or hemorrhage can lead to diagnosis. Diagnostic and therapeutic approaches have changed little during the past decade, despite greater recognition of disease heterogeneity and its effects on patients. Another review in the series addresses MPN mutations and pathogenesis. Grinfeld et al showed that ET largely encompasses genomically distinct entities with different clinical trajectories. The patient-focused landmark studies challenged clinicians’ understanding of disease burden, treatment effects, and complications. They identified consequences for family relationships, employment, and quality of life, particularly the substantial burden of fatigue. These findings support reconsideration of treatment strategies and care delivery."
+  },
+  {
+   "heading": "Diagnosis",
+   "content": "Evaluation for ET is appropriate when thrombocytosis persists at greater than 450 × 109/L after reactive causes have been excluded and no other abnormalities indicate a different myeloid neoplasm. Many patients have no symptoms at diagnosis. Less frequent presentations include headache, microvascular disturbances such as erythromelalgia, constitutional symptoms, thrombosis, or hemorrhage. When splenomegaly occurs, enlargement is generally mild, at <5 cm. Table 1 outlines reactive and clonal causes of thrombocytosis. Table 2 compares ET diagnostic criteria from the recently revised International Consensus Classification, the World Health Organization, and the British Society for Haematology. Driver mutations in JAK2, CALR, or MPL occur in most patients, accounting for 85%-90% of ET. JAK2 V617F is found in 50%-60%, CALR in 25%-30%, and MPL in ~5%. Among CALR mutations, just over half are type 1/1-like, with the remainder classified as type 2/2-like. The remaining 10% to 15% lack a canonical driver mutation and are termed triple negative. Histological confirmation is mandatory in this group, although interpretation can be difficult; it is also required in other patients apart from rare, very frail individuals with an established driver mutation. Broad next-generation sequencing panels of myeloid genes may be considered in triple-negative disease and occasionally detect noncanonical JAK2 or MPL mutations. However, many such patients have no identifiable genomic abnormality and experience favorable outcomes, suggesting that at least some do not have a clonal disorder. Other difficult distinctions include JAK2 V617F ET versus PV, ET versus myelodysplastic syndromes (MDS) or MDS/MPN overlap disorders, and ET versus prefibrotic myelofibrosis. Selected examples appear in Figure 1. Broader molecular and/or cytogenetic assessment sometimes helps distinguish ET from other myeloid diseases and provides prognostic information. It is not essential for most patients with uncomplicated disease, because it does not change management recommendations. Artificial intelligence platforms integrating many thousands of digital images and dimensions may eventually support diagnosis and possibly risk assessment by combining less subjective tissue analysis with molecular findings."
+  },
+  {
+   "heading": "Prognosis",
+   "content": "Relatively few studies have directly examined ET survival, and their comparisons with the general population have been inconsistent. A recent multicenter study reported median survival of 19.8 years, increasing to 32.7 years for patients diagnosed before 60 years of age; survival remained inferior to that of an age- and sex-matched population. Recent US registry findings suggest no improvement in prognosis over recent years. A multicenter cohort included 444 patients with MPN, of whom 318 had ET diagnosed before 26 years of age, and had a median follow-up of 9.7 years. Using either the original or revised international prognostic scores for thrombosis in essential thrombocythemia (IPSET), high-risk patients had a reported available median-free survival of 28.5 years. Although clinical risk assessment emphasizes vascular complications, patients are also concerned about less frequent late events such as myelofibrotic transformation. The uncertain effect of treatment on these events constitutes an unmet need. The cumulative risk of post-ET myelofibrosis is <10%. In the entire young-patient cohort, the reported occurrence was 7.5%, with a 5 year rate of 1.89% in ET; transformation was more frequent with splenomegaly. Risk also increases with older age, higher white blood cell counts, lower hemoglobin, and greater bone marrow reticulin at diagnosis. Evolution to myelodysplasia or acute myeloid leukemia is uncommon, with cumulative incidence <5%. Alkylating agents can cause therapy-related disease; for hydroxycarbamide (HC), this remains a theoretical risk that has not been substantiated. Additional adverse predictors of myelofibrotic transformation include JAK2 V617F variant allele frequency of >35%, CALR type 1/1-like, and MPL mutations. Comprehensive genomic studies found that more than half of patients had only a JAK2, CALR, or MPL mutation, whereas a minority had additional recurrent genomic abnormalities. Additional mutations in SH2B3, IDH2, SF3B1, U2AF1, EZH2, and TP53 were associated with worse myelofibrosis-free, leukemia-free, or overall survival. Other studies linked spliceosome mutations to poorer overall and myelofibrosis-free survival and identified TP53 mutations as predictors of leukemic transformation. The MutationEnhanced International Prognostic Systems for ET model combines molecular variables with clinical factors. An alternative model uses comprehensive genomic and clinical information in multivariable, multistate analyses to estimate an individual patient’s transformation and survival risks. This work illustrates possible biological drivers of transformation and the benign behavior of triple-negative ET. Table 3 summarizes current risk-stratification systems."
+  },
+  {
+   "heading": "Thrombotic and hemorrhagic risk stratification",
+   "content": "Age >60 years and previous thromboembolism consistently predict subsequent thrombosis. Patients with either feature have traditionally been classified as high risk and offered platelet-lowering cytoreduction. JAK2 V617F independently increases vascular risk and is incorporated into the revised IPSET score. Other reported thrombotic risk factors include diabetes, hypertension, cigarette smoking, leucocytosis, and bone marrow reticulin at diagnosis, but these generally do not determine treatment on their own. Major hemorrhage has been linked to leucocytosis and, more strongly, to high platelet counts, potentially reflecting acquired von Willebrand syndrome. Routine testing for this syndrome is not recommended. Testing should, however, be considered with atypical bleeding or before major surgery or epidural anesthesia when thrombocytosis is uncontrolled. Some experts also advise testing before starting aspirin in patients with marked thrombocytosis."
+  },
+  {
+   "heading": "Management",
+   "content": "ET can shorten life expectancy and affect employment, family planning, and the energy needed for a desired lifestyle. Comprehensive care should encompass full cardiovascular risk evaluation and monitoring, potentially using telemedicine. Patients should have access to relevant specialist services, including fertility, pregnancy and menopause care, support for frailty or complex medical needs, dermatology, endocrinology, nutrition, and health psychology. Difficult symptoms, particularly fatigue, require management and objective assessment with standardized scores. Figure 2 describes a comprehensive-care model incorporating accurate diagnosis, prognostic assessment, cardiovascular and frailty assessment, and symptom review. Specialist support includes Cardio-Oncology, Dermatology/Hepatology, Endocrine/Fertility/Obstetrics, Teenage/Young adult services, and complex elderly care. The model also includes holistic needs assessment, patient advocacy, research participation, symptom management, and support for emotional, financial, and relationship effects."
+  },
+  {
+   "heading": "Risk-stratified antiplatelet and cytoreductive therapy",
+   "content": "Treatment selection follows vascular risk. Age >60 years and previous vascular events consistently identify high thrombotic risk, while IPSET offers additional discrimination. A platelet count of >1500 × 109/L also warrants cytoreduction because of hemorrhagic risk. In asymptomatic acquired von Willebrand disease, cytoreduction is probably needed only when preparing for surgery. A recent consensus statement for CALR-positive ET continues to recommend cytoreduction when platelet counts exceed >1500 × 109/L. Bleeding risk associated with extreme thrombocytosis in triple-negative disease has not been quantified. These patients are not currently managed as a separate category because more evidence is required. Recent Spanish data suggested that CALR-mutated ET responds less readily to treatment and develops drug resistance more often."
+  },
+  {
+   "heading": "Low risk",
+   "content": "Patients without the high-risk features of age or previous vascular events can belong to the IPSET very-low- or low-risk categories, depending on JAK2 status. Retrospective low-risk data associated antiplatelet therapy with fewer thrombotic events in JAK2-mutated disease but more bleeding in CALR-mutant disease. Aspirin remains recommended for JAK2-mutant ET, with caution when platelet counts are >1000 × 109/L. Young patients with mutated CALR and no cardiovascular risk factors now usually do not receive aspirin; comparable advice would probably be appropriate for MPL-mutant and triple-negative disease. Aspirin may also relieve erythromelalgia and migraine. The intermediate-risk Medical Research Council (MRC) Primary Thrombocythaemia 1 (PT-1) trial randomized patients aged 40 to 59 years without high-risk features to HC plus aspirin or aspirin alone. It found no difference in vascular-event incidence or progression to myelofibrosis or leukemia. Its definition of intermediate risk differed from IPSET. International consensus therefore does not recommend routine cytoreduction for patients without high-risk factors. Cytoreduction may occasionally be considered for severe symptoms, such as headaches, that persist despite antiplatelet treatment. In that setting, symptom relief rather than a specified platelet count is a reasonable target, preferably evaluated objectively using standardized symptom scores."
+  },
+  {
+   "heading": "Figure 1. Example cases in the differential diagnosis of ET.",
+   "content": "Case A illustrates triple-negative ET in a 40-year-old female with thrombocythemia and no detected mutations. The marrow is normocellular, with mildly increased megakaryocytes, occasional loose clusters, and a subset of larger cells with hypersegmented nuclei, without fibrosis. Reactive thrombocytosis must be excluded to satisfy diagnostic criteria. Case B describes reactive thrombocytosis in a 24-year-old female with platelets of 480 × 109/L. Her marrow is normocellular without increased megakaryocytes. A few large megakaryocytes have hypersegmented nuclei, but most have normal morphology. CD68R staining indicates increased macrophage activity. Case C concerns iron-deficient PV in a 30-year-old female with thrombocytosis, normal hemoglobin, and iron deficiency. Hypercellularity, megakaryocyte clustering and pleomorphism, and WHO classification–based grade-1 fibrosis support iron-deficient PV rather than ET. Case D illustrates MDS/MPN with SF3B1 mutation and thrombocytosis in a 80-year-old female with anemia and thrombocythemia. The marrow is hypercellular, with erythroid hyperplasia, dyserythropoiesis, and expanded megakaryopoiesis. Megakaryocytes have MPN-like morphology, the aspirate contains >15% ring sideroblasts, and JAK2 V617F and SF3B1 mutations are present. Case E describes prefibrotic primary myelofibrosis in a 70-year-old female with leucocytosis, thrombocytosis, and JAK2 V617F positivity. Marrow hypercellularity accompanies increased granulopoiesis and megakaryopoiesis. Megakaryocytes cluster and include cells with hyperchromatic, hyperlobated nuclei and others with bulbous or cloud-like nuclei. Reticulin fibrosis is WHO classification–based grade 1."
+  },
+  {
+   "heading": "High risk",
+   "content": "Patients conventionally considered high risk because of age and/or vascular history may fall into either the intermediate- or high-risk IPSET categories. Low-dose aspirin is recommended for all such patients, largely by extrapolating the ECLAP findings in PV. Studies are examining twice-daily aspirin, particularly in high-risk or JAK2-mutant disease, but this approach remains largely experimental. For patients >70 years of age, aspirin should be accompanied by a proton pump inhibitor for gastric protection. The role of clopidogrel or equivalent drugs remains uncertain, although they are often substituted interchangeably. A randomized trial demonstrated fewer thrombotic events with HC than with no cytoreductive treatment in high-risk patients, establishing the rationale for platelet reduction in this setting. The optimal platelet target is unknown: platelet count does not correlate with thrombosis risk, and achieving a European LeukemiaNet response has not correlated with better outcomes. Treatment usually aims for a normal platelet count, but a less stringent target, such as <600 × 109/L, may suit patients without very high vascular risk when first-line treatment is incompletely tolerated or effective. For IPSET intermediate-risk patients with CALR-mutated ET aged >60 years, consensus guidance still recommends cytoreduction because randomized evidence from before molecular subclassification does not establish that withholding it would be safe or beneficial. The authors would also use cytoreduction for MPL-mutated ET in those aged >60 years. In triple-negative disease, which has been associated with low thrombosis rates, decisions require careful review of diagnostic certainty and individual risk factors. The MRC high-risk PT-1 trial compared HC plus low-dose aspirin with anagrelide plus low-dose aspirin. The anagrelide combination more often led to the composite endpoint of arterial thrombosis, venous thrombosis, or major hemorrhage, and more often resulted in treatment discontinuation. Compared with HC plus aspirin, anagrelide plus aspirin significantly increased arterial thrombosis, major hemorrhage, and myelofibrotic transformation, while reducing venous thromboembolism. These findings established HC plus aspirin as first-line treatment for most high-risk ET. A later analysis found that between-treatment differences in arterial thrombosis were confined to JAK2-mutated ET. HC rarely fails to provide at least some blood-count control, but toxicity or resistance may emerge over time. Consensus resistance/intolerance criteria identify patients with higher-risk disease. Anemia, in particular, was associated with frequent myelofibrosis and all-cause death. Skin ulceration, skin cancers, fever, and pneumonitis are intolerance features that may require a change in treatment. The phase IV EXELS study, involving >3700 patients with ET, supported the high-risk PT-1 findings. Alternative cytoreductive therapies, used more often in older patients, were associated with more acute leukemia than anagrelide, at 0.28 vs 0.07 events per 100 patient-years, and more other malignancies, at 1.29 vs 0.44 events per 100 patient-years. ANAHYDRET reported noninferiority between HC and anagrelide in strictly World Health Organization-defined ET, but lacked power to detect the differences seen in PT-1, where aspirin was also administered. Common adverse effects in these studies included headache, palpitations, and diarrhea. Anagrelide is useful as second-line therapy but has important cardiac toxicity and has been linked to greater myelofibrotic transformation. Unlike HC, it carries no potential risk of leukemia, skin cancer, or leg ulceration. Anagrelide is often added to HC when treatment is initiated, and some patients remain controlled on reduced doses of both. Combination treatment was used in 9.5% of EXELS participants, with benefits also documented in other case series. Pegylated interferon alfa (PEG) can control platelets effectively and is often selected for younger patients, although adverse effects may be more troublesome than with HC. Evidence in ET is less extensive than in PV. The only completed phase 3 comparison, MPD-RC 112, included 168 patients with ET or PV treated with PEG or HC for a median of 81.0 weeks. Response rates were similar, but PEG produced a larger reduction in JAK2 V617F allele burden at 24 months. Thrombosis and progression were uncommon in both groups. Grade 3/4 adverse events were more frequent with PEG, at 46% vs 28%. Other studies also support PEG efficacy in ET. Important interferon toxicities include usually transient and readily managed flu-like symptoms, as well as autoimmune disease, anxiety, and depression; these latter concerns may develop after a long latency. The clinical significance of molecular response remains uncertain. Response appears less likely in CALR-mutated ET and in patients with additional mutations. Ropeginterferon alfa-2b (Besremi) is approved for PV and is under investigation in ET. Busulfan can provide effective platelet control but is restricted to patients with limited life expectancy because of concern about long-term leukemogenicity. Similar concerns apply to other alkylating agents and radioactive phosphorus (32P). In a cohort of 36 patients with ET or PV given busulfan after HC resistance, 3 developed MDS or acute myeloid leukemia. Ruxolitinib, a JAK 1 and 2 inhibitor, has been studied in HC-resistant or HC-intolerant ET. In the randomized MAJIC-ET study, it did not improve hematological response rates over best-available therapy, although symptoms improved. It could therefore be considered for refractory symptomatic patients. RUXO-BEAT remains ongoing."
+  },
+  {
+   "heading": "Figure 3. Antiplatelet and cytoreductive therapy stratified according to revised IPSET score.",
+   "content": "The management pathway combines revised IPSET categories with cardiovascular risk, symptoms, genotype, and platelet count. Careful observation is reasonable for very-low-risk patients without cardiovascular risk, while aspirin is recommended during pregnancy. Cardiovascular risk factors comprise active smoking, diabetes, hypertension, hypercholesterolemia, and obesity, and should be optimized. Low-dose aspirin is included in relevant risk pathways, with caution at platelet counts >1000 × 109/L; cytoreduction alone may be considered when counts are 1000-1500 × 109/L. Cytoreduction is indicated for platelets >1500 × 109/L or refractory symptoms, whereas pathways without these additional factors may omit cytoreduction. For intermediate-risk CALR/MPL-mutant disease, hydroxycarbamide/PEG-IFN are first-line cytoreductive options. Triple-negative disease requires careful diagnostic reassessment and individualized risk evaluation before deciding on cytoreduction. High-risk treatment includes low-dose aspirin and cytoreduction with hydroxycarbamide/PEG-IFN as first-line options."
+  },
+  {
+   "heading": "Unmet needs in treatment, and novel agents",
+   "content": "No new ET treatment has been approved in over a decade, despite clear opportunities to improve therapy. Defining treatment success is a major challenge. A trial using reduced transformation risk as its primary endpoint would probably require several thousand years of patient observation, although this outcome matters greatly to patients. Platelet control alone may not be a sufficiently meaningful objective. Reduction in mutant allele burden could serve as a surrogate endpoint, but improvement in clinical outcomes from this change remains unproven. Preliminary findings suggest that PEG-associated allele-burden changes in JAK2-mutated ET may differ from those in CALR-mutated, MPL-mutated, or triple-negative disease, so this endpoint may require separate validation in each subgroup. Better symptom control, especially relief of fatigue, is another major unmet need. There are currently 3 trials of novel pharmacological treatments in ET. Results are not yet available for SURPASS-ET, which compares ropeginterferon alfa-2b with anagrelide, or MANIFEST, which evaluates the bromodomain inhibitor pelabresib. Interim findings with the LSD1 inhibitor bomedemstat indicate platelet and leucocyte control in the majority of patients while maintaining hemoglobin. Early observations also suggest reduced fatigue, and molecular results are being collected. Vaccination and recombinant antibodies are additional strategies at early stages of investigation."
+  },
+  {
+   "heading": "Challenging scenarios",
+   "content": "The review considers diagnostic and therapeutic difficulties at the PV/ET boundary, care in childhood and advanced age, reproductive and menopausal issues, and thrombosis management beyond antiplatelet and cytoreductive treatment."
+  },
+  {
+   "heading": "The PV/ET interface",
+   "content": "A small proportion of JAK2-mutated ET progresses to PV, and distinguishing these disorders can be difficult. One unresolved question is whether hematocrit should be lowered to <0.45 when it exceeds that level without meeting PV criteria. This situation should prompt assessment for secondary erythrocytosis, potentially including erythropoietin measurement, red cell mass studies, or repeat bone marrow biopsy. Some teams use venesection, but routine use is not recommended because ET cohort data have not shown a benefit from hematocrit control. Whether high-vascular-risk patients with JAK2-mutated ET would gain additional protection from cytoreduction incorporating a hematocrit target of <0.45 remains uncertain."
+  },
+  {
+   "heading": "Care at the extremes of life",
+   "content": "Although patients with ET are typically >50 years of age, the condition occurs in children and has a peak among young women. Childhood presentations require careful assessment. Published reports suggest that conventional mutation patterns are not always present and that some children receive a diagnosis without bone marrow histology. All childhood MPN warrant expert evaluation and prospective data collection. International management guidance is needed because pediatric disease may behave very differently from adult disease. Many other patients are in or beyond their eighth decade. Their care requires attention to maintaining fitness and access to services addressing complex comorbidity, polypharmacy, and frailty, including occupational and physical therapy in hospital and community settings."
+  },
+  {
+   "heading": "Contraception, fertility, pregnancy, and menopause",
+   "content": "Reproductive and menopausal concerns should be specifically discussed with patients who have childbearing potential. Estrogen-containing contraception is generally contraindicated. Menopausal hormone treatment uses lower doses, and most patients may receive hormonal replacement therapy including estrogen when indicated. Prior thrombosis or high thrombotic risk requires individualized discussion. Fertility treatment generally entails higher estrogen doses; routine low molecular weight heparin is recommended during fertility therapy and throughout a subsequent pregnancy in patients with MPNs. Prospective studies, large registry analyses, and a meta-analysis suggest favorable pregnancy outcomes. Detailed pregnancy-management guidance is addressed elsewhere."
+  },
+  {
+   "heading": "Thrombosis management beyond antiplatelet and cytoreductive therapy",
+   "content": "Preventing and treating arterial and venous thrombosis are central to ET care. Clinicians should systematically assess these complications and conventional cardiovascular risks; continued smoking, for example, indicates incomplete risk management. Additional considerations include thrombophilia testing, novel oral anticoagulants, treatment combinations, perioperative care, and complex thrombosis, particularly splanchnic vein thrombosis. Thrombophilia testing is not recommended without another indication. Splanchnic vein thrombosis occurs almost exclusively in JAK2-mutated disease and is best managed jointly with gastroenterology and/or hepatology. Although thrombosis usually indicates cytoreduction in ET, splanchnic thrombosis often occurs with normal blood counts. Cytoreduction in this setting is empirical, with less evidence of benefit. Anticoagulation is indicated but must be weighed against bleeding risk. Vitamin K antagonists remain a mainstay and may sometimes be combined with aspirin in the highest-risk patients, such as after stent thrombosis. Emerging MPN evidence generally suggests that direct oral anticoagulants (DOACs) can be used safely. This includes a splanchnic thrombosis study that excluded Budd-Chiari syndrome. However, available studies have generally been observational and retrospective, do not permit comparisons among DOACs or against vitamin K antagonists, and may be confounded by cytoreductive treatment. Some patients receive DOACs for atrial fibrillation. In that setting, the bleeding risk of continuing aspirin is likely to outweigh its benefit."
+  },
+  {
+   "heading": "Future priorities and conclusions",
+   "content": "Improving quality of life requires comprehensive care models that address patient needs, particularly fatigue and other symptoms causing daily morbidity. Determining whether fatigue reflects comorbidity, psychological factors, ET itself, or treatment toxicity is difficult, and management often requires multidisciplinary input. Research should continue to address patient priorities such as progression and consistent care standards across healthcare settings. Clinical trials still need clinically meaningful endpoints for cytoreductive and disease-modifying treatments. Existing prognostic models could help direct novel therapies toward patients at greater risk of progression. Increasing recognition of heterogeneous vascular risk raises questions about optimal aspirin dosing and administration, and whether DOACs could prevent events more effectively than antiplatelets in selected groups. Low event rates make randomized prospective evaluation difficult, frequently necessitating international collaboration to assemble large, generalizable datasets. Better definition of the biology, natural history, and treatment needs of triple-negative thrombocytosis remains an important diagnostic priority. Many affected patients currently receive cytoreduction despite lacking molecular evidence of a clonal disorder."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

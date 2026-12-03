@@ -1,0 +1,1243 @@
+{
+ "title": "Myeloproliferative Neoplasms",
+ "authors": [
+  "Nicolaus Kröger",
+  "Donal P. McLornan",
+  "Yves Chalandon"
+ ],
+ "journal": null,
+ "year": 2024,
+ "doi": "10.1007/978-3-031-44080-9_77",
+ "trial_registration": null,
+ "article_type": "other",
+ "article_subtype": "Book chapter",
+ "medical_specialty": "Hematology",
+ "keywords": [],
+ "language": "en",
+ "study_design": "Book chapter providing an overview of transplantation in myelofibrosis and CML, drawing on previously reported studies and consensus recommendations.",
+ "population": {
+  "description": "The chapter addresses patients with PMF, post-ET/PV myelofibrosis, and CML in the context of HCT.",
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Primary and post-ET/PV myelofibrosis and chronic myeloid leukemia (CML), with emphasis on allo-HCT.",
+ "clinical_background": "PV and ET generally have favorable outcomes and do not require allo-HCT unless they evolve into post-ET/PV myelofibrosis or secondary AML. PMF and post-ET/PV myelofibrosis are Philadelphia-negative MPN associated with a median survival of approximately 6 years, although survival ranges from less than 2 to more than 15 years. Allo-HCT offers the possibility of cure, but treatment-related morbidity and mortality limit its applicability. Disease-related prognosis, transplant characteristics, age, and comorbidities influence transplant decisions. CML is a clonal HSC disorder characterized by t(9;22), which encodes the BCR-ABL oncoprotein. It usually begins in CP and may progress through AP to BC or directly to BC. Since 2000, TKI have displaced allo-HCT as frontline treatment. Nevertheless, relapse, resistance, intolerance, and advanced disease preserve a role for transplantation. Allo-HCT can provide durable disease control and cure, but carries substantial morbidity and mortality, particularly early after transplantation; disease phase at transplantation remains an important determinant of outcome.",
+ "objectives": [],
+ "clinical_question": null,
+ "tables": [
+  {
+   "title": "Table 77.1. Myelofibrosis prognostic models and the transplant-specific MTSS",
+   "data": {
+    "columns": [
+     "Score",
+     "Adverse features and assigned points",
+     "Risk category and median SRV or transplant outcomes"
+    ],
+    "rows": [
+     [
+      "IPSS",
+      "Age > 65 years (1 p); presence of constitutional symptoms (1 p); Hb <100 g/L (1 p); leucocyte count >25 × 109/L (1 p); PB blasts ≥1% (1 p)",
+      "Low (0 p): 11.3 years; Intermediate-1 (1 p): 7.9 years; Intermediate-2 (2 p): 4 years; High (3–5 p): 2.3 years"
+     ],
+     [
+      "DIPSS",
+      "Age > 65 years (1 p); presence of constitutional symptoms (1 p); Hb <100 g/L (2 p); leucocyte count >25 × 109/L (1 p); PB blasts ≥1% (1 p)",
+      "Low (0 p): median not reached; Intermediate-1 (1–2 p): 14.2 years; Intermediate-2 (3–4 p): 4 years; High (5–6 p): 1.5 years"
+     ],
+     [
+      "DIPSS plus",
+      "DIPSS Int-1 (1 p); DIPSS Int-2 (2 p); DIPSS high (3 p); platelet count <100 × 109/L (1 p); need for transfusions (1 p); adverse karyotype (1 p)",
+      "Low (0 p): 15.4 years; Intermediate-1 (1 p): 6.5 years; Intermediate-2 (2–3 p): 2.9 years; High (4–6 p): 1.3 years"
+     ],
+     [
+      "MIPSS70",
+      "Leucocyte count >25 × 109/L (2 p); Hb <100 g/L (1 p); presence of constitutional symptoms (1 p); BM fibrosis grade ≥ 2 (1 p); PB blasts ≥ 2% (1 p); CALR typ1 (1 p); platelet count <100 × 109/L (2 p); HMR (1 p); HMR ≥2 (2p)",
+      "Low (0–1 p): 27.7 years; Intermediate (2–4 p): 7.1 years; High (≥5 p): 2.3 years"
+     ],
+     [
+      "MTSS",
+      "Platelet count <150 × 109/L (1 p); leucocyte count >25 × 109/L (1 p); Karnosfsky <90% (1 p); age ≥ 57 years",
+      "Low (score 0–2): OS 90% (5 years), NRM 10%; Intermediate (score 3–4): OS 77% (5 years), NRM 22%"
+     ],
+     [
+      null,
+      "NonCALR/MPL mutation (2 p); ASXL-1 (1 p); unrelated donor with a mismatch (2 p)",
+      "High (score 5): OS 50% (5 years), NRM 36%; Very high (≥6): OS 34% (5 years), NRM 57"
+     ]
+    ]
+   },
+   "summary": "The models classify myelofibrosis using clinical findings, blood counts, cytogenetics, molecular features and, for MTSS, transplant-related characteristics. IPSS, DIPSS, DIPSS plus and MIPSS70 provide median survival estimates, whereas MTSS presents OS at 5 years and NRM by risk category. The HMR annotation lists IDH1/2, SRSF2, ASXL-1, or EZH2. The adverse-karyotype annotation lists +8; −7/7q−; −5/5q−; i17q; 12p−; rearrangement 11q23."
+  },
+  {
+   "title": "Table 77.2. Distribution of CML transplant recipients by disease phase, 2011 to 2021",
+   "data": {
+    "columns": [
+     "Transplant year",
+     "1st CP",
+     "AP",
+     "≥2CP",
+     "BC"
+    ],
+    "rows": [
+     [
+      null,
+      "Number (% total)",
+      "Number (% total)",
+      "Number (% total)",
+      "Number (% total)"
+     ],
+     [
+      "2011",
+      "154 (46)",
+      "50 (15)",
+      "84 (25)",
+      "46 (14)"
+     ],
+     [
+      "2012",
+      "128 (45)",
+      "34 (12)",
+      "75 (27)",
+      "44 (16)"
+     ],
+     [
+      "2013",
+      "137 (44)",
+      "42 (13)",
+      "77 (25)",
+      "55 (18)"
+     ],
+     [
+      "2014",
+      "140 (43)",
+      "49 (15)",
+      "75 (23)",
+      "60 (19)"
+     ],
+     [
+      "2015",
+      "141 (44)",
+      "43 (14)",
+      "75 (23)",
+      "62 (19)"
+     ],
+     [
+      "2016",
+      "115 (41)",
+      "31 (11)",
+      "73 (26)",
+      "62 (22)"
+     ],
+     [
+      "2017",
+      "99 (39)",
+      "29 (11)",
+      "76 (30)",
+      "51 (20)"
+     ],
+     [
+      "2018",
+      "130 (48)",
+      "31 (11)",
+      "55 (20)",
+      "56 (21)"
+     ],
+     [
+      "2019",
+      "127 (43)",
+      "40 (14)",
+      "69 (23)",
+      "59 (20)"
+     ],
+     [
+      "2020",
+      "108 (44)",
+      "26 (10)",
+      "59 (24)",
+      "55 (22)"
+     ],
+     [
+      "2021",
+      "96 (37)",
+      "33 (12)",
+      "47 (18)",
+      "87 (33)"
+     ]
+    ]
+   },
+   "summary": "Annual counts and percentages describe the disease phase at transplantation in CML. The proportion undergoing transplantation in 1st CP changed from 46% in 2011 to 37% in 2021, while the BC proportion changed from 14% to 33%. The chapter emphasizes that transplantation before progression beyond first CP is associated with better outcomes."
+  }
+ ],
+ "main_conclusion": "Allo-HCT remains the only curative treatment for primary or post-ET/PV myelofibrosis; selection should integrate disease prognosis, patient characteristics and MTSS, with transplantation recommended for patients younger than 70 years whose expected median survival is less than 5 years. In CML, close surveillance during TKI treatment is essential to avoid progression before transplantation, and allo-HCT should be considered after third- or fourth-line failure in CP, with T315I mutation, following progression from CP to AP, or after BC has returned to CP. Molecular surveillance after transplantation supports detection of relapse and the use of posttransplant interventions.",
+ "narrative_summary": "This handbook chapter reviews transplantation for primary and post-ET/PV myelofibrosis and CML, drawing on prospective trials, retrospective studies, registry analyses and consensus recommendations. In myelofibrosis, allo-HCT offers cure but carries substantial toxicity. The prospective EBMT study of 103 patients receiving BU/FLU-based RIC reported NRM of 16% at 1 year and PFS and OS of 51% and 67% at 5 years, respectively. Advanced age and HLA-mismatched donors independently predicted poorer survival. Transplant selection incorporates disease-specific scores and MTSS; intermediate-1 disease may justify transplantation when additional high-risk features are present. Ruxolitinib is recommended for at least 2 months before HCT, followed by careful withdrawal before conditioning. Splenectomy or splenic irradiation may be considered for extensive splenomegaly. Molecular monitoring and DLI can support management of posttransplant relapse.\n\nFor CML, TKI have displaced allo-HCT as initial treatment, but transplantation remains important for resistant disease and advanced phases. Outcomes are better in first CP, supporting close monitoring and timely referral. Conditioning should reflect age, comorbidities and disease phase; auto-HCT is not currently recommended. Long-term BCR-ABL1 surveillance is important because relapse can occur more than 15 years after HCT. DLI can restore remission in 60–90% of patients transplanted and relapsing in CP, although GvHD remains a risk. A CIBMTR registry study suggested no better outcome with TKI maintenance: leukemia-free survival at 5 years was 42% versus 44%, p = 0.65. The subsequent chapter introduces SAA and PNH and emphasizes excluding alternative marrow-failure diagnoses when evaluating SAA.",
+ "interpretation": "For primary and post-ET/PV myelofibrosis, allo-HCT remains the only treatment capable of cure, including molecular remission and reversal of BM fibrosis, but treatment-related morbidity and mortality restrict its applicability. Disease risk, age, donor compatibility, and transplant-specific characteristics influence the balance between benefit and toxicity. Responses to donor lymphocyte infusion support a graft-versus-myelofibrosis effect, while rapid improvement in BM fibrosis after transplantation suggests that fibrogenesis is highly dynamic. In CML, TKI have substantially reduced the use of transplantation, although allo-HCT retains a potentially curative role in advanced disease and selected patients with treatment failure, resistance, or intolerance. Disease phase at transplantation is particularly important: outcomes are better in first CP than after progression, including when a subsequent CP has been restored. Posttransplant molecular monitoring can identify relapse risk and guide interventions, but several aspects of transplant timing and posttransplant treatment remain unsettled.",
+ "comparison_with_prior_evidence": "For myelofibrosis, retrospective comparisons have found similar outcomes with MAC and RIC, supporting the curative potential of allo-HCT across conditioning intensities. The prospective EBMT study using BU/FLU-based RIC reported 5-year OS of 67%; its subsequent update described 8-year OS of 65% with a stable plateau. In contrast, the prospective phase II MEL/FLU study by Rondelli et al. reported OS of 75% with sibling donors and 32% with URD after a median follow-up of 25 months, with NRM of 22% and 59%, respectively. For CML, the updated EBMT risk-score analysis of 3185 patients transplanted from 2011 to 2021 reported improvements in 5-year OS across risk categories by 11–41% compared with the historical cohort, alongside reduced separation between categories, particularly 2–3. The importance of disease phase has persisted despite these improvements. Phase III studies discussed in the chapter suggest complete cytogenetic remission within the first year in approximately 80% of patients receiving 2ndGTKI versus 65% receiving imatinib. RIC has not improved CML transplant outcomes over MAC and has been associated with more relapse. The CIBMTR registry study by DeFilipp et al. suggested no outcome improvement with TKI maintenance after allo-HCT: 5-year leukemia-free survival was 42% with maintenance versus 44% without maintenance, p = 0.65.",
+ "clinical_implications": [
+  "PV and ET generally have favorable outcomes without allo-HCT unless progression to post-ET/PV myelofibrosis or secondary AML occurs.",
+  "In myelofibrosis, prognostic assessment using IPSS, DIPSS, DIPSS plus, MIPSS70, or MYSEC can inform transplant eligibility, while MTSS can help estimate outcomes after allo-HCT.",
+  "Advanced age and HLA-mismatched donors are important adverse factors for myelofibrosis transplantation. CBT carries a high risk of graft failure.",
+  "Myelofibrosis transplant outcomes in accelerated phase resemble those in chronic phase, whereas transplantation in blastic phase has poorer outcomes.",
+  "Splenomegaly may influence engraftment and graft function. Pretransplant ruxolitinib can improve constitutional symptoms and reduce spleen size, and the evidence discussed suggests better outcomes when transplantation follows a response rather than being delayed until ruxolitinib failure.",
+  "In a retrospective single-center myelofibrosis study, failure to achieve molecular remission on day 180 after allo-HCT was associated with a significantly greater incidence of subsequent clinical relapse. Faster BM fibrosis resolution was also associated with better long-term outcomes.",
+  "In CML, quiescent leukemic stem cells do not require BCR-ABL signaling for survival and therefore are not targeted by TKI, providing a rationale for the continuing role of allo-HCT in resistant or relapsing disease.",
+  "The rate of decline in BCR-ABL transcripts assessed by RQ-PCR at 3 and 6 months may help identify patients likely to need transplantation within the first year after diagnosis, while they remain in CP.",
+  "The EBMT CMWP analysis reported by Chalandon et al. found that the number of TKI used before CML transplantation appeared not to affect outcomes, whereas disease stage and performance status were important.",
+  "For CML transplantation, overall outcomes appear similar with BM and PBSC, although BM seems associated with less frequent and less severe chronic GvHD.",
+  "Persistently high or increasing BCR-ABL1 transcripts after CML allo-HCT predict relapse, whereas low or decreasing levels are associated with continuing remission. Relapse can occur up to more than 15 years after transplantation.",
+  "DLI can restore remission in 60–90% of patients transplanted in and relapsing in CP CML. Escalating doses for persistent disease reduce GvHD risk, although GvHD after DLI is associated with increased mortality.",
+  "In suspected SAA, genetic testing may reveal previously unrecognized constitutional bone marrow failure syndromes that can have very poor outcomes with classical SAA conditioning."
+ ],
+ "practice_implications": [
+  "The EBMT/ELN consensus recommends allo-HCT for patients with myelofibrosis who are less than 70 years old and have an estimated median survival of less than 5 years, including IPSS or DIPSS intermediate-2 and high-risk disease.",
+  "Consider allo-HCT for intermediate-1 myelofibrosis when additional adverse features are present, including ASXL1 mutation, more than 2% peripheral blasts, refractory transfusion-dependent anemia, or adverse cytogenetics according to DIPSS plus. Incorporate the MTSS risk profile into the transplant assessment.",
+  "For myelofibrosis with extensive splenic enlargement, splenectomy or splenic irradiation before transplantation can be considered.",
+  "The European LeukemiaNet and the European Society for Blood and Marrow Transplantation recommend ruxolitinib for at least 2 months before HCT, followed by careful tapering before conditioning to avoid rebound.",
+  "In myelofibrosis, use the driver mutations JAK2V617F, calreticulin (CALR), or MPL, when present, to monitor MRD in PB with highly sensitive qPCR or digital PCR. Donor lymphocyte infusion has been used successfully for molecular or hematological relapse to induce molecular remission.",
+  "Closely monitor patients receiving TKI for CML and refer them for transplantation promptly when molecular progression occurs after the TKI lines already administered, before progression to AP, BC, or a subsequent CP.",
+  "For CML that has progressed to BC, seek a return to CP using TKI and/or conventional combination chemotherapy before transplantation. Allo-HCT is recommended after debulking with second or 3rdGTKI plus induction chemotherapy.",
+  "Allo-HCT remains the preferred treatment for advanced-phase CML and for CP disease with failure to respond, TKI-resistant mutations, loss of an established response, and/or drug intolerance.",
+  "Allo-HCT is recommended for CML patients failing third- or fourth-line therapy or carrying T315I mutation.",
+  "Individualize transplantation decisions in AP CML, but initiate donor identification and transplant-center referral rapidly. For patients progressing from CP to AP during therapy, proceed to transplantation after a new TKI response because outcomes without allo-HCT are poor.",
+  "Auto-HCT is not currently recommended for CML.",
+  "Leave the choice between BM and PBSC open for CML transplantation; PBSC may be preferred to reduce graft failure and relapse risk in more advanced disease, especially with RIC.",
+  "For older CML patients or those with comorbidities, select RIC using FLU with BU or MEL. For other patients, particularly those with advanced disease, propose MAC to improve disease control.",
+  "CSA with a short course of MTX appears to remain the standard GvHD prophylaxis for CML allo-HCT.",
+  "Continue BCR-ABL1 monitoring after CML allo-HCT over the long term because molecular changes can precede cytogenetic or hematological relapse and late relapses occur.",
+  "For CML patients at least 4 months after allo-HCT, the chapter presents molecular relapse criteria comprising BCR-ABL/ABL1 higher than 0.02% in three samples at least 4 weeks apart; a clearly increasing BCR-ABL/ABL1 ratio in three samples at least 4 weeks apart with the last two higher than 0.02%; or BCR-ABL/ABL1 higher than 0.05% in two samples at least 4 weeks apart.",
+  "DLI and TKI can be combined for CML relapse after transplantation, although the preferred treatment sequence is unresolved.",
+  "When diagnosing SAA in the setting of pancytopenia and hypocellular BM, exclude myelodysplasia, myelofibrosis, hypocellular acute leukemia, and inherited BMF, including Fanconi’s anemia or Telomere Biology Diseases. Targeted NGS panels or whole genome/exome sequencing may help identify constitutional bone marrow failure syndromes."
+ ],
+ "limitations": [
+  "For myelofibrosis, conditioning intensity has not been compared in prospective studies; comparisons of MAC and RIC cited in the chapter are retrospective.",
+  "Although comorbidities and geriatric assessments affect allo-HCT outcomes, they have not been specifically studied in myelofibrosis patients.",
+  "The myelofibrosis comparison between transplanted and non-transplanted patients supporting the EBMT/ELN recommendation predates ruxolitinib.",
+  "Interpretation of contemporary CML transplant registry outcomes requires caution because TKI replaced allo-HCT as frontline treatment, and registry data do not always clearly identify why individual patients underwent transplantation.",
+  "The potential role of auto-HCT in CML remains unknown because randomized studies are lacking.",
+  "The comparatively low response rate in the EBMT CMWP study of TKI with or without DLI for posttransplant CML relapse may reflect that 235 patients had undergone transplantation for advanced phases.",
+  "The CML experience reporting 15-year OS and LFS of 95% with partial TCD using Campath-1H (alemtuzumab) and escalating DLI for early molecular relapse involved a small series of 23 patients and was identified as unpublished data."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "The optimal timing of allo-HCT after resistance, progression, or relapse on first-line 2ndGTKI remains debated, particularly whether to transplant immediately or attempt another 2ndGTKI, 3rdGTKI, or asciminib first.",
+  "The best conditioning regimen and GvHD prophylaxis for CML transplantation have not been established.",
+  "For CML relapse after allo-HCT, the optimal sequence of TKI and DLI, or whether to administer them together, remains undefined.",
+  "The potential contribution of auto-HCT to CML treatment remains uncertain.",
+  "In SAA, the antigen initiating the autoreactive immune attack remains unknown."
+ ],
+ "future_directions": [
+  "Haplo-identical transplantation with PT-CY for GvHD prophylaxis is being investigated in myelofibrosis.",
+  "As more potent TKI are introduced earlier in CML treatment and poor responders are recognized sooner, transplantation may again move to an earlier treatment line."
+ ],
+ "main_findings": [
+  {
+   "description": "The chapter describes poor overall survival in PMF and post-ET/PV myelofibrosis, with considerable variation between patients.",
+   "metric": "Survival",
+   "value": "approximately 6 years; less than 2 to more than 15 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The chapter characterizes overall survival as approximately 6 years and separately reports median survival of approximately 6 years, with individual prognoses ranging from less than 2 to more than 15 years."
+  },
+  {
+   "description": "A retrospective multicenter study reported long-term survival after MAC and allo-HCT for myelofibrosis.",
+   "metric": "OS; PFS",
+   "value": "47%; 39%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Guardiola et al. 1999: OS and PFS at 5 years, respectively, in relatively young patients with median age 42 years."
+  },
+  {
+   "description": "A Seattle single-center study reported sustained survival after allo-HCT for myelofibrosis.",
+   "metric": "OS",
+   "value": "61%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Deeg et al. 2003: OS at 7 years among 104 patients, most of whom received MAC."
+  },
+  {
+   "description": "The prospective EBMT study demonstrated long-term disease control following BU/FLU-based RIC and related or unrelated HCT for myelofibrosis.",
+   "metric": "Cumulative incidence of relapse; PFS; OS",
+   "value": "22%; 51%; 67%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Kroger et al. 2009: 103 patients with median age 55 years. Relapse incidence was measured at 3 years; PFS and OS were measured at 5 years."
+  },
+  {
+   "description": "An update of the prospective EBMT myelofibrosis study showed a stable long-term survival plateau.",
+   "metric": "OS; DFS; cumulative incidence of relapse/progression",
+   "value": "65%; 40%; 28%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "After median follow-up of 60 months, OS was 65% at 8 years, DFS was 40% at 5 years, and cumulative relapse/progression incidence was 28% at 5 years."
+  },
+  {
+   "description": "The Myeloproliferative Disorders Research Consortium phase II study found substantially different survival between sibling and unrelated donor transplantation after MEL/FLU reduced conditioning.",
+   "metric": "OS",
+   "value": "75%; 32%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Rondelli et al. 2014: 66 patients with primary or post-ET/PV myelofibrosis; median follow-up 25 months. OS was 75% in the sibling group and 32% in the unrelated (URD) group, with the poorer URD outcome attributed to higher NRM."
+  },
+  {
+   "description": "Studies using RIC or MAC supported the curative potential of allo-HCT for myelofibrosis across conditioning intensities.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Evidence summarized in Kröger et al. 2015a. Retrospective comparisons reported similar outcomes with MAC and RIC; conditioning intensity had not been compared prospectively."
+  },
+  {
+   "description": "IPSS categories separated patients with myelofibrosis into groups with different median survival.",
+   "metric": "Median survival",
+   "value": "11.3 years; 7.9 years; 4 years; 2.3 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 77.1: Low (0 p), Intermediate-1 (1 p), Intermediate-2 (2 p), and High (3–5 p), respectively."
+  },
+  {
+   "description": "DIPSS categories distinguished median survival in myelofibrosis.",
+   "metric": "Median survival",
+   "value": "not reached; 14.2 years; 4 years; 1.5 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 77.1: Low (0 p), Intermediate-1 (1–2 p), Intermediate-2 (3–4 p), and High (5–6 p), respectively."
+  },
+  {
+   "description": "DIPSS plus categories were associated with progressively shorter median survival as risk increased.",
+   "metric": "Median survival",
+   "value": "15.4 years; 6.5 years; 2.9 years; 1.3 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 77.1: Low (0 p), Intermediate-1 (1 p), Intermediate-2 (2–3 p), and High (4–6 p), respectively."
+  },
+  {
+   "description": "MIPSS70 categories differentiated median survival in myelofibrosis.",
+   "metric": "Median survival",
+   "value": "27.7 years; 7.1 years; 2.3 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 77.1: Low (0–1 p), Intermediate (2–4 p), and High (≥5 p), respectively."
+  },
+  {
+   "description": "MTSS categories distinguished survival after allo-HCT for myelofibrosis.",
+   "metric": "OS at 5 years",
+   "value": "90%; 77%; 50%; 34%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 77.1: Low (score 0–2), Intermediate (score 3–4), High (score 5), and Very high (≥6), respectively."
+  },
+  {
+   "description": "EBMT data showed limited long-term survival after haplo-identical donor transplantation with PT-CY for myelofibrosis.",
+   "metric": "Survival at 5 years",
+   "value": "38%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Raj et al. 2016; PT-CY was used for GVHD prophylaxis."
+  },
+  {
+   "description": "Responses to DLI following allo-HCT failure provided evidence for a graft-versus-myelofibrosis effect.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Byrne et al. 2000."
+  },
+  {
+   "description": "More recent data suggested better transplantation outcomes when patients underwent HCT while responding to ruxolitinib rather than waiting until ruxolitinib failure.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Kröger et al. 2021."
+  },
+  {
+   "description": "Failure to achieve molecular remission after allo-HCT was linked to a significantly greater incidence of subsequent clinical relapse in myelofibrosis.",
+   "metric": "Association with subsequent clinical relapse",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "A retrospective single-center experience assessed molecular remission on day 180 post-allograft."
+  },
+  {
+   "description": "Donor lymphocyte infusion induced molecular remission in patients with molecular or hematological relapse of myelofibrosis.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Kröger et al. 2009 and Gagelmann et al. 2023."
+  },
+  {
+   "description": "BM fibrosis frequently resolved completely or almost completely after allo-HCT for myelofibrosis.",
+   "metric": "Complete or nearly complete remission of BM fibrosis",
+   "value": "about 60%; 90%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Kröger et al. 2007: about 60% on day+100, increasing to 90% at day+180. Patients with rapid fibrosis resolution had the best long-term outcomes."
+  },
+  {
+   "description": "A contemporary reassessment of the EBMT risk score found improved survival across all CML risk categories compared with the original transplantation era.",
+   "metric": "Improvement in 5-year OS",
+   "value": "11–41%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The prose describes 3185 patients transplanted from 2011 to 2021, whereas Fig. 77.2 describes 3497 patients for that period. The original score was based on 3142 patients transplanted between 1989 and 1996. Separation between contemporary risk groups diminished, particularly for scores 2–3."
+  },
+  {
+   "description": "Historical IBMTR data showed markedly better survival when CML transplantation occurred in CP rather than more advanced phases.",
+   "metric": "Survival at 3 years",
+   "value": "63%; 36%; 12%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Speck et al. 1984: 138 patients transplanted between 1978 and 1982; survival values correspond to CP, AP, and BC, respectively."
+  },
+  {
+   "description": "Historical IBMTR data reported a low relapse probability after transplantation for CML in CP.",
+   "metric": "Probability of relapse",
+   "value": "7%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Speck et al. 1984: patients transplanted in CP within the series of 138 patients transplanted between 1978 and 1982."
+  },
+  {
+   "description": "Extended follow-up indicated that imatinib provided excellent long-term disease control for a substantial proportion of patients with CML.",
+   "metric": "Long-term disease control",
+   "value": "some 60%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "A small proportion could also discontinue treatment without recurrence."
+  },
+  {
+   "description": "The chapter reports that approximately half of the group discussed after imatinib outcomes could achieve or regain remission with subsequent targeted agents.",
+   "metric": "Achievement or recovery of remission",
+   "value": "Approximately half",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Agents listed are bosutinib, dasatinib, nilotinib, ponatinib, and asciminib. The denominator is not clearly distinguished from the preceding discussion of patients with long-term control, relapse, or resistance."
+  },
+  {
+   "description": "Phase III studies suggested more frequent complete cytogenetic remission during initial treatment with 2ndGTKI than with imatinib.",
+   "metric": "Complete cytogenetic remission within the first year",
+   "value": "approximately 80%; 65%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Values correspond to 2ndGTKI and imatinib, respectively."
+  },
+  {
+   "description": "An EBMT CMWP analysis in the 3rdGTKI era suggested that the number of TKI administered before allo-HCT did not influence CML transplantation outcomes.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Chalandon et al. 2023: disease stage and performance status had important effects on outcome, unlike the number of prior TKI."
+  },
+  {
+   "description": "Overall CML transplantation outcomes appeared similar with different stem cell sources, although BM appeared to reduce chronic GvHD incidence and severity.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Discussion of PBSC versus BM in CML; Chalandon et al. 2023 and Holtick et al. 2014."
+  },
+  {
+   "description": "RIC did not improve CML transplantation outcomes compared with MAC and was associated with more relapse.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Kebriaei et al. 2007 and Chalandon et al. 2023. Among MAC approaches, CY combined with BU or TBI had shown the best overall long-term survival."
+  },
+  {
+   "description": "A small Geneva series reported high long-term survival with partial TCD and escalating DLI for early molecular relapse.",
+   "metric": "OS; LFS at 15 years",
+   "value": "95%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Chalandon, unpublished data: 23 CML patients, median age 36 years (range 18–58 years), received sibling-donor transplantation with MAC between 1998 and 2016. Partial TCD used Campath-1H (alemtuzumab); both OS and LFS were reported as 95%, with low acute and chronic GvHD incidence."
+  },
+  {
+   "description": "Recent EBMT CMWP data reported similar OS after haplo-identical donor transplantation for CML, but slightly lower RFS compared with MUD and not compared with MRD.",
+   "metric": "OS; RFS",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Onida et al., submitted for publication."
+  },
+  {
+   "description": "A comparison of post-CY approaches for MUD or MMUD with standard calcineurin inhibitors and methotrexate prophylaxis found no differences in major transplantation outcomes.",
+   "metric": "OS; RFS; RI; NRM",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Ortí et al. 2023: no differences in these outcomes across the 3 cohorts."
+  },
+  {
+   "description": "DLI could restore remission in most patients transplanted in CP who subsequently relapsed in CP.",
+   "metric": "Remission after DLI",
+   "value": "60–90%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "CML after allo-HCT; escalating DLI doses for persistent disease reduced GvHD risk, as discussed with Mackinnon et al. 1995."
+  },
+  {
+   "description": "An EBMT study documented durable survival after DLI for relapsed CML.",
+   "metric": "Survival at 5 years",
+   "value": "69%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Chalandon et al. 2010: 328 patients received DLI for relapsed CML."
+  },
+  {
+   "description": "An EBMT CMWP series reported limited complete remission rates after TKI-based treatment of CML relapse following allo-HCT.",
+   "metric": "Complete remission; complete molecular remission; complete cytogenetic remission; complete hematological remission",
+   "value": "42%; 17.7%; 4.4%; 20.2%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Chalandon et al. 2017: 431 patients received TKI alone (55%) or with DLI administered before TKI (14.5%), at the same time (4.4%), or after TKI (26%). The 42% total comprised the reported molecular, cytogenetic, or hematological remissions."
+  },
+  {
+   "description": "The EBMT CMWP series reported long-term survival after TKI-based rescue of post-allo-HCT CML relapse.",
+   "metric": "OS; RFS at 5 years",
+   "value": "60%; 47%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Chalandon et al. 2017: 431 patients. The authors suggested that the relatively low response rate might relate to 235 patients having undergone transplantation for advanced phases (AP, BC, or > CP1)."
+  },
+  {
+   "description": "A CIBMTR registry study suggested no better outcome with TKI maintenance after allo-HCT.",
+   "metric": "Leukemia-free survival at 5 years",
+   "value": "42% vs 44%",
+   "ci_95": null,
+   "p_value": "0.65",
+   "n_events": null,
+   "context": "DeFilipp et al. 2020: 42% with TKI maintenance versus 44% without maintenance."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": "Guardiola et al. 1999 reported NRM of 27% after MAC for myelofibrosis. Deeg et al. 2003 reported NRM of 34% at 5 years among 104 patients. The prospective EBMT BU/FLU-based RIC study reported NRM of 16% at 1 year; its update reported NRM of 21% at 3 years. Rondelli et al. 2014 reported NRM of 59% in the URD group versus 22% in the sibling group after MEL/FLU reduced conditioning. Table 77.1 reports MTSS-associated NRM of 10% for Low (score 0–2), 22% for Intermediate (score 3–4), 36% for High (score 5), and 57 for Very high (≥6); the very-high-risk NRM is given as 57 without a unit. Chalandon et al. 2010 reported DLI-related mortality of 11% and disease-related mortality of 20% among 328 patients treated with DLI for relapsed CML.",
+  "notable_adverse_events": [
+   "Guardiola et al. 1999: graft failure occurred in 9% after MAC and allo-HCT for myelofibrosis.",
+   "Robin et al. 2014: CBT for myelofibrosis was associated with a high graft-failure risk.",
+   "Apperley et al. 1986: introducing TCD to reduce GvHD was accompanied by an increased relapse rate in CML.",
+   "Chalandon, unpublished data: the Geneva series of 23 CML patients receiving partial TCD with Campath-1H (alemtuzumab), sibling-donor MAC transplantation, and escalating DLI for early molecular relapse had low acute and chronic GvHD incidence.",
+   "Chalandon et al. 2010: some form of GvHD occurred in 38% of 328 patients receiving DLI for relapsed CML.",
+   "Chalandon et al. 2010: in a time-dependent multivariate analysis, GvHD after DLI was associated with a 2.3-fold greater risk of death than absence of GvHD. Risk factors for GvHD included the T-cell dose at first DLI, the transplant-to-DLI interval, and donor type.",
+   "Kebriaei et al. 2007 and Chalandon et al. 2023: RIC was associated with a higher relapse incidence than MAC in CML.",
+   "The CML stem cell source discussion reports that BM appeared to reduce chronic GvHD incidence and severity relative to PBSC."
+  ]
+ },
+ "subgroup_analyses": [
+  "Kroger et al. 2009: in the prospective EBMT myelofibrosis study, advanced age and an HLA-mismatched donor independently predicted poorer survival.",
+  "Rondelli et al. 2014: after MEL/FLU reduced conditioning for primary or post-ET/PV myelofibrosis, OS was 75% with sibling donors and 32% with URD; NRM was 22% and 59%, respectively, with median follow-up of 25 months.",
+  "Gagelmann et al. 2022a, b and Orti et al. 2023: transplantation outcomes for accelerated-phase myelofibrosis resembled those in chronic phase, whereas blastic-phase outcomes were worse.",
+  "Across most myelofibrosis transplantation studies, alternative donors were associated with poorer outcomes independently of disease-specific risk factors.",
+  "Scott et al. 2012 and Kroger et al. 2015a: age was a significant patient-specific determinant of outcome after allo-HCT for myelofibrosis.",
+  "Kröger et al. 2007: myelofibrosis patients whose BM fibrosis resolved rapidly after allo-HCT had the most favorable long-term outcomes.",
+  "The contemporary EBMT CML risk-score reassessment reported improved 5-year OS across all categories, with less separation between groups, particularly scores 2–3, which the chapter suggests could now be combined.",
+  "Speck et al. 1984: among 138 patients with CML transplanted between 1978 and 1982, survival at 3 years was 63% in CP, 36% in AP, and 12% in BC.",
+  "Chalandon et al. 2023: CML disease stage and performance status importantly influenced transplantation outcomes, while the number of previous TKI appeared not to do so. Outcomes were worse after progression to an advanced phase even when patients subsequently returned to second or later CP, compared with remaining in first CP.",
+  "Onida et al., submitted for publication: haplo-identical donor transplantation for CML yielded similar OS but slightly lower RFS than MUD, while RFS was not lower than MRD.",
+  "Ortí et al. 2023: post-CY in MUD or MMUD transplantation and standard calcineurin inhibitors with methotrexate showed no differences across the 3 cohorts in OS, RFS, RI, or NRM.",
+  "DeFilipp et al. 2020: leukemia-free survival at 5 years was 42% with post-allo-HCT TKI maintenance and 44% without maintenance, p = 0.65."
+ ],
+ "secondary_results": [
+  "Table 77.2 reports CML transplant phase distributions as Number (% total), in the order 1st CP, AP, ≥2CP, and BC: 2011, 154 (46), 50 (15), 84 (25), 46 (14); 2012, 128 (45), 34 (12), 75 (27), 44 (16); 2013, 137 (44), 42 (13), 77 (25), 55 (18); 2014, 140 (43), 49 (15), 75 (23), 60 (19); 2015, 141 (44), 43 (14), 75 (23), 62 (19); 2016, 115 (41), 31 (11), 73 (26), 62 (22); 2017, 99 (39), 29 (11), 76 (30), 51 (20); 2018, 130 (48), 31 (11), 55 (20), 56 (21); 2019, 127 (43), 40 (14), 69 (23), 59 (20); 2020, 108 (44), 26 (10), 59 (24), 55 (22); 2021, 96 (37), 33 (12), 47 (18), 87 (33).",
+  "The chapter reports that the proportion of transplanted CML patients with advanced disease rather than first CP has increased over time.",
+  "RIC accounted for about two-thirds of myelofibrosis allotransplants reported to the EBMT registry.",
+  "About 90% of myelofibrosis patients carried JAK2V617F, calreticulin (CALR), or MPL driver mutations, permitting PB MRD monitoring with highly sensitive qPCR or digital PCR.",
+  "Polverelli et al. 2021 is cited for splenectomy as a means of reducing spleen size before transplantation. Successful preconditioning splenic irradiation was reported in individual cases, and ruxolitinib could improve constitutional symptoms and reduce spleen size.",
+  "Gagelmann et al. 2019a, b: MTSS, which incorporates molecular genetics, platelet and WBC counts, Karnofsky index, age, and donor characteristics, could predict outcomes after allo-HCT for myelofibrosis.",
+  "The CML epidemiology discussion reports an incidence of 0.4–1.75 per 100,000 population per year, increasing with age; median age at presentation ranged between 45 and 55 years, and the male-to-female ratio was 1.3:1.",
+  "Following TKI introduction, autologous HCT for CML declined to only 0–1 procedures per year in Europe between 2017 and 2022 according to EBMT registry data.",
+  "National and international study groups reported that the decline in BCR-ABL transcript levels measured by RQ-PCR at 3 and 6 months could predict long-term response to imatinib and 2ndGTKI.",
+  "Chalandon et al. 2023: about two-thirds of contemporary CML transplants used PBSC.",
+  "After CML allo-HCT, low or declining BCR-ABL1 transcript levels were associated with ongoing remission, whereas high or increasing levels predicted relapse. Relapse was documented up to more than 15 years after HCT.",
+  "Many patients with CML remained RQ-PCR positive during the first 3 months after allo-HCT, particularly after RIC or TCD.",
+  "Chalandon et al. 2017: among 431 patients treated with TKI for CML relapse after allo-HCT, TKI was given alone in 55%; DLI was used before TKI in 14.5%, concurrently in 4.4%, and after TKI in 26%. The chapter states that the optimal sequence of TKI and DLI remained undefined."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "Polycythemia vera (PV)",
+   "context": "Generally has a favorable course without allo-HCT unless progression to post-ET/PV myelofibrosis or secondary AML occurs."
+  },
+  {
+   "name": "essential thrombocythemia (ET)",
+   "context": "Usually does not require allo-HCT unless myelofibrotic or leukemic progression develops."
+  },
+  {
+   "name": "Primary myelofibrosis (PMF)",
+   "context": "Central indication discussed for risk-adapted allo-HCT, which can produce molecular remission and reversal of marrow fibrosis."
+  },
+  {
+   "name": "post-ET/PV myelofibrosis",
+   "context": "Secondary myelofibrosis considered for allo-HCT according to disease-related and transplant-related risk."
+  },
+  {
+   "name": "secondary AML",
+   "context": "Leukemic progression of PV or ET that changes the need for transplantation."
+  },
+  {
+   "name": "myeloproliferative neoplasms (MPN)",
+   "context": "Disease group encompassing the Philadelphia-negative myelofibrosis disorders discussed."
+  },
+  {
+   "name": "Chronic myeloid leukemia (CML)",
+   "context": "Clonal HSC disorder for which TKI are frontline treatment and allo-HCT remains important in selected resistant or advanced cases."
+  },
+  {
+   "name": "Splenomegaly",
+   "context": "Characteristic manifestation of myelofibrosis that may affect engraftment and graft function."
+  },
+  {
+   "name": "BM fibrosis",
+   "context": "Characteristic myelofibrosis finding that can regress rapidly after allo-HCT; faster resolution is associated with better long-term outcomes."
+  },
+  {
+   "name": "Constitutional symptoms",
+   "context": "Contribute to myelofibrosis prognostic scores and may improve with pretransplant ruxolitinib."
+  },
+  {
+   "name": "refractory transfusion-dependent anemia",
+   "context": "Additional adverse feature supporting consideration of allo-HCT in intermediate-1 myelofibrosis."
+  },
+  {
+   "name": "graft failure",
+   "context": "Transplant complication associated with CBT in myelofibrosis and relevant to stem-cell source selection in CML."
+  },
+  {
+   "name": "graft-versus-host disease",
+   "context": "Important complication of allo-HCT and DLI that influences prophylaxis and cellular therapy strategies."
+  },
+  {
+   "name": "chronic GvHD",
+   "context": "Its frequency and severity may be lower with BM than PBSC in CML transplantation."
+  },
+  {
+   "name": "acute GvHD",
+   "context": "Reported at low frequency in the cited Geneva experience using partial TCD and escalating DLI."
+  },
+  {
+   "name": "molecular relapse",
+   "context": "May prompt DLI in myelofibrosis or CML; posttransplant CML criteria use repeated BCR-ABL/ABL1 measurements."
+  },
+  {
+   "name": "hematological relapse",
+   "context": "Posttransplant recurrence that can be treated with donor lymphocyte infusion in myelofibrosis or CML."
+  },
+  {
+   "name": "cytogenetic relapse",
+   "context": "CML recurrence that may be preceded by increasing BCR-ABL1 mRNA."
+  },
+  {
+   "name": "Severe aplastic anemia (SAA)",
+   "context": "Autoimmune marrow failure attributed to autoreactive cytotoxic T lymphocytes attacking marrow hematopoietic cells."
+  },
+  {
+   "name": "autoimmune disorder (AID)",
+   "context": "Disease category used to characterize SAA."
+  },
+  {
+   "name": "Paroxysmal nocturnal hemoglobinuria (PNH)",
+   "context": "Clonal marrow failure syndrome associated with SAA, PIG-A mutations, intravascular hemolysis, and thrombophilia."
+  },
+  {
+   "name": "bone marrow failure syndrome (BMFS)",
+   "context": "Category including PNH and relevant to the differential diagnosis of SAA."
+  },
+  {
+   "name": "Intravascular hemolysis",
+   "context": "Prominent PNH manifestation linked to absence of CD55 & CD59."
+  },
+  {
+   "name": "hemolytic anemia",
+   "context": "One component of the clinical presentation of PNH."
+  },
+  {
+   "name": "thrombophilia",
+   "context": "PNH complication identified as the major cause of death in affected patients."
+  },
+  {
+   "name": "pancytopenia",
+   "context": "Typical clinical setting in which SAA is diagnosed."
+  },
+  {
+   "name": "hypocellular BM",
+   "context": "Marrow finding supporting the diagnosis of SAA."
+  },
+  {
+   "name": "myelodysplasia",
+   "context": "Alternative diagnosis that must be excluded when evaluating suspected SAA."
+  },
+  {
+   "name": "hypocellular acute leukemia",
+   "context": "Differential diagnosis requiring exclusion in suspected SAA."
+  },
+  {
+   "name": "inherited BMF",
+   "context": "Constitutional marrow failure must be distinguished from SAA because classical SAA conditioning may lead to poor outcomes."
+  },
+  {
+   "name": "Fanconi’s anemia",
+   "context": "Inherited marrow failure disorder to exclude before diagnosing SAA."
+  },
+  {
+   "name": "Telomere Biology Diseases",
+   "context": "Inherited marrow failure conditions included in the differential diagnosis of SAA."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "allo-HCT",
+   "mechanism": null,
+   "context": "Only curative treatment identified for primary or post-ET/PV myelofibrosis; also provides potential cure and durable disease control in selected CML patients."
+  },
+  {
+   "name": "MAC",
+   "mechanism": null,
+   "context": "Conditioning approach used in myelofibrosis and CML; proposed for suitable CML patients, particularly those with advanced disease."
+  },
+  {
+   "name": "RIC",
+   "mechanism": null,
+   "context": "Frequently used in myelofibrosis because of reduced toxicity; favored for older CML patients or those with comorbidities, although relapse is more frequent than with MAC."
+  },
+  {
+   "name": "BU/FLU",
+   "mechanism": null,
+   "context": "RIC regimen evaluated in the prospective EBMT myelofibrosis study."
+  },
+  {
+   "name": "MEL/FLU",
+   "mechanism": null,
+   "context": "Reduced conditioning regimen studied in a prospective phase II trial for primary or post-ET/PV myelofibrosis."
+  },
+  {
+   "name": "DLI",
+   "mechanism": "Can restore antileukemic activity after transplantation; responses in myelofibrosis support a graft-versus-myelofibrosis effect.",
+   "context": "Used for molecular or hematological relapse after transplantation; escalating doses for persistent disease reduce GvHD risk in CML."
+  },
+  {
+   "name": "CBT",
+   "mechanism": null,
+   "context": "Associated with a high risk of graft failure in myelofibrosis."
+  },
+  {
+   "name": "PT-CY",
+   "mechanism": null,
+   "context": "Investigated as GVHD prophylaxis with haplo-identical donors in myelofibrosis; posttransplant cyclophosphamide approaches are also discussed for CML."
+  },
+  {
+   "name": "Splenectomy",
+   "mechanism": "Reduces spleen size before transplantation.",
+   "context": "An option in myelofibrosis with extensive splenic enlargement."
+  },
+  {
+   "name": "Splenic irradiation",
+   "mechanism": "Can reduce spleen size before conditioning.",
+   "context": "Successful use before transplantation is described in individual myelofibrosis cases and may be considered for extensive splenic enlargement."
+  },
+  {
+   "name": "ruxolitinib",
+   "mechanism": null,
+   "context": "Used before myelofibrosis transplantation to reduce splenic enlargement and constitutional symptoms; recommended for at least 2 months before HCT with careful withdrawal before conditioning."
+  },
+  {
+   "name": "JAK inhibitor treatment",
+   "mechanism": null,
+   "context": "Pretransplant therapy discussed in relation to splenic enlargement and response assessment in myelofibrosis."
+  },
+  {
+   "name": "radiotherapy",
+   "mechanism": null,
+   "context": "Historical CML treatment that controlled manifestations without preventing blastic transformation."
+  },
+  {
+   "name": "BU",
+   "mechanism": null,
+   "context": "Used historically as oral chemotherapy for CML and as a component of transplant conditioning."
+  },
+  {
+   "name": "hydroxycarbamide",
+   "mechanism": null,
+   "context": "Historical oral CML treatment that controlled symptoms but did not prevent transformation."
+  },
+  {
+   "name": "BMT",
+   "mechanism": "Could eradicate the Ph-positive clone.",
+   "context": "First CML treatment described as inducing cure, initially in syngeneic twins and subsequently with sibling and unrelated donors."
+  },
+  {
+   "name": "Autologous HCT",
+   "mechanism": "High-dose treatment followed by reinfusion of autologous HSC was intended to return CML to an earlier disease phase.",
+   "context": "Not currently recommended for CML; its potential role remains uncertain because randomized studies are lacking."
+  },
+  {
+   "name": "tyrosine kinase inhibitors (TKI)",
+   "mechanism": "Target BCR-ABL signaling but do not target quiescent leukemic stem cells whose survival does not depend on that signaling.",
+   "context": "Replaced allo-HCT as frontline CML therapy; resistance, intolerance, loss of response, or progression can lead to transplantation."
+  },
+  {
+   "name": "imatinib",
+   "mechanism": null,
+   "context": "CML therapy associated with durable disease control in a substantial proportion of patients and used as the comparator for newer TKI."
+  },
+  {
+   "name": "2ndGTKI",
+   "mechanism": null,
+   "context": "Used as initial or rescue CML therapy; response failure raises questions about timing of allo-HCT."
+  },
+  {
+   "name": "bosutinib",
+   "mechanism": null,
+   "context": "Listed among second-generation treatments that may induce or restore CML remission."
+  },
+  {
+   "name": "dasatinib",
+   "mechanism": null,
+   "context": "Second-generation CML therapy licensed for newly diagnosed patients."
+  },
+  {
+   "name": "nilotinib",
+   "mechanism": null,
+   "context": "Second-generation CML therapy licensed for newly diagnosed patients."
+  },
+  {
+   "name": "3rdGTKI",
+   "mechanism": null,
+   "context": "Used for CML rescue and, with induction chemotherapy, for debulking BC before allo-HCT."
+  },
+  {
+   "name": "ponatinib",
+   "mechanism": null,
+   "context": "Third-generation CML treatment discussed among rescue options in the setting of resistance."
+  },
+  {
+   "name": "asciminib",
+   "mechanism": "Inhibits the myristoyl pocket of ABL.",
+   "context": "STAMP inhibitor discussed as a CML rescue option, including in the context of T315I."
+  },
+  {
+   "name": "conventional combination chemotherapy",
+   "mechanism": null,
+   "context": "May be combined with TKI to obtain a second CP before transplantation after CML blast crisis."
+  },
+  {
+   "name": "induction chemotherapy",
+   "mechanism": null,
+   "context": "Combined with second or 3rdGTKI for BC debulking before allo-HCT."
+  },
+  {
+   "name": "PBSC",
+   "mechanism": null,
+   "context": "Common CML graft source that may be preferred to reduce graft failure and relapse in advanced disease, particularly with RIC."
+  },
+  {
+   "name": "BM",
+   "mechanism": null,
+   "context": "Alternative CML graft source associated with potentially less frequent and less severe chronic GvHD."
+  },
+  {
+   "name": "CY",
+   "mechanism": null,
+   "context": "Combined with BU or TBI in MAC regimens associated with favorable long-term survival in CML."
+  },
+  {
+   "name": "TBI",
+   "mechanism": null,
+   "context": "Combined with CY as a MAC option for CML."
+  },
+  {
+   "name": "FLU",
+   "mechanism": null,
+   "context": "Combined with BU or MEL in RIC for older CML patients or those with comorbidities."
+  },
+  {
+   "name": "MEL",
+   "mechanism": null,
+   "context": "Conditioning component used with FLU."
+  },
+  {
+   "name": "CSA",
+   "mechanism": null,
+   "context": "Combined with short-course MTX as a standard GvHD prophylaxis approach in CML transplantation."
+  },
+  {
+   "name": "MTX",
+   "mechanism": null,
+   "context": "Used with CSA for posttransplant GvHD prophylaxis."
+  },
+  {
+   "name": "TCD",
+   "mechanism": null,
+   "context": "Introduced to lessen GvHD but associated with increased CML relapse; partial TCD has also been used with subsequent DLI."
+  },
+  {
+   "name": "Campath-1H (alemtuzumab)",
+   "mechanism": null,
+   "context": "Used for partial TCD in the cited Geneva sibling-transplant series."
+  },
+  {
+   "name": "calcineurin inhibitors",
+   "mechanism": null,
+   "context": "Standard GvHD prophylaxis agents compared with post-CY approaches."
+  },
+  {
+   "name": "TKI maintenance",
+   "mechanism": null,
+   "context": "A cited CIBMTR registry study suggested no better outcome after CML allo-HCT than without maintenance."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "JAK2V617F",
+   "role": "Driver mutation and MRD monitoring marker",
+   "context": "Can be measured in PB by highly sensitive qPCR or digital PCR to assess molecular remission in myelofibrosis."
+  },
+  {
+   "name": "calreticulin (CALR)",
+   "role": "Driver mutation and MRD monitoring marker",
+   "context": "One of the myelofibrosis driver markers used for posttransplant molecular assessment; CALR typ1 also appears in MIPSS70."
+  },
+  {
+   "name": "MPL",
+   "role": "Driver mutation and MRD monitoring marker",
+   "context": "Used for molecular monitoring in myelofibrosis and represented in the MTSS molecular risk assessment."
+  },
+  {
+   "name": "ASXL-1",
+   "role": "Adverse prognostic marker",
+   "context": "Included among HMR markers and MTSS factors; the prose also identifies ASXL1 mutation as an additional risk feature supporting allo-HCT consideration."
+  },
+  {
+   "name": "IDH1/2",
+   "role": "High molecular risk marker",
+   "context": "Included in the HMR definition accompanying the myelofibrosis risk-score table."
+  },
+  {
+   "name": "SRSF2",
+   "role": "High molecular risk marker",
+   "context": "Listed among HMR abnormalities relevant to myelofibrosis prognostic assessment."
+  },
+  {
+   "name": "EZH2",
+   "role": "High molecular risk marker",
+   "context": "Included in the molecular risk markers accompanying MIPSS70."
+  },
+  {
+   "name": "Hb",
+   "role": "Prognostic laboratory variable",
+   "context": "Hb <100 g/L contributes to IPSS, DIPSS, and MIPSS70."
+  },
+  {
+   "name": "Leucocytes",
+   "role": "Prognostic laboratory variable",
+   "context": "Leucocytes >25 × 109/L contributes to several myelofibrosis disease-risk scores and MTSS."
+  },
+  {
+   "name": "Platelets",
+   "role": "Prognostic laboratory variable",
+   "context": "Platelets <100 × 109/L contributes to DIPSS plus and MIPSS70; Platelets <150 × 109/L contributes to MTSS."
+  },
+  {
+   "name": "Blasts in PB",
+   "role": "Prognostic marker",
+   "context": "Peripheral blast thresholds contribute to myelofibrosis scores; more than 2% peripheral blasts is an additional feature supporting transplantation consideration."
+  },
+  {
+   "name": "Unfavorable karyotype",
+   "role": "Adverse prognostic marker",
+   "context": "Contributes to DIPSS plus and is an additional consideration for intermediate-1 myelofibrosis transplantation."
+  },
+  {
+   "name": "+8",
+   "role": "Adverse cytogenetic abnormality",
+   "context": "Listed in the unfavorable karyotype definition for DIPSS plus."
+  },
+  {
+   "name": "−7/7q−",
+   "role": "Adverse cytogenetic abnormality",
+   "context": "Included among unfavorable karyotypes in the myelofibrosis risk-score table."
+  },
+  {
+   "name": "−5/5q−",
+   "role": "Adverse cytogenetic abnormality",
+   "context": "Included in the DIPSS plus unfavorable karyotype definition."
+  },
+  {
+   "name": "i17q",
+   "role": "Adverse cytogenetic abnormality",
+   "context": "Listed among cytogenetic abnormalities defining unfavorable karyotype."
+  },
+  {
+   "name": "12p−",
+   "role": "Adverse cytogenetic abnormality",
+   "context": "Included in the unfavorable karyotype definition accompanying the prognostic scores."
+  },
+  {
+   "name": "rearrangement 11q23",
+   "role": "Adverse cytogenetic abnormality",
+   "context": "Listed as an unfavorable karyotypic finding in myelofibrosis."
+  },
+  {
+   "name": "HLA",
+   "role": "Donor compatibility marker",
+   "context": "HLA mismatch is associated with worse myelofibrosis transplant outcomes and informs donor selection."
+  },
+  {
+   "name": "Philadelphia",
+   "role": "Disease-characterizing chromosomal abnormality",
+   "context": "The Ph chromosome is described as 22q- and linked to t(9;22) in CML."
+  },
+  {
+   "name": "t(9;22)",
+   "role": "Disease-characterizing translocation",
+   "context": "Reciprocal chromosomal translocation encoding the BCR-ABL oncoprotein in CML."
+  },
+  {
+   "name": "BCR-ABL",
+   "role": "Oncoprotein and molecular response marker",
+   "context": "Central to CML biology and TKI targeting; transcript decline measured by RQ-PCR helps predict treatment response."
+  },
+  {
+   "name": "ABL",
+   "role": "Therapeutic target",
+   "context": "Its myristoyl pocket is the target described for asciminib."
+  },
+  {
+   "name": "T315I",
+   "role": "Treatment-selection mutation",
+   "context": "Discussed in relation to resistant CML treatment options and as an indication for allo-HCT."
+  },
+  {
+   "name": "BCR-ABL1 mRNA",
+   "role": "Posttransplant molecular relapse marker",
+   "context": "Persistently high or rising levels can precede cytogenetic or hematological relapse, supporting long-term monitoring."
+  },
+  {
+   "name": "BCR-ABL/ABL1 ratio",
+   "role": "Molecular relapse criterion",
+   "context": "Repeated measurements above specified thresholds or showing a defined rise are used in a working definition of CML molecular relapse."
+  },
+  {
+   "name": "MRD",
+   "role": "Residual disease monitoring",
+   "context": "Assessed in myelofibrosis using driver mutations to determine molecular remission after transplantation."
+  },
+  {
+   "name": "PIG-A",
+   "role": "Pathogenic gene",
+   "context": "Somatic mutations in this X-linked gene lead to early interruption of GPI-anchor synthesis in PNH."
+  },
+  {
+   "name": "glycosylphosphatidylinositol (GPI)",
+   "role": "Cell-surface protein anchor",
+   "context": "Its synthesis is disrupted by PIG-A mutations, impairing attachment of multiple proteins to the cell surface."
+  },
+  {
+   "name": "CD55 & CD59",
+   "role": "Complement regulatory proteins",
+   "context": "Absence of these GPI-linked proteins accounts for intravascular hemolysis in PNH."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "IPSS",
+   "description": "Myelofibrosis prognostic score incorporating age, constitutional symptoms, Hb, leucocytes, and PB blasts to assign Low, Intermediate-1, Intermediate-2, or High risk."
+  },
+  {
+   "name": "DIPSS",
+   "description": "Dynamic myelofibrosis prognostic score using the IPSS clinical variables, with greater weighting for Hb <100 g/L."
+  },
+  {
+   "name": "DIPSS plus",
+   "description": "Extends DIPSS assessment with platelet count, transfusion requirement, and unfavorable karyotype."
+  },
+  {
+   "name": "MIPSS70",
+   "description": "PMF risk score incorporating clinical variables, BM fibrosis, CALR typ1, and HMR to define Low, Intermediate, and High risk."
+  },
+  {
+   "name": "HMR",
+   "description": "Molecular risk grouping listing IDH1/2, SRSF2, ASXL-1, or EZH2 and incorporated into MIPSS70."
+  },
+  {
+   "name": "MTSS",
+   "description": "Myelofibrosis transplant-specific score combining molecular findings, platelet and leucocyte counts, functional status, age, and donor characteristics into Low, Intermediate, High, and Very high risk."
+  },
+  {
+   "name": "MYSEC",
+   "description": "Disease-specific prognostic score proposed for post-ET/PV myelofibrosis."
+  },
+  {
+   "name": "Karnofsky index",
+   "description": "Functional-status measure included in MTSS."
+  },
+  {
+   "name": "Sokal",
+   "description": "Multivariable prognostic model used to assess CML risk and inform treatment strategy."
+  },
+  {
+   "name": "Hasford",
+   "description": "CML prognostic model used for risk-based therapeutic stratification."
+  },
+  {
+   "name": "ELST",
+   "description": "More recent CML prognostic model cited alongside Sokal and Hasford."
+  },
+  {
+   "name": "EBMT",
+   "description": "CML transplant risk score, also called Gratwohl, combining donor type, disease phase, recipient age, donor/recipient gender combination, and diagnosis-to-transplant interval into a score of 0–7."
+  },
+  {
+   "name": "chronic phase (CP)",
+   "description": "Initially indolent CML phase; transplantation in first CP has better outcomes than transplantation in more advanced disease states."
+  },
+  {
+   "name": "accelerated phase (AP)",
+   "description": "CML phase between CP and BC in a triphasic course; progression from CP during therapy warrants rapid donor search and transplant referral."
+  },
+  {
+   "name": "blast crisis (BC)",
+   "description": "Advanced CML phase for which return to CP with TKI and/or chemotherapy is sought before transplantation."
+  },
+  {
+   "name": "≥2CP",
+   "description": "Disease-phase category used in the CML transplant table for second or subsequent CP."
+  },
+  {
+   "name": "BM fibrosis grade ≥ 2",
+   "description": "Histological severity threshold included as an adverse MIPSS70 factor."
+  },
+  {
+   "name": "molecular relapse",
+   "description": "At least 4 months after CML allo-HCT, a working definition includes BCR-ABL/ABL1 ratio higher than 0.02% in three samples a minimum of 4 weeks apart; a clearly rising ratio in three samples a minimum of 4 weeks apart with the last two higher than 0.02%; or a ratio higher than 0.05% in two samples a minimum of 4 weeks apart."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "77.1.1 Definition and Risk Scores",
+   "content": "Polycythemia vera (PV) and essential thrombocythemia (ET) generally have favorable outcomes and do not require allo-HCT unless they evolve into post-ET/PV myelofibrosis or secondary AML (Lussana et al. 2014). Primary myelofibrosis (PMF) and post-ET/PV myelofibrosis belong to the “Philadelphianegative” myeloproliferative neoplasms (MPN) and have particularly poor overall survival, approximately 6 years. Allo-HCT can cure a substantial proportion of patients, but treatment-related toxicity, morbidity, and mortality prevent its universal application (McLornan et al. 2021)."
+  },
+  {
+   "heading": "77.1.2 Transplant Results in Myelofibrosis",
+   "content": "Small case series in the late 1980s and early 1990s established that allo-HCT was feasible for myelofibrosis. In a retrospective multicenter study of relatively young patients receiving MAC, median age was 42 years, NRM was 27%, and graft failure occurred in 9%. At 5 years, OS was 47% and PFS was 39% (Guardiola et al. 1999). A Seattle single-center study included 104 patients, most receiving MAC before allo-HCT; NRM at 5 years was 34%, and OS at 7 years was 61% (Deeg et al. 2003). Responses to DLI after allo-HCT failure provided evidence for a graft-versus-myelofibrosis effect (Byrne et al. 2000). Two prospective studies evaluated RIC. In the prospective EBMT study, 103 patients received BU/FLU-based RIC followed by related or unrelated HCT. Median age was 55 years. NRM at 1 year was 16%, and cumulative relapse incidence at 3 years was 22%. At 5 years, PFS was 51% and OS was 67%. Older age and an HLA-mismatched donor independently predicted poorer survival (Kroger et al. 2009). An update after a median follow-up of 60 months reported an 8-year OS of 65%, with a stable plateau. Five-year DFS was 40%, cumulative relapse/progression incidence at 5 years was 28%, and NRM at 3 years was 21%. The Myeloproliferative Disorders Research Consortium conducted a prospective phase II trial of reduced conditioning with MEL/FLU in 66 patients with primary or postET/PV myelofibrosis. After a median follow-up of 25 months, OS was 75% with sibling donors and only 32% with unrelated (URD) donors. This difference was attributed to higher NRM in the URD group, 59% vs. 22% in the sibling group (Rondelli et al. 2014). Additional RIC and MAC studies supported the curative potential of allo-HCT regardless of conditioning intensity, as reviewed by Kröger et al. 2015a. Transplant outcomes in accelerated phase resemble those in chronic phase, whereas outcomes in blastic phase are poorer (Gagelmann et al. 2022a, b; Orti et al. 2023)."
+  },
+  {
+   "heading": "77.1.3 Disease-Specific Risk Factors",
+   "content": "Median survival in PMF or post-ET/PV myelofibrosis is approximately 6 years, but individual survival ranges from less than 2 to more than 15 years. Table 77.1 presents prognostic scores, their adverse factors, risk groups, survival estimates, and the transplant-specific MTSS. IPSS (Cervantes et al. 2009), dynamic IPSS (DIPSS) (Passamonti et al. 2010), and DIPSS plus (Gangat et al. 2011) are used clinically to estimate PMF prognosis. MIPSS70 incorporates molecular markers into PMF risk assessment (Guglielmelli et al. 2018). MYSEC was proposed specifically for post-ET/PV myelofibrosis (Passamonti et al. 2017; Kroger et al. 2015a). The EBMT/ELN consensus recommended allo-HCT for patients less than 70 years old whose estimated median survival is less than 5 years. This includes IPSS or DIPSS intermediate-2 and high-risk disease. The recommendation rests on a comparison of transplanted and non-transplanted patients from the pre-ruxolitinib era (Kroger et al. 2015a, b). Allo-HCT may also be considered for intermediate-1 disease when additional high-risk characteristics are present, including ASXL1 mutation, more than 2% peripheral blasts, refractory transfusion-dependent anemia, or adverse cytogenetics as defined by DIPSS plus (Kroger et al. 2015a)."
+  },
+  {
+   "heading": "77.1.4 Transplant-Specific Risk Factors",
+   "content": "Most transplant studies associated alternative donors with poorer outcomes independently of disease-related risk factors. CBT carried a high risk of graft failure (Robin et al. 2014). Haplo-identical transplantation using PT-CY for GVHD prophylaxis remains under investigation; more recent EBMT data reported a 5-year survival of only 38% (Raj et al. 2016). Prospective studies have not compared conditioning intensity, whereas retrospective comparisons found similar outcomes with MAC and RIC (McLornan et al. 2019; Gagelmann et al. 2022a, b). Lower toxicity and the generally older age of patients with myelofibrosis have made RIC more common; these regimens represent about two-thirds of myelofibrosis allotransplants reported to the EBMT registry. MTSS predicts outcomes after allo-HCT using molecular genetics, platelet and WBC counts, Karnofsky index, age, and stem cell donor characteristics (Gagelmann et al. 2019a, b)."
+  },
+  {
+   "heading": "77.1.5 Patient-Specific Risk Factors",
+   "content": "Age is a significant patient-related predictor of outcome after allo-HCT (Scott et al. 2012; Kroger et al. 2015a). Comorbidities and geriatric assessments, discussed in Chap. 11, also influence allo-HCT outcomes, although these factors have not yet been investigated specifically in patients with myelofibrosis."
+  },
+  {
+   "heading": "77.1.6 Role of Splenectomy and JAK Inhibition",
+   "content": "Splenomegaly is characteristic of myelofibrosis and may affect engraftment and graft function after HCT. Splenectomy can be used to decrease spleen size before transplantation (Polverelli et al. 2021). Successful preconditioning splenic irradiation for spleen reduction has been described in individual cases. Because ruxolitinib is approved for myelofibrosis, it can be given before transplantation to relieve constitutional symptoms and decrease spleen size. The European LeukemiaNet and the European Society for Blood and Marrow Transplantation recommend starting ruxolitinib at least 2 months before HCT and carefully tapering it before conditioning to avoid rebound. More recent evidence suggests better post-HCT outcomes when transplantation occurs during a response to ruxolitinib rather than being delayed until ruxolitinib failure (Kröger et al. 2021)."
+  },
+  {
+   "heading": "77.1.7 Impact of Molecular Remission and Posttransplant Adoptive Immunotherapy",
+   "content": "About 90% of patients with myelofibrosis carry JAK2V617F, calreticulin (CALR), or MPL driver mutations. These markers allow MRD monitoring in PB using highly sensitive qPCR or digital PCR to assess molecular remission (Wolschke et al. 2017). A retrospective single-center experience associated failure to attain molecular remission on day 180 after allografting with a significantly higher incidence of later clinical relapse. Exploiting the graft-versus-myelofibrosis effect, donor lymphocyte infusion has successfully induced molecular remission in patients with molecular or hematological relapse (Kröger et al. 2009; Gagelmann et al. 2023). BM fibrosis is another defining feature of myelofibrosis. Its rapid regression after allo-HCT suggests that fibrogenesis is highly dynamic. Systematic studies found complete or nearly complete BM fibrosis remission in about 60% of patients on day+100, increasing to 90% at day+180. Patients whose BM fibrosis resolved rapidly had the best long-term outcomes (Kröger et al. 2007)."
+  },
+  {
+   "heading": "Key Points",
+   "content": "Allo-HCT is the only curative treatment for primary or post-ET/PV myelofibrosis and can produce molecular remission and reversal of bone marrow fibrosis. Allo-HCT is recommended for patients younger than 70 years with an expected median survival of less than 5 years, including intermediate or high risk according to DIPPS, or intermediate-1 disease with additional risk factors; the MTSS transplant-risk profile should also be considered. Before transplantation, splenectomy or splenic irradiation may be considered in patients with extensive spleen enlargement, and response to JAK inhibitor treatment is also identified as a pretransplant consideration. Advanced age and an HLAmismatched donor are major predictors of poorer outcomes."
+  },
+  {
+   "heading": "77.2.1 Definition, Epidemiology, Diagnosis, and Classification",
+   "content": "Chronic myeloid leukemia (CML) is a clonal myeloproliferative disease arising from the HSC. It was the first leukemia described and the first linked to a consistent chromosomal abnormality: the 22q- or “Philadelphia” (Ph) chromosome. This abnormality was subsequently identified as the reciprocal translocation t(9;22), which encodes the BCR-ABL oncoprotein. CML is the most frequent myeloproliferative disorder. Annual incidence is 0.4–1.75 per 100,000 population and rises with age (Höglund et al. 2015). CML can arise at any age, with median age at presentation ranging between 45 and 55 years. A slight male excess is reported, with a male to female ratio of 1.3:1. Presentation is initially an indolent or chronic phase (CP) that is readily controlled with treatment. Untreated disease follows a bi- or triphasic course, progressing through accelerated phase (AP) to blast crisis (BC), or directly from CP to BC."
+  },
+  {
+   "heading": "77.2.2 Risk Factors and Prognostic Index",
+   "content": "Multivariable prognostic models and staging systems have been developed to estimate individual prognosis and guide risk-adapted treatment. Commonly used models include Sokal, Hasford, and, more recently, ELST (Sokal et al. 1984; Hasford et al. 1998; Pfirmann et al. 2016). Allo-HCT offers a possibility of cure but causes substantial morbidity and mortality, usually early after transplantation. Better identification of patients most likely to benefit can improve outcomes. The EBMT CML risk score combines five variables: donor type, disease phase, recipient age, donor/recipient gender combination, and time from diagnosis to transplant. Scores range from 0–7; the risk factors are also discussed in Chap. 11 (Gratwohl et al. 1998). These five factors make transplant outcomes highly predictable. The EBMT or “Gratwohl” score was developed in the mid-1990s from 3142 patients transplanted between 1989 and 1996. Improved supportive care would reasonably be expected to improve outcomes across risk scores in more recent recipients. Interpretation is complicated by changes in CML management: allo-HCT was previously the preferred treatment for all patients, but TKI replaced it as frontline therapy beginning in 2000. Consequently, registry data do not always clearly establish why patients proceeded to transplant. Although transplant age, disease phase, and diagnosis-to-transplant interval should help account for these differences, contemporary comparisons require caution. A repeat analysis of 3185 patients transplanted from 2011 to 2021 confirmed improvements in 5-year OS across all-risk scores by 11–41%. Differences between risk groups also narrowed, particularly for scores 2–3, which might now be combined. Figure 77.2 compares the original OS curves for 3142 patients transplanted between 1989 and 1996, modified from Gratwohl et al. 1998, with more recent curves based on 3497 patients transplanted from 2011 to 2021. Disease phase deserves particular attention because the proportion of transplant recipients with advanced-phase disease rather than first CP has increased during the TKI era. Table 77.2 shows the distribution of transplant recipients by disease phase from 2011 to 2021. Early CML allografts were restricted to AP, and survival improved when transplantation was undertaken in CP. IBMTR data on 138 patients transplanted between 1978 and 1982 showed 3-year survival of 63% in CP, 36% in AP, and 12% in BC. Relapse probability among those transplanted in CP was 7% (Speck et al. 1984). The influence of disease phase on transplant outcome has persisted over time. Patients who reach blast crisis should attain a second CP with TKI and/or conventional combination chemotherapy before allo-HCT to optimize its benefit. To improve results further, clinicians should monitor CML closely and refer patients for transplantation as soon as molecular progression occurs after all preceding TKI lines, before progression to AP, BC, or ≥CP2 (Chalandon et al. 2023)."
+  },
+  {
+   "heading": "77.2.3 Pretransplantation Treatment",
+   "content": "Historical CML treatments included radiotherapy from the beginning of the twentieth century and, later, oral chemotherapy, particularly BU and hydroxycarbamide. These treatments controlled chronic-phase signs and symptoms but did not prevent inevitable progression to rapidly fatal, chemoresistant blastic disease. BMT was the first treatment to eliminate the Ph-positive clone and achieve cure. It was initially described in syngeneic twins, followed by HLA-matched sibling transplantation and later URD transplantation. With the development of TKI, transplantation shifted from the preferred treatment to second-, third-, or even fourth-line use. As more potent TKI enter frontline treatment, patients likely to respond poorly can be recognized earlier, potentially allowing transplantation to return as an earlier treatment strategy."
+  },
+  {
+   "heading": "77.2.4 Autologous HCT",
+   "content": "In Europe, autologous HCT for CML began at approximately the same time as allo-HCT, in the late 1970s and early 1980s. High-dose treatment followed by reinfusion of autologous HSC was intended to return disease to an earlier phase. After targeted TKI therapy became available, European auto-HCT activity declined rapidly; EBMT registry data recorded only 0–1 procedures per year between 2017 and 2022. Auto-HCT is not currently recommended for CML. Nevertheless, its potential role remains unknown because randomized studies are lacking."
+  },
+  {
+   "heading": "77.2.5.1 Indication",
+   "content": "Although TKI introduction in the early 2000s substantially changed CML treatment, allo-HCT retains a role because it can provide very long-term PFS. Quiescent leukemic stem cells do not require BCR-ABL signaling for survival and therefore are not targeted by TKIs; some patients consequently relapse or develop resistant disease despite treatment. Extended follow-up indicates that some 60% of patients achieve excellent long-term disease control with imatinib, and a small proportion can discontinue treatment without recurrence. The chapter states that approximately half of this group achieve or regain remission with the second-generation TKI (2ndGTKI) bosutinib, dasatinib, or nilotinib, the third-generation TKI (3rdGTKI) ponatinib, or the new myristoyl-pocket inhibitor of ABL (STAMP inhibitor) asciminib; ponatinib and asciminib are described as the only agents effective against T315I. The efficacy of 2ndGTKI has supported their frontline use. Phase III studies suggest complete cytogenetic remission within the first year in approximately 80% of patients receiving 2ndGTKI, compared with 65% receiving imatinib. Dasatinib and nilotinib were consequently licensed for newly diagnosed disease. Allo-HCT remains the treatment of choice for advanced-phase CML and for CP with failure to respond, TKIresistant mutations, loss of an established response, and/or drug intolerance. Optimal transplant timing remains disputed, particularly when 2ndGTKI are used first-line. Resistance, progression, or relapse may be rescued by another 2ndGTKI, a 3rdGTKI, or asciminib, leaving uncertainty over immediate transplantation versus waiting for further progression and third- or fourth-line rescue. This uncertainty is less applicable after failure of third- or fourth-line treatment or with T315I, situations in which allo-HCT is recommended. National and international groups report that the decline in BCR-ABL transcripts measured by RQ-PCR at 3 and 6 months predicts long-term response to imatinib and 2ndGTKI. Patients likely to need transplantation may therefore be identified within the first year after diagnosis while still in CP, permitting more planned transplant decisions. An EBMT CMWP analysis in the 3rdGTKI era suggested that the number of previous TKI did not influence transplant outcomes, whereas disease stage and performance status had an important effect (Chalandon et al. 2023). Maintaining first CP and preventing progression are therefore important. Outcomes remain worse after transplantation in patients rescued to second or later CP following advanced-phase progression. Allo-HCT is also recommended for BC after debulking with second or 3rdGTKI plus induction chemotherapy. Management of AP should be individualized, but donor identification and transplant-center referral should occur rapidly. For patients progressing from CP to AP during treatment, transplantation should follow a newly achieved TKI response because outcomes without allo-HCT are poor."
+  },
+  {
+   "heading": "77.2.5.2 Source of SC",
+   "content": "About two-thirds of current CML transplants use PBSC as the HSC source (Chalandon et al. 2023), similar to other hematological malignancies (Holtick et al. 2014). Overall outcomes appear comparable between stem cell sources, although BM seems to reduce the incidence and severity of chronic GvHD. Stem cell source therefore remains an open choice. PBSC may be preferred to lower graft-failure risk and relapse risk in more advanced disease, particularly when using RIC."
+  },
+  {
+   "heading": "77.2.5.3 Conditioning and GvHD Prophylaxis",
+   "content": "The optimal conditioning regimen and GvHD prophylaxis for CML remain undetermined. Among MAC regimens, CY combined with BU or TBI has shown the best overall long-term survival (Copelan 2006). RIC was introduced to extend transplantation to older patients and those with greater comorbidity, but it has not improved outcomes over MAC, particularly because relapse is more frequent with RIC (Kebriaei et al. 2007; Chalandon et al. 2023). RIC using FLU with BU or MEL is therefore the choice for elderly patients or those with comorbidities. MAC should be proposed for other patients, especially those with advanced-phase disease requiring stronger disease control. CSA plus a short course of MTX appears to remain standard GvHD prophylaxis for CML allo-HCT (Copelan 2006). TCD was introduced in the 1980s to reduce GvHD incidence and severity but increased relapse (Apperley et al. 1986). Many groups consequently discontinued TCD for sibling allografts and often for URD transplantation. Other groups continued TCD and reported favorable sibling-transplant outcomes, particularly after DLI became available. At the University Hospital of Geneva, a small series included 23 patients with CML, median age 36 years and range 18–58 years, who underwent sibling-donor transplantation with MAC between 1998 and 2016. Partial TCD with Campath-1H (alemtuzumab), followed by escalating-dose DLI for early molecular relapse, produced 15-year OS and LFS of 95%, with a low incidence of acute and chronic GvHD (Chalandon, unpublished data). Posttransplantation cyclophosphamide has expanded GvHD-prophylaxis options, allowing haplo-identical or mismatched unrelated donor transplantation with outcomes resembling matched unrelated donor transplantation (Gagelmann et al. 2019a, b). Recent EBMT CMWP findings in CML reported similar OS but slightly lower RFS after haplo-identical transplantation compared with MUD, but not MRD (Onida et al. submitted for publication). In a comparison involving post-CY for MUD or MMUD and standard calcineurin inhibitor plus methotrexate prophylaxis, no differences were found among the 3 cohorts in OS, RFS, RI, or NRM (Ortí et al. 2023)."
+  },
+  {
+   "heading": "77.2.5.4 Post Transplant Strategies",
+   "content": "Persistently high or increasing BCR-ABL1 mRNA levels after allo-HCT can precede cytogenetic or hematological relapse. Low or declining transcript levels are associated with sustained remission, whereas high or rising levels predict relapse. Long-term BCR-ABL1 monitoring is therefore essential because relapses have occurred up to more than 15 years after HCT. Many patients remain RQ-PCR positive during the first 3 months after allo-HCT, particularly following RIC or TCD. At least 4 months after allo-HCT, a working definition of molecular relapse includes any of the following: a BCR-ABL/ABL1 ratio higher than 0.02% in three samples collected a minimum of 4 weeks apart; a clearly increasing BCR-ABL/ABL1 ratio across three samples collected a minimum of 4 weeks apart, with the last two higher than 0.02%; or a BCR-ABL/ABL1 ratio higher than 0.05% in two samples collected a minimum of 4 weeks apart (Kaeda et al. 2006). DLI can restore remission in 60–90% of patients transplanted in CP who subsequently relapse in CP. Escalating doses for persistent disease reduce GvHD risk (Mackinnon et al. 1995). An EBMT study of 328 patients receiving DLI for relapsed CML reported 5-year survival of 69%, DLI-related mortality of 11%, and disease-related mortality of 20%. GvHD of some form occurred in 38%. Predictors of post-DLI GvHD included the T-cell dose at the first infusion, the transplant-to-DLI interval, and donor type. In a time-dependent multivariate analysis, GvHD after DLI was associated with a 2.3-fold higher risk of death compared with no GvHD (Chalandon et al. 2010). TKI have made posttransplant management more complex while increasing rescue options. TKI and DLI can be combined for relapse, but the optimal sequence—TKI first, DLI first, or simultaneous treatment—remains undefined. The EBMT CMWP reported 431 patients treated with TKI for CML relapse after allo-HCT. TKI were used alone in 55%; DLI was given before TKI in 14.5%, concurrently in 4.4%, and after TKI in 26%. Only 42% achieved complete molecular, cytogenetic, or hematological remission, with respective rates of 17.7%, 4.4%, and 20.2%. Five-year OS was 60% and RFS was 47% (Chalandon et al. 2017). The relatively low response rate may reflect that 235 patients had undergone transplantation for advanced phases, including AP, BC, or > CP1. A CIBMTR registry study suggested that post-allo-HCT TKI maintenance did not improve outcomes compared with no maintenance: 5-year leukemia-free survival was 42% vs 44%, respectively, p = 0.65 (DeFilipp et al. 2020)."
+  },
+  {
+   "heading": "Key Points",
+   "content": "Targeted therapy has reduced allo-HCT use in CML. Patients receiving TKI should nevertheless be closely monitored to prevent progression to AP or BC, because transplant outcomes are better in CP1 than in any other disease state. Allo-HCT should be considered for patients returning to CP after BC, those progressing from CP to AP, and those in CP after failure of thirdline or fourth-line treatment or with a T315I mutation."
+  },
+  {
+   "heading": "78.1 Definition and Epidemiology",
+   "content": "Severe aplastic anemia (SAA) is an autoimmune disorder (AID) in which autoreactive cytotoxic T lymphocytes attack the hematopoietic component of the bone marrow. The initiating antigen remains unknown. SAA incidence is about 2–3/million in Europe and the United States and threefold higher in East Asia. Incidence has two age peaks, affecting young adults and the elderly (Young and Kaufman 2008). Paroxysmal nocturnal hemoglobinuria (PNH) is another bone marrow failure syndrome (BMFS) and is frequently closely associated with SAA. It arises through clonal expansion of hematopoietic stem cells carrying somatic mutations in the X-linked gene PIG-A (Takeda et al. 1993). These mutations interrupt an early stage of glycosylphosphatidylinositol (GPI) anchor synthesis; these anchors attach many proteins to cell surfaces. A prominent feature of PNH is intravascular hemolysis caused by absence of the GPI-linked complement-regulatory proteins CD55 & CD59 (Motoyama et al. 1992). PNH encompasses hemolytic anemia, bone marrow failure, and thrombophilia. Thrombophilia is the leading cause of death in patients with PNH (de Latour et al. 2008)."
+  },
+  {
+   "heading": "78.2 Diagnosis and Indication for Treatment for SAA",
+   "content": "SAA is generally diagnosed in patients with pancytopenia and hypocellular BM. Myelodysplasia, myelofibrosis, hypocellular acute leukemia, and inherited BMF, including Fanconi’s anemia or Telomere Biology Diseases, must be excluded. Broad genetic testing using targeted NGS panels or whole genome/exome sequencing may identify previously unrecognized constitutional bone marrow failure syndromes. Such syndromes may have a dismal outcome when transplantation uses classical SAA conditioning."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

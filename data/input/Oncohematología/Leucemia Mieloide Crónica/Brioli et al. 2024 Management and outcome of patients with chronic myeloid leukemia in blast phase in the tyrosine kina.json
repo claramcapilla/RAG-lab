@@ -1,0 +1,1685 @@
+{
+ "title": "Management and outcome of patients with chronic myeloid leukemia in blast phase in the tyrosine kinase inhibitor era – analysis of the European LeukemiaNet Blast Phase Registry",
+ "authors": [
+  "Annamaria Brioli",
+  "Elza Lomaia",
+  "Christian Fabisch",
+  "Tomasz Sacha",
+  "Hana Klamova",
+  "Elena Morozova",
+  "Aleksandra Golos",
+  "Philipp Ernst",
+  "Ulla Olsson-Stromberg",
+  "Daniela Zackova",
+  "Franck E. Nicolini",
+  "Han Bao",
+  "Fausto Castagnetti",
+  "Elzbieta Patkowska",
+  "Jiri Mayer",
+  "Klaus Hirschbühl",
+  "Helena Podgornik",
+  "Edyta Paczkowska",
+  "Anne Parry",
+  "Thomas Ernst",
+  "Astghik Voskanyan",
+  "Elzbieta Szczepanek",
+  "Susanne Saussele",
+  "Georg-Nikolaus Franke",
+  "Alexander Kiani",
+  "Edgar Faber",
+  "Stefan Krause",
+  "Luis Felipe Casado",
+  "Krzysztof Lewandowski",
+  "Matthias Eder",
+  "Peter Anhut",
+  "Justyna Gil",
+  "Thomas Südhoff",
+  "Holger Hebart",
+  "Sonja Heibl",
+  "Markus Pfirrmann",
+  "Andreas Hochhaus",
+  "Michael Lauseker"
+ ],
+ "journal": "Leukemia",
+ "year": 2024,
+ "doi": "10.1038/s41375-024-02204-y",
+ "trial_registration": null,
+ "article_type": "cohort",
+ "article_subtype": "International observational registry analysis",
+ "medical_specialty": "Hematology",
+ "keywords": [],
+ "language": "en",
+ "condition_or_topic": "Clinical characteristics, management, and outcomes of chronic myeloid leukemia (CML) in blast phase (BP) in the tyrosine kinase inhibitor (TKI) era.",
+ "clinical_background": "Targeting BCR::ABL1 with TKI has made CML controllable for most patients, but progression to BP remains associated with poor outcomes. Before TKI became available, virtually all patients who did not receive allogeneic stem cell transplantation (alloSCT) progressed to BP, with mortality exceeding 20% per year in most studies; currently, less than 5% develop BP. BP may arise after established CML or present at initial diagnosis as de novo BP, and its phenotype can be myeloid, lymphoid, mixed, or megakaryoblastic. Published studies indicate that TKI monotherapy commonly produces brief remissions, with almost all patients eventually relapsing without alloSCT. The rarity and biological and clinical heterogeneity of BP have limited prospective trials, leaving treatment recommendations largely dependent on retrospective evidence and expert consensus. Diagnostic thresholds also differ: ELN uses ≥30% blasts in peripheral blood and/or bone marrow, whereas WHO uses ≥20%. Patients with 20–29% blasts appear to have a prognosis similar to those with ≥30%, supporting the need for harmonized definitions. How BP biology may have changed following the introduction of TKI remains uncertain.",
+ "objectives": [
+  "Collect biological and clinical information on CML-BP through an international registry to better characterize the disease and its treatment approaches in the TKI era.",
+  "Provide a foundation for the development of future clinical trials."
+ ],
+ "clinical_question": null,
+ "study_design": "Exploratory observational analysis of the ongoing international European LeukemiaNet Blast Phase Registry, which collects biological, clinical, treatment, and outcome data on CML-BP. Deceased patients could also be enrolled retrospectively. Each center obtained ethics approval, and the project followed good clinical practice and the declaration of Helsinki. Living participants provided written informed consent; ethics committees waived this requirement for patients who had already died.",
+ "population": {
+  "description": "Adults with de novo CML-BP or BP arising after previously diagnosed CML. By January 10, 2023, the registry contained 263 patients, of whom 240 were analyzed; 151 had preceding CML and 89 had de novo BP. Median age at BP diagnosis was 49 years, and 60.0% were male. BP was defined using the WHO threshold of ≥20% blasts.",
+  "inclusion_criteria": [
+   "BP developing after an earlier CML diagnosis or presenting as de novo BP.",
+   "Age older than 18 years when BP developed.",
+   "BP diagnosed after January 1st, 2015."
+  ],
+  "exclusion_criteria": [
+   "Insufficiently established BP diagnosis.",
+   "Evidence of BP before January 1st, 2015.",
+   "Incomplete data."
+  ],
+  "n_patients": 240,
+  "mean_age": null,
+  "care_setting": "Participating centers in Germany, Poland, Russia, Czech Republic, Armenia, France, Italy, Austria, Sweden, Slovenia, and Spain."
+ },
+ "interventions": [
+  "Observed TKI treatment included dasatinib, imatinib, ponatinib, nilotinib, and Bosutinib.",
+  "Observed treatment strategies included TKI monotherapy, TKI combined with chemotherapy, TKI combined with chemotherapy and alloSCT, and TKI combined with alloSCT.",
+  "CNS prophylaxis or CNS treatment, including systemic chemotherapy with CNS-active drugs such as methotrexate and lomustine."
+ ],
+ "comparators": [
+  "De novo BP versus BP arising after a preceding CP.",
+  "Lymphoid BP versus myeloid BP.",
+  "Patients with CNS and/or extramedullary involvement versus those without either feature.",
+  "Low, intermediate, and high ELTS score at CML diagnosis, with de novo BP also compared for survival.",
+  "Patients with 20–29% blasts versus those with ≥30% blasts, including separate comparisons within de novo and secondary BP.",
+  "Responses evaluated with alloSCT included and with censoring at alloSCT.",
+  "Patient and disease characteristics across observed treatment choices."
+ ],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": "Metrical variables were compared with the Mann–Whitney–Wilcoxon test, and categorical variables with Fisher’s exact test. Kaplan–Meier curves and the log-rank test were used for survival analyses. The significance threshold was P < 0.05. No p-value adjustment was undertaken because the analysis was exploratory, and all p-values were to be interpreted descriptively. Responses were assessed at prespecified time points within +/−1 month; the 3-month assessment therefore used observations between month 2 and month 4. When several assessments fell within the window, the one closest to the target time was selected. Deaths before each assessment were recorded separately. Response evaluations were conducted at 3 and 6 months, with additional best-response analyses including or censoring at alloSCT. Best responses were considered purely descriptive because observation times differed between patients. Analyses used SAS 9.4 or R 4.0.2.",
+ "follow_up": "Median follow-up was 27.8 months; the data cut-off was January 10, 2023.",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "interpretation": "CML-BP remains a major therapeutic challenge, with poor survival despite contemporary treatment. The registry demonstrates substantial biological, clinical, and therapeutic heterogeneity, suggesting that a uniform treatment approach may not be feasible. Treatment selection reflected age, disease history, previous therapies, and BP phenotype. De novo BP and lymphoid BP had more favorable outcomes than secondary BP and myeloid BP, respectively. Differences in atypical BCR::ABL1 transcripts and high-risk ACAs suggest that de novo and secondary BP may have distinct biology. The relatively large proportion of de novo BP might reflect fewer patients progressing from CP under effective treatment rather than an actual increase in de novo disease; this remains speculative. AlloSCT increased the frequency of deep molecular responses, but its contribution to longer survival could not be established. CNS involvement and extramedullary disease did not appear to influence overall survival in this cohort. ELTS score at CML diagnosis retained prognostic relevance after progression to BP.",
+ "comparison_with_prior_evidence": "Unlike earlier large retrospective reports, which were predominantly single-center and mainly included patients diagnosed until 2016, this international registry restricted inclusion to BP diagnosed after 2015. Age, sex, and phenotype distributions were consistent with published evidence. Among patients initially diagnosed in CP, the median interval to BP was 10 months shorter than in the MD Anderson report. The authors speculate that more rapid treatment changes in recent years may have selected a population at higher risk of early progression. Jain et al. used the ELN definition of BP with 30% blasts, whereas this registry applied the WHO definition of ≥20% blasts; poor outcomes in both blast categories support the latter threshold. Better outcomes for lymphoid and de novo BP were consistent with previous reports. Copland et al. reported that ponatinib with FLAG-IDA can be a safe and effective option in lymphoid or myeloid BP; other studies described efficacy with TKIs plus HyperCVAD in lymphoid BP and TKIs plus “3 + 7” in myeloid BP. No preferred chemotherapy combination emerged in this registry. Previous studies reported short-lived responses without alloSCT, while this registry found more responses of MR4 or better with alloSCT. Prior publications linked mutations outside BCR::ABL1 to disease evolution and lower TKI responses in CP, but their impact in this BP cohort could not be assessed.",
+ "clinical_implications": [
+  "Differences between de novo and secondary BP suggest biological distinctions that may be relevant to treatment selection.",
+  "The poor outcomes observed in both blast categories support defining CML-BP at ≥20% blasts.",
+  "The availability of specific inhibitors against some reported mutations, including FLT3 and NPM1, will expand treatment options for CML-BP.",
+  "Patients with intermediate or high ELTS score at CML diagnosis might benefit from more intensive treatment and possibly maintenance therapy with TKI.",
+  "The early deaths observed after BP diagnosis underscore the clinical importance of supportive care and timely transplantation, since recovery of normal hematopoiesis cannot be expected in CML-BP as it can in acute leukemias.",
+  "Achieving molecular undetectable leukemia appears particularly valuable in CML-BP, potentially more so than in CML-CP."
+ ],
+ "practice_implications": [
+  "Treatment should be individualized according to disease- and patient-related characteristics, with blast eradication as the objective.",
+  "AlloSCT should be offered to every patient eligible for the procedure, with treatment directed toward blast clearance before transplantation.",
+  "A complete molecular profile should be obtained in all patients with CML-BP.",
+  "Patients require intensive supportive therapy and, when eligible, timely transplantation.",
+  "For BP evolving from CML-CP, TKI selection must account for previous treatment, with a strong preference for second or third generation TKI.",
+  "The registry does not support a general recommendation favoring a particular TKI for all patients with BP.",
+  "Treatment should aim for a deep molecular response corresponding to molecular undetectable leukemia.",
+  "Use of the ELTS score should be encouraged until a BP-specific prognostic score becomes available."
+ ],
+ "limitations": [
+  "This observational analysis was not powered to detect statistically significant differences; its findings require confirmation in further analyses and additional populations.",
+  "Because the analyses were exploratory and no p-value adjustment was applied, all p-values require descriptive interpretation.",
+  "National differences in drug availability, access to medical care, and patient lifestyle could have influenced the findings.",
+  "Molecular information on genes other than BCR::ABL1 was available for only a minority of patients, preventing assessment of its relationship with CML-BP outcomes.",
+  "AlloSCT occurred at different disease stages and was not consistently included in first-line treatment for eligible patients, preventing a clear assessment of its survival contribution.",
+  "Best responses depended strongly on individual observation duration; these results are descriptive and should not be generalized because responses may improve with longer observation.",
+  "Retrospective enrollment of deceased patients may have preferentially included patients with poorer outcomes and reduced observed overall survival. Thirty percent of registry patients belonged to this category, mainly those included between 2015 and 2017. However, survival did not differ significantly from that of patients included after 2018, and the authors considered the possible effect on overall survival negligible."
+ ],
+ "strengths": [
+  "The large international registry captures treatment heterogeneity across countries that is only partly represented in predominantly single-center studies.",
+  "Restricting enrollment to BP diagnosed after 2015 provides a more contemporary picture of European treatment strategies.",
+  "The diversity of registry participants and treatment approaches offers a realistic view of clinical practice.",
+  "Allowing retrospective inclusion of deceased patients was intended to increase inclusion and reduce the risk of preferentially selecting patients with favorable outcomes at centers activated later."
+ ],
+ "open_questions": [
+  "Does the large proportion of de novo BP reflect a genuine increase in this presentation or a proportional shift caused by fewer progressions from CP?",
+  "How do mutations outside BCR::ABL1 affect treatment response and outcomes in CML-BP?",
+  "To what extent does alloSCT prolong survival in contemporary CML-BP management?",
+  "Did CNS-active treatment, intrathecal chemotherapy, or improved treatment protocols account for the absence of an apparent survival disadvantage with CNS or extramedullary involvement?",
+  "Will the prognostic relevance of ELTS score during BP and the other subgroup observations remain evident with longer follow-up?",
+  "What are the respective contributions of standard dose induction chemotherapy and alloSCT to outcomes in CML-BP?"
+ ],
+ "future_directions": [
+  "Confirm the findings in independent cohorts and additional patient populations.",
+  "Collect longer follow-up to clarify the survival contribution of alloSCT and assess possible prognostic factors in greater detail.",
+  "Evaluate the contributions of standard dose induction chemotherapy and alloSCT in planned analyses.",
+  "Expand collection and evaluation of additional molecular alterations, including work within the Harmony consortium.",
+  "Investigate the apparent lack of a survival effect from CNS and extramedullary involvement in larger cohorts and reassess established prognostic features.",
+  "Develop a BP-specific prognostic score.",
+  "Use the registry findings to inform future clinical trials and research aimed at improving outcomes in CML-BP."
+ ],
+ "tables": [
+  {
+   "title": "Table 1. Patient and disease features",
+   "data": {
+    "columns": [
+     "Variable",
+     "N",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Patient characteristics",
+      null,
+      null
+     ],
+     [
+      "Male sex, n (%)",
+      "240",
+      "144 (60.0%)"
+     ],
+     [
+      "Age when CML was diagnosed (yrs), median (range)",
+      "240",
+      "45 (13–86)"
+     ],
+     [
+      "Age at CML-BP onset (yrs), median (range)",
+      "240",
+      "49 (18–86)"
+     ],
+     [
+      "Phase at diagnosis, n (%): CML-CP",
+      "240",
+      "151 (62.9%)"
+     ],
+     [
+      "CML-BP",
+      null,
+      "89 (37.0%)"
+     ],
+     [
+      "Interval from CML-CP diagnosis to CML-BP (mo), median (range)",
+      "151",
+      "29.1 (0.1–378)"
+     ],
+     [
+      "ELTS Score at CML-CP diagnosis: Low risk, n (%)",
+      "151",
+      "36 (39.6%)"
+     ],
+     [
+      "Intermediate risk, n (%)",
+      null,
+      "33 (36.3%)"
+     ],
+     [
+      "High risk, n (%)",
+      null,
+      "22 (24.2%)"
+     ],
+     [
+      "CML characteristics",
+      null,
+      null
+     ],
+     [
+      "CML-BP morphology: Myeloid",
+      "233",
+      "117 (50.2%)"
+     ],
+     [
+      "Lymphoid",
+      null,
+      "71 (30.5%)"
+     ],
+     [
+      "Mixed",
+      null,
+      "10 (4.3%)"
+     ],
+     [
+      "Megakaryoblastic",
+      null,
+      "3 (1.3%)"
+     ],
+     [
+      "Unknown",
+      null,
+      "32 (13.7%)"
+     ],
+     [
+      "Not reported",
+      "7",
+      null
+     ],
+     [
+      "Additional chromosomal abnormalities (ACAs) at CML-BP onset, yes, n (%): Complex karyotype",
+      "174",
+      "52 (29.9%)"
+     ],
+     [
+      "Chr. 3q26.2 rearrangements",
+      null,
+      "9 (5.2%)"
+     ],
+     [
+      "−7/−7q",
+      null,
+      "12 (6.9%)"
+     ],
+     [
+      "+8",
+      null,
+      "23 (13.2%)"
+     ],
+     [
+      "+Ph",
+      null,
+      "20 (11.5%)"
+     ],
+     [
+      "Others",
+      null,
+      "50 (28.7%)"
+     ],
+     [
+      "Not reported",
+      "66",
+      null
+     ],
+     [
+      "High risk ACAs, yes, n (%)",
+      "174",
+      "72 (41.4%)"
+     ],
+     [
+      "Not reported",
+      "66",
+      null
+     ],
+     [
+      "CNS involvement, yes, n (%)",
+      "214",
+      "21 (9.8%)"
+     ],
+     [
+      "Not reported",
+      "26",
+      null
+     ],
+     [
+      "Extramedullary disease, yes, n (%)",
+      "220",
+      "43 (19.5%)"
+     ],
+     [
+      "Not reported",
+      "20",
+      null
+     ]
+    ]
+   },
+   "summary": "The cohort was predominantly male, and myeloid morphology was the most frequent phenotype. Complex karyotype was the most common individual ACA category. High risk ACAs comprise +8, +Ph, i[17q], +17, +19, +21, 11q23 and 3q26.2 rearrangements, −7/−7q abnormalities, and complex karyotype. CML denotes chronic myeloid leukemia; CML-BP and CML-CP denote its blast and chronic phases; ELTS denotes EUTOS long term survival; CNS denotes central nervous system; yrs and mo indicate years and months. The document contains inconsistencies: the table gives an ELTS denominator of 151 alongside category counts of 36, 33, and 22 with percentages of 39.6%, 36.3%, and 24.2%; the preceding narrative describes ELTS availability for all 151 patients. The table gives a progression interval range of 0.1–378 months, whereas the narrative gives 1–378 months."
+  },
+  {
+   "title": "Table 2. BCR::ABL1 transcripts and molecular alterations overall and by secondary or de novo CML-BP",
+   "data": {
+    "columns": [
+     "Molecular feature",
+     "All patients n",
+     "Secondary CML-BP n",
+     "de novo CML-BP n"
+    ],
+    "rows": [
+     [
+      "BCR::ABL1 transcript type (N = 129)",
+      null,
+      null,
+      null
+     ],
+     [
+      "e13a2",
+      "47",
+      "28",
+      "19"
+     ],
+     [
+      "e14a2",
+      "47",
+      "31",
+      "16"
+     ],
+     [
+      "e13a2 + e14a2",
+      "23",
+      "14",
+      "9"
+     ],
+     [
+      "e1a2",
+      "7",
+      "2",
+      "5"
+     ],
+     [
+      "e6a2",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "e8a2",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "e19a2",
+      "2",
+      "0",
+      "2"
+     ],
+     [
+      "e13a3",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "Not reported",
+      "111",
+      "75",
+      "36"
+     ],
+     [
+      "Presence of BCR::ABL1 mutations (N = 166)",
+      null,
+      null,
+      null
+     ],
+     [
+      "Yes",
+      "46 (27.7%)",
+      "39 (37.5%)",
+      "7 (11.3%)"
+     ],
+     [
+      "Not reported",
+      "74",
+      "47",
+      "27"
+     ],
+     [
+      "BCR::ABL1 mutations (N = 59), footnote a",
+      null,
+      null,
+      null
+     ],
+     [
+      "T315I",
+      "12",
+      "9",
+      "3"
+     ],
+     [
+      "E255K",
+      "11",
+      "10",
+      "1"
+     ],
+     [
+      "F317L",
+      "5",
+      "5",
+      "0"
+     ],
+     [
+      "Y253H",
+      "5",
+      "5",
+      "0"
+     ],
+     [
+      "F359V",
+      "3",
+      "3",
+      "0"
+     ],
+     [
+      "G250E",
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "G250R",
+      "2",
+      "1",
+      "1"
+     ],
+     [
+      "V299L",
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "E459K",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "F317I",
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "H396R",
+      "2",
+      "2",
+      "0"
+     ],
+     [
+      "Q252H",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "Y393C",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "V280I",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "Others",
+      "7 (+ 2 unknown)",
+      "5 (+ 2 unknown)",
+      "2"
+     ],
+     [
+      "Mutations/alterations in genes outside BCR::ABL1 (N = 30), footnote b",
+      null,
+      null,
+      null
+     ],
+     [
+      "WT1",
+      "5",
+      "4",
+      "1"
+     ],
+     [
+      "RUNX1, footnote c",
+      "1ᶜ + 3",
+      "1ᶜ + 2",
+      "1"
+     ],
+     [
+      "ASXL1, footnote c",
+      "1ᶜ + 1",
+      "1ᶜ + 1",
+      "0"
+     ],
+     [
+      "FLT3-ITD, footnote c",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "FLT3-TKD",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "BCORL1, footnote d",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "IDH1, footnote d",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "KRAS, footnote c",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "NRAS, footnote e",
+      "1ᵉ",
+      "1ᵉ",
+      "0"
+     ],
+     [
+      "CBFB:MYH11",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "MECOM",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "JAK2, footnote f",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "NPM1",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "TP53, footnotes e,g",
+      "1 + 1ᵉ + 1ᵍ",
+      "1 + 1ᵉ + 1ᵍ",
+      "0"
+     ],
+     [
+      "ZRSR2, footnote e",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "EZH2, footnote e",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "STAG2, footnote g",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "GATA2",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "NOTCH1, footnote f",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "BCR::ABL1 transcript type (N = 129), continued heading",
+      null,
+      null,
+      null
+     ],
+     [
+      "EV1 overexpression",
+      null,
+      null,
+      null
+     ],
+     [
+      "Not reported",
+      "210",
+      "125",
+      "85"
+     ]
+    ]
+   },
+   "summary": "Typical BCR::ABL1 transcripts predominated, and BCR::ABL1 mutations were more frequent in secondary CML-BP than in de novo disease. T315I and E255K were the most frequent named BCR::ABL1 mutations. Footnote a indicates that 11 patients carried multiple BCR::ABL1 mutations; footnote b indicates that 5 patients carried multiple mutations outside BCR::ABL1. Shared footnote letters c, d, e, f, and g identify alterations occurring in the same patient within each letter-defined group. A separate sequence of counts, 1, 1, 0, appears near the continuation of the table and may belong to EV1 overexpression in the overall, secondary, and de novo columns, respectively; the assignment is uncertain. The table reports BCR::ABL1 mutations in 46 (27.7%) of evaluable patients, whereas the narrative states 28.0%."
+  },
+  {
+   "title": "Table 3. Treatment response categories in CML-BP",
+   "data": {
+    "columns": [
+     "Response category",
+     "Responses at 3 months including alloSCT (N = 134)",
+     "Responses at 6 months including alloSCT (N = 112)",
+     "Best responses censored alloSCT (N = 123)",
+     "Best responses including alloSCT (N = 184)"
+    ],
+    "rows": [
+     [
+      "No response",
+      "34",
+      "19",
+      "37",
+      "47"
+     ],
+     [
+      "Return to CML-CP",
+      "12",
+      "3",
+      "5",
+      "5"
+     ],
+     [
+      "CHR + PCyR",
+      "29",
+      "9",
+      "18",
+      "11"
+     ],
+     [
+      "CCyR or BCR::ABL1 <1%",
+      "11",
+      "4",
+      "16",
+      "12"
+     ],
+     [
+      "MMR",
+      "11",
+      "14",
+      "15",
+      "9"
+     ],
+     [
+      "MR4",
+      "4",
+      "3",
+      "10",
+      "11"
+     ],
+     [
+      "MR4.5",
+      "6",
+      "6",
+      "7",
+      "12"
+     ],
+     [
+      "MR5",
+      "6",
+      "21",
+      "15",
+      "77"
+     ],
+     [
+      "Deceased",
+      "21",
+      "33",
+      null,
+      null
+     ],
+     [
+      "Observation shorter than 3 or 6 months, respectively",
+      "20",
+      "24",
+      null,
+      null
+     ],
+     [
+      "Not reported",
+      "86",
+      "104",
+      null,
+      null
+     ]
+    ]
+   },
+   "summary": "The table distinguishes response categories at fixed milestones from the best responses observed with or without alloSCT censoring. More deep molecular responses were recorded when alloSCT was included. MMR corresponds to BCR::ABL1 ≤ 0.1% international scale (IS), MR4 to BCR::ABL1 ≤ 0.01% IS, MR4.5 to BCR::ABL1 ≤ 0.0032% IS, and MR5 to BCR::ABL1 ≤ 0.001% IS. CHR indicates complete hematologic response, CCyR complete cytogenetic response, and PCyR partial cytogenetic response (Ph + ≤35%); alloSCT indicates allogeneic stem cell transplantation. The authors caution that best-response findings depend strongly on individual observation duration and should remain descriptive rather than be generalized."
+  },
+  {
+   "title": "Table 4. Secondary CML-BP compared with de novo CML-BP",
+   "data": {
+    "columns": [
+     "Variable",
+     "Secondary CML-BP (N = 151)",
+     "De novo CML-BP (N = 89)"
+    ],
+    "rows": [
+     [
+      "Patient characteristics",
+      null,
+      null
+     ],
+     [
+      "Male sex, n (%)",
+      "97 (64.2%)",
+      "47 (52.8%)"
+     ],
+     [
+      "Age at CML-BP onset (yrs), median (range)",
+      "49 (18–85)",
+      "48 (20–86)"
+     ],
+     [
+      "CML characteristics",
+      null,
+      null
+     ],
+     [
+      "CML-BP morphology, n/N (%): Myeloid",
+      "75/148 (50.7%)",
+      "42/85 (49.4%)"
+     ],
+     [
+      "Lymphoid",
+      "46/148 (31.1%)",
+      "25/85 (29.4%)"
+     ],
+     [
+      "Mixed",
+      "5/148 (3.4%)",
+      "5/85 (5.9%)"
+     ],
+     [
+      "Megakaryoblastic",
+      "1/148 (0.7%)",
+      "2/85 (2.4%)"
+     ],
+     [
+      "Unknown",
+      "21/148 (14.2%)",
+      "11/85 (12.9%)"
+     ],
+     [
+      "Not reported",
+      "3 (2.0%)",
+      "4 (4.5%)"
+     ],
+     [
+      "Additional chromosomal abnormalities (ACAs), yes, n/N (%)",
+      null,
+      null
+     ],
+     [
+      "Complex karyotype",
+      "38/101 (37.6%)",
+      "14/73 (19.2%)"
+     ],
+     [
+      "Chr. 3q26.2 rearrangements",
+      "6/101 (5.9%)",
+      "3/73 (4.1%)"
+     ],
+     [
+      "−7/−7q",
+      "12/101 (11.9%)",
+      "0/73 (0%)"
+     ],
+     [
+      "+8",
+      "23/101 (22.8%)",
+      "0/73 (0%)"
+     ],
+     [
+      "Other abnormalities",
+      "41/101 (40.6%)",
+      "22/73 (30.1%)"
+     ],
+     [
+      "Not reported",
+      "50 (33.1%)",
+      "16 (18.0%)"
+     ],
+     [
+      "High risk ACAs, yes, n/N (%)",
+      "56/101 (55.4%)",
+      "16/73 (21.9%)"
+     ],
+     [
+      "Not reported",
+      "50 (33.1%)",
+      "16 (18.0%)"
+     ],
+     [
+      "BCR::ABL1 mutations present, n/N (%)",
+      "39/104 (37.5%)",
+      "7/62 (11.3%)"
+     ],
+     [
+      "Not reported",
+      "47 (31.1%)",
+      "27 (30.3%)"
+     ],
+     [
+      "CNS involvement, yes, n/N (%)",
+      "10/133 (7.5%)",
+      "11/81 (13.6%)"
+     ],
+     [
+      "Not reported",
+      "18 (11.9%)",
+      "8 (9.0%)"
+     ],
+     [
+      "Extramedullary disease, yes, n/N (%)",
+      "27/136 (19.9%)",
+      "16/84 (19.0%)"
+     ],
+     [
+      "Not reported",
+      "15 (9.9%)",
+      "5 (5.6%)"
+     ]
+    ]
+   },
+   "summary": "Age and phenotype distributions were broadly similar between secondary and de novo CML-BP, whereas high risk ACAs and BCR::ABL1 mutations were more frequent in secondary disease. The authors found no significant difference between groups in CNS or extramedullary involvement. The table footnote defines high risk ACAs as +8, +Ph, i[17q], +17, +19, +21, 11q23 and 3q26.2 rearrangements, −7/7q abnormalities, and complex karyotype. Although the discussion describes a slight female predominance in de novo disease, the table reports male sex in 47 (52.8%) of that group; the narrative comparison instead describes a higher female proportion in de novo than in secondary disease."
+  }
+ ],
+ "main_conclusion": "CML-BP remains biologically and clinically heterogeneous with poor outcomes, supporting treatment tailored to patient and disease characteristics to eradicate blasts and achieve a deep molecular response. AlloSCT should be offered to every eligible patient, although this analysis could not fully establish its effect on survival. The authors advocate ELTS use until a BP-specific score becomes available and reassessment of established prognostic factors such as CNS involvement.",
+ "narrative_summary": "The European LeukemiaNet Blast Phase Registry examined presentation, treatment, and outcomes in an international observational cohort of 240 adults with CML-BP diagnosed after January 1st, 2015. Median age at BP onset was 49 years; 89 patients (37.0%) presented with de novo BP. Management varied substantially: TKI plus chemotherapy was the most frequent initial approach, and 132/240 patients (55.0%) underwent alloSCT for BP during their disease course.\n\nAt a median follow up of 27.8 months, median overall survival was 23.8 months (95% CI: 17.0–34.8). De novo BP had better survival than secondary BP: median 29.7 vs. 18.0 months, HR 0.80 [95% CI: 0.66–0.98], p = 0.032. Lymphoid disease also had better survival than myeloid disease: median 32.2 vs. 17.0 months, HR 0.54 [95% CI: 0.34–0.86], p = 0.009. CNS or extramedullary involvement did not significantly distinguish survival. AlloSCT increased deep molecular response rates, but its survival contribution could not be isolated.\n\nThe authors favor individualized therapy aimed at blast eradication, intensive supportive care, timely transplantation for eligible patients, complete molecular profiling, and ELTS-based assessment pending a BP-specific score. For secondary BP, TKI selection should account for prior treatment, with a strong preference for second or third generation TKI. Observational design, national differences in treatment access, and exploratory statistical comparisons limit inference; all p-values require descriptive interpretation.",
+ "diseases_and_conditions": [
+  {
+   "name": "chronic myeloid leukemia",
+   "context": "Underlying disease examined through an international registry of patients developing blast phase."
+  },
+  {
+   "name": "CML-BP",
+   "context": "Main clinical condition studied, characterized by heterogeneous biology, treatment approaches, and poor survival."
+  },
+  {
+   "name": "CML-CP",
+   "context": "Preceding disease phase in patients with secondary BP and a possible state regained after treatment."
+  },
+  {
+   "name": "de novo BP",
+   "context": "BP present at initial diagnosis, associated with better survival than BP arising after a preceding CP."
+  },
+  {
+   "name": "secondary BP",
+   "context": "BP developing after a preceding CP, with more frequent high-risk ACAs and BCR::ABL1 mutations than de novo BP."
+  },
+  {
+   "name": "myeloid BP",
+   "context": "BP phenotype associated with poorer survival than the lymphoid phenotype."
+  },
+  {
+   "name": "lymphoid BP",
+   "context": "BP phenotype associated with better survival and more frequent use of chemotherapy and alloSCT than myeloid BP."
+  },
+  {
+   "name": "mixed",
+   "context": "One of the BP phenotypes documented in the registry."
+  },
+  {
+   "name": "megakaryoblastic",
+   "context": "An uncommon BP phenotype represented in the registry."
+  },
+  {
+   "name": "CNS involvement",
+   "context": "Recognized high-risk manifestation that did not show a significant survival difference when assessed together with extramedullary involvement."
+  },
+  {
+   "name": "extramedullary disease",
+   "context": "Disease manifestation evaluated at BP onset; its established adverse prognostic role was questioned by the registry findings."
+  },
+  {
+   "name": "Ph + acute lymphoblastic leukemia",
+   "context": "The authors considered the similar phenotype distribution across BP groups supportive of its absence from the registry."
+  },
+  {
+   "name": "acute leukemia",
+   "context": "BP is described as an aggressive acute leukemia presentation; recovery of normal hematopoiesis is contrasted with that in acute leukemias."
+  },
+  {
+   "name": "pediatric CML in BP",
+   "context": "A cited expert consortium had developed treatment recommendations for this population, unlike the adult population."
+  },
+  {
+   "name": "disease relapse",
+   "context": "Described as occurring in almost all patients treated with TKI monotherapy when alloSCT is not performed."
+  },
+  {
+   "name": "multiple myeloma",
+   "context": "Mentioned in the lead author's research biography rather than as a registry condition."
+  },
+  {
+   "name": "plasma cell disorders",
+   "context": "Mentioned as an area of the lead author's clinical and research work."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "tyrosine kinase inhibitors",
+   "mechanism": "Inhibit the abnormal tyrosine kinase BCR::ABL1.",
+   "context": "Principal treatment class in CML and the foundation of most BP treatment strategies."
+  },
+  {
+   "name": "second-generation TKIs",
+   "mechanism": null,
+   "context": "Broader exposure to these treatments was an aim of restricting registry recruitment to recently diagnosed BP."
+  },
+  {
+   "name": "third generation TKI",
+   "mechanism": null,
+   "context": "Alongside second-generation agents, strongly favored by the authors for BP evolving after CML-CP, with selection informed by previous therapies."
+  },
+  {
+   "name": "dasatinib",
+   "mechanism": null,
+   "context": "Most frequently used initial TKI; its use was associated with younger age and a shorter preceding CP."
+  },
+  {
+   "name": "imatinib",
+   "mechanism": null,
+   "context": "Frequently used for de novo BP and preferentially used when BCR::ABL1 mutations were absent."
+  },
+  {
+   "name": "ponatinib",
+   "mechanism": null,
+   "context": "More frequently used in patients with BCR::ABL1 mutations; first-line use was confined to secondary BP."
+  },
+  {
+   "name": "nilotinib",
+   "mechanism": null,
+   "context": "One of the TKIs used for initial BP treatment."
+  },
+  {
+   "name": "Bosutinib",
+   "mechanism": null,
+   "context": "Used infrequently as first-line BP therapy."
+  },
+  {
+   "name": "allogeneic stem cell transplantation",
+   "mechanism": null,
+   "context": "Increased deep molecular response rates and should be offered to every eligible patient; its survival contribution could not be clearly isolated."
+  },
+  {
+   "name": "chemotherapy",
+   "mechanism": null,
+   "context": "Most commonly combined with a TKI in first-line BP treatment, with substantial variation in the chosen regimen."
+  },
+  {
+   "name": "TKI monotherapy",
+   "mechanism": null,
+   "context": "Background evidence describes usually brief remissions and almost inevitable relapse without alloSCT."
+  },
+  {
+   "name": "TKI plus chemotherapy",
+   "mechanism": null,
+   "context": "Most frequently used treatment combination at the first occurrence of BP."
+  },
+  {
+   "name": "TKI plus chemotherapy and alloSCT",
+   "mechanism": null,
+   "context": "One of the combined first-line treatment approaches recorded in the registry."
+  },
+  {
+   "name": "TKI and alloSCT",
+   "mechanism": null,
+   "context": "A treatment combination used at initial BP presentation."
+  },
+  {
+   "name": "CNS prophylaxis",
+   "mechanism": null,
+   "context": "Recorded together with CNS-directed treatment as an approach used in a subset of patients."
+  },
+  {
+   "name": "CNS therapy",
+   "mechanism": null,
+   "context": "Used in some patients; the authors could not determine why CNS involvement lacked an apparent survival effect."
+  },
+  {
+   "name": "systemic chemotherapy",
+   "mechanism": null,
+   "context": "Some patients received combinations containing drugs with CNS activity."
+  },
+  {
+   "name": "methotrexate",
+   "mechanism": null,
+   "context": "Named as a CNS-active component of systemic chemotherapy."
+  },
+  {
+   "name": "lomustine",
+   "mechanism": null,
+   "context": "Named as a CNS-active component of systemic chemotherapy."
+  },
+  {
+   "name": "intrathecal chemotherapy",
+   "mechanism": null,
+   "context": "Considered a possible explanation for the lack of an apparent adverse survival effect from CNS involvement, without a confirmed causal attribution."
+  },
+  {
+   "name": "FLAG-IDA",
+   "mechanism": null,
+   "context": "Copland et al. reported that its combination with ponatinib could be safe and effective in lymphoid or myeloid BP."
+  },
+  {
+   "name": "HyperCVAD",
+   "mechanism": null,
+   "context": "Cited studies reported efficacy when combined with TKIs in lymphoid BP."
+  },
+  {
+   "name": "3 + 7",
+   "mechanism": null,
+   "context": "Cited studies reported efficacy when combined with TKIs in myeloid BP."
+  },
+  {
+   "name": "intensive supportive therapy",
+   "mechanism": null,
+   "context": "Emphasized because of early deaths after BP diagnosis."
+  },
+  {
+   "name": "maintenance therapy with TKI",
+   "mechanism": null,
+   "context": "Suggested as a possible benefit for patients with intermediate or high ELTS scores, requiring further assessment."
+  },
+  {
+   "name": "standard dose induction chemotherapy",
+   "mechanism": null,
+   "context": "Its contribution to BP outcomes is intended for evaluation in future registry analyses."
+  },
+  {
+   "name": "treatment free remission",
+   "mechanism": null,
+   "context": "BP occurred in patients who had stopped TKI under this treatment approach."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "BCR::ABL1",
+   "role": "Treatment target, molecular response marker, and treatment-selection marker",
+   "context": "Its kinase activity is targeted by TKIs; transcript levels define molecular responses, and mutations influenced TKI selection."
+  },
+  {
+   "name": "e13a2",
+   "role": "Transcript characterization",
+   "context": "A common BCR::ABL1 transcript identified in the registry."
+  },
+  {
+   "name": "e14a2",
+   "role": "Transcript characterization",
+   "context": "A common BCR::ABL1 transcript identified in the registry."
+  },
+  {
+   "name": "e13a2 + e14a2",
+   "role": "Transcript characterization",
+   "context": "Concurrent BCR::ABL1 transcript pattern reported in both secondary and de novo BP."
+  },
+  {
+   "name": "e1a2",
+   "role": "Transcript characterization",
+   "context": "An atypical BCR::ABL1 transcript documented in the registry."
+  },
+  {
+   "name": "e6a2",
+   "role": "Transcript characterization",
+   "context": "An atypical BCR::ABL1 transcript documented in the registry."
+  },
+  {
+   "name": "e8a2",
+   "role": "Transcript characterization",
+   "context": "An atypical BCR::ABL1 transcript documented in the registry."
+  },
+  {
+   "name": "e19a2",
+   "role": "Transcript characterization",
+   "context": "An atypical BCR::ABL1 transcript documented in the registry."
+  },
+  {
+   "name": "e13a3",
+   "role": "Transcript characterization",
+   "context": "An atypical BCR::ABL1 transcript documented in the registry."
+  },
+  {
+   "name": "T315I",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Most frequently reported BCR::ABL1 mutation in the registry."
+  },
+  {
+   "name": "E255K",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Among the most frequently reported BCR::ABL1 mutations."
+  },
+  {
+   "name": "F317L",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in patients with secondary BP."
+  },
+  {
+   "name": "Y253H",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in patients with secondary BP."
+  },
+  {
+   "name": "F359V",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in patients with secondary BP."
+  },
+  {
+   "name": "G250E",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in patients with secondary BP."
+  },
+  {
+   "name": "G250R",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in both secondary and de novo BP."
+  },
+  {
+   "name": "V299L",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in patients with secondary BP."
+  },
+  {
+   "name": "E459K",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in a patient with secondary BP."
+  },
+  {
+   "name": "F317I",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in patients with secondary BP."
+  },
+  {
+   "name": "H396R",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in patients with secondary BP."
+  },
+  {
+   "name": "Q252H",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in a patient with secondary BP."
+  },
+  {
+   "name": "Y393C",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in a patient with secondary BP."
+  },
+  {
+   "name": "V280I",
+   "role": "BCR::ABL1 mutation characterization",
+   "context": "Reported in a patient with secondary BP."
+  },
+  {
+   "name": "WT1",
+   "role": "Additional molecular characterization",
+   "context": "Alterations outside BCR::ABL1 were documented in both secondary and de novo BP; their outcome impact was not established."
+  },
+  {
+   "name": "RUNX1",
+   "role": "Additional molecular characterization",
+   "context": "Alterations outside BCR::ABL1 were documented in both secondary and de novo BP."
+  },
+  {
+   "name": "ASXL1",
+   "role": "Additional molecular characterization",
+   "context": "Alterations were documented in secondary BP."
+  },
+  {
+   "name": "FLT3-ITD",
+   "role": "Additional molecular characterization",
+   "context": "An alteration outside BCR::ABL1 reported in secondary BP."
+  },
+  {
+   "name": "FLT3-TKD",
+   "role": "Additional molecular characterization",
+   "context": "An alteration outside BCR::ABL1 reported in secondary BP."
+  },
+  {
+   "name": "BCORL1",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "IDH1",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "KRAS",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "NRAS",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "CBFB:MYH11",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "MECOM",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "JAK2",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "NPM1",
+   "role": "Additional molecular characterization and potential treatment relevance",
+   "context": "An alteration was reported in de novo BP; the discussion states that availability of specific inhibitors will provide additional treatment options."
+  },
+  {
+   "name": "TP53",
+   "role": "Additional molecular characterization",
+   "context": "Alterations were reported in secondary BP."
+  },
+  {
+   "name": "ZRSR2",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "EZH2",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "STAG2",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "GATA2",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in de novo BP."
+  },
+  {
+   "name": "NOTCH1",
+   "role": "Additional molecular characterization",
+   "context": "An alteration was reported in secondary BP."
+  },
+  {
+   "name": "EV1 overexpression",
+   "role": "Additional molecular characterization",
+   "context": "Listed among molecular alterations outside BCR::ABL1."
+  },
+  {
+   "name": "FLT3",
+   "role": "Potential treatment relevance",
+   "context": "Named in the discussion as an example of a reported molecular target for which specific inhibitors will offer additional treatment options."
+  },
+  {
+   "name": "additional chromosomal abnormalities",
+   "role": "Cytogenetic characterization",
+   "context": "Assessed at BP onset, with high-risk abnormalities occurring more frequently in secondary BP."
+  },
+  {
+   "name": "complex karyotype",
+   "role": "High-risk cytogenetic feature",
+   "context": "Most frequent high-risk chromosomal abnormality reported in the registry."
+  },
+  {
+   "name": "+8",
+   "role": "High-risk cytogenetic feature",
+   "context": "Included in the high-risk ACA definition and observed in secondary BP."
+  },
+  {
+   "name": "+Ph",
+   "role": "High-risk cytogenetic feature",
+   "context": "An additional Philadelphia chromosome reported among ACAs and included in the high-risk definition."
+  },
+  {
+   "name": "−7/−7q",
+   "role": "High-risk cytogenetic feature",
+   "context": "Chromosome 7/7q abnormalities reported in secondary BP and included in the high-risk ACA definition."
+  },
+  {
+   "name": "3q26.2",
+   "role": "High-risk cytogenetic feature",
+   "context": "Rearrangements at this locus were included in the high-risk ACA definition and occurred in both BP groups."
+  },
+  {
+   "name": "i[17q]",
+   "role": "High-risk cytogenetic feature",
+   "context": "Included in the document's definition of high-risk ACAs."
+  },
+  {
+   "name": "+17",
+   "role": "High-risk cytogenetic feature",
+   "context": "Included in the document's definition of high-risk ACAs."
+  },
+  {
+   "name": "+19",
+   "role": "High-risk cytogenetic feature",
+   "context": "Included in the document's definition of high-risk ACAs."
+  },
+  {
+   "name": "+21",
+   "role": "High-risk cytogenetic feature",
+   "context": "Included in the document's definition of high-risk ACAs."
+  },
+  {
+   "name": "11q23",
+   "role": "High-risk cytogenetic feature",
+   "context": "Rearrangements at this locus were included in the high-risk ACA definition."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "ELTS",
+   "description": "EUTOS long term survival score, classified as low, intermediate, or high risk at CML diagnosis. Intermediate and high categories remained associated with inferior survival after BP development; the authors support its use until a BP-specific score is developed."
+  },
+  {
+   "name": "ELN",
+   "description": "The cited BP definition requires ≥30% blasts in peripheral blood and/or bone marrow."
+  },
+  {
+   "name": "WHO",
+   "description": "The BP definition used for registry inclusion requires ≥20% blasts; the authors favor this threshold."
+  },
+  {
+   "name": "CHR",
+   "description": "Complete hematologic response, used to evaluate treatment response at scheduled milestones and at best response."
+  },
+  {
+   "name": "PCyR",
+   "description": "Partial cytogenetic response, defined as Ph + ≤35% and grouped with CHR in the response table."
+  },
+  {
+   "name": "CCyR",
+   "description": "Complete cytogenetic response; the response table groups this category with BCR::ABL1 <1%."
+  },
+  {
+   "name": "MMR",
+   "description": "Major molecular response category defined by BCR::ABL1 ≤ 0.1% international scale (IS)."
+  },
+  {
+   "name": "MR4",
+   "description": "Molecular response category defined by BCR::ABL1 ≤ 0.01% IS."
+  },
+  {
+   "name": "MR4.5",
+   "description": "Molecular response category defined by BCR::ABL1 ≤ 0.0032% IS."
+  },
+  {
+   "name": "MR5",
+   "description": "Molecular response category defined by BCR::ABL1 ≤ 0.001% IS."
+  },
+  {
+   "name": "international scale",
+   "description": "Reference scale used to express BCR::ABL1 transcript levels for molecular response classification."
+  }
+ ],
+ "main_findings": [
+  {
+   "description": "Overall survival remained poor after the diagnosis of CML-BP.",
+   "metric": "Median overall survival",
+   "value": "23.8 months",
+   "ci_95": "17.0–34.8",
+   "p_value": null,
+   "n_events": null,
+   "context": "The analysis included 240 patients, with a median follow up of 27.8 months."
+  },
+  {
+   "description": "Early mortality was substantial at the response assessment milestones.",
+   "metric": "Mortality proportion",
+   "value": "15.7% at 3 months; 29.5% at 6 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "21 at 3 months; 33 at 6 months",
+   "context": "The respective evaluable populations were 134 and 112 patients. These deaths were not identified as treatment-related deaths."
+  },
+  {
+   "description": "At the 3-month assessment, half of evaluable patients had attained at least CHR, while a smaller proportion had attained CCyR.",
+   "metric": "Response proportion",
+   "value": "CHR: 50.0%; CCyR: 28.4%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "CHR: 67; CCyR: 38",
+   "context": "Responses were assessed in 134 patients and included outcomes after alloSCT."
+  },
+  {
+   "description": "Molecular responses were observed by 3 months.",
+   "metric": "Molecular response proportion",
+   "value": "MMR: 20.1%; MR4.5: 9.0%; MR5: 9.0%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "MMR: 27; MR4.5: 12; MR5: 12",
+   "context": "These are the narrative results for 134 evaluable patients. The document is internally inconsistent for MR5 at 3 months: the narrative gives 12 (9.0%), whereas Table 3 assigns 6 patients to MR5."
+  },
+  {
+   "description": "A substantial proportion of evaluable patients remained in BP without a response at 3 months.",
+   "metric": "No-response proportion",
+   "value": "25.4%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "34",
+   "context": "The 3-month assessment included 134 patients."
+  },
+  {
+   "description": "Censoring response observations at alloSCT did not significantly alter the 3-month findings.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Only three patients had a response measurement after alloSCT at this milestone."
+  },
+  {
+   "description": "At 6 months, approximately half of evaluable patients had attained at least CHR, and CCyR was also observed.",
+   "metric": "Response proportion",
+   "value": "CHR: 50.9%; CCyR: 42.9",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "CHR: 57; CCyR: 48",
+   "context": "The evaluable population comprised 112 patients. The narrative reports the CCyR figure as 42.9 without a percentage sign."
+  },
+  {
+   "description": "Molecular responses at 6 months included MMR and deeper responses.",
+   "metric": "Molecular response proportion",
+   "value": "MMR: 39.3%; MR4.5: 24.1%; MR5: 18.8%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "MMR: 44; MR4.5: 27; MR5: 21",
+   "context": "The 6-month assessment included 112 patients."
+  },
+  {
+   "description": "Some patients still had no treatment response at 6 months.",
+   "metric": "No-response proportion",
+   "value": "17.0%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "19",
+   "context": "Among the 112 evaluable patients, 11 response observations were obtained after alloSCT."
+  },
+  {
+   "description": "Best response rates before censoring at alloSCT included hematologic, cytogenetic, and molecular responses.",
+   "metric": "Best response proportion with alloSCT censoring",
+   "value": "CHR: 68.9%; CCyR: 51.2%; MMR: 38.2%; MR5: 12.2%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3 gives a population of 123 for best responses censored at alloSCT. Best responses depend on individual observation duration and were considered descriptive rather than generalizable."
+  },
+  {
+   "description": "Including alloSCT was associated with higher proportions of deep molecular responses.",
+   "metric": "Best molecular response proportion",
+   "value": "MMR: 59.2%; MR5: 41.8%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Best response data including alloSCT were available for 184 patients. The authors reported an increase in MR4 or better with alloSCT, but could not separate its contribution to survival because transplantation occurred at different disease stages and was not uniformly part of first-line treatment."
+  },
+  {
+   "description": "CNS and/or extramedullary involvement was not associated with a significant overall survival difference.",
+   "metric": "HR",
+   "value": "1.17",
+   "ci_95": "0.73–1.88",
+   "p_value": "0.519",
+   "n_events": null,
+   "context": "Median overall survival was 28.5 months with CNS and/or extramedullary involvement versus 23.8 months without these features."
+  },
+  {
+   "description": "Patients presenting with de novo BP had significantly better overall survival than patients whose BP followed CP.",
+   "metric": "HR",
+   "value": "0.80",
+   "ci_95": "0.66–0.98",
+   "p_value": "0.032",
+   "n_events": null,
+   "context": "Median overall survival was 29.7 months for de novo BP versus 18.0 months for BP following CP."
+  },
+  {
+   "description": "The lymphoid phenotype was associated with significantly better overall survival than the myeloid phenotype.",
+   "metric": "HR",
+   "value": "0.54",
+   "ci_95": "0.34–0.86",
+   "p_value": "0.009",
+   "n_events": null,
+   "context": "Median overall survival was 32.2 months for LyBP versus 17.0 months for MyBP."
+  },
+  {
+   "description": "Overall survival was comparable between patients with low ELTS at CML diagnosis and patients with de novo BP.",
+   "metric": "HR",
+   "value": "1.09",
+   "ci_95": "0.68–1.75",
+   "p_value": "0.713",
+   "n_events": null,
+   "context": "Median overall survival was 34.8 months for low ELTS versus 29.7 months for de novo BP."
+  },
+  {
+   "description": "Intermediate ELTS at CML diagnosis was associated with significantly worse survival after BP than low ELTS.",
+   "metric": "HR",
+   "value": "2.35",
+   "ci_95": "1.35–4.11",
+   "p_value": "0.003",
+   "n_events": null,
+   "context": "Median overall survival was 11.4 months for intermediate ELTS versus 34.8 months for low ELTS."
+  },
+  {
+   "description": "High ELTS at CML diagnosis was associated with significantly worse survival after BP than low ELTS.",
+   "metric": "HR",
+   "value": "2.75",
+   "ci_95": "1.57–4.81",
+   "p_value": "< 0.001",
+   "n_events": null,
+   "context": "Median overall survival was 9.9 months for high ELTS versus 34.8 months for low ELTS."
+  },
+  {
+   "description": "A higher blast proportion was associated with a numerically higher death hazard, but the difference was not significant.",
+   "metric": "Relative death hazard",
+   "value": "1.7-times",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Patients with ≥30% blasts were compared with those with 20–29% blasts. Median survival was 15.7 months and 20.7 months, respectively."
+  },
+  {
+   "description": "Within de novo BP, survival did not significantly differ between blast proportion categories.",
+   "metric": "HR",
+   "value": "1.19",
+   "ci_95": "0.47–2.99",
+   "p_value": "0.706",
+   "n_events": null,
+   "context": "Comparison of ≥30% blasts with 20–29% blasts among patients with de novo BP."
+  },
+  {
+   "description": "Within BP following CP, the difference in survival between blast proportion categories did not reach significance.",
+   "metric": "HR",
+   "value": "2.10",
+   "ci_95": "0.94–4.74",
+   "p_value": "0.072",
+   "n_events": null,
+   "context": "Comparison of ≥30% blasts with 20–29% blasts among patients with preceding CP. All statistical comparisons in the study were exploratory, with p-values interpreted descriptively."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": null,
+  "notable_adverse_events": []
+ },
+ "subgroup_analyses": [
+  "Patients given dasatinib as first-line treatment were younger than those receiving other TKIs: median age 45 vs. 50 years, p = 0.0291. Patients receiving alloSCT were also younger than those not transplanted: median age 43 vs. 50 years, p = 0.010. Patients receiving ponatinib were older than the comparison group: median age 53 vs 47 years, p = 0.0219.",
+  "A shorter CP duration before BP was associated with use of dasatinib, with median durations of 16 vs. 34 months, p = 0.0060, and with alloSCT, with median durations of 14 vs. 31 months, p = 0.0394.",
+  "Imatinib was used more often when BCR::ABL1 mutations were absent than when they were present: 29.7% vs. 9.5%, p = 0.0111. Ponatinib was used more often when mutations were present than when absent: 35.7% vs. 11.0%, p = 0.0007.",
+  "Chemotherapy was more frequently used in LyBP than MyBP: OR 5.10, 95% CI 2.1–12.1, p < 0.0001. AlloSCT was also more frequent in LyBP: OR 2.37, 95% CI 1.2–4.8, p = 0.0181.",
+  "Secondary CML-BP included 151 patients and de novo CML-BP included 89. Median age at BP onset was 49 (18–85) years in secondary CML-BP and 48 (20–86) years in de novo CML-BP. Male patients numbered 97 (64.2%) and 47 (52.8%), respectively. The female proportion was higher in de novo BP than secondary BP, 47.2% vs. 35.8%, but this difference was not statistically significant.",
+  "Phenotype distributions were similar between secondary and de novo CML-BP. In that order, myeloid morphology occurred in 75/148 (50.7%) and 42/85 (49.4%); lymphoid morphology in 46/148 (31.1%) and 25/85 (29.4%); mixed morphology in 5/148 (3.4%) and 5/85 (5.9%); megakaryoblastic morphology in 1/148 (0.7%) and 2/85 (2.4%); and unknown morphology in 21/148 (14.2%) and 11/85 (12.9%). Morphology was not reported for 3 (2.0%) and 4 (4.5%), respectively.",
+  "Atypical BCR::ABL1 transcripts were more frequent in de novo BP than secondary BP: 17.0% versus 3.9%, p = 0.028.",
+  "For secondary versus de novo CML-BP, complex karyotype occurred in 38/101 (37.6%) versus 14/73 (19.2%); Chr. 3q26.2 rearrangements in 6/101 (5.9%) versus 3/73 (4.1%); −7/−7q in 12/101 (11.9%) versus 0/73 (0%); +8 in 23/101 (22.8%) versus 0/73 (0%); and other ACAs in 41/101 (40.6%) versus 22/73 (30.1%). ACA information was not reported for 50 (33.1%) versus 16 (18.0%).",
+  "High risk ACAs were more frequent in secondary CML-BP than de novo CML-BP: 56/101 (55.4%) versus 16/73 (21.9%). These data were not reported for 50 (33.1%) and 16 (18.0%), respectively.",
+  "BCR::ABL1 mutations were more frequent in secondary CML-BP than de novo CML-BP: 39/104 (37.5%) versus 7/62 (11.3%). Mutation status was not reported for 47 (31.1%) and 27 (30.3%), respectively.",
+  "CNS involvement occurred in 10/133 (7.5%) of secondary CML-BP and 11/81 (13.6%) of de novo CML-BP; these data were not reported for 18 (11.9%) and 8 (9.0%), respectively. Extramedullary disease occurred in 27/136 (19.9%) and 16/84 (19.0%); these data were not reported for 15 (9.9%) and 5 (5.6%). Neither involvement comparison was statistically significant.",
+  "First-line imatinib was more frequently used in de novo BP: OR 13.09, 95% CI [6.44; 26.63], p < 0.001. First-line ponatinib was confined to secondary BP, where its frequency was 21.4%, p < 0.0001. Other treatments were relatively balanced between the groups.",
+  "Response distributions at 3 and 6 months did not differ significantly between secondary BP and de novo BP. The de novo group showed a trend toward better responses at 6 months, but significance was not reached: Mann–Whitney test p = 0.06.",
+  "Patients enrolled retrospectively after death comprised Thirty percent of the registry population and were mainly included between 2015 and 2017. Their survival did not differ significantly from that of patients included after 2018; the authors considered the potential effect of this selection on observed OS negligible."
+ ],
+ "secondary_results": [
+  "At January 10, 2023, the registry contained 263 patients, of whom 240 were included in the analysis. Twenty-three were excluded because BP diagnosis was insufficiently established, BP preceded January 1st, 2015, or data were incomplete.",
+  "The overall cohort included 144 male patients (60.0%). Median age at CML diagnosis was 45 (13–86) years, and median age at CML-BP onset was 49 (18–86) years.",
+  "At initial diagnosis, 151 patients (62.9%) had CML-CP and 89 (37.0%) had CML-BP. The median interval from CML diagnosis to BP was 29.1 months. The document gives inconsistent ranges for this interval: 1–378 in the narrative and 0.1–378 in Table 1. Two patients developed BP after stopping TKI within a treatment free remission strategy.",
+  "For ELTS at CML-CP diagnosis, Table 1 lists low risk in 36 (39.6%), intermediate risk in 33 (36.3%), and high risk in 22 (24.2%). The document states that ELTS was available for all 151 patients with preceding CML, although the listed category counts do not account for that stated population.",
+  "Among 233 patients with morphology information, CML-BP was myeloid in 117 (50.2%), lymphoid in 71 (30.5%), mixed in 10 (4.3%), megakaryoblastic in 3 (1.3%), and unknown in 32 (13.7%). Morphology was not reported for 7 patients.",
+  "ACA information was available for 174/240 patients; 101 (58.0%) had at least one ACA. Complex karyotype occurred in 52 (29.9%), Chr. 3q26.2 rearrangements in 9 (5.2%), −7/−7q in 12 (6.9%), +8 in 23 (13.2%), +Ph in 20 (11.5%), and other ACAs in 50 (28.7%). ACA information was not reported for 66 patients.",
+  "High risk ACAs occurred in 72/174 (41.4%), with information not reported for 66 patients. Table 1 defines this category using +8, +Ph, i[17q], +17, +19, +21, 11q23 and 3q26.2 rearrangements, −7/−7q abnormalities, and complex karyotype.",
+  "CNS involvement was present in 21/214 (9.8%), with information not reported for 26 patients. Extramedullary disease was present in 43/220 (19.5%), with information not reported for 20 patients.",
+  "BCR::ABL1 transcript information was available for 129 patients. e13a2 and/or e14a2 occurred in 117/129 (90.7%), while Twelve patients had atypical transcripts.",
+  "BCR::ABL1 transcript counts, ordered as all patients, secondary CML-BP, and de novo CML-BP, were: e13a2, 47, 28, 19; e14a2, 47, 31, 16; e13a2 + e14a2, 23, 14, 9; e1a2, 7, 2, 5; e6a2, 1, 0, 1; e8a2, 1, 1, 0; e19a2, 2, 0, 2; and e13a3, 1, 0, 1. Transcript type was not reported for 111, 75, and 36 patients, respectively.",
+  "Table 2 reports BCR::ABL1 mutations in 46/166 (27.7%); the narrative describes their frequency as 28.0%. Mutation status was not reported for 74 patients overall, including 47 with secondary CML-BP and 27 with de novo CML-BP. Eleven patients had more than one BCR::ABL1 mutation.",
+  "For BCR::ABL1 mutations, Table 2 uses N = 59. Counts ordered as all patients, secondary CML-BP, and de novo CML-BP were: T315I, 12, 9, 3; E255K, 11, 10, 1; F317L, 5, 5, 0; Y253H, 5, 5, 0; F359V, 3, 3, 0; G250E, 2, 2, 0; G250R, 2, 1, 1; V299L, 2, 2, 0; E459K, 1, 1, 0; F317I, 2, 2, 0; H396R, 2, 2, 0; Q252H, 1, 1, 0; Y393C, 1, 1, 0; and V280I, 1, 1, 0. The other-mutation category lists 7 (+2 unknown) overall and 5 (+2 unknown) for secondary CML-BP; its de novo count is not unambiguously assigned in the document.",
+  "Thirty alterations in genes other than BCR::ABL1 were reported in 21 patients. Their distribution was heterogeneous, without a common pattern. Five patients had more than one mutation.",
+  "Counts for alterations outside BCR::ABL1, ordered as all patients, secondary CML-BP, and de novo CML-BP, were: WT1, 5, 4, 1; RUNX1, 1 + 3, 1 + 2, 1; ASXL1, 1 + 1, 1 + 1, 0; FLT3-ITD, 1, 1, 0; FLT3-TKD, 1, 1, 0; BCORL1, 1, 1, 0; IDH1, 1, 1, 0; KRAS, 1, 1, 0; NRAS, 1, 1, 0; CBFB:MYH11, 1, 1, 0; MECOM, 1, 1, 0; JAK2, 1, 1, 0; NPM1, 1, 0, 1; TP53, 1 + 1 + 1, 1 + 1 + 1, 0; ZRSR2, 1, 1, 0; EZH2, 1, 1, 0; STAG2, 1, 1, 0; GATA2, 1, 0, 1; and NOTCH1, 1, 1, 0.",
+  "Table 2 links one RUNX1 alteration, one ASXL1 alteration, FLT3-ITD, and KRAS to the same patient; BCORL1 and IDH1 to another patient; NRAS, one TP53 alteration, ZRSR2, and EZH2 to another; JAK2 and NOTCH1 to another; and another TP53 alteration and STAG2 to another. The table lists EV1 overexpression, but the nearby counts 1, 1, 0 are not unambiguously attached to that row. Alterations outside BCR::ABL1 were not reported for 210 patients overall, 125 with secondary CML-BP, and 85 with de novo CML-BP.",
+  "The median number of BP treatment lines was 3. During BP treatment, 132/240 patients (55.0%) underwent at least one alloSCT. An additional 16 had undergone alloSCT during CML-CP and subsequently developed BP.",
+  "Initial BP treatment information was complete for 232 patients. A TKI was not used in 16.9%. TKI plus chemotherapy was the most common approach, at 42.7%, followed by TKI alone at 21.1%. TKI plus chemotherapy and alloSCT accounted for 15.1%, while 10 patients received TKI and alloSCT. The median interval from BP diagnosis to alloSCT was 6 months.",
+  "The most frequently used initial TKI was dasatinib, at 32.3%, followed by imatinib at 26.7% and ponatinib at 13.4%. Median treatment duration was 121 days for dasatinib, 94 days for imatinib, 94 days for nilotinib, and 87 days for ponatinib. Bosutinib was used first-line in 4 patients, with a median duration of 187 days.",
+  "CNS prophylaxis or treatment was administered to 44 patients. An additional Twenty-three received systemic chemotherapy containing CNS-active agents, including methotrexate and lomustine. The discussion reports Sixtyseven patients (29%) receiving CNS-effective treatment.",
+  "Table 3 gives the following response-category counts at 3 months, including alloSCT, for N = 134: no response, 34; return to CML-CP, 12; CHR + PCyR, 29; CCyR or BCR::ABL1 <1%, 11; MMR, 11; MR4, 4; MR4.5, 6; MR5, 6; deceased, 21. Observation was less than 3 months for 20 patients, and results were not reported for 86. These separate response categories differ from the cumulative response proportions in the narrative; the narrative MR5 result additionally conflicts with the table, reporting 12 (9.0%).",
+  "At 6 months, Table 3 gives the following response-category counts including alloSCT, for N = 112: no response, 19; return to CML-CP, 3; CHR + PCyR, 9; CCyR or BCR::ABL1 <1%, 4; MMR, 14; MR4, 3; MR4.5, 6; MR5, 21; deceased, 33. Observation was less than 6 months for 24 patients, and results were not reported for 104.",
+  "Best response categories censored at alloSCT, for N = 123, were: no response, 37; return to CML-CP, 5; CHR + PCyR, 18; CCyR or BCR::ABL1 <1%, 16; MMR, 15; MR4, 10; MR4.5, 7; and MR5, 15.",
+  "Best response categories including alloSCT, for N = 184, were: no response, 47; return to CML-CP, 5; CHR + PCyR, 11; CCyR or BCR::ABL1 <1%, 12; MMR, 9; MR4, 11; MR4.5, 12; and MR5, 77.",
+  "Best responses were sensitive to the length of individual follow up, because patients observed for shorter periods could subsequently improve. The authors therefore restricted these results to descriptive interpretation, unlike the fixed 3- and 6-month assessments.",
+  "The chemotherapy component of TKI-containing treatment varied markedly, without a preferred combination in the registry. Treatment selection was most strongly influenced by age, previous disease course, previous treatment, and BP phenotype. Dasatinib and ponatinib were the most frequently used TKIs for BP following CML-CP, whereas imatinib was widely used in de novo BP."
+ ],
+ "document_sections": [
+  {
+   "heading": null,
+   "content": "Blast phase (BP) of chronic myeloid leukemia (CML) remains a clinical problem with a very poor prognosis. Its rarity and its biological and clinical variability have limited prospective studies and clear treatment guidance. This analysis of the European LeukemiaNet Blast Phase Registry describes presentation, treatment and outcomes among patients whose CML-BP was diagnosed after 2015. The findings demonstrate substantial heterogeneity and no established treatment standard. Median overall survival was 23.8 months, with median follow up of 27.8 months. Allogeneic stem cell transplantation (alloSCT) increased the frequency of deep molecular responses. Differences between de novo BP and BP arising from an established CML suggest that their biology may differ. Outside clinical trials, treatment is tailored to patient and disease characteristics, seeking to clear blasts before alloSCT. Every patient eligible for alloSCT should be offered the procedure."
+  },
+  {
+   "heading": "INTRODUCTION",
+   "content": "Tyrosine kinase inhibitors (TKI) have made CML an example of effective targeted treatment in hematologic cancer. Inhibiting the abnormal BCR::ABL1 tyrosine kinase has changed CML from a fatal illness into a manageable disease. Most patients now have normal life expectancy, and some can discontinue treatment successfully after attaining a deep molecular response. Nevertheless, progression to BP can still occur. BP is an aggressive acute leukemia with an unfavorable prognosis. Before TKI became available, virtually every patient who did not receive alloSCT eventually developed BP; in the majority of studies, annual mortality exceeded 20%. With TKI-based management, less than 5% of patients now develop BP. Outcomes for this minority remain poor despite the substantial advances in chronic phase (CP) CML. BP can have a myeloid, lymphoid, mixed or megakaryoblastic phenotype. It may follow a previously diagnosed CML or be the initial disease presentation, termed de novo BP. TKI monotherapy frequently produces only brief remissions, and almost all patients ultimately relapse without alloSCT. Because BP is uncommon and clinical trials are lacking, most recommendations derive from retrospective studies and expert agreement. Diagnostic definitions also differ: the ELN recommendation panel uses ≥30% blasts in peripheral blood and/or bone marrow, whereas WHO uses ≥20%. Patients with 20–29% blasts appear to have outcomes resembling those with ≥30% blasts, but harmonized definitions are needed to standardize eligibility for trials and registries. Although several biological features of BP have been characterized, it remains uncertain how its biology has changed in the TKI era. An international registry was therefore established to collect clinical and biological information, clarify contemporary disease characteristics and treatment approaches, and support the development of future clinical trials."
+  },
+  {
+   "heading": "MATERIALS AND METHODS",
+   "content": "The European LeukemiaNet Blast Phase Registry is an ongoing international initiative gathering information on patients with CML-BP. Participating countries are Germany, Poland, Russia, Czech Republic, Armenia, France, Italy, Austria, Sweden, Slovenia, and Spain. Eligibility includes both BP developing after a previous CML diagnosis and de novo BP. Patients must be older than 18 years when BP develops, and BP must have been diagnosed after January 1st, 2015. Restricting recruitment to this period was intended to portray recent practice and include more patients exposed to second-generation TKIs. TKI availability nevertheless differed across countries; Supplementary Table 1 describes these differences. Each participating center obtained ethics committee approval. The project followed good clinical practice and the declaration of Helsinki. All patients alive at registry inclusion gave written informed consent. Ethics committees waived consent for patients who had died before enrollment, and fewer personal details were collected for these patients to protect confidentiality."
+  },
+  {
+   "heading": "Statistical analysis",
+   "content": "Continuous covariates were compared with the Mann–Whitney–Wilcoxon test, and categorical covariates with Fisher’s exact test. Survival analyses used Kaplan–Meier curves and the log-rank test. The significance threshold was P < 0.05. Because the study was exploratory, p-values were not adjusted and must be interpreted descriptively. Responses were assessed within +/−1 month of each scheduled evaluation. Thus, the 3-month assessment considered responses recorded between month 2 and month 4. If several measurements were available within that interval, the one nearest the scheduled assessment was selected. Patients dying before a scheduled assessment were recorded as deceased. Analyses used SAS 9.4 or R 4.0.2."
+  },
+  {
+   "heading": "RESULTS",
+   "content": "At the January 10, 2023 cut-off, the registry contained 263 patients, of whom 240 comprised the analysis population. Twenty-three patients were excluded because BP was not accurately established, BP had occurred before January 1st, 2015, or information was incomplete. Fig. 1 summarizes patient registration and inclusion in the analysis. Table 1 presents patient and disease characteristics, and Supplementary Table 1 describes TKI availability by country. Median age at BP diagnosis was 49 years, and 60.0% were male. Eighty-nine patients (37.0%) presented with de novo BP. Among patients with a previous CML diagnosis, the median interval to BP was 29.1 months (range, 1–378). Two patients developed BP after stopping TKI as part of a treatment free remission approach. Information on additional chromosomal abnormalities (ACAs) was available for 174/240 patients; 101 (58.0%) had at least one ACA. Complex karyotype was the most frequent high-risk abnormality (29.9%), followed by +8, an additional Philadelphia chromosome (+22q-), deletion of chromosome 7/7q, and chromosome 3q26.2 abnormalities. BCR::ABL1 transcripts were e13a2 and/or e14a2 in 90.7% (117/129). Twelve patients had atypical transcripts, described in Table 2 and Supplementary Table 2. The narrative reports BCR::ABL1 mutations in 28.0% of patients. T315I was the most frequent mutation, with 12 cases, followed by E255K (n = 11), F317L (n = 5), and Y253H (n = 5). Eleven patients carried more than one BCR::ABL1 mutation. Thirty mutations involving genes other than BCR::ABL1 were reported among 21 investigated patients; their distribution was heterogeneous, without a shared pattern. Table 2 summarizes transcript types and mutations for the overall population and for secondary and de novo CML-BP; supplementary tables provide additional molecular findings. CNS status was available for 214 patients and extramedullary status for 220. CNS involvement occurred in 9.8%, and extramedullary manifestations in 19.5% of the respective evaluated populations. The narrative states that ELTS score at initial CML diagnosis was available for all 151 patients with previous CML: 39.6% were low risk, 36.3% intermediate risk and 24.2% high risk. The document contains inconsistencies between the narrative and Table 1 concerning the lower limit of the interval from CML diagnosis to BP and the reported ELTS population, and between the narrative and Table 2 concerning the overall percentage with BCR::ABL1 mutations."
+  },
+  {
+   "heading": "Treatment",
+   "content": "BP management differed substantially between centers and individual patients. The median number of BP treatment lines was 3. During the disease course, 132 out of 240 patients (55.0%) received at least one alloSCT for BP. An additional 16 patients had undergone alloSCT during CML-CP and subsequently progressed to BP. Complete information on treatment at the first BP episode was available for 232 patients. TKIs formed the principal treatment component; only 16.9% did not receive one. TKI plus chemotherapy was the most common approach (42.7%), followed by TKI alone (21.1%). TKI combined with chemotherapy and alloSCT was used in 15.1%, while 10 patients received TKI with alloSCT. Among transplant recipients, the median interval from BP diagnosis to transplantation was 6 months. Dasatinib was the most frequently used initial TKI (32.3%), followed by imatinib (26.7%) and ponatinib (13.4%). Median TKI treatment duration was 121 days for dasatinib, 94 days for imatinib and nilotinib, and 87 days for ponatinib. Bosutinib was used initially in only 4 patients, with a median treatment duration of 187 days. Supplementary Tables 3 and 4 describe treatment combinations in first and subsequent lines and the use of individual TKIs. Forty-four patients received CNS prophylaxis or CNS-directed treatment. Twenty-three additional patients received systemic chemotherapy incorporating CNS-active agents, including methotrexate and lomustine. Patients receiving dasatinib were younger than those receiving other TKIs, with median ages of 45 vs. 50 years, p = 0.0291. Patients undergoing alloSCT were also younger than those not transplanted, with median ages of 43 vs. 50 years, p = 0.010. Patients receiving ponatinib were older, with median ages of 53 vs 47 years, p = 0.0219. A shorter preceding CP was associated with use of dasatinib, median 16 vs. 34 months, p = 0.0060, and alloSCT, median 14 vs. 31 months, p = 0.0394. Imatinib was used more often when BCR::ABL1 mutations were absent than when present: 29.7% compared with 9.5%, p = 0.0111. Ponatinib was used more frequently when BCR::ABL1 mutations were present than absent: 35.7% vs. 11.0%, p = 0.0007. Phenotype also influenced management. Compared with myeloid BP (MyBP), lymphoid BP (LyBP) was associated with more frequent chemotherapy use, OR 5.10, 95% CI: 2.1–12.1, p < 0.0001, and alloSCT use, OR 2.37, 95%-CI: 1.2–4.8, p = 0.0181."
+  },
+  {
+   "heading": "Responses",
+   "content": "Responses were assessed at three and 6 months after BP onset. At three months, 134 patients were evaluable, including 21 (15.7%) who died during the first 3 months after BP diagnosis. Thirty-four patients (25.4%) had no response and remained in BP. At least a complete hematologic response (CHR) was achieved by 67 (50.0%), and at least a complete cytogenetic response (CCyR) by 38 (28.4%). Major molecular response (MMR) occurred in 27 patients (20.1%). Twelve patients (9.0%) each reached MR4.5 and MR5. MR4.5 was defined by BCR::ABL1 transcript levels ≤0.0032% on the international scale (IS), and MR5 by levels ≤0.001% IS. Censoring at alloSCT did not significantly alter these results, because only three patients had a response measurement after transplantation. Six-month information was available for 112 patients, including 33 (29.5%) who had died before that assessment. At least CHR was achieved by 57 (50.9%), and CCyR by 48 (42.9). MMR occurred in 44 (39.3%), MR4.5 in 27 (24.1%), and MR5 in 21 (18.8%). Nineteen patients (17.0%) did not respond. Eleven of the six-month response measurements were obtained after alloSCT. Best response at any time was available for 184 patients. These best-response findings depend strongly on individual observation duration, since responses may still improve in patients followed for shorter periods. They should therefore be treated as purely descriptive and, unlike the 3- and 6-month assessments, should not be generalized. With responses censored at alloSCT, CHR, CCyR, MMR and MR5 rates were 68.9%, 51.2%, 38.2%, and 12.2%, respectively. Including post-alloSCT responses, MMR increased to 59.2% and MR5 to 41.8%. Table 3 presents response categories at the scheduled assessments and best responses with and without censoring at alloSCT."
+  },
+  {
+   "heading": "Comparison between BP from previously diagnosed CML and de novo BP",
+   "content": "The relatively large de novo BP population permitted exploration of differences from BP following an established CP, termed secondary BP. Age distributions were similar. Female patients were more frequent in de novo BP than secondary BP, 47.2% vs. 35.8%, but this difference was not statistically significant. Phenotype distributions were comparable. Atypical transcripts were more frequent in de novo BP: the reported frequencies were 3.9% for secondary BP and 17.0% for de novo BP, p = 0.028. High-risk ACAs and BCR::ABL1 mutations were more common in secondary BP. CNS and extramedullary involvement did not differ significantly between groups. Table 4 compares their demographic and disease characteristics. Patients with de novo BP were more likely to receive imatinib as initial treatment, OR 13.09, 95%-CI: [6.44; 26.63], p < 0.001. First-line ponatinib was confined to secondary BP, where it was used in 21.4%, p < 0.0001. Other treatments were relatively balanced between the groups, as detailed in Supplementary Table 3. Response distributions at 3 and 6 months did not differ significantly. De novo BP showed a tendency toward better response outcomes at 6 months, but this did not reach significance, Mann–Whitney test p = 0.06."
+  },
+  {
+   "heading": "Survival",
+   "content": "With median follow up of 27.8 months, median overall survival was 23.8 months, 95% CI: 17.0–34.8. Fig. 2 presents survival for the overall population. Survival was almost unchanged by the presence of CNS or extramedullary involvement: median 28.5 vs. 23.8 months for patients with versus without these features, HR 1.17 [95% CI: 0.73–1.88], p = 0.519. De novo BP had better survival than BP after a preceding CP: median 29.7 vs. 18.0 months, HR 0.80 [95% CI: 0.66–0.98], p = 0.032. LyBP also had better survival than MyBP: median 32.2 vs. 17.0 months, HR 0.54 [95% CI: 0.34–0.86], p = 0.009. Patients with low ELTS at CML diagnosis and those with de novo BP had broadly comparable survival, with medians of 34.8 vs. 29.7 months, respectively, HR 1.09 [95% CI: 0.68–1.75], p = 0.713. Relative to low ELTS, survival was significantly worse with intermediate ELTS, median 11.4 months, HR 2.35 [95% CI: 1.35–4.11], p = 0.003, and high ELTS, median 9.9 months, HR 2.75 [95% CI: 1.57–4.81], p < 0.001. Patients with ≥30% blasts had a 1.7-times higher hazard of death than those with 20–29%, although the difference was not significant. Median survival was 20.7 months for 20–29% blasts and 15.7 months for ≥30% blasts. Within de novo BP, the blast categories had comparable survival, HR: 1.19 [95% CI: 0.47–2.99], p = 0.706. Within secondary BP, the difference between ≥30% and 20–29% blasts was minor and nonsignificant, HR: 2.10 [95% CI: 0.94–4.74], p = 0.072. Fig. 3 presents survival by CNS and/or extramedullary involvement, de novo versus secondary BP, phenotype, and disease presentation together with ELTS category. All p-values are exploratory."
+  },
+  {
+   "heading": "DISCUSSION",
+   "content": "Improving CML-BP management remains an unmet need. An international pediatric CML expert consortium recently published recommendations for pediatric BP, representing an initial effort toward consistent treatment, but equivalent adult consensus is still absent. Even large adult retrospective series have generally come from single centers and therefore only partly represent differences between countries. This registry is international and includes only BP diagnosed after 2015, unlike earlier datasets largely comprising diagnoses through 2016. It consequently offers a more contemporary view of European treatment strategies. Age, sex and phenotype distributions resembled published findings. Among patients initially diagnosed in CP, the median interval to BP was 10 months shorter than in the MD Anderson series. Different recruitment periods might explain this. The authors speculate that improved biological understanding and wider TKI access prompted earlier treatment changes for suboptimal responses, possibly leaving a higher-risk registry population that progressed more rapidly. Jain et al. used the ELN BP definition of 30% blasts, whereas this registry used the WHO threshold of ≥20%. Outcomes were poor in both blast groups, supporting a BP definition at a blast percentage equal to or greater than 20%.\n\nThe high proportion of de novo BP is another notable observation. Its explanation remains speculative. Rather than indicating more de novo BP, it may reflect a proportional shift because more effective treatment prevents progression from established CP. Independent cohorts are needed to confirm the finding and this explanation. Similar proportions of MyBP and LyBP in de novo and secondary BP suggest that the registry did not contain Ph + acute lymphoblastic leukemia patients. The discussion describes a slight female predominance in de novo BP, together with more atypical BCR::ABL1 transcripts and fewer high-risk ACAs, as suggesting biological differences between de novo and secondary disease. Its description of female predominance is inconsistent with the sex distribution reported in the results. Other authors have linked mutations outside BCR::ABL1 to disease evolution and poorer TKI responses in CP. Only a minority of registry patients had such molecular investigations, preventing assessment of their effect on CML-BP outcomes. The Harmony consortium’s effort to collect and evaluate additional mutations in CML is expected to make these data increasingly important. Availability of specific inhibitors against some reported mutations, such as FLT3 and NPM1, will provide additional treatment possibilities. A complete molecular profile should therefore be obtained in every patient with CML-BP.\n\nTreatment was highly variable. In routine practice, age, preceding disease course, previous therapies and BP phenotype were the strongest influences on treatment selection. TKI plus chemotherapy was the most frequent first-line strategy, but the chemotherapy regimens varied markedly. Copland et al. reported that ponatinib with FLAG-IDA can be a safe and effective option for lymphoid or myeloid BP. Other investigators have reported efficacy for TKIs combined with HyperCVAD in lymphoid BP and with the classical “3 + 7” in myeloid BP. No chemotherapy combination predominated in this registry; choices largely reflected patient and disease characteristics. Dasatinib and ponatinib were the most frequently used TKIs in BP following CML-CP, supporting a role for second and third generation TKI. Imatinib was widely used in de novo BP, probably reflecting its favorable safety profile and restricted TKI availability in some participating countries.\n\nPublished studies report short-lived responses in patients who do not proceed to alloSCT. In this registry, alloSCT increased the proportion achieving high-quality responses, defined as MR4 or better. However, transplantation occurred at different disease stages and was not part of first-line treatment for every eligible patient. Its contribution to longer survival therefore could not be clearly separated. Further data collection and longer follow up are intended to address this question. Death occurred within 3 months in 21 patients and within 6 months in 33 patients. This emphasizes intensive supportive care and timely transplantation for eligible patients, because normal hematopoietic recovery cannot be expected in CML-BP, unlike acute leukemias.\n\nMedian OS was slightly less than 2 years. Subgroup findings agreed with previous studies showing better outcomes for lymphoid than myeloid CML-BP and for de novo BP than BP following CP. CNS involvement and extramedullary disease, traditionally considered high-risk features, did not appear to affect overall survival. Sixtyseven patients (29%) received CNS-effective therapy. The analysis could not establish whether the survival finding reflected intrathecal chemotherapy or improved recent protocols. This possibility warrants investigation in larger cohorts. ELTS at CML diagnosis also remained predictive of inferior survival after BP developed: intermediate or high ELTS was associated with worse survival than low ELTS or de novo BP. These patients might benefit from more intensive therapy and possibly TKI maintenance. Both observations, and a more detailed assessment of prognostic factors, require longer follow up.\n\nSeveral limitations apply. This was an observational analysis, and the registry was not powered to detect statistically significant differences. Findings must therefore be regarded as observational and confirmed through additional analyses and other patient populations. Country-level differences in drug availability, access to care and patient lifestyle may have influenced outcomes. The data cannot support general recommendations favoring a particular TKI for BP. Nevertheless, for BP evolving after CML-CP, TKI selection has to account for previous therapies, with a strong preference for second or third generation TKI. The registry’s variability also depicts the range of real-world treatment strategies. Retrospective inclusion of deceased patients was allowed to maximize enrollment and reduce preferential inclusion of patients doing well at centers activated later. This could instead have favored inclusion of patients with poor outcomes and lowered observed OS. Thirty percent of patients were included in this way, principally between 2015 and 2017. Their survival did not differ significantly from that of patients included after 2018, although these data were not shown. The authors therefore consider the potential effect of this selection on OS negligible.\n\nOverall, CML-BP has heterogeneous biology and clinical presentation, and treatment standardization may not be feasible. Although use of a common protocol has been advocated by others, these findings favor treatment selected according to patient and disease characteristics, aiming at blast eradication. The available data do not yet fully establish the role of alloSCT. Future analyses will examine standard dose induction chemotherapy and alloSCT more closely. Treatment should aim for a high-quality molecular response with molecular undetectable leukemia, which appears even more valuable in CML-BP than in CML-CP. Established prognostic features, including CNS involvement, need reassessment. Until a BP-specific score is developed, use of ELTS should be promoted. These observations are intended to guide further research toward better outcomes in this difficult population."
+  }
+ ],
+ "key_numeric_data": [
+  {
+   "parameter": "TP53 mutation/alteration count marked with footnote g",
+   "value": "1g",
+   "context": "Table 2 includes this component in the TP53 counts for all patients and for secondary CML-BP; footnote g links alterations occurring in the same patient."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

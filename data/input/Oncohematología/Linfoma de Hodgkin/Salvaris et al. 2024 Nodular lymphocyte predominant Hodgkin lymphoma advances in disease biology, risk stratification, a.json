@@ -1,0 +1,1291 @@
+{
+ "title": "Nodular lymphocyte-predominant Hodgkin lymphoma: progress in understanding disease biology, stratifying risk, and selecting treatment",
+ "authors": [
+  "Ross T. Salvaris",
+  "Benjamin M. Allanson",
+  "Graham Collins",
+  "Chan Y. Cheah"
+ ],
+ "journal": null,
+ "year": 2024,
+ "doi": null,
+ "trial_registration": "05886036",
+ "article_type": "narrative_review",
+ "article_subtype": null,
+ "medical_specialty": "Haematology",
+ "keywords": [],
+ "language": "en",
+ "condition_or_topic": "Nodular lymphocyte-predominant Hodgkin lymphoma (NLPHL): disease biology, prognostic stratification, and treatment.",
+ "clinical_background": "NLPHL is an uncommon lymphoma with a generally indolent course that has traditionally been classified as a Hodgkin lymphoma subtype. Unlike classic Hodgkin lymphoma (cHL), its malignant cells express B-cell antigens, and most patients present with early-stage disease. Long-term survival is usually excellent, although relapse and transformation remain possible. These distinctions prompted the International Consensus Classification (ICC) of Mature Lymphoid Neoplasms to adopt the designation nodular lymphocyte-predominant B-cell lymphoma (NLPBL). The World Health Organization classification retains NLPHL while accepting NLPBL as an alternative. Risk stratification is important for balancing disease control against treatment toxicity, particularly because treatment-related complications and non-lymphoma deaths exceed lymphoma deaths. Recent work has introduced the LP International Prognostic Score (LP-IPS), although its role in directing treatment remains to be established.",
+ "objectives": [
+  "Synthesize advances in the molecular and genetic understanding of NLPHL.",
+  "Review prognostic assessment, including the recently proposed LP International Prognostic Score (LP-IPS).",
+  "Update the evidence supporting treatment regimens according to disease stage, disease bulk, and accompanying risk factors."
+ ],
+ "clinical_question": null,
+ "study_design": "Review of advances in NLPHL biology, risk stratification, and treatment evidence according to disease stage, tumor bulk, and risk factors.",
+ "population": {
+  "description": "Patients with NLPHL, encompassing early-stage and advanced-stage disease, relapsed or refractory disease, and transformation to aggressive B-cell lymphoma.",
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "tables": [
+  {
+   "title": "Table 1. Morphologic and immunophenotypic characteristics of nodular lymphocyte-predominant Hodgkin lymphoma",
+   "data": {
+    "columns": [
+     "Morphology"
+    ],
+    "rows": [
+     [
+      "Nodular infiltration replaces the normal lymph node architecture. Small B lymphocytes, histiocytes and macrophages surround scattered large LP cells. The background does not contain the eosinophils, T cells or plasma cells characteristic of cHL. The malignant LP cells contain a single multilobulated nucleus, and PD1+ T cells frequently encircle them in rosettes."
+     ],
+     [
+      "Immunohistochemistry"
+     ],
+     [
+      "CD21 and CD23 staining of FDC demonstrates the nodular architecture, which is important for diagnosis. Entirely diffuse lesions without FDC or nodularity are classified as THRLBCL or transformation to DLBCL rather than NLPHL. Epstein Barr virus is generally absent from NLPHL but is frequently present in cHL."
+     ],
+     [
+      "Immunophenotype"
+     ],
+     [
+      "LP-cell immunophenotyping supports distinction from cHL: CD19, CD20, CD22, CD79a, CD45 and BCL6 are expressed, whereas CD15 and CD30 are absent."
+     ]
+    ]
+   },
+   "summary": "The table describes nodular architecture, LP-cell morphology, FDC staining and the B-cell immunophenotype used to distinguish NLPHL from cHL and diffuse large B-cell processes. It describes an absence of background T cells while also noting PD1+ T-cell rosettes around LP cells."
+  },
+  {
+   "title": "Table 2. Distinguishing features of the principal differential diagnoses",
+   "data": {
+    "columns": [
+     null,
+     "NLPHL",
+     "Lymphocyte rich classic Hodgkin lymphoma",
+     "T-cell / histiocyte-rich large B-cell lymphoma",
+     "Progressive transformation of germinal centers"
+    ],
+    "rows": [
+     [
+      "Clinical features",
+      "Approximately 75% have limited-stage disease, typically with painless cervical / inguinal lymphadenopathy; advanced disease and B symptoms are less frequent.",
+      "Presentation resembles NLPHL, usually with early-stage, non-bulky disease and no B symptoms.",
+      "Most patients have advanced disease; approximately 50% have B symptoms.",
+      "Persistent lymphadenopathy without symptoms; associated with autoimmune / chronic inflammatory conditions."
+     ],
+     [
+      "Morphology",
+      "At least partly nodular, with LP cells.",
+      "Frequently nodular, although diffuse architecture can occur; HRS cells are present.",
+      "Generally diffuse; malignant cells can resemble LP cells, HRS cells, immunoblasts or centroblasts.",
+      "≥1 enlarged follicle, measuring 3-5x the size of a reactive follicle; LP cells are absent."
+     ],
+     [
+      "Background",
+      "Small B lymphocytes, histiocytes, FDC and PD1+ T lymphocytes.",
+      "Small lymphocytes form the background.",
+      "CD8+ T cells and macrophages are present; FDC are absent.",
+      "Small B cells replace the germinal center."
+     ],
+     [
+      "CD20",
+      "+",
+      "–",
+      "+",
+      "Not applicable"
+     ],
+     [
+      "CD15",
+      "–",
+      "+",
+      "–",
+      null
+     ],
+     [
+      "CD30",
+      "–",
+      "+",
+      "–/+",
+      null
+     ],
+     [
+      "CD79a",
+      "+",
+      "–",
+      "+",
+      null
+     ],
+     [
+      "CD45",
+      "+",
+      "–",
+      "+",
+      null
+     ]
+    ]
+   },
+   "summary": "Clinical presentation, architecture, background cells and immunostaining help distinguish NLPHL from lymphocyte rich classic Hodgkin lymphoma, T-cell / histiocyte-rich large B-cell lymphoma and progressive transformation of germinal centers. The notation –/+ indicates positivity in a minority of cases. LP cells denotes lymphocyte-predominant cells, FDC denotes follicular dendritic cells, and HRS denotes Hodgkin/Reed Sternberg."
+  },
+  {
+   "title": "Table 3. Reported chemotherapy outcomes in adults with nodular lymphocyte-predominant Hodgkin lymphoma",
+   "data": {
+    "columns": [
+     "Chemotherapy",
+     "Patient numbers and disease stage",
+     "Outcomes, %",
+     "Clinical observations"
+    ],
+    "rows": [
+     [
+      "ABVD plus RT; early-stage treatment: 2 ABVD + RT; intermediate-stage treatment: 4 ABVD + RT",
+      "471 patients; early: 251; intermediate: 76",
+      "10-year PFS and OS: early: 79.7 + 93.3; intermediate: 72.1 + 96.2",
+      "Evidence comes from the prospective GHSG HD7 to HD15 trials. Secondary malignancies caused more deaths than lymphoma."
+     ],
+     [
+      "R-ABVD; early-stage treatment: 4 R-ABVD; advanced-stage treatment: 6 R-ABVD",
+      "24 patients; early: 12; advanced: 12",
+      "5-year PFS: 80; OS: null",
+      "Dacarbazine was excluded in 10 patients, producing R-ABV; outcomes did not differ according to whether dacarbazine was included."
+     ],
+     [
+      "BEACOPP-like",
+      "220 patients; intermediate: 76; advanced: 144",
+      "10-PFS and OS: intermediate: 72.1 + 96.2; advanced: 69.8 + 87.4",
+      "Evidence comes from the prospective GHSG HD7 to HD15 trials. Concerns include acute treatment toxicity and subsequent malignancies such as AML."
+     ],
+     [
+      "R-CVP",
+      "15 patients; 5 received rituximab (R-CVP); early: 11; advanced: 4",
+      "PFS: null; 5-year OS: 100",
+      "The cohort also contained pediatric patients; ages ranged from 12-29.5 years, with a median diagnostic age of 16 years."
+     ],
+     [
+      "R-CHOP; R-CHOP + IFRT; R-CHOP alone",
+      "27 patients; R-CHOP + IFRT: early: 6; advanced: 1; R-CHOP alone: early: 5; advanced: 15",
+      "5-year PFS: 88.5; 10-year PFS: 59.3",
+      "Only 2 late relapses followed R-CHOP, occurring 6 and 8 years after treatment. Whether anthracycline is necessary without risk factors remains uncertain."
+     ],
+     [
+      "BR",
+      "20 patients; early: 5; advanced: 15",
+      "68-month PFS: 87",
+      "15 patients had not previously received treatment, and 5 were treated for relapsed disease."
+     ]
+    ]
+   },
+   "summary": "The table brings together regimen-specific outcomes from prospective GHSG trials and smaller cohorts. It emphasizes treatment-related malignancies and other toxicity concerns, limited evidence for some regimens, and uncertainty about the need for anthracycline without risk factors. For the 24-patient R-ABVD cohort, the table labels the 5-year outcome of 80% as PFS, whereas the accompanying discussion describes it as lymphoma-free survival."
+  }
+ ],
+ "main_conclusion": "Although LP-IPS improves risk stratification in NLPHL, its role in selecting treatment remains uncertain, and the generally favorable long-term outlook makes toxicity reduction central to management. Early-stage disease is generally suitable for IFRT unless more than 2 sites or bulky disease favor chemotherapy alone or CMT; selected asymptomatic patients with low-volume advanced disease and no risk factors may be observed. Relapse treatment should reflect prior response, relapse timing, age and symptoms, with intensive salvage chemotherapy and autologous stem cell transplant reserved for a small group with aggressive multiple relapses or POD24.",
+ "narrative_summary": "This review integrates evidence on NLPHL biology, prognostic assessment and treatment, drawing on international retrospective datasets, prospective trials and smaller clinical reports. Approximately 75% of patients present with stage I or II disease, and long-term outcomes are usually favorable despite continuing risks of relapse and transformation. The GLOW dataset identified age ≥45 years, stage III-IV, hemoglobin <10.5 g/dL and splenic involvement as LP-IPS components. After adjustment, immunoarchitectural patterns were not associated with PFS or OS, although pattern E was associated with transformation to aggressive NHL (HR, 1.81; P<0.05).\n\nTreatment selection should balance disease control against late toxicity. Observation is an option after complete excision of localized disease and for selected asymptomatic patients with low tumor burden. ISRT provides effective control in early-stage disease; the recommended dose is 30 Gray (Gy) in 1.8-2 Gy fractions. Greater disease extent or adverse features may justify chemotherapy or CMT. Advanced disease requiring treatment is generally managed with chemotherapy plus an anti-CD20 antibody, with anthracycline-containing regimens considered for higher-risk presentations.\n\nSuspected relapse requires repeat excisional biopsy to confirm NLPHL and assess transformation. Most relapses respond to further treatment, while aggressive relapse or POD24 may warrant intensive salvage chemotherapy and ASCT. Evidence for novel agents remains sparse: the GHSG phase II study of ibrutinib in 16 relapsed patients reported ORR of 67% but 18-month PFS of only 56.3%. The authors emphasize toxicity minimization and prospective investigation of newer therapies.",
+ "interpretation": "NLPHL usually follows an indolent course, and most patients achieve excellent long-term survival despite persistent risks of relapse and transformation. Its B-cell phenotype and clinical differences from cHL support recognizing NLPBL as an alternative designation. Because treatment-related complications and non-lymphoma deaths exceed lymphoma deaths, reducing toxicity is central to treatment selection. The GLOW analysis challenges the assumption that variant IAP independently predicts inferior PFS or OS after adjustment for other prognostic factors, although pattern E remains associated with transformation. LP-IPS offers a framework for risk stratification, but its role in selecting treatment intensity is not yet established. Most relapsed cases remain responsive to additional therapy, whereas early progression and aggressive disease features identify a smaller population that may require intensive treatment. Evidence for novel therapies remains sparse, and the reported activity of ibrutinib was disappointing.",
+ "comparison_with_prior_evidence": "Earlier GHSG and UK analyses associated variant IAP with worse outcomes, but longer GHSG follow-up of 86 months found no PFS difference between AB and non-AB patterns, although patterns D/E had significantly poorer PFS. The GLOW analysis further questioned the independent prognostic importance of IAP by finding no adjusted association with PFS or OS. For early-stage treatment, ILROG results and the GHSG analysis of stage IA disease support comparable outcomes with RT and CMT in selected patients, whereas British Columbia Cancer Agency data favor CMT over RT alone outside stage IA. The GHSG recommends ISRT for stage IA without risk factors and CMT for other early or intermediate presentations; this approach informs European Society of Medical Oncology guidance, while the National Comprehensive Cancer Network supports ISRT alone for many patients. Retrospective FIL findings suggest that adding rituximab improves PFS over chemotherapy alone and that R-ABVD and R-CHOP have equivalent outcomes. Although ABVD has raised concerns about relapse and transformation in advanced disease, the FIL comparison did not show inferior outcomes with R-ABVD relative to R-CHOP. The BCCA PET-adapted approach suggests that RT can be omitted in many chemotherapy-treated patients, but this required additional chemotherapy; the GHSG HD16 subgroup analysis suggests increased relapse when iPET2-negative patients receive no further treatment.",
+ "clinical_implications": [
+  "The excellent survival of most patients makes avoidance of late toxicity a major consideration when balancing treatment efficacy against harm.",
+  "Variant IAP alone should not be interpreted as an independently established predictor of inferior PFS or OS after adjustment for other prognostic factors; pattern E nevertheless carries an association with transformation.",
+  "LP-IPS may eventually help identify patients appropriate for treatment de-escalation or intensification and support the design of prospective trials.",
+  "Disease stage, extent, bulk, symptoms, and other adverse features influence whether observation, local treatment, or systemic therapy is appropriate.",
+  "Rituximab may improve the activity of regimens such as CVP while adding little toxicity, potentially limiting exposure to bleomycin and anthracyclines.",
+  "Rituximab monotherapy can preserve favorable OS because patients may respond to subsequent treatment, but its shorter PFS limits its role as an alternative to definitive first-line therapy.",
+  "Patients with refractory disease, POD24, or liver / bone marrow involvement have poorer outcomes and may benefit from intensive salvage chemotherapy followed by ASCT.",
+  "The possibility of relapse or transformation many years after diagnosis makes long-term follow-up important.",
+  "FDG-avid lymph nodes do not necessarily indicate recurrent lymphoma because reactive changes, including progressive transformation of germinal centers, may produce similar findings.",
+  "In advanced-stage disease, selecting patients with adverse features who may benefit from anthracycline-containing treatment is important rather than applying intensive treatment uniformly."
+ ],
+ "practice_implications": [
+  "Interpret histology together with the clinical presentation, particularly when variant IAP or possible transformation accompanies aggressive clinical features.",
+  "Prefer an excisional lymph node biopsy over a core biopsy whenever feasible to obtain sufficient tissue for LP-cell identification, IHC, differential diagnosis, and assessment for transformation.",
+  "During initial assessment, document constitutional symptoms and obtain routine blood tests including LDH and serology for hepatitis B and C and human immunodeficiency virus. Use PET/CT to assess nodal and extranodal disease; bone marrow biopsy is not routinely required.",
+  "Use the Ann Arbor staging system, with GHSG stage and risk-factor categories available for clinical risk grouping.",
+  "For refractory disease or relapse after initial therapy, repeat an excisional biopsy to confirm the diagnosis and evaluate transformation, most commonly to THRLBCL or DLBCL.",
+  "Consider active surveillance for selected asymptomatic patients with early- or advanced-stage disease and low tumor bulk. Retrospective evidence supports this approach particularly when RT is unsuitable and extranodal or bulky disease is absent.",
+  "After complete excision of a single involved lymph node in adult stage I disease, active surveillance is commonly used; ISRT may also be considered to lower relapse risk.",
+  "Discuss early-stage treatment choices in a multidisciplinary meeting involving hematologists and radiation oncologists. The authors also recommend multidisciplinary discussion of the number of chemotherapy cycles.",
+  "ISRT is an effective option for many patients with stage IA or IIA disease. In stage II with more extensive disease or adverse features, consider CMT or chemotherapy alone. The authors' conclusions favor chemotherapy alone or CMT when more than 2 sites are involved or disease is bulky.",
+  "When selecting RT, account for coronary artery disease, lung fibrosis, and secondary cancer risks. Field reduction to ISRT can limit treatment exposure, and the recommended RT dose is 30 Gray (Gy) in 1.8-2 Gy fractions.",
+  "Rituximab monotherapy is generally not recommended in preference to RT, chemotherapy, or CMT as initial treatment because of its shorter PFS.",
+  "Escalated BEACOPP is generally not recommended because the usually indolent disease course does not justify its substantial toxicity risks, including secondary malignancies and increased non-lymphoma deaths.",
+  "When CMT is selected for early / intermediate stage disease, the described approach uses 2 cycles of ABVD for early stage or 4 cycles for intermediate stage, followed by RT. Long-term toxicity from bleomycin, anthracyclines, and RT remains a concern.",
+  "For advanced-stage disease requiring treatment, chemotherapy combined with an anti-CD20 antibody is typically used. Consider consolidative RT when persistent lymphoma is suspected.",
+  "Consider anthracycline-containing regimens such as R-CHOP for patients with higher-risk features, including B symptoms, bulky disease, extranodal involvement involving spleen, liver, or bone marrow, and mediastinal disease.",
+  "R-CVP offers a potential balance between efficacy and toxicity in low-risk disease, although supporting evidence is limited.",
+  "Interim PET/CT may assist PET-adapted decisions or evaluation of symptoms concerning for progression or high-grade transformation, but its routine role during chemotherapy is uncertain. A negative iPET2 should not be taken as sufficient justification to omit all further treatment.",
+  "For indolent relapse, options include active surveillance, an anti-CD20 monoclonal antibody alone, RT, or chemotherapy. Limited-stage relapse may be treated with RT, R-CHOP, or R-CVP, with attention to cumulative anthracycline exposure; advanced-stage relapse may be managed with surveillance, R-CHOP, or R-CVP.",
+  "Select relapse treatment according to initial response, time to relapse, age, and symptoms. Reserve intensive salvage chemotherapy and ASCT for a small group with aggressive features after multiple relapses or with POD24; DHAP is one salvage option discussed.",
+  "For transformed disease, choose between R-CHOP and salvage chemotherapy with ASCT according to age, comorbidities, timing of transformation, previous RT alone, and prior anthracycline exposure."
+ ],
+ "limitations": [
+  "The rarity of NLPHL has limited prospective trials, leaving much of the treatment evidence dependent on retrospective analyses.",
+  "There are no randomized data directly comparing active surveillance with treatment in early-stage NLPHL.",
+  "The incremental benefit of adding rituximab to chemotherapy is difficult to quantify because randomized trials are lacking.",
+  "Retrospective analyses do not establish confidently whether chemotherapy alone is as effective as CMT. In the ILROG comparison, the chemotherapy-only group was smaller and included more patients with B symptoms and extranodal disease.",
+  "The MD Anderson early-stage comparisons between CMT, chemotherapy alone, and RT alone involved very small numbers.",
+  "Evidence supporting BR comes from small patient cohorts.",
+  "Evidence supporting R-CVP is limited; much of the CVP experience comes from pediatric studies without rituximab and with vinblastine rather than vincristine.",
+  "The apparent increase in PFS with maintenance rituximab in the phase II study was not statistically significant.",
+  "The routine value of interim PET/CT during chemotherapy is unclear because most patients respond to treatment.",
+  "Evidence for novel agents in relapsed NLPHL is sparse. Support for pembrolizumab and lenalidomide is restricted to case reports."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "How should LP-IPS be incorporated into treatment decisions, including selection for de-escalation or intensification?",
+  "Which early-stage patients beyond stage IA should receive RT alone rather than CMT?",
+  "Can chemotherapy alone provide disease control equivalent to CMT in appropriately selected patients?",
+  "What is the optimal routine role of interim PET/CT and PET-adapted treatment in NLPHL?",
+  "Which patients require an anthracycline-containing regimen rather than a less intensive systemic option?",
+  "What benefit does maintenance rituximab provide, given the non-significant difference observed in the phase II study?",
+  "How should novel agents be incorporated into initial treatment or management of relapsed disease?",
+  "Can liquid biopsy approaches genetically characterize NLPHL and reliably assess treatment response or relapse risk?"
+ ],
+ "future_directions": [
+  "Evaluate LP-IPS in prospective studies and determine whether it can guide treatment de-escalation or intensification.",
+  "Investigate additional approaches to genetic characterization of NLPHL.",
+  "Explore peripheral-blood liquid biopsies and ctDNA for genetic subtyping, treatment-response prediction, measurable residual disease assessment, and relapse-risk estimation, potentially providing a quantifiable biomarker without radiation exposure.",
+  "Assess lower RT doses, such as 4 to 24 Gy, as a possible means of reducing toxicity.",
+  "Study PD1-directed checkpoint inhibitors, supported by the frequent presence of PD1+ T-cell rosettes around tumor cells.",
+  "Investigate T-cell engaging antibodies, including CD3xCD20 bispecific antibodies, and CD19-directed CAR T-cell therapy.",
+  "An ongoing phase II trial, clinicaltrials.gov: 05886036, is evaluating weekly rituximab or subcutaneous mosunetuzumab in newly diagnosed NLPHL."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "nodular lymphocyte-predominant Hodgkin lymphoma",
+   "context": "Main disease reviewed, with emphasis on biology, risk assessment, treatment selection, relapse, and transformation; NLPBL is recognized as an alternative designation."
+  },
+  {
+   "name": "classic Hodgkin lymphoma",
+   "context": "Comparator disease distinguished from NLPHL by clinical behavior, malignant-cell phenotype, and treatment considerations."
+  },
+  {
+   "name": "Lymphocyte rich classic Hodgkin lymphoma",
+   "context": "Diagnostic alternative requiring adequate tissue and immunophenotypic distinction from NLPHL."
+  },
+  {
+   "name": "T-cell / histiocyte-rich large B-cell lymphoma",
+   "context": "Important differential diagnosis and a common histology following transformation of NLPHL."
+  },
+  {
+   "name": "diffuse large B-cell lymphoma",
+   "context": "Aggressive lymphoma that can develop through transformation of NLPHL."
+  },
+  {
+   "name": "Progressive transformation of germinal centers",
+   "context": "Benign diagnostic alternative associated with persistent lymphadenopathy that can also account for FDG-avid nodes during reassessment."
+  },
+  {
+   "name": "aggressive NHL",
+   "context": "Transformation outcome associated with splenic involvement, variant E IAP, and prior chemotherapy."
+  },
+  {
+   "name": "high-grade B-cell NHL",
+   "context": "Transformed disease investigated through clonal studies and treated according to previous therapy and patient characteristics."
+  },
+  {
+   "name": "low-grade B-cell lymphomas",
+   "context": "Provide a precedent for observing selected asymptomatic patients with low-volume NLPHL."
+  },
+  {
+   "name": "acute myeloid leukemia",
+   "context": "Malignancy cited among concerns surrounding intensive BEACOPP-like treatment."
+  },
+  {
+   "name": "autoimmune lymphoproliferative syndrome",
+   "context": "Reported association supporting a possible contribution of immune dysregulation to NLPHL."
+  },
+  {
+   "name": "Hermansky-Pudlak type 2 syndrome",
+   "context": "Reported association discussed in relation to immune dysregulation and NLPHL."
+  },
+  {
+   "name": "Moraxella catarrhalis infection",
+   "context": "Associated with HLA-DRB1*04/07 in the discussion of antigenic stimulation and lymphomagenesis."
+  },
+  {
+   "name": "hepatitis B",
+   "context": "Viral serology is included in the recommended baseline laboratory assessment."
+  },
+  {
+   "name": "hepatitis C",
+   "context": "Viral serology is included in the recommended baseline laboratory assessment."
+  },
+  {
+   "name": "human immunodeficiency virus",
+   "context": "Included in baseline viral serologic testing."
+  },
+  {
+   "name": "lymphadenopathy",
+   "context": "Usually painless and peripheral in NLPHL, particularly involving cervical or inguinal nodes."
+  },
+  {
+   "name": "bulky disease",
+   "context": "Adverse clinical feature affecting treatment selection; the staging discussion defines a nodal mass of ≥10cm as bulky."
+  },
+  {
+   "name": "mediastinal mass",
+   "context": "Uncommon presentation in NLPHL; a large mediastinal mass contributes to GHSG risk grouping."
+  },
+  {
+   "name": "B symptoms",
+   "context": "Clinical risk feature considered in staging, treatment selection, and assessment of more aggressive disease."
+  },
+  {
+   "name": "extranodal involvement",
+   "context": "Uncommon disease manifestation associated with higher-risk disease and relevant to observation and systemic treatment decisions."
+  },
+  {
+   "name": "splenic involvement",
+   "context": "LP-IPS component and a reported risk factor for transformation."
+  },
+  {
+   "name": "hepatic involvement",
+   "context": "Uncommon extranodal manifestation considered a high-risk feature when choosing systemic therapy."
+  },
+  {
+   "name": "bone marrow involvement",
+   "context": "Uncommon disease manifestation associated with aggressive features and relevant to staging."
+  },
+  {
+   "name": "refractory disease",
+   "context": "Requires repeat biopsy and may warrant intensive salvage treatment when accompanied by aggressive features."
+  },
+  {
+   "name": "secondary malignancies",
+   "context": "Important late treatment toxicity supporting efforts to reduce treatment exposure."
+  },
+  {
+   "name": "coronary artery disease",
+   "context": "Potential late complication considered when selecting radiotherapy."
+  },
+  {
+   "name": "lung fibrosis",
+   "context": "Potential late complication considered when selecting radiotherapy."
+  },
+  {
+   "name": "autoimmune / chronic inflammatory disorders",
+   "context": "Associated conditions described for progressive transformation of germinal centers."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "active surveillance",
+   "mechanism": null,
+   "context": "May be considered for selected asymptomatic patients with low tumor bulk, including after complete excision of stage I disease and in some relapsed cases."
+  },
+  {
+   "name": "anti-CD20 antibody monotherapy",
+   "mechanism": "Antibody treatment directed at CD20.",
+   "context": "A treatment de-escalation strategy and an option for some patients with relapsed NLPHL."
+  },
+  {
+   "name": "rituximab",
+   "mechanism": "Anti-CD20 antibody therapy.",
+   "context": "Used alone, as maintenance, or with chemotherapy; first-line monotherapy is typically not recommended over RT, chemotherapy, or CMT because PFS is shorter."
+  },
+  {
+   "name": "radiotherapy",
+   "mechanism": null,
+   "context": "Effective local treatment for selected early-stage or relapsed disease and a possible consolidative treatment when persistent lymphoma is suspected."
+  },
+  {
+   "name": "involved-site radiotherapy",
+   "mechanism": null,
+   "context": "Limited-field approach used for early-stage NLPHL and considered after complete excision to reduce relapse risk."
+  },
+  {
+   "name": "involved-field radiotherapy",
+   "mechanism": null,
+   "context": "Radiotherapy approach evaluated alone and with chemotherapy in early-stage disease."
+  },
+  {
+   "name": "extended-field",
+   "mechanism": null,
+   "context": "Radiotherapy field approach compared with smaller fields in studies of disease control and toxicity reduction."
+  },
+  {
+   "name": "involved-node RT",
+   "mechanism": null,
+   "context": "Used for PET-positive patients in the BCCA PET-adapted treatment strategy."
+  },
+  {
+   "name": "combined modality treatment",
+   "mechanism": "Combines chemotherapy with radiotherapy.",
+   "context": "Used in early or intermediate-stage NLPHL, with selection influenced by disease extent and adverse features."
+  },
+  {
+   "name": "chemotherapy",
+   "mechanism": null,
+   "context": "Systemic treatment used alone or with an anti-CD20 antibody or radiotherapy according to stage, risk, and prior treatment."
+  },
+  {
+   "name": "ABVD",
+   "mechanism": null,
+   "context": "Regimen used in early-stage combined treatment and PET-adapted approaches; long-term toxicity and disease control after omitting RT are concerns."
+  },
+  {
+   "name": "AVD",
+   "mechanism": null,
+   "context": "Replaced further ABVD for PET-negative patients during the BCCA PET-adapted treatment experience."
+  },
+  {
+   "name": "R-ABVD",
+   "mechanism": null,
+   "context": "Immunochemotherapy regimen with outcomes equivalent to R-CHOP in the FIL retrospective analysis."
+  },
+  {
+   "name": "R-ABV",
+   "mechanism": null,
+   "context": "Regimen designation used when dacarbazine was omitted in patients in the French R-ABVD cohort."
+  },
+  {
+   "name": "CHOP",
+   "mechanism": null,
+   "context": "Chemotherapy backbone discussed in relation to adding rituximab."
+  },
+  {
+   "name": "R-CHOP",
+   "mechanism": null,
+   "context": "Systemic option for higher-risk disease, relapse, and transformation, with prior anthracycline exposure relevant to selection."
+  },
+  {
+   "name": "CVP",
+   "mechanism": null,
+   "context": "Less intensive chemotherapy backbone discussed as a way to balance efficacy and long-term toxicity."
+  },
+  {
+   "name": "R-CVP",
+   "mechanism": null,
+   "context": "Option for lower-risk systemic treatment and relapse, although supporting evidence is limited."
+  },
+  {
+   "name": "bendamustine-rituximab",
+   "mechanism": null,
+   "context": "BR has shown encouraging activity in small cohorts containing predominantly advanced-stage disease."
+  },
+  {
+   "name": "escalated BEACOPP",
+   "mechanism": null,
+   "context": "Generally not recommended because NLPHL is usually indolent and this intensive treatment carries substantial toxicity."
+  },
+  {
+   "name": "BEACOPP-like",
+   "mechanism": null,
+   "context": "Regimens summarized from GHSG trials, with concerns about acute toxicity and subsequent malignancies."
+  },
+  {
+   "name": "DHAP",
+   "mechanism": null,
+   "context": "Example of intensive salvage chemotherapy that may benefit patients with aggressive relapsed or refractory disease."
+  },
+  {
+   "name": "autologous stem cell transplant",
+   "mechanism": null,
+   "context": "Used with salvage chemotherapy in selected aggressive relapses and some transformed cases rather than routinely for all relapsed NLPHL."
+  },
+  {
+   "name": "doxorubicin",
+   "mechanism": null,
+   "context": "Named component of ABVD, CHOP, and several rituximab-containing regimens."
+  },
+  {
+   "name": "bleomycin",
+   "mechanism": null,
+   "context": "Component of ABVD and BEACOPP whose potential long-term toxicity supports treatment de-escalation."
+  },
+  {
+   "name": "vinblastine",
+   "mechanism": null,
+   "context": "ABVD component also used instead of vincristine in pediatric studies contributing evidence for CVP-type treatment."
+  },
+  {
+   "name": "dacarbazine",
+   "mechanism": null,
+   "context": "ABVD component omitted in some patients in the French R-ABVD study."
+  },
+  {
+   "name": "cyclophosphamide",
+   "mechanism": null,
+   "context": "Named component of CHOP, CVP, and BEACOPP regimens."
+  },
+  {
+   "name": "vincristine",
+   "mechanism": null,
+   "context": "Named component of CHOP, CVP, and BEACOPP regimens."
+  },
+  {
+   "name": "prednisolone",
+   "mechanism": null,
+   "context": "Named component of CHOP and CVP regimens and of the BEACOPP definition in the chemotherapy table."
+  },
+  {
+   "name": "prednisone",
+   "mechanism": null,
+   "context": "Named in the expanded escalated BEACOPP regimen in the chemotherapy discussion."
+  },
+  {
+   "name": "etoposide",
+   "mechanism": null,
+   "context": "Named component of escalated BEACOPP."
+  },
+  {
+   "name": "procarbazine",
+   "mechanism": null,
+   "context": "Named component of escalated BEACOPP."
+  },
+  {
+   "name": "bendamustine",
+   "mechanism": null,
+   "context": "Combined with rituximab in BR."
+  },
+  {
+   "name": "dexamethasone",
+   "mechanism": null,
+   "context": "Named component of DHAP salvage chemotherapy."
+  },
+  {
+   "name": "cytarabine",
+   "mechanism": null,
+   "context": "Named component of DHAP salvage chemotherapy."
+  },
+  {
+   "name": "cisplatin",
+   "mechanism": null,
+   "context": "Named component of DHAP salvage chemotherapy."
+  },
+  {
+   "name": "anthracyclines",
+   "mechanism": null,
+   "context": "Treatment class associated with long-term toxicity concerns; containing regimens may be appropriate for higher-risk disease."
+  },
+  {
+   "name": "ibrutinib",
+   "mechanism": null,
+   "context": "Studied in relapsed NLPHL in a GHSG phase II trial whose disease-control results were considered disappointing."
+  },
+  {
+   "name": "PD1-directed checkpoint inhibitors",
+   "mechanism": "Checkpoint inhibition directed at PD1.",
+   "context": "Proposed novel treatments with a rationale based on PD1+ T-cell rosettes around tumor cells."
+  },
+  {
+   "name": "pembrolizumab",
+   "mechanism": null,
+   "context": "A case report described a complete response after relapsed NLPHL transformed to THRLBCL."
+  },
+  {
+   "name": "lenalidomide",
+   "mechanism": "Immunomodulatory activity.",
+   "context": "Activity in relapsed NLPHL and transformed THRLBCL is supported only by case reports."
+  },
+  {
+   "name": "T-cell engaging antibodies",
+   "mechanism": "Engage T cells.",
+   "context": "Potential future treatments for NLPHL whose clinical role remains to be established."
+  },
+  {
+   "name": "CD3xCD20 bispecific antibodies",
+   "mechanism": "Bispecific antibody-mediated T-cell engagement involving CD3 and CD20.",
+   "context": "Proposed cellular immune treatment approach for NLPHL."
+  },
+  {
+   "name": "CD19-directed chimeric antigen receptor (CAR) T-cell therapy",
+   "mechanism": "Uses chimeric antigen receptor T cells directed at CD19.",
+   "context": "Potential treatment whose activity in NLPHL remains to be explored."
+  },
+  {
+   "name": "mosunetuzumab",
+   "mechanism": "CD3xCD20 bispecific antibody.",
+   "context": "Subcutaneous treatment being compared with weekly rituximab in an ongoing phase II trial for newly diagnosed NLPHL."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "NPAT",
+   "role": "Inherited susceptibility",
+   "context": "Germline deletion is discussed as a possible contributor to familial NLPHL risk."
+  },
+  {
+   "name": "human leukocyte antigen (HLA)",
+   "role": "Susceptibility",
+   "context": "Certain subtypes may predispose to antigenic stimulation and lymphomagenesis."
+  },
+  {
+   "name": "HLA-DRB1*04/07",
+   "role": "Susceptibility",
+   "context": "Associated with Moraxella catarrhalis infection in the discussion of NLPHL pathogenesis."
+  },
+  {
+   "name": "CD19",
+   "role": "Diagnostic and therapeutic target",
+   "context": "B-cell antigen expressed by LP cells and a proposed target for CAR T-cell therapy."
+  },
+  {
+   "name": "CD20",
+   "role": "Diagnostic and therapeutic target",
+   "context": "Expressed by LP cells, contributes to differential diagnosis, and supports anti-CD20 treatment."
+  },
+  {
+   "name": "CD22",
+   "role": "Diagnostic",
+   "context": "B-cell antigen expressed by LP cells."
+  },
+  {
+   "name": "CD79a",
+   "role": "Diagnostic",
+   "context": "Expressed by LP cells and included in the immunophenotypic differential diagnosis."
+  },
+  {
+   "name": "CD45",
+   "role": "Diagnostic",
+   "context": "Expressed by LP cells and used in distinguishing NLPHL from lymphocyte rich classic Hodgkin lymphoma."
+  },
+  {
+   "name": "BCL6",
+   "role": "Diagnostic",
+   "context": "Included among the positive immunophenotypic markers of LP cells."
+  },
+  {
+   "name": "CD15",
+   "role": "Diagnostic",
+   "context": "Absent from LP cells in the summarized NLPHL immunophenotype and positive in the lymphocyte rich classic Hodgkin lymphoma comparison."
+  },
+  {
+   "name": "CD30",
+   "role": "Diagnostic",
+   "context": "Absent from LP cells in the summarized NLPHL immunophenotype and used in differential diagnosis."
+  },
+  {
+   "name": "CD21",
+   "role": "Diagnostic",
+   "context": "Staining highlights FDC and helps identify nodular architecture."
+  },
+  {
+   "name": "CD23",
+   "role": "Diagnostic",
+   "context": "Staining highlights FDC and helps establish nodularity."
+  },
+  {
+   "name": "PD1",
+   "role": "Tumor microenvironment characterization and proposed therapeutic target",
+   "context": "Positive follicular T-helper cells commonly form rosettes around LP cells, providing a rationale for checkpoint inhibitor investigation."
+  },
+  {
+   "name": "OCT2",
+   "role": "Histologic characterization",
+   "context": "Immunohistochemistry highlights LP-cell nuclei within nodules and in diffuse pattern E areas."
+  },
+  {
+   "name": "CD8",
+   "role": "Diagnostic",
+   "context": "Marks background T cells described in THRLBCL."
+  },
+  {
+   "name": "CD3",
+   "role": "Therapeutic target",
+   "context": "One target of the proposed CD3xCD20 bispecific antibody approach."
+  },
+  {
+   "name": "Epstein Barr virus",
+   "role": "Diagnostic",
+   "context": "Usually absent in NLPHL but frequently present in cHL."
+  },
+  {
+   "name": "JAK/STAT",
+   "role": "Molecular characterization",
+   "context": "Signaling pathway in which mutations have been identified in NLPHL tumor cells."
+  },
+  {
+   "name": "immunoglobulin heavy chains (IgH)",
+   "role": "Clonal characterization",
+   "context": "Sequencing and rearrangement analysis have been used to investigate clonal evolution at relapse or transformation."
+  },
+  {
+   "name": "IgD",
+   "role": "Transformation-associated characterization",
+   "context": "Negativity is described among common features of patients with transformed disease."
+  },
+  {
+   "name": "lactate dehydrogenase (LDH)",
+   "role": "Baseline assessment",
+   "context": "Included in recommended routine blood testing during the initial work-up."
+  },
+  {
+   "name": "erythrocyte sedimentation rate (ESR)",
+   "role": "Risk stratification",
+   "context": "An elevated result contributes to GHSG early-stage risk categorization."
+  },
+  {
+   "name": "hemoglobin",
+   "role": "Prognostic",
+   "context": "A value <10.5 g/dL is a component of the proposed LP-IPS."
+  },
+  {
+   "name": "serum albumin",
+   "role": "Prognostic",
+   "context": "A value <4 g/dL contributed to an earlier GHSG prognostic score."
+  },
+  {
+   "name": "Circulating tumor DNA (ctDNA)",
+   "role": "Investigational disease characterization and response biomarker",
+   "context": "Experience in cHL suggests potential NLPHL applications in genetic subtyping, response prediction, and relapse-risk assessment through measurable residual disease testing."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "International Consensus Classification (ICC) of Mature Lymphoid Neoplasms",
+   "description": "Adopts nodular lymphocyte-predominant B-cell lymphoma as the disease designation."
+  },
+  {
+   "name": "5th edition of the World Health Organization classification of hematolymphoid neoplasms",
+   "description": "Retains NLPHL while recognizing NLPBL as an acceptable alternative name."
+  },
+  {
+   "name": "LP International Prognostic Score (LP-IPS)",
+   "description": "Proposed GLOW score incorporating age ≥45 years, stage III-IV, hemoglobin <10.5 g/dL, and splenic involvement; its use to direct treatment remains unestablished."
+  },
+  {
+   "name": "Ann Arbor staging system",
+   "description": "Staging framework used for NLPHL."
+  },
+  {
+   "name": "German Hodgkin Study Group (GHSG)",
+   "description": "Risk grouping combines stage with large mediastinal mass, extranodal disease, ESR, and nodal-area count to classify early, intermediate, or advanced disease."
+  },
+  {
+   "name": "immunoarchitectural patterns (IAP)",
+   "description": "Fan et al. described patterns A to F: A and B are typical; C to F were designated variant patterns. Pattern A is nodular and B-cell rich; B has interconnected nodules; C has prominent extranodular LP cells; D has T-cell-rich nodules; E is diffusely T-cell rich; F is B-cell rich without classic nodularity. Pattern F has more recently been separated from variants with adverse features."
+  },
+  {
+   "name": "POD24",
+   "description": "Progression of disease within 24 months of initial treatment identifies a group with poorer outcomes that may benefit from intensive salvage therapy."
+  }
+ ],
+ "main_findings": [
+  {
+   "description": "The review describes generally favorable long-term outcomes in NLPHL, although relapse remains possible.",
+   "metric": "10-year PFS; 10-year OS",
+   "value": "70-75%; approximately 90%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These estimates summarize published NLPHL cohorts rather than a new cohort analyzed by the review authors."
+  },
+  {
+   "description": "Published series indicate that a minority of patients relapse, sometimes many years after diagnosis.",
+   "metric": "Relapse frequency; median time to relapse; late-relapse proportion",
+   "value": "approximately 20%; 3-4 years; approximately 20% more than ten years from diagnosis",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The late-relapse proportion applies to patients who relapse, not to all patients with NLPHL."
+  },
+  {
+   "description": "A substantial minority of relapses occur soon after diagnosis.",
+   "metric": "Early-relapse proportion",
+   "value": "up to around 30% within the first 24 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The denominator is patients who relapse."
+  },
+  {
+   "description": "The GLOW dataset showed a low rate of death attributable to lymphoma.",
+   "metric": "10-year lymphoma-specific death rate",
+   "value": "3.3%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Risk was greater in patients >60 years and in those with relapse, particularly early relapse."
+  },
+  {
+   "description": "Longer follow-up of the GHSG experience did not identify a PFS difference between AB and non-AB immunoarchitectural patterns.",
+   "metric": "PFS comparison",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Follow-up was 86 months. Earlier GHSG analyses of 5-year PFS and relapse and a UK analysis had associated variant IAP with worse outcomes in children and adults."
+  },
+  {
+   "description": "In the GLOW analysis, IAP was not independently associated with PFS or OS after adjustment for other prognostic factors.",
+   "metric": "Multivariable associations with PFS and OS",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Pathology suitable for IAP assessment was available for 916 patients."
+  },
+  {
+   "description": "GLOW identified a greater risk of aggressive NHL transformation with variant E.",
+   "metric": "HR for transformation",
+   "value": "1.81",
+   "ci_95": null,
+   "p_value": "<0.05",
+   "n_events": null,
+   "context": "This association was reported separately from the absence of an adjusted association between IAP and PFS or OS."
+  },
+  {
+   "description": "Higher LP-IPS scores were associated with poorer PFS in the GLOW analysis.",
+   "metric": "HR for PFS",
+   "value": "1.52",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The prognostic section identifies age ≥45 years, stage III-IV, hemoglobin <10.5 g/dL, and splenic involvement as the strongest PFS predictors on multivariable analysis. The abstract instead gives the age threshold as >45 years."
+  },
+  {
+   "description": "Higher LP-IPS scores were associated with poorer OS.",
+   "metric": "HR for OS",
+   "value": "2.31",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Reported by the GLOW Group."
+  },
+  {
+   "description": "Higher LP-IPS scores were associated with a greater risk of transformation.",
+   "metric": "HR for transformation",
+   "value": "1.41",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Reported by the GLOW Group."
+  },
+  {
+   "description": "Higher LP-IPS scores were associated with more lymphoma-related deaths.",
+   "metric": "HR for lymphoma-related death",
+   "value": "2.63",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Reported by the GLOW Group."
+  },
+  {
+   "description": "A GHSG prognostic analysis identified variant IAP, male gender, and low serum albumin as factors used in a prognostic score.",
+   "metric": "Multivariable prognostic factors",
+   "value": "serum albumin <4 g/dL",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The analysis included 423 patients. The score has not been widely incorporated into treatment guidelines."
+  },
+  {
+   "description": "Published studies report transformation to aggressive NHL in a minority of patients.",
+   "metric": "Transformation frequency",
+   "value": "2-17%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Splenic involvement, variant E IAP, and previous chemotherapy were reported risk factors. Transformation most often involves THRLBCL or DLBCL."
+  },
+  {
+   "description": "In the Lymphoma Study Association observational cohort, progression was common during follow-up, but some patients continued observation after relapse.",
+   "metric": "Median PFS",
+   "value": "56.4 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "65 patients progressed",
+   "context": "The cohort comprised 114 observed patients: stage I, N=67; stage II, N=37; advanced stage, N=10. At relapse, 8 continued observation alone; the others received RT, rituximab alone or with RT, chemotherapy, or CMT."
+  },
+  {
+   "description": "Most patients in the MSKCC active-surveillance cohort did not progress during the reported observation period.",
+   "metric": "Progression proportion; median time to treatment",
+   "value": "27%; 61 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "10 patients progressed; 9 received treatment",
+   "context": "The cohort included 37 patients: early-stage, N=23; advanced-stage, N=14. The median time refers to initiation of treatment."
+  },
+  {
+   "description": "A National Cancer Database analysis found no OS difference between active surveillance and initial treatment.",
+   "metric": "HR for OS",
+   "value": "0.71",
+   "ci_95": null,
+   "p_value": "0.41",
+   "n_events": null,
+   "context": "The active-surveillance group included 68 patients."
+  },
+  {
+   "description": "In the ILROG series, observation after complete excision of localized disease was associated with durable disease control in many patients.",
+   "metric": "5-year PFS",
+   "value": "79.1%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Among 32 patients observed after excisional biopsy, 25 had complete resection with no residual lymphoma."
+  },
+  {
+   "description": "The ILROG observation group had the reported survival outcome irrespective of whether excision had been complete.",
+   "metric": "5-year OS",
+   "value": "80.8%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The observation group included patients without complete excision. Of 4 initially observed patients who subsequently relapsed, 3 had advanced-stage disease at relapse."
+  },
+  {
+   "description": "In the large ILROG early-stage cohort, RT and CMT produced equivalent PFS and OS.",
+   "metric": "5-year PFS; 5-year OS",
+   "value": "RT: 91.1% and 99.4%; CMT: 90.5% and 99.4%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The retrospective analysis covered treatment from 1995 to 2018 and included 307 patients with stage I and 252 with stage II disease."
+  },
+  {
+   "description": "Reducing the radiotherapy field to ISRT was associated with outcomes equivalent to extended-field RT or IFRT.",
+   "metric": "5-year PFS and OS comparison",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "This finding was reported in the evidence reviewed for early-stage NLPHL."
+  },
+  {
+   "description": "GHSG treatment with rituximab alone in newly diagnosed stage IA disease produced less durable PFS than definitive approaches such as RT or CMT, while OS remained favorable.",
+   "metric": "10-year PFS; 10-year OS",
+   "value": "51.1%; 91.1%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study included 28 patients receiving 4 weekly doses of rituximab at 375 mg/m2. Patients remained responsive to treatment at relapse."
+  },
+  {
+   "description": "Among newly diagnosed patients in a phase II rituximab study, maintenance produced a non-significant increase in PFS compared with induction alone.",
+   "metric": "5-year PFS",
+   "value": "rituximab induction alone: 41.7%; maintenance rituximab: 51.9%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The newly diagnosed subgroup comprised N=21. Induction consisted of 4 weekly doses; maintenance consisted of weekly rituximab for four weeks every six months for two years. OS remained favorable despite relapses."
+  },
+  {
+   "description": "The FIL retrospective analysis associated the addition of rituximab to chemotherapy with significantly better PFS in stage II to IV disease.",
+   "metric": "5-year PFS",
+   "value": "chemotherapy: 72.7%; immunochemotherapy: 89.6%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review describes the improvement as significant but supplies no numerical p value."
+  },
+  {
+   "description": "GHSG prospective trial data summarized in Table 3 showed favorable long-term outcomes with ABVD plus RT in early-stage disease.",
+   "metric": "10-year PFS; 10-year OS",
+   "value": "79.7%; 93.3%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3 lists 471 patients overall, including Early: 251 and Intermediate: 76, and specifies 2 ABVD + RT for early-stage disease. These outcomes are assigned to the early-stage group in the table, while the prose discusses them after describing both early- and intermediate-stage CMT."
+  },
+  {
+   "description": "Table 3 reports the same long-term intermediate-stage outcomes in its ABVD plus RT and BEACOPP-like entries.",
+   "metric": "10-year PFS; 10-year OS",
+   "value": "72.1%; 96.2%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Both entries list Intermediate: 76. The ABVD plus RT entry specifies 4 ABVD + RT. The BEACOPP-like entry lists 220 patients overall, including Advanced: 144; the shared intermediate-stage results are not presented as a direct regimen comparison."
+  },
+  {
+   "description": "Advanced-stage patients in the GHSG BEACOPP-like table entry had the reported long-term survival outcomes.",
+   "metric": "10-year PFS; 10-year OS",
+   "value": "69.8%; 87.4%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Table 3 attributes these results to the advanced-stage group, Advanced: 144, within the 220-patient BEACOPP-like entry from HD7 to HD15."
+  },
+  {
+   "description": "In the BCCA PET-adapted cohort, most patients undergoing interim PET were PET negative, and PFS differed by interim PET status.",
+   "metric": "iPET2 negativity; 5-year PFS",
+   "value": "82%; PET-negative: 92%; PET-positive: 80%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The retrospective series included 99 patients, with 63 treated in the PET era and 49 undergoing iPET2 after 2 cycles of ABVD. PET-negative patients received 2 further cycles of ABVD, later changed to AVD; PET-positive patients received involved-node RT at 35 Gy."
+  },
+  {
+   "description": "In the ILROG analysis, chemotherapy alone had lower PFS than CMT.",
+   "metric": "5-year PFS",
+   "value": "chemotherapy alone: 77.8%; CMT: 90.5%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The chemotherapy-only cohort comprised 47 patients and included a greater frequency of B symptoms and extranodal disease, limiting interpretation of the comparison."
+  },
+  {
+   "description": "The French series by Garciaz et al. reported disease control after R-ABVD, but the endpoint label differs between the narrative and Table 3.",
+   "metric": "5-year lymphoma-free survival in the narrative; 5-year PFS in Table 3",
+   "value": "80% in the narrative; 80 in Table 3",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The cohort included 24 patients, Early: 12 and Advanced: 12. The narrative associates the result with 4 cycles of R-ABVD, whereas Table 3 specifies 4 R-ABVD for early-stage and 6 R-ABVD for advanced-stage disease. OS is not provided."
+  },
+  {
+   "description": "The MD Anderson R-CHOP series showed high PFS initially, with a lower estimate at longer follow-up.",
+   "metric": "5-year PFS; 10-year PFS",
+   "value": "88.5%; 59.3%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "2 late relapses",
+   "context": "The cohort contained 27 patients: 11 with early-stage and 16 with advanced-stage disease. R-CHOP + IFRT was used in Early: 6 and Advanced: 1; R-CHOP alone in Early: 5 and Advanced: 15. Table 3 places the late relapses at 6 and 8 years after treatment."
+  },
+  {
+   "description": "A small BR cohort showed encouraging response and PFS.",
+   "metric": "CR rate; 68-month PFS",
+   "value": "90%; 87%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The cohort included 20 patients, with Early: 5 and Advanced: 15. Of these, 15 were treatment-naïve and 5 were treated at relapse."
+  },
+  {
+   "description": "The UK CVP series reported favorable OS, although only some patients received rituximab.",
+   "metric": "5-year OS",
+   "value": "100%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "There were 15 patients, including 5 receiving rituximab, Early: 11 and Advanced: 4. Table 3 notes an age range of 12-29.5 years and median age at diagnosis of 16 years. PFS was not provided."
+  },
+  {
+   "description": "Most patients with relapsed NLPHL respond to subsequent treatment, and refractory disease is uncommon.",
+   "metric": "Refractory-disease frequency",
+   "value": "approx. 1-2%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review describes an often indolent course even at relapse, although some patients experience repeated relapses."
+  },
+  {
+   "description": "The European Society for Blood and Marrow Transplantation-Lymphoma Working Party reported durable survival after salvage chemotherapy and ASCT.",
+   "metric": "5-year PFS; 5-year OS",
+   "value": "66%; 87%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The report included 60 patients with relapsed NLPHL."
+  },
+  {
+   "description": "A UK transformed-disease cohort showed sustained PFS, with most patients receiving ASCT.",
+   "metric": "5-year PFS; proportion receiving ASCT",
+   "value": "60%; 62%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The cohort included 26 patients with transformation."
+  },
+  {
+   "description": "A French series reported long-term survival after transformation following ABVD.",
+   "metric": "10-year OS",
+   "value": "60%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Among 19 patients, 9 received salvage chemotherapy and ASCT, while 10 received conventional chemotherapy. The survival estimate applies to all patients together."
+  },
+  {
+   "description": "In the ILROG transformed-DLBCL cohort, outcomes were favorable with treatment predominantly consisting of R-CHOP.",
+   "metric": "5-year PFS; 5-year OS",
+   "value": "62.2%; 88.4%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Among 21 patients, R-CHOP was used in N=15 and ASCT in 2. These patients had progressed after more limited treatment for early-stage NLPHL."
+  },
+  {
+   "description": "The GHSG phase II study of ibrutinib in relapsed NLPHL showed responses but limited durability of disease control.",
+   "metric": "ORR; 18-month PFS",
+   "value": "67%; 56.3%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "7 patients progressed or relapsed",
+   "context": "The study included 16 patients. Progression or relapse occurred at a median of ten months. PET/CT reassessment followed 6 cycles, with treatment continued for stable disease or better up to a maximum of 20 cycles."
+  },
+  {
+   "description": "A case report documented complete response to pembrolizumab after relapsed NLPHL had transformed to THRLBCL.",
+   "metric": "Response",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review identifies only one such case report."
+  },
+  {
+   "description": "Case reports describe activity of lenalidomide in relapsed NLPHL and in transformed THRLBCL after failure of multiple previous treatments.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Evidence is restricted to case reports; no aggregate response estimate is given."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": "Published NLPHL cohorts indicate that treatment-related toxicity, including secondary malignancies, and non-lymphoma deaths collectively exceed lymphoma deaths. The GHSG HD7 to HD15 data summarized for ABVD plus RT report more deaths from secondary malignancies than from lymphoma.",
+  "notable_adverse_events": [
+   "The reviewed radiotherapy evidence identifies coronary artery disease, lung fibrosis, and secondary cancers as important potential late complications; event rates are not quantified.",
+   "Escalated BEACOPP is associated with concern about substantial treatment toxicity, secondary malignancies, and increased non-lymphoma deaths. The BEACOPP-like table entry also highlights acute toxicity and malignancies such as AML.",
+   "The review identifies long-term toxicity concerns with bleomycin, anthracyclines, and radiotherapy without reporting numerical adverse-event rates.",
+   "The review states that adding rituximab to regimens such as CVP may improve efficacy while contributing minimal toxicity."
+  ]
+ },
+ "subgroup_analyses": [
+  "In the GHSG HD7 to HD15 analysis, relapse within the first 24 months after diagnosis was associated with significantly worse 10-year OS: 47.1%, compared with 95.9% for relapse more than 24 months after diagnosis.",
+  "Large population studies associated stage III-IV disease and older age (>60-70 years) with inferior outcomes.",
+  "In the GLOW pathology cohort of 916 patients, IAP D and E were more frequently associated with stage III or IV disease, whereas IAP F was predominantly associated with early-stage disease and favorable prognosis.",
+  "The longer-term GHSG analysis found statistically significantly poorer PFS in patients with patterns D/E, despite finding no PFS difference between the broader AB and non-AB categories.",
+  "In the MSKCC surveillance study, bulky disease and extranodal involvement were associated with shorter PFS.",
+  "The British Columbia Cancer Agency analysis found superior outcomes with CMT over RT alone in early-stage NLPHL except in stage IA disease.",
+  "A GHSG analysis restricted to stage IA NLPHL found comparable PFS and OS at eight years with IFRT and CMT.",
+  "Several retrospective analyses associated stage II disease with poorer PFS than stage I disease.",
+  "In the ILROG stage II analysis, patients with only 2 disease sites had excellent disease control with RT alone, whereas those with >2 sites had worse PFS with RT alone. CMT outcomes did not vary by number of involved sites.",
+  "For non-contiguous stage II disease in the ILROG analysis, univariate analysis found no outcome difference between RT and CMT.",
+  "In the BCCA PET-adapted series, no relapses occurred among stage II patients who were iPET2 negative and received chemotherapy alone.",
+  "The GHSG HD16 subgroup analysis suggested increased relapse among iPET2-negative patients who received no further treatment.",
+  "In the MD Anderson R-CHOP cohort, the advanced-stage subgroup, stage III/IV, had 5- and 10-year PFS of 85.7% at both time points.",
+  "Among early-stage patients in the small MD Anderson cohort, PFS did not differ between CMT, chemotherapy alone, and RT alone; subgroup sizes were very small.",
+  "The FIL analysis reported equivalent outcomes with R-ABVD and R-CHOP. Separately, the review describes concerns about greater relapse and high-grade transformation risk with ABVD than with R-CHOP in advanced-stage disease; this concern was not extended to R-ABVD.",
+  "In the Garciaz et al. series, dacarbazine was omitted in 10 patients, producing R-ABV; outcomes did not differ according to whether dacarbazine was included.",
+  "Refractory disease, POD24, and liver / bone marrow involvement were associated with poorer outcomes in relapsed NLPHL."
+ ],
+ "secondary_results": [
+  "NLPHL accounts for 5-13% of HL cases. Among Caucasian patients, 75% are male; among Black Americans, the male to female ratio is 1.2:1. In adults, median age is between 35 to 40 years.",
+  "Relatives of patients with NLPHL have increased disease risk, and germline changes such as deletion of NPAT may contribute. Reported associations also include autoimmune lymphoproliferative syndrome and Hermansky-Pudlak type 2 syndrome.",
+  "An association between Moraxella catarrhalis infection and HLA-DRB1*04/07 suggests that some HLA subtypes may predispose to antigenic stimulation and lymphomagenesis.",
+  "Approximately 75% of patients present with stage I or II disease. Disease bulk ≥10 cm occurs in only 1-2%, whereas bulk ≥5 cm occurs in up to 40% and remains an adverse prognostic marker.",
+  "Presentation commonly involves painless peripheral lymphadenopathy, particularly cervical or inguinal nodes. Mediastinal masses occur in only 2-7% of NLPHL patients, compared with 60% of cHL patients.",
+  "Constitutional symptoms occur in 15-20% of NLPHL patients. Reported extranodal frequencies are splenic involvement in 5%, hepatic involvement in 2-3%, and bone marrow involvement in 1-2%.",
+  "Typical IAP occurs in 75% of patients. Patterns A and B predominantly contain LP cells within B-cell-rich nodules; variant patterns C-F may constitute a major (>50% of lymphoma area) or minor (<50% of lymphoma area) component.",
+  "Pattern C features conspicuous extranodular LP cells; pattern D has a nodular reactive T-cell-rich background; pattern E has a diffuse reactive T-cell-rich background; pattern F retains a B-cell-rich background without the usual nodular arrangement. More recent classifications have separated pattern F from variants associated with more adverse features.",
+  "Hartmann and colleagues found PD1-positive follicular T-helper-cell rosettes around tumor cells in 96% of patients, supporting an important role for these cells in NLPHL.",
+  "Younes and colleagues identified differences in B-cell and T-cell composition, spatial distribution, and interactions between typical NLPHL, variant NLPHL, and THRLBCL using highplex imaging and single-cell spatial profiling. Increased monocyte / macrophage content may help distinguish THRLBCL from pattern E NLPHL.",
+  "Molecular studies identified recurrent NLPHL tumor-cell mutations in signaling pathways including JAK/STAT. Gene-expression profiling showed substantial similarity between NLPHL and THRLBCL, with relatedness also supported by comparative genomic hybridization.",
+  "NGS of IgH characterized clonal evolution at relapse or transformation. Reported features of transformed disease included older age, IgD negativity, greater clonality of LP cells and background B cells, and absence of the characteristic IgH rearrangement found in most NLPHL.",
+  "The morphological summary describes disrupted nodal architecture with nodular infiltrates containing small B lymphocytes, histiocytes, macrophages, and scattered large LP cells with a single multilobulated nucleus. PD1+ T-cell rosettes are common.",
+  "The immunophenotypic summary reports LP-cell positivity for CD19, CD20, CD22, CD79a, CD45, and BCL6, with absence of CD15 and CD30. Epstein Barr virus is usually absent in NLPHL but often present in cHL.",
+  "CD21 and CD23 staining can highlight FDC and nodularity. Purely diffuse cases without FDC or nodularity are described as THRLBCL or transformation to DLBCL rather than NLPHL.",
+  "In the differential-diagnosis table, lymphocyte rich classic Hodgkin lymphoma often resembles NLPHL clinically, but contains HRS cells, expresses CD15 and CD30, and lacks CD20, CD79a, and CD45.",
+  "The differential-diagnosis table describes T-cell / histiocyte-rich large B-cell lymphoma as usually advanced-stage, with Approx. 50% experiencing B symptoms. Its background includes CD8+ T cells and macrophages without FDC; malignant cells express CD20, CD79a, and CD45, lack CD15, and express CD30 in a minority of cases.",
+  "Progressive transformation of germinal centers is described as persistent asymptomatic lymphadenopathy associated with autoimmune or chronic inflammatory disorders. Histology shows ≥1 enlarged follicle, 3-5x larger than a reactive follicle, with no LP cells and small B cells replacing the germinal center.",
+  "FDG-avid lymph nodes on PET/CT can represent reactive changes, including progressive transformation of germinal centers, rather than recurrent lymphoma.",
+  "The reviewed evidence indicates inferior disease control when RT is omitted after ABVD. In the BCCA PET-adapted approach, RT could be omitted in most chemotherapy-treated patients, but iPET2-negative patients received 2 additional cycles of ABVD.",
+  "Most evidence supporting CVP comes from pediatric studies without rituximab and with vinblastine rather than vincristine."
+ ],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "Recent work has refined risk assessment in nodular lymphocyte-predominant Hodgkin lymphoma (NLPHL) through prognostic scoring. Most patients have early-stage disease with an indolent course. Its distinction from classic Hodgkin lymphoma has prompted recognition of nodular lymphocyte-predominant B-cell lymphoma as an alternative designation. The Global NLPHL One Working Group published a major dataset in 2024 that questions the prognostic importance of variant immunoarchitectural (IAP) patterns and introduces a prognostic score. Important factors were age >45 years, stage III-IV disease, hemoglobin <10.5 g/dL, and splenic involvement. Variant IAP did not predict worse outcomes after multivariate adjustment. Because long-term survival is excellent for most patients, identifying appropriate candidates for less intensive treatment may reduce toxicity. Potential approaches include observation after complete excision of stage I disease, active surveillance, anti-CD20 antibody monotherapy, radiotherapy for early-stage disease, and avoidance of chemotherapy containing anthracycline or bleomycin. Evidence for novel treatments is sparse, and a recently reported study of ibrutinib in relapsed NLPHL produced disappointing results. Future trials are hoped to assess checkpoint inhibitors, T-cell engaging antibodies, and chimeric antigen receptor T-cell therapy."
+  },
+  {
+   "heading": "Introduction",
+   "content": "NLPHL is an uncommon, indolent lymphoma historically classified within Hodgkin lymphoma. Unlike classic Hodgkin lymphoma (cHL), its malignant cells express B-cell antigens, and most patients present at an early stage. Long-term survival is excellent for most patients, although relapse remains possible. The International Consensus Classification (ICC) of Mature Lymphoid Neoplasms therefore uses nodular lymphocyte-predominant B-cell lymphoma (NLPBL). The 5th edition of the World Health Organization classification of hematolymphoid neoplasms retains NLPHL for consistency with current research and trials but accepts NLPBL as an alternative. This review brings together advances in molecular and genetic biology, prognostication including the recently proposed LP International Prognostic Score (LP-IPS), and updated evidence on treatment selection according to stage, disease bulk, and risk factors."
+  },
+  {
+   "heading": "Epidemiology",
+   "content": "NLPHL represents 5-13% of HL cases. Among Caucasians, there is a marked male predominance, with 75% of patients being male. This difference is smaller in other racial groups; Black Americans have a male to female ratio of 1.2:1. NLPHL can develop at any age, while the median age in adults is between 35 to 40 years. Relatives of affected patients have an increased risk, potentially involving germline abnormalities such as deletion of the NPAT gene. Associations with autoimmune lymphoproliferative syndrome and Hermansky-Pudlak type 2 syndrome suggest a possible contribution from immune dysregulation. Particular human leukocyte antigen (HLA) subtypes may favor antigenic stimulation and lymphomagenesis, illustrated by the reported association of Moraxella catarrhalis infection with HLA-DRB1*04/07."
+  },
+  {
+   "heading": "Clinical presentation",
+   "content": "Limited-stage disease predominates, with approximately 75% of patients presenting at stage I or II. Masses ≥10 cm occur in only 1-2% of cases. Disease bulk ≥5 cm, an adverse prognostic feature, is present in up to 40%. Presentation usually involves painless peripheral lymphadenopathy, particularly in cervical or inguinal nodes. Mediastinal masses occur in only 2-7% of patients, compared with 60% of patients with cHL. Constitutional symptoms affect 15-20%. Extranodal disease is uncommon: splenic involvement occurs in 5%, hepatic involvement in 2-3%, and bone marrow involvement in 1-2% of patients."
+  },
+  {
+   "heading": "Diagnosis",
+   "content": "Diagnostic assessment encompasses morphology, immunophenotype, immunoarchitectural patterns, disease biology, differential diagnosis, and staging."
+  },
+  {
+   "heading": "Morphology and immunophenotype",
+   "content": "Table 1 outlines the morphological and immunophenotypic characteristics of NLPHL. The LP-cell immunophenotype assists in distinguishing NLPHL from disorders including cHL. Histology should be interpreted alongside the clinical presentation because particular variant immunoarchitectural patterns (IAP) or suspected transformation can affect treatment choices, especially when clinical behavior is aggressive. Figure 1 illustrates characteristic lymph-node findings. Hematoxylin and eosin images show partial nodal architectural effacement by pattern A NLPHL, a B-cell rich nodular pattern, at 5x and 60x magnification, with LP cells interspersed among small mature lymphocytes. OCT2 immunohistochemistry shows stronger nuclear staining in LP cells within B-cell rich nodules than in small mantle-type B cells. In an area with pattern E, OCT2 highlights LP cells dispersed diffusely among predominantly mature T cells and histiocytes."
+  },
+  {
+   "heading": "Variant immunoarchitectural patterns",
+   "content": "NLPHL lymph-node specimens differ substantially in nodularity, LP-cell distribution, and background infiltrates. Fan et al. defined six IAP, patterns A to F, separating typical patterns A and B from variant patterns C to F. A typical IAP occurs in 75% of patients: LP cells mainly occupy B-cell rich nodules arranged in a classic nodular configuration, pattern A, or an interconnected serpiginous configuration, pattern B. A variant pattern C-F may constitute a major component, >50% of lymphoma area, or a minor component, <50% of lymphoma area. Pattern C features conspicuous extranodular LP cells. Patterns D and E have predominantly reactive T-cell backgrounds, nodular in D and diffuse in E. Pattern F is B-cell rich but lacks the usual nodular architecture. Online Supplementary Table S1 provides a more detailed account of the individual patterns. In the Global NLPHL One Working (GLOW) Group's large international retrospective study, pathology suitable for IAP assessment was available for 916 patients. Stage III or IV disease was more frequent with IAP D and E, whereas IAP F occurred mainly in early-stage disease and was associated with a favorable prognosis. More recently, pattern F has been separated from the other variant patterns associated with more adverse features."
+  },
+  {
+   "heading": "Biology",
+   "content": "Studies have investigated the tumor microenvironment (TME) and its relationship with outcomes. Hartmann and colleagues characterized tumor cells and the TME using immunohistochemistry (IHC) on lymph-node samples. PD1-positive follicular T-helper cells surrounded tumor cells in rosettes in 96% of patients, supporting their important role in NLPHL. Younes and colleagues compared biopsies from NLPHL and T-cell / histiocyte-rich large B-cell lymphoma (THRLBCL) using highplex imaging and single-cell spatial profiling. Typical NLPHL, variant NLPHL, and THRLBCL differed in the composition, distribution, and interactions of TME B and T cells. These findings support current NLPHL classification and suggest that a greater monocyte / macrophage component may distinguish THRLBCL from variant pattern E NLPHL. Molecular and genomic tests beyond routine staging remain research tools. Molecular studies have identified recurrent tumor-cell mutations affecting pathways such as JAK/STAT. Gene-expression profiling of microdissected tumor cells found substantial similarity between NLPHL and THRLBCL, suggesting a close biological relationship, subsequently supported by comparative genomic hybridization. Next-generation sequencing (NGS) of immunoglobulin heavy chains (IgH) has characterized clonal evolution at relapse or transformation to high-grade B-cell NHL. Patients with transformed disease commonly show older age, IgD negativity, increased clonality of LP cells and background B cells resembling B-cell NHL, and absence of the characteristic IgH rearrangement found in most NLPHL."
+  },
+  {
+   "heading": "Differential diagnosis",
+   "content": "Table 2 compares the main differential diagnoses, describing their clinical presentation, morphology, background cells, and immunohistochemical staining."
+  },
+  {
+   "heading": "Staging and work-up",
+   "content": "History-taking should specifically assess constitutional symptoms. Routine laboratory testing should include lactate dehydrogenase (LDH) and serology for hepatitis B, hepatitis C, and human immunodeficiency virus. Bone marrow biopsy is not routinely necessary because marrow involvement is uncommon and positron-emission tomography-computed tomography (PET/CT) can sensitively identify bony disease. PET/CT identifies affected nodal and extranodal sites. Bulky disease is defined by a nodal mass ≥10cm. The Ann Arbor staging system is used, and risk grouping may follow the German Hodgkin Study Group (GHSG) approach. GHSG categorization into early, intermediate, or advanced disease incorporates stage, large mediastinal mass, extranodal involvement, erythrocyte sedimentation rate (ESR), and the number of nodal areas. Excisional lymph-node biopsy is strongly recommended rather than core biopsy whenever feasible. More tissue facilitates LP-cell identification and sufficient IHC testing to distinguish NLPHL from LRCHL. Transformation must also be excluded. Distinguishing NLPHL, especially pattern E, from THRLBCL can be difficult because a small biopsy may not demonstrate nodularity."
+  },
+  {
+   "heading": "Prognosis",
+   "content": "NLPHL generally has a better prognosis than cHL and usually remains indolent despite continuing risks of relapse and transformation. Because most patients present with limited-stage disease, limited-field radiotherapy often produces survival comparable with that of the general population. Large population studies associate stage III-IV disease and older age (>60-70 years) with poorer outcomes. Long-term outcomes are excellent for most patients: 10-year progression-free survival (PFS) is 70-75%, and 10-year overall survival (OS) is approximately 90%. Approximately 20% relapse, with a median time of 3-4 years. Among relapses, approximately 20% occur more than ten years after diagnosis, whereas up to around 30% occur within the first 24 months. In the GHSG analysis of HD7 to HD15 trial participants, early relapse was associated with significantly worse survival: 10-year OS was 47.1%, compared with 95.9% for relapse more than 24 months after diagnosis. Risk assessment is important for balancing efficacy against toxicity. Reducing late effects is especially important because the GLOW dataset reported a 10-year lymphoma-specific death rate of only 3.3%. Lymphoma-specific mortality increases in patients >60 years and in those who relapse, particularly early. Treatment toxicity, including secondary malignancies, and non-lymphoma deaths exceed lymphoma deaths, emphasizing careful treatment selection. The prognostic role of variant IAP has been questioned. Earlier GHSG analyses reporting 5-year PFS and relapse rates, together with a UK analysis, linked variant IAP to worse outcomes in children and adults. However, GSHG follow-up of 86 months found no PFS difference between AB and non-AB patterns, although patterns D/E had statistically significantly poorer PFS. The GLOW analysis of 916 patients with assessable pathology likewise challenged the adverse prognostic significance of variant IAP. After adjustment for other prognostic factors in multivariant analysis (MVA), IAP was not associated with PFS or OS. Pattern E nevertheless had a higher risk of aggressive NHL transformation, with hazard ratio [HR], 1.81; P<0.05. Several groups have proposed prognostic scores. In 423 patients, GHSG related clinical and laboratory factors, including IAP, to outcomes. Its MVA-based score incorporated variant IAP, male gender, and serum albumin <4 g/dL, but has not been widely adopted in treatment guidelines. GLOW proposed the LP-IPS after identifying age ≥45 years, stage III-IV, hemoglobin <10.5 g/dL, and splenic involvement as the strongest PFS predictors on MVA. Increasing LP-IPS scores were associated with worse PFS (HR, 1.52), worse OS (HR, 2.31), more transformation (HR, 1.41), and more lymphoma-related death (HR, 2.63). The score may eventually inform treatment reduction or intensification and prospective trial design."
+  },
+  {
+   "heading": "Assessing for relapse and transformation to aggressive nonHodgkin lymphoma",
+   "content": "Patients with disease refractory to initial therapy or relapsing after treatment should undergo repeat excisional biopsy to confirm the diagnosis and evaluate transformation, most often to THRLBCL or DLBCL. FDG-avid nodes on PET/CT may instead be reactive, including nodes with progressive transformation of germinal centers. Aggressive NHL transformation occurs in 2-17% of patients. Risk factors include splenic involvement, variant E IAP, and previous chemotherapy. Both NLPHL relapse and transformation can arise many years after diagnosis, making long-term follow-up important."
+  },
+  {
+   "heading": "Management",
+   "content": "Figure 2 presents the authors' proposed treatment algorithm, which brings together recommendations from international guidelines and expert groups. Its accompanying recommendation is that the number of chemotherapy cycles be discussed at a multidisciplinary team (MDT) meeting."
+  },
+  {
+   "heading": "Active surveillance",
+   "content": "Given the often indolent course, selected asymptomatic patients with low tumor bulk may be considered for active surveillance at either early or advanced stages. This strategy is adapted from low-grade B-cell lymphoma management. Randomized comparisons against treatment in early-stage NLPHL are lacking, but retrospective evidence supports surveillance as a reasonable approach for patients unsuitable for RT and those without extranodal or bulky disease. A Lymphoma Study Association retrospective study observed 114 patients: stage I, N=67; stage II, N=37; and advanced stage, N=10. Progression occurred in 65 patients, with median PFS of 56.4 months. At relapse, 8 remained under observation; the others received RT, rituximab alone or with RT, chemotherapy, or combined modality treatment (CMT). A Memorial Sloan Kettering Cancer Center (MSKCC) report included 37 patients under surveillance, comprising early-stage, N=23, and advanced-stage, N=14. Only 10 patients (27%) progressed, and 9 received treatment after a median time to treatment of 61 months. Bulky and extranodal disease predicted shorter PFS. In a National Cancer Database analysis, 68 patients underwent surveillance; OS did not differ from that with initial treatment (HR, 0.71; P=0.41)."
+  },
+  {
+   "heading": "Fully resected stage I",
+   "content": "Adults with complete excision of a single involved node are often managed with active surveillance. Involved-site radiotherapy (ISRT) may be considered to lower relapse risk. An International Lymphoma Radiation Oncology Group (ILROG) multicenter retrospective analysis evaluated stage I to II disease. Among 32 patients observed after excisional biopsy, 25 had complete removal of all lymphoma and a 5-year PFS of 79.1%. The entire observed group, including patients without complete excision, had a 5-year OS of 80.8%. Among 4 initially observed patients who subsequently relapsed, 3 had advanced-stage disease at relapse."
+  },
+  {
+   "heading": "Treatment of stage I/II disease appropriate for radiotherapy",
+   "content": "ISRT is effective in early-stage NLPHL and provides outcomes comparable with chemotherapy or CMT for many patients with stage IA or IIA disease. British Columbia Cancer Agency data, however, suggest better outcomes with CMT than RT alone in early-stage disease other than stage IA. Practice differs for early-stage disease beyond stage IA. GHSG recommends ISRT for stage IA without risk factors and CMT for other early or intermediate stage I/II presentations. Classification incorporates stage and risk factors: large mediastinal mass, extranodal disease, elevated ESR, or ≥3 nodal areas. The European Society of Medical Oncology follows this framework, whereas the National Comprehensive Cancer Network supports ISRT alone for many such patients. Multidisciplinary discussion involving hematologists and radiation oncologists is crucial. An ILROG retrospective study covered adults treated for stage I or II NLPHL from 1995 to 2018, including 307 with stage I and 252 with stage II. At five years, PFS and OS were comparable for RT, 91.1% and 99.4%, and CMT, 90.5% and 99.4%, respectively. A GHSG stage IA analysis similarly found comparable PFS and OS at eight years with involved-field RT (IFRT) and CMT. Some stage II patients are suitable for ISRT, but chemotherapy alone or CMT may be considered for more extensive disease or unfavorable features. Several retrospective analyses report worse PFS for stage II than stage I. In the ILROG study, stage II disease involving only 2 sites remained well controlled with RT alone, whereas >2 sites predicted poorer PFS with RT alone. CMT outcomes did not vary by site count, suggesting possible benefit from intensification when >2 sites are involved. For non-contiguous stage II disease, univariate analysis found no difference between RT and CMT. RT selection should account for coronary artery disease, pulmonary fibrosis, and secondary cancer risks, because treatment complications cause more deaths than lymphoma. Reducing field size is one toxicity-reduction approach: ISRT provides 5-year PFS and OS comparable with extended-field RT or IFRT. The recommended dose, adopted from cHL, is 30 Gray (Gy) in 1.8-2 Gy fractions. Lower doses, such as 4 to 24 Gy, are highly effective in low-grade lymphoma and may be investigated in NLPHL to further limit toxicity."
+  },
+  {
+   "heading": "Treatment of early disease inappropriate for radiotherapy and advanced stage disease",
+   "content": "The treatment approaches discussed for early disease unsuitable for radiotherapy and for advanced-stage disease include anti-CD20 antibody treatment and chemotherapy."
+  },
+  {
+   "heading": "Anti-CD20 antibody treatment",
+   "content": "Rituximab is now frequently included in NLPHL chemotherapy regimens. Activity as a single agent in relapsed disease prompted studies in newly diagnosed patients. A GHSG report described 28 patients with newly diagnosed stage IA disease given 4 weekly doses of rituximab at 375 mg/m2. Compared with more definitive approaches such as RT or CMT, rituximab alone produced a poorer 10-year PFS of only 51.1%, although 10-year OS was 91.1% because patients responded to relapse treatment. Its shorter PFS means rituximab monotherapy is generally not recommended instead of RT, chemotherapy, or CMT as initial treatment. A phase II study in advanced-stage disease assessed rituximab and maintenance treatment in newly diagnosed and relapsed patients. Induction alone consisted of 4 weekly doses; maintenance consisted of weekly treatment for four weeks every six months for two years. Among newly diagnosed patients (N=21), 5-year PFS was 41.7% after induction alone and 51.9% with maintenance, a non-significant increase. OS remained excellent despite relapses. Without randomized trials, the additional benefit of rituximab with ABVD (doxorubicin, bleomycin, vinblastine and dacarbazine), CHOP (cyclophosphamide, doxorubicin, vincristine and prednisolone), or CVP (cyclophosphamide, vincristine, prednisolone) is difficult to quantify. Rituximab may improve the efficacy of regimens such as CVP with little additional toxicity while helping avoid long-term toxicities associated with bleomycin or anthracyclines. Retrospective Fondazione Italiana Linfomi (FIL) data suggest significantly improved PFS when rituximab is added to chemotherapy for stage II to IV disease: 5-year PFS was 72.7% with chemotherapy and 89.6% with immunochemotherapy. R-ABVD and R-CHOP had comparable outcomes."
+  },
+  {
+   "heading": "Chemotherapy",
+   "content": "Because NLPHL is rare, prospective treatment trials are few, and much of the evidence is retrospective. Chemotherapy selection varies considerably in both early and advanced disease. Table 3 summarizes evidence and outcomes for chemotherapy regimens used in adults. Regimens developed for cHL have traditionally been used because NLPHL patients participated in prospective Hodgkin trials. Intensive treatment such as escalated BEACOPP (bleomycin, etoposide, doxorubicin, cyclophosphamide, vincristine, procarbazine, prednisone) is not usually recommended, given the generally indolent disease and substantial toxicity risks, including secondary malignancies and increased non-lymphoma mortality. Early / intermediate-stage CMT uses 2 cycles of ABVD for early-stage disease or 4 cycles for intermediate-stage disease, followed by RT; the narrative reports 10-year PFS and OS of 79.7% and 93.3%. Long-term toxicity from bleomycin, anthracyclines, and radiotherapy remains a concern. Omitting RT after ABVD gives poorer disease control. PET-guided treatment has been explored to reduce therapy in early-stage NLPHL. A retrospective British Columbia Cancer Agency (BCCA) series included 99 patients, of whom 63 were treated in the PET era. Restaging PET after 2 cycles of ABVD was termed iPET2. PET-negative patients received 2 additional ABVD cycles, subsequently changed to AVD as in the RATHL trial, while PET-positive patients received involved-node RT at 35 Gy. Among 49 patients assessed with iPET2, 82% were PET negative. In the PET-adapted group, 5-year PFS was 92% for PET-negative and 80% for PET-positive patients. No relapse occurred among stage II patients who were iPET2 negative and received chemotherapy alone. The retrospective design of many analyses limits conclusions about whether chemotherapy alone matches CMT efficacy. In the ILROG study, 47 patients receiving chemotherapy alone had 5-year PFS of 77.8%, compared with 90.5% after CMT; however, the chemotherapy-only group had more high-risk features, including B symptoms and extranodal disease. Garciaz et al.'s retrospective French report described 24 patients, including early-stage, N=12, with 5-year lymphoma-free survival of 80% following 4 cycles of R-ABVD; Table 3 labels this outcome as PFS and distinguishes treatment schedules by stage. Advanced-stage patients usually receive chemotherapy with an anti-CD20 antibody. Consolidative RT may be considered when persistent lymphoma is suspected. Features identifying patients who may benefit from an anthracycline-containing regimen such as R-CHOP include B symptoms, bulky disease, extranodal involvement of spleen, liver, or bone marrow, and mediastinal disease. Because NLPHL is a CD20-positive B-cell lymphoma with continuing relapse and transformation risks, R-CHOP has been used for systemic treatment alone or with IFRT. An MD Anderson retrospective series included 27 R-CHOP-treated patients, 11 with early-stage and 16 with advanced-stage disease. Overall 5- and 10-year PFS were 88.5% and 59.3%. Among early-stage patients, PFS did not differ between CMT, chemotherapy alone, and RT alone, but groups were very small. In the stage III/IV subgroup, both 5- and 10-year PFS were 85.7%. Compared with R-CHOP, ABVD in advanced-stage disease raises concern about potentially greater relapse and high-grade transformation risks. Nevertheless, the FIL analysis found R-ABVD outcomes comparable with R-CHOP. Other investigated regimens include R-CVP and bendamustine-rituximab (BR). BR activity is encouraging but supported by small cohorts. Among 20 patients, including advanced-stage disease, N=15, the CR rate was 90% and 68-month PFS was 87%. R-CVP evidence is limited, but the regimen offers a toxicity-efficacy balance for low-risk disease. A UK retrospective analysis included 15 CVP-treated patients, 5 of whom also received rituximab; 5-year OS was 100%. Most supporting CVP evidence comes from pediatric studies without rituximab and using vinblastine rather than vincristine."
+  },
+  {
+   "heading": "Treatment response assessment",
+   "content": "The value of interim PET/CT during chemotherapy is uncertain because most patients respond. It may nevertheless assist PET-adapted decisions or evaluation of symptoms concerning for progression or high-grade transformation. The BCCA limited-stage PET-adapted experience suggested that RT could be omitted in most chemotherapy-treated patients. However, avoiding RT in iPET2-negative patients required 2 additional ABVD cycles. A GHSG HD16 subgroup analysis importantly suggested increased relapse when patients with negative iPET2 received no further treatment."
+  },
+  {
+   "heading": "Treatment of relapsed/refractory nodular lymphocyte-predominant Hodgkin lymphoma",
+   "content": "Initial treatment produces favorable outcomes in most NLPHL patients, while a smaller group relapses, often repeatedly. Most patients with relapse respond to additional therapy. Because the disease usually remains indolent even after relapse, options include surveillance, a single-agent anti-CD20 monoclonal antibody, RT, or chemotherapy. For limited-stage relapse, options include RT, R-CHOP with attention to lifetime anthracycline exposure, or R-CVP. Advanced-stage relapse may be managed with surveillance, R-CHOP, or R-CVP. Poorer outcomes are associated with aggressive features: refractory disease, affecting approx. 1-2% of patients; progression of disease within 24 months (POD24) after initial treatment; and liver / bone marrow involvement. In the GHSG analysis, up to approx. 30% relapsed early after initial treatment. Such patients may benefit from intensive salvage treatment, for example DHAP (dexamethasone, cytarabine and cisplatin), followed by autologous stem cell transplant (ASCT). The European Society for Blood and Marrow Transplantation-Lymphoma Working Party reported 60 relapsed NLPHL patients treated with salvage chemotherapy and ASCT, with 5-year PFS and OS of 66% and 87%."
+  },
+  {
+   "heading": "Treatment of transformation to highgrade B-cell non-Hodgkin lymphoma",
+   "content": "Transformed disease has generally been treated with rituximab-containing chemotherapy, with or without ASCT. Differences in practice probably reflect prior NLPHL treatment. A UK series of 26 transformed cases reported 5-year PFS of 60%, with most patients receiving ASCT (62%). French data were similar: among 19 patients transforming after ABVD, 9 received salvage chemotherapy and ASCT and 10 received conventional chemotherapy; 10-year OS for the entire group was 60%. In an ILROG report of 21 patients transforming to DLBCL, most received R-CHOP (N=15), and only 2 underwent ASCT. Their 5-year PFS and OS were 62.2% and 88.4%. These patients, however, had progressed after more limited initial treatment for early-stage disease. Treatment therefore commonly consists of either R-CHOP or salvage chemotherapy with ASCT. Selection depends on age, comorbidities, whether transformation is present at initial diagnosis or follows RT alone, and previous anthracycline exposure."
+  },
+  {
+   "heading": "Future directions",
+   "content": "Research priorities include improved genetic characterization and determining whether liquid biopsies, including peripheral blood samples, can assess response. The place of novel agents in initial or relapsed treatment is unresolved. In cHL, circulating tumor DNA (ctDNA) has enabled more efficient genotyping than tumor-biopsy material. Fragmentation patterns may permit genetic subtyping, and measurable residual disease testing may help predict treatment response and relapse. Applying this approach to NLPHL could provide a quantitative biomarker without radiation exposure. Evidence for novel agents in relapsed NLPHL remains scarce. A recently published GHSG phase II study treated 16 relapsed patients with ibrutinib. PET/CT reassessment followed 6 cycles, and patients with stable disease or better continued for up to a maximum of 20 cycles. Despite an ORR of 67%, 18-month PFS was only 56.3%; 7 patients progressed or relapsed at a median of ten months. PD1-directed checkpoint inhibition has a biological rationale because PD1+ T-cell rosettes occur in most patients. Evidence consists of only one case report in which relapsed NLPHL transformed to THRLBCL and pembrolizumab produced a complete response. Support for the immunomodulatory agent lenalidomide is also limited to case reports describing efficacy in relapsed NLPHL and in a patient with THRLBCL transformation after failure of multiple previous therapies. T-cell engaging antibodies, including CD3xCD20 bispecific antibodies, and CD19-directed chimeric antigen receptor (CAR) T-cell therapy may have activity in NLPHL. An ongoing phase II trial, clinicaltrials.gov: 05886036, is evaluating weekly rituximab or mosunetuzumab, a subcutaneous CD3xCD20 bispecific antibody, in newly diagnosed NLPHL."
+  },
+  {
+   "heading": "Conclusions",
+   "content": "Although NLPHL is rare, accumulating evidence supports risk-based stratification, exemplified by LP-IPS. Its precise use in treatment decisions remains undefined. For most patients, excellent long-term outcomes make toxicity minimization a central consideration. Early-stage disease is generally suitable for IFRT, except when >2 sites are involved or disease is bulky; chemotherapy alone or CMT is recommended in those circumstances. Advanced-stage disease may be safely observed when patients are asymptomatic, have low-volume disease, and lack risk factors. Among advanced-stage patients needing therapy, it is important to identify those who may benefit from more intensive anthracycline-containing regimens. Relapse treatment depends on the initial response, interval to relapse, age, and symptoms, and most patients respond well to further therapy. Intensive salvage chemotherapy with autologous stem cell transplant is reserved for a small group with multiple relapses and aggressive features or with POD24. Novel agents remain largely unstudied because of the disease's rarity, but T-cell engaging antibodies and checkpoint inhibitors are hoped to provide effective options."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

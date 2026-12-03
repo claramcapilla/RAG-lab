@@ -1,0 +1,1306 @@
+{
+ "title": "Prognostic and Predictive Models in Myelofibrosis",
+ "authors": [
+  "Barbara Mora",
+  "Cristina Bucelli",
+  "Daniele Cattaneo",
+  "Valentina Bellani",
+  "Francesco Versino",
+  "Kordelia Barbullushi",
+  "Nicola Fracchiolla",
+  "Alessandra Iurlo",
+  "Francesco Passamonti"
+ ],
+ "journal": "Current Hematologic Malignancy Reports",
+ "year": 2024,
+ "doi": "10.1007/s11899-024-00739-6",
+ "trial_registration": null,
+ "article_type": "narrative_review",
+ "article_subtype": null,
+ "medical_specialty": "Hematology",
+ "keywords": [
+  "Myelofibrosis",
+  "Prognosis",
+  "Next generation sequencing",
+  "Allogenic-stem cells transplant",
+  "JAK inhibitors"
+ ],
+ "language": "en",
+ "study_design": "Review of prognostic models for PMF and SMF, candidate selection for allo-SCT, and survival evidence concerning JAKis and investigational treatments.",
+ "population": {
+  "description": null,
+  "inclusion_criteria": [],
+  "exclusion_criteria": [],
+  "n_patients": null,
+  "mean_age": null,
+  "care_setting": null
+ },
+ "interventions": [],
+ "comparators": [],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": null,
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "condition_or_topic": "Survival prognostication and treatment-response prediction in primary myelofibrosis (PMF) and secondary myelofibrosis (SMF).",
+ "clinical_background": "Myelofibrosis (MF) is a BCR::ABL1-negative myeloproliferative neoplasm associated with splenomegaly, constitutional symptoms, variable blood count abnormalities, bone marrow fibrosis and a propensity for blast phase (BP) transformation. It comprises prefibrotic primary MF (pre-PMF), overt-PMF and SMF arising after polycythemia vera (PV) or essential thrombocythemia (ET). Reported median overall survival (OS) is around 14 years, seven and nine years for pre-PMF, overt-PMF and SMF, respectively. Non-clonal progression accounts for around one third of deaths in PMF and SMF cohorts, while BP develops in 10–15% of MF cases and carries a markedly poor prognosis. Conventional prognostic assessment uses symptoms, demographic characteristics and hematologic findings; increasing understanding of molecular and cytogenetic features has enabled integrated survival models, particularly for PMF. SMF requires disease-specific prognostication with MYSEC-PM. Despite these advances, cited real world data indicate that around 40% of patients receive an inaccurate risk classification and one third receive no risk categorization. Accurate survival assessment is important for individualized treatment planning, including selection for allogeneic hematopoietic stem cells transplant (allo-SCT), while predictive models may support decisions during JAK inhibitors treatment.",
+ "objectives": [
+  "Review how approaches to estimating survival in PMF and SMF have evolved over time.",
+  "Highlight the importance of appropriately selecting potential candidates for allo-SCT.",
+  "Present recent evidence concerning survival with JAK inhibitors and innovative drugs.",
+  "Provide clinicians with information to support individualized management of patients with MF."
+ ],
+ "clinical_question": null,
+ "tables": [
+  {
+   "title": "Prognostic scoring systems used in primary and secondary myelofibrosis",
+   "data": {
+    "columns": [
+     "Scored feature or survival category",
+     "DIPSS",
+     "DIPSS+",
+     "MIPSS-70",
+     "MIPSS-70+ version 2.0",
+     "MYSEC-PM"
+    ],
+    "rows": [
+     [
+      "Patient-related features and points",
+      "Age > 65 y (1); constitutional symptoms (1)",
+      "Age > 65 y (1); constitutional symptoms (1); requirement for RBC transfusions (1)",
+      "Constitutional symptoms (1)",
+      "Constitutional symptoms (2)",
+      "Age (0.15 × y); constitutional symptoms (1)"
+     ],
+     [
+      "Laboratory features and points",
+      "Hb < 10 g/dl (2); WBC > 25 × 10^9/l (1); blasts ≥ 1% (1)",
+      "Hb < 10 g/dl (1); WBC > 25 × 10^9/l (1); blasts ≥ 1% (1); PLT < 100 × 10^9/l (1)",
+      "Hb < 10 g/dl (1); WBC > 25 × 10^9/l (2); blasts ≥ 2% (1); PLT < 100 × 10^9/l (2)",
+      "Severe anemia [footnote 2] (2); moderate anemia [footnote 3] (1); blasts ≥ 2% (1)",
+      "Hb < 11 g/dl (2); blasts ≥ 3% (2); PLT < 150 × 10^9/l (1)"
+     ],
+     [
+      "Driver mutation features and points",
+      null,
+      null,
+      "Type 1/like CALR absent (1)",
+      "Type 1/like CALR absent (2)",
+      "CALR absent (2)"
+     ],
+     [
+      "Myeloid-gene variant features and points",
+      null,
+      null,
+      "1 HMR (1); ≥ 2 HMR (2)",
+      "1 HMR, including U2AF1Q157 (2); ≥ 2 HMR, including U2AF1Q157 (3)",
+      null
+     ],
+     [
+      "Karyotype features and points",
+      null,
+      "Unfavourable [footnote 1] (1)",
+      null,
+      "Unfavourable [footnote 4] (3); very high-risk [footnote 5] (4)",
+      null
+     ],
+     [
+      "Bone marrow features and points",
+      null,
+      null,
+      "BMF grade ≥ 2 (1)",
+      null,
+      null
+     ],
+     [
+      "Risk category (points), median survival",
+      "Low (0), NR; Int-1 (1–2), 14.2 y; Int-2 (3–4), 4 y; High (5–6), 1.5 y",
+      "Low (0), 15.4 y; Int-1 (1), 6.5 y; Int-2 (2–3), 2.9 y; High (≥4), 1.3 y",
+      "Low (0–1), NR; Int (2–4), 6.3 y; High (≥5), 3.1 y",
+      "Very low (0), NR; Low (1–2), 16.4 y; Int (3–4), 7.7 y; High (5–8), 4.1 y; Very high (≥9), 1.8 y",
+      "Low (<11), NR; Int-1 (11–13), 9.3 y; Int-2 (14–15), 4.4 y; High (≥16), 2 y"
+     ]
+    ]
+   },
+   "summary": "The models differ in their use of clinical findings, molecular variants, cytogenetics and BMF, and link their point totals to median survival. MYSEC-PM specifically addresses secondary myelofibrosis. HMR denotes a mutation in ASXL1, EZH2, SRSF2, or IDH1/2; NR indicates that median survival was not reached; Int denotes intermediate risk; y denotes years. Footnote 1 defines an unfavourable karyotype as a complex karyotype or sole or two abnormalities involving + 8, -7/7q-, i(17q), -5/5q-, 12p-, inv(3) or 11q23 rearrangement. Footnote 2 defines severe anemia as Hb < 8 g/dl in women or Hb < 9 g/dl in men. Footnote 3 defines moderate anemia as Hb 8–9.9 g/dl in women or Hb 9–10.9 g/dl in men. Footnote 4 covers chromosomal abnormalities other than those classified as very high-risk or sole 13q-, + 9, 20q-, chromosome 1 translocation/duplication or sex chromosome alterations including -Y. Footnote 5 defines very high-risk findings as single/multiple abnormalities of -7, i(17q), inv(3)/3q21,12p-/12p11.2,11q-/11q23, + 21, or other autosomal trisomies except + 8/9."
+  },
+  {
+   "title": "Scoring systems for predicting allogenic hematopoietic stem cells transplant outcomes in myelofibrosis",
+   "data": {
+    "columns": [
+     "Scored feature or outcome",
+     "MTSS",
+     "CIBMTR/EBMT"
+    ],
+    "rows": [
+     [
+      "Patient-related features and points",
+      "Age ≥ 57 y (1); Karnofsky < 90% (1); MMUD (2)",
+      "Age > 50 y (1); MMUD (2); MUD (1)"
+     ],
+     [
+      "Laboratory features and points",
+      "WBC > 25 × 10^9/l (1); PLT < 150 × 10^9/l (1)",
+      "Hb < 10 g/dl (2)"
+     ],
+     [
+      "Driver mutation features and points",
+      "CALR/MPL absent (2)",
+      null
+     ],
+     [
+      "Myeloid-gene mutation features and points",
+      "ASXL1 (1)",
+      null
+     ],
+     [
+      "Risk category (points), survival [footnote 1]",
+      "Low (0–2), 90%; Int (3–4), 77%; High (5), 50%; Very high (6–9), 34%",
+      "Low (0–2), 69%; Int (3–4), 51%; High (5), 34%"
+     ],
+     [
+      "Risk category (points), TRM",
+      "Low (0–2), 10%; Int (3–4), 22%; High (5), 36%; Very high (6–9), 57%",
+      "TRM rises progressively as the score increases."
+     ]
+    ]
+   },
+   "summary": "MTSS combines clinical, donor and molecular features, whereas CIBMTR/EBMT uses age, donor type and Hb. Both systems associate higher scores with poorer survival and greater transplant related mortality (TRM). Footnote 1 specifies that the survival estimates refer to 5-years survival for MTSS and 3-years survival for CIBMTR/EBMT. MMUD denotes mismatched unrelated donor, MUD denotes matched unrelated donor, and Int denotes intermediate risk."
+  },
+  {
+   "title": "Variables, point assignments and survival groups in the Response to Ruxolitinib After 6 Months (RR6) model",
+   "data": {
+    "columns": [
+     "Predictor",
+     "Points"
+    ],
+    "rows": [
+     [
+      "RUX dose <20 mg BID at each assessment: baseline, month 3 and month 6",
+      "1"
+     ],
+     [
+      "Spleen length reduction ≤30% at both month 3 and month 6",
+      "1.5"
+     ],
+     [
+      "Requirement for RBC units at month 3 and/or month 6",
+      "1"
+     ],
+     [
+      "Requirement for RBC units at baseline, month 3 and month 6",
+      "1.5"
+     ],
+     [
+      "Risk category, points (% of patients)",
+      "Overall survival in months"
+     ],
+     [
+      "Low, 0 (19%)",
+      "Median not reached"
+     ],
+     [
+      "Intermediate, 1–2 (45%)",
+      "61"
+     ],
+     [
+      "High, ≥2.5 (36%)",
+      "33"
+     ]
+    ]
+   },
+   "summary": "RR6 uses RUX dosing, spleen length response and RBC requirements during the first six months to distinguish groups with different subsequent survival. The high-risk group accounts for 36% of patients and has a median overall survival of 33 months. RUX denotes ruxolitinib, BID denotes every 12 h, and RBC denotes red blood cells."
+  }
+ ],
+ "main_conclusion": "Despite improvements in outcomes, MF remains a serious disease requiring timely, individualized prognostic assessment, including simultaneous use of appropriate PMF models and MYSEC-PM for SMF. Prognostic and predictive scores should support allo-SCT selection, estimation of transplant outcomes and early recognition of RUX-treated patients who need a treatment change. More definitive evidence of survival benefit from drug therapy requires trials with survival or its surrogate markers as the primary endpoint.",
+ "narrative_summary": "This narrative review examines evolving survival assessment in PMF and SMF, selection for allo-SCT, and interpretation of survival findings with JAKis and investigational therapies. Median OS is 14 years in pre-PMF, seven years in overt-PMF and nine years in SMF, illustrating the importance of disease-specific prognostication.\n\nFor PMF, the authors advocate calculating available prognostic models simultaneously. NCCN guidance selects MIPSS-70 or MIPSS-70+ version 2.0 when molecular information is available, DIPSS+ when karyotype but not molecular data is available, and DIPSS when cytogenetics is unavailable. Discordant estimates warrant close follow-up. SMF should be assessed with MYSEC-PM; emerging molecular findings may refine future integrated models.\n\nUpdated EBMT/ELN recommendations support considering fit patients younger than 70 years with expected OS below five years for allo-SCT. Intermediate-risk situations require discussion of patient preferences, alternative treatments and additional risk features. MTSS or CIBMTR/EBMT should then inform posttransplant risk assessment.\n\nFor RUX-treated patients, RR6 incorporates dose, spleen response and transfusion requirements over six months. Its high-risk group represented 36% of the cohort and had median OS of 33 months; these patients and some intermediate-risk patients might benefit from a rapid change to second-line treatment, investigational trials or allo-SCT. Pooled COMFORT-I/II analyses reported a 30%-reduction in mortality risk versus controls, but OS was not the primary endpoint. The authors emphasize randomized trials, prolonged follow-up and survival-focused endpoints before drawing definitive conclusions about drug-related survival benefits.",
+ "interpretation": "MF prognosis has improved with earlier recognition, broader JAKis use, better supportive care, and more effective selection and management of allo-SCT candidates, but the disease still requires careful, individualized survival assessment. Molecular and cytogenetic discoveries have expanded prognostic modeling in PMF, whereas SMF requires a disease-specific approach centered on MYSEC-PM. The prognostic contribution of molecular abnormalities can differ between PMF and SMF, making direct transfer of risk assumptions inappropriate. Prognostic assessment should inform both treatment selection and its timing, while transplant-specific models address outcomes and complications beyond the underlying disease risk. Most patients are unsuitable for allo-SCT and receive JAKis; RR6 can help identify RUX-treated patients with shortened survival who warrant an early change in treatment. Evidence suggests survival benefits with RUX and some investigational therapies, but stronger conclusions require trials designed around survival or appropriate surrogate endpoints.",
+ "comparison_with_prior_evidence": "The review describes a progression from clinically based IPSS and DIPSS to models incorporating molecular, cytogenetic, and histological information. IPSS was developed in overt-PMF and has shown inadequate discrimination in pre-PMF. Findings on ASXL1 are not uniform: the French NGS model linked adverse outcomes to ASXL1 mainly when TP53 or other high-risk abnormalities coexisted, whereas an independent PMF cohort also found poorer survival with isolated ASXL1 mutations. A Spanish study emphasized ASXL1 VAF > 20% rather than mutation status alone. In SMF, isolated ASXL1 mutations did not show the same adverse pattern, and their presence did not worsen outcomes within the high-risk molecular group. Unlike PMF, adding flow cytometry did not improve the standard MYSEC-PM. Although Japanese investigators reported better prediction with DIPSS+ than MYSEC-PM, their cohort comprised only 183 cases. Another analysis reported better discrimination with MIPSS-70+ version 2.0 than MYSEC-PM, with C-index 0.79 vs 0.73, but included only 155 SMF patients and identified only three out of 58 patients whose median OS was below five years, limiting its usefulness for transplant selection. For treatment evidence, pooled COMFORT-I/II analyses and the ERNEST registry support a survival advantage with RUX, while observations from JAKARTA and SYMPLIFY-1 suggest possible benefits or surrogate markers with other JAKis. However, changes in BMF grade at 6 months in SIMPLIFY-1 did not correlate with OS for either RUX or MMB, indicating that putative disease-modifying effects may depend on the agent's specific mechanism of action.",
+ "clinical_implications": [
+  "Timely prognostic classification supports individualized treatment planning in MF, particularly when identifying younger patients who might benefit from allo-SCT.",
+  "PMF and SMF are prognostically distinct; survival estimates from PMF models cannot adequately substitute for SMF-specific assessment.",
+  "In PMF, CALR type 1(-like), HMR abnormalities, their number, and cytogenetic findings add prognostic information beyond conventional clinical variables.",
+  "Recognition of SMF as a distinct disease supports closer surveillance of PV and ET for progression.",
+  "allo-SCT remains the only treatment described as curative, but candidacy depends on both disease-related survival and the probability of transplant-associated complications; age alone is not a sufficient exclusion criterion.",
+  "Patients who are fit and have an estimated OS below five years may be allo-SCT candidates, but transplant-specific risk assessment is needed before proceeding.",
+  "Earlier RUX initiation is supported by the cited association between starting within one year of diagnosis and significantly longer 4-years OS than starting after the first 12 months.",
+  "RR6 identifies clinically relevant differences in survival after 6 months of RUX and may help recognize patients who could benefit from an early treatment change.",
+  "The association between RBC-transfusion independence at 24 weeks and improved 3-year OS with momelotinib in SYMPLIFY-1 suggests a potential surrogate of disease modification rather than establishing one.",
+  "The adverse prognosis after progression to BP and after RUX discontinuation remains an important unmet clinical need."
+ ],
+ "practice_implications": [
+  "The cited NCCN guidelines (version 1.2024) recommend choosing PMF models according to available information: MIPSS-70 or MIPSS-70+ version 2.0 when molecular data are available, DIPSS+ when molecular data are absent but karyotype is known, and DIPSS when cytogenetic information is also unavailable.",
+  "The authors favor calculating the available PMF scores simultaneously, especially for younger patients, rather than relying on a single model. They identify https://pmfscorescalculator.com as a tool for this approach.",
+  "When PMF scores yield conflicting mortality estimates, the authors advise close follow-up to recognize early progression and a possible indication for allo-SCT.",
+  "Because a dry tap can hinder cytogenetic assessment in PMF, the authors note that cytogenetic information may be obtained from peripheral blood.",
+  "Use MYSEC-PM for SMF survival assessment; it has also been validated for use during follow-up. The review identifies https://mysec.shinyapps.io/prognostic_model/ as an available calculator.",
+  "Perform a BM biopsy to confirm SMF; the authors emphasize its importance in discussing the prognostic difference between BMF grade 2 and grade 3.",
+  "Assess cytogenetics when evolution to SMF is suspected, despite the lack of improvement in MYSEC-PM performance from adding cytogenetic findings.",
+  "The updated EBMT/ELN recommendations consider allo-SCT acceptable for fit patients younger than 70 years with expected OS below five years, including intermediate-2 and high risk DIPSS/MYSEC-PM or high risk MIPSS-70(+).",
+  "For intermediate-1 DIPSS or intermediate MIPPS-70(+) cases, discuss allo-SCT by balancing patient preferences, alternative treatments, and additional risk features such as multi-hit TP53 mutations. DIPSS can also inform transplant timing.",
+  "After disease-based selection of a potential transplant candidate, apply transplant-outcome models at referral. MTSS incorporates clinical and molecular information, while the model developed by Tamari et al. provides an option without molecular testing.",
+  "The cited updated EBMT/ELN guidance supports considering low and some intermediate risk MTSS patients for allo-SCT.",
+  "Apply RR6 after 6 months of RUX to identify patients with unfavorable survival. Some intermediate risk patients and the high risk group may be candidates for a rapid switch to second line therapy, an investigational trial, or allo-SCT."
+ ],
+ "limitations": [
+  "IPSS, DIPSS, and DIPSS+ were developed using overt-PMF populations; IPSS does not adequately distinguish prognosis in pre-PMF.",
+  "Frequent dry tap in PMF is identified by the authors as a major practical constraint on models requiring cytogenetic information.",
+  "Simultaneous application of PMF models can produce inconsistent mortality estimates.",
+  "Morphological assessment of circulating blasts is difficult to standardize.",
+  "Attempts to incorporate comorbidities into conventional prognostic models have not produced definitive results.",
+  "Adding RAS/MAPK, TP53, and RUNX1 abnormalities did not significantly improve the MIPSS-70 variants, and the low frequency of these abnormalities limits confidence in their adverse prognostic effects without external validation.",
+  "The SMF comparisons favoring DIPSS+ or MIPSS-70+ version 2.0 were based on limited cohorts. The latter model also identified few patients with median OS below five years, restricting its usefulness for selecting allo-SCT candidates.",
+  "The meaning of ASXL1 mutations for transplant prognosis in SMF remains uncertain despite MTSS having been developed and validated in both PMF and SMF.",
+  "OS was not the primary endpoint of the JAKis trials discussed, and the authors caution that matched-controlled and population-based studies also have limitations.",
+  "The propensity score-matched ERNEST comparison involved only a small subgroup.",
+  "Survival observations from phase 2 studies of investigational agents do not permit definitive conclusions without randomized evidence and longer follow-up."
+ ],
+ "strengths": [],
+ "open_questions": [
+  "The prognostic effect of isolated ASXL1 abnormalities remains disputed across PMF studies, and their relevance differs from that observed in SMF.",
+  "The contribution of comorbidities to established prognostic models remains unresolved.",
+  "The independent adverse prognostic importance of uncommon RAS/MAPK, TP53, and RUNX1 abnormalities requires confirmation.",
+  "The role of ASXL1 in predicting allo-SCT outcomes specifically in SMF is not yet clear.",
+  "The prognostic relevance of gender in PV remains debated.",
+  "Whether RBC-transfusion independence is a valid surrogate of disease modification with momelotinib remains uncertain.",
+  "The survival effects of JAKis other than RUX and of investigational therapies are not yet established conclusively.",
+  "The relationship between biological responses, treatment-specific mechanisms, and genuine disease modification remains incompletely defined."
+ ],
+ "future_directions": [
+  "Apply AI methods to identify the most informative clinical and molecular variables for integrated SMF prognostic models.",
+  "Use integrated statistical approaches to define clinical-genomic subgroups and improve individualized selection for allo-SCT.",
+  "Externally validate the prognostic effects of uncommon molecular abnormalities before incorporating them more broadly into risk assessment.",
+  "Further investigate how NGS findings can be incorporated into SMF survival prediction.",
+  "Evaluate investigational therapies in randomized trials with long follow-up, ideally using OS or potential surrogate markers as primary endpoints.",
+  "Make survival a more central endpoint in MF clinical trials to obtain more definitive evidence of treatment benefit."
+ ],
+ "main_findings": [
+  {
+   "description": "The cited cohorts showed significantly impaired survival across MF subtypes.",
+   "metric": "Median OS",
+   "value": "14 years for pre-PMF; seven years for overt-PMF; nine years for SMF",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These estimates summarize previously published cohorts rather than an original analysis conducted for this review."
+  },
+  {
+   "description": "A retrospective comparison found significantly longer survival among patients presenting in the more recent decade, including those with unfavorable characteristics.",
+   "metric": "Median OS",
+   "value": "63 vs 48 months",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study included 844 MF patients presenting during 2011–2020 versus 2000–2010, respectively."
+  },
+  {
+   "description": "The original IPSS separated patients into four survival categories at PMF diagnosis.",
+   "metric": "Median OS",
+   "value": "11.3 to 2.3 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The survival range extended from low to high risk across low, intermediate-1, intermediate-2 and high risk categories. Each of age > 65 years, Hb < 10 g/dL, leukocyte count > 25 × 10^9/L, circulating blasts ≥ 1%, and constitutional symptoms contributed one point."
+  },
+  {
+   "description": "DIPSS distinguished four prognostic groups during PMF follow-up.",
+   "metric": "Median survival by risk category",
+   "value": "Low (0), NR; Int-1 (1–2), 14.2 y; Int-2 (3–4), 4 y; High (5–6), 1.5 y",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "DIPSS used the IPSS variables but assigned greater weight to anemia."
+  },
+  {
+   "description": "DIPSS+ provided different survival estimates after incorporating additional clinical and cytogenetic information.",
+   "metric": "Median survival by risk category",
+   "value": "Low (0), 15.4 y; Int-1 (1), 6.5 y; Int-2 (2–3), 2.9 y; High (≥4), 1.3 y",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The additional variables were RBC transfusion requirement, PLT count and karyotype."
+  },
+  {
+   "description": "MIPSS-70 identified three survival groups among potential allo-SCT candidates.",
+   "metric": "Median survival by risk category",
+   "value": "Low (0–1), NR; Int (2–4), 6.3 y; High (≥5), 3.1 y",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The model was developed for subjects ≤ 70 years and integrated CALR type 1(-like), HMR mutations and clinical features, including BMF grade ≥ 2."
+  },
+  {
+   "description": "MIPSS-70+ version 2.0 separated patients into five survival categories.",
+   "metric": "Median survival by risk category",
+   "value": "Very low (0), NR; Low (1–2), 16.4 y; Int (3–4), 7.7 y; High (5–8), 4.1 y; Very high (≥9), 1.8 y",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The revision incorporated U2AF1Q157 among HMR mutations, sex- and severity-specific anemia thresholds, and a very high cytogenetic risk category, while removing BMF grade, leukocyte count and PLT count."
+  },
+  {
+   "description": "The developers of GIPSS suggested that its predictive performance was comparable to MIPSS-70+.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "GIPSS relied exclusively on cytogenetic and molecular information, including absence of CALR type 1(-like) and mutations in ASXL1, SRSF2 or U2AF1Q157."
+  },
+  {
+   "description": "The original MYSEC dataset established survival estimates for SMF and its two antecedent disease groups.",
+   "metric": "Median OS",
+   "value": "9.3 years overall; 14.5 vs 8.1 years for PET- and PPV-MF",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The retrospective dataset comprised 685 driver mutation-annotated PPV- and PET-MF cases. The survival difference between PET- and PPV-MF was described as borderline."
+  },
+  {
+   "description": "MYSEC-PM identified four SMF survival groups, with survival below five years in the intermediate-2 and high risk categories.",
+   "metric": "Median survival by risk category",
+   "value": "Low (<11), NR; Int-1 (11–13), 9.3 y; Int-2 (14–15), 4.4 y; High (≥16), 2 y",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The model assigned greater prognostic weight to anemia, increased blast count and absence of CALR alterations. Although developed at SMF diagnosis, it was subsequently validated for dynamic assessment."
+  },
+  {
+   "description": "A Japanese SMF study reported better prognostic discrimination with DIPSS+ than with MYSEC-PM.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Shide et al. studied 183 cases."
+  },
+  {
+   "description": "An SMF comparison suggested higher overall discrimination with MIPSS-70+ version 2.0 than with MYSEC-PM, but its identification of patients with short expected survival was limited.",
+   "metric": "C-index",
+   "value": "0.79 vs 0.73",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The study included 155 SMF patients. MIPSS-70+ version 2.0 identified only three out of 58 patients with median OS below five years."
+  },
+  {
+   "description": "Adding cytogenetic information did not enhance the prognostic performance of MYSEC-PM.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "This finding came from the cytogenetically annotated MYSEC analysis."
+  },
+  {
+   "description": "Flow cytometry appeared to improve MIPSS-70 accuracy in PMF, whereas adding flow cytometry results did not outperform standard MYSEC-PM in SMF.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Both models otherwise used circulating blast counts assessed by morphology."
+  },
+  {
+   "description": "Adding RAS/MAPK, TP53 or RUNX1 alterations did not significantly improve the performance of MIPSS-70 variants.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review noted that the low frequency of these M-GVs required external validation of their adverse prognostic effects."
+  },
+  {
+   "description": "MTSS separated allo-SCT recipients into four survival categories.",
+   "metric": "5-year OS",
+   "value": "Low (0–2), 90%; Int (3–4), 77%; High (5), 50%; Very high (6–9), 34%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Gagelmann et al. developed and validated MTSS in both PMF and SMF. Its variables included driver mutation, ASXL1 variant, age, performance status, PLT count, leukocyte count and donor type."
+  },
+  {
+   "description": "The CIBMTR/EBMT model stratified post-transplant survival using variables available without molecular testing.",
+   "metric": "3-year survival",
+   "value": "Low (0–2), 69%; Int (3–4), 51%; High (5), 34%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Tamari et al. found that age, donor type and Hb at allo-SCT influenced both survival and TRM."
+  },
+  {
+   "description": "Donor type was associated with different survival probabilities after allo-SCT.",
+   "metric": "5-year OS",
+   "value": "56% with matched sibling; 48% with matched unrelated; 34% with partially matched/mismatched unrelated donors",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The cited transplant study included 233 cases."
+  },
+  {
+   "description": "A long-term pooled analysis of COMFORT-I/II found lower mortality risk with RUX than with control treatment.",
+   "metric": "Reduction in risk of death",
+   "value": "30%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The analysis concerned intermediate-2/high risk MF. OS was not the primary endpoint of the JAKis trials discussed in the review."
+  },
+  {
+   "description": "Starting RUX earlier after diagnosis was associated with significantly better survival than starting later.",
+   "metric": "4-years OS",
+   "value": "63% vs 57%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The comparison was RUX initiation within one year from diagnosis versus after the first 12 months."
+  },
+  {
+   "description": "The ERNEST registry reported significantly longer survival with RUX than with HU.",
+   "metric": "Median OS",
+   "value": "6.7 vs 5.1 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The difference was more pronounced in a propensity score-matching analysis, although that analysis involved only a small subgroup."
+  },
+  {
+   "description": "Approximately half of RUX-treated patients discontinued treatment, usually because of progression or intolerance, and subsequent outcomes were poor.",
+   "metric": "Treatment discontinuation",
+   "value": "Around half at 3 years",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The reported discontinuation proportion combined reasons and was not an adverse-event-specific discontinuation rate."
+  },
+  {
+   "description": "RR6 distinguished three survival categories after the initial treatment period with RUX.",
+   "metric": "Overall survival, months",
+   "value": "Low, 0 (19%): Not reached; Intermediate, 1–2 (45%): 61; High, ≥2.5 (36%): 33",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Assessment occurred after 6 months of RUX. The model used RUX dose, spleen length change and RBC unit requirements during that period."
+  },
+  {
+   "description": "RR6 assigned prognostic points to persistently reduced RUX dose, limited spleen response and RBC transfusion requirements.",
+   "metric": "RR6 points",
+   "value": "RUX dose <20 mg BID at baseline, month 3, month 6: 1; ≤30% spleen length reduction at month 3 and month 6: 1.5; RBC units need at month 3 and/or month 6: 1; RBC units need at baseline, month 3 and month 6: 1.5",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "These variables formed the published RR6 survival model."
+  },
+  {
+   "description": "In JAKARTA, progression-free survival appeared significantly longer with fedratinib than with placebo.",
+   "metric": "Progression-free survival",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review presented this as suggestive evidence concerning survival-related effects of other JAKis."
+  },
+  {
+   "description": "In SYMPLIFY-1, RBC-transfusion independence during momelotinib treatment was associated with better subsequent survival.",
+   "metric": "3-year OS",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "RBC-transfusion independence was evaluated at 24 weeks. The association suggested a possible surrogate role for RBC-TI in assessing disease modification with momelotinib."
+  },
+  {
+   "description": "Changes in BMF grade did not correlate with survival among SIMPLIFY-1 patients receiving RUX or MMB.",
+   "metric": "Association with OS",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "BMF grade changes were assessed at 6 months."
+  },
+  {
+   "description": "Some phase 2 studies suggested a survival benefit with investigative agents, given alone or added to RUX, particularly when biological responses occurred.",
+   "metric": "OS",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Biological responses included reductions in driver gene VAF, BMF grade or circulating CD34 + cells. The review considered definitive conclusions dependent on randomized trials and longer follow-up."
+  },
+  {
+   "description": "A meta-analysis documented increasing SMF occurrence over time in PV patients receiving hydroxyurea.",
+   "metric": "Rate of SMF",
+   "value": "0.9%, 5% and 33.7% at 1, 5 and 10 years, respectively",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The meta-analysis included over 3.000 PV patients treated with hydroxyurea (HU)."
+  },
+  {
+   "description": "A longitudinal ET cohort documented progression to SMF.",
+   "metric": "Proportion evolving into SMF",
+   "value": "9.5%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The cohort comprised 576 ET subjects followed for 15 years."
+  },
+  {
+   "description": "Achieving a molecular response was associated with significantly longer SMF-free survival in RUX-treated PV.",
+   "metric": "Association with SMF-free survival",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The prospective randomized phase 2 MAJIC-PV trial and an Italian RW study concerned PV resistant or intolerant to HU. At least a partial molecular response was defined as ≥ 50% reduction in JAK2V617F VAF."
+  },
+  {
+   "description": "Retrospective evidence suggested that interferons might protect against progression to SMF.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review characterized the evidence among cytoreductive therapies as limited to some retrospective observations."
+  },
+  {
+   "description": "In PMF and SMF cohorts, non-clonal progression accounted for a substantial share of mortality.",
+   "metric": "Proportion of deaths",
+   "value": "around one third",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Causes included second malignancies, infections and cardiovascular events."
+  },
+  {
+   "description": "Transformation into BP occurred in a minority of MF cases and was associated with severely shortened survival.",
+   "metric": "Frequency of BP evolution",
+   "value": "10–15%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The review emphasized that outcomes after post-MF BP remained poor."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": "In the MTSS study, 5-year TRM was 10% for Low (0–2), 22% for Int (3–4), 36% for High (5), and 57% for Very high (6–9). In the CIBMTR/EBMT model, TRM increased progressively with higher scores.",
+  "notable_adverse_events": []
+ },
+ "subgroup_analyses": [
+  "Among PMF driver mutations, CALR type 1 was associated with the most favorable outcome.",
+  "In PMF, ASXL1, SRSF2, EZH2 and IDH1/IDH2 alterations were classified as HMR because they were associated with shorter OS and greater BP risk; the number of HMR alterations also affected prognosis.",
+  "In the MIPSS70 development cohort, 80% had CALR type 1 wild type; the review reported 31–41% with at least one HMR alteration and 8–9% with more than one.",
+  "MIPSS-70 and MIPSS-70+ also appeared able to distinguish mortality risk in patients above 70 years, despite their development for potential transplant candidates.",
+  "IPSS, DIPSS and DIPSS+ were developed in overt-PMF populations; subsequent evidence showed that IPSS did not discriminate pre-PMF outcomes well.",
+  "A myelodepletive PMF phenotype, defined by at least one cytopenia, was associated with shorter OS in univariate analysis.",
+  "The French NGS model separated TP53, High risk, ASXL1-only and Others groups. High risk comprised ≥ 1 mutation in EZH2, CBL, U2AF1, SRSF2, IDH1 and IDH2. In the original analysis, ASXL1 alterations were unfavorable only when accompanied by TP53 or High risk M-GVs.",
+  "In an independent PMF cohort assessed with the same NGS categories, TP53 and High risk mutations identified the worst OS, but ASXL1-only cases also had clearly poorer outcomes than Others. ASXL1 mutations occurred in two thirds of High risk cases and were associated with additional survival impairment.",
+  "A Spanish PMF study found independent prognostic relevance for ASXL1 VAF > 20%, rather than mutation status alone.",
+  "RAS/MAPK pathway gene alterations were associated with unfavorable OS in overt-PMF.",
+  "In a multivariable progression analysis, CALR mutated ET had a significantly longer time to SMF than JAK2 mutated ET/PV and an even greater advantage over TN cases.",
+  "In the original MYSEC multivariable analysis, CALR mutated SMF had better outcomes than JAK2V617F mutated SMF.",
+  "Female patients in MYSEC had better OS, including after consideration of age at SMF diagnosis.",
+  "In a MYSEC subanalysis of 805 SMF cases, 34% had grade 3 BMF at transformation. Univariate median OS was significantly shorter with grade 3 than grade 2 BMF: 7.4 vs 8.2 years.",
+  "Among 376 cytogenetically annotated MYSEC cases, around one third had an AK. Median OS was significantly shorter with AK than NK: 6.1 vs 10.1 years.",
+  "In the MYSEC cytogenetic analysis, patients with MK, CK without MK, and CK had estimated OS below 3.5 years.",
+  "Rotunno et al. confirmed an unfavorable prognostic effect among the HMR mutations only for SRSF2 in PET-MF.",
+  "When the NGS model was applied to 193 SMF cases, TP53 mutations were associated with the worst outcome, with median OS of 13 months. ASXL1-only, Others and High-risk groups had median OS of 141, 131 and 58 months, respectively; the review described ASXL1-only prognosis as similar to the other two groups.",
+  "In SMF, ASXL1 mutations were present in over half of High-risk cases without affecting their outcomes, contrasting with the adverse association reported in the independent PMF cohort.",
+  "Loscocco et al. found SF3B1 alterations in 5% of 195 SMF patients and suggested that these alterations could be associated with shorter OS.",
+  "Preliminary results from 639 NGS-annotated MYSEC cases showed significantly longer median OS without M-GVs than with any M-GV in univariate analysis: 14.8 vs 11.8 years.",
+  "In the same preliminary MYSEC analysis, patients with at least three M-GVs had markedly shorter median OS than those with at most two mutations: 8.6 vs 14.8 years.",
+  "The prognostic relevance of ASXL1 within MTSS remained unresolved specifically for SMF."
+ ],
+ "secondary_results": [
+  "A recent US report estimated MF incidence at 0.44/100000 patients per year, with median onset in the seventh decade.",
+  "The review reported JAK2V617F in two-thirds of PMF patients, CALR in 25%, and MPL or TN status in 10% each.",
+  "Almost all PPV-MF cases carried JAK2 mutations. Among PET-MF cases, near half had JAK2V617F, 30% had CALR, and 5–10% had MPL mutations or TN status.",
+  "CALR and MPL mutations could occur in 30% of ET and MF cases with low (< 5%) JAK2V617F VAF. Double mutated subjects had higher platelet counts than those carrying only low-VAF JAK2V617F.",
+  "Approximately 80% of PMF and 69% of SMF cases carried M-GVs.",
+  "ASXL1 alterations were the most frequent M-GVs in PMF, occurring in 30% of patients.",
+  "Real-world evidence indicated inaccurate risk assignment in around 40% of MF patients and no risk categorization in one third.",
+  "Evidence for incorporating comorbidities into conventional MF prognostic models remained inconclusive.",
+  "ASXL, IDH1/2, N/KRAS, U2AF1 and CUX1 alterations were enriched in the myelodepletive phenotype.",
+  "In PMF, CXCL8 levels were elevated and inversely associated with OS.",
+  "An Italian collaborative study evaluated 201 genes in MF granulocytes and identified outcome-associated transcripts. Pre-PMF showed a low risk GE signature associated with more favorable OS and BP-free survival.",
+  "Circulating lncRNAs with increased expression appeared to be candidate biomarkers of unfavorable outcomes; adverse GE signatures and these lncRNAs were more frequent in PPV/PET-MF.",
+  "Higher ROS levels in MF CD34 + hematopoietic stem/progenitor cells correlated with shorter OS. In SMF, elevated plasma ROS levels were also reported as a surrogate of shorter OS.",
+  "In the preliminary analysis of 639 NGS-annotated MYSEC cases, around 69% had at least one M-GV. Among cases with M-GVs, 31% had two and 18% had at least three alterations.",
+  "The most frequent M-GVs in that preliminary MYSEC analysis, each occurring in ≥ 10%, involved ASXL1, TET2, DNMT3A and TP53.",
+  "The authors cited a broad PMF and SMF cohort confirming that anemia predicted BP evolution, including during JAKis treatment.",
+  "Previously reviewed correlates of OS during RUX treatment included baseline prognostic risk, blast count, M-GVs, spleen response and RBC transfusion requirements.",
+  "Kuykendall et al. reported an association between changes in albumin levels and OS during RUX treatment.",
+  "Multi-hit TP53 mutations were associated with increased BP risk."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "Myelofibrosis (MF)",
+   "context": "The review examines survival estimation and treatment selection in this BCR::ABL1-negative MPN."
+  },
+  {
+   "name": "myeloproliferative neoplasm (MPN)",
+   "context": "MF belongs to this disease group, whose molecular features and long-term outcomes are discussed."
+  },
+  {
+   "name": "primary MF (PMF)",
+   "context": "Clinical, molecular and cytogenetic models are reviewed for estimating survival."
+  },
+  {
+   "name": "prefibrotic primary MF (pre-PMF)",
+   "context": "This PMF subtype has a more favorable outcome than overt-PMF and is not well distinguished by IPSS."
+  },
+  {
+   "name": "overt-PMF",
+   "context": "This PMF subtype has less favorable survival and formed the population used to develop the earlier clinical scores."
+  },
+  {
+   "name": "secondary MF (SMF)",
+   "context": "MF arising after PV or ET requires disease-specific prognostic assessment with MYSEC-PM."
+  },
+  {
+   "name": "polycythemia vera (PV)",
+   "context": "An antecedent disease for SMF; progression risk and the association between molecular response and SMF-free survival are reviewed."
+  },
+  {
+   "name": "essential thrombocythemia (ET)",
+   "context": "An antecedent disease for SMF, with progression timing influenced by driver mutation status."
+  },
+  {
+   "name": "post PV (PPV-) MF",
+   "context": "This SMF subtype almost universally carries JAK2 mutations and is evaluated within the MYSEC project."
+  },
+  {
+   "name": "post ET (PET-) MF",
+   "context": "This SMF subtype has heterogeneous driver mutations and distinct molecular prognostic associations."
+  },
+  {
+   "name": "blast phase (BP)",
+   "context": "Transformation to BP is a major adverse outcome in MF, with persistently poor survival."
+  },
+  {
+   "name": "bone marrow fibrosis (BMF)",
+   "context": "Fibrosis grade distinguishes pre-PMF from overt-PMF and contributes to selected prognostic assessments."
+  },
+  {
+   "name": "splenomegaly",
+   "context": "A characteristic MF manifestation; changes in spleen size contribute to treatment-response assessment."
+  },
+  {
+   "name": "constitutional symptoms",
+   "context": "These MF manifestations are included in several survival models."
+  },
+  {
+   "name": "anemia",
+   "context": "A major adverse prognostic feature incorporated into multiple models and associated with BP risk, including during JAKis treatment."
+  },
+  {
+   "name": "cytopenia",
+   "context": "The presence of at least one cytopenia defines the myelodepletive phenotype discussed in cited research."
+  },
+  {
+   "name": "“myelodepletive” phenotype",
+   "context": "A cited study associated this phenotype with shorter survival in univariate analysis and enrichment of selected molecular alterations."
+  },
+  {
+   "name": "non-clonal progression",
+   "context": "This accounts for an important proportion of mortality in both PMF and SMF."
+  },
+  {
+   "name": "second malignancies",
+   "context": "These contribute to deaths attributed to non-clonal progression."
+  },
+  {
+   "name": "infections",
+   "context": "These are among the non-clonal causes of death in MF."
+  },
+  {
+   "name": "cardiovascular events",
+   "context": "These contribute to non-clonal mortality in MF."
+  },
+  {
+   "name": "comorbidities",
+   "context": "Attempts to incorporate these into conventional prognostic models remain inconclusive."
+  },
+  {
+   "name": "frailty",
+   "context": "A cited study examines its association with clinical outcomes in MF."
+  },
+  {
+   "name": "“dry tap”",
+   "context": "The authors identify its frequency in PMF as a major limitation of cytogenetics-based prognostic models."
+  },
+  {
+   "name": "relapsed/refractory myelofibrosis",
+   "context": "This is the disease setting identified in the cited description of imetelstat results."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "allogeneic hematopoietic stem cells transplant (allo-SCT)",
+   "mechanism": null,
+   "context": "Presented as the only curative MF treatment; eligibility and posttransplant risk require complementary prognostic assessments."
+  },
+  {
+   "name": "JAK inhibitors (JAKis)",
+   "mechanism": null,
+   "context": "Widely used MF treatments whose survival effects and response-based prognostic assessment are reviewed."
+  },
+  {
+   "name": "hydroxyurea (HU)",
+   "mechanism": null,
+   "context": "Discussed in studies of PV progression and as the comparator to RUX in the ERNEST survival analysis."
+  },
+  {
+   "name": "interferons",
+   "mechanism": null,
+   "context": "Some retrospective studies suggested protection against progression from PV or ET to SMF."
+  },
+  {
+   "name": "ruxolitinib (RUX)",
+   "mechanism": null,
+   "context": "The JAKi with the largest survival evidence base in the review; RR6 assesses prognosis after treatment initiation."
+  },
+  {
+   "name": "fedratinib",
+   "mechanism": null,
+   "context": "In the JAKARTA trial, progression-free survival appeared significantly prolonged compared with placebo."
+  },
+  {
+   "name": "momelotinib (MMB)",
+   "mechanism": null,
+   "context": "In SYMPLIFY-1, RBC-transfusion independence was associated with improved survival, suggesting a potential surrogate of disease modification."
+  },
+  {
+   "name": "navitoclax",
+   "mechanism": null,
+   "context": "A cited post-hoc analysis evaluates biomarker changes and outcomes during treatment with ruxolitinib and navitoclax."
+  },
+  {
+   "name": "imetelstat",
+   "mechanism": null,
+   "context": "Mentioned in the description of cited results in relapsed/refractory myelofibrosis."
+  },
+  {
+   "name": "cyclophosphamide",
+   "mechanism": null,
+   "context": "Appears in a cited study of haploidentical transplantation with post-transplantation treatment in MF."
+  },
+  {
+   "name": "RBC transfusions",
+   "mechanism": null,
+   "context": "Transfusion need contributes to DIPSS+ and RR6 and is associated with prognosis during RUX treatment."
+  },
+  {
+   "name": "supportive care",
+   "mechanism": null,
+   "context": "Improvements in supportive management are cited among the contributors to better MF outcomes."
+  },
+  {
+   "name": "cytoreductive therapies",
+   "mechanism": null,
+   "context": "Discussed when reviewing possible effects of PV and ET treatment on progression to SMF."
+  },
+  {
+   "name": "placebo",
+   "mechanism": null,
+   "context": "The comparator in the JAKARTA progression-free survival analysis."
+  },
+  {
+   "name": "best available therapy",
+   "mechanism": null,
+   "context": "Identified as the comparator to ruxolitinib in the cited randomized PV trial."
+  },
+  {
+   "name": "reduced-intensity hematopoietic cell transplantation",
+   "mechanism": null,
+   "context": "Mentioned in the description of a cited PMF transplantation study."
+  },
+  {
+   "name": "investigative drugs",
+   "mechanism": null,
+   "context": "Some phase 2 studies suggest survival benefit with these agents alone or added to RUX, but definitive conclusions require randomized trials."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "BCR::ABL1",
+   "role": "Disease characterization",
+   "context": "MF is described as a BCR::ABL1-negative MPN."
+  },
+  {
+   "name": "JAK2",
+   "role": "Driver mutation; prognostic context",
+   "context": "Mutations are present in almost all PPV-MF cases and are compared with CALR mutations in progression and survival analyses."
+  },
+  {
+   "name": "JAK2V617F",
+   "role": "Driver mutation; molecular response marker",
+   "context": "Its frequency, low-VAF coexistence with CALR or MPL mutations, and reduction during RUX treatment in PV are discussed."
+  },
+  {
+   "name": "CALR",
+   "role": "Driver mutation; prognostic",
+   "context": "Mutation status contributes to PMF, SMF and transplant models; CALR-mutated ET had longer time to SMF in a cited multivariable analysis."
+  },
+  {
+   "name": "CALR type 1(-like)",
+   "role": "Prognostic",
+   "context": "Associated with favorable PMF outcomes; its absence contributes to molecularly informed PMF scores."
+  },
+  {
+   "name": "type 2/type 2(-like)",
+   "role": "CALR mutation subtype",
+   "context": "Distinguished from CALR type 1/type 1(-like) by its insertion pattern."
+  },
+  {
+   "name": "MPL",
+   "role": "Driver mutation; transplant prognostic marker",
+   "context": "Discussed in MF driver profiles and low-JAK2V617F double-mutated cases; absence of CALR/MPL contributes to MTSS."
+  },
+  {
+   "name": "‘triple negative’ status, TN",
+   "role": "Molecular classification; prognostic context",
+   "context": "Denotes the absence of driver mutations and is considered in MF molecular profiles and progression analyses."
+  },
+  {
+   "name": "“double mutated”",
+   "role": "Molecular phenotype",
+   "context": "Cases with low JAK2V617F VAF and concurrent CALR or MPL mutations had higher platelets than cases with low JAK2V617F VAF alone."
+  },
+  {
+   "name": "variant allele frequency (VAF)",
+   "role": "Quantitative molecular marker",
+   "context": "Used to characterize driver burden, assess molecular responses and investigate mutation-specific prognostic effects."
+  },
+  {
+   "name": "myeloid neoplasms-associated gene variants (M-GVs)",
+   "role": "Prognostic",
+   "context": "Their identity and number are investigated as determinants of PMF and SMF survival."
+  },
+  {
+   "name": "high molecular risk (HMR)",
+   "role": "Prognostic molecular group",
+   "context": "Selected mutations predict shorter PMF survival and greater BP risk; their number contributes to integrated prognostic scores."
+  },
+  {
+   "name": "DNMT3A",
+   "role": "Non-driver molecular alteration",
+   "context": "Described among epigenetic modifiers and among frequent alterations in the preliminary NGS-annotated MYSEC analysis."
+  },
+  {
+   "name": "TET2",
+   "role": "Non-driver molecular alteration",
+   "context": "An epigenetic modifier included among common variants in the preliminary MYSEC molecular analysis."
+  },
+  {
+   "name": "ASXL1",
+   "role": "Prognostic; transplant risk marker",
+   "context": "Included in HMR and MTSS; its independent adverse effect differs across cited PMF analyses and is less clear in SMF."
+  },
+  {
+   "name": "ASXL1 VAF > 20%",
+   "role": "Prognostic",
+   "context": "A Spanish study identified independent prognostic relevance for this allele burden rather than mutation presence alone."
+  },
+  {
+   "name": "SF3B1",
+   "role": "Potential prognostic marker",
+   "context": "A splicing factor whose alterations could be associated with reduced survival in SMF."
+  },
+  {
+   "name": "SRSF2",
+   "role": "Prognostic",
+   "context": "Included in HMR, GIPSS and the NGS model; a cited SMF analysis confirmed an unfavorable effect specifically in PET-MF."
+  },
+  {
+   "name": "U2AF1",
+   "role": "Prognostic molecular alteration",
+   "context": "A splicing-factor gene included in the NGS high-risk group and enriched among myelodepletive cases."
+  },
+  {
+   "name": "U2AF1Q157",
+   "role": "Prognostic",
+   "context": "Included among HMR mutations in MIPSS-70+ version 2.0 and among the molecular variables used by GIPSS."
+  },
+  {
+   "name": "IDH1",
+   "role": "Prognostic",
+   "context": "A metabolic-enzyme gene included in the HMR and NGS high-risk groups."
+  },
+  {
+   "name": "IDH2",
+   "role": "Prognostic",
+   "context": "A metabolic-enzyme gene whose alterations contribute to HMR and the NGS high-risk group."
+  },
+  {
+   "name": "TP53",
+   "role": "Prognostic",
+   "context": "Mutations define an adverse NGS-model group; adding TP53 alterations did not significantly improve MIPSS-70 variants in a cited PMF analysis."
+  },
+  {
+   "name": "multi-hit TP53 mutations",
+   "role": "BP risk marker; treatment-selection factor",
+   "context": "Associated with increased BP risk and considered when discussing allo-SCT for intermediate-risk patients."
+  },
+  {
+   "name": "EZH2",
+   "role": "Prognostic",
+   "context": "Included in both HMR and the NGS high-risk mutation group."
+  },
+  {
+   "name": "CBL",
+   "role": "Prognostic; treatment-response context",
+   "context": "Included in the NGS high-risk group; a cited study addresses RAS/CBL mutations, JAK inhibitor resistance and poor outcomes."
+  },
+  {
+   "name": "RUNX1",
+   "role": "Investigated prognostic marker",
+   "context": "Its addition did not significantly improve the performance of MIPSS-70 variants in a cited PMF study."
+  },
+  {
+   "name": "N/KRAS",
+   "role": "Molecular phenotype association",
+   "context": "Alterations were enriched in the myelodepletive phenotype."
+  },
+  {
+   "name": "CUX1",
+   "role": "Molecular phenotype association",
+   "context": "Alterations were enriched among patients with the myelodepletive phenotype."
+  },
+  {
+   "name": "JAK-STAT pathway",
+   "role": "Disease biology",
+   "context": "MF driver mutations are described as participating in downstream activation of this pathway."
+  },
+  {
+   "name": "RAS/MAPK",
+   "role": "Prognostic pathway",
+   "context": "Pathway-gene alterations were associated with unfavorable overt-PMF survival, but their addition did not significantly improve MIPSS-70 variants."
+  },
+  {
+   "name": "CXCL8",
+   "role": "Prognostic",
+   "context": "Higher levels in PMF correlate with shorter survival."
+  },
+  {
+   "name": "CXCR1/CXCR2",
+   "role": null,
+   "context": "Named as cognate receptors in a cited PMF study concerning CXCL8."
+  },
+  {
+   "name": "gene espression (GE) signature",
+   "role": "Prognostic",
+   "context": "A low-risk signature characterized pre-PMF with better survival and BP-free survival, whereas high-risk signatures were enriched in PPV/PET-MF."
+  },
+  {
+   "name": "long non-coding RNAs (lncRNAs)",
+   "role": "Potential prognostic biomarkers",
+   "context": "Increased expression of selected circulating lncRNAs was associated with unfavorable outcomes."
+  },
+  {
+   "name": "LINC01268",
+   "role": null,
+   "context": "Named in the title of a cited study concerning increased plasma lncRNA levels."
+  },
+  {
+   "name": "GAS5",
+   "role": null,
+   "context": "Named in a cited study of circulating lncRNAs."
+  },
+  {
+   "name": "reactive oxygen species (ROS)",
+   "role": "Prognostic",
+   "context": "Levels in MF CD34 + hematopoietic stem/progenitor cells and high plasma levels were associated with shorter survival."
+  },
+  {
+   "name": "CD34 + cells",
+   "role": "Biological response marker",
+   "context": "Reduction in circulating cells is discussed as a biological response in phase 2 studies of investigative drugs."
+  },
+  {
+   "name": "hemoglobin (Hb)",
+   "role": "Prognostic",
+   "context": "Levels and anemia severity contribute to clinical, molecularly integrated and transplant outcome models."
+  },
+  {
+   "name": "white blood cells",
+   "role": "Prognostic",
+   "context": "Leukocyte counts contribute to several MF and transplant prognostic models."
+  },
+  {
+   "name": "platelets",
+   "role": "Prognostic",
+   "context": "Counts contribute to DIPSS+, MIPSS-70, MYSEC-PM and MTSS."
+  },
+  {
+   "name": "circulating blasts",
+   "role": "Prognostic",
+   "context": "Blast measurements contribute to MF survival models; flow cytometry may improve MIPSS-70 but did not outperform standard MYSEC-PM."
+  },
+  {
+   "name": "albumin",
+   "role": "Prognostic during treatment",
+   "context": "A cited study associated changes in albumin levels with survival in RUX-treated patients."
+  },
+  {
+   "name": "RBC-transfusion independence (TI)",
+   "role": "Potential surrogate marker",
+   "context": "Its association with improved survival during MMB treatment suggests a possible surrogate of disease modification."
+  },
+  {
+   "name": "spleen response",
+   "role": "Treatment-response and prognostic marker",
+   "context": "Associated with survival during RUX therapy; spleen-length changes contribute to RR6."
+  },
+  {
+   "name": "bone marrow fibrosis (BMF)",
+   "role": "Histological prognostic and response marker",
+   "context": "Grade contributes to MIPSS-70 and has prognostic associations in SMF, but treatment-related grade changes did not correlate with survival in a cited study."
+  },
+  {
+   "name": "abnormal karyotype (AK)",
+   "role": "Prognostic",
+   "context": "Associated with shorter survival than normal karyotype in the MYSEC cytogenetic analysis."
+  },
+  {
+   "name": "normal karyotype (NK)",
+   "role": "Prognostic comparator",
+   "context": "The reference cytogenetic group with better survival than AK in the cited MYSEC analysis."
+  },
+  {
+   "name": "monosomal karyotype (MK)",
+   "role": "Prognostic",
+   "context": "Associated with particularly unfavorable survival in SMF."
+  },
+  {
+   "name": "complex karyotype (CK)",
+   "role": "Prognostic",
+   "context": "Associated with adverse survival in SMF and included in the unfavorable cytogenetic definition used by DIPSS+."
+  },
+  {
+   "name": "20q-",
+   "role": "Cytogenetic risk classification",
+   "context": "A sole abnormality excluded from unfavorable karyotype definitions in specified PMF models."
+  },
+  {
+   "name": "13q-",
+   "role": "Cytogenetic risk classification",
+   "context": "A sole abnormality excluded from unfavorable cytogenetic categories in specified PMF models."
+  },
+  {
+   "name": "+ 9",
+   "role": "Cytogenetic risk classification",
+   "context": "A sole abnormality excluded from unfavorable karyotype definitions."
+  },
+  {
+   "name": "chromosome 1 translocation/duplication",
+   "role": "Cytogenetic risk classification",
+   "context": "Listed among exceptions to unfavorable karyotype in molecularly integrated PMF models."
+  },
+  {
+   "name": "-Y",
+   "role": "Cytogenetic risk classification",
+   "context": "Included among sex chromosome abnormalities considered in the favorable exceptions to unfavorable karyotype definitions."
+  },
+  {
+   "name": "+ 8",
+   "role": "Cytogenetic risk classification",
+   "context": "Included in the DIPSS+ unfavorable cytogenetic definition."
+  },
+  {
+   "name": "-7/7q-",
+   "role": "Cytogenetic risk classification",
+   "context": "Included in the DIPSS+ unfavorable cytogenetic definition."
+  },
+  {
+   "name": "i(17q)",
+   "role": "Cytogenetic risk classification",
+   "context": "Included in unfavorable DIPSS+ and very-high-risk MIPSS-70+ version 2.0 cytogenetic categories."
+  },
+  {
+   "name": "-5/5q-",
+   "role": "Cytogenetic risk classification",
+   "context": "Included among unfavorable abnormalities for DIPSS+."
+  },
+  {
+   "name": "12p-",
+   "role": "Cytogenetic risk classification",
+   "context": "Included in the DIPSS+ unfavorable cytogenetic definition."
+  },
+  {
+   "name": "inv(3)",
+   "role": "Cytogenetic risk classification",
+   "context": "Included among unfavorable DIPSS+ cytogenetic abnormalities."
+  },
+  {
+   "name": "11q23 rearrangement",
+   "role": "Cytogenetic risk classification",
+   "context": "Included in the DIPSS+ unfavorable karyotype definition."
+  },
+  {
+   "name": "-7",
+   "role": "Cytogenetic risk classification",
+   "context": "Included in the very-high-risk cytogenetic group of MIPSS-70+ version 2.0."
+  },
+  {
+   "name": "inv(3)/3q21",
+   "role": "Cytogenetic risk classification",
+   "context": "Included among very-high-risk abnormalities in MIPSS-70+ version 2.0."
+  },
+  {
+   "name": "12p-/12p11.2",
+   "role": "Cytogenetic risk classification",
+   "context": "Included in the very-high-risk cytogenetic definition of MIPSS-70+ version 2.0."
+  },
+  {
+   "name": "11q-/11q23",
+   "role": "Cytogenetic risk classification",
+   "context": "Included among very-high-risk cytogenetic abnormalities in MIPSS-70+ version 2.0."
+  },
+  {
+   "name": "+ 21",
+   "role": "Cytogenetic risk classification",
+   "context": "Included in the very-high-risk cytogenetic group of MIPSS-70+ version 2.0."
+  },
+  {
+   "name": "other autosomal trisomies except + 8/9",
+   "role": "Cytogenetic risk classification",
+   "context": "Included in the very-high-risk cytogenetic definition of MIPSS-70+ version 2.0."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "International Prognostic Scoring System (IPSS)",
+   "description": "A diagnosis-time PMF survival model based on age, Hb, leukocytes, circulating blasts and constitutional symptoms; its discrimination is limited in pre-PMF."
+  },
+  {
+   "name": "Dynamic IPSS (DIPSS)",
+   "description": "Uses the IPSS variables during follow-up, assigning greater weight to anemia and defining four survival-risk groups."
+  },
+  {
+   "name": "DIPSS+",
+   "description": "Extends DIPSS by incorporating RBC transfusion need, platelet count and karyotype."
+  },
+  {
+   "name": "Mutation-enhanced IPSS-70 (MIPSS70)",
+   "description": "Integrates clinical features, CALR type 1(-like), HMR mutations and BMF grade; developed for potential allo-SCT candidates aged ≤ 70 years."
+  },
+  {
+   "name": "MIPSS-70+",
+   "description": "A revision of MIPSS-70 that adds unfavorable cytogenetic information."
+  },
+  {
+   "name": "MIPSS-70+ version 2.0",
+   "description": "Includes U2AF1Q157, sex- and severity-adjusted anemia categories and very-high-risk cytogenetics, while omitting BMF grade, leukocytes and platelets."
+  },
+  {
+   "name": "Genetically Inspired Prognostic Scoring System (GIPSS)",
+   "description": "Uses cytogenetic and molecular information alone, including CALR type 1(-like) absence and ASXL1, SRSF2 or U2AF1Q157 mutations."
+  },
+  {
+   "name": "MYSEC-Prognostic Model (MYSEC-PM)",
+   "description": "An SMF-specific clinical-molecular survival model with four risk categories; developed at diagnosis and subsequently validated dynamically."
+  },
+  {
+   "name": "“NGS model”",
+   "description": "Separates cases into TP53, “High risk”, ASXL1-only and “Others” molecular groups; the prognostic implications differ between PMF and SMF."
+  },
+  {
+   "name": "Myelofibrosis Transplant Scoring System (MTSS)",
+   "description": "Estimates posttransplant survival and TRM using age, performance status, donor type, blood counts, driver status and ASXL1."
+  },
+  {
+   "name": "CIBMTR/EBMT",
+   "description": "A transplant outcome model using age, donor type and Hb without molecular testing."
+  },
+  {
+   "name": "Response to Ruxolitinib After 6 Months (RR6)",
+   "description": "Defines three survival-risk groups using RUX dose, spleen-length response and RBC transfusion requirements during the first six months."
+  },
+  {
+   "name": "Karnofsky",
+   "description": "The performance measure included in MTSS."
+  },
+  {
+   "name": "WHO 2022 classification of myeloid malignancies",
+   "description": "Referenced as a classification framework relevant to the diseases reviewed."
+  },
+  {
+   "name": "International diagnostic criteria for secondary myelofibrosis",
+   "description": "Referenced for establishing the diagnosis of SMF."
+  },
+  {
+   "name": "National Comprehensive Cancer Network (NCCN) guidelines (version 1.2024)",
+   "description": "Recommend selecting PMF prognostic models according to availability of molecular and cytogenetic data."
+  },
+  {
+   "name": "EBMT/ELN",
+   "description": "Updated transplant recommendations support integrated assessment of disease-related survival, fitness and transplant-specific risk."
+  },
+  {
+   "name": "BMF grade",
+   "description": "Histological grading used to distinguish pre-PMF from overt-PMF and to examine prognosis and treatment-related biological responses."
+  },
+  {
+   "name": "partial molecular response",
+   "description": "Defined in the cited PV studies as ≥ 50% reduction in JAK2V617F VAF and associated with significantly longer SMF-free survival."
+  },
+  {
+   "name": "matched sibling",
+   "description": "A donor category compared with unrelated donor categories in the cited posttransplant survival analysis."
+  },
+  {
+   "name": "matched unrelated donor",
+   "description": "A donor category used in transplant outcome comparisons and the CIBMTR/EBMT model."
+  },
+  {
+   "name": "mismatched unrelated donor",
+   "description": "A donor category contributing to MTSS and CIBMTR/EBMT risk estimates."
+  },
+  {
+   "name": "partially matched/mismatched unrelated donors",
+   "description": "A combined donor category associated with less favorable survival than matched sibling or matched unrelated transplantation in the cited study."
+  },
+  {
+   "name": "haploidentical donor",
+   "description": "A donor category identified in a cited transplantation study using post-transplantation cyclophosphamide."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "Purpose of Review: Myelofibrosis (MF) comprises prefibrotic primary MF (pre-PMF), overt-PMF and secondary MF (SMF). Median overall survival (OS) is around 14 years for pre-PMF, seven for overt-PMF and nine for SMF. Non-clonal progression and progression to blast phase are the principal causes of death. Recent Findings: Greater understanding of how biological features influence OS has enabled integrated survival scores for PMF. Survival in SMF should be estimated with its dedicated MYSEC-PM (MYelofibrosis SECondary-prognostic model). Evidence concerning the prognostic relevance of molecular abnormalities in SMF continues to expand. Multivariable predictive algorithms can now inform major MF treatment decisions. OS should become an important clinical-trial endpoint. Summary: Prognostic models support survival estimation and therapeutic planning, making their timely use important for individualized MF care."
+  },
+  {
+   "heading": "Introduction",
+   "content": "MF is a BCR::ABL1-negative myeloproliferative neoplasm (MPN) associated with splenomegaly, constitutional symptoms, variable blood-cell abnormalities and bone marrow fibrosis (BMF). It also has an intrinsic propensity to progress to blast phase (BP). MF includes primary MF (PMF), subdivided into prefibrotic- (pre) and overt-PMF, and secondary MF (SMF), which follows polycythemia vera (PV) or essential thrombocythemia (ET). A recent US report estimated an incidence of 0.44/100000 patients per year. Median age at presentation falls in the seventh decade, although younger individuals are also affected and require precise prognostic evaluation when considering allogeneic hematopoietic stem cells transplant (allo-SCT).\n\nPhenotypic driver mutations in MF participate in downstream JAK-STAT pathway activation. In PMF, two-thirds of patients have JAK2V617F, 25% have CALR, and 10% each have MPL or no driver mutation, the latter termed ‘triple negative’ status (TN). Almost all post PV (PPV-) MF cases have JAK2 mutations. Among post ET (PET-) MF cases, near half have JAK2V617F, 30% have CALR, and 5–10% have MPL mutations or TN status. CALR type 1/type 1(-like) and type 2/type 2(-like) correspond respectively to a deletion of 52 base pairs (bp) and an insertion of five bp, or similar changes. CALR and MPL mutations may occur in 30% of ET and MF cases with low (< 5%) JAK2V617F variant allele frequency (VAF). These ‘double mutated’ patients have higher platelet counts than patients with low JAK2V617F VAF alone.\n\nAdditional non-driver myeloid neoplasms-associated gene variants (M-GVs) occur in about 80% of PMF and 69% of SMF cases. Affected genes include epigenetic modifiers DNMT3A, TET2 and ASXL1; splicing factors SF3B1, SRSF2 and U2AF1; metabolic enzymes IDH1 and IDH2; and the tumor suppressor TP53. Increasing availability of methods such as Next generation sequencing (NGS) is expanding information about their frequency and clinical impact.\n\nMF substantially compromises survival. Median OS is 14 years in pre-PMF, seven in overt-PMF and nine in SMF. Non-clonal progression causes around one third of deaths in both PMF and SMF cohorts and includes second malignancies, infections and cardiovascular events. BP develops in 10–15% of MF cases and is associated with severely shortened OS.\n\nSurvival has nevertheless improved in recent years. A retrospective comparison of 844 MF patients presenting in 2000–2010 or 2011–2020 found significantly longer median OS in the latter decade, 63 vs 48 months, including among patients with unfavorable characteristics. The article attributes this improvement to greater disease awareness, better biological understanding, broader use of JAK inhibitors (JAKis), better supportive care, and improved selection and management of allo-SCT candidates.\n\nPost-MF BP continues to have a very poor prognosis and remains an unmet clinical need. Its extensively studied risk factors are outside this review's scope. The authors' group recently evaluated a large PMF and SMF cohort and confirmed the predictive importance of anemia, including during JAKis treatment.\n\nTraditional MF prognostication uses symptoms, demographic characteristics and hematologic findings. Biological discoveries have led to integrated models that are now widely used, chiefly in PMF. However, real world (RW) evidence indicates that around 40% of MF patients receive an inaccurate risk assignment and one third receive no categorization. This review examines the changing approach to survival estimation in PMF and SMF, emphasizes appropriate selection for allo-SCT, and discusses survival with JAKis and novel drugs to support individualized management."
+  },
+  {
+   "heading": "Primary Myelofibrosis: How to Make the Best Use of Multiple Prognostic Scores",
+   "content": "The 2009 International Prognostic Scoring System (IPSS) remains the most frequently used score at PMF diagnosis. Its variables are age > 65 years, hemoglobin (Hb) < 10 g/dL, leukocyte count > 25 × 10^9/L, circulating blasts ≥ 1%, and constitutional symptoms, with one point assigned to each. Its low, intermediate-1, intermediate-2 and high risk groups have median OS ranging between 11.3 and 2.3 years.\n\nThe Dynamic IPSS (DIPSS), introduced in 2011, can be applied throughout follow-up. It uses the IPSS variables but gives anemia greater prognostic weight. It separates patients into four groups; intermediate-2 and high risk patients have median OS of less than five years. DIPSS+ extends DIPSS by incorporating red blood cell (RBC) transfusion requirements, platelet (PLT) count and karyotype. These models were developed using overt-PMF patients only, and IPSS has been shown to discriminate pre-PMF prognosis poorly. Table 1 compares the variables, weights, risk groups and survival estimates of prognostic models for primary and secondary MF.\n\nAmong driver mutations, CALR type 1 is associated with the most favorable PMF outcome. ASXL1 abnormalities are the most common M-GVs, affecting 30% of patients. ASXL1, SRSF2, EZH2 and IDH1/IDH2 mutations were classified as high molecular risk (HMR) because of associations with shorter OS and greater BP risk. Their prognostic effect also depends on the number of HMR abnormalities. Mutation-enhanced IPSS-70 (MIPSS70) incorporates CALR type 1(-like) and HMR status and was developed for potential allo-SCT candidates aged ≤ 70 years. In its development cohort, 80% had CALR type 1 wild type, while 31–41% and 8–9% had at least one or more HMR alterations, respectively. MIPSS-70 also includes histology, emphasizing the prognostic distinction between at least grade 2 BMF, corresponding to overt-PMF, and less than grade 2, corresponding to pre-PMF. Its high risk category has median OS below five years.\n\nMIPSS-70+ subsequently incorporated unfavorable cytogenetics, defined as any abnormal karyotype (AK) other than isolated 20q-, 13q-, + 9, chromosome 1 translocation/duplication, -Y, or a sex chromosome abnormality excluding -Y. Both MIPSS-70 and MIPSS-70+ also appear to distinguish mortality risk in patients above 70 years.\n\nMIPSS-70+ version 2.0 adds U2AF1Q157 to HMR mutations, applies anemia thresholds adjusted for sex and severity, and introduces a ‘very high’ cytogenetic risk category detailed in Table 1. BMF grade and leukocyte and PLT counts are no longer included. High and very-high risk groups have estimated OS below five years. The Genetically Inspired Prognostic Scoring System (GIPSS) relies exclusively on cytogenetic and molecular information, including absence of CALR type 1(-like) and the presence of ASXL1, SRSF2 or U2AF1Q157 mutations. Its developers suggested predictive performance comparable to MIPSS-70+.\n\nNational Comprehensive Cancer Network (NCCN) guidelines, version 1.2024, recommend choosing among the Table 1 PMF models according to the information available: MIPSS-70 or MIPSS-70+ version 2.0 when molecular annotation is available, DIPSS+ when molecular results are unavailable but karyotype is known, and DIPSS when cytogenetic information is also unavailable. In their practice, the authors calculate all these scores simultaneously. DIPSS is rapid and straightforward, but BMF grade and M-GVs provide particularly important information despite taking longer to obtain. The authors regard the frequent ‘dry tap’ in PMF as the principal limitation of cytogenetics-dependent models, although cytogenetic information may be obtained from peripheral blood. Their group developed https://pmfscorescalculator.com for simultaneous calculation. When scores yield conflicting mortality estimates, they suggest close surveillance to identify early progression and a possible allo-SCT indication.\n\nAdditional prognostic associations have been reported. A ‘myelodepletive’ phenotype, defined by at least one cytopenia, was associated with shorter OS in univariate analysis. Flow cytometry appears to improve MIPSS-70 accuracy by addressing the limited standardization of morphological circulating-blast assessment. Attempts to incorporate comorbidities into conventional models remain inconclusive.\n\nA French group proposed an ‘NGS model’ with four categories: TP53; ‘High risk’, defined by ≥ 1 mutation in EZH2, CBL, U2AF1, SRSF2, IDH1 and IDH2; ASXL1-only; and ‘Others’. In that study, ASXL1 abnormalities predicted an unfavorable outcome only when accompanied by TP53 or ‘High risk’ M-GVs. In a separate PMF cohort using the same categories, TP53 and ‘High risk’ mutations identified the worst OS, but ASXL1-only mutations also conferred clearly poorer outcomes than ‘Others’. ASXL1 mutations co-occurred in two thirds of ‘High risk’ cases and were associated with worse OS. A Spanish study emphasized the independent prognostic importance of ASXL1 VAF > 20%, rather than mutation presence alone.\n\nRAS/MAPK pathway mutations have been associated with unfavorable OS in overt-PMF. Nevertheless, adding RAS/MAPK, TP53 and RUNX1 mutations did not significantly improve the MIPSS-70 variants. Their low frequency also means that external validation is needed to confirm their adverse effects. ASXL, IDH1/2, N/KRAS, U2AF1 and CUX1 alterations are enriched in the ‘myelodepletive’ phenotype. A recent Spanish collaborative study proposed artificial intelligence (AI) approaches combining NGS and clinical information to improve prognostic definition.\n\nBiological studies have identified increased levels of the neutrophil chemoattractant CXCL8 in PMF, with an inverse relationship to OS. An Italian collaborative group assessed 201 genes in MF granulocytes and identified transcripts associated with outcome. Pre-PMF showed a ‘low risk’ gene espression (GE) signature associated with better OS and BP-free survival. The same investigators found increased expression of a group of circulating long non-coding RNAs (lncRNAs), which appeared to offer assessable biomarkers of unfavorable prognosis. Higher reactive oxygen species (ROS) levels in MF CD34 + hematopoietic stem/progenitor cells correlate with shorter OS."
+  },
+  {
+   "heading": "Secondary Myelofibrosis: How to Specifically Define Prognosis",
+   "content": "A recent meta-analysis of over 3.000 PV patients receiving hydroxyurea (HU) reported SMF rates of 0.9%, 5% and 33.7% at 1, 5 and 10 years, respectively. In a cohort of 576 ET patients, 9.5% developed SMF after 15 years of follow up. Time to SMF transformation appears to depend on driver mutation type. A multivariable analysis found significantly longer time to progression in CALR mutated ET than in JAK2 mutated ET/PV, with an even greater difference relative to TN cases.\n\nStudies of PV and ET progression have identified relevant clinical findings, cytogenetic changes, bone marrow (BM) characteristics, driver mutation type and VAF, M-GVs, and biological-pathway dysregulation. These findings could support individualized monitoring. Among cytoreductive treatments, evidence suggesting a protective effect of interferons comes only from some retrospective studies. Long-term ruxolitinib (RUX) treatment appears more consequential in PV resistant or intolerant to HU. In both the prospective randomized phase 2 MAJIC-PV trial and an Italian RW study, achieving at least a partial molecular response, defined as ≥ 50% reduction in JAK2V617F VAF, correlated with significantly longer SMF-free survival.\n\nOnce SMF is diagnosed, PMF models do not appropriately estimate OS. The international MYelofibrosis SECondary to PV and ET (MYSEC) project began in 2014 to study SMF specifically. Its initial retrospective database comprised 685 PPV- and PET-MF cases with driver-mutation annotation. Median OS was 9.3 years overall. PET- and PPV-MF had median OS of 14.5 vs 8.1 years, respectively, with a borderline difference. Multivariable analysis showed better outcomes for CALR mutated than JAK2V617F mutated SMF.\n\nThe MYSEC cohort, described as the largest SMF dataset available, enabled development of the dedicated clinical-molecular MYSEC-Prognostic Model (MYSEC-PM). Anemia, increased blast count and absence of CALR alterations receive the greatest prognostic weights. The model defines four groups; intermediate-2 and high risk cases have median OS below five years. It can be calculated with the original publication's nomogram or at https://mysec.shinyapps.io/prognostic_model/. Although developed at SMF diagnosis, it has also undergone dynamic validation. Table 1 summarizes its variables and risk estimates alongside PMF scores.\n\nMYSEC-PM uses morphological blast counts. Unlike the experience in PMF, incorporating flow cytometry did not improve performance over the standard MYSEC-PM. Female patients in MYSEC had better OS even after considering age at SMF diagnosis. This agrees with large ET cohorts, whereas the prognostic importance of sex in PV remains debated.\n\nA MYSEC subanalysis compared BMF grade 2 vs 3 in 805 SMF patients. At transformation, 34% had grade 3 BMF. Univariate analysis showed significantly shorter OS for grade 3 than grade 2, 7.4 vs 8.2 years, reinforcing the importance of BM biopsy to confirm SMF.\n\nAround one third of 376 MYSEC patients with cytogenetic annotation had AK. Their median OS was significantly shorter than that of patients with normal karyotype (NK), 6.1 vs 10.1 years. Patients with monosomal karyotype (MK), complex karyotype (CK) without MK, and those with CK had estimated OS below 3.5 years. Cytogenetics did not improve MYSEC-PM prognostic performance, but the authors suggest assessing it when SMF evolution is suspected. Shide et al. found that DIPSS+ predicted outcomes better than MYSEC-PM in Japanese SMF patients, although their study included just 183 cases.\n\nEvidence about SMF M-GVs is expanding. Among HMR abnormalities, Rotunno et al. confirmed adverse prognostic significance only for SRSF2 in PET-MF. Applying the ‘NGS model’ to 193 SMF cases identified the poorest outcomes with TP53 mutations, with median OS of 13 months. ASXL1-only cases had prognosis described as similar to ‘Others’ and ‘High-risk’ cases; median OS in these three groups was 141, 131 and 58 months, respectively. ASXL1 mutations occurred in over half of ‘High-risk’ cases without affecting their outcomes.\n\nAnother study suggested superior performance for MIPSS-70+ version 2.0 compared with MYSEC-PM, with C-index 0.79 vs 0.73, but included only 155 SMF patients. Moreover, MIPSS-70+ version 2.0 identified only three out of 58 patients whose median OS was below five years and who would therefore be candidates for an allo-SCT indication, limiting its utility in SMF. Loscocco et al. reported that SF3B1 abnormalities, present in 5% of 195 SMF patients, could be associated with shorter OS.\n\nMora et al. presented preliminary findings from 639 NGS-annotated MYSEC cases. Around 69% had at least one M-GV. Among those with M-GVs, 31% had two and 18% had at least three alterations. ASXL1, TET2, DNMT3A and TP53 were the most frequently affected genes, each meeting the ≥ 10% frequency threshold. M-GV number appeared prognostically relevant in univariate analysis. Patients without M-GVs had significantly longer median OS than those with any alteration, 14.8 vs 11.8 years. Patients with at least three M-GVs had markedly poorer outcomes than those with at most two, with median OS of 8.6 vs 14.8 years. The authors believe AI should be used to identify the most informative variables for integrated models.\n\nBiological findings include enrichment of the previously described ‘high risk’ GE signatures in PPV/PET-MF. As in PMF, lncRNAs associated with unfavorable outcomes were more frequently expressed. High plasma ROS levels were also identified as a surrogate of shorter OS."
+  },
+  {
+   "heading": "Allogenic Hematopoietic Stem Cells Transplant: How to Select the Best Candidates",
+   "content": "Allo-SCT remains the only curative MF treatment. Age alone is not regarded as a barrier when assessing candidates. A more important consideration is accurate estimation of both disease-related prognosis and the risks of allo-SCT complications.\n\nUpdated recommendations from the European Society for Blood and Marrow Transplantation/European LeukemiaNet (EBMT/ELN) International Working Group reflect contemporary MF management. It is acceptable to consider fit patients younger than 70 years whose expected OS is below five years, corresponding to intermediate-2 or high risk DIPSS/MYSEC-PM or high risk MIPSS-70(+). Intermediate-1 DIPSS or intermediate MIPPS-70(+) cases should be discussed individually, taking account of patient preferences, treatment alternatives and additional risks such as multi-hit TP53 mutations, which have been associated with greater BP risk. DIPSS was also considered useful for choosing allo-SCT timing.\n\nAfter a potential candidate is identified, two further scores should be applied at allo-SCT referral to predict posttransplant outcomes. Gagelmann et al.'s Myelofibrosis Transplant Scoring System (MTSS) includes driver mutation, ASXL1 variant, age, performance status, PLT count, leukocyte count and donor type. It was developed and validated in both PMF and SMF, although the importance of ASXL1 in SMF remains unresolved. Across MTSS categories, reported median 5-year OS ranged between 90% and 34%, while allo-SCT related mortality (TRM) over the same period varied inversely from 10% to 57%. On this basis, updated EBMT/ELN guidance suggests considering low and some intermediate risk MTSS patients for allo-SCT.\n\nTamari et al. developed a simpler model for settings without molecular testing. Age, donor type and Hb at transplantation affected both 3-year OS probability and TRM. Table 2 compares the MTSS and CIBMTR/EBMT models, including their predictors, risk categories, survival estimates and TRM.\n\nDonor type has an established effect in MF. In a study of 233 patients, 5-year OS after allo-SCT was 56% with matched sibling donors, 48% with matched unrelated donors and 34% with partially matched/mismatched unrelated donors. The authors support current EBMT/ELN guidance but believe that integrated statistical methods identifying distinct clinical-genomic subgroups will enable more individualized selection."
+  },
+  {
+   "heading": "JAK Inhibitors and Investigative Drugs: How to Read Data on Survival",
+   "content": "Evidence about JAKis and survival requires cautious interpretation because OS was not the primary endpoint of the relevant trials, and matched-controlled and population-based studies have limitations. Most current evidence concerns RUX.\n\nLong-term pooled COMFORT-I/II analyses found a 30%-reduction in mortality risk with RUX versus controls in intermediate-2/high risk MF. Starting RUX within one year of diagnosis rather than after the first 12 months was associated with significantly better 4-years OS, 63% vs 57%, supporting earlier treatment. The ERNEST (European Registry for Myeloproliferative Neoplasms: Toward a Better Understanding of Epidemiology, Survival, and Treatment) project provided RW evidence with appropriate follow-up. RUX-treated patients had significantly better outcomes than HU-treated patients, with median OS of 6.7 vs 5.1 years. The difference was greater in a propensity score-matching analysis, although that analysis involved only a small subgroup.\n\nThe authors previously reviewed survival-related factors during RUX treatment, including baseline prognostic risk, blast count, M-GVs, spleen response and RBC transfusions. Kuykendall et al. subsequently associated changes in albumin levels with OS.\n\nAround half of patients stop RUX at 3 years, mainly because of progression or intolerance, and their subsequent prognosis is poor. To identify patients who might benefit from an early treatment change, the authors investigated OS predictors during the first six months of RUX. This collaboration produced Response to Ruxolitinib After 6 Months (RR6), available at http://www.rr6.eu/. Using changes in RUX dose and spleen length together with RBC requirements during that interval, RR6 separates three groups with different OS after 6 months of treatment. Table 3 presents the model's variables, points, group proportions and survival estimates. Some intermediate risk patients and the high risk group, which comprised 36% of the cohort and had median OS of 33 months, might be candidates for rapid transition to second line treatments, investigational trials or allo-SCT.\n\nOther JAKis permit only tentative interpretations. In JAKARTA, progression-free survival appeared significantly longer with fedratinib than placebo. In SYMPLIFY-1, RBC-transfusion independence (TI) at 24 weeks was associated with better 3-year OS during momelotinib (MMB) treatment, suggesting that RBC-TI might serve as a surrogate of disease modification with this JAKi.\n\nIn phase 2 studies, some investigational agents, given alone or added to RUX, appear associated with OS benefit, particularly when ‘biological responses’ occur, such as reductions in driver-gene VAF, BMF grade or circulating CD34 + cells. Definitive conclusions require randomized trials, long followup and, ideally, OS or potential surrogate markers as the primary endpoint. In SIMPLIFY-1 patients receiving RUX or MMB, BMF-grade changes at 6 months did not correlate with OS. This finding suggests that a drug class's possible ‘disease-modifying’ activity may depend on its particular mechanism of action."
+  },
+  {
+   "heading": "Conclusions",
+   "content": "MF outcomes have improved in recent years through earlier diagnosis, JAKis use and better management of allo-SCT candidates. Nonetheless, MF remains a serious disease requiring precise prognostic assessment. Better understanding of PMF biology has expanded the available survival models. These should be applied simultaneously to individualize outcome estimates, particularly in younger patients.\n\nRecognition of SMF as a distinct entity has prompted more intensive surveillance of PV and ET for progression. Its dedicated MYSEC-PM is unanimously adopted by NCCN and European guidelines. Integrated statistical approaches will help incorporate NGS findings into SMF prognostication.\n\nFit MF patients with estimated survival below five years are potential allo-SCT candidates, but models such as MTSS are needed to predict posttransplant outcomes and complications. The majority of MF patients are not eligible for allo-SCT and are treated mainly with JAKis. In RUX-treated patients, RR6 helps identify early those with shortened survival who warrant prompt treatment change. Although survival-benefit signals exist for RUX and novel agents in phase 2 studies, the authors consider trials with survival or surrogate markers as the primary endpoint necessary for more definitive evidence."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

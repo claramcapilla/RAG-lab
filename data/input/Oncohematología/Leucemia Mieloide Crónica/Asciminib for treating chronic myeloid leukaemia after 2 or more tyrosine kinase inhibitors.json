@@ -1,0 +1,533 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "Asciminib for treating chronic myeloid leukaemia after 2 or more tyrosine kinase inhibitors",
+  "organization": "National Institute for Health and Care Excellence",
+  "doi": null,
+  "authors": [],
+  "year": 2022,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Chronic myeloid leukaemia",
+  "jurisdiction": "England and Wales",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This technology appraisal evaluates asciminib for adults with chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia without a T315I mutation after 2 or more tyrosine kinase inhibitors. It considers clinical effectiveness, uncertainties in survival benefits and indirect comparisons, cost effectiveness, and NHS implementation. Asciminib is recommended as an option within its marketing authorisation, conditional on supply under the company's commercial arrangement.",
+  "extraction_date": "2026-11-27"
+ },
+ "scope": {
+  "conditions_covered": [
+   "chronic myeloid leukaemia",
+   "chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia without a T315I mutation"
+  ],
+  "care_settings": [
+   "NHS care in England",
+   "NHS care in Wales"
+  ],
+  "target_population": [
+   "Adults with chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia previously treated with 2 or more tyrosine kinase inhibitors and without a known T315I mutation"
+  ],
+  "therapeutic_areas": [
+   "tyrosine kinase inhibitors",
+   "allogeneic stem cell transplant"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Intolerance to treatment",
+    "associated_therapies": [
+     "TKIs"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": "Clinical experts explained that a dose reduction would be attempted when the disease responds to treatment but the person cannot tolerate it. After intolerance to a previous TKI, treatment selection should favour a tolerable and effective TKI that can be continued long term."
+   }
+  ],
+  "prophylaxis": [],
+  "infection_management": []
+ },
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia",
+   "synonyms": [
+    "chronic-phase Philadelphia chromosome-positive CML"
+   ],
+   "description": "The appraisal concerns adults without a known T315I mutation who have previously received 2 or more tyrosine kinase inhibitors. Treatment selection is individualised according to factors including comorbidities, age, intolerance and resistance to previous TKIs. Although most CML responds to first-line TKI therapy, further options are needed for people with resistant disease or intolerance. Allogeneic stem cell transplant offers a potential cure but is suitable for only a minority of people. In the population covered by the appraisal, life expectancy is estimated to be substantially greater than 2 years.",
+   "epidemiology": null,
+   "clinical_presentation": "Symptoms described for CML include weight loss, reduced appetite, splenomegaly, skin rash, anaemia, sweating, drowsiness, abdominal fullness, disturbed sleep, muscle soreness, muscle cramps and memory loss. The diagnosis can also have a major psychological impact. Physical symptoms, psychological effects and adverse effects of current TKIs can substantially disrupt daily activities, family life, education and employment, with many people stopping work or reducing their working hours. Quality of life is affected for patients as well as their families and carers.",
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "Philadelphia chromosome",
+     "technique": null,
+     "clinical_significance": "Philadelphia chromosome positivity defines the CML population covered by the asciminib indication."
+    },
+    {
+     "marker": "T315I",
+     "technique": null,
+     "clinical_significance": "The asciminib indication applies to adults without a known T315I mutation after 2 or more tyrosine kinase inhibitors. When the mutation is present, ponatinib may be a treatment option."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  }
+ ],
+ "therapies_index": [
+  {
+   "name": "asciminib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A tyrosine kinase inhibitor that inhibits breakpoint cluster region protein-ABL1; its mechanism may differ from that of other TKIs.",
+   "approved_indications": [
+    "Treatment of adults with chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia after 2 or more tyrosine kinase inhibitors, without a known T315I mutation."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "bosutinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Tyrosine kinase inhibitor.",
+   "approved_indications": [
+    "Described as a treatment option for chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia without a known T315I mutation after 2 or more tyrosine kinase inhibitors.",
+    "May be tried when disease is resistant to imatinib."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03",
+    "path_05"
+   ]
+  },
+  {
+   "name": "ponatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Tyrosine kinase inhibitor.",
+   "approved_indications": [
+    "Described as a treatment option for chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia without a known T315I mutation after 2 or more tyrosine kinase inhibitors.",
+    "May be an option when disease is resistant to a more potent TKI or when the T315I mutation is present.",
+    "Considered appropriate when disease is resistant to bosutinib."
+   ],
+   "administration": "Economic-model assumptions, rather than a prescribing schedule: people with a major cytogenic response are assumed to reduce to a 15-mg dose. People in chronic phase without a major cytogenic response, and all people whose disease has progressed to the accelerated and blast phases, are assumed to receive a 45-mg or 30-mg dose. All modelled dose reductions occur at 12 months.",
+   "key_toxicities": [
+    "Potentially serious adverse events that may substantially impair quality of life in some people."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_04",
+    "path_05"
+   ]
+  },
+  {
+   "name": "dasatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Tyrosine kinase inhibitor.",
+   "approved_indications": [
+    "Described as an available first-line option for CML.",
+    "May be tried when disease is resistant to imatinib.",
+    "Described as a treatment option for chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia without a known T315I mutation after 2 or more tyrosine kinase inhibitors, although it is more commonly used earlier in the treatment pathway."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_03",
+    "path_05"
+   ]
+  },
+  {
+   "name": "nilotinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Tyrosine kinase inhibitor.",
+   "approved_indications": [
+    "Described as an available first-line option for CML.",
+    "May be tried when disease is resistant to imatinib.",
+    "Described as a treatment option for chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia without a known T315I mutation after 2 or more tyrosine kinase inhibitors, although it is more commonly used earlier in the treatment pathway."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_03",
+    "path_05"
+   ]
+  },
+  {
+   "name": "imatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "A first-generation tyrosine kinase inhibitor described as less potent than nilotinib, dasatinib or bosutinib.",
+   "approved_indications": [
+    "Described as the first-line treatment received by most people with CML."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "allogeneic stem cell transplant",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Described as a potentially curative treatment for CML, but suitable for only a minority of people."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Considerable mortality risk.",
+    "Long-term complications from graft-versus-host disease."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06"
+   ]
+  }
+ ],
+ "artifacts": [],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Asciminib is recommended as a treatment option within its marketing authorisation for adults with chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia without a T315I mutation after 2 or more tyrosine kinase inhibitors, provided that the company supplies it under the commercial arrangement.",
+   "context": "Routine commissioning, conditional on the commercial arrangement.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Clinical trial evidence shows better molecular and cytogenic response rates with asciminib than with bosutinib, although the survival benefit remains uncertain. Indirect comparisons with other tyrosine kinase inhibitors are also uncertain. Despite these uncertainties, the estimated cost effectiveness with the commercial arrangement falls within the range NICE considers acceptable for NHS resources.",
+   "condition": "chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia",
+   "source_heading": "1 Recommendations",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": []
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "chronic myeloid leukaemia",
+   "setting": "first_line",
+   "patient_population": "People beginning TKI treatment for CML.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Individualise TKI selection according to comorbidities, age and treatment tolerability.",
+    "If treatment is controlling the disease but is poorly tolerated, try reducing the dose."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "imatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Clinical experts described imatinib as the first-line treatment received by most people with CML.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "dasatinib",
+     "evidence_level": null,
+     "summary": "An available first-line TKI option.",
+     "conditions_for_use": "Selection is individualised according to patient characteristics."
+    },
+    {
+     "name": "nilotinib",
+     "evidence_level": null,
+     "summary": "An available first-line TKI option.",
+     "conditions_for_use": "Selection is individualised according to patient characteristics."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Clinical experts identified balancing disease control against treatment adverse effects as the main treatment objective.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "chronic myeloid leukaemia",
+   "setting": "second_line",
+   "patient_population": "People who cannot tolerate a previous TKI and require second-line or later treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "When the disease responds but treatment is not tolerated, try a dose reduction.",
+    "If a different TKI is needed because of intolerance, choose one that is both effective and tolerable enough to permit long-term treatment.",
+    "Account for comorbidities, age and any resistance to previously used TKIs when selecting treatment."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "This pathway reflects the individualised treatment approach described by clinical experts rather than a preference for a particular named TKI.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "chronic myeloid leukaemia",
+   "setting": "second_line",
+   "patient_population": "People whose CML is resistant to imatinib.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "For resistance to imatinib, a less-potent first-generation TKI, a more potent TKI may be tried.",
+    "Base subsequent treatment selection on the potency of previous TKIs, as well as tolerability and individual patient factors."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "nilotinib",
+     "evidence_level": null,
+     "summary": "Clinical experts identified nilotinib as a more potent TKI that may be tried after resistance to imatinib.",
+     "conditions_for_use": "Disease resistant to imatinib."
+    },
+    {
+     "name": "dasatinib",
+     "evidence_level": null,
+     "summary": "Clinical experts identified dasatinib as a more potent TKI that may be tried after resistance to imatinib.",
+     "conditions_for_use": "Disease resistant to imatinib."
+    },
+    {
+     "name": "bosutinib",
+     "evidence_level": null,
+     "summary": "Clinical experts identified bosutinib as a more potent TKI that may be tried after resistance to imatinib.",
+     "conditions_for_use": "Disease resistant to imatinib."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "chronic myeloid leukaemia",
+   "setting": "relapsed_refractory",
+   "patient_population": "People with resistance to a more potent TKI, or with a T315I mutation.",
+   "biomarker_condition": "T315I mutation is one of the circumstances in which ponatinib may be an option; resistance to a more potent TKI is another.",
+   "decision_rules": [
+    "Consider ponatinib as a possible option when the disease resists a more potent TKI or when a T315I mutation is present.",
+    "Ponatinib would be appropriate when the disease is resistant to bosutinib."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "ponatinib",
+     "evidence_level": null,
+     "summary": "Clinical experts described ponatinib as a possible treatment for resistance to more potent TKIs or disease with a T315I mutation.",
+     "conditions_for_use": "Resistance to a more potent TKI, including bosutinib, or presence of a T315I mutation."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Clinical and patient experts highlighted potentially serious adverse events with ponatinib that may substantially impair quality of life for some people.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia",
+   "setting": "third_line_plus",
+   "patient_population": "Adults previously treated with 2 or more tyrosine kinase inhibitors.",
+   "biomarker_condition": "Philadelphia chromosome-positive; without a known T315I mutation.",
+   "decision_rules": [
+    "Asciminib is recommended as an option within its marketing authorisation only when supplied under the commercial arrangement.",
+    "Individualise third-line and later TKI selection according to previous intolerance, resistance and patient characteristics.",
+    "After imatinib, dasatinib and nilotinib have been tried and become intolerable or ineffective because of resistance, the usual choice is between bosutinib and ponatinib.",
+    "Most people receiving third-line or later treatment would receive bosutinib; ponatinib would be appropriate for disease resistant to bosutinib."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "asciminib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "NICE recommends asciminib as a treatment option for eligible adults after 2 or more TKIs, conditional on the commercial arrangement.",
+     "key_outcomes": "In ASCEMBL, major molecular response at 24 weeks occurred in 25.48% of the asciminib arm and 13.16% of the bosutinib arm. Complete cytogenic response at 24 weeks occurred in 40.78% of the asciminib arm and 24.19% of the bosutinib arm. Molecular and cytogenic response rates favoured asciminib at each reported time point. Overall survival and progression-free survival data were immature, leaving the survival difference uncertain.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "bosutinib",
+     "evidence_level": null,
+     "summary": "A usual third-line or later TKI and a main comparator for asciminib.",
+     "conditions_for_use": "Treatment choice depends on previous TKI exposure, resistance and tolerability."
+    },
+    {
+     "name": "ponatinib",
+     "evidence_level": null,
+     "summary": "A main alternative in the later-line treatment pathway.",
+     "conditions_for_use": "Would be appropriate when the disease is resistant to bosutinib."
+    },
+    {
+     "name": "dasatinib",
+     "evidence_level": null,
+     "summary": "An existing TKI option after 2 or more TKIs, although more commonly used earlier in the pathway.",
+     "conditions_for_use": "Selection depends on previous treatment, resistance and tolerability."
+    },
+    {
+     "name": "nilotinib",
+     "evidence_level": null,
+     "summary": "An existing TKI option after 2 or more TKIs, although more commonly used earlier in the pathway.",
+     "conditions_for_use": "Selection depends on previous treatment, resistance and tolerability."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Indirect comparisons with ponatinib, nilotinib and dasatinib were considered appropriate but require caution because of uncertainty. The analyses against HMRN data provided no clear evidence of a difference between asciminib and dasatinib or nilotinib. People who cannot undergo allogeneic stem cell transplant and have intolerance or resistance to existing TKIs have limited options.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "chronic myeloid leukaemia",
+   "setting": "salvage",
+   "patient_population": "The minority of people with CML for whom allogeneic stem cell transplant is an option.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Allogeneic stem cell transplant is a potentially curative option, but it is suitable for only a minority of people."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "allogeneic stem cell transplant",
+     "evidence_level": null,
+     "summary": "A potentially curative treatment discussed as part of the CML pathway.",
+     "conditions_for_use": "Restricted to people for whom transplantation is a feasible option."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Transplantation carries a considerable mortality risk and the possibility of long-term graft-versushost disease.",
+   "condition_ref": null
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Your responsibility",
+   "content": "NICE's recommendations reflect its assessment of the available evidence. Health professionals are expected to consider this guidance fully while also taking account of each patient's needs, preferences and values. Decisions about applying the recommendations remain with professionals and individual patients. The guidance does not replace professionals' responsibility to make decisions suited to the individual circumstances, in discussion with the patient and/or their carer or guardian. Any adverse event associated with a medicine or medical device used during treatment or a procedure should be reported to the Medicines and Healthcare products Regulatory Agency through the Yellow Card Scheme."
+  },
+  {
+   "heading": "1 Recommendations",
+   "content": "Asciminib is recommended as a treatment option within its marketing authorisation for adults with chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia without a T315I mutation who have previously received 2 or more tyrosine kinase inhibitors. This recommendation applies only when the company supplies asciminib under the commercial arrangement."
+  },
+  {
+   "heading": "Why the committee made these recommendations",
+   "content": "For chronic-phase Philadelphia chromosome-positive chronic myeloid leukaemia without a known T315I mutation after 2 or more tyrosine kinase inhibitors, usual care involves tyrosine kinase inhibitors such as bosutinib, ponatinib, dasatinib or nilotinib. An allogeneic stem cell transplant can be curative, but many people cannot receive one. Asciminib provides another tyrosine kinase inhibitor option. Trial findings indicate greater efficacy with asciminib than with bosutinib in people without a T315I mutation who have received 2 or more tyrosine kinase inhibitors. However, the extent of any improvement in length of life remains uncertain. Indirect comparisons do not clearly establish asciminib's effectiveness relative to the other tyrosine kinase inhibitors, creating uncertainty in both clinical-effectiveness and cost-effectiveness findings. Nevertheless, the estimated cost effectiveness is likely to fall within NICE's acceptable range for NHS resource use, supporting the recommendation."
+  },
+  {
+   "heading": "Marketing authorisation indication",
+   "content": "Asciminib (Scemblix, Novartis) is authorised for adults with Philadelphia chromosome-positive chronic myeloid leukaemia (Ph + CML) in chronic phase (CP), following treatment with two or more tyrosine kinase inhibitors, and without a known T315I mutation."
+  },
+  {
+   "heading": "Dosage in the marketing authorisation",
+   "content": "The summary of product characteristics for asciminib provides its dosing schedule."
+  },
+  {
+   "heading": "Price",
+   "content": "The company submission gives an asciminib list price of £4,050.37 for a 60-tablet pack containing 40-mg tablets, excluding VAT. A commercial arrangement provides the NHS with a discount on asciminib. The discount amount is commercially confidential, and the company must communicate its details to the relevant NHS organisations."
+  },
+  {
+   "heading": "3 Committee discussion",
+   "content": "The appraisal considered evidence provided by Novartis, the evidence review group (ERG)'s assessment of that submission, and stakeholder responses. The committee papers contain the full evidence details."
+  },
+  {
+   "heading": "Chronic myeloid leukaemia has a substantial impact on quality of life",
+   "content": "Chronic myeloid leukaemia (CML) can cause weight loss, reduced appetite, splenomegaly, meaning enlargement of the spleen, skin rash, anaemia, sweating, drowsiness, a feeling of abdominal fullness, disturbed sleep, muscle soreness, muscle cramps and memory loss. Patient experts described a potentially major psychological effect from receiving a CML diagnosis. They explained that the disease's physical and psychological effects, together with adverse effects of current tyrosine kinase inhibitors (TKIs), can interfere with daily activities. Family life, education and employment may be considerably affected; many people diagnosed with CML have to leave work or work fewer hours. The committee judged that CML substantially affects quality of life for patients, their families and their carers."
+  },
+  {
+   "heading": "People with CML who have had 2 or more TKIs would welcome a new treatment option",
+   "content": "Clinical experts described TKI selection as an individual decision influenced by factors including comorbidities, age and resistance to a previously used TKI. For someone whose disease responds but who cannot tolerate treatment, a dose reduction would be attempted. Most people receive imatinib first line; dasatinib and nilotinib are also first-line choices. From second line onwards, selection depends on tolerability and resistance to earlier TKIs. Following intolerance, the aim is to find an effective, tolerable TKI that can be continued long term. Following resistance, the potency of previously used TKIs guides the choice. Resistance to imatinib, a less-potent first-generation TKI, may lead to trying a more potent option such as nilotinib, dasatinib or bosutinib. Ponatinib may be considered when disease resists a more potent TKI or when a T315I mutation is present. Clinical and patient experts noted that ponatinib can cause potentially serious adverse events that may substantially affect some people's quality of life. Although most CML responds to first-line TKI treatment, they identified unmet need both for people with resistant disease and for those unable to tolerate existing TKIs. They described the principal treatment objective as balancing efficacy against adverse effects and noted that many people have already tried at least 2 TKIs. Allogeneic stem cell transplant may be curative, but only a minority are eligible, and it carries considerable mortality risk and long-term problems from graft-versushost disease. The NHS England Cancer Drugs Fund clinical lead characterised the pathway as complex and individualised and emphasised the value of additional effective, tolerable choices. The committee recognised the restricted options for people who cannot undergo allogeneic stem cell transplant and whose disease resists current TKIs or who cannot tolerate them. It also noted that asciminib inhibits breakpoint cluster region protein-ABL1, so its mechanism may differ from those of other TKIs. The committee considered asciminib an important option for chronic-phase Philadelphia chromosome-positive CML after 2 or more TKIs in people without a T315I mutation."
+  },
+  {
+   "heading": "Bosutinib and ponatinib are the main comparators",
+   "content": "Clinical experts stated that TKI selection at third line and beyond differs between individuals. After the 3 primary TKIs, imatinib, dasatinib and nilotinib, have been tried and are no longer tolerated or the disease has become resistant, the usual choice is bosutinib or ponatinib. Because most people receive imatinib first line, the committee did not regard it as an appropriate comparator. Nilotinib and dasatinib are generally used earlier than asciminib's proposed place in the pathway, as discussed in section 3.2. Most people receiving third-line or later treatment would receive bosutinib, whereas ponatinib would suit people whose disease is resistant to bosutinib. The committee concluded that every TKI other than imatinib could be a comparator, but bosutinib and ponatinib were the principal comparators for asciminib."
+  },
+  {
+   "heading": "Asciminib is clinically effective compared with bosutinib, but the survival benefit is unclear",
+   "content": "The clinical-effectiveness evidence came from ASCEMBL, a randomised, controlled, open-label comparison of asciminib and bosutinib. Participants had chronic-phase Philadelphia chromosome-positive CML, had received 2 or more TKIs, and did not have a T315I mutation. The primary endpoint was the major molecular response rate at 24 weeks. Secondary endpoints included complete cytogenic response, time to treatment discontinuation (TTD), progression-free survival and overall survival. The company also presented some endpoints at 48 and 60 weeks. At every reported assessment, major molecular response and complete cytogenic response were higher with asciminib than with bosutinib. At 24 weeks, major molecular response occurred in 25.48% of the asciminib group and 13.16% of the bosutinib group. Complete cytogenic response at 24 weeks occurred in 40.78% of the asciminib group and 24.19% of the bosutinib group. The company classified all outcome results at 48 weeks and 60 weeks as confidential, preventing their publication here. Overall survival and progression-free survival findings from ASCEMBL were immature. The committee therefore found asciminib clinically effective relative to bosutinib for molecular and cytogenic response, while considering the difference in survival outcomes unresolved."
+  },
+  {
+   "heading": "The company did indirect treatment comparisons",
+   "content": "ASCEMBL directly compared asciminib only with bosutinib, leaving no head-to-head evidence against the other comparators. The company used unanchored matching-adjusted indirect comparisons (MAICs) to compare TTD for asciminib against ponatinib, nilotinib and dasatinib. It explained that an unanchored approach was necessary because the included studies lacked a shared comparator arm. During technical engagement, the ERG raised concerns about inappropriate exclusion of comparator studies, omission of comparison with Haematological Malignancy Research Network (HMRN) data, adjustment for only a limited number of variables, and limited reporting of survival endpoints and relative-effectiveness estimates. The ERG requested MAICs for major molecular response and comparison of the MAIC findings with HMRN data. The company responded that adjustment for every variable was not possible and that ASCEMBL survival findings were too immature for comparison with survival data from other published studies. It supplied additional reasons for excluding particular trials, including small trial populations, unsuitable comparators, different populations and missing baseline information for relevant subpopulations. It also supplied major molecular response MAICs and comparisons of ASCEMBL asciminib and bosutinib outcomes against HMRN outcomes for dasatinib, nilotinib and bosutinib."
+  },
+  {
+   "heading": "The indirect treatment comparisons are appropriate but should be interpreted with caution",
+   "content": "The company acknowledged several limitations in the HMRN comparison, including its non-randomised nature, but considered the results supportive of the original MAIC based on clinical trial comparator data. The committee noted that the small number of people receiving ponatinib in HMRN prevented a ponatinib MAIC using those data. The ERG accepted that the trials selected for the company's MAIC analyses were probably the only ones permitting a robust MAIC. However, it remained concerned about differences between naive, unanchored and anchored TTD analyses and about inconsistent findings for TTD and major molecular response. The ERG considered these inconsistencies indicative that TTD was not an appropriate survival surrogate. For comparisons with other TKIs using HMRN data, it favoured the major molecular response MAIC. In its view, the HMRN MAIC analyses provided no clear evidence of a difference between asciminib and either dasatinib or nilotinib. The committee acknowledged uncertainty arising particularly from use of TTD, inclusion of only 1 study for each comparator and adjustment for a limited set of variables. It accepted the MAICs comparing asciminib with ponatinib, nilotinib and dasatinib as appropriate, while advising cautious interpretation."
+  },
+  {
+   "heading": "The surrogate survival model structure is most appropriate",
+   "content": "The company used a cumulative survival model to estimate survival from TTD because ASCEMBL survival findings were immature, as discussed in section 3.4. This approach fits parametric TTD curves to each treatment arm. It calculates total survival by adding treatment-specific TTD to a fixed survival period after treatment discontinuation that does not depend on treatment and includes fixed durations in accelerated and blast phases. The committee noted that this structure had informed NICE's appraisal of bosutinib for previously treated chronic myeloid leukaemia (TA401). During clarification, the ERG requested a response-based surrogate survival model, broadly following the model from NICE's appraisal of ponatinib for chronic myeloid leukaemia and acute lymphoblastic leukaemia (TA451). This alternative models progression-free survival duration using cytogenic and haematological response. People are assigned to response categories and follow response-specific progression-free survival curves derived from patient-level data digitised from TA451. The ERG questioned using TTD as a survival surrogate in the cumulative model. Treatment decisions affecting TTD can be subjective, weakening comparisons between trials, and evidence linking TTD with survival outcomes was lacking. The ERG therefore considered TTD a confounded clinical endpoint and less suitable for modelling. The company said a clinician had validated TTD as a survival surrogate. It argued that continuing treatment indicates both tolerability and disease response. Clinical experts agreed with that reasoning but noted that earlier CML survival surrogates had been cytogenic or molecular response; they considered either modelling approach reasonable. The ERG preferred cytogenic or molecular response, following TA451, because literature supported that approach and these responses had clearer clinical value than TTD. It also identified a limitation: the progression-free survival curves used to estimate overall survival came from a second-line population and might overestimate outcomes at third line. The committee recognised that the nature of CML meant there were currently no direct trial data establishing a survival benefit for asciminib, making surrogate estimation necessary. It acknowledged limitations in both approaches but found reassurance in their broadly similar cost-effectiveness results. It judged response-based estimation using cytogenic or molecular response more clinically appropriate and less subjective than TTD, and preferred the surrogate survival model for decision making."
+  },
+  {
+   "heading": "Survival for 10.1 years after stopping treatment is clinically plausible",
+   "content": "The company's preferred cumulative survival model, discussed in section 3.7, assumes a fixed period of survival after treatment cessation that is independent of treatment. Initially, the company used 7 years, drawing on mean overall survival estimates from TA401. The ERG favoured a longer period because those estimates concerned people who had neither a stem cell transplant nor further TKIs after discontinuing imatinib. It also considered the subsequent treatments in TA401 unrepresentative of current NHS practice. In view of pathway changes and improvements in care, it regarded 7 years after treatment cessation as pessimistic. The ERG noted that mean survival in HMRN was likely to exceed 7 years and that median survival in PACE, a single-arm, phase 2 ponatinib trial, was likely to exceed 5 years. It proposed an alternative post-treatment survival assumption of 10.1 years. This scenario extrapolated PACE evidence using mean overall survival of 167 months and mean TTD of 46.3 months. Subtracting mean TTD from mean overall survival gave 120.7 months (10.1 years) after discontinuation. Clinical experts agreed that 10.1 years was reasonable. The committee emphasised that this assumption applied only to the company's cumulative survival model and considered 10.1 years of survival after treatment cessation clinically plausible within that model."
+  },
+  {
+   "heading": "Asciminib does not meet the end of life criteria",
+   "content": "The committee assessed asciminib against NICE's guide to the methods of technology appraisal advice for life-extending treatments in people with short life expectancy. Estimated life expectancy for chronic-phase Philadelphia chromosome-positive CML after 2 or more TKIs without a T315I mutation is substantially greater than 2 years. Evidence of a survival benefit is also uncertain. The committee therefore determined that asciminib did not satisfy the end of life criteria."
+  },
+  {
+   "heading": "The company's updated base case reflects the committee's preferred assumptions except for the model structure",
+   "content": "The company's base case used cumulative survival modelling, whereas the committee preferred the surrogate survival model based on cytogenic or molecular response. Apart from model structure, discussed in section 3.7, the updated company base case matched the committee's preferred assumptions. These were to exclude retreatment with the same drug, extrapolate TTD with a log-logistic curve, use Niederwieser (2021) for stem cell transplant survival outcomes, and adjust utilities for age multiplicatively. The ponatinib comparator assumptions reduced dosing to a 15-mg dose for people with a major cytogenic response and halved the cost. People in chronic phase without a major cytogenic response, and everyone whose disease had progressed to accelerated or blast phase, were assumed to receive the higher 45-mg or 30-mg dose. Every assumed dose reduction took place at 12 months."
+  },
+  {
+   "heading": "An acceptable ICER would be within the range normally considered a cost-effective use of NHS resources",
+   "content": "NICE's guide to the methods of technology appraisal states that when the most plausible incremental cost-effectiveness ratio (ICER) exceeds £20,000 per quality-adjusted life year (QALY) gained, decisions about acceptable NHS resource use take account of uncertainty around the ICER. Greater uncertainty leads the committee to exercise greater caution about recommending a technology. Although its preferred assumptions otherwise agreed with the company's base case, the committee favoured another model structure. It recognised structural uncertainty but was reassured that the 2 model structures produced broadly similar cost-effectiveness findings. It therefore considered an acceptable asciminib ICER to lie between £20,000 and £30,000 per QALY gained."
+  },
+  {
+   "heading": "The ICERs are below £30,000 per QALY gained for asciminib compared with bosutinib, nilotinib and dasatinib",
+   "content": "Confidential discounts apply to asciminib, bosutinib, nilotinib and dasatinib, so the exact ICERs cannot be disclosed. With those discounts, the company's base case produced ICERs below £30,000 per QALY gained in all 3 comparisons. Applying the committee's preferred model structure and all confidential discounts also produced ICERs below £30,000 per QALY gained in all 3 comparisons. Scenario analyses changing comparator effectiveness likewise kept every ICER below £30,000 per QALY gained. The committee concluded that asciminib was cost effective relative to bosutinib, nilotinib and dasatinib."
+  },
+  {
+   "heading": "Asciminib is cost saving compared with ponatinib",
+   "content": "With confidential discounts included, the company's base case estimated lower overall treatment costs and a small QALY loss for asciminib relative to ponatinib. When a technology is both less effective and less costly, the usual rule of accepting ICERs below a threshold is reversed: higher ICERs indicate greater cost effectiveness. Under the committee's preferred analysis, including all confidential discounts, asciminib continued to yield savings per QALY lost, with an ICER above £30,000 saved per QALY lost. The committee concluded that asciminib was both cost saving and cost effective compared with ponatinib."
+  },
+  {
+   "heading": "Other factors",
+   "content": "The appraisal identified no issues concerning equality or social value judgements."
+  },
+  {
+   "heading": "Asciminib is recommended for routine commissioning",
+   "content": "Using the committee's preferred assumptions from section 3.10 and all commercial arrangements produced an ICER below £30,000 per QALY gained for each comparison of asciminib with bosutinib, nilotinib and dasatinib. Against ponatinib, asciminib generated sufficiently high savings per QALY lost. The exact ICERs remain confidential. The committee acknowledged uncertainty about model structure but was reassured by the broadly similar cost-effectiveness findings from the 2 model structures, as discussed in section 3.7. It concluded that, with the commercial arrangement discount, the most plausible ICERs fell within NICE's normally acceptable range for NHS resource use. It consequently recommended asciminib as an option for adults with chronic-phase Philadelphia chromosome-positive CML after 2 or more TKIs who do not have a T315I mutation."
+  },
+  {
+   "heading": "4 Implementation",
+   "content": "Section 7 of the National Institute for Health and Care Excellence (Constitution and Functions) and the Health and Social Care Information Centre (Functions) Regulations 2013 requires clinical commissioning groups, NHS England and local authorities exercising public health functions to implement the appraisal recommendations within 3 months of publication. Because asciminib had been supplied through the early access to medicines scheme, NHS England and commissioning groups agreed to fund implementation 30 days after publication. Chapter 2 of Appraisal and funding of cancer drugs from July 2016 (including the new Cancer Drugs Fund) – A new deal for patients, taxpayers and industry provides for interim funding from the overall Cancer Drugs Fund budget for drugs with a draft routine-commissioning recommendation. Funding starts at marketing authorisation or publication of positive draft guidance, whichever occurs later. It ends 90 days after positive final guidance, or 30 days for drugs designated under an early access to medicines scheme or receiving fast track appraisal, when routine commissioning budgets take over. In England, asciminib will be supplied through a post- early access to medicines scheme (EAMS+) arrangement at registered sites until commercial stock becomes available. Interim Cancer Drugs Fund funding will then begin for all eligible patients before transition to routine commissioning. The NHS England and NHS Improvement Cancer Drugs Fund list gives current information on cancer treatments recommended by NICE since 2016, including marketing authorisation and UK launch status. Welsh ministers' directions generally require the NHS in Wales to provide funding and resources for technologies recommended in NICE technology appraisals within 2 months of first publication of the final appraisal document. A NICE recommendation of a treatment as an option obliges the NHS to ensure access within the applicable implementation period. Accordingly, when a patient has chronic-phase Philadelphia chromosome-positive CML after 2 or more TKIs without a T315I mutation and their responsible doctor considers asciminib appropriate, it should be accessible in accordance with NICE's recommendations."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

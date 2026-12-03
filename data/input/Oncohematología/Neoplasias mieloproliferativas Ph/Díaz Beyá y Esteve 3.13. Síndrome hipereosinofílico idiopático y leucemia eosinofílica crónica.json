@@ -1,0 +1,2516 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": null,
+  "organization": null,
+  "doi": null,
+  "authors": [
+   {
+    "name": "M. Díaz-Beyá",
+    "role": null,
+    "affiliation": null
+   },
+   {
+    "name": "J. Esteve",
+    "role": null,
+    "affiliation": null
+   }
+  ],
+  "year": null,
+  "version": null,
+  "language": "es",
+  "audience": "clinician",
+  "specialty": "Hematología",
+  "jurisdiction": null,
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "El documento aborda la definición, las manifestaciones clínicas y la evaluación diagnóstica del síndrome hipereosinofílico, la leucemia eosinofílica crónica y las neoplasias con eosinofilia asociadas a alteraciones moleculares específicas. Describe el diagnóstico diferencial y las opciones terapéuticas de primera y segunda línea, seleccionadas según el subtipo y orientadas a prevenir y controlar el daño orgánico. También revisa los factores pronósticos y la posible evolución a leucemia aguda o linfoma T.",
+  "scope": {
+   "conditions_covered": [],
+   "care_settings": [],
+   "target_population": [],
+   "therapeutic_areas": []
+  },
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Síndrome hipereosinofílico (SHE)",
+   "Hipereosinofilia idiopática (hipereosinofilia de significado incierto)",
+   "Leucemia eosinofílica crónica (LEC-NOS)",
+   "Neoplasias mieloides/linfoides con eosinofilia y gen de fusión con tirosín quinasa",
+   "NMP asociado a reordenamiento PDGFR",
+   "NMP/leucemia aguda asociada a reordenamiento FGFR1 (neoplasia mieloproliferativa 8p11)",
+   "NMP con reordenamiento JAK2",
+   "NMP con reordenamiento FLT3",
+   "ETV6::ABL1: NMP y /o Leucemia/linfoma linfoblástico T con eosinofilia o sarcoma mieloide",
+   "Otros genes de fusión con TK: ETV6::FGFR2, ETV6::LYN, ETV6::NTRK3, RANBP2::ALK, BCR::RET, FGFR1OP::RET",
+   "Síndrome hipereosinofílico Variante linfocítica (SHE-L)"
+  ],
+  "care_settings": [],
+  "target_population": [
+   "Personas con eosinofilia persistente sin causa aparente",
+   "Pacientes con SHE, SHE-L o LEC",
+   "Pacientes con MLN-TK"
+  ],
+  "therapeutic_areas": [
+   "Imatinib",
+   "Pemigatinib",
+   "Prednisona",
+   "Hidroxiurea",
+   "Quimioterapia tipo LLA/LMA",
+   "Interferón alfa",
+   "Peginterferón alfa 2a (Pegasys®)",
+   "Mepolizumab",
+   "AloTPH",
+   "CsA",
+   "Ruxolitinib",
+   "inhibidores de FLT3",
+   "Nilotinib",
+   "Dasatinib",
+   "Alemtuzumab",
+   "Benralizumab",
+   "Reslizumab"
+  ]
+ },
+ "safety": {
+  "toxicities": [],
+  "prophylaxis": [
+   {
+    "type": null,
+    "recommendation": "Extremar la precaución con imatinib cuando exista afección cardíaca o elevación de troponina y añadir prednisona durante 7 – 10 días.",
+    "target_population": "Pacientes tratados con imatinib que presentan afección cardíaca o aumento de troponina.",
+    "duration": "7 – 10 días"
+   },
+   {
+    "type": null,
+    "recommendation": "Excluir infección por Strongyloides antes del tratamiento con Prednisona para prevenir la hiperinfección y la enfermedad diseminada.",
+    "target_population": "Pacientes con SHE o SHE-L que vayan a recibir Prednisona.",
+    "duration": null
+   }
+  ],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "Strongyloides stercoralis",
+    "prevention": "Descartar la infección antes de administrar Prednisona para prevenir la hiperinfección y la enfermedad diseminada.",
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "Toxocara canis",
+    "prevention": null,
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "filariasis",
+    "prevention": null,
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "VEB",
+    "prevention": null,
+    "management": null
+   }
+  ]
+ },
+ "therapies_index": [
+  {
+   "name": "Imatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Indicado en variantes con reordenamiento PDGFRα y PDGFRβ.",
+    "Se describen respuestas anecdóticas sin estos marcadores, en casos con c-kit M541L.",
+    "Las formas asociadas a reordenamiento FGFR1 no responden a imatinib."
+   ],
+   "administration": "Dosis de 100 – 400 mg/día VO, con respuesta rápida en ≈ 1 mes. En reordenamientos PDGFRβ se emplean dosis mayores, de 400 mg/día. Mantener 100 mg/día hasta alcanzar RC molecular; una vez conseguida, administrar mantenimiento de 100 mg/semana. En pacientes con afección cardíaca o aumento de troponina, extremar la precaución y añadir prednisona durante 7 – 10 días.",
+   "key_toxicities": [],
+   "monitoring": [
+    "La RC molecular determina el paso a la pauta de mantenimiento.",
+    "Precaución ante afección cardíaca o aumento de troponina."
+   ],
+   "pathway_refs": [
+    "path_01",
+    "path_02",
+    "path_03"
+   ]
+  },
+  {
+   "name": "Pemigatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "TKi.",
+   "approved_indications": [
+    "Tratamiento en fase de ensayo con actividad marcada en MLN-TK asociados a reordenamiento FGFR1."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_08"
+   ]
+  },
+  {
+   "name": "Prednisona",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Tratamiento de elección para SHE y SHE-L.",
+    "Asociación con imatinib en pacientes con afección cardíaca o aumento de troponina.",
+    "Puede asociarse a Hidroxiurea, especialmente en LEC o SHE con respuesta subóptima a PDN o necesidad de >10 mg de PDN."
+   ],
+   "administration": "Comenzar con 1 mg/kg y reducir progresivamente hasta un mantenimiento de 10 – 30 mg. Cuando se añade a imatinib por afección cardíaca o aumento de troponina, administrarla durante 7 – 10 días.",
+   "key_toxicities": [
+    "Riesgo de síndrome de hiperinfección y enfermedad diseminada en presencia de infección por Strongyloides."
+   ],
+   "monitoring": [
+    "Descartar infección por Strongyloides antes del tratamiento."
+   ],
+   "pathway_refs": [
+    "path_04",
+    "path_05"
+   ]
+  },
+  {
+   "name": "Hidroxiurea",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Uso en monoterapia o junto con PDN, especialmente en pacientes con LEC o SHE cuya respuesta a PDN sea subóptima o que requieran >10 mg de PDN."
+   ],
+   "administration": "Administrar 0,5 – 1,5 g/día, ajustando según la tolerancia hematológica.",
+   "key_toxicities": [],
+   "monitoring": [
+    "Valorar la tolerancia hematológica para ajustar la dosis."
+   ],
+   "pathway_refs": [
+    "path_06",
+    "path_07"
+   ]
+  },
+  {
+   "name": "Quimioterapia tipo LLA/LMA",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Considerar quimioterapia intensiva en MLN-TK con crisis blástica, incluida la asociada a reordenamiento FGFR1, adaptada al fenotipo de la proliferación blástica, como LLA-T o LMA."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "Interferón alfa",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Alternativa de segunda línea para SHE, LEC y SHE-L refractarios o con respuesta subóptima."
+   ],
+   "administration": "Iniciar con 1 – 1,5 mU/ día tres veces a la semana y aumentar gradualmente hasta alcanzar el objetivo. La dosis de mantenimiento es de 3 mU entre 3 y 5 días/semana.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10",
+    "path_11",
+    "path_12"
+   ]
+  },
+  {
+   "name": "Peginterferón alfa 2a (Pegasys®)",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Alternativa al interferón alfa en segunda línea."
+   ],
+   "administration": "Comenzar con 90 mcg/sc/semana y ajustar de forma progresiva.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10",
+    "path_11",
+    "path_12"
+   ]
+  },
+  {
+   "name": "Mepolizumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Ac dirigido contra IL-5.",
+   "approved_indications": [
+    "Alternativa eficaz de segunda línea en SHE y SHE-L refractarios a prednisona o que requieren dosis altas de prednisona."
+   ],
+   "administration": "Administrar 750 mg IV cada 28 días, con posibilidad de reducir posteriormente la dosis.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10",
+    "path_11"
+   ]
+  },
+  {
+   "name": "AloTPH",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Indicación excepcional en casos con reordenamiento FGFR1, FLT3 o LEC con características clínico-hematológicas de mal pronóstico, como blastosis medular o anomalías citogenéticas de alto riesgo.",
+    "Uso excepcional en SHE refractario o intolerante a medicación convencional o experimental cuando aparece daño orgánico progresivo."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_17",
+    "path_18",
+    "path_19"
+   ]
+  },
+  {
+   "name": "CsA",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Opción de segunda línea en pacientes córticorresistentes o dependientes de dosis altas."
+   ],
+   "administration": "Emplear dosis bajas de 100 mg/día.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_13"
+   ]
+  },
+  {
+   "name": "Ruxolitinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibe JAK1/2.",
+   "approved_indications": [
+    "Se describen respuestas en algún caso con reordenamiento PCM1-JAK2."
+   ],
+   "administration": "10 – 20 mg c/12 h.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_14"
+   ]
+  },
+  {
+   "name": "inhibidores de FLT3",
+   "type": "other",
+   "components": [],
+   "mechanism": "Inhibición de FLT3.",
+   "approved_indications": [
+    "Opción para casos con alteraciones FLT3, con o sin QMT o TPH."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_15"
+   ]
+  },
+  {
+   "name": "Nilotinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "En reordenamientos de ETV6-ABL1 parece tener mayor actividad que imatinib."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_16"
+   ]
+  },
+  {
+   "name": "Dasatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "En reordenamientos de ETV6-ABL1 parece tener mayor actividad que imatinib."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_16"
+   ]
+  },
+  {
+   "name": "Alemtuzumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Dirigido contra CD-52.",
+   "approved_indications": [
+    "Opción en casos de SHE refractario."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10"
+   ]
+  },
+  {
+   "name": "Benralizumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Actividad anti-IL5.",
+   "approved_indications": [
+    "Se menciona como tratamiento en estudio."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_20"
+   ]
+  },
+  {
+   "name": "Reslizumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Actividad anti-IL5.",
+   "approved_indications": [
+    "Se menciona como tratamiento en estudio."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_20"
+   ]
+  },
+  {
+   "name": "L-triptófano",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [
+    "Síndrome de eosinofilia-mialgia."
+   ],
+   "monitoring": [],
+   "pathway_refs": []
+  }
+ ],
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Para diagnosticar SHE, excluir marcadores citogenéticos o moleculares de clonalidad, una clona linfocitaria T anómala compatible con la variante linfocítica y otras neoplasias mieloides que puedan acompañarse de eosinofilia, incluidas NMP, SMD, LMA y LEC-NOS.",
+   "context": "Evaluación de una hipereosinofilia sin causa desencadenante conocida y con alteraciones orgánicas atribuibles a infiltración eosinofílica.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "El SHE se establece mediante un diagnóstico de exclusión.",
+   "condition": "SHE",
+   "source_heading": "2. Entidades específicas",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Para establecer el diagnóstico de LEC-NOS, excluir los reordenamientos BCR::ABL, PDGFR, FGFR1, JAK2, FLT3 y ETV6::ABL1, así como otros SMP, SMD, SMD/SMP, SMPc, LA y Mastocitosis.",
+   "context": "Eosinofilia >1,5 x109/L con incremento de blastos en MO (6 – 19%) y/o SP (≥2%) o demostración citogenética o molecular de clonalidad. La relación de exclusiones del documento menciona PDGFR en dos posiciones sin diferenciar su denominación.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "Leucemia eosinofílica crónica (LEC-NOS)",
+   "source_heading": "2. Entidades específicas",
+   "condition_ref": "cond_04"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Tener presente que algunos pacientes precisan tratamiento antes de más de 6 meses de evolución para limitar el daño orgánico y que este puede aparecer con cifras inferiores al umbral de >1,5 x109.",
+   "context": "Aplicación de los límites de duración y magnitud de la eosinofilia utilizados para definir SHE.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Ambos límites se consideran arbitrarios.",
+   "condition": "SHE",
+   "source_heading": "2. Entidades específicas",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "El estudio del reordenamiento FIP1L1/PDGR requiere FISH o análisis molecular mediante RT-PCR; FISH permite investigar la deleción de CHIC2.",
+   "context": "Evaluación citogenética y molecular de la eosinofilia.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Este reordenamiento procede de una deleción submicroscópica.",
+   "condition": null,
+   "source_heading": "4. Hallazgos de laboratorio y exámenes complementarios",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Interpretar con cautela las mutaciones identificadas mediante NGS, sin atribuirles automáticamente una relación patogénica con la neoplasia eosinofílica.",
+   "context": "Valoración molecular de pacientes con SHE.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "La relación patogénica de algunas mutaciones es incierta, como puede suceder con CHIP.",
+   "condition": "SHE",
+   "source_heading": "4. Hallazgos de laboratorio y exámenes complementarios",
+   "condition_ref": "cond_02"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Aunque no existe consenso, en general se recomienda mantener los eosinófilos < 1 – 1,5 x109/L y seleccionar el tratamiento según el subtipo de enfermedad.",
+   "context": "Objetivo general del tratamiento de las entidades eosinofílicas descritas.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Se pretende evitar y controlar el daño orgánico.",
+   "condition": null,
+   "source_heading": "8.1. Objetivo",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Utilizar Imatinib en las variantes con reordenamiento PDGFRα y PDGFRβ, con dosis de 100 – 400 mg/día VO; en los casos con reordenamiento PDGFRβ se indican dosis de 400 mg/día. Mantener 100 mg/día hasta RC molecular y, una vez alcanzada, emplear mantenimiento de 100 mg/semana.",
+   "context": "Tratamiento de primera línea de las variantes con estos reordenamientos.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Estas variantes presentan sensibilidad a imatinib.",
+   "condition": null,
+   "source_heading": "8.2. De primera línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Extremar la precaución con Imatinib cuando exista afección cardíaca o elevación de troponina y asociar prednisona durante 7 – 10 días.",
+   "context": "Pacientes que reciben Imatinib y presentan afección cardíaca o aumento de troponina.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "8.2. De primera línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Emplear Prednisona como tratamiento de elección del SHE y SHE-L, comenzando con 1 mg/kg y reduciendo progresivamente hasta una pauta de mantenimiento de 10 – 30 mg.",
+   "context": "Tratamiento de primera línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "8.2. De primera línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "Descartar infección por Strongyloides en el contexto del tratamiento con Prednisona.",
+   "context": "Pacientes con SHE o SHE-L tratados con Prednisona.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Se busca prevenir la hiperinfección y la enfermedad diseminada.",
+   "condition": null,
+   "source_heading": "8.2. De primera línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "Utilizar Hidroxiurea sola o combinada con PDN, especialmente en LEC o SHE con respuesta subóptima a PDN o necesidad de >10 mg de PDN. Administrar 0,5 – 1,5 g/día según la tolerancia hematológica.",
+   "context": "Opciones incluidas en el tratamiento de primera línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "8.2. De primera línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "En MLN-TK con crisis blástica, considerar quimioterapia intensiva ajustada al fenotipo de la proliferación blástica, como LLA-T o LMA.",
+   "context": "Incluye las crisis blásticas en pacientes con reordenamiento FGFR1.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "MLN-TK",
+   "source_heading": "8.2. De primera línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Considerar Interferón alfa como alternativa en SHE, LEC y SHE-L refractarios o con respuesta subóptima. Iniciar con 1 – 1,5 mU/ día tres veces a la semana e incrementar progresivamente hasta lograr el objetivo, con mantenimiento de 3 mU entre 3 y 5 días/semana.",
+   "context": "Tratamiento de segunda línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "8.3 De segunda línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Como alternativa al interferón alfa, iniciar Peginterferón alfa 2a (Pegasys®) con 90 mcg/sc/semana y ajustar la dosis de forma progresiva.",
+   "context": "Tratamiento de segunda línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "8.3 De segunda línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Mepolizumab constituye una alternativa eficaz para SHE y SHE-L refractarios a prednisona o que requieran dosis altas de prednisona. Administrar 750 mg IV cada 28 días, con posibilidad de reducir posteriormente estas dosis.",
+   "context": "Tratamiento de segunda línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "8.3 De segunda línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Reservar AloTPH para situaciones excepcionales con reordenamiento FGFR1, FLT3 o LEC con características clínico-hematológicas desfavorables, como blastosis medular o anomalías citogenéticas de alto riesgo. También puede indicarse excepcionalmente en SHE con daño orgánico progresivo y refractariedad o intolerancia a tratamientos convencionales o experimentales.",
+   "context": "Tratamiento de segunda línea en situaciones seleccionadas de mal pronóstico o enfermedad refractaria.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "8.3 De segunda línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "CsA a dosis bajas de 100 mg/día es una opción para pacientes córticorresistentes o dependientes de dosis altas.",
+   "context": "Tratamiento de segunda línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "8.3 De segunda línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Para los casos con alteraciones FLT3, se contemplan inhibidores de FLT3 (+/- QMT o TPH).",
+   "context": "Otras opciones de segunda línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "8.3 De segunda línea",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Alemtuzumab se contempla entre las opciones para casos refractarios de SHE.",
+   "context": "Otras opciones de segunda línea.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "SHE",
+   "source_heading": "8.3 De segunda línea",
+   "condition_ref": "cond_02"
+  }
+ ],
+ "special_populations": [],
+ "keywords": {
+  "from_document": []
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "Neoplasias mieloides/linfoides con eosinofilia y gen de fusión con tirosín quinasa",
+   "setting": "first_line",
+   "patient_population": "Pacientes con reordenamiento PDGFRα.",
+   "biomarker_condition": "Reordenamiento PDGFRα",
+   "decision_rules": [
+    "Seleccionar el tratamiento según el subtipo molecular para prevenir y controlar la lesión orgánica.",
+    "Aunque no existe consenso, se recomienda en general mantener los eosinófilos < 1 – 1,5 x109/L.",
+    "Mantener imatinib a 100 mg/día hasta alcanzar RC molecular; después, pasar a mantenimiento."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Imatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Indicado para las variantes con reordenamiento PDGFRα, con dosis bajas de 100 – 400 mg/día VO.",
+     "key_outcomes": "La respuesta suele ser rápida, en ≈ 1 mes.",
+     "duration_cycles": "Continuar con 100 mg/día hasta RC molecular."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Extremar la precaución ante afección cardíaca o aumento de troponina y asociar prednisona durante 7 – 10 días."
+   ],
+   "special_considerations": "Se describen respuestas anecdóticas a imatinib sin los reordenamientos indicados, en casos con c-kit M541L. También se han comunicado mutaciones de PDGFR sin reordenamiento sensibles a imatinib. Pueden aparecer de forma anecdótica mutaciones de resistencia, como T647I, S601P y L629P.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "Neoplasias mieloides/linfoides con eosinofilia y gen de fusión con tirosín quinasa",
+   "setting": "first_line",
+   "patient_population": "Pacientes con reordenamiento PDGFRβ.",
+   "biomarker_condition": "Reordenamiento PDGFRβ",
+   "decision_rules": [
+    "En esta variante se emplean dosis mayores de imatinib, de 400 mg/día.",
+    "La guía indica continuar posteriormente con 100 mg/día hasta RC molecular y utilizar mantenimiento tras alcanzarla."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Imatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Tratamiento indicado para el reordenamiento PDGFRβ, con 400 mg/día VO.",
+     "key_outcomes": "La guía describe una respuesta rápida a imatinib, en ≈ 1 mes, en las variantes con reordenamiento PDGFRα y PDGFRβ.",
+     "duration_cycles": "Continuar con 100 mg/día hasta RC molecular."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Ante afección cardíaca o aumento de troponina, administrar con precaución y asociar prednisona durante 7 – 10 días."
+   ],
+   "special_considerations": "Se han descrito casos anecdóticos de resistencia a imatinib por mutaciones como T647I, S601P y L629P.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "Neoplasias mieloides/linfoides con eosinofilia y gen de fusión con tirosín quinasa",
+   "setting": "maintenance",
+   "patient_population": "Pacientes que han alcanzado RC molecular con imatinib.",
+   "biomarker_condition": "Reordenamiento PDGFRα o PDGFRβ",
+   "decision_rules": [
+    "Tras obtener RC molecular, utilizar la pauta de mantenimiento de imatinib."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Imatinib",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Pauta de mantenimiento de 100 mg/semana en pacientes en RC molecular.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Como resultado global del tratamiento con imatinib, y no específicamente del mantenimiento, la guía cita una serie de 148 pacientes con supervivencia global a los 10 años de 89%.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "SHE",
+   "setting": "first_line",
+   "patient_population": "Pacientes con SHE.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Utilizar Prednisona como tratamiento de elección.",
+    "Reducir progresivamente la dosis inicial hasta alcanzar una pauta de mantenimiento.",
+    "El objetivo es prevenir y controlar la lesión orgánica; aunque no existe consenso, en general se recomienda mantener los eosinófilos < 1 – 1,5 x109/L.",
+    "Los umbrales diagnósticos son arbitrarios: puede haber lesión orgánica con eosinófilos inferiores a >1,5 x109/L y algunos pacientes requieren tratamiento antes de más de 6 meses para limitar el daño."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Prednisona",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Tratamiento de elección, con dosis inicial de 1 mg/kg y descenso gradual hasta mantenimiento de 10 – 30 mg.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Excluir infección por Strongyloides antes del tratamiento para prevenir hiperinfección y enfermedad diseminada."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "SHE-L",
+   "setting": "first_line",
+   "patient_population": "Pacientes con SHE-L.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Elegir Prednisona como tratamiento inicial.",
+    "Disminuir progresivamente la dosis hasta la pauta de mantenimiento.",
+    "Prevenir y controlar la lesión orgánica; sin consenso establecido, la guía recomienda en general mantener los eosinófilos < 1 – 1,5 x109/L."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Prednisona",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Tratamiento de elección a una dosis inicial de 1 mg/kg, con reducción gradual hasta mantenimiento de 10 – 30 mg.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Descartar infección por Strongyloides para evitar hiperinfección y enfermedad diseminada."
+   ],
+   "special_considerations": null,
+   "condition_ref": "cond_12"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "LEC",
+   "setting": "first_line",
+   "patient_population": "Especialmente pacientes con respuesta subóptima a PDN o que precisan >10 mg de PDN.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Utilizar Hidroxiurea sola o combinada con PDN, especialmente si la respuesta a PDN es insuficiente o se necesitan >10 mg de PDN.",
+    "Ajustar la dosis a la tolerancia hematológica."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Hidroxiurea",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Indicada como monoterapia o asociada a PDN, a dosis de 0,5 – 1,5 g/día según tolerancia hematológica.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "El propósito general es prevenir y controlar la lesión orgánica; sin consenso, se recomienda habitualmente mantener los eosinófilos < 1 – 1,5 x109/L.",
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "SHE",
+   "setting": "first_line",
+   "patient_population": "Especialmente pacientes con respuesta subóptima a PDN o necesidad de >10 mg de PDN.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Hidroxiurea está indicada en monoterapia o asociada a PDN, especialmente ante respuesta subóptima o necesidad de >10 mg de PDN.",
+    "Adecuar la dosis a la tolerancia hematológica."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Hidroxiurea",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Tratamiento indicado, solo o junto con PDN, a dosis de 0,5 – 1,5 g/día.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "La guía incluye esta opción entre los tratamientos de primera línea, aunque destaca su empleo ante respuesta subóptima a PDN o necesidad de dosis superiores a >10 mg.",
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "MLN-TK",
+   "setting": "first_line",
+   "patient_population": "Pacientes con MLN-TK asociado a reordenamiento FGFR1.",
+   "biomarker_condition": "Reordenamiento FGFR1",
+   "decision_rules": [],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Pemigatinib",
+     "evidence_level": null,
+     "summary": "TKi en fase de ensayo con actividad marcada en MLN-TK asociado a reordenamiento FGFR1.",
+     "conditions_for_use": "Opción en investigación para pacientes con reordenamiento FGFR1."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "La guía presenta Pemigatinib en el apartado de primera línea como tratamiento en ensayo. Para la NMP/leucemia aguda asociada a reordenamiento FGFR1 describe ausencia de respuesta a imatinib.",
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "MLN-TK",
+   "setting": "first_line",
+   "patient_population": "Pacientes con crisis blástica, de fenotipo LLA-T o LMA, incluidos casos con reordenamiento FGFR1.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Ante una crisis blástica, considerar quimioterapia intensiva seleccionada según el fenotipo de la proliferación, como LLA-T o LMA."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Quimioterapia tipo LLA/LMA",
+     "evidence_level": null,
+     "recommendation_grade": null,
+     "summary": "Considerar tratamiento quimioterápico intensivo ajustado al fenotipo blástico en las crisis de MLN-TK.",
+     "key_outcomes": null,
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "SHE",
+   "setting": "second_line",
+   "patient_population": "Pacientes refractarios, con respuesta subóptima o que necesitan dosis altas de prednisona, según la opción elegida.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Interferón alfa constituye una alternativa ante refractariedad o respuesta subóptima.",
+    "Mepolizumab es una alternativa eficaz cuando existe refractariedad a prednisona o necesidad de dosis altas.",
+    "Alemtuzumab se menciona para casos refractarios."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Interferón alfa",
+     "evidence_level": null,
+     "summary": "Comenzar con 1 – 1,5 mU/ día tres veces a la semana y aumentar gradualmente hasta lograr el objetivo; la pauta de mantenimiento es de 3 mU entre 3 y 5 días/semana.",
+     "conditions_for_use": "SHE refractario o con respuesta subóptima."
+    },
+    {
+     "name": "Peginterferón alfa 2a (Pegasys®)",
+     "evidence_level": null,
+     "summary": "Alternativa al interferón alfa, con inicio a 90 mcg/sc/semana y ajuste progresivo.",
+     "conditions_for_use": "Como alternativa al interferón alfa."
+    },
+    {
+     "name": "Mepolizumab",
+     "evidence_level": null,
+     "summary": "Ac anti-IL-5 utilizado a 750 mg IV cada 28 días, con posibilidad de reducir posteriormente la dosis. La guía comunica respuesta en 84% de los enfermos tratados.",
+     "conditions_for_use": "Refractariedad a prednisona o necesidad de dosis altas de prednisona."
+    },
+    {
+     "name": "Alemtuzumab",
+     "evidence_level": null,
+     "summary": "antiCD-52 mencionado como opción para SHE refractario.",
+     "conditions_for_use": "SHE refractario."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "SHE-L",
+   "setting": "second_line",
+   "patient_population": "Pacientes refractarios, con respuesta subóptima o que precisan dosis altas de prednisona, según el tratamiento.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Utilizar Interferón alfa como alternativa en casos refractarios o con respuesta subóptima.",
+    "Mepolizumab es una alternativa eficaz frente a refractariedad a prednisona o dependencia de dosis altas."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Interferón alfa",
+     "evidence_level": null,
+     "summary": "Iniciar con 1 – 1,5 mU/ día tres veces a la semana y aumentar progresivamente hasta el objetivo; mantenimiento con 3 mU entre 3 y 5 días/semana.",
+     "conditions_for_use": "SHE-L refractario o con respuesta subóptima."
+    },
+    {
+     "name": "Peginterferón alfa 2a (Pegasys®)",
+     "evidence_level": null,
+     "summary": "Alternativa al interferón alfa; comenzar con 90 mcg/sc/semana y ajustar de forma progresiva.",
+     "conditions_for_use": "Como alternativa al interferón alfa."
+    },
+    {
+     "name": "Mepolizumab",
+     "evidence_level": null,
+     "summary": "Ac anti-IL-5 a 750 mg IV cada 28 días, con posibilidad de reducción posterior. Para su uso en SHE y SHE-L, la guía describe una proporción elevada de respuestas, de 84%, sin diferenciar resultados entre ambas entidades.",
+     "conditions_for_use": "SHE-L refractario a prednisona o que precisa dosis altas de prednisona."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_12"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "LEC",
+   "setting": "second_line",
+   "patient_population": "Pacientes refractarios o con respuesta subóptima.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Emplear Interferón alfa como alternativa ante refractariedad o respuesta subóptima, con aumento gradual hasta alcanzar el objetivo."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Interferón alfa",
+     "evidence_level": null,
+     "summary": "Inicio con 1 – 1,5 mU/ día tres veces a la semana y escalada progresiva; mantenimiento con 3 mU entre 3 y 5 días/semana.",
+     "conditions_for_use": "LEC refractaria o con respuesta subóptima."
+    },
+    {
+     "name": "Peginterferón alfa 2a (Pegasys®)",
+     "evidence_level": null,
+     "summary": "Alternativa al interferón alfa, con dosis inicial de 90 mcg/sc/semana y ajuste progresivo.",
+     "conditions_for_use": "Como alternativa al interferón alfa."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_13",
+   "condition": null,
+   "setting": "second_line",
+   "patient_population": "Pacientes córticorresistentes o dependientes de dosis altas.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "CsA constituye una opción en pacientes con resistencia a corticoides o dependencia de dosis altas."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "CsA",
+     "evidence_level": null,
+     "summary": "Opción a dosis bajas de 100 mg/día.",
+     "conditions_for_use": "Córticorresistencia o dependencia de dosis altas."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_14",
+   "condition": "NMP con reordenamiento JAK2",
+   "setting": "second_line",
+   "patient_population": "Pacientes con reordenamiento PCM1-JAK2.",
+   "biomarker_condition": "PCM1-JAK2",
+   "decision_rules": [],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Ruxolitinib",
+     "evidence_level": null,
+     "summary": "Inhibidor de JAK1/2 utilizado a 10 – 20 mg c/12 h; se han descrito respuestas en algún caso con reordenamiento PCM1-JAK2.",
+     "conditions_for_use": "Reordenamiento PCM1-JAK2."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "La evidencia de respuesta que presenta la guía se limita a algún caso.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_15",
+   "condition": "NMP con reordenamiento FLT3",
+   "setting": "second_line",
+   "patient_population": "Pacientes con alteraciones FLT3.",
+   "biomarker_condition": "Alteraciones FLT3",
+   "decision_rules": [
+    "Se contemplan inhibidores de FLT3, con o sin QMT o TPH."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "inhibidores de FLT3",
+     "evidence_level": null,
+     "summary": "Opción para alteraciones FLT3, administrada sola o acompañada de QMT o TPH.",
+     "conditions_for_use": "Presencia de alteraciones FLT3."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_09"
+  },
+  {
+   "pathway_id": "path_16",
+   "condition": "ETV6::ABL1",
+   "setting": "second_line",
+   "patient_population": "Pacientes con reordenamientos ETV6-ABL1.",
+   "biomarker_condition": "ETV6-ABL1",
+   "decision_rules": [
+    "En los reordenamientos ETV6-ABL1, Nilotinib o Dasatinib parecen mostrar mayor actividad que imatinib."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Nilotinib",
+     "evidence_level": null,
+     "summary": "Parece más activo que imatinib en casos con reordenamiento ETV6-ABL1.",
+     "conditions_for_use": "Reordenamiento ETV6-ABL1."
+    },
+    {
+     "name": "Dasatinib",
+     "evidence_level": null,
+     "summary": "Parece más activo que imatinib en casos con reordenamiento ETV6-ABL1.",
+     "conditions_for_use": "Reordenamiento ETV6-ABL1."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "La comparación con imatinib se expresa como una actividad aparentemente mayor, no como superioridad establecida.",
+   "condition_ref": "cond_10"
+  },
+  {
+   "pathway_id": "path_17",
+   "condition": "MLN-TK",
+   "setting": "second_line",
+   "patient_population": "Casos con reordenamiento FGFR1 o FLT3.",
+   "biomarker_condition": "Reordenamiento FGFR1 o FLT3",
+   "decision_rules": [
+    "La indicación de AloTPH es excepcional en casos con reordenamiento FGFR1 o FLT3."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "AloTPH",
+     "evidence_level": null,
+     "summary": "Opción de indicación excepcional para casos con reordenamiento FGFR1 o FLT3.",
+     "conditions_for_use": "Selección excepcional de pacientes con estos reordenamientos."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": null
+  },
+  {
+   "pathway_id": "path_18",
+   "condition": "LEC",
+   "setting": "second_line",
+   "patient_population": "Pacientes con características clínico-hematológicas de mal pronóstico, como blastosis medular o anomalías citogenéticas de alto riesgo.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Reservar la indicación excepcional de AloTPH para casos con características clínico-hematológicas desfavorables."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "AloTPH",
+     "evidence_level": null,
+     "summary": "Tratamiento de indicación excepcional en LEC con rasgos de mal pronóstico.",
+     "conditions_for_use": "Características desfavorables como blastosis medular o anomalías citogenéticas de alto riesgo."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_04"
+  },
+  {
+   "pathway_id": "path_19",
+   "condition": "SHE",
+   "setting": "second_line",
+   "patient_population": "Pacientes refractarios o intolerantes a medicación convencional o experimental que desarrollan lesión orgánica progresiva.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Contemplar AloTPH solo de forma excepcional ante refractariedad o intolerancia a tratamientos convencionales o experimentales, junto con daño orgánico progresivo."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "AloTPH",
+     "evidence_level": null,
+     "summary": "Opción excepcional para SHE con daño orgánico progresivo y refractariedad o intolerancia a la medicación.",
+     "conditions_for_use": "Refractariedad o intolerancia a medicación convencional o experimental y progresión del daño orgánico."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_02"
+  },
+  {
+   "pathway_id": "path_20",
+   "condition": null,
+   "setting": "second_line",
+   "patient_population": null,
+   "biomarker_condition": null,
+   "decision_rules": [],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Benralizumab",
+     "evidence_level": null,
+     "summary": "La guía lo menciona entre otros anti-IL5 en estudio.",
+     "conditions_for_use": "Tratamiento en investigación."
+    },
+    {
+     "name": "Reslizumab",
+     "evidence_level": null,
+     "summary": "Se incluye entre otros anti-IL5 que se encuentran en estudio.",
+     "conditions_for_use": "Tratamiento en investigación."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Estas opciones se presentan como tratamientos en estudio, no como recomendaciones de uso establecido.",
+   "condition_ref": null
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "1. Concepto e incidencia",
+   "content": "La eosinofilia consiste en un recuento absoluto de eosinófilos en SP superior al límite normal, correspondiente a >0.5 x109/L. Su intensidad se clasifica de forma arbitraria como leve (>0,5 hasta 1,5 x109/L), moderada (1,5-5 x109/L) o severa (>5 x109/L). Se denomina hipereosinofilia a un recuento absoluto >1,5 x109/L. Tras excluir causas secundarias, la eosinofilia primaria comprende enfermedades de distinta etiología: algunas presentan un componente mieloproliferativo marcado y evidencias de clonalidad, mientras que otras se vinculan a expansiones clonales de linfocitos T, correspondientes a la variante linfocítica. La clasificación de la OMS (2022) distribuye las variantes mieloproliferativas en dos categorías según exista o no un gen de fusión que incorpore una tirosínquinasa. La primera corresponde a las neoplasias mieloproliferativas e incluye la leucemia eosinofílica crónica no especificada de otra manera (LECNOS). La segunda comprende las neoplasias mieloides/linfoides con eosinofilia y gen de fusión con tirosín quinasa (myeloid/lymphoid neoplasms with eosinophilia and tyrosine kinase gene fusions, MLN-TK). Esta categoría incluye reordenamientos de PDGFR (platelet-derived growth factor receptor) α y β y de FGFR1 (fibroblast growth factor receptor-1); con menor frecuencia, de JAK2, FLT3 y ETV6::ABL1; y otras fusiones tirosínquinasas todavía menos frecuentes: ETV6::FGFR2, ETV6::LYN, ETV6::NTRK3, RANBP2::ALK, BCR::RET y FGFR1OP::RET. La variante linfocítica representa una eosinofilia reactiva inducida por células T clonales. El síndrome hipereosinofílico (SHE) se diagnostica por exclusión. La mayoría de sus manifestaciones clínicas proceden del daño tisular, que incluye lesión oxidativa, actividad protrombótica y estímulo de la fibrosis. Estos efectos derivan de la toxicidad del contenido de los gránulos específicos de los eosinófilos, de la producción de diversas citocinas o del aumento de expresión del factor tisular. La incidencia anual estimada es de menos de 1/100000 habitantes. La mediana de edad corresponde a la 5.a década de la vida, aunque el intervalo de edades es muy amplio. No se observan diferencias claras entre géneros, salvo en los casos con reordenamiento FIP1L1/PDGFRα, en los que existe un marcado predominio masculino (9:1)."
+  },
+  {
+   "heading": "2. Entidades específicas",
+   "content": "Las tablas presentan las variantes mieloproliferativas sin alteración molecular conocida, incluidas SHE, hipereosinofilia idiopática y LEC-NOS, y las formas con alteraciones moleculares identificadas. Describen sus criterios diagnósticos y de exclusión, manifestaciones, características moleculares, sensibilidad terapéutica y comportamiento clínico. También recogen el Síndrome hipereosinofílico Variante linfocítica (SHE-L), con sus características inmunofenotípicas, producción de citocinas, manifestaciones, alteraciones moleculares y posible evolución. La nota aclara que el umbral de >1,5 x109 es arbitrario: algunos pacientes desarrollan daño orgánico con recuentos inferiores. También es arbitrario exigir más de 6 meses de evolución, ya que algunos pacientes precisan tratamiento antes para limitar la lesión orgánica."
+  },
+  {
+   "heading": "3. Clínica",
+   "content": "La tabla organiza las manifestaciones hematológicas, cutáneas, pulmonares, digestivas, cardíacas, neurológicas, oculares y reumatológicas, junto con esplenomegalia, trombosis y otros síntomas. Para cada grupo presenta su frecuencia y las principales características clínicas; también señala particularidades de la afectación cardíaca y de las complicaciones tromboembólicas."
+  },
+  {
+   "heading": "4. Hallazgos de laboratorio y exámenes complementarios",
+   "content": "La tabla reúne los hallazgos del hemograma y del frotis SP, del estudio de médula ósea, de citogenética y biología molecular, del inmunofenotipo de las poblaciones linfocitarias y de otras determinaciones. Incluye alteraciones cuantitativas y morfológicas, hallazgos medulares, anomalías genéticas, técnicas para identificar reordenamientos, resultados de Next generation sequencing y cautelas sobre su interpretación. También muestra datos sobre poblaciones linfocitarias aberrantes, citocinas, IgE, triptasa, vitamina B12 y anomalías detectables mediante ecocardiograma."
+  },
+  {
+   "heading": "5. Diagnóstico",
+   "content": "La tabla distingue la sospecha diagnóstica, basada en eosinofilia persistente sin una causa aparente, del diagnóstico definitivo asociado a afectación orgánica característica."
+  },
+  {
+   "heading": "6. Diagnóstico diferencial",
+   "content": "La tabla presenta las enfermedades y situaciones que deben diferenciarse de estas entidades: procesos alérgicos, infecciones parasitarias invasivas, vasculitis y trastornos autoinmunes, causas tóxico-farmacológicas, síndromes linfoproliferativos, síndromes eosinofílicos limitados a un órgano, formas paraneoplásicas, otras causas menos frecuentes y Mastocitosis sistèmica. Aporta ejemplos y comentarios orientadores, incluidos los criterios relacionados con mastocitosis y la remisión al capítulo 6.2."
+  },
+  {
+   "heading": "8.1. Objetivo",
+   "content": "La tabla expone la prevención y el control del daño orgánico como finalidad terapéutica. Presenta un objetivo general de recuento eosinofílico, señalando la falta de consenso, e indica que la elección del tratamiento debe ajustarse al subtipo de enfermedad y a sus alteraciones moleculares."
+  },
+  {
+   "heading": "8.2. De primera línea",
+   "content": "La tabla recoge Imatinib, Pemigatinib, Prednisona, Hidroxiurea y Quimioterapia tipo LLA/LMA. Detalla sus contextos de utilización según el subtipo y los reordenamientos, la condición experimental de Pemigatinib, pautas de administración y mantenimiento, respuesta, precauciones cardíacas, prevención de complicaciones por Strongyloides y posibles mutaciones de resistencia. También contempla la quimioterapia intensiva adaptada al fenotipo de la proliferación blástica cuando corresponda."
+  },
+  {
+   "heading": "8.3 De segunda línea",
+   "content": "La tabla presenta Interferón alfa, Peginterferón alfa 2a (Pegasys®), Mepolizumab (Ac anti-IL-5), AloTPH, CsA y Ruxolitinib (Inhibidor de JAK1/2), junto con otras opciones dirigidas o en estudio. Describe sus pautas, ajustes y contextos de utilización en enfermedad refractaria, respuesta insuficiente, dependencia de dosis altas o alteraciones moleculares concretas. Incluye la respuesta comunicada con Mepolizumab y las circunstancias excepcionales de indicación de AloTPH. Asimismo, recoge inhibidores de FLT3, Nilotinib, Dasatinib, Alemtuzumab, Benralizumab y Reslizumab, conservando la distinción entre opciones terapéuticas, respuestas descritas y tratamientos en investigación."
+  },
+  {
+   "heading": "9. Pronóstico y evolución",
+   "content": "El pronóstico es muy variable. Los fenómenos de angioedema, IgE y la respuesta a glucocorticoides se describen entre los rasgos vinculados a formas de buen pronóstico. En cambio, las formas con características de NMP (LEC-NOS) pueden seguir un curso más agresivo y resultar más difíciles de controlar. La incorporación de imatinib ha mejorado el pronóstico de algunos casos con reordenamientos PDGFRα y PDGFRβ. En una serie de 148 pacientes tratados con imatinib, la supervivencia global a los 10 años fue de 89%. El pronóstico depende del daño visceral, especialmente de la cardiopatía, de la transformación a LMA en LEC y de la aparición de linfoma T en SHE-L. La NMP/leucemia aguda asociada a reordenamiento FGFR1 suele tener un comportamiento agresivo y transformarse a LMA o LAL-t en 1-2 años. Para SHE se comunica una SRV a los 5 y 15 años de 80% y 42%, respectivamente. En SHE y eosinofilia idiopática se señalan como factores pronósticos la edad >60, Hb <10 g/L, la afectación cardíaca y la hepatoesplenomegalia. Los casos de SHE con mutaciones mieloides identificadas mediante NGS tienen peor pronóstico, semejante al de pacientes con LEC-NOS. La LEC presenta un pronóstico desfavorable, con SRV mediana entre 17-22 meses y 20-50% de transformación a leucemia aguda."
+  },
+  {
+   "heading": "Situaciones evolutivas:",
+   "content": "Algunos casos de SHE-L desarrollan linfoma T periférico. Una minoría de casos de LEC no asociada a reordenamiento PDGFRA o B evoluciona mediante transformación blástica a LMA o LLA."
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Variantes mieloproliferativas y sus características definitorias",
+   "source_heading": "2. Entidades específicas",
+   "data": {
+    "columns": [
+     "1) Variantes mieloproliferativas:"
+    ],
+    "rows": [
+     [
+      "1.1. Sin trastorno molecular subyacente conocido: SHE y LEC\n\n• SHE: requiere eosinofilia >1,5 x109/L en SP durante al menos 6 meses [1], sin desencadenante identificado y con alteración funcional orgánica atribuible a infiltración eosinofílica. Deben excluirse marcadores citogenéticos o moleculares de clonalidad, una clona T anómala indicativa de variante linfocítica y otras neoplasias mieloides con eosinofilia: NMP, SMD, LMA y LEC-NOS.\n• Hipereosinofilia idiopática (hipereosinofilia de significado incierto): comparte las condiciones del"
+     ],
+     [
+      "SHE, pero sin lesión tisular.\n\n• Leucemia eosinofílica crónica (LEC-NOS): combina eosinofilia >1,5 x109/L con blastos aumentados en MO (6 – 19%) y/o SP (≥2%), o con clonalidad demostrada por citogenética o técnicas moleculares. Debe existir ausencia de reordenamiento BCR::ABL, PDGFR , PDGFR FGFR1, JAK2, FLT3 y ETV6::ABL1. También exige descartar otros SMP, SMD, SMD/SMP, SMPc , LA y Mastocitosis.\n\n1.2. Con trastorno molecular subyacente conocido:\n\n• Neoplasia mieloproliferativa (NMP) con eosinofilia y reordenamiento FIP1L1/ PDGFR (platelet-derived growth factor receptor ):\n— Representa el 10 % de los enfermos con SHE.\n— Predominio masculino marcado (9:1).\n— La alteración principal es FIP1L1- PDGFR , originada por una deleción intersticial submicroscópica en 4q12 (gen CHIC2). Se describen también mutaciones de PDGFR sin reordenamiento que presentan sensibilidad a imatinib.\n— Son habituales la afectación cardíaca, la hepato-esplenomegalia, la leucocitosis intensa, la elevación de vitamina B12 y triptasa sérica y la panmielosis medular; puede coexistir mielofibrosis.\n— Sensibilidad elevada a imatinib.\n— Existen reordenamientos PDGFR con otros “partners”: KIF5B en 10p11, CDK5RAP2 en 9q33, ETV6 en 12p13 y BCR en 22q11.\n\n• NMP con reordenamiento PDGFR (5q33):\n— Más frecuente en varones.\n— Esplenomegalia habitual, junto con neutrofilia y monocitosis.\n— Se describen hasta 17 “partners”; la forma predominante corresponde a t(5;12)(q33;p13)/ETV6- PDGFR.\n— Presenta sensibilidad a imatinib.\n\n• NMP/leucemia aguda con reordenamiento FGFR1 (neoplasia mieloproliferativa 8p11):\n— Se origina en un precursor pluripotencial. Puede expresarse como NMP con eosinofilia importante, neutrofilia o monocitosis, o como leucemia aguda mieloide, leucemia bifenotípica o linfoma/leucemia linfoblástico T/B con eosinofilia e hiperplasia mieloide.\n— El pronóstico es desfavorable y la transformación a leucemia aguda es frecuente.\n— Se han identificado hasta 15 “partners” de FGFR1 (fibroblast growth factor receptor 1). El reordenamiento puede encontrarse en células mieloides, linfoblastos o ambas poblaciones, con distintos fenotipos. El más habitual es FGFR1-ZMYM2, derivado de t(8;13)(p11;q12).\n— No responde a imatinib.\n\n• NMP con reordenamiento JAK2:\n— PCM1-JAK2: neoplasia mieloide o linfoide con eosinofilia marcada y t(8;9) (p22;p24.1).\n\n• NMP con reordenamiento FLT3, por ejemplo ETV6::FLT3.\n• ETV6::ABL1: NMP y/o leucemia/linfoma linfoblástico T con eosinofilia, o sarcoma mieloide.\n• Otros genes de fusión con TK: ETV6::FGFR2, ETV6::LYN, ETV6::NTRK3, RANBP2::ALK, BCR::RET y FGFR1OP::RET."
+     ]
+    ]
+   },
+   "description": "La tabla reúne entidades sin alteración molecular conocida y entidades definidas por reordenamientos. La nota [1] aclara que tanto >1,5 x109 como más de 6 meses son límites arbitrarios: puede haber lesión orgánica con cifras inferiores y algunos pacientes requieren tratamiento antes para reducir el daño orgánico. En varias denominaciones PDGFR, el documento no distingue el receptor correspondiente.",
+   "summary": "Presenta los criterios del SHE, la hipereosinofilia idiopática y la LEC-NOS, junto con las características de las neoplasias con reordenamientos moleculares. Incluye manifestaciones, alteraciones genéticas, comportamiento clínico y sensibilidad a imatinib.",
+   "clinical_relevance": "Permite diferenciar entidades con criterios de exclusión distintos y con diferente sensibilidad a tratamientos dirigidos."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Características de la variante linfocítica",
+   "source_heading": "2. Entidades específicas",
+   "data": {
+    "columns": [
+     "2) Síndrome hipereosinofílico Variante linfocítica (SHE-L):"
+    ],
+    "rows": [
+     [
+      "— Expansión de una población Th2 con fenotipo aberrante: CD3–CD4+, CD4+CD7–, CD3+, CD4-, CD8. Se describe expresión aumentada de CD5 en células CD3-, CD4+ y pérdida de CD7 de superficie, con clonalidad en muchos casos.\n— La población T produce citocinas eosinofilopoyéticas, como IL-5, y también IL-4, IL-13 y Thymus and Activated Regulated Chemokine), que originan eosinofilia reactiva."
+     ],
+     [
+      "— La afectación cutánea es la presentación predominante. También pueden aparecer adenopatías sin visceromegalias y síntomas reumatológicos, gastrointestinales, pulmonares, neurológicos o cardiovasculares.\n— En algunos casos se describen mutaciones del dominio SH2 de STAT3 y sobreexpresión de STAT3.\n— Se ha comunicado algún caso asociado a VEB.\n— Puede evolucionar a linfoma T."
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Resume el fenotipo de la población T, la producción de citocinas y las manifestaciones del SHE-L. También recoge alteraciones descritas de STAT3 y la posible evolución a linfoma T.",
+   "clinical_relevance": "Ayuda a reconocer la variante linfocítica y a distinguir su eosinofilia reactiva de las variantes mieloproliferativas."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Distribución de las manifestaciones clínicas",
+   "source_heading": "3. Clínica",
+   "data": {
+    "columns": [
+     "Manifestaciones",
+     "Frecuencia",
+     "Comentarios"
+    ],
+    "rows": [
+     [
+      "Hematológicas",
+      "100%",
+      "— Eosinofilia y leucocitosis acompañada de neutrofilia.\n— Anemia (50%).\n— Trombopenia (30%) o trombocitosis (16%).\n— Eosinofilia medular (35%)."
+     ],
+     [
+      "Cutáneas",
+      "Hasta 70%",
+      "— Urticaria, episodios de angioedema, nódulos, pápulas y ulceración de mucosas."
+     ],
+     [
+      "Pulmonares",
+      "49%",
+      "— Tos.\n— Infiltrados pulmonares (14 – 28%)."
+     ],
+     [
+      "Digestivas",
+      "40%",
+      "— Diarrea.\n— Hepatitis crónica activa."
+     ],
+     [
+      "Cardíacas",
+      "20 – 50%",
+      "— Insuficiencia cardíaca izquierda o congestiva, arritmias y valvulopatía (endocarditis de Loeffler). No se correlacionan con la intensidad ni con la duración de la eosinofilia; son más frecuentes en varones y HLA-Bw44."
+     ],
+     [
+      "Neurológicas",
+      "20 – 50%",
+      "— Neuropatía periférica (25%).\n— Enfermedad tromboembólica de origen cardíaco.\n— Alteración funcional del SNC.\n— Mielitis aguda."
+     ],
+     [
+      "Esplenomegalia",
+      "10 – 40%",
+      "— Hiperesplenismo e infartos del bazo."
+     ],
+     [
+      "Oculares",
+      "23%",
+      "— Afectación habitual de coroides y vasos retinianos."
+     ],
+     [
+      "Reumatológicas",
+      "Ocasional",
+      "— Artritis.\n— Fenómeno de Raynaud."
+     ],
+     [
+      "Trombosis",
+      "Ocasional",
+      "— Mayor riesgo de trombosis intraventriculares bilaterales, enfermedad tromboembólica y trombosis venosa profunda en diferentes territorios."
+     ],
+     [
+      "Otras",
+      null,
+      "Astenia, angioedema, mialgias, fiebre y rinitis."
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Relaciona las manifestaciones por órganos y sistemas con sus frecuencias. Incluye las complicaciones cardíacas, neurológicas y trombóticas.",
+   "clinical_relevance": "Facilita reconocer la afectación orgánica atribuible a la eosinofilia, incluida la cardiopatía que no se correlaciona con su grado o duración."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "table",
+   "title": "Hallazgos hematológicos, moleculares y complementarios",
+   "source_heading": "4. Hallazgos de laboratorio y exámenes complementarios",
+   "data": {
+    "columns": [
+     "Hemograma y frotis SP",
+     null,
+     null
+    ],
+    "rows": [
+     [
+      "— En la mayoría existe leucocitosis moderada (<25 x109/L) con neutrofilia. La hiperleucocitosis se relaciona con variantes de pronóstico desfavorable.\n— La basofilia es frecuente y la mielemia ocasional.\n— Eosinofilia >1,5 x109/L, con media entre 5 – 10 x109/L y casos extremos (>100 x109/L). Pueden identificarse precursores eosinofílicos en SP y anomalías morfológicas: vacuolas citoplasmáticas, desgranulación y cristales de Charcot-Leyden.\n— Anemia habitual (50%).\n— Plaquetas reducidas (31%) o elevadas (16%).",
+      null,
+      null
+     ],
+     [
+      "Médula ósea",
+      null,
+      null
+     ],
+     [
+      "— En AMO, eosinofilia constante con infiltración del 30 – 60% y formas inmaduras.\n— LEC;NOS: 6-19% blastos, con posible displasia megacariocítica, disgranulopoyesis o diseritropoyesis.\n— BMO hipercelular, con hiperplasia eosinofílica intensa y fibrosis reticulínica ocasional.",
+      null,
+      null
+     ],
+     [
+      null,
+      "Citogenética (MO) / Molecular",
+      null
+     ],
+     [
+      null,
+      "— La citogenética es normal en la mayoría.\n— La alteración descrita con mayor frecuencia es la trisomía 8.\n— Se observan translocaciones recíprocas que afectan a 4q12 (PDGR ), 5q31-35 (PGFR ) y 8p11-13 (FGFR1).\n— El reordenamiento FIP1L1/PDGR procede de una deleción submicroscópica y requiere FISH o RT-PCR. FISH permite detectar la deleción de CHIC2, situada en la región delecionada en FIP1L1/PDGR.\n\nNext generation sequencing: en hipereosinofilia idiopática (hipereosinofilia de significado incierto), 3% KIT D816V y 4% JAK2 V617F. En SHE: ASXL1 (43%), TET2 (36%), EZH2 (29%), SETBP1 (22%), CBL (14%) y NOTCH (14%). También se citan STAT5B N642H (1,6%), JAK2 exon 13 y JAK 1.\n\n— El SHE con mutación detectada por NGS presenta peor pronóstico. Algunos casos probablemente se clasificarán como LEC-NOS; no obstante, ciertas mutaciones identificadas por NGS podrían no estar relacionadas patogénicamente con la neoplasia eosinofílica, por ejemplo CHIP, por lo que deben valorarse con cautela.",
+      null
+     ],
+     [
+      null,
+      "Estudio inmunofenotípico de poblaciones linfocitarias",
+      null
+     ],
+     [
+      null,
+      "— Hasta en un 25% de casos se identifican expansiones de subpoblaciones linfocitarias aberrantes, con pérdida de CD3, doble negatividad CD4/CD8 o pérdida de CD7, entre otros hallazgos. La mayoría no presenta linfocitosis absoluta; también se mencionan niveles de IL-5. En algunos casos se demuestra reordenamiento monoclonal del receptor de células T, correspondiente a la variante linfocítica.",
+      null
+     ],
+     [
+      null,
+      "Otros",
+      null
+     ],
+     [
+      null,
+      "— Se mencionan niveles de IgE en aproximadamente la mitad de los pacientes.\n— Citocinas de IL-5 en 26% y de TARC en 75% de los casos de SHE-L.\n— La mayoría de los pacientes con FIP1L1-PDGFRα presenta triptasa sérica y vitamina B12 elevadas.\n— El ecocardiograma identifica anomalías en el 65% de los casos, incluso sin síntomas: obliteración del ápex ventricular, depósito subvalvular y engrosamiento endomiocárdico.",
+      null
+     ]
+    ]
+   },
+   "description": "Los apartados de citogenética, inmunofenotipo y otros estudios se presentan en la segunda columna. El documento expresa una frecuencia de plaquetas reducidas del 31% en esta tabla y de trombopenia del 30% en la tabla de manifestaciones clínicas.",
+   "summary": "Agrupa los hallazgos del hemograma, médula ósea, citogenética, estudios moleculares, inmunofenotipo y ecocardiograma. Incluye las frecuencias de diversas mutaciones y la cautela necesaria al interpretar los resultados de NGS.",
+   "clinical_relevance": "Aporta elementos para identificar clonalidad, distinguir variantes y detectar lesión cardíaca incluso en pacientes asintomáticos."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "table",
+   "title": "Elementos de sospecha y confirmación diagnóstica",
+   "source_heading": "5. Diagnóstico",
+   "data": {
+    "columns": [],
+    "rows": [
+     [
+      "— La eosinofilia persistente sin una causa identificable suscita la sospecha.\n— La afectación orgánica característica establece el diagnóstico definitivo."
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Distingue el hallazgo que suscita la sospecha de la afectación orgánica característica utilizada para el diagnóstico definitivo.",
+   "clinical_relevance": "Separa la eosinofilia persistente aislada de la presentación con lesión orgánica característica."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "table",
+   "title": "Causas y entidades del diagnóstico diferencial",
+   "source_heading": "6. Diagnóstico diferencial",
+   "data": {
+    "columns": [
+     "Con:",
+     "Comentario"
+    ],
+    "rows": [
+     [
+      "Enfermedades de etiología alérgica",
+      "Asma bronquial, dermatitis atópica y alergia a fármacos."
+     ],
+     [
+      "Infección parasitaria invasiva",
+      "Strongyloides stercoralis, Toxocara canis y filariasis."
+     ],
+     [
+      "Vasculitis y trastornos autoinmunes",
+      "Enfermedad de Churg-Strauss, granulomatosis de Wegener, sarcoidosis, enfermedad inflamatoria intestinal y Lupus eritematoso sistémico."
+     ],
+     [
+      "Tóxico-farmacológica",
+      "Síndrome de eosinofilia-mialgia relacionado con L-triptófano."
+     ],
+     [
+      "Síndromes linfoproliferativos",
+      "Linfoma linfoblástico T, linfoma de Hodgkin y otros linfomas T."
+     ],
+     [
+      "Síndromes eosinofílicos de un solo órgano",
+      "Gastroenteritis eosinofílica y neumonía eosinófila."
+     ],
+     [
+      "Formas paraneoplásicas",
+      "Valoración según el contexto clínico."
+     ],
+     [
+      "Otros menos frecuentes",
+      "Síndrome hiperIgE, Síndrome de Omenn, Síndrome de Gleich con angioedema episódico y eosinofilia, insuficiencia adrenal y eosinofilia familiar asociada a mutación de CMTM3."
+     ],
+     [
+      "Mastocitosis sistèmica\n\n(ver capítulo 6.2.)",
+      "Presencia conjunta de criterios de mastocitosis: alteraciones morfológicas e inmunofenotípicas, mutación D816V c-kit, aumento de triptasa sérica y agregados mastocitarios medulares."
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Enumera las causas alérgicas, infecciosas, autoinmunes, farmacológicas y neoplásicas que deben diferenciarse. Incluye síndromes eosinofílicos localizados, entidades poco frecuentes y mastocitosis.",
+   "clinical_relevance": "Apoya la exclusión de otras causas de eosinofilia antes de establecer una entidad idiopática."
+  },
+  {
+   "artifact_id": "art_07",
+   "type": "table",
+   "title": "Objetivo terapéutico y adaptación por subtipo",
+   "source_heading": "8.1. Objetivo",
+   "data": {
+    "columns": [],
+    "rows": [
+     [
+      "El tratamiento busca evitar y controlar la lesión orgánica. Aunque no existe consenso, en general se recomienda mantener los eosinófilos < 1 – 1,5 x109/L. La selección terapéutica debe ajustarse a los subtipos siguientes:\n\n• NMP con reordenamiento PDGFR y PDGFR :\n• NMP con reordenamiento FGFR1 JAk2-, FLT3 -o ETV6::ABL1LEC, SHE y SHE-L."
+     ]
+    ]
+   },
+   "description": "La enumeración de subtipos presenta conjuntamente ETV6::ABL1LEC, SHE y SHE-L, sin una separación inequívoca entre todas las entidades.",
+   "summary": "Expone el objetivo de prevención y control del daño orgánico y el umbral de eosinófilos recomendado de forma general, pese a la falta de consenso. Señala que la elección depende del subtipo.",
+   "clinical_relevance": "Vincula el control de la eosinofilia y la selección terapéutica con la prevención del daño orgánico."
+  },
+  {
+   "artifact_id": "art_08",
+   "type": "table",
+   "title": "Opciones terapéuticas de primera línea",
+   "source_heading": "8.2. De primera línea",
+   "data": {
+    "columns": [],
+    "rows": [
+     [
+      "Imatinib",
+      "• Indicado para variantes con reordenamiento PDGFRα y PDGFRβ. Se han descrito respuestas anecdóticas sin estos marcadores (c-kit M541L).\n• La respuesta es rápida (≈ 1 mes), con dosis bajas de 100 – 400 mg/día VO. En reordenamiento PDGFRβ se emplean dosis mayores (400 mg/día).\n• Mantener el tratamiento con 100 mg/día hasta RC molecular.\n• Una vez alcanzada la RC molecular, utilizar mantenimiento de 100 mg/semana.\n• En presencia de afectación cardíaca o troponina elevada se requiere precaución y asociación de prednisona durante 7 – 10 días.\n• Se describen casos anecdóticos de aparición de mutaciones de resistencia a imatinib, como T647I, S601P y L629P."
+     ],
+     [
+      "Pemigatinib",
+      "• TKi en investigación con actividad marcada en MLN-TK asociados a reordenamiento FGFR1."
+     ],
+     [
+      "Prednisona",
+      "• Es el tratamiento de elección para SHE y SHE-L.\n• Comenzar con 1 mg/kg y reducir progresivamente hasta mantenimiento de 10 – 30 mg.\n• Excluir infección por Strongyloides para prevenir hiperinfección y enfermedad diseminada."
+     ],
+     [
+      "Hidroxiurea",
+      "• Indicada sola o combinada con PDN, especialmente en LEC o SHE con respuesta insuficiente a PDN o necesidad de >10 mg de PDN.\n• Administrar 0,5 – 1,5 g/día, ajustados a la tolerancia hematológica."
+     ],
+     [
+      "Quimioterapia tipo LLA/LMA",
+      "• En MLN-TK con crisis blástica (LLA-T, LMA), como puede ocurrir con reordenamiento FGFR1, considerar quimioterapia intensiva ajustada al fenotipo de la proliferación blástica, por ejemplo LLA-T o LMA."
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Recoge las opciones de primera línea, sus poblaciones de uso, dosis, mantenimiento y precauciones. Incluye tratamientos dirigidos por reordenamientos, Prednisona, Hidroxiurea y quimioterapia para crisis blástica.",
+   "clinical_relevance": "Orienta la elección inicial según la entidad y el marcador molecular, y recoge precauciones cardíacas e infecciosas que condicionan su administración."
+  },
+  {
+   "artifact_id": "art_09",
+   "type": "table",
+   "title": "Alternativas terapéuticas de segunda línea",
+   "source_heading": "8.3 De segunda línea",
+   "data": {
+    "columns": [],
+    "rows": [
+     [
+      null,
+      "Interferón alfa",
+      null,
+      "• Alternativa para SHE, LEC y SHE-L refractarios o con respuesta insuficiente. Iniciar 1 – 1,5 mU/ día tres veces a la semana e incrementar gradualmente hasta alcanzar el objetivo. El mantenimiento es de 3 mU entre 3 y 5 días/semana."
+     ],
+     [
+      null,
+      "Peginterferón alfa 2a (Pegasys®)",
+      null,
+      "• Alternativa al interferón alfa. Iniciar 90 mcg/sc/semana y ajustar de forma progresiva."
+     ],
+     [
+      null,
+      "Mepolizumab (Ac anti-IL-5)",
+      null,
+      "• Alternativa eficaz en SHE y SHE-L con refractariedad a prednisona o necesidad de dosis altas de prednisona.\n• Administrar 750 mg IV cada 28 días, con posibilidad de reducir posteriormente las dosis.\n• Se describe respuesta en una proporción elevada de pacientes (84%)."
+     ],
+     [
+      null,
+      "AloTPH",
+      null,
+      "• Indicación excepcional en reordenamiento FGFR1, FLT3 o LEC con características clínico-hematológicas desfavorables, como blastosis medular o alteraciones citogenéticas de alto riesgo. También puede indicarse excepcionalmente en SHE refractario o intolerante a medicación convencional o experimental cuando aparece daño orgánico progresivo."
+     ],
+     [
+      "CsA",
+      null,
+      "• Opción a dosis bajas (100 mg/día) para pacientes córticorresistentes o dependientes de dosis altas.",
+      null
+     ],
+     [
+      "Ruxolitinib (Inhibidor de JAK1/2)",
+      null,
+      "• Dosis de 10 – 20 mg c/12 h. Se han comunicado respuestas en algún caso con reordenamiento PCM1-JAK2.",
+      null
+     ],
+     [
+      "Otros",
+      null,
+      "• Para alteraciones FLT3: inhibidores de FLT3 (+/- QMT o TPH).\n• En reordenamientos ETV6-ABL1, Nilotinib o Dasatinib parecen tener mayor actividad que imatinib.\n• Alemtuzumab (antiCD-52) en casos de SHE refractario.\n• Benralizumab y Reslizumab: otros anti-IL5 en investigación.",
+      null
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Presenta alternativas para enfermedad refractaria, respuesta insuficiente o dependencia de dosis altas de corticoides. Incluye tratamientos inmunomoduladores, dirigidos y la indicación excepcional de AloTPH.",
+   "clinical_relevance": "Relaciona las opciones de rescate con la respuesta previa, las alteraciones moleculares y la progresión del daño orgánico."
+  },
+  {
+   "artifact_id": "art_10",
+   "type": "table",
+   "title": "Evolución y resultados de supervivencia",
+   "source_heading": "9. Pronóstico y evolución",
+   "data": {
+    "columns": [
+     "•",
+     "agresivo y de control terapéutico difícil. No obstante, la incorporación de imatinib ha mejorado el pronóstico de algunos casos con"
+    ],
+    "rows": [
+     [
+      "•",
+      "reordenamientos PDGFRα y PDGFRβ. En una serie de 148 pacientes tratados con imatinib, la supervivencia global a los 10 años fue de 89%. El pronóstico depende de la lesión visceral, especialmente la cardiopatía, de la transformación a LMA en LEC y de la aparición de linfoma T en SHE-L."
+     ],
+     [
+      "• •",
+      "La NMP/leucemia aguda con reordenamiento FGFR1 tiene un curso agresivo y generalmente se transforma en LMA o LAL-t en 1-2 años. En SHE, la SRV a los 5 y 15 años es de 80% y 42%, respectivamente."
+     ]
+    ]
+   },
+   "description": "La frase inicial continúa la caracterización de las formas con rasgos de NMP (LEC-NOS) como clínicamente más agresivas y difíciles de controlar. La supervivencia global de 89% a los 10 años corresponde a la serie de 148 pacientes tratados con imatinib; las cifras de SRV de 80% y 42% corresponden al SHE a los 5 y 15 años, respectivamente.",
+   "summary": "Recoge la mejoría pronóstica asociada a imatinib en algunos casos con reordenamientos PDGFRα y PDGFRβ, junto con resultados de supervivencia. Contrasta estos datos con la evolución agresiva de la enfermedad con reordenamiento FGFR1.",
+   "clinical_relevance": "Diferencia el pronóstico por subtipo y destaca el peso del daño visceral y de la transformación hematológica en la evolución."
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "eosinofilia primaria",
+   "synonyms": [],
+   "description": "Conjunto heterogéneo de enfermedades identificado tras excluir causas secundarias de eosinofilia. Comprende formas mieloproliferativas, algunas con origen clonal demostrado, y formas relacionadas con expansiones clonales de linfocitos T. La eosinofilia corresponde a eosinófilos absolutos en SP >0.5 x109/L; la hipereosinofilia se define por >1,5 x109/L.",
+   "epidemiology": "El documento estima una incidencia anual de menos de 1/100000 habitantes, con mediana de edad en la 5.a década y un intervalo de edades amplio. No señala diferencias claras entre géneros, salvo el predominio masculino de los casos con reordenamiento FIP1L1/PDGFRα.",
+   "clinical_presentation": "La clínica deriva principalmente de lesión tisular por el contenido de los gránulos eosinofílicos, las citocinas y el aumento de expresión de factor tisular, con daño oxidativo, actividad protrombótica y estímulo de fibrosis. Las manifestaciones hematológicas aparecen en el 100%: eosinofilia y leucocitosis con neutrofilia, anemia (50%), trombopenia (30%) o trombocitosis (16%) y eosinofilia medular (35%). Las manifestaciones cutáneas alcanzan Hasta 70% e incluyen urticaria, angioedema, nódulos, pápulas y úlceras mucosas. La afectación pulmonar aparece en el 49%, con tos e infiltrados pulmonares (14 – 28%). La digestiva afecta al 40%, con diarrea o hepatitis crónica activa. La cardíaca aparece en el 20 – 50%, con insuficiencia cardíaca izquierda o congestiva, arritmias y valvulopatía por endocarditis de Loeffler; no guarda correlación con el grado ni la duración de la eosinofilia y es más frecuente en varones y HLA-Bw44. La afectación neurológica aparece en el 20 – 50% e incluye neuropatía periférica (25%), tromboembolia de origen cardíaco, disfunción SNC y mielitis aguda. La esplenomegalia se observa en el 10 – 40%, con posible hiperesplenismo o infartos esplénicos. La afectación ocular aparece en el 23% y compromete frecuentemente coroides y vasos retinianos. Ocasionalmente hay artritis, fenómeno de Raynaud o trombosis, con mayor riesgo de trombos intraventriculares bilaterales, enfermedad tromboembólica y trombosis venosa profunda en distintos territorios. También se describen astenia, mialgias, fiebre y rinitis.",
+   "subtypes": [
+    {
+     "name": "leve",
+     "distinguishing_features": "Grado de eosinofilia definido arbitrariamente por >0,5 hasta 1,5 x109/L."
+    },
+    {
+     "name": "moderada",
+     "distinguishing_features": "Grado de eosinofilia correspondiente a 1,5-5 x109/L."
+    },
+    {
+     "name": "severa",
+     "distinguishing_features": "Grado de eosinofilia correspondiente a >5 x109/L."
+    },
+    {
+     "name": "Variantes mieloproliferativas",
+     "distinguishing_features": "La clasificación OMS (2022) distingue LEC-NOS de las neoplasias con genes de fusión que incluyen una tirosínquinasa."
+    },
+    {
+     "name": "variante linfocítica",
+     "distinguishing_features": "La eosinofilia es reactiva y está inducida por células T clonales."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Hemograma y frotis SP",
+     "purpose": "Cuantificar la eosinofilia y valorar alteraciones de las demás series y de la morfología celular.",
+     "when_indicated": "Eosinofilia persistente sin explicación aparente.",
+     "interpretation": "En la mayoría existe leucocitosis moderada (<25 x109/L) con neutrofilia; la hiperleucocitosis se relaciona con peor pronóstico. Son frecuentes la basofilia y, ocasionalmente, la mielemia. Se describe eosinofilia >1,5 x109/L, con media entre 5 – 10 x109/L y casos extremos >100 x109/L. Puede haber precursores eosinofílicos, vacuolización citoplasmática, desgranulación y cristales de Charcot-Leyden. En este apartado se recoge anemia en el 50%, plaquetas disminuidas en el 31% o aumentadas en el 16%."
+    },
+    {
+     "test": "AMO",
+     "purpose": "Evaluar la infiltración eosinofílica y las formas inmaduras.",
+     "when_indicated": null,
+     "interpretation": "Se describe eosinofilia constante, con infiltración del 30 – 60% y presencia de formas inmaduras."
+    },
+    {
+     "test": "BMO",
+     "purpose": "Caracterizar la celularidad, la hiperplasia eosinofílica y la fibrosis.",
+     "when_indicated": null,
+     "interpretation": "La médula suele ser hipercelular, con hiperplasia eosinofílica marcada y, en ocasiones, fibrosis reticulínica."
+    },
+    {
+     "test": "Citogenética (MO)",
+     "purpose": "Investigar clonalidad y anomalías cromosómicas asociadas.",
+     "when_indicated": null,
+     "interpretation": "Es normal en la mayoría. La trisomía 8 es la anomalía descrita con mayor frecuencia. Se citan translocaciones recíprocas que afectan a 4q12, 5q31-35 y 8p11-13."
+    },
+    {
+     "test": "Estudio inmunofenotípico de poblaciones linfocitarias",
+     "purpose": "Reconocer poblaciones T aberrantes que orienten a variante linfocítica.",
+     "when_indicated": null,
+     "interpretation": "Hasta en un 25% se identifican expansiones de subpoblaciones con pérdida de CD3, doble negatividad CD4/CD8 o pérdida de CD7, habitualmente sin linfocitosis absoluta."
+    },
+    {
+     "test": "Estudio de reordenamiento del receptor de células T",
+     "purpose": "Investigar clonalidad de la población T.",
+     "when_indicated": "Evaluación de una posible variante linfocítica.",
+     "interpretation": "En algunos casos se demuestra un reordenamiento monoclonal."
+    },
+    {
+     "test": "IgE",
+     "purpose": null,
+     "when_indicated": null,
+     "interpretation": "El documento menciona niveles de IgE en aproximadamente la mitad de los pacientes."
+    },
+    {
+     "test": "IL-5",
+     "purpose": null,
+     "when_indicated": null,
+     "interpretation": "Se comunica IL-5 en el 26%."
+    },
+    {
+     "test": "Ecocardiograma",
+     "purpose": "Detectar afectación cardíaca.",
+     "when_indicated": "También permite reconocer anomalías en pacientes asintomáticos.",
+     "interpretation": "Se identifican alteraciones en el 65% de los casos, entre ellas obliteración apical ventricular, depósito subvalvular y engrosamiento endomiocárdico."
+    },
+    {
+     "test": "Evaluación de causas secundarias y diagnóstico diferencial",
+     "purpose": "Excluir otras explicaciones de la eosinofilia antes de establecer su carácter primario.",
+     "when_indicated": "Eosinofilia persistente sin causa aparente.",
+     "interpretation": "El diagnóstico diferencial comprende asma bronquial, dermatitis atópica y alergia a fármacos; Strongyloides stercoralis, Toxocara canis y filariasis; Enfermedad de Churg-Strauss, granulomatosis de Wegener, sarcoidosis, enfermedad inflamatoria intestinal y Lupus eritematoso sistémico; síndrome de eosinofilia-mialgia por L-triptófano; linfoma linfoblástico T, linfoma de Hodgkin y otros linfomas T; gastroenteritis eosinofílica y neumonía eosinófila; formas paraneoplásicas; Síndrome hiperIgE, Síndrome de Omenn, Síndrome de Gleich, insuficiencia adrenal y eosinofilia familiar asociada a mutación de CMTM3."
+    },
+    {
+     "test": "Valoración de criterios diagnósticos de mastocitosis",
+     "purpose": "Diferenciar de Mastocitosis sistèmica.",
+     "when_indicated": "Diagnóstico diferencial de la eosinofilia.",
+     "interpretation": "Se consideran las anomalías morfológicas e inmunofenotípicas, la mutación D816V c-kit, la elevación de triptasa sérica y los agregados mastocitarios medulares."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "trisomía 8",
+     "technique": "Citogenética (MO)",
+     "clinical_significance": "Es la alteración citogenética descrita con mayor frecuencia en el apartado general de laboratorio."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "síndrome hipereosinofílico (SHE)",
+   "synonyms": [
+    "SHE",
+    "Síndrome hipereosinofílico idiopático"
+   ],
+   "description": "Diagnóstico de exclusión caracterizado por eosinofilia >1,5 x109/L en SP durante al menos 6 meses, sin desencadenante conocido y con disfunción orgánica atribuible a infiltración eosinofílica. Deben excluirse marcadores citogenéticos o moleculares de clonalidad, una población T anómala y otras neoplasias mieloides que cursen con eosinofilia, como NMP, SMD, LMA y LEC-NOS. Los umbrales de >1,5 x109/L y más de 6 meses son arbitrarios: puede existir daño orgánico con cifras inferiores y ser necesario tratar antes para reducirlo.",
+   "epidemiology": null,
+   "clinical_presentation": "La sospecha surge ante eosinofilia persistente sin causa aparente y el diagnóstico definitivo se vincula a afectación orgánica característica.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Hemograma y frotis SP",
+     "purpose": "Documentar la eosinofilia y su persistencia.",
+     "when_indicated": "Sospecha de SHE.",
+     "interpretation": "El criterio descrito es eosinofilia >1,5 x109/L durante un mínimo de 6 meses, con las salvedades clínicas señaladas para ambos límites."
+    },
+    {
+     "test": "Citogenética y estudio molecular",
+     "purpose": "Excluir marcadores de clonalidad que indiquen otra entidad.",
+     "when_indicated": "Estudio diagnóstico de SHE.",
+     "interpretation": "La definición exige excluir un marcador citogenético o molecular de clonalidad."
+    },
+    {
+     "test": "Estudio inmunofenotípico de poblaciones linfocitarias",
+     "purpose": "Descartar la variante linfocítica mediante la búsqueda de una población T anómala.",
+     "when_indicated": "Antes de establecer el diagnóstico de SHE idiopático.",
+     "interpretation": null
+    },
+    {
+     "test": "Next generation sequencing",
+     "purpose": "Caracterizar alteraciones moleculares.",
+     "when_indicated": null,
+     "interpretation": "En SHE se describen ASXL1 (43%), TET2 (36%), EZH2 (29%), SETBP1 (22%), CBL (14%) y NOTCH (14%). Las mutaciones por NGS se relacionan con peor pronóstico, aunque algunas podrían corresponder a CHIP y su relación patogénica con la neoplasia eosinofílica no está aclarada; requieren interpretación cautelosa."
+    },
+    {
+     "test": "Estudio de infección por Strongyloides",
+     "purpose": "Prevenir hiperinfección y enfermedad diseminada asociadas al tratamiento.",
+     "when_indicated": "Antes de prednisona.",
+     "interpretation": "Debe descartarse la infección."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "ASXL1",
+     "technique": "NGS",
+     "clinical_significance": "Se comunica en el 43% de SHE. El documento relaciona las mutaciones mieloides con peor pronóstico, pero advierte que algunas alteraciones pueden corresponder a CHIP."
+    },
+    {
+     "marker": "TET2",
+     "technique": "NGS",
+     "clinical_significance": "Se comunica en el 36% de SHE, dentro de las alteraciones cuya relevancia patogénica debe valorarse con cautela."
+    },
+    {
+     "marker": "EZH2",
+     "technique": "NGS",
+     "clinical_significance": "Se comunica en el 29% de SHE, dentro de las alteraciones cuya relevancia patogénica debe valorarse con cautela."
+    },
+    {
+     "marker": "SETBP1",
+     "technique": "NGS",
+     "clinical_significance": "Se comunica en el 22% de SHE, dentro de las alteraciones cuya relevancia patogénica debe valorarse con cautela."
+    },
+    {
+     "marker": "CBL",
+     "technique": "NGS",
+     "clinical_significance": "Se comunica en el 14% de SHE, dentro de las alteraciones cuya relevancia patogénica debe valorarse con cautela."
+    },
+    {
+     "marker": "NOTCH",
+     "technique": "NGS",
+     "clinical_significance": "Se comunica en el 14% de SHE, dentro de las alteraciones cuya relevancia patogénica debe valorarse con cautela."
+    },
+    {
+     "marker": "STAT5B N642H",
+     "technique": "Next generation sequencing",
+     "clinical_significance": "Se menciona con una frecuencia del 1,6% en el apartado molecular, sin asignación inequívoca a un subtipo."
+    },
+    {
+     "marker": "JAK2 exon 13",
+     "technique": "Next generation sequencing",
+     "clinical_significance": "Se enumera entre los hallazgos moleculares, sin asignación inequívoca a un subtipo."
+    },
+    {
+     "marker": "JAK 1",
+     "technique": "Next generation sequencing",
+     "clinical_significance": "Se enumera entre los hallazgos moleculares, sin asignación inequívoca a un subtipo."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Daño orgánico progresivo en algunos casos refractarios o intolerantes a los tratamientos."
+    ],
+    "survivorship_notes": "El pronóstico es heterogéneo. El documento relaciona angioedema, IgE y respuesta a glucocorticoides con formas de evolución favorable. En SHE, la SRV a los 5 y 15 años es del 80% y 42%, respectivamente. Se citan como factores pronósticos edad >60, Hb <10 g/L, afectación cardíaca y hepatoesplenomegalia. Los casos con mutaciones mieloides por NGS tienen peor pronóstico, semejante al de LEC-NOS; algunos podrían reclasificarse como LEC-NOS."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "Hipereosinofilia idiopática",
+   "synonyms": [
+    "hipereosinofilia de significado incierto"
+   ],
+   "description": "Comparte los requisitos descritos para SHE, incluida la exclusión de causas conocidas, pero sin lesión tisular.",
+   "epidemiology": null,
+   "clinical_presentation": "Hipereosinofilia sin daño tisular.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Hemograma y evaluación de daño tisular",
+     "purpose": "Documentar la hipereosinofilia y diferenciarla de SHE.",
+     "when_indicated": null,
+     "interpretation": "Cumple las condiciones de SHE, salvo por la ausencia de daño tisular."
+    },
+    {
+     "test": "Citogenética y estudio molecular",
+     "purpose": "Excluir clonalidad según los requisitos compartidos con SHE.",
+     "when_indicated": "Estudio diagnóstico.",
+     "interpretation": null
+    },
+    {
+     "test": "Estudio inmunofenotípico de poblaciones linfocitarias",
+     "purpose": "Excluir una población T anómala según los requisitos compartidos con SHE.",
+     "when_indicated": "Estudio diagnóstico.",
+     "interpretation": null
+    },
+    {
+     "test": "Next generation sequencing",
+     "purpose": "Caracterizar alteraciones moleculares.",
+     "when_indicated": null,
+     "interpretation": "En hipereosinofilia idiopática se describen KIT D816V en el 3% y JAK2 V617F en el 4%."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "KIT D816V",
+     "technique": "Next generation sequencing",
+     "clinical_significance": "Se describe en el 3% de los casos de hipereosinofilia idiopática."
+    },
+    {
+     "marker": "JAK2 V617F",
+     "technique": "Next generation sequencing",
+     "clinical_significance": "Se describe en el 4% de los casos de hipereosinofilia idiopática."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "El documento enumera conjuntamente para SHE y eosinofilia idiopática los siguientes factores pronósticos: edad >60, Hb <10 g/L, afectación cardíaca y hepatoesplenomegalia."
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "Leucemia eosinofílica crónica (LEC-NOS)",
+   "synonyms": [
+    "LEC",
+    "LEC-NOS",
+    "LECNOS",
+    "leucemia eosinofílica crónica no especificada de otra manera"
+   ],
+   "description": "Neoplasia definida por eosinofilia >1,5 x109/L junto con blastos en MO del 6 – 19% y/o en SP ≥2%, o demostración citogenética o molecular de clonalidad. Requiere ausencia de los reordenamientos excluyentes BCR::ABL, PDGFRα, PDGFRβ, FGFR1, JAK2, FLT3 y ETV6::ABL1, así como excluir otros SMP, SMD, SMD/SMP, SMPc, LA y Mastocitosis.",
+   "epidemiology": null,
+   "clinical_presentation": "Las formas con rasgos de NMP pueden mostrar una evolución más agresiva y ser difíciles de controlar con tratamiento.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Hemograma y frotis SP",
+     "purpose": "Cuantificar eosinófilos y blastos circulantes.",
+     "when_indicated": "Sospecha de LEC-NOS.",
+     "interpretation": "La definición incluye eosinofilia >1,5 x109/L y puede incluir blastos en SP ≥2%."
+    },
+    {
+     "test": "AMO",
+     "purpose": "Cuantificar blastos y evaluar alteraciones displásicas.",
+     "when_indicated": "Estudio diagnóstico.",
+     "interpretation": "Se describen 6-19% blastos y, en ocasiones, displasia megacariocítica, disgranulopoyesis o alteraciones displásicas eritroides."
+    },
+    {
+     "test": "Citogenética y métodos moleculares",
+     "purpose": "Demostrar clonalidad y excluir reordenamientos que definen otras entidades.",
+     "when_indicated": "Estudio diagnóstico.",
+     "interpretation": "La clonalidad citogenética o molecular constituye una vía diagnóstica. Deben descartarse BCR::ABL, PDGFRα, PDGFRβ, FGFR1, JAK2, FLT3 y ETV6::ABL1."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "BCR::ABL",
+     "technique": "Citogenética o métodos moleculares",
+     "clinical_significance": "Su reordenamiento debe estar ausente para establecer LEC-NOS."
+    },
+    {
+     "marker": "PDGFRα",
+     "technique": "Citogenética o métodos moleculares",
+     "clinical_significance": "Su reordenamiento identifica una entidad distinta y debe excluirse."
+    },
+    {
+     "marker": "PDGFRβ",
+     "technique": "Citogenética o métodos moleculares",
+     "clinical_significance": "Su reordenamiento identifica una entidad distinta y debe excluirse."
+    },
+    {
+     "marker": "FGFR1",
+     "technique": "Citogenética o métodos moleculares",
+     "clinical_significance": "Su reordenamiento debe excluirse."
+    },
+    {
+     "marker": "JAK2",
+     "technique": "Citogenética o métodos moleculares",
+     "clinical_significance": "Su reordenamiento debe excluirse."
+    },
+    {
+     "marker": "FLT3",
+     "technique": "Citogenética o métodos moleculares",
+     "clinical_significance": "Su reordenamiento debe excluirse."
+    },
+    {
+     "marker": "ETV6::ABL1",
+     "technique": "Citogenética o métodos moleculares",
+     "clinical_significance": "Su reordenamiento debe excluirse."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Transformación blástica a LMA o LLA en una minoría de los casos descritos en las situaciones evolutivas."
+    ],
+    "survivorship_notes": "El documento atribuye a LEC un pronóstico desfavorable, con SRV mediana entre 17-22 meses y 20-50% de transformación a leucemia aguda. La blastosis medular y las anomalías citogenéticas de alto riesgo se citan como características clínico-hematológicas de mal pronóstico. El daño visceral, especialmente cardíaco, y la transformación a LMA influyen en la evolución."
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "Neoplasia mieloproliferativa (NMP) con eosinofilia asociada a reordenamiento FIP1L1/ PDGFR",
+   "synonyms": [],
+   "description": "Forma mieloproliferativa cuya alteración predominante es el reordenamiento FIP1L1- PDGFR, originado por una deleción intersticial submicroscópica en 4q12 que afecta a la región del gen CHIC2. Presenta gran sensibilidad a imatinib. También se han descrito mutaciones de PDGFR sin reordenamiento sensibles a este tratamiento.",
+   "epidemiology": "Representa el 10 % de los enfermos afectos de SHE. Los casos asociados a FIP1L1/PDGFRα muestran un predominio masculino de 9:1.",
+   "clinical_presentation": "Son frecuentes la afectación cardíaca, la hepatoesplenomegalia, la leucocitosis marcada y la panmielosis medular, que puede asociarse a mielofibrosis.",
+   "subtypes": [
+    {
+     "name": "FIP1L1- PDGFR",
+     "distinguishing_features": "Reordenamiento mayoritario asociado a deleción intersticial submicroscópica de 4q12."
+    },
+    {
+     "name": "Variantes debidas a reordenamiento PDGFR",
+     "distinguishing_features": "Se describen partners alternativos: KIF5B en 10p11, CDK5RAP2 en 9q33, ETV6 en 12p13 y BCR en 22q11."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "FISH",
+     "purpose": "Detectar la deleción de CHIC2 como parte del estudio del reordenamiento FIP1L1/PDGFR.",
+     "when_indicated": "Investigación de la deleción submicroscópica asociada a esta entidad.",
+     "interpretation": "La alteración requiere FISH o estudio molecular por RT-PCR para su identificación."
+    },
+    {
+     "test": "RT-PCR",
+     "purpose": "Investigar molecularmente el reordenamiento FIP1L1/PDGFR.",
+     "when_indicated": "Estudio de la alteración submicroscópica.",
+     "interpretation": null
+    },
+    {
+     "test": "Triptasa sérica y vitamina B12",
+     "purpose": null,
+     "when_indicated": null,
+     "interpretation": "Ambas suelen estar elevadas en los enfermos con reordenamiento FIP1L1-PDGFRα."
+    },
+    {
+     "test": "Evaluación medular",
+     "purpose": "Caracterizar la proliferación hematopoyética y la fibrosis.",
+     "when_indicated": null,
+     "interpretation": "Puede mostrar panmielosis y, en ocasiones, mielofibrosis."
+    },
+    {
+     "test": "Troponina",
+     "purpose": "Identificar una circunstancia que requiere precaución con imatinib.",
+     "when_indicated": "Contexto de tratamiento con imatinib.",
+     "interpretation": "El aumento de troponina o la afectación cardíaca requieren precaución y asociación de prednisona durante 7 – 10 días."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "FIP1L1/PDGFRα",
+     "technique": "FISH o RT-PCR",
+     "clinical_significance": "Define una forma con marcada sensibilidad a imatinib y predominio masculino."
+    },
+    {
+     "marker": "CHIC2",
+     "technique": "FISH",
+     "clinical_significance": "La detección de su deleción permite investigar la región submicroscópica afectada en el reordenamiento."
+    },
+    {
+     "marker": "KIF5B",
+     "technique": null,
+     "clinical_significance": "Partner alternativo de PDGFR localizado en 10p11."
+    },
+    {
+     "marker": "CDK5RAP2",
+     "technique": null,
+     "clinical_significance": "Partner alternativo de PDGFR localizado en 9q33."
+    },
+    {
+     "marker": "ETV6",
+     "technique": null,
+     "clinical_significance": "Partner alternativo de PDGFR localizado en 12p13."
+    },
+    {
+     "marker": "BCR",
+     "technique": null,
+     "clinical_significance": "Partner alternativo de PDGFR localizado en 22q11."
+    },
+    {
+     "marker": "T647I",
+     "technique": null,
+     "clinical_significance": "Se cita entre las mutaciones emergentes que confieren resistencia a imatinib en casos anecdóticos de variantes tratadas con este fármaco."
+    },
+    {
+     "marker": "S601P",
+     "technique": null,
+     "clinical_significance": "Se cita entre las mutaciones emergentes que confieren resistencia a imatinib en casos anecdóticos de variantes tratadas con este fármaco."
+    },
+    {
+     "marker": "L629P",
+     "technique": null,
+     "clinical_significance": "Se cita entre las mutaciones emergentes que confieren resistencia a imatinib en casos anecdóticos de variantes tratadas con este fármaco."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Evaluación de RC molecular durante el tratamiento con imatinib."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Imatinib ha mejorado el pronóstico de algunos casos con reordenamientos PDGFRα y PDGFRβ. El documento cita conjuntamente para estas formas una serie de 148 pacientes tratados con imatinib, con supervivencia global a los 10 años de 89%."
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "NMP asociado a reordenamiento PDGFR (5q33)",
+   "synonyms": [],
+   "description": "Forma mieloproliferativa con reordenamiento PDGFR en 5q33 y sensibilidad a imatinib. Se han descrito hasta 17 partners distintos; la alteración más frecuente es t(5;12)(q33;p13)/ETV6- PDGFR.",
+   "epidemiology": "Se describe predominio en varones.",
+   "clinical_presentation": "La esplenomegalia es frecuente; también se describen neutrofilia y monocitosis.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Citogenética (MO) y estudio molecular",
+     "purpose": "Identificar el reordenamiento asociado a esta entidad.",
+     "when_indicated": null,
+     "interpretation": "La alteración más frecuente es t(5;12)(q33;p13)/ETV6- PDGFR."
+    },
+    {
+     "test": "Troponina",
+     "purpose": "Identificar una circunstancia que requiere precaución con imatinib.",
+     "when_indicated": "Contexto de tratamiento con imatinib.",
+     "interpretation": "El aumento de troponina o la afectación cardíaca requieren precaución y asociación de prednisona durante 7 – 10 días."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "PDGFRβ",
+     "technique": null,
+     "clinical_significance": "El reordenamiento se asocia a sensibilidad a imatinib."
+    },
+    {
+     "marker": "t(5;12)(q33;p13)/ETV6- PDGFR",
+     "technique": null,
+     "clinical_significance": "Es la forma más frecuente entre los reordenamientos con hasta 17 partners descritos."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Evaluación de RC molecular durante el tratamiento con imatinib."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "El documento comunica una mejoría del pronóstico con imatinib en algunos casos con reordenamientos PDGFRα y PDGFRβ. Para el conjunto citado, una serie de 148 pacientes tratados con imatinib presentó supervivencia global a los 10 años de 89%."
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "NMP/leucemia aguda asociada a reordenamiento FGFR1",
+   "synonyms": [
+    "neoplasia mieloproliferativa 8p11"
+   ],
+   "description": "Neoplasia procedente de un precursor pluripotencial con reordenamiento FGFR1, demostrable en células mieloides, linfoblastos o ambas poblaciones. Se han descrito hasta 15 partners, con fenotipos diversos. No responde a imatinib.",
+   "epidemiology": null,
+   "clinical_presentation": "Puede manifestarse como NMP con eosinofilia marcada, neutrofilia o monocitosis; también como leucemia aguda mieloide, leucemia bifenotípica o linfoma/leucemia linfoblástico T/B con eosinofilia e hiperplasia mieloide.",
+   "subtypes": [
+    {
+     "name": "NMP",
+     "distinguishing_features": "Presentación con eosinofilia marcada, neutrofilia o monocitosis."
+    },
+    {
+     "name": "Leucemia aguda mielode",
+     "distinguishing_features": "Una de las presentaciones blásticas descritas."
+    },
+    {
+     "name": "leucemia bifenotípica",
+     "distinguishing_features": "Presentación con fenotipo bifenotípico."
+    },
+    {
+     "name": "linfoma/leucemia linfoblástico T/B",
+     "distinguishing_features": "Puede asociarse a eosinofilia e hiperplasia mieloide."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Citogenética y estudio del reordenamiento FGFR1",
+     "purpose": "Identificar la alteración definitoria.",
+     "when_indicated": null,
+     "interpretation": "El reordenamiento más frecuente es FGFR1-ZMYM2, derivado de t(8;13)(p11;q12), y puede demostrarse en células mieloides, linfoblastos o ambas."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "FGFR1",
+     "technique": null,
+     "clinical_significance": "Su reordenamiento define una entidad con fenotipos mieloides o linfoides diversos, mal pronóstico y ausencia de respuesta a imatinib."
+    },
+    {
+     "marker": "FGFR1-ZMYM2",
+     "technique": null,
+     "clinical_significance": "Es el reordenamiento más frecuente y procede de t(8;13)(p11;q12)."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Transformación frecuente a leucemia aguda."
+    ],
+    "survivorship_notes": "Presenta mal pronóstico y curso agresivo, generalmente con transformación a LMA o LAL-t en 1-2 años."
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "NMP con reordenamiento JAK2",
+   "synonyms": [],
+   "description": "Incluye la neoplasia mieloide o linfoide con eosinofilia marcada asociada a PCM1-JAK2 y al reordenamiento t(8;9) (p22;p24.1).",
+   "epidemiology": null,
+   "clinical_presentation": "Puede tener expresión mieloide o linfoide y cursar con eosinofilia marcada.",
+   "subtypes": [
+    {
+     "name": "PCM1-JAK2",
+     "distinguishing_features": "Se asocia al reordenamiento t(8;9) (p22;p24.1)."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Estudio citogenético y molecular",
+     "purpose": "Identificar el reordenamiento asociado a la entidad.",
+     "when_indicated": null,
+     "interpretation": "Se describe PCM1-JAK2 con t(8;9) (p22;p24.1)."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "JAK2",
+     "technique": null,
+     "clinical_significance": "Su reordenamiento identifica una de las neoplasias con eosinofilia y fusión de tirosínquinasa."
+    },
+    {
+     "marker": "PCM1-JAK2",
+     "technique": null,
+     "clinical_significance": "Se asocia a neoplasia mieloide o linfoide con eosinofilia marcada. Se han descrito respuestas a Ruxolitinib en algún caso."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_09",
+   "name": "NMP con reordenamiento FLT3",
+   "synonyms": [],
+   "description": "Forma incluida entre las neoplasias con eosinofilia y genes de fusión que implican tirosínquinasas; ETV6::FLT3 se cita como ejemplo.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "FLT3",
+     "technique": null,
+     "clinical_significance": "Las alteraciones de FLT3 orientan al uso de inhibidores de FLT3, con o sin QMT o TPH. El reordenamiento también figura entre las situaciones con indicación excepcional de AloTPH."
+    },
+    {
+     "marker": "ETV6::FLT3",
+     "technique": null,
+     "clinical_significance": "Se cita como ejemplo de reordenamiento FLT3 en esta entidad."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_10",
+   "name": "ETV6::ABL1",
+   "synonyms": [],
+   "description": "Entidad con fusión de tirosínquinasa que puede presentarse como NMP y/o Leucemia/linfoma linfoblástico T con eosinofilia, o como sarcoma mieloide.",
+   "epidemiology": null,
+   "clinical_presentation": "Se describen presentaciones mieloproliferativas, linfoblásticas T con eosinofilia y sarcoma mieloide.",
+   "subtypes": [
+    {
+     "name": "NMP",
+     "distinguishing_features": "Una de las formas de presentación asociadas a ETV6::ABL1."
+    },
+    {
+     "name": "Leucemia/linfoma linfoblástico T",
+     "distinguishing_features": "Presentación asociada a eosinofilia."
+    },
+    {
+     "name": "sarcoma mieloide",
+     "distinguishing_features": "Otra presentación descrita de la entidad."
+    }
+   ],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "ETV6::ABL1",
+     "technique": null,
+     "clinical_significance": "Define una de las neoplasias con eosinofilia y fusión de tirosínquinasa."
+    },
+    {
+     "marker": "ETV6-ABL1",
+     "technique": null,
+     "clinical_significance": "En los reordenamientos denominados así en el apartado terapéutico, Nilotinib o Dasatinib parecen más activos que imatinib."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_11",
+   "name": "Otros genes de fusión con TK",
+   "synonyms": [],
+   "description": "Grupo de fusiones menos frecuentes incluido entre las neoplasias mieloides/linfoides con eosinofilia y genes de fusión con tirosínquinasa.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "ETV6::FGFR2",
+     "distinguishing_features": null
+    },
+    {
+     "name": "ETV6::LYN",
+     "distinguishing_features": null
+    },
+    {
+     "name": "ETV6::NTRK3",
+     "distinguishing_features": null
+    },
+    {
+     "name": "RANBP2::ALK",
+     "distinguishing_features": null
+    },
+    {
+     "name": "BCR::RET",
+     "distinguishing_features": null
+    },
+    {
+     "name": "FGFR1OP::RET",
+     "distinguishing_features": null
+    }
+   ],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "ETV6::FGFR2",
+     "technique": null,
+     "clinical_significance": "Fusión poco frecuente incluida en MLN-TK."
+    },
+    {
+     "marker": "ETV6::LYN",
+     "technique": null,
+     "clinical_significance": "Fusión poco frecuente incluida en MLN-TK."
+    },
+    {
+     "marker": "ETV6::NTRK3",
+     "technique": null,
+     "clinical_significance": "Fusión poco frecuente incluida en MLN-TK."
+    },
+    {
+     "marker": "RANBP2::ALK",
+     "technique": null,
+     "clinical_significance": "Fusión poco frecuente incluida en MLN-TK."
+    },
+    {
+     "marker": "BCR::RET",
+     "technique": null,
+     "clinical_significance": "Fusión poco frecuente incluida en MLN-TK."
+    },
+    {
+     "marker": "FGFR1OP::RET",
+     "technique": null,
+     "clinical_significance": "Fusión poco frecuente incluida en MLN-TK."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_12",
+   "name": "Síndrome hipereosinofílico Variante linfocítica (SHE-L)",
+   "synonyms": [
+    "SHE-L",
+    "variante linfocítica"
+   ],
+   "description": "Eosinofilia reactiva inducida por una población T, clonal en muchos casos, con expansión Th2 de fenotipo aberrante. La población T secreta citocinas eosinofilopoyéticas, como IL-5, además de IL-4, IL-13 y Thymus and Activated Regulated Chemokine.",
+   "epidemiology": null,
+   "clinical_presentation": "Predomina la afectación cutánea. También pueden aparecer adenopatías sin visceromegalias y manifestaciones reumatológicas, digestivas, pulmonares, neurológicas o cardiovasculares. En algún caso se ha descrito asociación con VEB.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Estudio inmunofenotípico de poblaciones linfocitarias",
+     "purpose": "Identificar la población Th2 aberrante.",
+     "when_indicated": "Sospecha de variante linfocítica.",
+     "interpretation": "Se citan los fenotipos CD3–CD4+, CD4+CD7– y CD3+, CD4-, CD8, junto con aumento de CD5 en células CD3-, CD4+ y pérdida de CD7 de superficie. La notación del último fenotipo no precisa el signo de CD8."
+    },
+    {
+     "test": "Estudio de reordenamiento del receptor de células T",
+     "purpose": "Demostrar clonalidad de la población T.",
+     "when_indicated": "Estudio de la variante linfocítica.",
+     "interpretation": "En algunos casos se demuestra un reordenamiento monoclonal."
+    },
+    {
+     "test": "TARC",
+     "purpose": null,
+     "when_indicated": null,
+     "interpretation": "El documento comunica TARC en el 75% de los casos de SHE-L."
+    },
+    {
+     "test": "Estudio de STAT3",
+     "purpose": null,
+     "when_indicated": null,
+     "interpretation": "En algunos casos se han descrito mutaciones del dominio SH2 y sobreexpresión de STAT3."
+    },
+    {
+     "test": "Estudio de infección por Strongyloides",
+     "purpose": "Prevenir hiperinfección y enfermedad diseminada asociadas al tratamiento.",
+     "when_indicated": "Antes de prednisona.",
+     "interpretation": "Debe descartarse la infección."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "STAT3",
+     "technique": null,
+     "clinical_significance": "Se han descrito mutaciones en el dominio SH2 y sobreexpresión en algunos casos."
+    },
+    {
+     "marker": "receptor de células T",
+     "technique": "Estudio de reordenamiento",
+     "clinical_significance": "El reordenamiento monoclonal demuestra clonalidad T en algunos casos de la variante linfocítica."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [
+     "Posible evolución a linfoma T periférico."
+    ],
+    "survivorship_notes": "La aparición de un linfoma T puede condicionar el pronóstico."
+   }
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}
