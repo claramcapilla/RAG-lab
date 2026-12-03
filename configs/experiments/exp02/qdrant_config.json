@@ -1,0 +1,14 @@
+
+{
+  "url": "http://127.0.0.1:6333",
+  "timeout": 60,
+  "collection_prefix": "exp01",
+  "distance": "Cosine",
+  "payload_indexes": {
+    "doc_id": "keyword",
+    "document_type": "keyword",
+    "specialty": "keyword",
+    "subspecialty": "keyword",
+    "group_name": "keyword"
+  }
+}

@@ -1,0 +1,16 @@
+
+{
+  "paths": {
+    "retrieval_file": "output/retrieval/exp01/retrieval01.json",
+    "output_dir": "output/reranking/exp01",
+    "output_name": "reranking01"
+  },
+  "reranking": {
+    "model_name": "BAAI/bge-reranker-v2-m3",
+    "candidate_k": 30,
+    "output_k": [3, 5, 10],
+    "max_length": 512,
+    "batch_size": 8,
+    "device": "auto"
+  }
+}
