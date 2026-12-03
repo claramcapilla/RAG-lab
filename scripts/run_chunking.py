@@ -395,10 +395,16 @@ def load_documents(settings: Settings) -> list[dict[str, Any]]:
             document_type = detect_document_type(data)
 
         except ValueError as exc:
-            raise ValueError(
-                f"Error identificando el tipo documental "
-                f"del archivo: {relative_path}"
-            ) from exc
+            print("\nERROR DETECTANDO TIPO DOCUMENTAL")
+            print(f"Archivo: {relative_path}")
+            print(f"Tipo de data: {type(data).__name__}")
+
+            if isinstance(data, dict):
+                print(f"Claves principales: {list(data.keys())}")
+                print(f"Valor de title: {repr(data.get('title'))}")
+                print(f"Tipo de title: {type(data.get('title')).__name__}")
+
+            raise
 
         document_name = extract_document_name(
             data,
