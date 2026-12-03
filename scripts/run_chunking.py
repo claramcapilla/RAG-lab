@@ -403,7 +403,6 @@ def load_documents(settings: Settings) -> list[dict[str, Any]]:
                 print(f"Claves principales: {list(data.keys())}")
                 print(f"Valor de title: {repr(data.get('title'))}")
                 print(f"Tipo de title: {type(data.get('title')).__name__}")
-
             raise
 
         document_name = extract_document_name(
