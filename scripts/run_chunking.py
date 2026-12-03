@@ -391,7 +391,14 @@ def load_documents(settings: Settings) -> list[dict[str, Any]]:
         # METADATOS
         # ----------------------------------------------------
 
-        document_type = detect_document_type(data)
+        try:
+            document_type = detect_document_type(data)
+
+        except ValueError as exc:
+            raise ValueError(
+                f"Error identificando el tipo documental "
+                f"del archivo: {relative_path}"
+            ) from exc
 
         document_name = extract_document_name(
             data,
