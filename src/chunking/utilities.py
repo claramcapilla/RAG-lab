@@ -41,20 +41,16 @@ def detect_document_type(data: dict) -> str:
     candidates = []
 
     # Ficha técnica
-    medicine_name = data.get("medicine_name")
-    if isinstance(medicine_name, str) and medicine_name.strip():
+    if "medicine_name" in data:
         candidates.append("ficha_tecnica")
 
     # Guideline
     metadata = data.get("metadata")
-    if isinstance(metadata, dict):
-        title = metadata.get("title")
-        if isinstance(title, str) and title.strip():
-            candidates.append("guideline")
+    if isinstance(metadata, dict) and "title" in metadata:
+        candidates.append("guideline")
 
     # Paper
-    title = data.get("title")
-    if isinstance(title, str) and title.strip():
+    if "title" in data:
         candidates.append("paper")
 
     if len(candidates) == 1:
