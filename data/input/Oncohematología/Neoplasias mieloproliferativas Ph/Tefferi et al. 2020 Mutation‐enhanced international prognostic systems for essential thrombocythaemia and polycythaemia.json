@@ -1,0 +1,1537 @@
+{
+ "title": "Mutation-enhanced international prognostic systems for essential thrombocythaemia and polycythaemia vera",
+ "authors": [
+  "Ayalew Tefferi",
+  "Paola Guglielmelli",
+  "Terra L. Lasho",
+  "Giacomo Coltro",
+  "Christy M. Finke",
+  "Giuseppe G. Loscocco",
+  "Benedetta Sordi",
+  "Natasha Szuber",
+  "Giada Rotunno",
+  "Annalisa Pacilli",
+  "Curtis A. Hanson",
+  "Rhett P. Ketterling",
+  "Animesh Pardanani",
+  "Naseema Gangat",
+  "Alessandro M. Vannucchi"
+ ],
+ "journal": null,
+ "year": null,
+ "doi": null,
+ "trial_registration": null,
+ "article_type": "cohort",
+ "article_subtype": "Retrospective two-centre study developing and validating prognostic models",
+ "medical_specialty": "Hematology",
+ "keywords": [
+  "prognosis",
+  "survival",
+  "myelofibrosis",
+  "leukemia",
+  "mutation",
+  "karyotype"
+ ],
+ "language": "en",
+ "condition_or_topic": "Survival prognostication incorporating genetic information in essential thrombocythaemia (ET) and polycythaemia vera (PV).",
+ "clinical_background": "ET and PV are myeloproliferative neoplasms (MPN) associated with reduced life expectancy and risks of leukaemic transformation and fibrotic progression. Tefferi et al. (2014) reported median survival estimates of 20 years for ET and 14 years for PV; among patients younger than 60 years, the corresponding estimates approached 33 years and 24 years. Cerquozzi & Tefferi (2015) reported 15-year leukaemic transformation estimates of 2·1–5·3% in ET and 5·5–18·7% in PV, with fibrotic progression estimates over a similar period of 4–11% and 6–14%, respectively. Existing survival models, including IPSET for ET and the IWG score for PV, rely on clinical variables such as age, thrombosis history and leukocyte count. Previous studies have established prognostic contributions from karyotype and mutations in MPN, particularly PMF, leading to models that incorporate genetic information. In ET, abnormal karyotype is uncommon and its prognostic importance remains uncertain; in PV, previous reports have demonstrated an independent association between abnormal karyotype and survival. These findings provide a rationale for investigating whether genetic information can improve prognostication in ET and PV.",
+ "objectives": [
+  "Investigate whether integrating genetic information with clinical risk variables can improve survival prediction in ET and PV.",
+  "Develop mutation-enhanced prognostic models for ET and PV, validate their performance in the Mayo and Florence cohorts, and compare their predictive accuracy with IPSET for ET and the IWG score for PV."
+ ],
+ "clinical_question": "In patients with ET or PV, does prognostic assessment combining genetic information and clinical risk factors, compared with the clinically based IPSET for ET or IWG score for PV, improve survival prediction?",
+ "study_design": "Two-institution study using retrospectively collected clinical and molecular data to develop and validate mutation-enhanced prognostic models for ET and PV. Both institutions' review boards approved the study. Models were initially developed using the Mayo cohort and validated using the Florence cohort; models derived from pooled data were subsequently evaluated separately in each cohort.",
+ "population": {
+  "description": "The study comprised 906 molecularly annotated patients: 416 from Mayo Clinic and 490 from the University of Florence, including 502 with ET and 404 with PV. The Mayo/Florence cohorts comprised 270/232 patients with ET, with median ages of 57/54 years and 60/59% females, and 146/258 patients with PV, with median ages of 63/58 years and 52/44% females. Clinical and laboratory information corresponded to initial diagnosis/referral; for the majority, first referral occurred at diagnosis or within the first year.",
+  "inclusion_criteria": [
+   "Consecutive patients with PV or ET evaluated at either participating institution who had next-generation sequencing (NGS)-derived mutation information available.",
+   "PV and ET diagnoses, together with any leukaemic or fibrotic transformation events, were confirmed through clinical and bone marrow examinations in accordance with the 2016 World Health Organization (WHO) criteria."
+  ],
+  "exclusion_criteria": [],
+  "n_patients": 906,
+  "mean_age": null,
+  "care_setting": "Mayo Clinic, Rochester, MN, USA, and University of Florence, Florence, Italy."
+ },
+ "interventions": [],
+ "comparators": [
+  "Patients with versus without adverse mutations.",
+  "MIPSS-ET versus IPSET for survival prediction in ET.",
+  "MIPSS-PV versus the IWG score for survival prediction in PV."
+ ],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": "Analyses used clinical and laboratory measurements from initial diagnosis/referral. Continuous-variable distributions were compared using Mann–Whitney or Kruskal–Wallis tests, and categorical variables using the chi-square test. Cox regression assessed predictors of overall (OS), leukaemia-free (LFS) and myelofibrosis-free (MFFS) survival. Kaplan–Meier curves described time-to-event outcomes, with log-rank tests for comparisons; P < 0·05 defined statistical significance. ROC curves determined age thresholds. Mutations were classified as adverse for model development only when their prognostic relevance was validated in both cohorts. Age-adjusted multivariable analyses incorporated genetic and clinical variables. Hazard ratio (HR)-weighted point allocation combined molecular and clinical predictors into MIPSS models. Predictive performance relative to IPSET and the IWG score was assessed with the Akaike Information Criterion (AIC) and area under the curve (AUC); AUC estimates came from logistic regression predicting survival at 10 years. Pooled analyses included complete information for 451 patients with ET and 336 with PV; leukocyte counts were available in 787 patients. Karyotype was omitted from the pooled model because its independent survival association in PV was not confirmed in Florence and cytogenetic testing is often absent from routine practice. NGS coding-region variants were filtered against the Exome Aggregation Consortium (ExAC) database and annotated using the Catalogue of Somatic Mutations in Cancer (COSMIC) database as mutations or variants of uncertain significance (VUS). Cytogenetic analyses used standard methods and International System for Human Cytogenetic Nomenclature criteria. Calculations used JMP® Pro 13.0.0 for Mayo and IBM SPSS Statistics for Windows, version 24 for the Italian cohort.",
+ "follow_up": "Patients were followed until death or their most recent assessment, using medical records or direct communication with patients or their physicians. Median follow-up in the Mayo/Florence cohorts was 9·9/12·9 years for ET and 10·7/12·4 years for PV. In the Mayo cohort overall, median follow-up was 10·1 years, with a range of 0–37 years.",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "interpretation": "The findings suggest that integrating genetic information can improve prognostic assessment in ET and PV. Spliceosome mutations contribute prognostic information in ET (SF3B1, SRSF2 and U2AF1) and PV (SRSF2), while TP53 mutations predict leukaemic transformation in ET. The prolonged follow-up also demonstrated an independent association between spliceosome mutations and overall survival in both diseases. Adding mutation information appears to reinforce, rather than displace, established clinical prognostic factors. Although the models derived from separate and merged cohort analyses differ, the authors regard them as equally effective.",
+ "comparison_with_prior_evidence": "The authors' earlier study had identified prognostic relevance for TP53, SF3B1 and U2AF1 mutations in ET and SRSF2 mutations in PV, while also implicating EZH2, LNK and IDH2 in ET and ASXL1 and IDH2 in PV (Tefferi et al., 2016b). Reports by Lundberg et al. (2014) and Rampal et al. (2014) also supported the leukaemogenic potential of TP53 mutations, and Senin et al. (2018) described prognostic relevance for spliceosome mutations in MPN. The increased risk of fibrotic transformation among ET patients with spliceosome mutations agrees with Grinfeld et al. (2018). The authors describe their PV karyotype observations as consistent with Barraco et al. (2017) and Tang et al. (2017). Unlike PMF, neither karyotype nor driver mutational status has been shown to influence OS in ET; prior work instead linked JAK2 mutations to thrombosis and MPL mutations to fibrotic transformation (Elala et al., 2016). Compared with IPSET, MIPSS-ET retains advanced age and leukocytosis, adds male sex and no longer includes thrombosis history. MIPSS-PV shares advanced age, leukocytosis and thrombosis history with the conventional IWG score for PV.",
+ "clinical_implications": [
+  "Mutation information may refine survival prediction beyond clinical variables in ET and PV.",
+  "Spliceosome mutations can identify patients at increased risk of fibrotic progression, and TP53 mutations identify increased risk of leukaemic transformation in ET.",
+  "Clinically low-risk patients found to carry adverse mutations are likely to benefit from closer surveillance and participation in early intervention clinical studies."
+ ],
+ "practice_implications": [
+  "Because adverse mutations are uncommon and NGS testing has availability and financial constraints, the authors recommend individualized testing decisions and consideration of testing in clinically low-risk patients: those below 60 years of age without leukocytosis or thrombosis history.",
+  "When karyotype information is available, the authors recommend incorporating it into risk assessment in both ET and PV.",
+  "For current use, the authors recommend the combined analysis-derived MIPSS-ET, incorporating age, gender, mutations and leukocyte count, and MIPSS-PV, incorporating age, mutations, leukocyte count and thrombosis history."
+ ],
+ "limitations": [
+  "NGS testing has limited availability in community practice and financial implications that constrain its application to all patients with ET or PV.",
+  "Karyotype information is frequently unavailable in routine ET and PV assessment; only half of the Florence cohort had cytogenetic information, and abnormal karyotypes were uncommon, particularly in ET.",
+  "Fibrotic transformation rates differed between the Mayo and Florence cohorts.",
+  "Some patients classified as ET might have had unrecognized early/prefibrotic PMF.",
+  "The effect of mutations on treatment response was difficult to establish because patients received one or more drugs during their disease course."
+ ],
+ "strengths": [
+  "Compared with the authors' earlier targeted deep sequencing study, this investigation included a larger cohort with detailed clinical and genomic characterization.",
+  "Careful review of genomic findings from both centres supported development of what the authors describe as the first molecularly enhanced prognostic model for ET and PV.",
+  "The Mayo cohort had prolonged and complete follow-up, with median follow-up 10·1 years, range 0–37 years, and roughly half of patients followed until death.",
+  "Mutations associated with overall, myelofibrosis-free and leukaemia-free survival were consistent across the cohorts despite their differing fibrotic transformation rates.",
+  "Models initially developed in the Mayo cohort were validated in the Florence cohort; merging the cohorts subsequently increased the number of informative cases, and the final model used molecular and clinical variables consistent across both cohorts."
+ ],
+ "open_questions": [
+  "Whether spliceosome mutations in patients classified as ET reflect unrecognized early/prefibrotic PMF or participate pathogenetically in pathways of MPN progression remains unresolved.",
+  "The prognostic contribution of karyotype in ET remains unsettled; its borderline significance in the Mayo cohort, with multivariable P = 0·06, warrants further investigation before dismissing its relevance."
+ ],
+ "future_directions": [
+  "Further studies are needed to validate the findings and improve molecularly based prognostic assessment in ET and PV.",
+  "Future prognostic cytogenetic studies should investigate specific abnormalities."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "essential thrombocythaemia",
+   "context": "Study disease for which clinical and mutation data were combined to develop and validate MIPSS-ET."
+  },
+  {
+   "name": "polycythaemia vera",
+   "context": "Study disease for which clinical and mutation data were combined to develop and validate MIPSS-PV."
+  },
+  {
+   "name": "primary myelofibrosis",
+   "context": "Related disease discussed as a precedent for genetically informed prognostic models; occult early disease was considered a possible explanation for some findings in ET."
+  },
+  {
+   "name": "pre-fibrotic myelofibrosis",
+   "context": "Related MPN discussed as a possible occult diagnosis in some patients classified as ET."
+  },
+  {
+   "name": "myeloproliferative neoplasms",
+   "context": "Disease group encompassing ET, PV and PMF, providing the setting for discussion of mutations, survival and progression."
+  },
+  {
+   "name": "leukaemic transformation",
+   "context": "Progression outcome assessed in both diseases; TP53 mutations predicted this outcome in ET."
+  },
+  {
+   "name": "fibrotic progression",
+   "context": "Progression outcome assessed in ET and PV; validated associations with SF3B1 and U2AF1 mutations were identified in ET."
+  },
+  {
+   "name": "thrombosis",
+   "context": "Clinical event examined in relation to mutations; events before or after diagnosis contributed to the merged MIPSS-PV model."
+  },
+  {
+   "name": "arterial thrombosis",
+   "context": "Thrombotic event subtype associated with absence of ASXL1 and RUNX1 mutations in a separate collaborative analysis discussed by the authors."
+  },
+  {
+   "name": "venous thrombosis",
+   "context": "Thrombotic event subtype associated with JAK2 mutations in ET and PV and absence of SRSF2 mutations in ET in a separate collaborative analysis."
+  },
+  {
+   "name": "leukocytosis",
+   "context": "Clinical risk factor incorporated into the merged MIPSS-ET and MIPSS-PV models."
+  },
+  {
+   "name": "palpable splenomegaly",
+   "context": "Presenting characteristic compared between ET and PV and evaluated as a survival risk variable."
+  },
+  {
+   "name": "bleeding disorders",
+   "context": "Concurrent conditions reported among ET patients with low haemoglobin."
+  },
+  {
+   "name": "iron deficiency anaemia",
+   "context": "Concurrent condition reported among ET patients with low haemoglobin."
+  },
+  {
+   "name": "chronic renal insufficiency",
+   "context": "Concurrent condition reported among ET patients with low haemoglobin."
+  },
+  {
+   "name": "sickle cell anaemia",
+   "context": "Rare concurrent condition reported among ET patients with low haemoglobin."
+  },
+  {
+   "name": "Osler–Weber–Rendu disease",
+   "context": "Rare concurrent condition reported among ET patients with low haemoglobin."
+  },
+  {
+   "name": "myeloid malignancies",
+   "context": "Broader disease group used to contextualize the diagnostic and prognostic contribution of genetic information."
+  },
+  {
+   "name": "acute myeloid leukaemia",
+   "context": "Cited as another myeloid malignancy in which genetic abnormalities provide independent prognostic information."
+  },
+  {
+   "name": "myelodysplastic syndromes",
+   "context": "Cited as another setting in which genetic findings contribute to prognostic assessment."
+  },
+  {
+   "name": "chronic myelomonocytic leukaemia",
+   "context": "Cited as another disease with established prognostic contributions from genetic abnormalities."
+  },
+  {
+   "name": "post-polycythemia vera and post-essential thrombocythemia myelofibrosis",
+   "context": "Disease states addressed in cited publications concerning transformation criteria and cytogenetic prognosis."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "cytoreductive therapy",
+   "mechanism": null,
+   "context": "Treatment exposure was documented during disease follow-up; multiple drug exposures limited assessment of mutation-related treatment response."
+  },
+  {
+   "name": "hydroxycarbamide",
+   "mechanism": null,
+   "context": "One of the treatments received at the treating physician's discretion during the disease course."
+  },
+  {
+   "name": "anagrelide",
+   "mechanism": null,
+   "context": "One of the treatments received at the treating physician's discretion during the disease course."
+  },
+  {
+   "name": "ruxolitinib",
+   "mechanism": null,
+   "context": "One of the treatments received at the treating physician's discretion during the disease course."
+  },
+  {
+   "name": "interferon",
+   "mechanism": null,
+   "context": "One of the treatments received at the treating physician's discretion during the disease course."
+  },
+  {
+   "name": "busulphan",
+   "mechanism": null,
+   "context": "One of the treatments received at the treating physician's discretion during the disease course."
+  },
+  {
+   "name": "pipobroman",
+   "mechanism": null,
+   "context": "One of the treatments received at the treating physician's discretion during the disease course."
+  },
+  {
+   "name": "radioactive phosphorus",
+   "mechanism": null,
+   "context": "Treatment reported in two patients."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "JAK2",
+   "role": "Driver mutation and thrombosis-associated marker",
+   "context": "Driver mutation assessed in ET and PV; VAF had no independent effect on OS, MFFS or LFS. Associations with thrombosis were discussed from a separate collaborative analysis."
+  },
+  {
+   "name": "CALR",
+   "role": "Driver mutation and contextual prognostic marker",
+   "context": "Driver mutation assessed in ET; earlier PMF studies were cited for the favourable survival association of type 1-like CALR mutations."
+  },
+  {
+   "name": "MPL",
+   "role": "Driver mutation and contextual progression marker",
+   "context": "Driver mutation assessed in ET; an association with increased fibrotic transformation in ET was attributed to earlier research."
+  },
+  {
+   "name": "TET2",
+   "role": "Mutation frequency and prognostic assessment",
+   "context": "Mutations were more frequent in PV than ET in both cohorts; the Mayo PV survival association was not significant after age adjustment."
+  },
+  {
+   "name": "ASXL1",
+   "role": "Mutation frequency, contextual prognosis and thrombosis association",
+   "context": "A frequent non-driver mutation; prior studies linked it to adverse prognosis in PMF and PV, while a separate collaborative analysis associated its absence, together with absence of RUNX1 mutations, with arterial thrombosis."
+  },
+  {
+   "name": "DNMT3A",
+   "role": "Mutation frequency and prognostic assessment",
+   "context": "Among the more frequent non-driver mutations in ET and included in survival analyses."
+  },
+  {
+   "name": "SF3B1",
+   "role": "Adverse prognostic marker",
+   "context": "Validated in both cohorts as an adverse marker for OS and MFFS in ET and included in the adverse mutation set used for MIPSS-ET."
+  },
+  {
+   "name": "SH2B3",
+   "role": "Mutation frequency and prognostic assessment",
+   "context": "Among the more frequent non-driver mutations in PV and evaluated in survival analyses."
+  },
+  {
+   "name": "SRSF2",
+   "role": "Adverse prognostic marker",
+   "context": "Validated as adverse for OS in ET and for OS and LFS in PV; included in both MIPSS models. A separate analysis associated its absence with venous thrombosis in ET."
+  },
+  {
+   "name": "KIT",
+   "role": "Prognostic assessment",
+   "context": "Mutation included in the Mayo cohort frequency and survival analyses."
+  },
+  {
+   "name": "IDH2",
+   "role": "Cohort-specific and contextual prognostic marker",
+   "context": "Associated with adverse OS and LFS in Mayo PV analyses but not retained as a validated adverse mutation across both cohorts; earlier prognostic findings in ET, PV and PMF were also discussed."
+  },
+  {
+   "name": "TP53",
+   "role": "Leukaemic transformation marker",
+   "context": "Validated as predictive of leukaemic transformation in ET and included in the adverse mutation set used for MIPSS-ET."
+  },
+  {
+   "name": "U2AF1",
+   "role": "Adverse progression marker",
+   "context": "Validated as adverse for MFFS in ET and included in the MIPSS-ET adverse mutation set; an adverse MFFS association in Mayo PV was not validated across both cohorts."
+  },
+  {
+   "name": "RUNX1",
+   "role": "Cohort-specific prognostic and thrombosis-associated marker",
+   "context": "Associated with LFS in Florence ET and Mayo PV analyses but not retained in the validated adverse mutation sets; a separate analysis linked its absence, together with absence of ASXL1 mutations, to arterial thrombosis."
+  },
+  {
+   "name": "EZH2",
+   "role": "Cohort-specific and contextual prognostic marker",
+   "context": "Associated with adverse OS and LFS in Mayo ET analyses but not retained in the validated adverse mutation set; also discussed as an established HMR mutation in PMF."
+  },
+  {
+   "name": "CBL",
+   "role": "Prognostic assessment",
+   "context": "Mutation included in Mayo cohort frequency and survival analyses."
+  },
+  {
+   "name": "IDH1",
+   "role": "Contextual adverse prognostic marker",
+   "context": "Listed among HMR mutations with adverse survival associations in earlier PMF studies."
+  },
+  {
+   "name": "U2AF1 Q157",
+   "role": "Contextual adverse prognostic variant",
+   "context": "Specific variant listed among HMR mutations associated with adverse survival in PMF in prior research."
+  },
+  {
+   "name": "LNK",
+   "role": "Previously reported prognostic marker",
+   "context": "Named among mutations implicated in ET prognosis by the authors' earlier study."
+  },
+  {
+   "name": "karyotype",
+   "role": "Cytogenetic prognostic marker",
+   "context": "Evaluated alongside mutations and clinical factors; included in the Mayo-derived MIPSS-PV but omitted from merged models. The authors recommend incorporating available karyotype information into risk assessment."
+  },
+  {
+   "name": "high molecular risk (HMR) mutations",
+   "role": "Contextual adverse prognostic mutation group",
+   "context": "Mutation group discussed as an established contributor to adverse survival and genetically enhanced risk models in PMF."
+  },
+  {
+   "name": "spliceosome gene mutations",
+   "role": "Prognostic mutation group",
+   "context": "Central genetic finding supporting improved survival prediction in ET and PV and identification of ET patients at increased risk of fibrotic progression."
+  },
+  {
+   "name": "NPM1",
+   "role": null,
+   "context": "Appears in a cited study title concerning the prognostic significance of IDH1 and IDH2 mutations in acute myeloid leukemia."
+  },
+  {
+   "name": "FLT3",
+   "role": null,
+   "context": "Internal tandem duplication status appears in a cited study title concerning IDH1 and IDH2 mutations in acute myeloid leukemia."
+  },
+  {
+   "name": "JAK2V617F",
+   "role": null,
+   "context": "Specific mutation named in the title of a cited study of non-driver mutations and long-term molecular follow-up in PV or ET."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "MIPSS-ET",
+   "description": "Three-tiered survival prognostic model for ET. The recommended merged-cohort version combines adverse mutations, age, male sex and leukocyte count."
+  },
+  {
+   "name": "MIPSS-PV",
+   "description": "Three-tiered survival prognostic model for PV. The recommended merged-cohort version combines adverse mutations, age, leukocyte count and thrombosis history; the earlier Mayo-derived version also used karyotype."
+  },
+  {
+   "name": "IPSET",
+   "description": "Conventional clinical survival score for ET used as a comparator; the study reported better predictive performance with MIPSS-ET."
+  },
+  {
+   "name": "IWG score for PV",
+   "description": "Conventional PV survival model using age, leukocytosis and thrombosis history, compared with MIPSS-PV."
+  },
+  {
+   "name": "MIPSS70",
+   "description": "Previously developed mutation-enhanced PMF prognostic model for transplant-age patients, discussed as a precedent for genetic risk assessment in ET and PV."
+  },
+  {
+   "name": "MIPSS70+ version 2.0",
+   "description": "Previously developed PMF prognostic model incorporating mutations and karyotype, cited as background."
+  },
+  {
+   "name": "GIPSS",
+   "description": "Previously developed genetically based PMF prognostic system cited as background."
+  },
+  {
+   "name": "2016 World Health Organization (WHO) criteria",
+   "description": "Criteria cited for confirmation of ET and PV diagnoses and leukaemic or fibrotic transformation using clinical and bone marrow examinations."
+  },
+  {
+   "name": "International System for Human Cytogenetic Nomenclature",
+   "description": "Nomenclature criteria used to report cytogenetic findings."
+  }
+ ],
+ "tables": [
+  {
+   "title": "Table I. Baseline clinical and laboratory findings in 416 Mayo Clinic patients with ET or PV",
+   "data": {
+    "columns": [
+     "Characteristic",
+     "Entire cohort (n = 416)",
+     "ET group (n = 270)",
+     "PV group (n = 146)",
+     "P value"
+    ],
+    "rows": [
+     [
+      "Age, years; median (range)",
+      "59 (18–95)",
+      "57 (18–92)",
+      "63 (20–95)",
+      "0·006"
+     ],
+     [
+      "Male patients; n (%)",
+      "178 (43)",
+      "108 (40)",
+      "70 (48)",
+      "0·1"
+     ],
+     [
+      "Haemoglobin, g/l; median (range); evaluable n = 382 (92%)",
+      "146 (69–240)",
+      "137 (69–179)*",
+      "179 (161–240)",
+      "<0·001"
+     ],
+     [
+      "Platelet count, ×109/l; median (range); evaluable n = 407 (98%)",
+      "730 (44–3330)",
+      "844 (451–3330)",
+      "443 (44–2080)",
+      "<0·001"
+     ],
+     [
+      "Platelet count >1000 × 109/l; n (%); evaluable n = 407 (98%)",
+      "88 (22)",
+      "82 (31)",
+      "6 (4)",
+      "<0·001"
+     ],
+     [
+      "Leukocyte count, x 109/l; median (range); evaluable n = 399 (96%)",
+      "9·6 (2·7–70·7)",
+      "8·7 (2·7–70·7)",
+      "11·7 (4·5–51·8)",
+      "<0·001"
+     ],
+     [
+      "Leukocyte count ≥11 × 109/l; n (%); evaluable n = 399 (96%)",
+      "145 (36)",
+      "64 (25)",
+      "81 (57)",
+      "<0·001"
+     ],
+     [
+      "Leukocyte count ≥15 × 109/l; n (%); evaluable n = 399 (96%)",
+      "61 (15)",
+      "23 (9)",
+      "38 (27)",
+      "<0·001"
+     ],
+     [
+      "Spleen palpable on examination; evaluable n = 412 (99%)",
+      "86 (21)",
+      "48 (18)",
+      "38 (27)",
+      "0·04"
+     ],
+     [
+      "Any thrombosis before or at diagnosis",
+      "91 (22)",
+      "47 (17)",
+      "44 (30)",
+      "0·004"
+     ],
+     [
+      "Venous thrombosis before or at diagnosis",
+      "42 (10)",
+      "19 (7)",
+      "23 (16)",
+      "0·006"
+     ],
+     [
+      "Arterial thrombosis before or at diagnosis",
+      "62 (15)",
+      "33 (12)",
+      "29 (20)",
+      "0·04"
+     ],
+     [
+      "Karyotype; evaluable n = 345 (83%)",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Normal karyotype; n (%)",
+      "306 (89)",
+      "208 (91)",
+      "98 (84)",
+      "0·04"
+     ],
+     [
+      "Abnormal karyotype; n (%)",
+      "39 (12)",
+      "20 (9)",
+      "19 (16)",
+      null
+     ],
+     [
+      "Progression to fibrosis; n (%)",
+      "63 (15)",
+      "44 (16)",
+      "19 (13)",
+      "0·4"
+     ],
+     [
+      "Transformation to leukaemia; n (%)",
+      "19 (5)",
+      "12 (4)",
+      "7 (5)",
+      "0·9"
+     ],
+     [
+      "Follow-up, years; median (range)",
+      "10·1 (0–37)",
+      "9·9 (0–34·6)",
+      "10·7 (0–36·7)",
+      "0·5"
+     ],
+     [
+      "Deaths; n (%)",
+      "177 (43)",
+      "104 (39)",
+      "73 (50)",
+      "0·03"
+     ],
+     [
+      "Mutation findings†",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "JAK2 mutation; n (%)",
+      "292 (70)",
+      "146 (54)",
+      "146 (100)",
+      "<0·001"
+     ],
+     [
+      "CALR mutation; n (%)",
+      "79 (19)",
+      "79 (29)",
+      "0 (0)",
+      "<0·001"
+     ],
+     [
+      "TET2 mutation; n (%)",
+      "50 (12)",
+      "25 (9)",
+      "25 (17)",
+      "0·03"
+     ],
+     [
+      "ASXL1 mutation; n (%)",
+      "33 (8)",
+      "18 (7)",
+      "15 (10)",
+      "0·3"
+     ],
+     [
+      "DNMT3A mutation; n (%)",
+      "23 (6)",
+      "19 (7)",
+      "4 (3)",
+      "0·07"
+     ],
+     [
+      "SF3B1 mutation; n (%)",
+      "18 (4)",
+      "14 (5)",
+      "4 (3)",
+      "0·3"
+     ],
+     [
+      "SH2B3 mutation; n (%); evaluable n = 393 (94%)",
+      "13 (3)",
+      "3 (1)",
+      "10 (7)",
+      "0·002"
+     ],
+     [
+      "SRSF2 mutation; n (%)",
+      "11 (3)",
+      "6 (2)",
+      "5 (3)",
+      "0·5"
+     ],
+     [
+      "MPL mutation; n (%)",
+      "11 (3)",
+      "11 (4)",
+      "0 (0)",
+      "0·009"
+     ],
+     [
+      "KIT mutation; n (%)",
+      "9 (2)",
+      "5 (2)",
+      "4 (3)",
+      "0·7"
+     ],
+     [
+      "IDH2 mutation; n (%)",
+      "7 (2)",
+      "4 (1)",
+      "3 (2)",
+      "0·7"
+     ],
+     [
+      "TP53 mutation; n (%)",
+      "7 (2)",
+      "5 (2)",
+      "2 (1)",
+      "1·0"
+     ],
+     [
+      "U2AF1 mutation; n (%)",
+      "6 (1)",
+      "3 (1)",
+      "3 (2)",
+      "0·4"
+     ],
+     [
+      "RUNX1 mutation; n (%)",
+      "6 (1)",
+      "4 (1)",
+      "2 (1)",
+      "1·0"
+     ],
+     [
+      "EZH2 mutation; n (%)",
+      "6 (1)",
+      "5 (2)",
+      "1 (1)",
+      "0·7"
+     ],
+     [
+      "CBL mutation; n (%)",
+      "5 (1)",
+      "3 (1)",
+      "2 (1)",
+      "1·0"
+     ]
+    ]
+   },
+   "summary": "The Mayo cohort comprised 270 patients with ET and 146 with PV. Compared with ET, PV was associated with older age, higher haemoglobin and leukocyte counts, lower platelet counts, and more frequent palpable splenomegaly and thrombosis before or at diagnosis. TET2 and SH2B3 mutations were more frequent in PV. The mutation section includes variants occurring in at least 1% of patients. The asterisk identifies ET patients whose low haemoglobin accompanied bleeding disorders, iron deficiency anaemia, chronic renal insufficiency, or uncommon conditions including sickle cell anaemia and Osler–Weber–Rendu disease. The table identifies statistical significance at p < 0.05."
+  },
+  {
+   "title": "Table II. Mutation associations with survival outcomes in 416 Mayo Clinic patients with ET or PV",
+   "data": {
+    "columns": [
+     "Mutation or outcome",
+     "ET univariate: P value (HR, 95% CI)",
+     "ET multivariable: P value (HR, 95% CI)",
+     "PV univariate: P value (HR, 95% CI)",
+     "PV multivariable: P value (HR, 95% CI)"
+    ],
+    "rows": [
+     [
+      "Overall survival",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "JAK2 mutation",
+      "0·07 (1·4, 0·9–2·1)",
+      null,
+      null,
+      null
+     ],
+     [
+      "CALR mutation",
+      "0·05 (0·6, 0·4–1·0)",
+      null,
+      null,
+      null
+     ],
+     [
+      "TET2 mutation",
+      "0·2 (1·3, 0·7–2·2)",
+      null,
+      "0·03 (1·9, 1·1–3·3); age-adjusted P = 0·6*",
+      null
+     ],
+     [
+      "ASXL1 mutation",
+      "0·3 (1·4, 0·7–2·4)",
+      null,
+      "0·9 (1·0, 0·5–2·0)",
+      null
+     ],
+     [
+      "DNMT3A mutation",
+      "0·6 (1·2, 0·5–2·4)",
+      null,
+      "0·4 (0·5, 0·03–2·3)",
+      null
+     ],
+     [
+      "SF3B1 mutation",
+      "0·02 (2·2, 1·2–4·0)",
+      "0·02 (2·2, 1·1–3·9)",
+      "0·7 (1·3, 0·2–4·3)",
+      null
+     ],
+     [
+      "SH2B3 mutation; evaluable N = 393",
+      "0·3 (2·5, 0·4–7·8)",
+      null,
+      "0·5 (1·3, 0·5–2·9)",
+      null
+     ],
+     [
+      "SRSF2 mutation",
+      "0·01 (4·1, 1·4–9·3)",
+      "0·04 (3·1, 1·1–7·2)",
+      "<0·0001 (14·1, 4·6–36·6)",
+      "0·0001 (13·3, 4·3–35·3)"
+     ],
+     [
+      "MPL mutation",
+      "0·4 (1·5, 0·5–3·4)",
+      null,
+      null,
+      null
+     ],
+     [
+      "KIT mutation",
+      "0·2 (2·1, 0·6–5·0)",
+      null,
+      "0·8 (0·8, 0·1–2·7)",
+      null
+     ],
+     [
+      "IDH2 mutation",
+      "0·5 (0·6, 0·1–2·3)",
+      null,
+      "0·02 (5·7, 1·4–16·0)",
+      "0·03 (5·1, 1·2–14·6)"
+     ],
+     [
+      "TP53 mutation",
+      "0·09 (2·6, 0·8–6·3)",
+      null,
+      "0·8 (0·8, 0·04–3·5)",
+      null
+     ],
+     [
+      "U2AF1 mutation",
+      "0·4 (1·8, 0·3–5·8)",
+      null,
+      "0·7 (0·7, 0·04–3·2)",
+      null
+     ],
+     [
+      "RUNX1 mutation",
+      "0·08 (3·3, 0·8–9·0)",
+      null,
+      "0·4 (2·8, 0·2–13·1)",
+      null
+     ],
+     [
+      "EZH2 mutation",
+      "0·003 (5·8, 2·0–13·2)",
+      "0·003 (5·8, 2·0–13·3)",
+      "Not estimable",
+      null
+     ],
+     [
+      "CBL mutation",
+      "0·4 (1·8, 0·4–4·8)",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "Leukaemia-free survival",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "JAK2 mutation",
+      "0·7 (1·3, 0·4–4·4)",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "CALR mutation",
+      "0·9 (1·0, 0·3–3·1)",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "TET2 mutation",
+      "0·2 (2·7, 0·6–9·3)",
+      null,
+      "0·3 (2·4, 0·3–12·3)",
+      null
+     ],
+     [
+      "ASXL1 mutation",
+      "0·4 (2·0, 0·3–8·1)",
+      null,
+      "0·2 (3·1, 0·4–14·4)",
+      null
+     ],
+     [
+      "DNMT3A mutation",
+      "Not estimable",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "SF3B1 mutation",
+      "0·1 (4·0, 0·6–14·9)",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "SH2B3 mutation; evaluable N = 393",
+      "Not estimable",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "SRSF2 mutation",
+      "0·005 (21·2, 3·0–100)",
+      "0·003 (35·5, 4·1–248)",
+      "0·03 (36·6, 1·6–421)",
+      null
+     ],
+     [
+      "MPL mutation",
+      "Not estimable",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "KIT mutation",
+      "Not estimable",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "IDH2 mutation",
+      "0·1 (5·5, 0·7–25·3)",
+      null,
+      "0·03 (30·7, 1·4–320·6)",
+      "0·02 (60·5, 2·4–1530)"
+     ],
+     [
+      "TP53 mutation",
+      "0·008 (17·4, 2·6–75·9)",
+      "0·002 (38·6, 5·0–240)",
+      "Not estimable",
+      null
+     ],
+     [
+      "U2AF1 mutation",
+      "Not estimable",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "RUNX1 mutation",
+      "0·09 (10·9, 0·6–67·8)",
+      null,
+      "0·02 (48·4, 2·2–516)",
+      "0·01 (94·9, 3·7–2430)"
+     ],
+     [
+      "EZH2 mutation",
+      "0·003 (27·3, 3·7–144)",
+      "0·002 (44·5, 5·0–337)",
+      "Not estimable",
+      null
+     ],
+     [
+      "CBL mutation",
+      "Not estimable",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "Myelofibrosis-free survival",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "JAK2 mutation",
+      "0·9 (0·9, 0·5–1·8)",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "CALR mutation",
+      "0·9 (1·0, 0·5–1·9)",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "TET2 mutation",
+      "0·08 (0·3, 0·05–1·1)",
+      null,
+      "0·3 (1·8, 0·5–5·1)",
+      null
+     ],
+     [
+      "ASXL1 mutation",
+      "0·3 (1·7, 0·6–3·8)",
+      null,
+      "0·3 (2·0, 0·6–5·5)",
+      null
+     ],
+     [
+      "DNMT3A mutation",
+      "0·3 (1·8, 0·5–4·4)",
+      null,
+      "0·5 (2·3, 0·1–11·3)",
+      null
+     ],
+     [
+      "SF3B1 mutation",
+      "0·009 (3·5, 1·4–7·4)",
+      "0·005 (3·8, 1·5–8·2)",
+      "Not estimable",
+      null
+     ],
+     [
+      "SH2B3 mutation; evaluable N = 393",
+      "Not estimable",
+      null,
+      "0·2 (3·0, 0·4–10·5)",
+      null
+     ],
+     [
+      "SRSF2 mutation",
+      "Not estimable",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "MPL mutation",
+      "0·5 (1·6, 0·4–4·5)",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "KIT mutation",
+      "Not estimable",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "IDH2 mutation",
+      "0·3 (2·4, 0·4–7·9)",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "TP53 mutation",
+      "0·7 (1·6, 0·09–7·5)",
+      null,
+      "0·3 (3·0, 0·2–14·6)",
+      null
+     ],
+     [
+      "U2AF1 mutation",
+      "0·04 (6·7, 1·1–22·1)",
+      "0·03 (8·0, 132–27)",
+      "0·007 (8·9, 2·1–27·4)",
+      "0·007 (8·9, 2·1–27·4)"
+     ],
+     [
+      "RUNX1 mutation",
+      "0·4 (2·4, 0·1–11·2)",
+      null,
+      "Not estimable",
+      null
+     ],
+     [
+      "EZH2 mutation",
+      "0·07 (5·2, 0·8–17·5)",
+      "0·05 (6·3, 0·9–21·5)",
+      "0·04 (24·2, 1·3–150)",
+      null
+     ],
+     [
+      null,
+      "0·8 (1·3, 0·07–6·0)",
+      null,
+      "0·1 (7·2, 0·4–38)",
+      null
+     ]
+    ]
+   },
+   "summary": "Within the Mayo cohort, multivariable analyses linked SF3B1, SRSF2 and EZH2 mutations to poorer overall survival in ET, and SRSF2 and IDH2 mutations to poorer overall survival in PV. ET leukaemia-free survival was adversely associated with SRSF2, TP53 and EZH2 mutations; corresponding PV associations involved IDH2 and RUNX1. SF3B1 and U2AF1 were associated with shorter myelofibrosis-free survival in ET, and U2AF1 in PV. The apparent overall-survival association for TET2 in PV was not significant after age adjustment, undertaken because TET2 mutations also occur in older individuals. Overall-survival comparisons for JAK2, CALR and MPL in PV were designated inapplicable. The ET multivariable U2AF1 confidence interval for myelofibrosis-free survival is reported as 132–27, which is internally inconsistent. The final unlabelled row gives ET univariate 0·8 (1·3, 0·07–6·0) and PV univariate 0·1 (7·2, 0·4–38); these may belong to CBL, but the mutation assignment is uncertain. The table identifies statistical significance at p < 0.05."
+  },
+  {
+   "title": "Table III. Clinical and genetic predictors of overall survival in 416 Mayo Clinic patients with ET or PV",
+   "data": {
+    "columns": [
+     "Predictor",
+     "ET univariate: P value (HR, 95% CI)",
+     "ET multivariable, continuous age: P value (HR, 95% CI)",
+     "ET multivariable, categorical age: P value (HR, 95% CI)",
+     "PV univariate: P value (HR, 95% CI)",
+     "PV multivariable, continuous age: P value (HR, 95% CI)",
+     "PV multivariable, categorical age: P value (HR, 95% CI)"
+    ],
+    "rows": [
+     [
+      "Age, years, analysed continuously",
+      "<0·001",
+      "<0·001",
+      null,
+      "<0·001",
+      "<0·001",
+      null
+     ],
+     [
+      "Age thresholds determined by ROC curves",
+      "<0·001 (5·9, 3·8–9·4)",
+      null,
+      "<0·001 (6·0, 3·8–9·6)",
+      "<0·001 (6·3, 3·7–11)",
+      null,
+      "<0·001 (5·9, 3·2–11·2)"
+     ],
+     [
+      "ET: age >60 years; PV: age >67 years",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Male sex",
+      "<0·001 (2·0, 1·4–3·0)",
+      "0·007 (1·8, 1·2–2·8)",
+      "0·01 (1·8, 1·2–2·7)",
+      "0·7",
+      null,
+      null
+     ],
+     [
+      "Haemoglobin, g/l, analysed continuously",
+      "2·0",
+      null,
+      null,
+      "5·0",
+      null,
+      null
+     ],
+     [
+      "Platelet count, ×109/l, analysed continuously",
+      "0·5",
+      null,
+      null,
+      "0·8",
+      null,
+      null
+     ],
+     [
+      "Platelet count >1000 × 109/l",
+      "0·07 (1·5, 0·9–2·1)",
+      null,
+      null,
+      "0·7",
+      null,
+      null
+     ],
+     [
+      "Leukocyte count, ×109/l, analysed continuously",
+      "0·3",
+      null,
+      null,
+      "0·003",
+      null,
+      null
+     ],
+     [
+      "Leukocyte count ≥15 × 109/l",
+      "0·1 (1·7, 0·9–3·0)",
+      null,
+      null,
+      "0·001 (2·4, 1·5–3·9)",
+      "0·001 (3·2, 1·8–5·7)",
+      "<0·001 (3·5, 1·9–6·3)"
+     ],
+     [
+      "Spleen palpable on examination",
+      "0·05 (0·6, 0·3–1·0)",
+      null,
+      null,
+      "0·4 (0·8, 0·4–1·3)",
+      null,
+      null
+     ],
+     [
+      "Any thrombosis before or at diagnosis",
+      "0·09 (1·5, 0·9–2·4)",
+      null,
+      null,
+      "0·04 (1·7, 1·0–2·7)",
+      null,
+      null
+     ],
+     [
+      "Venous thrombosis before or at diagnosis",
+      "0·3",
+      null,
+      null,
+      "0·5 (1·2, 0·6–2·2)",
+      null,
+      null
+     ],
+     [
+      "Arterial thrombosis before or at diagnosis",
+      "0·1 (1·5, 0·9–2·5)",
+      null,
+      null,
+      "0·03 (1·8, 1·1–3·1)",
+      null,
+      null
+     ],
+     [
+      "Abnormal karyotype",
+      "0·02 (2·1, 1·1–3·8)",
+      "0·02 (2·3, 1·2–4·1)",
+      null,
+      "0·03 (2·0, 1·1–3·8)",
+      "0·1 (1·8, 0·9–3·3)",
+      "0·01 (2·5, 1·2–4·7)"
+     ],
+     [
+      "Adverse mutation present",
+      "<0·001 (2·8, 1·7–4·4)",
+      "0·008 (2·6, 1·3–4·7)",
+      "0·007 (3·1, 1·9–5·0)",
+      "<0·001 (8·7, 3·5–19·1)",
+      "0·02 (3·5, 1·2–8·8)",
+      "0·03 (3·4, 1·2–8·6)"
+     ],
+     [
+      "ET adverse mutations: SRSF2, SF3B1, U2AF1 and TP53",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PV adverse mutation: SRSF2",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   },
+   "summary": "Adverse mutations retained an association with poorer overall survival in both diseases after adjustment for clinical predictors. In ET, age and male sex contributed prognostic information; in PV, age and leukocyte count ≥15 × 109/l were important, and abnormal karyotype was significant in the categorical-age model. The document is inconsistent regarding ET karyotype: this table gives multivariable P = 0·02 with continuous age, whereas the narrative describes borderline significance at P = 0·06. The haemoglobin entries are reported as 2·0 for ET and 5·0 for PV under columns headed P value (HR, 95% CI), leaving their statistical interpretation unclear. HR denotes hazard ratio, CI denotes confidence interval, and ROC denotes receiver operating characteristic. The table identifies statistical significance at p < 0.05."
+  }
+ ],
+ "main_conclusion": "Adding mutation information improved survival prediction in ET and PV, with spliceosome mutations contributing prognostic information and identifying patients at risk of fibrotic progression, while TP53 mutations predicted leukaemic transformation in ET. The authors recommend the combined-cohort MIPSS-ET and MIPSS-PV models for current use, while calling for further validation and refinement.",
+ "narrative_summary": "This retrospective study evaluated whether genetic findings improve prognostic assessment in 906 patients with ET or PV from Mayo Clinic and the University of Florence, including 502 ET and 404 PV cases. Clinical and molecular variables were assessed using Cox regression, and HR-weighted MIPSS models were developed and applied separately to both institutional cohorts.\n\nAdverse mutations occurred in 51 (10%) ET patients and 8 (2%) PV patients. Validated adverse mutations were SF3B1, SRSF2, U2AF1 and TP53 in ET, with outcome-specific effects, and SRSF2 in PV. In merged analyses, adverse mutations independently predicted poorer overall survival in ET (HR 2·4, 95% CI 1·6–3·5) and PV (HR 7·8, 95% CI 3·1–17·0). SF3B1 and U2AF1 predicted fibrotic progression in ET, whereas TP53 predicted leukaemic transformation.\n\nThe final MIPSS-ET incorporates age, sex, mutations and leukocyte count; MIPSS-PV incorporates age, mutations, leukocyte count and thrombosis history. Their 10-year survival AUC values exceeded conventional models: 0·79 vs 0·74 for ET and 0·75 vs 0·73 for PV.\n\nThe authors recommend these combined-cohort models, while acknowledging the cost and limited community availability of NGS. They advise individualized testing, considering clinically low-risk patients below 60 years without leukocytosis or thrombosis history. Patients harbouring adverse mutations are considered likely to benefit from closer surveillance and early-intervention clinical studies. Available karyotype information should inform risk assessment. Further validation remains necessary, and some ET cases might have represented occult early/prefibrotic PMF.",
+ "main_findings": [
+  {
+   "description": "Adverse mutations independently predicted shorter overall survival in the combined ET analysis.",
+   "metric": "HR",
+   "value": "2·4",
+   "ci_95": "1·6–3·5",
+   "p_value": null,
+   "n_events": null,
+   "context": "The combined ET model included 451 patients with complete information. Adverse mutations comprised SRSF2, SF3B1, U2AF1 and TP53."
+  },
+  {
+   "description": "Age >60 years independently predicted shorter overall survival in the combined ET analysis.",
+   "metric": "HR",
+   "value": "6·6",
+   "ci_95": "4·6–9·7",
+   "p_value": null,
+   "n_events": null,
+   "context": "Combined Mayo/Florence ET analysis; 451 patients had complete information."
+  },
+  {
+   "description": "Male sex independently predicted shorter overall survival in the combined ET analysis.",
+   "metric": "HR",
+   "value": "1·8",
+   "ci_95": "1·3–2·4",
+   "p_value": null,
+   "n_events": null,
+   "context": "Combined Mayo/Florence ET analysis; 451 patients had complete information."
+  },
+  {
+   "description": "Leukocyte count ≥11 × 109/l provided additional independent prognostic information for shorter overall survival in ET.",
+   "metric": "HR",
+   "value": "1·6",
+   "ci_95": "1·1–2·2",
+   "p_value": null,
+   "n_events": null,
+   "context": "Combined Mayo/Florence ET analysis; 451 patients had complete information."
+  },
+  {
+   "description": "Adverse mutations independently predicted shorter overall survival in the combined PV analysis.",
+   "metric": "HR",
+   "value": "7·8",
+   "ci_95": "3·1–17·0",
+   "p_value": null,
+   "n_events": null,
+   "context": "The combined PV model included 336 patients with complete information. SRSF2 constituted the adverse mutation category."
+  },
+  {
+   "description": "Age >67 years independently predicted shorter overall survival in the combined PV analysis.",
+   "metric": "HR",
+   "value": "5·4",
+   "ci_95": "3·6–8·1",
+   "p_value": null,
+   "n_events": null,
+   "context": "Combined Mayo/Florence PV analysis; 336 patients had complete information."
+  },
+  {
+   "description": "Leukocyte count ≥15 × 109/l independently predicted shorter overall survival in the combined PV analysis.",
+   "metric": "HR",
+   "value": "2·8",
+   "ci_95": "1·8–4·2",
+   "p_value": null,
+   "n_events": null,
+   "context": "Combined Mayo/Florence PV analysis; 336 patients had complete information."
+  },
+  {
+   "description": "Thrombosis before or after diagnosis provided additional independent prognostic information for shorter overall survival in PV.",
+   "metric": "HR",
+   "value": "2·0",
+   "ci_95": "1·4–2·9",
+   "p_value": null,
+   "n_events": null,
+   "context": "Combined Mayo/Florence PV analysis; 336 patients had complete information."
+  },
+  {
+   "description": "The combined-data MIPSS-ET model outperformed IPSET according to model fit.",
+   "metric": "AIC",
+   "value": "1603 vs 1659",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Values correspond to MIPSS-ET and IPSET, respectively. The modified model was validated separately in the Mayo and Florence cohorts."
+  },
+  {
+   "description": "The combined-data MIPSS-ET model showed greater discrimination for survival at 10 years than IPSET.",
+   "metric": "AUC",
+   "value": "0·79 vs 0·74",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Values correspond to MIPSS-ET and IPSET, respectively."
+  },
+  {
+   "description": "The combined-data MIPSS-PV model outperformed the IWG score for PV according to model fit.",
+   "metric": "AIC",
+   "value": "1107 vs 1369",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Values correspond to MIPSS-PV and the IWG score for PV, respectively. The modified model was validated separately in the Mayo and Florence cohorts."
+  },
+  {
+   "description": "The combined-data MIPSS-PV model showed greater discrimination for survival at 10 years than the IWG score for PV.",
+   "metric": "AUC",
+   "value": "0·75 vs 0·73",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Values correspond to MIPSS-PV and the IWG score for PV, respectively. The authors noted that this advantage persisted despite the comparator's use of separate age categories, age >67 years and age 56–66."
+  },
+  {
+   "description": "Mutations retained as adverse required confirmation in both institutional cohorts.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "For ET, SF3B1 was adverse for OS and MFFS, SRSF2 for OS, TP53 for LFS and U2AF1 for MFFS. For PV, SRSF2 was adverse for OS and LFS."
+  },
+  {
+   "description": "Adverse mutations were present in a minority of patients in the merged cohorts.",
+   "metric": "Frequency",
+   "value": "51 (10%)",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "ET patients carrying SRSF2, SF3B1, U2AF1 or TP53."
+  },
+  {
+   "description": "Adverse mutations were uncommon in the merged PV cohorts.",
+   "metric": "Frequency",
+   "value": "8 (2%)",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "PV patients carrying SRSF2."
+  },
+  {
+   "description": "HR-weighted scoring from the combined analysis produced a modified three-tier MIPSS-ET.",
+   "metric": "Risk points",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The model assigned one point for male sex, one point for leukocyte count ≥11 × 109/l, two points for adverse mutations and four points for age >60 years."
+  },
+  {
+   "description": "HR-weighted scoring from the combined analysis produced a modified three-tier MIPSS-PV.",
+   "metric": "Risk points",
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The model assigned one point for thrombosis history, one point for leukocyte count ≥15 × 109/l, two points for age >67 years and three points for adverse mutations."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": null,
+  "notable_adverse_events": []
+ },
+ "subgroup_analyses": [
+  "In age-adjusted analyses including genetic and clinical variables, adverse mutations independently predicted shorter survival in each disease/institution subgroup: Mayo ET, HR 2·6, 95% CI 1·3–4·7; Mayo PV, HR 3·4, 95% CI 1·2–8·6; Florence ET, HR 2·0, 95% CI 1·1–3·6; Florence PV, HR 9·8, 95% CI 2·2–44·3.",
+  "The narrative reports mutation-independent OS predictors in Mayo ET as age >60 years, HR 5·4, 95% CI 3·3–9·1, and male gender, HR 1·7, 95% CI 1·1–2·6. Florence ET predictors were age >60 years, HR 12·4, 95% CI 6·3–24·4; male gender, HR 1·6, 95% CI 1·0–2·7; and leukocyte count ≥11 × 109/l. The narrative describes Mayo ET karyotype as borderline significant, P = 0·06.",
+  "For Florence PV, the narrative identifies age >67 years, HR 3·2, 95% CI 1·7–6·4, and leukocyte count ≥11 × 109/l, HR 2·1, 95% CI 1·1–4·0, as mutation-independent OS predictors.",
+  "In the restricted Mayo ET model containing the three independently significant OS variables, age >60 years had HR 6·0, 95% CI 3·8–9·6; adverse mutations had HR 3·1, 95% CI 1·9–5·0; and male sex had HR 1·8, 95% CI 1·2–2·7. The initial score assigned three points, two points and one point, respectively.",
+  "The initial Mayo-derived MIPSS-PV assigned one point for abnormal karyotype, HR 2·5; two points for adverse mutations, HR 3·4; two points for leukocyte count >15 × 109/l, HR 3·5; and three points for age >67 years, HR 5·9. The corresponding figure specifies leukocyte count ≥15 × 109/l. Both initial three-tier models were successfully applied to the Florence cohort; the Mayo figure populations were MIPSS-ET n = 270 and MIPSS-PV n = 117.",
+  "Mayo mutation analyses identified adverse associations with ET OS for SF3B1, SRSF2 and EZH2; ET LFS for SRSF2, EZH2 and TP53; and ET MFFS for SF3B1 and U2AF1.",
+  "Florence mutation analyses identified associations with ET OS for SF3B1, SRSF2 and U2AF1; ET LFS for TP53, U2AF1 and RUNX1; and ET MFFS for SF3B1, SRSF2 and U2AF1.",
+  "For PV, Mayo mutation analyses identified associations with OS for SRSF2 and IDH2, LFS for IDH2 and RUNX1, and MFFS for U2AF1. Florence analyses identified SRSF2 associations with both OS and LFS.",
+  "Mayo OS mutation analysis, JAK2: ET univariate P = 0·07, HR 1·4, 95% CI 0·9–2·1; the PV comparison was not applicable.",
+  "Mayo OS mutation analysis, CALR: ET univariate P = 0·05, HR 0·6, 95% CI 0·4–1·0; the PV comparison was not applicable.",
+  "Mayo OS mutation analysis, TET2: ET univariate P = 0·2, HR 1·3, 95% CI 0·7–2·2; PV univariate P = 0·03, HR 1·9, 95% CI 1·1–3·3. The PV association was not significant after age adjustment, P = 0·6.",
+  "Mayo OS mutation analysis, ASXL1: ET univariate P = 0·3, HR 1·4, 95% CI 0·7–2·4; PV univariate P = 0·9, HR 1·0, 95% CI 0·5–2·0.",
+  "Mayo OS mutation analysis, DNMT3A: ET univariate P = 0·6, HR 1·2, 95% CI 0·5–2·4; PV univariate P = 0·4, HR 0·5, 95% CI 0·03–2·3.",
+  "Mayo OS mutation analysis, SF3B1: ET univariate P = 0·02, HR 2·2, 95% CI 1·2–4·0; ET multivariable P = 0·02, HR 2·2, 95% CI 1·1–3·9; PV univariate P = 0·7, HR 1·3, 95% CI 0·2–4·3.",
+  "Mayo OS mutation analysis, SH2B3: ET univariate P = 0·3, HR 2·5, 95% CI 0·4–7·8; PV univariate P = 0·5, HR 1·3, 95% CI 0·5–2·9. SH2B3 was evaluable in 393 patients.",
+  "Mayo OS mutation analysis, SRSF2: ET univariate P = 0·01, HR 4·1, 95% CI 1·4–9·3; ET multivariable P = 0·04, HR 3·1, 95% CI 1·1–7·2; PV univariate P < 0·0001, HR 14·1, 95% CI 4·6–36·6; PV multivariable P = 0·0001, HR 13·3, 95% CI 4·3–35·3.",
+  "Mayo OS mutation analysis, MPL: ET univariate P = 0·4, HR 1·5, 95% CI 0·5–3·4; the PV comparison was not applicable.",
+  "Mayo OS mutation analysis, KIT: ET univariate P = 0·2, HR 2·1, 95% CI 0·6–5·0; PV univariate P = 0·8, HR 0·8, 95% CI 0·1–2·7.",
+  "Mayo OS mutation analysis, IDH2: ET univariate P = 0·5, HR 0·6, 95% CI 0·1–2·3; PV univariate P = 0·02, HR 5·7, 95% CI 1·4–16·0; PV multivariable P = 0·03, HR 5·1, 95% CI 1·2–14·6.",
+  "Mayo OS mutation analysis, TP53: ET univariate P = 0·09, HR 2·6, 95% CI 0·8–6·3; PV univariate P = 0·8, HR 0·8, 95% CI 0·04–3·5.",
+  "Mayo OS mutation analysis, U2AF1: ET univariate P = 0·4, HR 1·8, 95% CI 0·3–5·8; PV univariate P = 0·7, HR 0·7, 95% CI 0·04–3·2.",
+  "Mayo OS mutation analysis, RUNX1: ET univariate P = 0·08, HR 3·3, 95% CI 0·8–9·0; PV univariate P = 0·4, HR 2·8, 95% CI 0·2–13·1.",
+  "Mayo OS mutation analysis, EZH2: ET univariate P = 0·003, HR 5·8, 95% CI 2·0–13·2; ET multivariable P = 0·003, HR 5·8, 95% CI 2·0–13·3. The PV estimate could not be calculated.",
+  "Mayo OS mutation analysis, CBL: ET univariate P = 0·4, HR 1·8, 95% CI 0·4–4·8. The PV estimate could not be calculated.",
+  "Mayo LFS mutation analysis, JAK2: ET univariate P = 0·7, HR 1·3, 95% CI 0·4–4·4. The PV estimate could not be calculated.",
+  "Mayo LFS mutation analysis, CALR: ET univariate P = 0·9, HR 1·0, 95% CI 0·3–3·1. The PV estimate could not be calculated.",
+  "Mayo LFS mutation analysis, TET2: ET univariate P = 0·2, HR 2·7, 95% CI 0·6–9·3; PV univariate P = 0·3, HR 2·4, 95% CI 0·3–12·3.",
+  "Mayo LFS mutation analysis, ASXL1: ET univariate P = 0·4, HR 2·0, 95% CI 0·3–8·1; PV univariate P = 0·2, HR 3·1, 95% CI 0·4–14·4.",
+  "Mayo LFS mutation analysis, DNMT3A: estimates could not be calculated for either ET or PV.",
+  "Mayo LFS mutation analysis, SF3B1: ET univariate P = 0·1, HR 4·0, 95% CI 0·6–14·9. The PV estimate could not be calculated.",
+  "Mayo LFS mutation analysis, SH2B3: estimates could not be calculated for either ET or PV; SH2B3 was evaluable in 393 patients.",
+  "Mayo LFS mutation analysis, SRSF2: ET univariate P = 0·005, HR 21·2, 95% CI 3·0–100; ET multivariable P = 0·003, HR 35·5, 95% CI 4·1–248; PV univariate P = 0·03, HR 36·6, 95% CI 1·6–421.",
+  "Mayo LFS mutation analysis, MPL: estimates could not be calculated for either ET or PV.",
+  "Mayo LFS mutation analysis, KIT: estimates could not be calculated for either ET or PV.",
+  "Mayo LFS mutation analysis, IDH2: ET univariate P = 0·1, HR 5·5, 95% CI 0·7–25·3; PV univariate P = 0·03, HR 30·7, 95% CI 1·4–320·6; PV multivariable P = 0·02, HR 60·5, 95% CI 2·4–1530.",
+  "Mayo LFS mutation analysis, TP53: ET univariate P = 0·008, HR 17·4, 95% CI 2·6–75·9; ET multivariable P = 0·002, HR 38·6, 95% CI 5·0–240. The PV estimate could not be calculated.",
+  "Mayo LFS mutation analysis, U2AF1: estimates could not be calculated for either ET or PV.",
+  "Mayo LFS mutation analysis, RUNX1: ET univariate P = 0·09, HR 10·9, 95% CI 0·6–67·8; PV univariate P = 0·02, HR 48·4, 95% CI 2·2–516; PV multivariable P = 0·01, HR 94·9, 95% CI 3·7–2430.",
+  "Mayo LFS mutation analysis, EZH2: ET univariate P = 0·003, HR 27·3, 95% CI 3·7–144; ET multivariable P = 0·002, HR 44·5, 95% CI 5·0–337. The PV estimate could not be calculated.",
+  "Mayo LFS mutation analysis, CBL: estimates could not be calculated for either ET or PV.",
+  "Mayo MFFS mutation analysis, JAK2: ET univariate P = 0·9, HR 0·9, 95% CI 0·5–1·8. The PV estimate could not be calculated.",
+  "Mayo MFFS mutation analysis, CALR: ET univariate P = 0·9, HR 1·0, 95% CI 0·5–1·9. The PV estimate could not be calculated.",
+  "Mayo MFFS mutation analysis, TET2: ET univariate P = 0·08, HR 0·3, 95% CI 0·05–1·1; PV univariate P = 0·3, HR 1·8, 95% CI 0·5–5·1.",
+  "Mayo MFFS mutation analysis, ASXL1: ET univariate P = 0·3, HR 1·7, 95% CI 0·6–3·8; PV univariate P = 0·3, HR 2·0, 95% CI 0·6–5·5.",
+  "Mayo MFFS mutation analysis, DNMT3A: ET univariate P = 0·3, HR 1·8, 95% CI 0·5–4·4; PV univariate P = 0·5, HR 2·3, 95% CI 0·1–11·3.",
+  "Mayo MFFS mutation analysis, SF3B1: ET univariate P = 0·009, HR 3·5, 95% CI 1·4–7·4; ET multivariable P = 0·005, HR 3·8, 95% CI 1·5–8·2. The PV estimate could not be calculated.",
+  "Mayo MFFS mutation analysis, SH2B3: the ET estimate could not be calculated; PV univariate P = 0·2, HR 3·0, 95% CI 0·4–10·5. SH2B3 was evaluable in 393 patients.",
+  "Mayo MFFS mutation analysis, SRSF2: estimates could not be calculated for either ET or PV.",
+  "Mayo MFFS mutation analysis, MPL: ET univariate P = 0·5, HR 1·6, 95% CI 0·4–4·5. The PV estimate could not be calculated.",
+  "Mayo MFFS mutation analysis, KIT: estimates could not be calculated for either ET or PV.",
+  "Mayo MFFS mutation analysis, IDH2: ET univariate P = 0·3, HR 2·4, 95% CI 0·4–7·9. The PV estimate could not be calculated.",
+  "Mayo MFFS mutation analysis, TP53: ET univariate P = 0·7, HR 1·6, 95% CI 0·09–7·5; PV univariate P = 0·3, HR 3·0, 95% CI 0·2–14·6.",
+  "Mayo MFFS mutation analysis, U2AF1: ET univariate P = 0·04, HR 6·7, 95% CI 1·1–22·1; ET multivariable P = 0·03, HR 8·0, with the document reporting the internally inconsistent 95% CI 132–27; PV univariate and multivariable P = 0·007, HR 8·9, 95% CI 2·1–27·4.",
+  "Mayo MFFS mutation analysis, RUNX1: ET univariate P = 0·4, HR 2·4, 95% CI 0·1–11·2. The PV estimate could not be calculated.",
+  "Mayo MFFS mutation analysis, EZH2: ET univariate P = 0·07, HR 5·2, 95% CI 0·8–17·5; ET multivariable P = 0·05, HR 6·3, 95% CI 0·9–21·5; PV univariate P = 0·04, HR 24·2, 95% CI 1·3–150.",
+  "The continuation of the Mayo MFFS mutation results also gives univariate P = 0·8, HR 1·3, 95% CI 0·07–6·0 for ET and P = 0·1, HR 7·2, 95% CI 0·4–38 for PV. Their mutation-row attribution is ambiguous in the document; these values may belong to CBL.",
+  "Table III Mayo OS analyses: age as a continuous variable had P < 0·001 in univariate and age-continuous multivariable models for both ET and PV. For the ROC-derived age cutoffs, ET age >60 years had univariate P < 0·001, HR 5·9, 95% CI 3·8–9·4, and age-nominal multivariable P < 0·001, HR 6·0, 95% CI 3·8–9·6. PV age >67 years had univariate P < 0·001, HR 6·3, 95% CI 3·7–11, and age-nominal multivariable P < 0·001, HR 5·9, 95% CI 3·2–11·2.",
+  "Table III Mayo OS analyses, male gender: ET univariate P < 0·001, HR 2·0, 95% CI 1·4–3·0; ET age-continuous multivariable P = 0·007, HR 1·8, 95% CI 1·2–2·8; ET age-nominal multivariable P = 0·01, HR 1·8, 95% CI 1·2–2·7. PV univariate P = 0·7.",
+  "Table III places the values 2·0 for ET and 5·0 for PV in the univariate columns for haemoglobin as a continuous variable; their statistical interpretation is unclear in the document.",
+  "Table III Mayo OS analyses: continuous platelet count had univariate P = 0·5 in ET and P = 0·8 in PV. Platelets >1000 × 109/l had ET univariate P = 0·07, HR 1·5, 95% CI 0·9–2·1, and PV univariate P = 0·7.",
+  "Table III Mayo OS analyses: continuous leukocyte count had ET univariate P = 0·3. The document gives 0·003 and 0·001 for the PV univariate continuous-leukocyte result, so that result is internally inconsistent.",
+  "Table III Mayo OS analyses, leukocytes ≥15 × 109/l: ET univariate P = 0·1, HR 1·7, 95% CI 0·9–3·0; PV univariate P = 0·001, HR 2·4, 95% CI 1·5–3·9; PV age-continuous multivariable P = 0·001, HR 3·2, 95% CI 1·8–5·7; PV age-nominal multivariable P < 0·001, HR 3·5, 95% CI 1·9–6·3.",
+  "Table III Mayo OS analyses, palpable splenomegaly: ET univariate P = 0·05, HR 0·6, 95% CI 0·3–1·0; PV univariate P = 0·4, HR 0·8, 95% CI 0·4–1·3.",
+  "Table III Mayo OS analyses, any thrombosis at or before diagnosis: ET univariate P = 0·09, HR 1·5, 95% CI 0·9–2·4; PV univariate P = 0·04, HR 1·7, 95% CI 1·0–2·7.",
+  "Table III Mayo OS analyses, venous thrombosis at or before diagnosis: ET univariate P = 0·3; PV univariate P = 0·5, HR 1·2, 95% CI 0·6–2·2.",
+  "Table III Mayo OS analyses, arterial thrombosis at or before diagnosis: ET univariate P = 0·1, HR 1·5, 95% CI 0·9–2·5; PV univariate P = 0·03, HR 1·8, 95% CI 1·1–3·1.",
+  "Table III Mayo OS analyses, abnormal karyotype: ET univariate P = 0·02, HR 2·1, 95% CI 1·1–3·8; ET age-continuous multivariable P = 0·02, HR 2·3, 95% CI 1·2–4·1. PV univariate P = 0·03, HR 2·0, 95% CI 1·1–3·8; PV age-continuous multivariable P = 0·1, HR 1·8, 95% CI 0·9–3·3; PV age-nominal multivariable P = 0·01, HR 2·5, 95% CI 1·2–4·7.",
+  "Table III Mayo OS analyses, adverse mutations: ET univariate P < 0·001, HR 2·8, 95% CI 1·7–4·4; ET age-continuous multivariable P = 0·008, HR 2·6, 95% CI 1·3–4·7; ET age-nominal multivariable P = 0·007, HR 3·1, 95% CI 1·9–5·0. PV univariate P < 0·001, HR 8·7, 95% CI 3·5–19·1; PV age-continuous multivariable P = 0·02, HR 3·5, 95% CI 1·2–8·8; PV age-nominal multivariable P = 0·03, HR 3·4, 95% CI 1·2–8·6.",
+  "JAK2 mutation VAF showed no independent association with OS, MFFS or LFS in analyses of ET and PV."
+ ],
+ "secondary_results": [
+  "The study included 906 molecularly annotated patients: 416 from Mayo and 490 from Florence, comprising 502 ET and 404 PV cases. Mayo/Florence disease-specific numbers were 270/232 for ET and 146/258 for PV.",
+  "For Mayo/Florence ET, median age was 57/54 years and the proportion of females was 60/59%; corresponding PV values were 63/58 years and 52/44%.",
+  "Cytogenetic information was available for 84/63% of Mayo/Florence ET and 80/49% of Mayo/Florence PV. Median follow-up was 9·9/12·9 years for ET and 10·7/12·4 years for PV.",
+  "During follow-up, Mayo/Florence ET had 39/38% deaths, 4·4/6·5% leukaemic progression and 16/33% fibrotic progression; Mayo/Florence PV had 50/26% deaths, 4·8/3% leukaemic progression and 13/36% fibrotic progression.",
+  "In Table I, Mayo values are ordered as all patients, ET and PV. Median age, with range, was 59 (18–95), 57 (18–92) and 63 (20–95) years, respectively; the ET/PV comparison had P = 0·006. Male counts were 178 (43), 108 (40) and 70 (48), respectively, expressed as n (%); P = 0·1.",
+  "Mayo median haemoglobin, with range, was 146 (69–240), 137 (69–179) and 179 (161–240) g/l for all patients, ET and PV, respectively; 382 (92%) were evaluable; P < 0·001. Low haemoglobin in ET occurred alongside bleeding disorders, iron deficiency anaemia, chronic renal insufficiency or uncommon conditions including sickle cell anaemia and Osler–Weber–Rendu disease.",
+  "Mayo median platelet count, with range, was 730 (44–3330), 844 (451–3330) and 443 (44–2080) ×109/l for all patients, ET and PV, respectively; 407 (98%) were evaluable; P < 0·001. Platelets >1000 × 109/l occurred in 88 (22), 82 (31) and 6 (4), respectively, expressed as n (%); P < 0·001.",
+  "Mayo median leukocyte count, with range, was 9·6 (2·7–70·7), 8·7 (2·7–70·7) and 11·7 (4·5–51·8) ×109/l for all patients, ET and PV, respectively; 399 (96%) were evaluable; P < 0·001.",
+  "Mayo leukocytes ≥11 × 109/l occurred in 145 (36), 64 (25) and 81 (57) for all patients, ET and PV, respectively, expressed as n (%); P < 0·001. Leukocytes ≥15 × 109/l occurred in 61 (15), 23 (9) and 38 (27), respectively; P < 0·001. Both comparisons had 399 (96%) evaluable patients.",
+  "Mayo palpable splenomegaly occurred in 86 (21), 48 (18) and 38 (27) for all patients, ET and PV, respectively, expressed as n (%); 412 (99%) were evaluable; P = 0·04.",
+  "Mayo any thrombosis at or before diagnosis occurred in 91 (22), 47 (17) and 44 (30) for all patients, ET and PV, respectively, expressed as n (%); P = 0·004. Venous thrombosis occurred in 42 (10), 19 (7) and 23 (16), respectively; P = 0·006. Arterial thrombosis occurred in 62 (15), 33 (12) and 29 (20), respectively; P = 0·04.",
+  "Among 345 (83%) Mayo patients evaluable for karyotype, normal karyotype occurred in 306 (89), 208 (91) and 98 (84) for all patients, ET and PV, respectively, expressed as n (%); the comparison had P = 0·04. Abnormal karyotype occurred in 39 (12), 20 (9) and 19 (16), respectively.",
+  "Mayo fibrotic progression occurred in 63 (15), 44 (16) and 19 (13) for all patients, ET and PV, respectively, expressed as n (%); P = 0·4. Leukaemic transformation occurred in 19 (5), 12 (4) and 7 (5), respectively; P = 0·9.",
+  "Mayo follow-up, expressed as median (range), was 10·1 (0–37), 9·9 (0–34·6) and 10·7 (0–36·7) years for all patients, ET and PV, respectively; P = 0·5. Death counts were 177 (43), 104 (39) and 73 (50), respectively, expressed as n (%); P = 0·03.",
+  "Mayo JAK2 mutation counts were 292 (70), 146 (54) and 146 (100) for all patients, ET and PV, respectively, expressed as n (%); P < 0·001. CALR counts were 79 (19), 79 (29) and 0 (0), respectively; P < 0·001.",
+  "Mayo TET2 mutation counts were 50 (12), 25 (9) and 25 (17) for all patients, ET and PV, respectively, expressed as n (%); P = 0·03. ASXL1 counts were 33 (8), 18 (7) and 15 (10), respectively; P = 0·3.",
+  "Mayo DNMT3A mutation counts were 23 (6), 19 (7) and 4 (3) for all patients, ET and PV, respectively, expressed as n (%); P = 0·07. SF3B1 counts were 18 (4), 14 (5) and 4 (3), respectively; P = 0·3.",
+  "Mayo SH2B3 mutation counts were 13 (3), 3 (1) and 10 (7) for all patients, ET and PV, respectively, expressed as n (%); 393 (94%) were evaluable; P = 0·002.",
+  "Mayo SRSF2 mutation counts were 11 (3), 6 (2) and 5 (3) for all patients, ET and PV, respectively, expressed as n (%); P = 0·5. MPL counts were 11 (3), 11 (4) and 0 (0), respectively; P = 0·009.",
+  "Mayo KIT mutation counts were 9 (2), 5 (2) and 4 (3) for all patients, ET and PV, respectively, expressed as n (%); P = 0·7. IDH2 counts were 7 (2), 4 (1) and 3 (2), respectively; P = 0·7.",
+  "Mayo TP53 mutation counts were 7 (2), 5 (2) and 2 (1) for all patients, ET and PV, respectively, expressed as n (%); P = 1·0. U2AF1 counts were 6 (1), 3 (1) and 3 (2), respectively; P = 0·4.",
+  "Mayo RUNX1 mutation counts were 6 (1), 4 (1) and 2 (1) for all patients, ET and PV, respectively, expressed as n (%); P = 1·0. EZH2 counts were 6 (1), 5 (2) and 1 (1), respectively; P = 0·7. CBL counts were 5 (1), 3 (1) and 2 (1), respectively; P = 1·0. Table I lists mutations occurring at a frequency of at least 1%.",
+  "The most frequent non-JAK2/CALR/MPL mutations in Mayo/Florence ET were ASXL1, 7/20%; TET2, 9/11%; DNMT3A, 7/7%; and SF3B1, 5/5%. In PV, the most frequent were TET2, 17/18%; ASXL1, 10/15%; and SH2B3, 7/3%. TET2 mutations were more frequent in PV than ET in both institutional cohorts.",
+  "Cytoreductive treatment information was available for 867 patients, of whom 428 received cytoreductive agents. Reported exposures included hydroxycarbamide, n = 388; anagrelide, n = 47; ruxolitinib, n = 44; interferon, n = 32; busulphan, n = 20; pipobroman, n = 16; and radioactive phosphorus in two patients. Patients could receive one or more drugs over their disease course, preventing clear determination of mutation-related treatment response.",
+  "In the separately cited collaborative thrombosis investigation by Guglielmelli et al. (2018a,b), thrombosis before or after diagnosis affected 301 (33%) patients, including 152 (30%) with ET and 149 (37%) with PV. Arterial events affected 174 (19%), including 96 (19%) with ET and 78 (19%) with PV. Venous events affected 177 (20%), including 82 (16%) with ET and 95 (24%) with PV.",
+  "In that collaborative thrombosis investigation, absence of ASXL1 and RUNX1 mutations was associated with arterial thrombosis in ET and PV: 21% vs 9%; OR 2·6, 95% CI 1·4–4·8. JAK2 mutations in ET had borderline significance for arterial thrombosis, P = 0·05.",
+  "In that collaborative thrombosis investigation, JAK2 mutations were associated with venous thrombosis in both ET and PV, P < 0·001. Absence of SRSF2 mutations was additionally associated with venous thrombosis in ET, P = 0·03.",
+  "The merged dataset contained mutation, age and sex information for all cases and leukocyte counts for 787 cases. Karyotype was excluded from the combined model because its independent PV survival association in Mayo was not reproduced in Florence and because cytogenetic testing is often omitted from routine ET/PV practice.",
+  "Despite differing fibrotic transformation frequencies between institutions, the authors found consistency in mutations associated with OS, MFFS and LFS. Initial Mayo-derived models were validated in Florence, followed by merged-cohort development and separate application of the modified models to each cohort.",
+  "The authors considered the separately derived and merged-cohort MIPSS models different in composition but similarly effective."
+ ],
+ "document_sections": [
+  {
+   "heading": "Summary",
+   "content": "Survival estimates in essential thrombocythaemia (ET) and polycythaemia vera (PV) currently rely on clinical variables. This study investigated whether genetic findings could improve survival prediction. The population comprised 906 molecularly characterised patients, including 416 from Mayo Clinic and 490 from the University of Florence, Italy; 502 had ET and 404 had PV. Multivariable analyses linked spliceosome mutations to poorer overall survival (SF3B1 and SRSF2 in ET; SRSF2 in PV) and poorer myelofibrosis-free survival (U2AF1 and SF3B1 in ET). TP53 mutations predicted leukaemic transformation in ET. Adverse mutations were present in 51 (10%) ET patients and 8 (2%) PV patients. In ET, independent survival associations were confirmed for adverse mutations [hazard ratio (HR) 2·4, 95% CI 1·6–3·5], age >60 years (6·6, 4·6–9·7), male sex (1·8, 1·3–2·4) and leukocytosis ≥11 × 109/l (1·6, 1·1–2·2). Corresponding independent factors in PV were adverse mutations (7·8, 3·1–17·0), age >67 years (5·4, 3·6–8·1), leukocytosis ≥15 × 109/l (2·8, 1·8–4·2) and thrombosis history (2·0, 1·4–2·9). Assigning risk points according to HRs produced three-tiered mutation-enhanced international prognostic systems (MIPSS). These systems were validated in both cohorts and outperformed conventional prognostic scores. Spliceosome mutations improve survival prediction in ET and PV and identify patients vulnerable to fibrotic progression. TP53 mutations predict leukaemic transformation in ET."
+  },
+  {
+   "heading": null,
+   "content": "ET, PV, primary myelofibrosis (PMF) and pre-fibrotic myelofibrosis belong to the JAK2-mutated myeloproliferative neoplasms (MPN) (James et al., 2005). Survival in all three MPNs is significantly shorter than in age- and sex-matched controls. Tefferi et al. (2014) estimated median survival at 20 years for ET, 14 years for PV and 6 years for PMF. Age is the strongest determinant of survival in MPN. In patients younger than 60 years old, median survival approached 33 years for ET, 24 years for PV and 15 years for PMF (Tefferi et al., 2014). Leukaemic transformation is among the causes of death. Cerquozzi & Tefferi (2015) reported 15-year estimates of 2·1–5·3% for ET, 5·5–18·7% for PV and more than 20% for PMF. Over a similar interval, estimated fibrotic progression rates were 4–11% in ET and 6–14% in PV. Existing survival models for ET and PV use clinical risk factors, including age, thrombosis history and leukocyte count. These models are the international prognostic scoring system for ET (IPSET) (Passamonti et al., 2012) and the international working group (IWG) score for PV (Tefferi et al., 2013). Recent studies have identified prognostic contributions from karyotype, JAK2/CALR/MPL driver mutational status and the presence or absence of high molecular risk (HMR) mutations. Abnormal karyotypes are uncommon in ET, and their prognostic importance remains uncertain (Gangat et al., 2009). In PV, abnormal karyotypes might occur in as high as 20% of patients, and an independent association with survival has been demonstrated (Barraco et al., 2017; Mora et al., 2018). In PMF, one-third of patients have an abnormal karyotype at diagnosis; particular cytogenetic abnormalities influence overall and leukaemia-free survival (Tefferi et al., 2018e). Multiple PMF studies have confirmed favourable survival with type 1-like CALR mutations and adverse survival with HMR mutations. The latter comprise ASXL1, SRSF2, U2AF1 Q157, EZH2, IDH1 and IDH2 (Vannucchi et al., 2013; Tefferi et al., 2018a). These biomarkers have been incorporated into PMF models, including MIPSS70 (mutation-enhanced international prognostic scoring system for transplant-age patients), MIPSS70+ version 2.0 (karyotype-enhanced MIPSS70) and GIPSS (genetically-inspired prognostic scoring system), described by Guglielmelli et al. (2018b), Tefferi et al. (2018c) and Tefferi et al. (2018d), respectively. The present study investigated whether a comparable genetics-based approach could improve prognostication in ET and PV."
+  },
+  {
+   "heading": "Methods",
+   "content": "Patients were followed until death or their most recent follow-up. Outcomes were established from medical records or direct communication with patients or their physicians. DNA sequencing procedures had been described previously by Guglielmelli et al. (2018b). Coding-region variants identified by NGS were filtered using the Exome Aggregation Consortium (ExAC, https://gnomad.broadinstitute.org/) database. The Catalogue of Somatic Mutations in Cancer (COSMIC, https://cancer.sanger.ac.uk/cosmic) database was used to annotate findings as mutants or variants of uncertain significance (VUS) (Tefferi et al., 2016b). Cytogenetic evaluation used standard methods, with findings reported according to the International System for Human Cytogenetic Nomenclature criteria (Shaffer et al., 2009). Analyses used clinical and laboratory measurements obtained at initial diagnosis/referral. Continuous variables were compared across categories using Mann–Whitney or Kruskal–Wallis tests, while categorical variables were assessed using the chisquare test. Cox regression identified factors associated with overall (OS), leukaemia-free (LFS) and myelofibrosis-free (MFFS) survival. Kaplan–Meier estimates generated time-to-event curves, with comparisons made using the log-rank test. Statistical significance was defined as P < 0·05. Development of the hybrid mutation-enhanced prognostic scoring system, MIPSS, combined genetic findings with clinical risk factors through HR-based point allocation. Predictive accuracy was compared against IPSET for ET and the IWG score for PV, both described in Table SI, using the Akaike Information Criterion (AIC) and area under the curve (AUC). AUC estimates came from logistic regression predicting survival at 10 years. MIPSS-ET and MIPSS-PV were validated by separate application to the Mayo and Florence cohorts. Calculations used JMP® Pro 13.0.0 software (SAS Institute, Cary, NC, USA) for Mayo and IBM SPSS Statistics for Windows, version 24 (IBM Corp., Armonk, NY, USA) for the Italian cohort. Institutional review boards at Mayo Clinic, Rochester, MN, USA, and the University of Florence, Florence, Italy, approved the study. Eligible patients were consecutive individuals with PV or ET seen at either institution who had next-generation sequencing (NGS)-derived mutation information. Clinical and bone marrow examinations confirmed PV, ET and leukaemic or fibrotic transformation events in accordance with the 2016 World Health Organization (WHO) criteria (Barosi et al., 2008; Arber et al., 2016). Data were gathered retrospectively for the first referral, which occurred at diagnosis or within the first year after diagnosis in the majority of cases."
+  },
+  {
+   "heading": "Results Patients",
+   "content": "The study included 906 molecularly characterised patients: 416 from Mayo and 490 from Florence, comprising 502 ET and 404 PV cases. The Mayo/Florence cohorts contained 270/232 ET patients, with median ages of 57/54 years and 60/59% females, and 146/258 PV patients, with median ages of 63/58 years and 52/44% females. Table I describes the Mayo cohort's presenting characteristics by ET versus PV, and Table SII does the same for Florence. Cytogenetic findings were available for 84/63% of ET cases and 80/49% of PV cases in the Mayo/Florence cohorts. Median follow-up was 9·9/12·9 years for ET and 10·7/12·4 years for PV. During follow-up, ET death rates were 39/38%, leukaemic progression rates were 4·4/6·5% and fibrotic progression rates were 16/33%; corresponding PV figures were 50/26%, 4·8/3% and 13/36%. Compared with ET, PV patients were older, more likely to be male, and had higher leukocyte counts, more palpable splenomegaly and more thrombosis history at diagnosis. Patients received different treatments over their disease course according to physician judgement. Cytoreductive treatment information was available for 867 patients; half of the patients (n = 428) received cytoreductive agents. The vast majority received hydroxycarbamide (n = 388), anagrelide (n = 47), ruxolitinib (n = 44), interferon (n = 32), busulphan (n = 20), or pipobroman (n = 16); two patients received radioactive phosphorus. Exposure to one or more drugs during the disease course made it difficult to determine how mutations influenced treatment response."
+  },
+  {
+   "heading": "Table I. Clinical and laboratory characteristics of 416 Mayo Clinic patients with essential thrombocythaemia (ET) or polycythaemia vera (PV).",
+   "content": "The table compares presenting clinical and laboratory features, cytogenetics, disease progression, follow-up, deaths and mutation frequencies in the whole Mayo Clinic population and separately in ET and PV. ET patients with low haemoglobin had accompanying bleeding disorders, iron deficiency anaemia, chronic renal insufficiency or uncommon conditions such as sickle cell anaemia and Osler–Weber–Rendu disease. The mutation listing is restricted to mutations occurring at a frequency of at least 1%. Significant values are indicated using p < 0.05."
+  },
+  {
+   "heading": "Mutations and prognosis",
+   "content": "NGS findings, detected mutations and variant allele frequencies are presented in Table SIII for Mayo ET, Table SIV for Mayo PV and Table SV for Florence ET and PV. Apart from JAK2/CALR/MPL, the most frequent mutations in the Mayo/Florence ET cohorts were ASXL1 (7/20%), TET2 (9/11%), DNMT3A (7/7%) and SF3B1 (5/5%). In PV, the corresponding frequent mutations were TET2 (17/18%), ASXL1 (10/15%) and SH2B3 (7/3%). TET2 mutations were more frequent in PV than ET in both centres. Table II and Table SVI show univariate and multivariable mutation associations with OS, LFS and MFFS in Mayo and Florence, respectively. In Mayo ET, poorer OS was associated with SF3B1, SRSF2 and EZH2 mutations; poorer LFS with SRSF2, EZH2 and TP53 mutations; and poorer MFFS with SF3B1 and U2AF1 mutations. In Florence ET, OS was affected by SF3B1, SRSF2 and U2AF1 mutations, LFS by TP53, U2AF1 and RUNX1 mutations, and MFFS by SF3B1, SRSF2 and U2AF1 mutations. In Mayo PV, the analysis identified SRSF2 and IDH2 mutations for OS, IDH2 and RUNX1 mutations for LFS, and U2AF1 mutations for MFFS. In Florence PV, SRSF2 mutations were identified for both OS and LFS. JAK2 mutation variant allele frequency (VAF) findings are given in Tables SIII and SIV for Mayo and Table SV for Florence. Analyses in both ET and PV did not identify an independent association between JAK2 mutation VAF and overall, myelofibrosis-free or leukaemia-free survival; these analyses were not shown. Mutations and thrombosis in ET and PV were investigated extensively in a separate collaborative study (Guglielmelli et al., 2018a,b). Thrombosis before or after diagnosis occurred in 301 (33%) patients, including 152 (30%) with ET and 149 (37%) with PV. Arterial events occurred in 174 (19%) patients: 96 (19%) with ET and 78 (19%) with PV. Venous events occurred in 177 (20%) patients: 82 (16%) with ET and 95 (24%) with PV. Absence of ASXL1 and RUNX1 mutations was associated with arterial thrombosis in both diseases (21% vs 9%; OR 2·6, 95% CI 1·4–4·8). The association between JAK2 mutations and arterial thrombosis in ET had borderline significance (P = 0·05). JAK2 mutations were associated with venous thrombosis in ET and PV (P < 0·001). In ET, absence of SRSF2 mutations was also associated with venous thrombosis (P = 0·03)."
+  },
+  {
+   "heading": "Prognostic interaction between “adverse mutations”, karyotype and clinical risk factors",
+   "content": "For subsequent analyses and model development, a mutation was classified as adverse only if its prognostic association was validated in both Mayo and Florence. In ET, the adverse mutations were SF3B1 for OS and MFFS, SRSF2 for OS, TP53 for LFS, and U2AF1 for MFFS. In PV, SRSF2 was adverse for OS and LFS. Figure 1 for Mayo ET, Figure S1 for Mayo PV, Figure S2 for Florence ET and Figure S3 for Florence PV illustrate significant associations between adverse mutations and OS, LFS and MFFS. Adverse mutation status was then entered as a covariate in an age-adjusted, comprehensive multivariable analysis of genetic and clinical variables, reported in Table III for Mayo and Table SVII for Florence. Adverse mutations independently affected survival in both diseases at both centres. HRs (95% CI) were 2·6 (1·3–4·7) for Mayo/ET, 3·4 (1·2–8·6) for Mayo/PV, 2·0 (1·1–3·6) for Florence ET and 9·8 (2·2–44·3) for Florence PV. Mutation-independent OS risk factors in Mayo ET were age >60 years (5·4, 3·3–9·1) and male gender (1·7, 1·1–2·6). In Florence ET, these factors were age >60 years (12·4, 6·3–24·4), male gender (1·6, 1·0–2·7) and leukocyte count ≥11 × 109/l. Karyotype had borderline significance in Mayo ET (P = 0·06). The corresponding Mayo PV analysis identified age >67 years (5·9, 3·2–11·2), leukocyte count ≥15 × 109/l (3·5, 1·9–6·3) and abnormal karyotype (2·5, 1·2–4·7). In Florence PV, the identified factors were age >67 years (3·2, 1·7–6·4) and leukocyte count ≥11 × 109/l (2·1, 1·1–4·0)."
+  },
+  {
+   "heading": "Development of mutation-enhanced prognostic models, based on separate consideration of the two Mayo/ Florence patient cohorts",
+   "content": "The initial mutation-enhanced international prognostic systems, MIPSS-ET and MIPSS-PV, were developed using Mayo data and subsequently validated in Florence. In ET, a multivariable model restricted to the three independently significant OS variables yielded HR (95% CI) of 6·0 (3·8–9·6) for age >60 years, 3·1 (1·9–5·0) for adverse mutations and 1·8 (1·2–2·7) for male sex. HR-weighted allocation assigned one point for male sex, two points for adverse mutations and three points for age >60 years. For PV, allocation based on Table III assigned one point for abnormal karyotype (HR 2·5), two points for adverse mutations (HR 3·4), two points for leukocyte count >15 × 109/l (HR 3·5) and three points for age >67 years (HR 5·9). Summing these points produced three-tiered models: MIPSS-ET used mutations, age and sex, while MIPSS-PV used mutations, karyotype, leukocyte count and age. Both models were successfully applied to Florence patients. Figure 1 compares overall, leukaemia-free and myelofibrosis-free survival in 270 molecularly characterised Mayo ET patients according to the presence or absence of SRSF2, SF3B1, U2AF1 and TP53 adverse mutations. Figure 2 presents MIPSS-ET in n = 270 and MIPSS-PV in n = 117 from Mayo. Its ET factors are SRSF2, SF3B1, U2AF1 and TP53 adverse mutations (two points), age >60 years (three points) and male sex (one point). Its PV factors are SRSF2 adverse mutations (two points), abnormal karyotype (one point), age >67 years (three points) and leukocyte count ≥15 × 109/l (two points). The PV leukocyte threshold is expressed as >15 × 109/l in the model-development narrative and ≥15 × 109/l in the figure description. The number evaluable was below the total population because some patients lacked informative karyotypes and a few PV patients lacked leukocyte counts."
+  },
+  {
+   "heading": "Development of mutation-enhanced prognostic models, based on merged analysis of data from the two Mayo/ Florence patient cohorts",
+   "content": "To increase the number of patients with prognostically relevant mutations, the investigators combined the cohorts (490 Florence + 416 Mayo = 906 total patients) and performed a joint multivariable analysis of mutations and clinical factors. Karyotype was excluded because its independent PV survival association in Mayo was not confirmed in Florence and because cytogenetic testing is often omitted from routine ET and PV care. All patients had mutation, age and sex information; leukocyte counts were available in 787 cases. Adverse mutations occurred in 51 (10%) ET patients, involving SRSF2, SF3B1, U2AF1 and TP53, and 8 (2%) PV patients, involving SRSF2. In ET, n with complete information = 451. The combined analysis confirmed independent survival associations with adverse mutations (HR 2·4, 95% CI 1·6–3·5), age >60 years (6·6, 4·6–9·7) and male sex (1·8, 1·3–2·4), and additionally identified leukocyte count ≥11 × 109/l (1·6, 1·1–2·2). In PV, n with complete information = 336. Independent associations were confirmed for adverse mutations (HR 7·8, 95% CI 3·1–17·0), age >67 years (5·4, 3·6–8·1) and leukocyte count ≥15 × 109/l (2·8, 1·8–4·2). Thrombosis history before or after diagnosis was an additional contributor (2·0, 1·4–2·9). MIPSS categories were recalculated using these factors and their HRs. ET allocation was one adverse point for male sex (HR 1·8), one point for leukocyte count ≥11 × 109/l (HR 1·6), two points for adverse mutations (HR 2·4) and four points for age >60 years (HR 6·6). PV allocation was one adverse point for thrombosis history (HR 2·0), one point for leukocyte count ≥15 × 109/l (HR 2·8), two points for age >67 years (HR 5·4) and three points for adverse mutations (HR 7·8). Summed points generated modified three-tiered MIPSS models for ET and PV. Both models were validated by separate application to Mayo and Florence. MIPSS-ET outperformed conventional IPSET, with AIC 1603 vs 1659 and AUC for predicting 10-year survival 0·79 vs 0·74. MIPSS-PV outperformed the IWG score, with AIC 1107 vs 1369 and AUC for predicting 10-year survival 0·75 vs 0·73. The AUC advantage for MIPSS-PV occurred despite the IWG score drawing on the strong prognostic influence of age through two separate categories, age >67 years and age 56–66 (Table SI; Tefferi et al., 2013)."
+  },
+  {
+   "heading": "Discussion",
+   "content": "Modern cancer care requires genetic information to inform diagnosis, prognosis and treatment decisions. The WHO classification formally supports this approach in myeloid malignancies, and cytogenetic and mutation analyses now contribute to diagnosing acute and chronic myeloid neoplasms (Arber et al., 2016). Tumour-specific mutations and cytogenetic abnormalities also supply independent prognostic information in acute myeloid leukaemia (Paschka et al., 2010), myelodysplastic syndromes (Kennedy & Ebert, 2017; Tefferi et al., 2018b), chronic myelomonocytic leukaemia (Itzykson et al., 2013) and PMF (Vannucchi et al., 2013). The present findings suggest that genetic information might improve prognostication in ET and PV as well. Compared with the authors' earlier targeted deep-sequencing study in ET and PV, cited here as Tefferi et al. (2018b), this investigation used a larger patient population with detailed clinical and genomic assessment. Careful evaluation of genomic findings from both centres enabled development of the first molecularly enhanced prognostic model for ET and PV. Further studies will be essential to validate these findings and refine molecular prognostic assessment. The study emphasises prognostic contributions from spliceosome gene mutations in ET, specifically SF3B1, SRSF2 and U2AF1, and in PV, specifically SRSF2. TP53 mutations additionally predicted leukaemic transformation in ET. The authors' earlier work had recognised prognostic relevance for TP53, SF3B1 and U2AF1 in ET and SRSF2 in PV; it had also identified EZH2, LNK and IDH2 in ET and ASXL1 and IDH2 in PV as potentially serving similar prognostic roles (Tefferi et al., 2016b). Other investigators have reported the leukaemogenic potential of TP53 mutations (Lundberg et al., 2014; Rampal et al., 2014) and prognostic potential of spliceosome mutations in MPN (Senin et al., 2018). The increased fibrotic transformation risk among ET patients with spliceosome mutations agrees with Grinfeld et al. (2018). Figure 3 presents the merged-analysis models for MIPSS-ET, n = 270, and MIPSS-PV, n = 117. ET scoring comprises adverse SRSF2, SF3B1, U2AF1 and TP53 mutations (two points), age >60 years (four points), male sex (one point) and leukocyte count ≥11 × 109/l (one point). PV scoring comprises adverse SRSF2 mutations (three points), age >67 years (two points), leukocyte count ≥15 × 109/l (one point) and thrombosis history (one point). Long and complete follow-up, with median follow-up 10·1 years and range 0–37 years, and roughly half of Mayo patients followed until death, additionally allowed demonstration of an independent association between spliceosome mutations and overall survival in ET and PV. Because spliceosome mutations are relatively frequent in PMF (Vannucchi et al., 2013; Tefferi et al., 2016a), some ET cases might have been unrecognised early/prefibrotic PMF (Barbui et al., 2011). Another possibility is that spliceosome mutations contribute pathogenetically to one of several proposed MPN progression pathways. Unlike PMF (Tefferi et al., 2018c), neither karyotype nor driver mutational status has been shown to influence OS in ET. Previous work instead associated JAK2 mutations in ET with increased thrombosis risk and MPL mutations with increased fibrotic transformation risk (Elala et al., 2016). In the present Mayo ET cohort, cytogenetics had borderline significance, with multivariable P = 0·06; further study is warranted before rejecting a prognostic contribution. The authors consider their combined-cohort PV observations on the prognostic role of karyotype consistent with previous reports (Barraco et al., 2017; Tang et al., 2017). Diagnostic evaluation in ET and PV is often abbreviated, leaving karyotype information unavailable. Cytogenetic findings were available in only half of Florence patients. Abnormal karyotypes were uncommon in both diseases, especially ET, consistently across the centres. Consequently, the proposed combined-cohort MIPSS models deliberately excluded cytogenetic information, although an alternative model based on Mayo alone incorporated it. Whenever karyotype results are available in ET or PV, they should be incorporated into patient risk assessment. Future prognostic cytogenetic research should also examine individual abnormalities. Despite different fibrotic transformation rates between Mayo and Florence, mutations associated with overall, myelofibrosis-free and leukaemia-free survival were consistent. MIPSS was initially developed in Mayo and validated in Florence. The cohorts were then combined to increase informative cases and construct the final model. Following detailed analyses, the final model retained only molecular and clinical variables that were consistent between cohorts. The combined analysis also identified mutation-independent risk factors that included some previously established for ET and PV."
+  },
+  {
+   "heading": "Table II. Univariate and multivariable analysis of mutations in 416 Mayo Clinic patients with essential thrombocythaemia or polycythaemia vera.",
+   "content": "The table reports univariate and multivariable analyses of mutation associations in Mayo Clinic patients, with ET and PV presented separately.\n\nThe table presents univariate and multivariable associations between mutations and overall, leukaemia-free and myelofibrosis-free survival, separately for essential thrombocythaemia and polycythaemia vera. It reports P values, HR and 95% CI, and identifies associations that could not be calculated. Because TET2 mutations also occur in older individuals, their association was reassessed after age adjustment and was not significant."
+  },
+  {
+   "heading": "Table III. Univariate and multivariable analysis of clinical and genetic risk factors for overall survival among 416 Mayo Clinic patients with essential thrombocythaemia (ET) or polycythaemia vera (PV).",
+   "content": "The table compares clinical and genetic predictors of overall survival in ET and PV using univariate analyses and multivariable analyses that treat age either continuously or categorically. The variables include age thresholds determined by ROC curves, male sex, haemoglobin, platelet and leukocyte counts, palpable splenomegaly, thrombosis history, abnormal karyotype and adverse mutations. The adverse mutation group comprises SRSF2, SF3B1, U2AF1 and TP53 for ET, and SRSF2 for PV."
+  },
+  {
+   "heading": "Discussion",
+   "content": "In the merged-cohort analysis, mutation-independent predictors overlapped with established prognostic factors in ET and PV. Both MIPSS-ET and the conventional IPSET score include advanced age and leukocytosis. MIPSS-ET additionally incorporates male sex, whereas thrombosis history is no longer included. MIPSS-PV and the conventional IWG score share advanced age, leukocytosis and thrombosis history. The authors interpret the addition of mutation data as reinforcing, rather than weakening, the prognostic contribution of the earlier models. They acknowledge limitations to offering NGS testing to every patient with ET or PV, particularly its restricted availability in community practice and its financial implications. Because adverse mutations occur infrequently in both diseases, they recommend an individualized testing strategy and consideration of testing in clinically low-risk patients: those below 60 years of age without leukocytosis or thrombosis history. When adverse mutations are detected, these patients are considered likely to benefit from closer surveillance and participation in early intervention clinical studies. The authors acknowledge that the MIPSS models derived from the merged Mayo and Florence cohorts differ from those derived from the Mayo cohort alone, although they describe their effectiveness as equivalent. For current use, they recommend the merged-analysis MIPSS-ET, incorporating age, gender, mutations and leukocyte count, and MIPSS-PV, incorporating age, mutations, leukocyte count and thrombosis history."
+  },
+  {
+   "heading": "Supporting Information",
+   "content": "Fig S1 describes overall, leukaemia-free and myelofibrosis-free survival in 146 molecularly characterized Mayo Clinic patients with polycythaemia vera, grouped by the presence or absence of adverse SRSF2 mutations. Fig S2 describes the same survival outcomes in 232 molecularly characterized Florence patients with essential thrombocythaemia, grouped by adverse SRSF2, SF3B1, U2AF1 and TP53 mutations. Fig S3 describes these outcomes in 258 molecularly characterized Florence patients with polycythaemia vera, grouped by adverse SRSF2 mutations. Fig S4 presents mutation-enhanced prognostic scoring for essential thrombocythaemia and polycythaemia vera in the Florence cohort; its description labels both panels MPSS-ET. Fig S5 presents MPSS-ET and MPSS-PV developed from the merged Mayo and Florence data and applied separately to each cohort. Table SI outlines conventional prognostic models for ET and PV. Table SII describes clinical and laboratory characteristics of 490 Florence patients with ET or PV who had NGS-derived mutation information. Tables SIII and SIV describe genetic alterations in the Mayo ET and PV cohorts, respectively. Table SV lists mutations and their VAF in University of Florence patients with ET or PV. Table SVI presents univariate and multivariable mutation analyses in 490 Florence patients with essential thrombocythaemia or polycythaemia vera. Table SVII presents univariate and multivariable analyses of clinical and genetic predictors of overall survival in 490 Florence patients with ET or PV."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

@@ -1,0 +1,831 @@
+{
+ "title": "Risk of second malignancies and T-cell lymphoma after chimeric antigen receptor T-cell therapy",
+ "authors": [
+  "Mark P. Hamilton",
+  "Takeshi Sugio",
+  "Troy Noordenbos",
+  "Shuyu Shi",
+  "Philip L. Bulterys",
+  "Chih Long Liu",
+  "Xiaoman Kang",
+  "Mari N. Olsen",
+  "Zinaida Good",
+  "Saurabh Dahiya",
+  "Matthew J. Frank",
+  "Bita Sahaf",
+  "Crystal L. Mackall",
+  "Dita Gratzinger",
+  "Maximilian Diehn",
+  "Ash A. Alizadeh",
+  "David B. Miklos"
+ ],
+ "journal": "N Engl J Med",
+ "year": 2024,
+ "doi": "10.1056/NEJMoa2401361",
+ "trial_registration": null,
+ "article_type": "case_report",
+ "article_subtype": null,
+ "medical_specialty": "Hematology/Oncology",
+ "keywords": [],
+ "language": "en",
+ "condition_or_topic": "Second primary malignancies after CAR T-cell therapy, particularly T-cell lymphoma and the potential contribution of viral vector integration.",
+ "clinical_background": "Although commercial CAR T-cell therapies have substantial therapeutic efficacy, secondary malignancies have raised safety concerns. Published cases of post-infusion T-cell lymphoma have sometimes involved detection of the CAR T-cell vector within malignant lymphocytes, renewing concerns about insertion-related oncogenesis previously encountered in gene therapy. An FDA announcement sought further evidence on post-CAR T-cell malignancies while emphasizing that treatment benefits likely substantially outweigh potential risks. Because reported cases remain relatively few, comprehensive genetic investigation is needed to clarify the risk of secondary malignancies and whether vector integration contributes to malignant transformation.",
+ "objectives": [
+  "Assess the occurrence of second malignancies among patients receiving adoptive cellular therapies at Stanford.",
+  "Characterize an EBV+ T-cell lymphoma diagnosed 54 days after CAR therapy and its antecedent DLBCL through detailed immunophenotypic and genomic profiling, including assessment of their clonal relationships.",
+  "Investigate whether CAR19 vector integration or expression contributed to the T-cell lymphoma by examining tumor cells, CAR-T cells, and nonmalignant hematopoietic cells with complementary molecular and cellular techniques.",
+  "Describe longitudinal cfDNA profiling for noninvasive genotyping of both tumors and viral vector monitoring, together with MRD tracking of B- and T-cell receptor clonotypes."
+ ],
+ "clinical_question": null,
+ "study_design": "Review of the clinical experience with adoptive cellular therapies at a single center, with ascertainment of second malignancies and detailed investigation of one secondary T-cell lymphoma. The case investigation examined the antecedent DLBCL, subsequent TCL, CAR-T cells, and nonmalignant hematopoietic cells using immunohistochemistry, flow cytometry, targeted and whole exome sequencing, scRNA sequencing, scDNA sequencing, and qPCR. Longitudinal tumor and vector monitoring included CAPP-Seq analysis of cfDNA, EPIC-seq expression profiling, and BCR and TCR clonotype tracking with clonoSEQ. Vector detection also used a 112-probe hybrid capture panel with overlapping 120 bp probes and an 11-amplicon panel spanning the integrated axi-cel vector.",
+ "population": {
+  "description": "The study examined 791 cellular therapy infusions in 724 unique patients. The index case was a 59-year-old female with Stage IV EBV+ DLBCL involving lymph nodes and bone marrow, with prior psoriasis and eosinophilic fasciitis treated with multiple agents over three years before lymphoma developed. Her DLBCL was refractory to RCHOP and RGemOx before axicabtagene ciloleucel treatment. A subsequent CD3+CD4+EBV+ T-cell lymphoma associated with HLH was diagnosed on D+54.",
+  "inclusion_criteria": [
+   "Patients who received cellular therapy at Stanford University Medical Center between 2/4/2016 and 1/15/2024."
+  ],
+  "exclusion_criteria": [],
+  "n_patients": 724,
+  "mean_age": null,
+  "care_setting": "Stanford University Medical Center."
+ },
+ "interventions": [
+  "Cellular therapy exposure comprised CAR T cells in 96.6% of infusions, cytokine induced killer T cells in 0.8%, cytotoxic T lymphocytes in 1.5%, and specific peptide enhanced affinity receptor T cells in 1.1%.",
+  "The index patient received axicabtagene ciloleucel (axi-cel) CAR19 therapy following failure of frontline induction and second line chemoimmunotherapy for DLBCL."
+ ],
+ "comparators": [
+  "For scRNA assessment of the retroviral vector, 2 axi-cel products served as positive controls and 5 healthy adults served as negative controls.",
+  "For qPCR detection of integrated vector DNA, the index TCL specimen was compared with D+14 circulating leukocytes, in which flow cytometry detected axi-cel in 3.61% of T cells.",
+  "For single-cell vector DNA testing, cytopenic bone marrow aspirates from 7 unrelated patients after CAR19 therapy served as positive controls; sampling ranged from D+137 – D+1561."
+ ],
+ "outcomes": {
+  "primary": [],
+  "secondary": []
+ },
+ "statistical_methods": null,
+ "follow_up": "Median follow-up for the cellular therapy cohort was 15 months.",
+ "n_studies_included": null,
+ "quality_assessment_tool": null,
+ "tables": [],
+ "main_conclusion": "T-cell lymphoma after CAR T-cell therapy was rare in this cohort, and extensive investigation of the index case found no evidence of CAR vector integration or expression within the malignancy. The findings suggest that post-treatment T-cell neoplasms may develop through different mechanisms in susceptible patients and may sometimes represent an indirect association rather than direct vector-mediated oncogenesis.",
+ "narrative_summary": "The investigators reviewed 791 cellular therapy infusions administered to 724 patients at Stanford University Medical Center between 2/4/2016 and 1/15/2024. After a median follow-up of 15 months, 25 second primary malignancies were identified, excluding non-melanoma skin cancers: 14 hematologic malignancies and 11 solid tumors. The cumulative incidence of hematologic second primary malignancies at 3 years was 6.5%. Only 1 T-cell lymphoma was identified.\n\nThe index patient was a 59-year-old female treated with axicabtagene ciloleucel for refractory Stage IV EBV+ DLBCL. Following a partial metabolic response on D+28, she developed pancytopenia and was diagnosed with CD3+CD4+EBV+ T-cell lymphoma and HLH on D+54. Clinical deterioration prevented lymphoma treatment, and she died on D+62.\n\nLongitudinal molecular profiling, receptor clonotype tracking, and single-cell RNA and DNA analyses showed that the lymphomas had distinct molecular features but shared DNMT3A and TET2 mutations, suggesting a common hematopoietic progenitor. The subsequent T-cell lymphoma clonotype was already detectable before infusion. Multiple assays found no evidence of vector integration or CAR expression in the T-cell malignancy.\n\nThe authors emphasize pre-existing susceptibility and propose that immunosuppression and EBV-driven lymphoproliferation may have contributed. They suggest that closer noninvasive surveillance using cell-free DNA could offer an alternative to universal pre-treatment mutation screening, while advising caution when susceptibility mutations and EBV coexist in patients receiving CAR T cells for non-malignant conditions.",
+ "interpretation": "Among 724 recipients of cellular therapy, only a single TCL was identified, supporting the authors’ interpretation that TCL after CAR T-cell therapy is rare and may develop through different mechanisms in susceptible individuals. Extensive testing across circulating cells, tissue, and cell-free compartments found no evidence directly implicating the engineered retroviral vector at the DNA, mRNA, or protein level in the index TCL. The TCL was molecularly separate from the preceding DLBCL, without evidence of lineage switching or trans-differentiation. Detection of its TCRB clone at D-88, before CAR treatment, supports a pre-existing susceptibility, although whether that population was premalignant or already malignant remains uncertain. Pre-existing DNMT3A R882C and TET2 L1212Vfs co-mutant clones suggest that L-CHIP probably modified the risk of transformation but was not necessarily sufficient to cause the neoplasm. The authors propose that both lymphomas arose from a shared DNMT3A and TET2 co-mutant lymphoid progenitor. They also suggest that immunosuppression associated with lymphodepleting chemotherapy, CAR-mediated inflammation, and B-cell aplasia may each have contributed to EBV-driven lymphoproliferation. Given the elevated baseline risk of secondary T-cell malignancies after B-cell lymphoma, some post-CAR T-cell neoplasms may represent a bystander association rather than a direct treatment effect.",
+ "comparison_with_prior_evidence": "The rarity of second malignancies in this cohort is consistent with earlier reports, although other studies have reported higher reporting odds ratios for myeloid and T-cell second primary malignancies after CAR19. A previous study described a bidirectional association between BCL and TCL, with the standardized incidence of TCL after BCL approximately five-fold higher than in the general population and greatest during the first year after diagnosis; the authors suggest that this background risk could help explain TCL reported within two years of CAR treatment. That study observed 354 TCLs following 288,478 BCLs (0.12%), compared with 1 TCL among 587 BCLs (0.17%) in the present cohort. The absence of evidence for vector integration differs from rare reports involving other therapeutic vectors, including transposons, but agrees with another post-CAR TCL report that also found no CAR19 integration. Prior work has linked L-CHIP to lymphoid malignancies and implicated TET2 and DNMT3A mutations in both EBV+ DLBCL and EBV+ TCL, supporting the authors’ shared-progenitor hypothesis. Although deficiency of TET2 or DNMT3A, but not both, has previously been associated with a selective advantage in engineered T cells, particularly in the CD8 lineage, the index CD4+ neoplasm lacked detectable vector integration despite the pre-existing circulating clone carrying lesions in both genes. The authors note that 4 additional patients with EBV+ DLBCL in their cohort did not develop subsequent lymphoproliferative disorders, while limited earlier reports suggested that CAR19 could be safe in EBV+ DLBCL.",
+ "clinical_implications": [
+  "The findings support pre-existing lymphoid clonal hematopoiesis as a possible contributor to post-CAR TCL susceptibility rather than establishing direct oncogenesis by the CAR vector.",
+  "For patients with aggressive lymphoma, the possibility of cure may outweigh the rare risk that pre-existing clonal hematopoiesis mutations will undergo malignant transformation.",
+  "Persistent detection of CAR material does not by itself establish vector-mediated transformation: axi-cel was detectable in non-transformed marrow up to four years after treatment, and prolonged low-level persistence after infusion is expected.",
+  "Immunosuppression associated with CAR19 is an important long-term toxicity that contributes to infection-related non-relapse mortality and may also have facilitated EBV-driven lymphoproliferation in the index case."
+ ],
+ "practice_implications": [
+  "Use caution when attributing malignant transformation to vector integration solely because CAR material is detected after therapy.",
+  "Universal screening for clonal hematopoiesis mutations before CAR therapy may be impractical given their prevalence and the potentially greater benefit of curing aggressive lymphoma.",
+  "More active noninvasive surveillance using cell-free DNA could be considered as an alternative pre-emptive approach to track CAR T-cell dynamics and clonal hematopoiesis clones undergoing selection after treatment.",
+  "Caution is likely appropriate when CAR T cells are used for non-malignant conditions such as autoimmune disease in patients with underlying susceptibility mutations, particularly when EBV or other drivers of lymphoproliferation are also present."
+ ],
+ "limitations": [
+  "The authors could not determine definitively whether the TCL-associated clone detected before infusion represented a premalignant population or an already established neoplasm.",
+  "The authors state that their incidence comparison would benefit substantially from pooled multi-institutional data with molecular confirmation of CAR vector insertion.",
+  "Although aggregate ctDNA MRD was below the detection limit, a CPEB2 mutation originally identified in the DLBCL was detected in D+54 plasma; consequently, small amounts of residual DLBCL or its progenitor clone could not be completely excluded."
+ ],
+ "strengths": [
+  "The authors present their comprehensive genomic characterization at single cell resolution as a reference framework for evaluating post-CAR malignancies and monitoring therapeutic vectors.",
+  "Complementary sensitive assays examined vector DNA, RNA, and protein, including at single cell resolution, across circulating, tissue-resident, and cell-free compartments."
+ ],
+ "open_questions": [
+  "Did the TCL-associated population present before CAR infusion represent a premalignant clone or a fully developed neoplasm?",
+  "To what extent did lymphodepleting chemotherapy, CAR-mediated inflammation, and B-cell aplasia contribute to EBV-driven lymphoproliferation in this case?",
+  "Does the absence of vector integration in the emergent CD4+ neoplasm reflect CD4 versus CD8 lineage-specific constraints on lymphoid clonal hematopoiesis, gene-specific effects, or both?",
+  "How often do post-CAR T-cell malignancies reflect underlying susceptibility and background lymphoma-associated risk rather than a direct effect of CAR therapy?",
+  "Are mutant hematopoietic progenitors particularly susceptible to CAR-associated inflammation and its selection pressures? The authors identify this as speculation requiring definitive investigation."
+ ],
+ "future_directions": [
+  "Conduct pooled multi-institutional analyses of post-CAR TCL with confirmatory molecular testing for CAR vector insertion.",
+  "Expand comprehensive genetic characterization of post-CAR TCL to clarify malignancy risk and the contribution of vector integration to transformation.",
+  "Further reports of EBV-driven TCL following CAR therapy could help evaluate the proposed contribution of treatment-associated immunosuppression.",
+  "Explore more active cell-free DNA surveillance of CAR T cells and clonal hematopoiesis clones as a possible approach to intercept second primary malignancies."
+ ],
+ "main_findings": [
+  {
+   "description": "Second primary malignancies were identified during surveillance of patients receiving cellular therapy at Stanford University Medical Center.",
+   "metric": "Number of second primary malignancies",
+   "value": "25",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "25",
+   "context": "The cohort comprised 724 unique patients receiving 791 infusions between 2/4/2016 and 1/15/2024, with median follow-up of 15 months. Non-melanoma skin cancers were excluded. Infusions comprised 96.6% CAR T cells, 0.8% cytokine induced killer T cells, 1.5% cytotoxic T lymphocytes, and 1.1% specific peptide enhanced affinity receptor T cells."
+  },
+  {
+   "description": "Hematologic second primary malignancies predominantly consisted of myelodysplastic syndrome or acute myeloid leukemia, with a single TCL.",
+   "metric": "Number of hematologic second primary malignancies",
+   "value": "14",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "14",
+   "context": "Among 14 hematologic second primary malignancies, 13 were myelodysplastic syndrome or acute myeloid leukemia and 1 was TCL."
+  },
+  {
+   "description": "The cumulative incidence of hematologic second primary malignancies remained low after cellular therapy.",
+   "metric": "Cumulative incidence",
+   "value": "6.5%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Hematologic second primary malignancies at 3 years in the Stanford cohort."
+  },
+  {
+   "description": "Solid second primary malignancies included melanoma and several carcinoma types.",
+   "metric": "Number of solid second primary malignancies",
+   "value": "11",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "11",
+   "context": "There were 4 melanomas, 2 prostate carcinomas, 2 breast ductal carcinomas, 1 endometrial adenocarcinoma, 1 lung adenocarcinoma, and 1 metastatic mesothelioma."
+  },
+  {
+   "description": "A single TCL occurred among patients with B-cell lymphomas receiving cellular therapy.",
+   "metric": "Observed proportion",
+   "value": "0.17%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "1",
+   "context": "The study observed 1 TCL in 587 BCLs."
+  },
+  {
+   "description": "The index patient received axicabtagene ciloleucel after failure of initial and subsequent treatment for EBV+ DLBCL.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The patient was a 59-year-old female with Stage IV EBV+ DLBCL involving lymph nodes and bone marrow, refractory to RCHOP and RGemOx. Her history included psoriasis and eosinophilic fasciitis treated with multiple agents over three years before lymphoma developed."
+  },
+  {
+   "description": "An initial partial metabolic response to axi-cel was followed by significant pancytopenia and an aggressive secondary T-cell malignancy.",
+   "metric": "Time to clinical findings after infusion",
+   "value": "D+28; D+54",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "1",
+   "context": "A partial metabolic response was documented on day 28 (D+28). On D+54, bone marrow biopsy demonstrated HLH associated with CD3+CD4+EBV+ T-cell lymphoma. PET-CT showed extensive nodal and marrow involvement."
+  },
+  {
+   "description": "The index patient deteriorated sufficiently to preclude TCL treatment and died from the disease.",
+   "metric": "Time to death after infusion",
+   "value": "D+62",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": "1",
+   "context": "Marked decline in performance status prevented treatment of the secondary TCL."
+  },
+  {
+   "description": "The original DLBCL and subsequent TCL had different immunophenotypes.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The DLBCL was an aggressive mature B-cell neoplasm with a non-germinal center B phenotype, expressing CD19, CD20, and EBER in atypical large B cells. Fluorescent in situ hybridization found no MYC, BCL2, or BCL6 aberrations. The subsequent TCL was CD3+CD4+CD8−EBER+."
+  },
+  {
+   "description": "There was no evident abnormal T-cell population at DLBCL diagnosis, and the later TCL specimen showed no residual DLBCL by morphological or molecular criteria.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "T cells were EBER negative when DLBCL was diagnosed. Subsequent molecular testing nevertheless left open the possibility of very small amounts of residual DLBCL or its progenitor clone."
+  },
+  {
+   "description": "B-cell receptor tracking and plasma profiling indicated rapid clearance of the antecedent B-cell lymphoma after axi-cel.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Immunoglobulin high throughput sequencing of peripheral blood and bone marrow tracked the DLBCL immunoglobulin heavy chain clonotype. STEP with CAPP-Seq likewise showed clearance of DLBCL-derived ctDNA."
+  },
+  {
+   "description": "The dominant TCL TCRB clonotype was already detectable at low abundance before CAR19 infusion.",
+   "metric": "Proportion of cells carrying the TCL clonotype",
+   "value": "0.006%; 0.0005%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The clonotype identified in the day +54 bone marrow was present in the D-88 lymph node at 0.006% of cells and in D-50 blood at 0.0005% of cells. The investigators could not determine whether this earlier clone was premalignant or an already fully developed neoplasm."
+  },
+  {
+   "description": "The pre-existing TCL clonotype expanded after CAR19 therapy.",
+   "metric": "Timing of clonotype emergence and dominance",
+   "value": "D+28; D+54",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The clonotype appeared in the peripheral compartment on D+28 and dominated cfDNA by D+54."
+  },
+  {
+   "description": "Peripheral axi-cel expansion showed a normal peak, whereas EBV plasma levels increased markedly with TCL and HLH development.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Flow cytometry showed low circulating axi-cel levels persisting until D+54. The substantial rise in plasma EBV viral load followed CAR19 therapy and coincided with expansion of the TCL clone and HLH."
+  },
+  {
+   "description": "Plasma-derived gene expression profiles supported a T-cell malignancy arising in an inflammatory HLH setting.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "EPIC-seq showed increased expression of immune and inflammatory markers together with CD3 and CD4."
+  },
+  {
+   "description": "The DLBCL-associated mutation pattern was not detected in the TCL specimen, although a single original mutation persisted in plasma.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "A CPEB2 mutation originally identified in DLBCL was detected in D+54 plasma despite aggregate ctDNA MRD being below the limit of detection. Small amounts of residual DLBCL or its progenitor clone therefore could not be entirely excluded."
+  },
+  {
+   "description": "The TCL had a mature T-cell neoplasm mutation profile with an activating FYN R176C mutation absent from the original DLBCL.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Genomic and immunophenotypic differences provided no evidence of lineage-switch or trans-differentiation from the original B-cell lymphoma."
+  },
+  {
+   "description": "Both lymphomas contained TET2 and DNMT3A mutations at high variant allelic fractions, suggesting a shared clonal hematopoietic origin despite their distinct molecular profiles.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The authors interpreted the shared lesions as implicating a common progenitor rather than direct conversion of DLBCL into TCL."
+  },
+  {
+   "description": "The two lymphomas carried different chromosomal copy number alterations.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The Results describe chr3q amplification and ch7q deletion in DLBCL, absent from TCL, and chr1q amplification and chr6q deletion in TCL, absent from DLBCL. Figure 2's legend instead describes chr1q and chr6q loss in TCL; Figure 3 and the Results describe 1q gain and 6q loss."
+  },
+  {
+   "description": "Single-cell RNA profiling identified a distinctive, highly clonal malignant T-cell population matching the histopathologic findings.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The malignant cluster had a CD3+CD4+ and CD8− phenotype. Its dominant TCRB sequence matched the clone detected by STEP in plasma cfDNA and by clonoSEQ in TCL tissue."
+  },
+  {
+   "description": "Single-cell expression and copy number findings supported an EBV-associated PTCL-NOS.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The malignant cells showed 6q loss, 1q gain, and EBV positivity. Expression of BALF3-5, LF1-2, and BARF0 suggested an EBV-related lytic program. Integrated gene expression, mutation, and histopathology findings were most consistent with PTCL-NOS."
+  },
+  {
+   "description": "Neither axi-cel transgene RNA nor surface CAR19 protein expression was supported in the TCL specimen.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Single-cell RNA sequencing did not detect axi-cel vector transgene mRNA. Bone marrow flow cytometry using FMC63 likewise did not support CAR19 protein expression, providing no evidence of direct axi-cel vector activity at the RNA or protein level."
+  },
+  {
+   "description": "Quantitative PCR did not detect integrated axi-cel DNA above the assay's detection limit in bone marrow containing the TCL.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "The assay detected axi-cel in D+14 control leukocytes, when flow cytometry measured axi-cel in 3.61% of T cells."
+  },
+  {
+   "description": "Whole-vector hybrid capture did not detect axi-cel in the TCL despite detecting it in earlier circulating samples.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "A 112-probe panel with overlapping 120 bp probes spanning the axi-cel retroviral vector was negative in the index TCL. It detected vector in plasma cfDNA at D+7 and D+21 and in circulating leukocytes at D+14."
+  },
+  {
+   "description": "Single-cell DNA analysis identified the malignant T-cell population and widespread pre-existing DNMT3A R882C and TET2 L1212Vfs mutations within it.",
+   "metric": "Proportion of identified TCL-phenotype T cells with the mutations",
+   "value": "97.9%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "A total of 6723 bone marrow cells were assayed. CD3+CD4+CD8− T cells consistent with TCL were identified alongside myeloid populations. The findings strongly supported TCL carrying both DNMT3A R882C and TET2 L1212Vfs, likely arising from pre-infusion L-CHIP."
+  },
+  {
+   "description": "The TET2 L1212Vfs clone was hemizygous, and lineage tracing supported TET2 loss of heterozygosity as the earliest clonal event.",
+   "metric": "Proportion of all assayed cells with TET2 deletion without the subsequent mutations",
+   "value": "31.5%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "TET2 deletion without DNMT3A R882C or TET2 L1212Vfs was found in 31.5% of all cells. The inferred sequence was TET2 deletion, followed by DNMT3A R882C, then TET2 L1212Vfs, yielding the progenitor clone of the malignant population."
+  },
+  {
+   "description": "The combined clonal hematopoiesis lesions were present in both lymphoid and myeloid lineages.",
+   "metric": "Proportion of myeloid cells carrying the combined lesions",
+   "value": "35.8%",
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "TET2 deletion + DNMT3A R882C + TET2 L1212Vfs occurred in 35.8% of the myeloid population. Their distribution across lineages suggested origin in a hematopoietic stem or progenitor cell."
+  },
+  {
+   "description": "Single-cell testing spanning the vector did not support fragmented axi-cel DNA integration in the index lesion.",
+   "metric": null,
+   "value": null,
+   "ci_95": null,
+   "p_value": null,
+   "n_events": null,
+   "context": "Despite identifying the malignant cells directly, amplification was absent across all 11 axi-cel amplicons. Multiple DNA, RNA, and protein assays provided no evidence directly implicating the retroviral vector in this TCL."
+  }
+ ],
+ "safety_results": {
+  "overall_adverse_events": null,
+  "grade_3_4_events": null,
+  "discontinuations": null,
+  "related_deaths": null,
+  "notable_adverse_events": [
+   "The cohort had 25 second primary malignancies after cellular therapy among 724 patients during median follow-up of 15 months, excluding non-melanoma skin cancers.",
+   "The index patient developed significant pancytopenia after an initial partial metabolic response to axi-cel.",
+   "HLH associated with secondary CD3+CD4+EBV+ TCL was diagnosed on D+54 in the index patient, who died from the disease on D+62. Direct oncogenesis from axi-cel vector integration was not demonstrated."
+  ]
+ },
+ "subgroup_analyses": [
+  "Among 5 patients with EBV+ DLBCL, the index patient developed TCL. Of the other patients, 3 had disease progression by D+90: 2 had biopsy-confirmed DLBCL relapse and 1 had radiographic progression at the original primary site. The remaining patient stayed in remission after CAR19 but developed a secondary melanoma.",
+  "The 4 additional patients with EBV+ DLBCL did not develop subsequent lymphoproliferative disorders."
+ ],
+ "secondary_results": [
+  "Single-cell RNA vector assessment used 2 axi-cel products as positive controls and 5 healthy adults as negative controls.",
+  "Single-cell DNA assay validation used cytopenic bone marrow aspirates from 7 unrelated post-CAR19 patients sampled over D+137 – D+1561. Low-level axi-cel was detected in 5 of 7 controls, at frequencies as low as 0.2% (range 0.2% - 1.1%).",
+  "In control subjects, per-cell amplicon DNA content correlated with paired RNA-sequencing results. Concurrent antibody-based surface profiling identified >93% of axi-cel-positive cells as T cells.",
+  "Axi-cel was detectable in non-transformed bone marrow up to four years after treatment, showing that vector persistence can occur without malignant transformation.",
+  "For comparison, a cited prior study reported 354 TCLs following 288,478 BCLs (0.12%) and an approximately five-fold higher standardized TCL incidence after BCL than in the general population. That increase was greatest in the first year after diagnosis; these were findings from the cited study, not estimates generated by the Stanford cohort."
+ ],
+ "diseases_and_conditions": [
+  {
+   "name": "second primary malignancies",
+   "context": "Surveillance identified 25 cases among 724 recipients of cellular therapies, excluding non-melanoma skin cancers."
+  },
+  {
+   "name": "T-cell lymphoma",
+   "context": "A single fatal case developed after axicabtagene ciloleucel; extensive testing found no evidence directly implicating vector integration or expression."
+  },
+  {
+   "name": "diffuse large B-cell lymphoma",
+   "context": "The index patient had refractory EBV+ disease preceding cellular therapy; the subsequent T-cell malignancy had a distinct molecular profile."
+  },
+  {
+   "name": "B-cell lymphoma",
+   "context": "Prior research cited by the authors describes an increased background risk of subsequent T-cell lymphoma."
+  },
+  {
+   "name": "PTCL-NOS",
+   "context": "Histopathology, gene expression, and mutation findings most strongly supported this classification of the index T-cell malignancy."
+  },
+  {
+   "name": "myelodysplastic syndrome",
+   "context": "Together with acute myeloid leukemia, accounted for 13 hematologic second primary malignancies."
+  },
+  {
+   "name": "acute myeloid leukemia",
+   "context": "Together with myelodysplastic syndrome, accounted for 13 hematologic second primary malignancies."
+  },
+  {
+   "name": "non-melanoma skin cancers",
+   "context": "Excluded from the reported second primary malignancy count."
+  },
+  {
+   "name": "melanomas",
+   "context": "Four solid second primary malignancies belonged to this category; a patient with EBV+ DLBCL developed secondary melanoma while remaining in remission."
+  },
+  {
+   "name": "prostate carcinomas",
+   "context": "Two cases were identified among solid second primary malignancies."
+  },
+  {
+   "name": "breast ductal carcinomas",
+   "context": "Two cases were identified among solid second primary malignancies."
+  },
+  {
+   "name": "endometrial adenocarcinoma",
+   "context": "One case was identified among solid second primary malignancies."
+  },
+  {
+   "name": "lung adenocarcinoma",
+   "context": "One case was identified among solid second primary malignancies."
+  },
+  {
+   "name": "metastatic mesothelioma",
+   "context": "One case was identified among solid second primary malignancies."
+  },
+  {
+   "name": "psoriasis",
+   "context": "Part of the index patient's history before lymphoma development."
+  },
+  {
+   "name": "eosinophilic fasciitis",
+   "context": "Part of the index patient's history, with multiple agents used over three years before lymphoma development."
+  },
+  {
+   "name": "pancytopenia",
+   "context": "Developed substantially after the initial partial metabolic response to cellular therapy."
+  },
+  {
+   "name": "hemophagocytic lymphohistiocytosis",
+   "context": "Detected with the secondary T-cell malignancy on D+54 and accompanied the patient's rapid clinical deterioration."
+  },
+  {
+   "name": "clonal hematopoiesis",
+   "context": "Pre-existing DNMT3A and TET2 alterations across lymphoid and myeloid cells supported a shared progenitor for the distinct lymphomas."
+  },
+  {
+   "name": "lymphoid clonal hematopoiesis",
+   "context": "Considered a likely contributor to susceptibility to the index T-cell malignancy."
+  },
+  {
+   "name": "EBV-driven lymphoproliferation",
+   "context": "The authors propose that treatment-associated immunosuppression and inflammation may have contributed to this process in the index case."
+  },
+  {
+   "name": "chronic-active EBV",
+   "context": "Discussed as a possible consequence of rare EBV infection of hematopoietic stem and progenitor cells."
+  },
+  {
+   "name": "immunosuppression",
+   "context": "Discussed as a potential contributor to EBV-driven lymphoproliferation and as a long-term toxicity associated with CAR19 therapy."
+  },
+  {
+   "name": "B-cell aplasia",
+   "context": "Proposed as a possible contributor to EBV-driven lymphoproliferation in the index case."
+  },
+  {
+   "name": "infection",
+   "context": "Discussed as a cause of non-relapse mortality associated with long-term immunosuppression."
+  },
+  {
+   "name": "autoimmune disease",
+   "context": "The authors advise caution with CAR T cells when susceptibility mutations coexist, particularly in the presence of EBV."
+  },
+  {
+   "name": "cytokine release syndrome",
+   "context": "Defined through the abbreviation CRS in the clinical timeline legend."
+  },
+  {
+   "name": "immune effector cell associated neurotoxicity syndrome",
+   "context": "Defined through the abbreviation ICANS in the clinical timeline legend."
+  }
+ ],
+ "drugs_and_therapies": [
+  {
+   "name": "CAR T-cell therapy",
+   "mechanism": null,
+   "context": "The principal cellular treatment category examined for subsequent malignancies; CAR T cells accounted for 96.6% of infusions."
+  },
+  {
+   "name": "cytokine induced killer T cells",
+   "mechanism": null,
+   "context": "Accounted for 0.8% of cellular therapy infusions in the cohort."
+  },
+  {
+   "name": "cytotoxic T lymphocytes",
+   "mechanism": null,
+   "context": "Accounted for 1.5% of cellular therapy infusions in the cohort."
+  },
+  {
+   "name": "specific peptide enhanced affinity receptor T cells",
+   "mechanism": null,
+   "context": "Accounted for 1.1% of cellular therapy infusions in the cohort."
+  },
+  {
+   "name": "axicabtagene ciloleucel",
+   "mechanism": null,
+   "context": "Administered for refractory DLBCL in the index patient; multiple assays found no evidence of its vector in the subsequent T-cell malignancy."
+  },
+  {
+   "name": "RCHOP",
+   "mechanism": null,
+   "context": "The index patient's EBV+ DLBCL was refractory to this regimen before cellular therapy."
+  },
+  {
+   "name": "RGemOx",
+   "mechanism": null,
+   "context": "The index patient's EBV+ DLBCL was refractory to this regimen before cellular therapy."
+  },
+  {
+   "name": "Rituximab",
+   "mechanism": null,
+   "context": "Listed among the components of the chemotherapy regimens described in the clinical timeline legend."
+  },
+  {
+   "name": "cyclophosphamide",
+   "mechanism": null,
+   "context": "Listed as a component of RCHOP."
+  },
+  {
+   "name": "hydroxydaunorubicin",
+   "mechanism": null,
+   "context": "Listed as a component of RCHOP, with Adriamycin given as an alternative name."
+  },
+  {
+   "name": "oncovin/vincristine",
+   "mechanism": null,
+   "context": "Listed as a component of RCHOP."
+  },
+  {
+   "name": "prednisone",
+   "mechanism": null,
+   "context": "Listed as a component of RCHOP."
+  },
+  {
+   "name": "gemcitabine",
+   "mechanism": null,
+   "context": "Listed in the regimen expansion provided for R-RGemOx."
+  },
+  {
+   "name": "oxaliplatin",
+   "mechanism": null,
+   "context": "Listed in the regimen expansion provided for R-RGemOx."
+  },
+  {
+   "name": "methotrexate",
+   "mechanism": null,
+   "context": "Identified by the abbreviation MTX in the clinical timeline legend."
+  },
+  {
+   "name": "mycophenolate mofetil",
+   "mechanism": null,
+   "context": "Identified by the abbreviation MMF in the clinical timeline legend."
+  },
+  {
+   "name": "lymphodepleting chemotherapy",
+   "mechanism": "Associated immunosuppression is proposed as a possible contributor to EBV-driven lymphoproliferation.",
+   "context": "Discussed as one possible indirect contributor to the index T-cell malignancy."
+  },
+  {
+   "name": "gene therapy",
+   "mechanism": null,
+   "context": "Prior concerns about vector-associated tumorigenesis provide background for investigating post-CAR malignancies."
+  },
+  {
+   "name": "transposons",
+   "mechanism": null,
+   "context": "Cited as other therapeutic vectors involved in rare prior reports contrasting with the index case."
+  }
+ ],
+ "biomarkers_and_genes": [
+  {
+   "name": "EBV",
+   "role": "Tumor-associated viral marker and longitudinal monitoring marker",
+   "context": "Both lymphomas were EBV+; plasma viral load increased sharply with emergence of the T-cell malignancy and HLH."
+  },
+  {
+   "name": "EBER",
+   "role": "Histopathologic viral marker",
+   "context": "Detected in the atypical B cells of the original lymphoma and in the subsequent malignant T cells; T cells at the original diagnosis were negative."
+  },
+  {
+   "name": "CD19",
+   "role": "Immunophenotypic marker",
+   "context": "Expressed by the original DLBCL."
+  },
+  {
+   "name": "CD20",
+   "role": "Immunophenotypic marker",
+   "context": "Expressed by the original DLBCL."
+  },
+  {
+   "name": "CD3",
+   "role": "Immunophenotypic and expression marker",
+   "context": "Expressed by the malignant T-cell population and increased in plasma-derived expression profiling."
+  },
+  {
+   "name": "CD4",
+   "role": "Immunophenotypic and expression marker",
+   "context": "Expressed by the malignant T-cell population and increased in plasma-derived expression profiling."
+  },
+  {
+   "name": "CD8",
+   "role": "Immunophenotypic marker",
+   "context": "Absent from the index malignant T-cell population; a CD8+ post-CAR lymphoma is discussed from another report."
+  },
+  {
+   "name": "CD3+CD4+CD8−EBER+",
+   "role": "Diagnostic immunophenotypic profile",
+   "context": "Characterized the index T-cell lymphoma and distinguished it from the original B-cell malignancy."
+  },
+  {
+   "name": "MYC",
+   "role": "Tumor molecular characterization",
+   "context": "Fluorescent in situ hybridization showed no evidence of an aberration in the original DLBCL."
+  },
+  {
+   "name": "BCL2",
+   "role": "Tumor molecular characterization",
+   "context": "Fluorescent in situ hybridization showed no evidence of an aberration in the original DLBCL."
+  },
+  {
+   "name": "BCL6",
+   "role": "Tumor molecular characterization",
+   "context": "Fluorescent in situ hybridization showed no evidence of an aberration in the original DLBCL."
+  },
+  {
+   "name": "DNMT3A",
+   "role": "Clonal hematopoiesis and clonal relationship marker",
+   "context": "Alterations occurred in both lymphomas and across hematopoietic lineages, supporting a shared progenitor."
+  },
+  {
+   "name": "TET2",
+   "role": "Clonal hematopoiesis and clonal relationship marker",
+   "context": "Alterations occurred in both lymphomas; deletion preceded the subsequent mutations in the proposed clonal sequence."
+  },
+  {
+   "name": "DNMT3A R882C",
+   "role": "Clonal lineage marker",
+   "context": "A pre-existing heterozygous alteration found with TET2 L1212Vfs in 97.9% of the assayed malignant-phenotype T cells."
+  },
+  {
+   "name": "TET2 L1212Vfs",
+   "role": "Clonal lineage marker",
+   "context": "A pre-existing alteration found in the malignant T-cell clone; hemizygosity supported a concurrent loss of heterozygosity."
+  },
+  {
+   "name": "TET2 deletion",
+   "role": "Founding clonal alteration",
+   "context": "Lineage reconstruction placed this event before DNMT3A R882C and TET2 L1212Vfs."
+  },
+  {
+   "name": "CPEB2",
+   "role": "Residual disease marker",
+   "context": "A mutation from the original DLBCL remained detectable in D+54 plasma, preventing complete exclusion of small amounts of residual disease or its progenitor."
+  },
+  {
+   "name": "FYN",
+   "role": "Tumor molecular characterization",
+   "context": "An activating R176C mutation emerged in the T-cell lymphoma and was absent from the original DLBCL."
+  },
+  {
+   "name": "JAK3",
+   "role": "Tumor molecular characterization",
+   "context": "A lesion was described in a separate published CD8+ lymphoma diagnosed ~3 months after commercial CAR19 therapy."
+  },
+  {
+   "name": "BCR",
+   "role": "Clonality and residual disease marker",
+   "context": "The original lymphoma's immunoglobulin heavy chain clonotype was tracked to assess B-cell disease clearance."
+  },
+  {
+   "name": "TCR",
+   "role": "Clonality and lineage marker",
+   "context": "Receptor sequencing linked the malignant T-cell cluster to the circulating clone and supported a mature lymphoid neoplasm."
+  },
+  {
+   "name": "TCRB",
+   "role": "Clonal tracking marker",
+   "context": "The eventual dominant lymphoma clonotype was detectable before infusion in D-88 lymph node and D-50 blood at 0.006% and 0.0005% of cells, respectively."
+  },
+  {
+   "name": "cfDNA",
+   "role": "Noninvasive molecular monitoring analyte",
+   "context": "Used longitudinally to assess tumor genotypes, receptor clonotypes, and viral vector sequences."
+  },
+  {
+   "name": "ctDNA",
+   "role": "Tumor burden and residual disease marker",
+   "context": "Profiling supported clearance of the original B-cell lymphoma, although a single CPEB2 mutation remained detectable in D+54 plasma."
+  },
+  {
+   "name": "MRD",
+   "role": "Residual disease assessment",
+   "context": "Receptor sequencing and plasma molecular profiling were used to follow the original B-cell malignancy after axi-cel."
+  },
+  {
+   "name": "FMC63",
+   "role": "Vector protein expression assessment",
+   "context": "Bone marrow flow cytometry assessing surface CAR19 protein did not support expression in the index tumor."
+  },
+  {
+   "name": "axi-cel vector transgene mRNA",
+   "role": "Vector expression marker",
+   "context": "Not detected in the index T-cell tumor by single cell RNA profiling."
+  },
+  {
+   "name": "BALF3-5",
+   "role": "Viral gene expression marker",
+   "context": "Expression in the malignant cells contributed to a pattern suggestive of EBV-related lytic activity."
+  },
+  {
+   "name": "LF1-2",
+   "role": "Viral gene expression marker",
+   "context": "Expression in the malignant cells contributed to a pattern suggestive of EBV-related lytic activity."
+  },
+  {
+   "name": "BARF0",
+   "role": "Viral gene expression marker",
+   "context": "Expression in the malignant cells contributed to a pattern suggestive of EBV-related lytic activity."
+  },
+  {
+   "name": "chr3q",
+   "role": "Tumor copy number marker",
+   "context": "Amplification characterized the DLBCL and was absent from the T-cell lymphoma."
+  },
+  {
+   "name": "ch7q",
+   "role": "Tumor copy number marker",
+   "context": "Deletion was reported in the DLBCL but not in the T-cell lymphoma."
+  },
+  {
+   "name": "chr1q",
+   "role": "Tumor copy number marker",
+   "context": "The results describe amplification in the T-cell lymphoma and the single cell analysis describes 1q gain, whereas the Figure 2 legend describes chr1q loss."
+  },
+  {
+   "name": "chr6q",
+   "role": "Tumor copy number marker",
+   "context": "Deletion characterized the T-cell lymphoma and was absent from the DLBCL."
+  }
+ ],
+ "scales_and_classifications": [
+  {
+   "name": "Stage IV",
+   "description": "Disease stage assigned to the index patient's EBV+ DLBCL before CAR19 therapy."
+  },
+  {
+   "name": "non-germinal center B phenotype",
+   "description": "The original DLBCL was assigned this phenotype, abbreviated non-GCB, on immunohistochemical assessment."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Abstract",
+   "content": "Secondary malignancies following CAR T-cell treatment are becoming a concern, particularly T-cell neoplasms potentially involving viral vector integration. The investigators reviewed Stanford's experience with adoptive cellular CAR therapy since 2016 and identified subsequent cancers. For one secondary T-cell lymphoma, molecular, genetic, and cellular analyses examined the tumor, CAR-T cells, and normal hematopoietic cells. The analysis covered 724 patients receiving T-cell therapies. A fatal T-cell lymphoma developed after axicabtagene ciloleucel treatment for DLBCL. Extensive characterization showed different immunophenotypes and genomic features in the two lymphomas, although both were EBV+ and associated with clonal hematopoiesis carrying DNMT3A and TET2 mutations. Multiple assays yielded no evidence of oncogenic retroviral integration. The findings emphasize that secondary neoplasms are uncommon and offer an approach to investigating clonal relationships and monitoring viral vectors."
+  },
+  {
+   "heading": "Introduction:",
+   "content": "Commercial chimeric antigen receptor (CAR) T-cell therapies have substantial therapeutic activity, but their toxicities remain concerning. Published cases describe T-cell lymphoma (TCL) after infusion, sometimes with the CAR T-cell vector integrated into malignant lymphocytes. These observations resemble earlier concerns about insertion-related tumorigenesis after gene therapy. A recent Food and Drug Administration (FDA) announcement sought further evidence concerning TCL after commercial CAR T-cell treatment, while indicating that treatment benefits probably substantially exceed potential risks. That alert described 22 TCL cases, of which 3 had undergone viral vector investigation. Subsequently, another report described CD8+ TCL with a JAK3 lesion diagnosed ~3 months after commercial CAR19 therapy. Its clone was detectable at low abundance in blood before CAR19 treatment, and vector levels in the clonal tissue were low. Because reported cases remain relatively few, additional comprehensive genetic studies are essential to clarify subsequent malignancy risk and the contribution of vector integration to transformation. During assessment of second malignancies among 724 recipients of adoptive cellular therapies at their institution, the authors identified an Epstein-Barr virus positive (EBV+) TCL diagnosed 54 days after CAR treatment. They characterized this TCL and the preceding diffuse large B-cell lymphoma (DLBCL) using flow cytometric immunophenotyping, targeted sequencing, whole exome sequencing, and single cell RNA (scRNA) and DNA (scDNA) sequencing of the TCL. Longitudinal cell free DNA (cfDNA) analysis was used for noninvasive tumor genotyping and viral vector surveillance, together with minimal residual disease (MRD) DNA tracking of B- and T-cell receptor clonotypes."
+  },
+  {
+   "heading": "Methods:",
+   "content": "The Supplementary Methods provide the detailed molecular procedures. Earlier studies also describe the methods."
+  },
+  {
+   "heading": "Rarity of Secondary Cancers",
+   "content": "Within the Case Report section, the investigators evaluated 791 cell therapy infusions delivered to 724 individual patients at Stanford University Medical Center between 2/4/2016 and 1/15/2024. The infusions comprised 96.6% CAR T cells, 0.8% cytokine induced killer T cells, 1.5% cytotoxic T lymphocytes, and 1.1% specific peptide enhanced affinity receptor T cells; the article subsequently groups these treatments under CAR T-cell therapy. With a median follow-up of 15 months, 25 second primary malignancies (SPM) were identified, excluding non-melanoma skin cancers. Among 14 hematologic SPMs, 13 were myelodysplastic syndrome or acute myeloid leukemia and 1 was TCL. The remaining Eleven SPMs were solid malignancies: 4 melanomas, 2 prostate carcinomas, 2 breast ductal carcinomas, 1 endometrial adenocarcinoma, 1 lung adenocarcinoma, and 1 metastatic mesothelioma. Figure S1A-B and Table S2 summarize these malignancies. Hematologic SPM cumulative incidence at 3 years was 6.5%, which the authors interpret as consistent with earlier reports that post-CAR SPM is uncommon."
+  },
+  {
+   "heading": "A rare post-CAR19 TCL case",
+   "content": "The index patient was a 59-year-old female treated with CAR19 for Stage IV EBV+ DLBCL involving lymph nodes (LN) and bone marrow (BM) at presentation. Before lymphoma developed, psoriasis and eosinophilic fasciitis had been treated with several agents over three years. Primary frontline DLBCL induction and second line chemoimmunotherapy failed early, after which she received axicabtagene ciloleucel (axi-cel) CAR19 treatment. A partial metabolic response was documented on day 28 (D+28), followed by substantial pancytopenia. BM biopsy on D+54 identified hemophagocytic lymphohistiocytosis (HLH) associated with CD3+CD4+EBV+ T-cell lymphoma. Positron emission tomography–computed tomography (PET-CT) demonstrated extensive nodal and marrow involvement. Marked deterioration in performance status prevented TCL-directed treatment, and she died from the disease on D+62. The cohort contained 5 EBV+ DLBCL cases in total, including this patient. Of the others, 3 had progression by D+90: 2 had biopsy-confirmed DLBCL relapse and 1 had radiographic progression at the original primary anatomical site. The remaining 1 patient stayed in remission after CAR19 despite developing a secondary melanoma."
+  },
+  {
+   "heading": "Results:",
+   "content": "Longitudinal specimens from the index patient underwent extensive profiling to investigate whether CAR19 vector integration contributed to TCL development. Immunohistochemical (IHC) examination of the original DLBCL supported an aggressive mature B-cell malignancy with a non-germinal center B phenotype (non-GCB). Atypical large B cells expressed CD19, CD20, and EBV Encoded small RNA (EBER). Fluorescent in situ hybridization found no MYC, BCL2, or BCL6 aberrations. At DLBCL diagnosis, there was no evident morphologically abnormal T-cell population, and T cells were EBER negative. The later EBV+ TCL instead showed a CD3+CD4+CD8−EBER+ phenotype, without morphological or molecular evidence of residual DLBCL. MRD assessment of peripheral blood (PB) and BM leukocytes, using immunoglobulin high throughput sequencing of the DLBCL B-cell receptor (BCR) immunoglobulin heavy chain clonotype, indicated rapid B-cell lymphoma clearance after axi-cel. Simultaneous tumor and effector cell profiling (STEP) of cfDNA with CAPP-Seq also showed disappearance of circulating tumor DNA (ctDNA) from the earlier B-cell lymphoma. TCR tracking identified the dominant TCL TCRB clonotype in the day +54 BM specimen and retrospectively at low abundance in the D-88 lymph node and D-50 blood, comprising 0.006% and 0.0005% of cells, respectively. This TCRB clonotype appeared peripherally on D+28 and dominated cfDNA by D+54. Flow cytometry showed a normal peripheral blood axi-cel expansion peak, followed by persistence at low levels through D+54. Plasma EBV viral load increased markedly after CAR19 therapy alongside emergence of the TCL clone and HLH."
+  },
+  {
+   "heading": "Shared & Distinctive Tumor Molecular Profiles",
+   "content": "To examine the relationship between the TCL and preceding DLBCL, the investigators used CAPP-Seq and whole exome sequencing on three pre-infusion tumor samples (T1-3), four serial plasma samples (P1-4), and the TCL specimen (T4). Noninvasive plasma gene expression inference with EPIC-seq showed increased expression of multiple immune and inflammatory markers together with CD3 and CD4, consistent with TCL developing in an HLH setting. DLBCL mutations resembled those previously reported in EBV+ B-cell lymphoma, and this pattern was not detected in the TCL. Although the combined ctDNA MRD measurement was below the detection limit, a single CPEB2 mutation from the original DLBCL was detected in D+54 plasma. Consequently, small quantities of persistent DLBCL or its precursor clone could not be completely excluded. The TCL mutation profile instead resembled mature T-cell malignancies and included an emerging activating FYN R176C mutation absent from the original DLBCL. Both tumors contained TET2 and DNMT3A mutations at high variant allelic fractions, suggesting an origin in clonal hematopoiesis. The DLBCL carried a chr3q amplification and ch7q deletion not found in TCL; the TCL carried a chr1q amplification and chr6q deletion not detected in DLBCL. Overall, the tumors were molecularly different, but their shared TET2 and DNMT3A alterations implicated a common progenitor."
+  },
+  {
+   "heading": "Evidence against oncogenic vector expression",
+   "content": "Single cell RNA sequencing (scRNA-seq) of the axi-cel-treated patient's BM further characterized the post-CAR19 TCL and assessed viral vector presence. The retroviral vector controls comprised 2 axi-cel products as positive controls and 5 healthy adults as negative controls. A distinct marrow T-cell cluster represented the malignant population. These cells were highly clonal at TCR loci and had a CD3+CD4+ and CD8− phenotype concordant with histopathology. Their dominant TCRB clone matched the clone identified in plasma cfDNA by STEP and in the TCL by VDJ profiling with clonoSEQ. Inferred single cell copy number profiles were consistent with previously identified structural changes, including 6q loss and 1q gain, and EBV positivity. Expression of BALF3-5, LF1-2, and BARF0 suggested an EBV-related lytic program. Tumor expression, mutations, and histopathology were most compatible with PTCL-NOS. No axi-cel vector transgene mRNA was identified in the TCL specimen. BM flow cytometry assessing surface CAR19 protein with FMC63 likewise did not support vector expression. These findings provided no evidence directly linking axi-cel vector activity at the RNA or protein level to the index TCL."
+  },
+  {
+   "heading": "Evidence against oncogenic vector integration",
+   "content": "The investigators considered whether hidden axi-cel integration could have an oncogenic effect despite absent axi-cel RNA and protein expression. Quantitative PCR (qPCR) tested the TCL for integrated vector DNA, with D+14 circulating leukocytes as a comparator; flow cytometry identified axi-cel in 3.61% of T cells at that time. The expected axi-cel signal was consistently detected in D+14 control leukocytes, but vector DNA was not detected above the assay limit in BM cells containing TCL. To assess whether segmental integration and structural disruption could leave vector fragments missed by a single primer pair, a 112-probe hybrid capture panel containing overlapping 120 bp probes covering the full axi-cel retroviral vector was used. No axi-cel vector was detected in the index TCL, whereas it was consistently detected in plasma cfDNA at D+7 and D+21 and in circulating leukocytes at D+14, as expected during CAR19 expansion. For single cell DNA assessment, 11 tiled amplicons covered the integrated axi-cel vector. Cytopenic BM aspirates from 7 unrelated post-CAR19 patients, sampled over the range D+137 – D+1561, served as positive controls. Low-level axi-cel was detected in 5 of 7 controls, down to 0.2%, with a range of 0.2% - 1.1%. Per-cell amplicon DNA content correlated with paired RNA-sequencing results in controls. Concurrent antibody-based surface profiling classified >93% of axi-cel-positive cells as T cells, supporting assay sensitivity and specificity. Detectable axi-cel in non-transformed marrow up to four years after treatment warrants caution when attributing transformation to vector integration, because prolonged low-level CAR persistence is expected. The validated scDNA panel then examined 6723 cells from BM containing the index TCL. Multiplexed antibody barcoding identified CD3+CD4+CD8− T cells compatible with TCL and separate myeloid populations. Pre-existing heterozygous DNMT3A R882C and TET2 L1212Vfs clones occurred in 97.9% of these T cells, strongly supporting that TCL carried both mutations and likely arose from pre-infusion lymphoid clonal hematopoiesis (L-CHIP). The TET2 clone was hemizygous for L1212Vfs, indicating accompanying loss of heterozygosity. Copy number-based lineage tracing identified TET2 deletion without DNMT3A R882C or TET2 L1212Vfs in 31.5% of all cells, supporting TET2 loss of heterozygosity as the initiating clonal event. A subset with TET2 deletion and mutant DNMT3A supported acquisition of DNMT3A R882C next. Acquisition of L1212Vfs was interpreted as a third event producing the founder progenitor of the malignant population. DNMT3A and TET2 clones were distributed in different proportions across lymphoid and myeloid lineages, suggesting origin in a hematopoietic stem or progenitor cell. The combined TET2 deletion + DNMT3A R882C + TET2 L1212Vfs genotype occurred in 35.8% of the myeloid population. Although the lesion was directly identified at single cell resolution, none of the 11 amplicons demonstrated axi-cel amplification. Thus, there was no evidence that fragmented vector DNA integration caused tumorigenesis. Across sensitive single cell assays of retroviral vector DNA, RNA, and protein, the results provided no evidence directly implicating the vector in this TCL."
+  },
+  {
+   "heading": "Discussion:",
+   "content": "Second primary malignancies are recognized after CAR19 therapy, and recent publications have reported higher reporting odds ratios for myeloid and T cell SPMs. TCL is particularly relevant because CAR vector integration could contribute to oncogenesis. This study provides comprehensive genomic characterization at single cell resolution of a TCL arising after commercial CAR19. The authors present their methods as a resource and benchmark for evaluating post-CAR cancers and monitoring vectors. Surveillance of 724 cellular therapy recipients identified only a single TCL. DNA, mRNA, and protein analyses across circulating, tissue-resident, and cell-free compartments found no evidence directly implicating the engineered retroviral vector. The TCL differed molecularly from the preceding DLBCL, without evidence of lineage-switch or trans-differentiation. Its clone was already detectable before infusion at D-88 and was associated with EBV+ lymphoproliferation, a new structural rearrangement, and an activating FYN mutation. Retrospective TCRB analysis identified the D-88 LN clone at 0.006% of cells. Whether it was premalignant or already a fully developed neoplasm cannot be established definitively, but pre-infusion detection supports susceptibility preceding CAR treatment. A prior study described bidirectional risk between B-cell lymphoma (BCL) and TCL, with standardized TCL incidence after BCL approximately five-fold higher than in the general population. That excess was greatest in the first year after diagnosis and might help explain TCL reports within two years of CAR treatment. The prior study observed 354 TCLs after 288,478 BCLs (0.12%). The present cohort had 1 TCL among 587 BCLs (0.17%), consistent with those observations; Table S1 presents the relevant cohort information. The authors state that pooled multi-institutional analysis with molecular confirmation of CAR vector insertion would substantially strengthen this comparison. Pre-existing heterozygous DNMT3A R882C and hemizygous TET2 L1212Vfs co-mutant clones suggest that L-CHIP probably modified malignancy risk, although it was insufficient by itself to cause the T-cell neoplasm. Given prior evidence that EBV can rarely infect hematopoietic stem and progenitor cells and lead to chronic-active EBV, together with the patient's previous EBV+ B-cell malignancy and multilineage DNMT3A and TET2 mutations, the authors hypothesize a DNMT3A and TET2 co-mutant lymphoid progenitor as the tumor source. Their findings emphasize the potential for L-CHIP mutations to progress to lymphoid cancer, as previously reported, and further support pre-existing TCL susceptibility. Prior studies implicate TET2 and DNMT3A mutations in both EBV+ DLBCL and EBV+ TCL, supporting a shared lymphoid progenitor for the two tumors. Because clonal hematopoiesis is common, screening all preCAR patients for these mutations may be impractical, particularly when the prospect of curing aggressive lymphoma could outweigh the rare possibility of transformation from pre-existing clonal hematopoiesis. A possible alternative pre-emptive approach is more active noninvasive cfDNA surveillance of CAR T-cell dynamics and clonal hematopoiesis clones undergoing selection. Caution is probably appropriate when CAR T cells are used for non-malignant conditions such as autoimmune disease in patients with susceptibility mutations, especially if additional lymphoproliferative drivers such as EBV coexist. Previous work shows that deficiency of TET2 or DNMT3A, but not both together, can enhance engineered T-cell fitness, particularly in the CD8 lineage. Despite an abundant circulating CHIP clone with lesions in both genes before leukapheresis, the subsequent CD4+ malignancy lacked vector integration. The authors suggest that this might reflect CD4 versus CD8 lineage constraints on lymphoid clonal hematopoiesis, gene-specific effects, or both. Multiple approaches found no axi-cel incorporation in this tumor. This differs from rare earlier reports involving other therapeutic vectors, including transposons, but agrees with another recent post-CAR TCL report without demonstrated CAR19 integration. Immunosuppression from lymphodepleting chemotherapy, CAR-mediated inflammation, and B-cell aplasia may each have contributed to EBV-driven lymphoproliferation in the index case. Further EBV-driven TCL reports after CAR therapy would support that hypothesis. Such immunosuppression is an important long-term CAR19 toxicity and contributes to infection-related non-relapse mortality. However, the 4 other EBV+ DLBCL patients in this cohort did not develop later lymphoproliferative disorders, and limited previous reports suggest CAR19 can be safe in EBV+ DLBCL. Overall, the analysis of 724 patients adds to earlier observations suggesting that TCL after CAR T-cell treatment is very uncommon and may arise through different mechanisms in susceptible individuals. Comprehensive profiling of the index case found neither evidence of CAR vector integration nor CAR expression. Because previous B-cell lymphoma increases baseline secondary T-cell malignancy risk even without CAR therapy, some T-cell neoplasms observed after CAR treatment in sufficiently large populations may be coincidental rather than directly caused by treatment. Emerging research describes an inflammatory-memory hematopoietic stem cell subset that expands with age and is enriched for clonal hematopoiesis-associated somatic mutations. The authors speculate, without definitive confirmation, that such mutant progenitors may be especially responsive to CAR-associated inflammation and related selection pressures."
+  },
+  {
+   "heading": "Figure 1: Development of post-CAR19 T-cell lymphoma is rare.",
+   "content": "Panel A summarizes screening of 724 Stanford CAR T-cell recipients, among whom a single TCL arose after standard-of-care axi-cel. Experimental products later approved commercially are displayed using their commercial names for clarity. Panel B describes the 59-year-old female index patient, whose EBV+ DLBCL was refractory to RCHOP and RGemOx. EBV+ PTCL-NOS was identified on day 54 and led to hemophagocytic lymphohistiocytosis and death. The timeline locates the principal sequencing experiments."
+  },
+  {
+   "heading": "Figure 2: Clinical and molecular characteristics of the index TCL suggest molecular distinction from the DLBCL clone.",
+   "content": "Panel A depicts IHC of the original nodal DLBCL, showing atypical large cells with CD19+CD20+EBER+ staining. Panel B depicts the index CD3+CD4+CD8−EBER+ TCL. Panel C shows BCR clonotype tracking with clonoSEQ in LN, blood, and marrow, with disappearance of the DLBCL BCR after axi-cel. Its longitudinal sequence comprises 1) DLBCL LN at Day −88, 2) PB at Day −50, 3) PB at Day 25, and 4) TCL-containing BM. TCRB tracing used the dominant clone in the index BM and quantified its abundance in earlier samples as clones per million nucleated cells. Panel D presents plasma CAPP-Seq profiling: the original DLBCL was detectable at low abundance around axi-cel infusion and subsequently became undetectable. A new TCL-associated TCR clone was detectable in plasma by DNA capture profiling at D+28 and dominated the circulation when TCL became clinically evident. Panel E compares axi-cel expansion and contraction measured by hybridization capture sequencing with CAPP-Seq, shown as a solid line, and flow cytometry, shown as a dotted line. Panel F shows a pronounced rise in plasma EBV titers accompanying TCL development. Panel G presents serial CAPP-Seq molecular characterization. Panel 1 shows rising malignant TCR clonal burden and EBV expression together with increased CD3 and CD4 expression assessed through TSS entropy with EPIC-seq; diagonal-lined grey boxes denote unavailable measurements. Panels 2 and 3 show different mutational patterns in DLBCL and TCL, providing no evidence that the B-cell malignancy trans-differentiated; grey boxes denote mutations not detected. Panel 4 shows substantial pre-existing DNMT3A and TET2 clonal hematopoiesis at diagnosis that remained at high levels during the clinical course. Panel 5 shows copy number differences, including a distinct chr3q gain in DLBCL. The legend describes the TCL as having chr1q and chr6q loss, whereas the Results describe chr1q amplification and chr6q deletion."
+  },
+  {
+   "heading": "Figure 3. RNA and DNA profiling of the index TCL at single cell resolution shows no evidence of axi-cel vector integration.",
+   "content": "Panel A compares scRNA profiles of the index marrow with five healthy control marrows and shows distinct clustering of the pathological marrow, consistent with TCL and HLH. Panel B shows that single cell TCR sequencing matches the previously identified plasma TCL clone to the T-cell cluster in the index lesion. Panel C shows no axi-cel mRNA expression at single cell resolution in the index TCL. Panel D combines surface antibody and scDNA profiling to identify a CD3+CD4+CD8− malignant cluster separate from myeloid populations. Panel E characterizes the pre-existing DNMT3A R882C, TET2 deletion, and TET2 L1212Vfs clone; the myeloid populations carry the same clonal hematopoiesis mutations. TET2 L1212Vfs is hemizygous following an initiating single-copy TET2 deletion that preceded DNMT3A and TET2 mutations. The annotations distinguish TET2 deletion alone, TET2 deletion plus DNMT3A R882C, and TET2 deletion plus DNMT3A R882C plus TET2 L1212Vfs. Panel F uses an 11-amplicon scDNA panel spanning axi-cel and again shows no evidence of vector integration into the index TCL. Red circles mark the TCL cluster in each UMAP plot. Panel G proposes parallel LBCL and TCL development from a shared hematopoietic progenitor population. Single cell DNA findings support sequential acquisition of TET2 deletion → DNMT3A R882C mutation → TET2 L1212fs mutation. Detection of the mutation across all scDNA cell populations indicates a hematopoietic stem cell founder that propagated into common lymphoid and common myeloid progenitors (CLP and CMP). Recombined BCR in DLBCL and TCR in TCL support mature lymphoid neoplasms, interpreted as DLBCL arising after germinal center maturation and TCL arising post-thymically. Immunosuppression-related EBV activation was probably shared by both tumors, followed by different mutations and structural changes producing the mature malignancies. Each malignant clone can be followed through its receptor sequence and its distinctive mutational and structural alterations."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

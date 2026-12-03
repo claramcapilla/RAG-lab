@@ -1,0 +1,2368 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "JSH practical guidelines for hematological malignancies, 2023: II. lymphoma 9—adult T-cell leukemia–lymphoma (ATL)",
+  "organization": "JSH",
+  "doi": "10.1007/s12185-025-04011-2",
+  "authors": [
+   {
+    "name": "Kisato Nosaka",
+    "role": "Corresponding author",
+    "affiliation": "Cancer Center, Kumamoto University Hospital Cancer Center, 1-1-1 Honjo, Chuo-Ku, Kumamoto 860-8556, Japan"
+   },
+   {
+    "name": "Takuya Fukushima",
+    "role": null,
+    "affiliation": "School of Health Sciences, Faculty of Medicine & Graduate School of Health Sciences, Hematology and Immunology, University of the RyuKyus, Nakagami-Gun, Okinawa, Japan"
+   }
+  ],
+  "year": 2025,
+  "version": "2023",
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Hematology",
+  "jurisdiction": "Japan",
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This guideline addresses the clinical classification, diagnostic criteria, prognostic assessment, and treatment of adult T-cell leukemia–lymphoma (ATL). It provides recommendations for newly diagnosed aggressive ATL according to age, allogeneic HSCT and donor selection, and treatment of relapsed or refractory disease. It also addresses observation without early therapeutic intervention for indolent ATL and the management of cutaneous lesions.",
+  "extraction_date": "2026-11-30"
+ },
+ "scope": {
+  "conditions_covered": [
+   "Adult T-cell leukemia–lymphoma (ATL)",
+   "Acute ATL",
+   "Lymphoma ATL",
+   "Chronic ATL with unfavorable prognostic factors",
+   "Chronic ATL without unfavorable prognostic factors",
+   "Smoldering ATL",
+   "Aggressive ATL",
+   "Indolent ATL",
+   "Relapsed or refractory ATL"
+  ],
+  "care_settings": [],
+  "target_population": [
+   "Patients with ATL",
+   "Younger adults (< 70 years) with newly diagnosed aggressive ATL",
+   "Elderly patients (≥ 70 years) with newly diagnosed aggressive ATL",
+   "Patients with aggressive ATL responding to treatment who may undergo allogeneic HSCT",
+   "Patients with relapsed or refractory ATL",
+   "Patients with ATL relapsing after allogeneic HSCT",
+   "Patients with indolent ATL",
+   "Patients with smoldering ATL presenting only with skin lesions"
+  ],
+  "therapeutic_areas": [
+   "Combination chemotherapy",
+   "Molecular targeted agents",
+   "Allogeneic hematopoietic stem cell transplantation (HSCT)",
+   "Cord blood transplantation",
+   "HLA-haploidentical transplantation",
+   "Myeloablative conditioning",
+   "Non-myeloablative conditioning",
+   "Donor lymphocyte infusion",
+   "Radiotherapy",
+   "Skin-directed therapy",
+   "Watch-and-wait"
+  ]
+ },
+ "safety": {
+  "toxicities": [
+   {
+    "event": "Hematologic toxicity",
+    "associated_therapies": [
+     "VCAP–AMP–VECP"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [],
+    "dose_modifications": null
+   },
+   {
+    "event": "Graft-versus-host disease (GVHD)",
+    "associated_therapies": [
+     "mogamulizumab before allogeneic HSCT"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Carefully weigh the use of mogamulizumab in patients who may subsequently undergo allogeneic HSCT, because pretransplant exposure has been associated with more frequent and more severe GVHD."
+    ],
+    "dose_modifications": null
+   },
+   {
+    "event": "Transplant-related mortality (TRM)",
+    "associated_therapies": [
+     "allogeneic HSCT",
+     "mogamulizumab before allogeneic HSCT",
+     "cord blood transplantation"
+    ],
+    "incidence": null,
+    "recognition": [],
+    "grading": null,
+    "management": [],
+    "prevention": [
+     "Carefully assess mogamulizumab use in potential transplant recipients, because administration before allogeneic HSCT increases TRM and worsens transplant outcomes.",
+     "An HLA-matched related or unrelated donor remains the preferred option. Consider cord blood or an HLA-haploidentical donor when an eligible HLA-matched donor cannot be secured. An earlier retrospective database analysis reported higher treatment-related mortality with cord blood transplantation, whereas a more recent prospective cohort analysis found no significant difference in non-relapse mortality compared with related or unrelated donor transplantation."
+    ],
+    "dose_modifications": null
+   }
+  ],
+  "prophylaxis": [
+   {
+    "type": "GVHD prophylaxis",
+    "recommendation": "A phase I/II trial reported tolerability and efficacy of HLA-haploidentical transplantation incorporating cyclophosphamide for GVHD prevention.",
+    "target_population": "Patients with aggressive ATL undergoing HLA-haploidentical transplantation.",
+    "duration": null
+   }
+  ],
+  "infection_management": [
+   {
+    "pathogen_or_syndrome": "HTLV-1",
+    "prevention": "When an HTLV-1 carrier serves as the donor, confirm that the donor has no clinical evidence of ATL, including lymphadenopathy or abnormal lymphocytosis. It is also advisable to use peripheral blood Southern blot analysis for HTLV-1 to check for the absence of monoclonal or oligoclonal HTLV-1-infected cells; this testing is not covered by the Japanese NHI. These precautions follow a reported relapse arising from donor HTLV-1-infected cells.",
+    "management": null
+   },
+   {
+    "pathogen_or_syndrome": "Opportunistic infections",
+    "prevention": null,
+    "management": null
+   }
+  ]
+ },
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Combination chemotherapy with VCAP-AMP-VECP is recommended. For patients expected to receive allogeneic HSCT after initial therapy, the decision to add mogamulizumab requires careful consideration because it may aggravate post-transplant graft-versus-host disease (GVHD).",
+   "context": "Younger adults (< 70 years) with newly diagnosed aggressive ATL.",
+   "strength": "Category 1",
+   "evidence_level": null,
+   "grading_system": "Recommendation grade",
+   "rationale": "A randomized phase III trial established VCAP–AMP–VECP as standard therapy through superior CR and OS compared with CHOP-14, despite substantial hematologic toxicity. Adding mogamulizumab improved CR but did not produce significant OS or PFS differences; pretransplant exposure has been associated with increased GVHD and TRM.",
+   "condition": "aggressive ATL",
+   "source_heading": "CQ1 What is the recommended treatment for younger adults (< 70 years) with newly diagnosed aggressive ATL?",
+   "condition_ref": "cond_08"
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Elderly patients in relatively good general condition are treated with the regimens used for younger patients, but treatment intensity must be reduced.",
+   "context": "Patients aged ≥ 70 years with newly diagnosed aggressive ATL.",
+   "strength": "Category 2B",
+   "evidence_level": null,
+   "grading_system": "Recommendation grade",
+   "rationale": "Regimens used in younger patients can elicit responses in elderly patients, but intensity requires adjustment for age and comorbidities. No prospective trial has evaluated newly diagnosed aggressive ATL exclusively in elderly patients.",
+   "condition": "aggressive ATL",
+   "source_heading": "CQ2 What treatments are recommended for elderly patients (≥ 70 years) with newly diagnosed aggressive ATL?",
+   "condition_ref": "cond_08"
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Allogeneic HSCT is recommended for patients whose aggressive ATL responds to treatment, as it offers the possibility of long-term survival.",
+   "context": "Responders to treatment for aggressive ATL.",
+   "strength": "Category 2A",
+   "evidence_level": null,
+   "grading_system": "Recommendation grade",
+   "rationale": "Retrospective studies and a prospective observational study support the potential for durable survival following allogeneic HSCT. The recommendation applies despite its high TRM, and the nationwide survey included only a limited number of transplant recipients.",
+   "condition": "aggressive ATL",
+   "source_heading": "CQ3 Is allogeneic HSCT recommended for aggressive ATL?",
+   "condition_ref": "cond_08"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Allogeneic HSCT with cord blood or an HLA-haploidentical donor should be considered if an eligible related or unrelated donor cannot be obtained.",
+   "context": "Selection of an alternative donor for allogeneic HSCT when an eligible HLA-matched related or unrelated donor is unavailable.",
+   "strength": "Category 2B",
+   "evidence_level": null,
+   "grading_system": "Recommendation grade",
+   "rationale": "HLA-matched related or unrelated donors remain the preferred choice. More recent studies support alternative donor feasibility, including a prospective cohort analysis that found no significant differences in OS or non-relapse mortality compared with related or unrelated donor transplantation.",
+   "condition": "aggressive ATL",
+   "source_heading": "CQ4 Is use of cord blood or an HLA-haploidentical donor useful in allogeneic HSCT for aggressive ATL?",
+   "condition_ref": "cond_08"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Chemotherapy and molecular targeted agents are options for relapsed or refractory ATL; allogeneic HSCT may be considered in patients who respond to these treatments.",
+   "context": "Treatment of relapsed or refractory ATL.",
+   "strength": "Category 2B",
+   "evidence_level": null,
+   "grading_system": "Recommendation grade",
+   "rationale": "Chemotherapy responses are generally short-lived, while trials of molecular targeted agents have demonstrated activity. Studies support the possibility of sustained survival after allogeneic HSCT in patients who respond to treatment.",
+   "condition": "relapsed or refractory ATL",
+   "source_heading": "CQ5 What treatments are recommended for relapsed or refractory ATL?",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Early treatment is not recommended for indolent ATL.",
+   "context": "Indolent ATL comprises chronic ATL without unfavorable prognostic factors and smoldering ATL.",
+   "strength": "Category 2B",
+   "evidence_level": null,
+   "grading_system": "Recommendation grade",
+   "rationale": "Although long-term prognosis is unfavorable, effective treatments for indolent ATL are lacking and the benefit of early intervention remains uncertain. Japanese clinical consensus favors observation until progression to aggressive ATL.",
+   "condition": "indolent ATL",
+   "source_heading": "CQ6 Is early therapeutic intervention beneficial for indolent ATL?",
+   "condition_ref": "cond_09"
+  }
+ ],
+ "therapies_index": [
+  {
+   "name": "VCAP–AMP–VECP",
+   "type": "regimen",
+   "components": [
+    "vincristine",
+    "cyclophosphamide",
+    "doxorubicin",
+    "prednisolone",
+    "ranimustine",
+    "vindesine",
+    "etoposide",
+    "carboplatin"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Recommended initial combination chemotherapy for newly diagnosed aggressive ATL in patients younger than 70 years.",
+    "Reduced-dose treatment is an option for patients aged 70 years or older."
+   ],
+   "administration": "A modification of LSG15 using fewer cycles and adding intrathecal cytarabine. Treatment intensity must be reduced in elderly patients, taking age and comorbidities into account.",
+   "key_toxicities": [
+    "High hematologic toxicity."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01"
+   ]
+  },
+  {
+   "name": "VCAP",
+   "type": "regimen",
+   "components": [
+    "vincristine",
+    "cyclophosphamide",
+    "doxorubicin",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Constituent regimen of VCAP–AMP–VECP for aggressive ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "AMP",
+   "type": "regimen",
+   "components": [
+    "doxorubicin",
+    "ranimustine",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Constituent regimen of VCAP–AMP–VECP for aggressive ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "VECP",
+   "type": "regimen",
+   "components": [
+    "vindesine",
+    "etoposide",
+    "carboplatin",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Constituent regimen of VCAP–AMP–VECP for aggressive ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "LSG15",
+   "type": "regimen",
+   "components": [
+    "methotrexate",
+    "prednisolone",
+    "granulocyte colony-stimulating factor"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Investigated as intensified chemotherapy for aggressive ATL."
+   ],
+   "administration": "Intensified treatment with eight cytotoxic anticancer drugs and granulocyte colony-stimulating factor, including intrathecal methotrexate and prednisolone.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CHOP-14",
+   "type": "regimen",
+   "components": [
+    "cyclophosphamide",
+    "doxorubicin",
+    "vincristine",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Used for non-Hodgkin lymphoma.",
+    "Studied as the comparator to VCAP–AMP–VECP in newly diagnosed aggressive ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CHOP",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Studied as the comparator to BV–CHP in previously untreated CD30-positive peripheral T-cell lymphoma."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "CHOP-like therapy",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Reported as the most frequently used chemotherapy approach in a Japanese survey subgroup with acute ATL aged 70 years or older."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "VCAP–AMP–VECP-like therapy",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Reported among chemotherapy approaches used for acute ATL in patients aged 70 years or older."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "VCAP–AMP–VECP plus mogamulizumab",
+   "type": "regimen",
+   "components": [
+    "vincristine",
+    "cyclophosphamide",
+    "doxorubicin",
+    "prednisolone",
+    "ranimustine",
+    "vindesine",
+    "etoposide",
+    "carboplatin",
+    "mogamulizumab"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Investigated in newly diagnosed aggressive ATL; the findings supported expansion of the mogamulizumab indication to newly diagnosed CCR4-positive ATL.",
+    "Adding mogamulizumab requires careful consideration when subsequent allogeneic HSCT is planned."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "A randomized phase II trial reported more adverse events with the combination than with VCAP–AMP–VECP alone.",
+    "Pretransplant mogamulizumab can exacerbate post-transplant GVHD and increase TRM."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_01",
+    "path_02"
+   ]
+  },
+  {
+   "name": "BV–CHP",
+   "type": "regimen",
+   "components": [
+    "brentuximab vedotin",
+    "cyclophosphamide",
+    "doxorubicin",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "Demonstrated benefit in a trial involving previously untreated CD30-positive peripheral T-cell lymphoma.",
+    "Brentuximab vedotin can be used for newly diagnosed CD30-positive aggressive ATL, but its efficacy requires further assessment because the trial enrolled few patients with ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_03"
+   ]
+  },
+  {
+   "name": "THP–COP",
+   "type": "regimen",
+   "components": [
+    "cyclophosphamide",
+    "pirarubicin",
+    "vincristine",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An option for aggressive ATL in elderly patients, including those aged 70 years or older."
+   ],
+   "administration": "Most patients in the cited study required dose reduction.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "modified EPOCH",
+   "type": "regimen",
+   "components": [
+    "etoposide",
+    "doxorubicin",
+    "cyclophosphamide",
+    "vincristine",
+    "prednisolone"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "An option for aggressive ATL in elderly patients, including those aged 70 years or older."
+   ],
+   "administration": "Most patients in the cited study required dose reduction.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_02"
+   ]
+  },
+  {
+   "name": "EPOCH",
+   "type": "regimen",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Investigated in small phase II trials for relapsed or refractory aggressive ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "mogamulizumab",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An anti-CCR4 antibody directed against the chemokine receptor CCR4 expressed on ATL cells.",
+   "approved_indications": [
+    "Japanese NHI coverage for relapsed or refractory ATL as of June 2023.",
+    "The indication was expanded to newly diagnosed CCR4-positive ATL; Japanese NHI coverage also includes previously untreated ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "Use before allogeneic HSCT has been associated with more frequent and severe GVHD, increased TRM, and worse transplant outcomes."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "Brentuximab vedotin",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An antibody–drug conjugate combining an anti-CD30 antibody with monomethyl auristatin E.",
+   "approved_indications": [
+    "Covered by the Japanese NHI following evidence of benefit with BV–CHP in previously untreated CD30-positive peripheral T-cell lymphoma.",
+    "May be used for newly diagnosed CD30-positive aggressive ATL, although additional efficacy assessment is needed.",
+    "Available for CD30-positive relapsed or refractory ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_07"
+   ]
+  },
+  {
+   "name": "Lenalidomide",
+   "type": "drug",
+   "components": [],
+   "mechanism": "An immunomodulatory drug.",
+   "approved_indications": [
+    "Japanese NHI coverage for relapsed or refractory ATL as of June 2023."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "Tucidinostat",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits histone deacetylase.",
+   "approved_indications": [
+    "Japanese NHI coverage for relapsed or refractory ATL as of June 2023.",
+    "Evaluated in a phase II trial in relapsed or refractory ATL previously treated with mogamulizumab."
+   ],
+   "administration": "Oral.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "Valemetostat",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Inhibits the histone methyltransferases EZH1 and EZH2.",
+   "approved_indications": [
+    "Japanese NHI coverage for relapsed or refractory ATL as of June 2023.",
+    "Evaluated in a phase II trial in relapsed or refractory ATL previously treated with mogamulizumab."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_06"
+   ]
+  },
+  {
+   "name": "sobuzoxane (MST-16)",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Investigated in a small phase II trial for relapsed or refractory aggressive ATL."
+   ],
+   "administration": "Oral.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "irinotecan",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Investigated in a small phase II trial for relapsed or refractory aggressive ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vincristine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cyclophosphamide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Used for GVHD prophylaxis in a phase I/II trial of HLA-haploidentical transplantation."
+   ],
+   "administration": "Post-transplant administration is described in the cited HLA-haploidentical transplantation trial.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "doxorubicin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "prednisolone",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Intrathecal administration with methotrexate is included in LSG15.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "ranimustine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "vindesine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "etoposide",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "carboplatin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "pirarubicin",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "methotrexate",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Intrathecal administration with prednisolone is included in LSG15.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "cytarabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": "Administered intrathecally in the modified LSG15 approach described as VCAP–AMP–VECP.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "granulocyte colony-stimulating factor",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Included in the intensified LSG15 treatment approach for aggressive ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "fludarabine",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Named in a cited study of reduced-intensity conditioning for cord blood transplantation in ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "melphalan",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Named in a cited study of reduced-intensity conditioning for cord blood transplantation in ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "allogeneic HSCT",
+   "type": "transplant",
+   "components": [],
+   "mechanism": "Donor-derived immunocompetent cells appear to contribute to the treatment response through immunological mechanisms.",
+   "approved_indications": [
+    "Recommended for aggressive ATL responding to prior treatment because it may provide long-term survival.",
+    "Should be considered in chemotherapy responders younger than 70 years with suitable performance status and major organ function.",
+    "May be considered for relapsed or refractory ATL responding to salvage treatment."
+   ],
+   "administration": "An HLA-matched related or unrelated donor is preferred.",
+   "key_toxicities": [
+    "High TRM.",
+    "GVHD."
+   ],
+   "monitoring": [
+    "For an HTLV-1 carrier donor, confirm the absence of clinical ATL, including lymphadenopathy and abnormal lymphocytosis.",
+    "For an HTLV-1 carrier donor, Southern blot analysis of peripheral blood for HTLV-1 is advisable to exclude monoclonal or oligoclonal infected-cell populations."
+   ],
+   "pathway_refs": [
+    "path_04",
+    "path_08"
+   ]
+  },
+  {
+   "name": "cord blood transplantation",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Should be considered for aggressive ATL when an eligible HLA-matched related or unrelated donor cannot be secured.",
+    "Donor selection requires care; cord blood has not produced superior outcomes to HLA-matched related or unrelated donors."
+   ],
+   "administration": null,
+   "key_toxicities": [
+    "An older retrospective database analysis reported higher treatment-related mortality than with related or unrelated transplantation."
+   ],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_05"
+   ]
+  },
+  {
+   "name": "HLA-haploidentical HSCT",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Should be considered for aggressive ATL when an eligible HLA-matched related or unrelated donor cannot be secured."
+   ],
+   "administration": "A phase I/II trial used cyclophosphamide for GVHD prophylaxis.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "myeloablative conditioning",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Conditioning approach for allogeneic HSCT in ATL."
+   ],
+   "administration": "The current upper age limit is 55 years.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "non-myeloablative conditioning",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Conditioning approach for allogeneic HSCT in ATL."
+   ],
+   "administration": "Typically used in patients aged 50–70 years.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "reduced-intensity conditioning",
+   "type": "other",
+   "components": [
+    "fludarabine",
+    "melphalan"
+   ],
+   "mechanism": null,
+   "approved_indications": [
+    "A cited study used this conditioning approach for cord blood transplantation in ATL."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "donor lymphocyte infusion",
+   "type": "cell_therapy",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "May be effective for ATL relapsing after allogeneic HSCT."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_09"
+   ]
+  },
+  {
+   "name": "Radiotherapy",
+   "type": "radiation",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Considered for local disease control and symptom relief, including ATL lesions refractory to chemotherapy."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_10"
+   ]
+  },
+  {
+   "name": "skin-directed therapy",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "For smoldering ATL presenting only with skin lesions, the guideline recommends consulting the Guidelines for the Management of Cutaneous Malignancies and the accompanying guidance for hematologist–dermatologist collaboration."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "watch-and-wait",
+   "type": "other",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [
+    "Recommended for indolent ATL, comprising smoldering ATL and chronic ATL without unfavorable prognostic factors; early therapeutic intervention is not recommended."
+   ],
+   "administration": "Continue observation without treatment until progression to aggressive ATL.",
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": [
+    "path_11"
+   ]
+  }
+ ],
+ "special_populations": [
+  {
+   "population": "Younger adults (< 70 years) with newly diagnosed aggressive ATL",
+   "considerations": "VCAP–AMP–VECP is recommended with Recommendation grade: Category 1. Its use is restricted to patients younger than 70 years on the basis of the trial population and a subsequent retrospective analysis. For patients expected to proceed to allogeneic HSCT, adding mogamulizumab requires careful consideration because it may aggravate post-transplant GVHD.",
+   "treatment_modifications": "Use combination chemotherapy with VCAP–AMP–VECP. Consider allogeneic HSCT in chemotherapy responders with adequate performance status and major organ function.",
+   "conditions": [
+    "aggressive ATL"
+   ],
+   "condition_refs": [
+    "cond_08"
+   ]
+  },
+  {
+   "population": "Elderly patients (≥ 70 years) with newly diagnosed aggressive ATL",
+   "considerations": "No prospective trial has examined initial treatment exclusively in this population. Patients in relatively good general condition may receive the regimens used for younger adults, but treatment intensity must be lowered, taking age and comorbidities into account. This recommendation carries Recommendation grade: Category 2B. A subgroup analysis of JCOG9801 found no significant OS difference between VCAP–AMP–VECP and CHOP-14 in patients aged 56 years and older.",
+   "treatment_modifications": "Reduce the intensity of regimens used in younger patients. Reduced-dose VCAP–AMP–VECP is an option. THP–COP and modified EPOCH are also options, although most patients in the cited studies needed dose reductions. Adding mogamulizumab increased the CR rate but also increased adverse events; follow-up showed no OS or PFS difference, leaving its additive benefit unresolved.",
+   "conditions": [
+    "aggressive ATL"
+   ],
+   "condition_refs": [
+    "cond_08"
+   ]
+  },
+  {
+   "population": "Patients with aggressive ATL being considered for allogeneic HSCT",
+   "considerations": "Allogeneic HSCT is recommended for treatment responders as an intervention with potential for long-term survival, despite substantial TRM, with Recommendation grade: Category 2A. Transplantation is generally undertaken in patients up to 70 years; the algorithm advises considering it in responders younger than 70 years with adequate performance status and major organ function. Prior mogamulizumab requires careful consideration because it increases TRM and worsens transplant outcomes.",
+   "treatment_modifications": "The current upper age limit for myeloablative conditioning is 55 years, while non-myeloablative conditioning is generally used at 50–70 years. Prefer an HLA-matched related or unrelated donor. If an eligible donor cannot be secured, consider cord blood or an HLA-haploidentical donor, with Recommendation grade: Category 2B.",
+   "conditions": [
+    "aggressive ATL"
+   ],
+   "condition_refs": [
+    "cond_08"
+   ]
+  },
+  {
+   "population": "Patients receiving allogeneic HSCT from an HTLV-1 carrier donor",
+   "considerations": "A reported relapse originated from the donor's HTLV-1-infected cells. The donor should therefore be assessed to confirm the absence of clinical ATL, including lymphadenopathy and abnormal lymphocytosis. It is also advisable to use peripheral-blood Southern blot analysis for HTLV-1 to verify the absence of monoclonal or oligoclonal infected cells; this test is not covered by the Japanese NHI.",
+   "treatment_modifications": null,
+   "conditions": [
+    "aggressive ATL"
+   ],
+   "condition_refs": [
+    "cond_08"
+   ]
+  },
+  {
+   "population": "Patients with smoldering ATL presenting only with skin lesions",
+   "considerations": "The guide recommends consulting the Guidelines for the Management of Cutaneous Malignancies and the accompanying manual for collaboration between hematologists and dermatologists. Most patients with indolent ATL and skin involvement have prolonged survival, but tumoral lesions and certain other skin characteristics have been associated with poor prognosis. An extranodal primary cutaneous category of lymphoma ATL has been proposed, although definitions of skin lesion characteristics remain unestablished.",
+   "treatment_modifications": "Refer to the Guidelines for the Management of Cutaneous Malignancies for skin-directed therapy.",
+   "conditions": [
+    "smoldering ATL"
+   ],
+   "condition_refs": [
+    "cond_07"
+   ]
+  }
+ ],
+ "keywords": {
+  "from_document": [
+   "ATL",
+   "HTLV-1",
+   "Allogeneic HSCT"
+  ]
+ },
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "aggressive ATL",
+   "setting": "first_line",
+   "patient_population": "Adults younger than 70 years with newly diagnosed disease.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Treat acute ATL, lymphoma ATL, and chronic ATL with unfavorable prognostic factors using combination chemotherapy.",
+    "Unfavorable factors in chronic ATL comprise at least one of elevated BUN, elevated LDH, or reduced serum albumin relative to institutional reference limits.",
+    "For patients who respond and have adequate performance status and major organ function, consider subsequent allogeneic HSCT.",
+    "Consider mogamulizumab particularly cautiously when subsequent allogeneic HSCT is planned."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "VCAP–AMP–VECP",
+     "evidence_level": null,
+     "recommendation_grade": "Category 1",
+     "summary": "Recommended combination chemotherapy for younger adults. VCAP comprises vincristine, cyclophosphamide, doxorubicin, and prednisolone; AMP comprises doxorubicin, ranimustine, and prednisolone; VECP comprises vindesine, etoposide, carboplatin, and prednisolone. The regimen is a modification of LSG15 with fewer cycles and added intrathecal cytarabine.",
+     "key_outcomes": "A randomized controlled phase III trial reported superior CR and OS compared with CHOP-14, despite substantial hematologic toxicity.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "VCAP–AMP–VECP plus mogamulizumab",
+     "evidence_level": null,
+     "summary": "A randomized controlled phase II trial reported a higher CR rate than with VCAP–AMP–VECP alone, but no significant OS or PFS difference. Mogamulizumab has an indication for newly diagnosed CCR4-positive ATL.",
+     "conditions_for_use": "CCR4-positive disease; assess the addition carefully because pretransplant exposure may worsen subsequent GVHD and increase TRM."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": null,
+     "method": "JCOG response assessment criteria",
+     "interpretation": "CR requires normalization of nodal, peripheral blood, and skin findings, disappearance of extranodal lesions, negative bone marrow findings, and no new lesions. With baseline target lesions, PR requires a ≥ 50% decrease in SPD, no enlargement of non-target lesions, normal or reduced peripheral blood and skin findings, and no new lesions; marrow may be negative, positive, or untested. PD applies if any specified progression criterion occurs: ≥ 50% increase in SPD, renewed nodal target growth, reappearance of an extranodal target lesion, enlargement or renewed growth of non-target nodal disease, enlargement or reappearance of non-target extranodal or skin disease, newly positive marrow, increased peripheral blood involvement, or new lesions. SD applies when CR, PR, and PD criteria are not met. The overall result is NE if any assessment item cannot be evaluated."
+    },
+    {
+     "timepoint": null,
+     "method": "JCOG response assessment criteria when no target lesion is present at baseline",
+     "interpretation": "CR requires normal nodal, peripheral blood, and skin findings, disappearance of extranodal disease, negative marrow, and no new lesions. PR permits normal or non-enlarging nodal lesions, absent or non-enlarging extranodal lesions, negative, positive, or untested marrow, and normal or reduced peripheral blood and skin findings, without new lesions. PD applies to enlargement or renewed growth of nodal disease, enlargement or reappearance of extranodal or skin disease, newly positive marrow, increased peripheral blood involvement, or new lesions. SD applies when CR, PR, and PD criteria are not met."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "The recommendation rests on the available randomized controlled phase III trial in newly diagnosed aggressive ATL. The age restriction for VCAP–AMP–VECP reflects trial eligibility and a subsequent retrospective analysis.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "aggressive ATL",
+   "setting": "first_line",
+   "patient_population": "Patients aged ≥ 70 years with newly diagnosed disease and relatively preserved general condition.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Use regimens employed in younger patients, but reduce treatment intensity.",
+    "Tailor the reduction to age and comorbidities.",
+    "The benefit of adding mogamulizumab remains unresolved."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Reduced-intensity combination chemotherapy",
+     "evidence_level": null,
+     "recommendation_grade": "Category 2B",
+     "summary": "Treat relatively fit elderly patients with the same regimen types used in younger adults, with mandatory reduction of treatment intensity.",
+     "key_outcomes": "No prospective trial has evaluated newly diagnosed aggressive ATL exclusively in elderly patients.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [
+    {
+     "name": "reduced-dose VCAP–AMP–VECP",
+     "evidence_level": null,
+     "summary": "A single-center retrospective analysis of 34 patients aged 70 years or older reported MST of 13.4 months, supporting this as an elderly treatment option.",
+     "conditions_for_use": "Consider with dose reduction in elderly patients."
+    },
+    {
+     "name": "THP–COP",
+     "evidence_level": "3iiiDiv",
+     "summary": "Trials including patients aged 70 years and older supported this regimen as an option; most patients needed dose reduction. Its components are cyclophosphamide, pirarubicin, vincristine, and prednisolone.",
+     "conditions_for_use": "Individualize intensity for age, general condition, and comorbidities."
+    },
+    {
+     "name": "modified EPOCH",
+     "evidence_level": "3iiiDiv",
+     "summary": "Evidence including patients aged 70 years and older supports this as an option, although dose reduction was needed in most patients.",
+     "conditions_for_use": "Individualize intensity for age, general condition, and comorbidities."
+    },
+    {
+     "name": "VCAP–AMP–VECP plus mogamulizumab",
+     "evidence_level": "3iiiDiv",
+     "summary": "In a randomized phase II trial including patients aged 70 years and older, the combination improved CR rate but increased adverse events. Follow-up found no OS or PFS difference, leaving the additive benefit unresolved.",
+     "conditions_for_use": "Consider the uncertain additional benefit against the higher adverse-event burden."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "In the JCOG9801 subgroup aged 56 years and older, OS did not differ significantly between VCAP–AMP–VECP and CHOP-14. A nationwide survey found CHOP-like therapy was most common, followed by VCAP–AMP–VECP-like therapy, among 145 patients with acute ATL aged 70 years or older who received chemotherapy; this describes practice rather than a preferred-regimen recommendation.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "aggressive ATL",
+   "setting": "first_line",
+   "patient_population": "Patients with newly diagnosed CD30-positive disease.",
+   "biomarker_condition": "CD30-positive",
+   "decision_rules": [
+    "Brentuximab vedotin can be used, but its efficacy in ATL requires further evaluation because few ATL patients entered the supporting trial."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "BV–CHP",
+     "evidence_level": null,
+     "summary": "The combination of brentuximab vedotin, cyclophosphamide, doxorubicin, and prednisolone showed benefit over CHOP in previously untreated CD30-positive peripheral T-cell lymphoma. Brentuximab vedotin is available for CD30-positive newly diagnosed aggressive ATL under Japanese NHI coverage.",
+     "conditions_for_use": "CD30-positive newly diagnosed aggressive ATL, recognizing the limited ATL-specific trial population."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Benefit demonstrated in the broader peripheral T-cell lymphoma trial should not be treated as established ATL-specific efficacy.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "aggressive ATL",
+   "setting": "consolidation",
+   "patient_population": "Patients responding to prior treatment; the algorithm considers transplantation for those younger than 70 years with suitable performance status and major organ function.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Recommend allogeneic HSCT for treatment responders as an approach capable of producing long-term survival, despite substantial TRM.",
+    "Select an HLA-matched related or unrelated donor preferentially.",
+    "The current upper age limit for myeloablative conditioning is 55 years; non-myeloablative conditioning is generally used at ages 50–70 years.",
+    "Carefully assess mogamulizumab use before transplantation because it increases TRM and worsens transplant outcomes.",
+    "If the donor is an HTLV-1 carrier, confirm that clinical ATL is absent, including lymphadenopathy and abnormal lymphocytosis.",
+    "For an HTLV-1 carrier donor, it is also advisable to exclude monoclonal or oligoclonal HTLV1-infected cells using peripheral blood Southern blot analysis for HTLV-1."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Allogeneic HSCT",
+     "evidence_level": null,
+     "recommendation_grade": "Category 2A",
+     "summary": "Recommended for responders to prior treatment, with HLA-matched related or unrelated donors as the preferred sources.",
+     "key_outcomes": "A large Japanese retrospective database study reported a 3-year OS rate of 33% in 386 ATL patients receiving allogeneic HSCT. A prospective observational study reported similar outcomes. A nationwide survey found more favorable outcomes than chemotherapy alone, but only a limited number of surveyed patients received transplantation.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Large retrospective analyses found no OS or relapse-rate difference between myeloablative and non-myeloablative conditioning. Relapse arising from donor HTLV-1-infected cells has been reported after transplantation from an HTLV-1 carrier. Donor peripheral blood Southern blot testing is not covered by Japanese NHI.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "aggressive ATL",
+   "setting": "consolidation",
+   "patient_population": "Treatment responders for whom an eligible HLA-matched related or unrelated donor cannot be secured.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider cord blood or an HLA-haploidentical donor when an eligible HLA-matched related or unrelated donor is unavailable.",
+    "Account for the possibility that disease may become refractory while related-donor eligibility or unrelated-donor coordination is being resolved.",
+    "Consider cord blood carefully: feasibility has been demonstrated, but it does not yield superior outcomes compared with HLA-matched related or unrelated donors.",
+    "Disease control at transplantation is associated with improved outcomes in subsequent studies."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Cord blood transplantation",
+     "evidence_level": null,
+     "recommendation_grade": "Category 2B",
+     "summary": "Should be considered as an alternative donor-source strategy when an eligible related or unrelated donor cannot be obtained.",
+     "key_outcomes": "An older large retrospective database analysis reported 3-year OS of 17%, inferior to related and unrelated transplantation, with higher treatment-related mortality. More recent studies reported comparable GVHD-free, relapse-free survival. A prospective cohort analysis found no significant difference in 2-year OS or non-relapse mortality compared with related or unrelated transplantation.",
+     "duration_cycles": null
+    },
+    {
+     "name": "HLA-haploidentical transplantation",
+     "evidence_level": null,
+     "recommendation_grade": "Category 2B",
+     "summary": "Should be considered when an eligible HLA-matched related or unrelated donor cannot be secured.",
+     "key_outcomes": "A prospective cohort analysis found no significant difference in 2-year OS or non-relapse mortality compared with related or unrelated transplantation. A phase I/II trial using cyclophosphamide for GVHD prophylaxis demonstrated tolerability and efficacy.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [
+    "Cyclophosphamide was used for GVHD prophylaxis in the phase I/II trial of HLA-haploidentical transplantation."
+   ],
+   "special_considerations": "An HLA-matched related or unrelated donor remains the first choice.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "aggressive ATL",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients with relapsed or refractory disease.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Chemotherapy and molecular targeted agents are treatment options.",
+    "Consider allogeneic HSCT in patients who respond to salvage treatment.",
+    "Select CD30-directed treatment only for CD30-positive disease.",
+    "Exercise caution with mogamulizumab when subsequent allogeneic HSCT is possible because pretransplant exposure worsens transplant outcomes."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Chemotherapy",
+     "evidence_level": null,
+     "recommendation_grade": "Category 2B",
+     "summary": "Chemotherapy is an accepted option for relapsed or refractory ATL. Small Japanese phase II trials evaluated EPOCH, sobuzoxane (MST-16), and irinotecan.",
+     "key_outcomes": "Across the small phase II trials of EPOCH, sobuzoxane (MST-16), and irinotecan, ORR ranged 38–57%, and responses lasted only 1–6 months.",
+     "duration_cycles": null
+    },
+    {
+     "name": "mogamulizumab",
+     "evidence_level": "3iiiDiv",
+     "recommendation_grade": "Category 2B",
+     "summary": "An anti-CCR4 antibody included among molecular targeted options for relapsed or refractory ATL.",
+     "key_outcomes": "A phase I trial reported ORR of 31%; a phase II trial reported ORR of 50% and median OS of 13.7 months. Long-term follow-up found that 31% of phase I participants survived for 3 years or longer, while the phase II 3-year OS rate was 23%.",
+     "duration_cycles": null
+    },
+    {
+     "name": "Lenalidomide",
+     "evidence_level": "3iiiDiv",
+     "recommendation_grade": "Category 2B",
+     "summary": "An immunomodulatory drug included among the treatment options for relapsed or refractory ATL.",
+     "key_outcomes": "A phase I trial reported ORR of 33%; a phase II trial reported ORR of 42% and median OS of 20.3 months.",
+     "duration_cycles": null
+    },
+    {
+     "name": "Tucidinostat",
+     "evidence_level": "3iiiDiv",
+     "recommendation_grade": "Category 2B",
+     "summary": "An oral histone deacetylase inhibitor included among the options for relapsed or refractory ATL; the cited phase II population had previously received mogamulizumab.",
+     "key_outcomes": "The phase II trial in patients previously treated with mogamulizumab reported ORR of 30% and median OS of 7.9 months.",
+     "duration_cycles": null
+    },
+    {
+     "name": "Valemetostat",
+     "evidence_level": "3iiiDiv",
+     "recommendation_grade": "Category 2B",
+     "summary": "An inhibitor of the histone methyltransferases EZH1 and EZH2 included among the options for relapsed or refractory ATL; the cited phase II population had previously received mogamulizumab.",
+     "key_outcomes": "The phase II trial in patients previously treated with mogamulizumab reported ORR of 48% and median OS of 16.4 months.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Category 2B applies to the overall CQ5 strategy of chemotherapy or molecular targeted agents, with transplantation considered for responders, rather than to a comparative ranking of individual drugs. Mogamulizumab, Lenalidomide, Tucidinostat, and Valemetostat were covered by Japanese NHI for relapsed or refractory ATL as of June 2023.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "ATL",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients with CD30-positive relapsed or refractory disease.",
+   "biomarker_condition": "CD30-positive",
+   "decision_rules": [
+    "Brentuximab vedotin is available for CD30-positive relapsed or refractory ATL.",
+    "The cited relapsed or refractory efficacy evidence comes from CD30-positive PTCL."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Brentuximab vedotin",
+     "evidence_level": null,
+     "summary": "This anti-CD30 antibody–drug conjugate is available for CD30-positive relapsed or refractory ATL following evidence of activity in a phase II trial in CD30-positive relapsed or refractory PTCL.",
+     "conditions_for_use": "CD30-positive relapsed or refractory ATL."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "aggressive ATL",
+   "setting": "consolidation",
+   "patient_population": "Patients whose disease relapsed after chemotherapy or was chemotherapy-refractory, but who subsequently respond to treatment.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Allogeneic HSCT may be considered after a response to treatment for relapsed or refractory disease."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "Allogeneic HSCT",
+     "evidence_level": "3iiiA",
+     "recommendation_grade": "Category 2B",
+     "summary": "May be considered for patients responding to treatment of relapsed or refractory ATL.",
+     "key_outcomes": "The cited studies indicate that long-term survival can be achieved in treatment responders.",
+     "duration_cycles": null
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Category 2B is the grade assigned to the overall CQ5 treatment recommendation.",
+   "condition_ref": "cond_08"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "ATL",
+   "setting": "salvage",
+   "patient_population": "Patients with relapse after allogeneic HSCT.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Donor lymphocyte infusion may be effective for relapse following allogeneic HSCT."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "donor lymphocyte infusion",
+     "evidence_level": null,
+     "summary": "May provide benefit after relapse following allogeneic HSCT.",
+     "conditions_for_use": "Post-allogeneic HSCT relapse."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Prognosis after relapse following allogeneic HSCT is very poor.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_10",
+   "condition": "ATL",
+   "setting": "palliative",
+   "patient_population": "Patients with local ATL-related lesions requiring control or symptom palliation, including lesions refractory to chemotherapy.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Consider radiotherapy for local disease control and relief of symptoms."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [
+    {
+     "name": "Radiotherapy",
+     "evidence_level": null,
+     "summary": "Considered for local control and palliation; cited studies reported control of local ATL-related lesions resistant to chemotherapy.",
+     "conditions_for_use": "Local lesions requiring symptom relief or control, including chemotherapy-refractory lesions."
+    }
+   ],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_11",
+   "condition": "indolent ATL",
+   "setting": "first_line",
+   "patient_population": "Patients with smoldering ATL or chronic ATL without unfavorable prognostic factors.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "Observe without systemic treatment until progression to aggressive ATL.",
+    "Early therapeutic intervention is not recommended because its benefit remains unclear and effective treatments for indolent ATL are lacking.",
+    "After progression to aggressive ATL, follow the aggressive ATL treatment approach."
+   ],
+   "recommended_regimens": [
+    {
+     "name": "watch-and-wait",
+     "evidence_level": null,
+     "recommendation_grade": "Category 2B",
+     "summary": "The Japanese consensus favors observation until transformation to aggressive ATL; the formal Category 2B recommendation is against early therapeutic intervention.",
+     "key_outcomes": "In a retrospective analysis of 337 patients with smoldering or chronic ATL, OS did not differ between observation and anticancer therapy for smoldering ATL. For chronic ATL, OS was significantly longer without treatment, with MST 7.4 years vs. 2.0 years. This chronic ATL comparison was not specified as limited to patients without unfavorable prognostic factors.",
+     "duration_cycles": "Until progression to aggressive ATL."
+    }
+   ],
+   "alternative_regimens": [],
+   "not_recommended": [
+    {
+     "name": "Early therapeutic intervention",
+     "reason": "Benefit remains uncertain, and effective treatments for indolent ATL are lacking."
+    }
+   ],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Long-term prognosis is not necessarily favorable despite the initially slow course. A retrospective untreated cohort containing smoldering and chronic ATL had MST of 4.1 years and progression-free MST of 3.3 years; the guideline estimates MST after progression at approximately 1 year.",
+   "condition_ref": "cond_09"
+  },
+  {
+   "pathway_id": "path_12",
+   "condition": "smoldering ATL",
+   "setting": "first_line",
+   "patient_population": "Patients presenting only with skin lesions.",
+   "biomarker_condition": null,
+   "decision_rules": [
+    "For skin-directed treatment, consult the Guidelines for the Management of Cutaneous Malignancies.",
+    "Also consult the accompanying manual addressing joint management by hematologists and dermatologists."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [],
+   "supportive_care": [],
+   "special_considerations": "Most patients with indolent ATL and skin lesions survive for a long time, but tumoral lesions and certain other lesion characteristics have been associated with poor prognosis. An extranodal primary cutaneous category of lymphoma ATL has been proposed, but definitions of the relevant skin lesion characteristics remain unestablished.",
+   "condition_ref": "cond_07"
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "adult T-cell leukemia–lymphoma (ATL)",
+   "synonyms": [
+    "ATL"
+   ],
+   "description": "A T-cell malignancy caused by human T-cell leukemia virus type 1 (HTLV-1) infection and categorized as a mature T-cell neoplasm in the 2017 WHO classification.",
+   "epidemiology": "ATL is particularly prevalent in southwestern Japan, especially Kyushu. Approximately 10 to 20 million people worldwide have HTLV-1 infection, with endemic regions including Japan, Africa, Central and South America, the Caribbean, Australia, and Melanesia. Japan has a reported 1.08 million HTLV-1 carriers, although this population appears to be declining. The estimated lifetime occurrence of ATL among carriers is 2–5%, corresponding to nearly 1000 people per year. Recent Japanese nationwide surveys reported an average onset age of 68 years, exceeding that reported in surveys from the 1980s.",
+   "clinical_presentation": "Manifestations include leukocytosis with abnormal lymphocytes whose petal-shaped nuclei give them the appearance of flower cells, lymphadenopathy, hepatosplenomegaly, skin rash, increased blood LDH, hypercalcemia, and opportunistic infections.",
+   "subtypes": [
+    {
+     "name": "acute",
+     "distinguishing_features": "One of the four clinical subtypes proposed by Shimoyama et al.; included in aggressive ATL."
+    },
+    {
+     "name": "lymphoma",
+     "distinguishing_features": "One of the four clinical subtypes proposed by Shimoyama et al.; included in aggressive ATL."
+    },
+    {
+     "name": "chronic",
+     "distinguishing_features": "Categorized as aggressive or indolent according to the presence or absence of unfavorable LDH, albumin, or BUN findings."
+    },
+    {
+     "name": "smoldering",
+     "distinguishing_features": "One of the four clinical subtypes proposed by Shimoyama et al.; included in indolent ATL."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Anti-HTLV-1 antibody",
+     "purpose": "Establish HTLV-1 seropositivity as part of clinical subtype diagnosis.",
+     "when_indicated": "For all four ATL clinical subtypes.",
+     "interpretation": "Positivity may be established using particle agglutination, enzyme-linked immunosorbent assay (ELISA)/Western blotting, or line immunoassay (LIA). Ideally, a positive finding should be confirmed using immunofluorescence, Western blotting, or LIA."
+    },
+    {
+     "test": "Southern blotting",
+     "purpose": "Demonstrate integration of HTLV-1 provirus within ATL cells.",
+     "when_indicated": "Should be performed by institutions able to undertake the test.",
+     "interpretation": "Proviral integration supports the diagnosis."
+    },
+    {
+     "test": "Lymphocyte count",
+     "purpose": "Support clinical subtype classification.",
+     "when_indicated": null,
+     "interpretation": "The count comprises normal and abnormal lymphoid cells together."
+    },
+    {
+     "test": "Peripheral blood lymphocyte morphology",
+     "purpose": "Identify ATL cells, quantify abnormal lymphocytes, and assess flower cells.",
+     "when_indicated": null,
+     "interpretation": "Abnormal lymphocytes are ATL cells identified by their morphology; the proportion of these cells contributes to subtype criteria."
+    },
+    {
+     "test": "LDH",
+     "purpose": "Support subtype classification and identify unfavorable prognostic findings in chronic ATL.",
+     "when_indicated": null,
+     "interpretation": "Subtype thresholds use N as the upper limit of normal. In chronic ATL, LDH above the institutional upper reference limit is an unfavorable prognostic factor."
+    },
+    {
+     "test": "Corrected calcium level",
+     "purpose": "Evaluate hypercalcemia and support subtype classification.",
+     "when_indicated": null,
+     "interpretation": "If serum albumin ≥ 4.0 (g/dl), corrected calcium (mg/dl) = total calcium (mg/dl). If serum albumin < 4.0 (g/dl), corrected calcium (mg/dl) = total calcium (mg/dl) − 0.8 [albumin (g/dl) − 4]."
+    },
+    {
+     "test": "Serum albumin",
+     "purpose": "Calculate corrected calcium and assess prognosis.",
+     "when_indicated": null,
+     "interpretation": "A value below the institutional lower reference limit is an unfavorable prognostic factor in chronic ATL."
+    },
+    {
+     "test": "BUN",
+     "purpose": "Identify unfavorable prognostic findings in chronic ATL.",
+     "when_indicated": "When classifying chronic ATL.",
+     "interpretation": "A value above the institutional upper reference limit is an unfavorable prognostic factor."
+    },
+    {
+     "test": "Histological examination of neoplastic lesions",
+     "purpose": "Confirm tissue involvement and fulfill subtype-specific diagnostic requirements.",
+     "when_indicated": "Required for lymphoma ATL lymphadenopathy; required for chronic or acute ATL when peripheral blood abnormal lymphocytes are less than 5%; required in skin or lung lesions for smoldering ATL when peripheral blood abnormal lymphocytes are less than 5%.",
+     "interpretation": "Histological evidence of neoplasia is required in the specified diagnostic settings."
+    },
+    {
+     "test": "soluble interleukin 2 receptor (sIL2R)",
+     "purpose": "Contribute to prognostic risk assessment.",
+     "when_indicated": "Included in prognostic analyses of acute or lymphoma ATL and indolent ATL.",
+     "interpretation": "The document describes risk stratification using this marker."
+    },
+    {
+     "test": "C-reactive protein",
+     "purpose": "Contribute to prognostic risk assessment.",
+     "when_indicated": "Included in a retrospective analysis of acute or lymphoma ATL in patients aged 70 years or younger.",
+     "interpretation": "Identified as a prognostic factor in that analysis."
+    }
+   ],
+   "pathology_markers": [
+    {
+     "marker": "CCR4",
+     "expected_result": "Expressed on more than 90% of ATL cells.",
+     "clinical_significance": "Target of mogamulizumab; the indication was extended to newly diagnosed CCR4-positive ATL."
+    },
+    {
+     "marker": "CD30",
+     "expected_result": null,
+     "clinical_significance": "CD30-positive ATL can be treated with brentuximab vedotin in the settings described by the guideline."
+    }
+   ],
+   "genetic_molecular": [
+    {
+     "marker": "HTLV-1",
+     "technique": "Southern blotting",
+     "clinical_significance": "Detection of proviral integration in ATL cells provides diagnostic confirmation."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": null,
+     "components": [
+      "Clinical stage",
+      "Performance status",
+      "Age",
+      "Albumin",
+      "sIL2R"
+     ],
+     "risk_groups": [
+      {
+       "group": "low-risk",
+       "criteria": "Assigned according to the number of prognostic factors.",
+       "expected_outcome": "MST 16.2 months."
+      },
+      {
+       "group": "intermediate-risk",
+       "criteria": "Assigned according to the number of prognostic factors.",
+       "expected_outcome": "MST 7.3 months."
+      },
+      {
+       "group": "high-risk",
+       "criteria": "Assigned according to the number of prognostic factors.",
+       "expected_outcome": "MST 3.6 months."
+      }
+     ],
+     "interpretation": "Derived from a retrospective study of 807 patients with acute or lymphoma ATL diagnosed between 2000 and 2009 at 81 Japanese institutions."
+    },
+    {
+     "name": null,
+     "components": [
+      "Performance status",
+      "Hypercalcemia"
+     ],
+     "risk_groups": [],
+     "interpretation": "A pooled analysis of 276 patients in three JCOG–LSG trials separated patients into two prognostic groups with MST of 6.3 months and 17.8 months, respectively."
+    },
+    {
+     "name": null,
+     "components": [
+      "Subtype (acute)",
+      "Performance status",
+      "Hypercalcemia",
+      "C-reactive protein",
+      "sIL-2R"
+     ],
+     "risk_groups": [
+      {
+       "group": "low-risk",
+       "criteria": "Assigned according to the number of prognostic factors.",
+       "expected_outcome": "MST 626 days."
+      },
+      {
+       "group": "intermediate-risk",
+       "criteria": "Assigned according to the number of prognostic factors.",
+       "expected_outcome": "MST 322 days."
+      },
+      {
+       "group": "high-risk",
+       "criteria": "Assigned according to the number of prognostic factors.",
+       "expected_outcome": "MST 197 days."
+      }
+     ],
+     "interpretation": "Derived from a retrospective analysis of 1792 patients with acute or lymphoma ATL diagnosed during 2000–2013 who were aged 70 years or younger."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "acute ATL",
+   "synonyms": [],
+   "description": "An aggressive clinical subtype within the Shimoyama classification.",
+   "epidemiology": "A Japanese nationwide survey of ATL diagnosed between 2012 and 2013 found that acute ATL represented 51.9% of cases.",
+   "clinical_presentation": "The subtype often follows a rapidly progressive course.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Anti-HTLV-1 antibody",
+     "purpose": "Support subtype diagnosis.",
+     "when_indicated": null,
+     "interpretation": "Positive."
+    },
+    {
+     "test": "Peripheral blood lymphocyte morphology",
+     "purpose": "Identify abnormal lymphocytes and flower cells.",
+     "when_indicated": null,
+     "interpretation": "Abnormal lymphocytes and flower cells are present."
+    },
+    {
+     "test": "Histological examination of neoplastic lesions",
+     "purpose": "Confirm the diagnosis when the circulating abnormal lymphocyte proportion is low.",
+     "when_indicated": "Required when peripheral blood abnormal lymphocytes are less than 5%.",
+     "interpretation": "Neoplastic lesions must be confirmed histologically."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "In a nationwide survey of 770 patients diagnosed with ATL between 2010 and 2011, acute ATL had a 4-year OS rate of 16.8%."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "lymphoma ATL",
+   "synonyms": [],
+   "description": "An aggressive clinical subtype characterized by histologically established neoplastic lymphadenopathy and limited circulating abnormal lymphocytes.",
+   "epidemiology": "A Japanese nationwide survey of ATL diagnosed between 2012 and 2013 found that lymphoma ATL represented 24.9% of cases.",
+   "clinical_presentation": "The subtype frequently progresses rapidly.",
+   "subtypes": [
+    {
+     "name": "extranodal primary cutaneous category of lymphoma ATL",
+     "distinguishing_features": "A proposed category for which definitions of skin lesion characteristics and other aspects remain unestablished."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Anti-HTLV-1 antibody",
+     "purpose": "Support subtype diagnosis.",
+     "when_indicated": null,
+     "interpretation": "Positive."
+    },
+    {
+     "test": "Lymphocyte count",
+     "purpose": "Support subtype classification.",
+     "when_indicated": null,
+     "interpretation": "< 4 (×103/mm3)."
+    },
+    {
+     "test": "Peripheral blood lymphocyte morphology",
+     "purpose": "Assess the proportion of abnormal lymphocytes and the presence of flower cells.",
+     "when_indicated": null,
+     "interpretation": "Abnormal lymphocytes ≤ 1%; flower cells absent."
+    },
+    {
+     "test": "Histological examination of lymphadenopathy",
+     "purpose": "Establish neoplastic lymph node involvement.",
+     "when_indicated": "Required for subtype diagnosis.",
+     "interpretation": "Lymphadenopathy contains histologically confirmed neoplastic lesions."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "In a nationwide survey of 770 patients diagnosed with ATL between 2010 and 2011, lymphoma ATL had a 4-year OS rate of 19.6%."
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "chronic ATL",
+   "synonyms": [],
+   "description": "A clinical subtype divided into aggressive and indolent disease according to unfavorable laboratory prognostic findings.",
+   "epidemiology": "A Japanese nationwide survey of ATL diagnosed between 2012 and 2013 found that chronic ATL represented 12.5% of cases.",
+   "clinical_presentation": null,
+   "subtypes": [
+    {
+     "name": "chronic ATL with unfavorable prognostic factors",
+     "distinguishing_features": "At least one of BUN or LDH above its institutional upper reference limit, or serum albumin below its institutional lower reference limit."
+    },
+    {
+     "name": "chronic ATL without unfavorable prognostic factors",
+     "distinguishing_features": "Chronic ATL without the unfavorable laboratory findings; classified as indolent ATL."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Anti-HTLV-1 antibody",
+     "purpose": "Support subtype diagnosis.",
+     "when_indicated": null,
+     "interpretation": "Positive."
+    },
+    {
+     "test": "Lymphocyte count",
+     "purpose": "Support subtype classification.",
+     "when_indicated": null,
+     "interpretation": "≥ 4 (×103/mm3)."
+    },
+    {
+     "test": "Peripheral blood lymphocyte morphology",
+     "purpose": "Identify abnormal lymphocytes and assess flower cells.",
+     "when_indicated": null,
+     "interpretation": "Abnormal lymphocytes are present; characteristic flower cells may occur."
+    },
+    {
+     "test": "LDH",
+     "purpose": "Support subtype classification and assess unfavorable prognosis.",
+     "when_indicated": null,
+     "interpretation": "The chronic subtype criterion is ≤ 2N, where N denotes the upper limit of normal. LDH above the institutional upper reference limit is an unfavorable prognostic factor."
+    },
+    {
+     "test": "Corrected calcium level",
+     "purpose": "Support subtype classification.",
+     "when_indicated": null,
+     "interpretation": "< 11.0 mg/dl."
+    },
+    {
+     "test": "Histological examination of neoplastic lesions",
+     "purpose": "Confirm diagnosis when circulating abnormal lymphocytes are limited.",
+     "when_indicated": "Required when peripheral blood abnormal lymphocytes are less than 5%.",
+     "interpretation": "Histological confirmation of neoplastic lesions is necessary."
+    },
+    {
+     "test": "BUN",
+     "purpose": "Assess unfavorable prognostic status.",
+     "when_indicated": null,
+     "interpretation": "Above the institutional upper reference limit constitutes an unfavorable finding."
+    },
+    {
+     "test": "Serum albumin",
+     "purpose": "Assess unfavorable prognostic status.",
+     "when_indicated": null,
+     "interpretation": "Below the institutional lower reference limit constitutes an unfavorable finding."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "In a retrospective analysis of 337 patients with smoldering or chronic ATL at 40 institutions in Kyushu and Okinawa, chronic ATL had an MST of 3.6 years. Its subgroup analysis found significantly longer OS without treatment than with anticancer drug therapy, with MST 7.4 years vs. 2.0 years."
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "chronic ATL with unfavorable prognostic factors",
+   "synonyms": [],
+   "description": "Chronic ATL with unfavorable laboratory findings, classified within aggressive ATL.",
+   "epidemiology": null,
+   "clinical_presentation": "The disease commonly follows a rapid course.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "BUN, LDH, serum albumin",
+     "purpose": "Distinguish unfavorable chronic ATL from indolent chronic ATL.",
+     "when_indicated": "In patients meeting chronic ATL criteria.",
+     "interpretation": "At least one finding is required: BUN > the institutional upper reference limit, LDH > the institutional upper reference limit, or serum albumin < the institutional lower reference limit."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "In a nationwide survey of 770 patients diagnosed with ATL between 2010 and 2011, chronic ATL with unfavorable prognostic factors had a 4-year OS rate of 26.6%."
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "chronic ATL without unfavorable prognostic factors",
+   "synonyms": [],
+   "description": "The indolent form of chronic ATL, without unfavorable findings involving LDH, albumin, or BUN.",
+   "epidemiology": null,
+   "clinical_presentation": "The clinical course is relatively slow.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "BUN, LDH, serum albumin",
+     "purpose": "Establish the absence of unfavorable chronic ATL prognostic findings.",
+     "when_indicated": "In patients meeting chronic ATL criteria.",
+     "interpretation": "None of the specified unfavorable findings is present: BUN or LDH above the institutional upper reference limit, or serum albumin below the institutional lower reference limit."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Observation without treatment is advised until progression to aggressive ATL. In a nationwide survey of 770 patients diagnosed with ATL between 2010 and 2011, the 4-year OS rate for chronic ATL without unfavorable prognostic factors was 62.1%."
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "smoldering ATL",
+   "synonyms": [],
+   "description": "An indolent clinical subtype defined by limited circulating lymphocyte burden, restricted laboratory abnormalities, and constraints on organ involvement.",
+   "epidemiology": "A Japanese nationwide survey of ATL diagnosed between 2012 and 2013 found that smoldering ATL represented 10.7% of cases.",
+   "clinical_presentation": "The course is generally relatively slow. Skin or lung lesions may be present, whereas lymphadenopathy, hepatomegaly, splenomegaly, central nervous system involvement, bone involvement, pleural effusion, ascites, and gastrointestinal tract involvement are absent under the subtype criteria.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Anti-HTLV-1 antibody",
+     "purpose": "Support subtype diagnosis.",
+     "when_indicated": null,
+     "interpretation": "Positive."
+    },
+    {
+     "test": "Lymphocyte count",
+     "purpose": "Support subtype classification.",
+     "when_indicated": null,
+     "interpretation": "< 4 (×103/mm3)."
+    },
+    {
+     "test": "Peripheral blood lymphocyte morphology",
+     "purpose": "Quantify abnormal lymphocytes and identify flower cells.",
+     "when_indicated": null,
+     "interpretation": "The abnormal lymphocyte criterion is ≥ 5%, with an exception requiring tissue confirmation when the proportion is less than 5%. Characteristic flower cells may be seen."
+    },
+    {
+     "test": "LDH",
+     "purpose": "Support subtype classification.",
+     "when_indicated": null,
+     "interpretation": "≤ 1.5N, where N is the upper limit of normal."
+    },
+    {
+     "test": "Corrected calcium level",
+     "purpose": "Support subtype classification.",
+     "when_indicated": null,
+     "interpretation": "< 11.0 mg/dl."
+    },
+    {
+     "test": "Histological examination of skin or lung lesions",
+     "purpose": "Confirm neoplastic involvement for diagnosis when the circulating abnormal lymphocyte proportion is below the usual criterion.",
+     "when_indicated": "Required when peripheral blood abnormal lymphocytes are less than 5%.",
+     "interpretation": "Skin or lung lesions must show histological evidence of neoplasia."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Observation without treatment is advised until progression to aggressive ATL. In a nationwide survey of 770 patients diagnosed with ATL between 2010 and 2011, smoldering ATL had a 4-year OS rate of 59.8%. A retrospective analysis of 337 patients with smoldering or chronic ATL at 40 institutions reported MST of 5.2 years for smoldering ATL and no OS difference between untreated patients and those receiving anticancer drugs. A separate Kyushu multicenter study conducted between 1988 and 1997 reported MST of 7.3 years among 26 patients with smoldering ATL, with median observation time 6.5 years. For disease presenting only with skin lesions, the guideline advises consulting the Guidelines for the Management of Cutaneous Malignancies and the accompanying manual for collaboration between hematologists and dermatologists."
+   }
+  },
+  {
+   "condition_id": "cond_08",
+   "name": "aggressive ATL",
+   "synonyms": [],
+   "description": "A treatment-oriented grouping comprising acute ATL, lymphoma ATL, and chronic ATL with unfavorable prognostic factors.",
+   "epidemiology": null,
+   "clinical_presentation": "These forms commonly have a rapidly progressive course.",
+   "subtypes": [
+    {
+     "name": "acute ATL",
+     "distinguishing_features": "Included in aggressive ATL by clinical subtype."
+    },
+    {
+     "name": "lymphoma ATL",
+     "distinguishing_features": "Included in aggressive ATL by clinical subtype."
+    },
+    {
+     "name": "chronic ATL with unfavorable prognostic factors",
+     "distinguishing_features": "Chronic ATL with at least one unfavorable BUN, LDH, or serum albumin finding."
+    }
+   ],
+   "diagnostic_workup": [],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Allogeneic HSCT can provide long-term survival for patients responding to prior treatment, although TRM is high. A large retrospective Japanese database study reported a 3-year OS rate of 33% among 386 ATL patients undergoing allogeneic HSCT. Relapse after allogeneic HSCT carries a very poor prognosis."
+   }
+  },
+  {
+   "condition_id": "cond_09",
+   "name": "indolent ATL",
+   "synonyms": [],
+   "description": "A clinical grouping comprising smoldering ATL and chronic ATL without unfavorable prognostic factors.",
+   "epidemiology": null,
+   "clinical_presentation": "The course is relatively slow. Most patients with skin lesions survive for a long time, but characteristics including tumoral skin lesions have repeatedly been associated with poor prognosis.",
+   "subtypes": [
+    {
+     "name": "chronic ATL without unfavorable prognostic factors",
+     "distinguishing_features": "Chronic disease without unfavorable LDH, albumin, or BUN findings."
+    },
+    {
+     "name": "smoldering ATL",
+     "distinguishing_features": "An indolent subtype defined by its blood, laboratory, and organ-involvement criteria."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "sIL2R",
+     "purpose": "Stratify prognosis.",
+     "when_indicated": "Used in a retrospective analysis of indolent ATL.",
+     "interpretation": "Patients were separated into high-, intermediate-, and low-risk groups."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": null,
+     "components": [
+      "sIL2R"
+     ],
+     "risk_groups": [
+      {
+       "group": "high-risk",
+       "criteria": "Classification based on sIL2R.",
+       "expected_outcome": "MST 1.6 years."
+      },
+      {
+       "group": "intermediate-risk",
+       "criteria": "Classification based on sIL2R.",
+       "expected_outcome": "MST 5.5 years."
+      },
+      {
+       "group": "low-risk",
+       "criteria": "Classification based on sIL2R.",
+       "expected_outcome": "MST not reached."
+      }
+     ],
+     "interpretation": "A retrospective analysis of 248 patients with indolent ATL diagnosed between 2000 and 2009 identified a poor prognosis in the high-risk group."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": "Watchful waiting until progression to aggressive ATL is the recommended approach; early therapeutic intervention is not recommended because its benefit remains unclear and effective treatment for indolent disease is lacking. Long-term prognosis remains unfavorable despite the slower course. A single-center retrospective cohort observed 90 patients without treatment until progression: smoldering ATL (n = 25) and chronic ATL with unfavorable prognostic factors in 37, without unfavorable prognostic factors in 26, and unknown unfavorable prognostic factor status in 2. Diagnoses occurred between 1974 and 2003. Median observation time was 4.1 years, and 12 patients survived for 10 years or longer. In this mixed cohort, 2-, 5-, 10-, and 15-year OS rates were approximately 60%, 47%, 23%, and 13%, respectively; MST was 4.1 years and progression-free MST was 3.3 years. Survival after progression was estimated at approximately 1 year."
+   }
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1. Clinical classification of ATL",
+   "source_heading": "Overview",
+   "data": {
+    "columns": [
+     "Evaluated feature",
+     null,
+     "Smoldering",
+     "Chronic*1",
+     "Lymphoma*1",
+     "Acute*1"
+    ],
+    "rows": [
+     [
+      "Anti-HTLV-1 antibody*2",
+      null,
+      "+",
+      "+",
+      "+",
+      "+"
+     ],
+     [
+      "Lymphocyte count (×103/mm3)*3",
+      null,
+      "< 4",
+      "≥ 4",
+      "< 4",
+      null
+     ],
+     [
+      "Abnormal lymphocyte count*4",
+      null,
+      "≥ 5%*7",
+      "+*8",
+      "≤ 1%",
+      "+*8"
+     ],
+     [
+      "Flower cell",
+      null,
+      "*5",
+      "*5",
+      "Absent",
+      "+"
+     ],
+     [
+      "LDH",
+      null,
+      "≤ 1.5N",
+      "≤ 2N",
+      null,
+      null
+     ],
+     [
+      "Corrected calcium (mg/dl)*6",
+      null,
+      "< 11.0",
+      "< 11.0",
+      null,
+      null
+     ],
+     [
+      "Lymphadenopathy containing histologically confirmed neoplastic lesions",
+      null,
+      "Absent",
+      null,
+      "+",
+      null
+     ],
+     [
+      "Sites of tumor lesions",
+      "Skin; Lungs; Lymph nodes",
+      "*7; *7; Absent",
+      null,
+      "Present",
+      null
+     ],
+     [
+      null,
+      "Hepatomegaly; Splenomegaly; Central nervous system; Bone; Pleural effusion; Ascites; Gastrointestinal tract",
+      "Absent; Absent; Absent; Absent; Absent; Absent; Absent",
+      "Absent; Absent; Absent; Absent; Absent",
+      null,
+      null
+     ]
+    ]
+   },
+   "description": "Adapted from Reference 9. Empty cells indicate that the category has no additional subtype-specific criterion. N denotes the upper limit of normal. *1: Chronic ATL is unfavorable when at least one of the following applies: BUN > the upper limit of the institutional reference range, LDH > the upper limit of the institutional reference range, or serum albumin < the lower limit of the institutional reference range. *2: Anti-HTLV-1 antibody positivity is determined using particle agglutination, enzyme-linked immunosorbent assay (ELISA)/Western blotting, or line immunoassay (LIA); confirmation by immunofluorescence, Western blotting, or LIA is preferable. Where Southern blotting is available, it should be used to verify HTLV-1 provirus integration in ATL cells. *3: The lymphocyte count includes both normal and abnormal lymphoid cells. *4: Abnormal cells must be morphologically identifiable as ATL cells. *5: Characteristic flower cells can occur. *6: For serum albumin ≥ 4.0 (g/dl), corrected calcium (mg/dl) = total calcium (mg/dl); for serum albumin < 4.0 (g/dl), corrected calcium (mg/dl) = total calcium (mg/dl) − 0.8 [albumin (g/dl) − 4]. *7: When peripheral-blood abnormal lymphocytes are less than 5%, smoldering ATL requires histological evidence of neoplastic skin or lung lesions. *8: When peripheral-blood abnormal lymphocytes are less than 5%, chronic or acute ATL requires histological confirmation of neoplastic lesions. In the grouped tumor-site rows, the lymphoma entry 'Present' is not assigned separately to Skin, Lungs, or Lymph nodes. The chronic entry contains five absence designations across seven listed sites, without an unambiguous site-by-site correspondence.",
+   "summary": "This table distinguishes smoldering, chronic, lymphoma, and acute ATL using serology, circulating cells, LDH, corrected calcium, and tissue involvement. Its notes supply diagnostic confirmation requirements and the unfavorable factors for chronic ATL.",
+   "clinical_relevance": "Subtype assignment separates aggressive ATL, for which treatment is indicated, from indolent ATL, for which observation until progression is recommended."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "table",
+   "title": "Table 2. JCOG response assessment with a baseline target lesion",
+   "source_heading": "Overview",
+   "data": {
+    "columns": [
+     "Overall response",
+     "Nodal target lesion",
+     "Extranodal target lesion",
+     "Nodal non-target lesion",
+     "Extranodal non-target lesion",
+     "Bone marrow involvement",
+     "Peripheral-blood lesions: abnormal lymphocytes",
+     "Skin lesions",
+     "New lesions"
+    ],
+    "rows": [
+     [
+      "CR",
+      "Normal",
+      "Resolved",
+      "Normal",
+      "Resolved",
+      "Negative",
+      "Normal",
+      "Normal",
+      "Absent"
+     ],
+     [
+      "PR",
+      "SPD reduction ≥ 50%",
+      null,
+      "Normal or",
+      "Resolved or",
+      "Negative or positive",
+      "Normal or",
+      "Normal or",
+      "Absent"
+     ],
+     [
+      null,
+      null,
+      null,
+      "no enlargement",
+      "no enlargement",
+      "(or untested)",
+      "reduced",
+      "reduced",
+      null
+     ],
+     [
+      "SD",
+      "Neither CR, PR, nor PD criteria are fulfilled",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PD",
+      "Any criterion below is sufficient for PD",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      "SPD increase ≥ 50%, renewed growth of a nodal target lesion, or return of an extranodal target lesion",
+      null,
+      "Enlargement or renewed growth",
+      "Enlargement or return",
+      "Becomes positive",
+      "Increased",
+      "Enlargement or return",
+      "Present"
+     ]
+    ]
+   },
+   "description": "These JCOG criteria assess chemotherapy response across target and non-target lesions, bone marrow, peripheral blood, skin, and newly appearing lesions. The target-lesion response entries occupy grouped nodal/extranodal cells; the corresponding adjacent cells remain empty. An overall assessment is NE when any evaluated item cannot be assessed.",
+   "summary": "This table defines CR, PR, SD, and PD when target lesions are present initially. It integrates response across the disease compartments involved in ATL.",
+   "clinical_relevance": "The criteria standardize evaluation of chemotherapy responsiveness, which also informs consideration of allogeneic HSCT."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Table 2. JCOG response assessment without a baseline target lesion",
+   "source_heading": "Overview",
+   "data": {
+    "columns": [
+     "Overall response",
+     "Nodal non-target lesion",
+     "Extranodal non-target lesion",
+     "Bone marrow involvement",
+     "Peripheral-blood lesions: abnormal lymphocytes",
+     "Skin lesions",
+     "New lesions"
+    ],
+    "rows": [
+     [
+      "CR",
+      "Normal",
+      "Resolved",
+      "Negative",
+      "Normal",
+      "Normal",
+      "Absent"
+     ],
+     [
+      "PR*",
+      "Normal or without enlargement",
+      "Resolved or without enlargement",
+      "Negative or positive (or untested)",
+      "Normal or reduced",
+      "Normal or reduced",
+      "Absent"
+     ],
+     [
+      "SD",
+      "Neither CR, PR, nor PD criteria are fulfilled",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "PD",
+      "Any criterion below is sufficient for PD",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      "Enlargement or renewed growth",
+      "Enlargement or return",
+      "Becomes positive",
+      "Increased",
+      "Enlargement or return",
+      "Present"
+     ]
+    ]
+   },
+   "description": "This portion of the JCOG response criteria applies when no target lesion exists at baseline. Disease status is evaluated through non-target lesions, marrow involvement, circulating abnormal lymphocytes, skin involvement, and new lesions.",
+   "summary": "This table provides CR, PR*, SD, and PD criteria for patients without an initial target lesion. It allows response classification using other involved disease compartments.",
+   "clinical_relevance": "Patients lacking a measurable target lesion can still undergo structured assessment of treatment response or progression."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "algorithm",
+   "title": "Treatment selection by ATL subtype, age, response, and donor availability",
+   "source_heading": "Algorithm",
+   "data": null,
+   "description": "Step 1: Classify ATL. Acute ATL, lymphoma ATL, and chronic ATL with unfavorable factors among high LDH, low albumin, and high BUN constitute aggressive ATL; chronic ATL without unfavorable factors and smoldering ATL constitute indolent ATL. Step 2: For aggressive ATL → use combination chemotherapy (CQ1, 2). Divide patients into younger than 70 years and 70 years or older because allogeneic HSCT is generally undertaken in patients up to 70 years. Step 3: In patients younger than 70 years who respond to chemotherapy and have adequate performance status and major organ function → consider allogeneic HSCT (CQ3). Step 4: For transplantation → prefer an HLA-matched related or unrelated donor; if a suitable donor is unavailable, consider cord blood transplantation or HLA-haploidentical HSCT (CQ4). Step 5: For relapsed or refractory ATL → chemotherapy or molecular targeted agents may be considered (CQ5). Step 6: For indolent ATL → observe without treatment until progression to aggressive ATL, because benefit from early intervention remains uncertain (CQ6).",
+   "summary": "The algorithm links ATL clinical subtype to treatment or observation and incorporates age, chemotherapy response, transplant fitness, and donor availability. It also identifies treatment options for relapsed or refractory disease.",
+   "clinical_relevance": "It provides the principal decision structure for distinguishing patients needing chemotherapy and possible transplantation from those managed with observation."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "table",
+   "title": "CQ1 recommendation: initial treatment in younger adults",
+   "source_heading": "CQ1 What is the recommended treatment for younger adults (< 70 years) with newly diagnosed aggressive ATL?",
+   "data": {
+    "columns": [
+     "Recommendation grade: Category 1. Combination chemotherapy with the VCAP-AMP-VECP regimen is recommended. Adding mogamulizumab requires careful consideration when allogeneic HSCT is planned after primary therapy, because post-transplant graft-versus-host disease (GVHD) may worsen."
+    ],
+    "rows": []
+   },
+   "description": "The recommendation applies to younger adults (< 70 years) with newly diagnosed aggressive ATL and includes a transplant-related caution concerning mogamulizumab.",
+   "summary": "The table gives the Category 1 recommendation for VCAP-AMP-VECP in younger adults with newly diagnosed aggressive ATL. It cautions against an uncritical decision to add mogamulizumab before planned allogeneic HSCT.",
+   "clinical_relevance": "Initial regimen selection must account for both disease control and the potential effect of mogamulizumab on subsequent GVHD."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "table",
+   "title": "CQ2 recommendation: initial treatment in elderly patients",
+   "source_heading": "CQ2 What treatments are recommended for elderly patients (≥ 70 years) with newly diagnosed aggressive ATL?",
+   "data": {
+    "columns": [
+     "Recommendation grade: Category 2B. Elderly patients in relatively good general condition receive the regimens used in younger patients, but treatment intensity must be lowered."
+    ],
+    "rows": []
+   },
+   "description": "This recommendation concerns patients aged ≥ 70 years with newly diagnosed aggressive ATL.",
+   "summary": "The table presents a Category 2B recommendation to use younger-patient regimens at reduced intensity in elderly patients whose general condition is relatively good.",
+   "clinical_relevance": "It makes reduced treatment intensity a requirement when applying these regimens to elderly patients."
+  },
+  {
+   "artifact_id": "art_07",
+   "type": "table",
+   "title": "CQ3 recommendation: allogeneic HSCT for aggressive ATL",
+   "source_heading": "CQ3 Is allogeneic HSCT recommended for aggressive ATL?",
+   "data": {
+    "columns": [
+     "Recommendation grade: Category 2A. Allogeneic HSCT is recommended for patients responding to treatment for aggressive ATL because it offers the possibility of long-term survival."
+    ],
+    "rows": []
+   },
+   "description": "The recommendation identifies responders to aggressive ATL treatment as candidates for a transplantation approach with long-term survival potential.",
+   "summary": "The table gives a Category 2A recommendation for allogeneic HSCT in responders with aggressive ATL.",
+   "clinical_relevance": "Response to prior treatment is central to the recommendation to pursue a potentially long-term disease-control strategy."
+  },
+  {
+   "artifact_id": "art_08",
+   "type": "table",
+   "title": "CQ4 recommendation: alternative donor sources",
+   "source_heading": "CQ4 Is use of cord blood or an HLA-haploidentical donor useful in allogeneic HSCT for aggressive ATL?",
+   "data": {
+    "columns": [
+     "Recommendation grade: Category 2B. If an eligible related or unrelated donor cannot be obtained, allogeneic HSCT with cord blood or an HLA-haploidentical donor should be considered."
+    ],
+    "rows": []
+   },
+   "description": "The recommendation addresses donor-source alternatives when an eligible related or unrelated donor is unavailable.",
+   "summary": "The table provides a Category 2B recommendation to consider cord blood or an HLA-haploidentical donor when a suitable conventional donor cannot be secured.",
+   "clinical_relevance": "It preserves a transplantation option for patients who cannot obtain an eligible related or unrelated donor."
+  },
+  {
+   "artifact_id": "art_09",
+   "type": "table",
+   "title": "CQ5 recommendation: relapsed or refractory ATL",
+   "source_heading": "CQ5 What treatments are recommended for relapsed or refractory ATL?",
+   "data": {
+    "columns": [
+     "Recommendation grade: Category 2B. Available treatment options include chemotherapy and molecular targeted agents; allogeneic HSCT may be considered in patients who respond."
+    ],
+    "rows": []
+   },
+   "description": "The recommendation identifies systemic treatment options and conditional consideration of transplantation for responders.",
+   "summary": "The table gives a Category 2B recommendation covering chemotherapy, molecular targeted agents, and possible allogeneic HSCT in responding relapsed or refractory ATL.",
+   "clinical_relevance": "It links salvage treatment response to the possibility of subsequent allogeneic HSCT."
+  },
+  {
+   "artifact_id": "art_10",
+   "type": "table",
+   "title": "CQ6 recommendation: early intervention in indolent ATL",
+   "source_heading": "CQ6 Is early therapeutic intervention beneficial for indolent ATL?",
+   "data": {
+    "columns": [
+     "Recommendation grade: Category 2B. Early treatment of indolent ATL is not recommended."
+    ],
+    "rows": []
+   },
+   "description": "This recommendation addresses whether treatment should begin early in indolent ATL.",
+   "summary": "The table states the Category 2B recommendation against early therapeutic intervention in indolent ATL.",
+   "clinical_relevance": "It supports observation rather than early treatment in the indolent setting."
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "Overview",
+   "content": "Adult T-cell leukemia–lymphoma (ATL) was introduced as a disease entity encompassing T-cell malignancies caused by human T-cell leukemia virus type 1 (HTLV-1). It occurs commonly in southwestern Japan, particularly Kyushu. The 2017 WHO classification places ATL among mature T-cell neoplasms. Approximately 10 to 20 million people worldwide carry HTLV-1. Endemic regions include Japan, Africa, Central and South America, the Caribbean, Australia, and Melanesia. Japan has a reported 1.08 million HTLV-1 carriers, although this number appears to be declining further. The estimated lifetime incidence of ATL among HTLV-1 carriers is 2–5%, corresponding to nearly 1000 people per year. Recent Japanese nationwide surveys reported an average age at onset of 68 years, higher than in surveys from the 1980s. Manifestations include leukocytosis with abnormal lymphocytes known as flower cells because of their petal-shaped nuclei, lymphadenopathy, hepatosplenomegaly, skin rash, elevated blood LDH, hypercalcemia, and opportunistic infections. Shimoyama et al. defined acute, lymphoma, chronic, and smoldering clinical subtypes using a 1991 nationwide survey of 813 patients conducted by the Japan Clinical Oncology Group (JCOG) Lymphoma Study Group (LSG). Table 1 presents the clinical and laboratory criteria separating these subtypes, together with diagnostic testing, histological confirmation requirements, unfavorable prognostic factors, and corrected calcium calculation rules. A Japanese nationwide clinicoepidemiological survey of cases diagnosed between 2012 and 2013 found subtype frequencies of 51.9% acute, 24.9% lymphoma, 12.5% chronic, and 10.7% smoldering. Acute ATL, lymphoma ATL, and chronic ATL with unfavorable prognostic factors frequently progress rapidly and are grouped as aggressive ATL. Unfavorable prognostic factors in chronic ATL comprise an abnormal result for at least one of LDH, albumin, and BUN. Chronic ATL without these factors and smoldering ATL generally follow a slower course and are grouped as indolent ATL. These subtype definitions and groupings remain widely used in diagnosis and treatment. A nationwide survey of 770 patients diagnosed between 2010 and 2011 reported 4-year overall survival (OS) rates of 16.8% for acute ATL, 19.6% for lymphoma ATL, 26.6% for chronic ATL with unfavorable prognostic factors, 62.1% for chronic ATL without unfavorable prognostic factors, and 59.8% for smoldering ATL. A retrospective study of 807 patients with acute or lymphoma ATL diagnosed between 2000 and 2009 at 81 Japanese institutions identified clinical stage, performance status, age, albumin, and soluble interleukin 2 receptor (sIL2R) as prognostic factors. Classification into low-, intermediate-, and high-risk groups according to the number of prognostic factors yielded median survival time (MST) values of 16.2, 7.3, and 3.6 months, respectively. Continued JCOG–LSG trials in aggressive ATL have contributed to widespread use of the JCOG response assessment criteria for chemotherapy. Table 2 describes response assessment across nodal and extranodal lesions, bone marrow, peripheral blood, skin, and new lesions, including the approach when no target lesion is present at baseline and the circumstances making an overall assessment not evaluable (NE). A pooled analysis of 276 patients from three JCOG–LSG trials separated patients into two groups using performance status and hypercalcemia; the reported MST values were 6.3 months and 17.8 months, respectively. A further retrospective analysis included 1792 patients aged 70 years or younger with acute or lymphoma ATL diagnosed during 2000–2013. It identified acute subtype, performance status, hypercalcemia, C-reactive protein, and sIL-2R as prognostic factors. Low-, intermediate-, and high-risk groups defined by the number of these factors had MST values of 626, 322, and 197 days, respectively."
+  },
+  {
+   "heading": "Algorithm",
+   "content": "Acute ATL, lymphoma ATL, and chronic ATL with unfavorable prognostic factors involving high LDH, low albumin, or high BUN constitute aggressive ATL and should receive combination chemotherapy (CQ1, 2). Since allogeneic hematopoietic stem cell transplantation (HSCT) is generally performed in patients up to 70 years, the algorithm separates patients younger than 70 years from those 70 years or older. Allogeneic HSCT should be considered for chemotherapy responders younger than 70 years who have adequate performance status and major organ function (CQ3). An HLA-matched related or unrelated donor is preferred. Cord blood transplantation or HLA-haploidentical HSCT may also be considered when a suitable donor is unavailable (CQ4). Chemotherapy or molecular targeted agents may be considered for relapsed or refractory ATL (CQ5). Indolent ATL, comprising chronic ATL without unfavorable prognostic factors and smoldering ATL, should be managed by observation without treatment until progression to aggressive ATL, because the benefit of early intervention of any kind remains uncertain (CQ6)."
+  },
+  {
+   "heading": "CQ1 What is the recommended treatment for younger adults (< 70 years) with newly diagnosed aggressive ATL?",
+   "content": "Recommendation grade: Category 1. Combination chemotherapy with the VCAP-AMP-VECP regimen is recommended. Adding mogamulizumab requires careful consideration when allogeneic HSCT is planned after initial therapy, because it may aggravate post-transplant graft-versus-host disease (GVHD)."
+  },
+  {
+   "heading": "Explanation",
+   "content": "Clinical trials have investigated multiple ATL regimens since the 1980s, but outcomes were extremely poor, with mean survival time of less than 1 year. After proposing a clinical classification for ATL, JCOG–LSG continued trials in aggressive subtypes requiring treatment. LSG15, an intensified regimen using eight cytotoxic anticancer drugs, granulocyte colony-stimulating factor, and intrathecal methotrexate and prednisolone, achieved better outcomes than earlier treatments. A randomized controlled phase III trial compared VCAP–AMP–VECP with CHOP-14. VCAP–AMP–VECP modified LSG15 by reducing the number of cycles and adding intrathecal cytarabine. VCAP contains vincristine, cyclophosphamide, doxorubicin, and prednisolone; AMP contains doxorubicin, ranimustine, and prednisolone; VECP contains vindesine, etoposide, carboplatin, and prednisolone. CHOP-14 contains cyclophosphamide, doxorubicin, vincristine, and prednisolone and is used for non-Hodgkin lymphoma. Despite substantial hematologic toxicity, VCAP–AMP–VECP produced a superior complete response (CR) rate and OS compared with CHOP-14, establishing it as standard therapy. Mogamulizumab is an anti-CC chemokine receptor 4 (CCR4) antibody directed against CCR4, which is expressed on more than 90% of ATL cells. A randomized controlled phase II trial found a higher CR rate with mogamulizumab plus VCAP–AMP–VECP than with VCAP–AMP–VECP alone. These findings supported expansion of the mogamulizumab indication to newly diagnosed CCR4-positive ATL. However, adding mogamulizumab did not produce significant differences in OS or progression-free survival (PFS). Its use before allogeneic HSCT requires caution because increased GVHD frequency, severe disease, and transplant-related mortality (TRM) have been reported. VCAP–AMP–VECP is recommended on the basis of the only randomized controlled phase III trial in newly diagnosed aggressive ATL with available results. Its indication is restricted to patients younger than 70 years, reflecting the trial age range and a subsequent retrospective analysis. Brentuximab vedotin is an antibody–drug conjugate combining monomethyl auristatin E with anti-CD30 antibody. In previously untreated CD30-positive peripheral T-cell lymphoma, a trial demonstrated benefit for BV–CHP, comprising brentuximab vedotin, cyclophosphamide, doxorubicin, and prednisolone, compared with CHOP. The treatment is covered by the Japanese National Health Insurance (NHI). Brentuximab vedotin can be used for newly diagnosed CD30-positive aggressive ATL, but further evaluation of efficacy is required because only a small number of ATL patients participated in that trial."
+  },
+  {
+   "heading": "CQ2 What treatments are recommended for elderly patients (≥ 70 years) with newly diagnosed aggressive ATL?",
+   "content": "Recommendation grade: Category 2B. Elderly patients in relatively good general condition receive the same regimens as younger patients, but treatment intensity must be reduced."
+  },
+  {
+   "heading": "Explanation",
+   "content": "No prospective trial has evaluated newly diagnosed aggressive ATL treatment exclusively in elderly patients. JCOG9801, the only randomized phase III trial in aggressive ATL, established VCAP–AMP–VECP as standard care but enrolled only patients younger than 70 years. Its subgroup analysis found no significant OS difference between VCAP–AMP–VECP and CHOP-14 among patients aged 56 years and older. A single-center retrospective analysis of 34 patients aged 70 years or older with aggressive ATL reported MST of 13.4 months with reduced-dose VCAP–AMP–VECP, supporting it as an option for elderly patients. A randomized phase II comparison of VCAP–AMP–VECP plus mogamulizumab against VCAP–AMP–VECP alone included patients aged 70 years and older. The combination achieved a higher CR rate but also more adverse events. Follow-up found no difference between groups in OS or PFS, leaving the additive effect of mogamulizumab unresolved. Patients aged 70 years and older also participated in trials of THP–COP, comprising cyclophosphamide, pirarubicin, vincristine, and prednisolone, and modified EPOCH, comprising etoposide, doxorubicin, cyclophosphamide, vincristine, and prednisolone. Both regimens were identified as options, although most patients needed dose reduction. In a Japanese nationwide prognostic survey of ATL diagnosed between 2010 and 2011, 145 of 770 patients had acute ATL, were 70 years or older, and received chemotherapy. CHOP-like therapy was the most frequently used treatment in this group, followed by VCAP–AMP–VECP-like therapy. Elderly patients with aggressive ATL can be expected to respond to regimens used in younger patients, but age and comorbidities should guide reductions in treatment intensity."
+  },
+  {
+   "heading": "CQ3 Is allogeneic HSCT recommended for aggressive ATL?",
+   "content": "Recommendation grade: Category 2A. Allogeneic HSCT is recommended for patients whose aggressive ATL responds to treatment because it offers the possibility of long-term survival."
+  },
+  {
+   "heading": "Explanation",
+   "content": "Allogeneic HSCT has been widely used for aggressive ATL since the 1990s, with promising reported outcomes. A large retrospective Japanese database study of 386 ATL transplant recipients found a 3-year OS rate of 33%. A prospective observational study reported similar outcomes. A Japanese nationwide survey of ATL diagnosed between 2010 and 2011 found more promising outcomes with allogeneic HSCT than with chemotherapy alone. In some patients, transplantation also eliminated ATL clones remaining after chemotherapy. However, only a limited number of patients in that survey underwent allogeneic HSCT. These findings support recommending allogeneic HSCT for responders to prior treatment despite its high TRM rate. Donor-derived immunocompetent cells appear to contribute to the treatment response through immunological mechanisms. Large retrospective comparisons of conditioning regimens found no difference in OS or relapse rate between myeloablative and non-myeloablative conditioning. The current upper age limit for myeloablative conditioning is 55 years, whereas non-myeloablative conditioning is typically used at 50–70 years. An HLA-matched related or unrelated donor is the preferred choice. Although the large retrospective analysis identified cord blood as an unfavorable prognostic factor, more recent retrospective analyses support its feasibility. Cord blood nevertheless requires careful consideration because outcomes are not superior to those with an HLA-matched related or unrelated donor. One reported transplant using an HTLV-1 carrier donor was followed by relapse originating from donor HTLV-1-infected cells. When the donor carries HTLV-1, confirmation that clinical ATL is absent, including lymphadenopathy and abnormal lymphocytosis, is recommended. Southern blot analysis for HTLV-1 in peripheral blood is also advisable to establish the absence of monoclonal or oligoclonal HTLV1-infected cells, although the Japanese NHI does not cover this test. Mogamulizumab before allogeneic HSCT has been shown to increase TRM and worsen transplant outcomes; its use therefore requires careful consideration in potential transplant recipients."
+  },
+  {
+   "heading": "CQ4 Is use of cord blood or an HLA-haploidentical donor useful in allogeneic HSCT for aggressive ATL?",
+   "content": "Recommendation grade: Category 2B. Allogeneic HSCT using cord blood or an HLA-haploidentical donor should be considered if an eligible related or unrelated donor cannot be obtained. Allogeneic HSCT is considered for aggressive ATL responding to treatment, preferably using a related donor or an unrelated donor from Marrow Donor Program. Some patients become treatment-refractory before transplantation because potential related donors are elderly or marrow donor coordination takes time. Cord blood and HLA-haploidentical transplantation have been investigated to address these barriers, with several retrospective analyses available. A large database analysis covering the late 1990s to the early 2000s reported a 3-year OS rate of 17% after cord blood transplantation, inferior to related and unrelated transplantation, together with higher treatment-related mortality. Later studies found better outcomes when disease status was good at transplantation. Another study reported no difference in GVHD-free, relapse-free survival rates compared with related or unrelated donors. A prospective cohort analysis of recent transplantation trends found no significant differences in 2-year OS rate or non-relapse mortality between cord blood or HLA-haploidentical transplantation and transplantation from related or unrelated donors. A phase I/II trial of HLA-haploidentical transplantation using cyclophosphamide for GVHD prophylaxis demonstrated tolerability and efficacy. Overall, an HLA-matched related or unrelated donor remains preferred, while cord blood or an HLA-haploidentical donor should be considered when an eligible HLA-matched donor cannot be secured."
+  },
+  {
+   "heading": "CQ5 What treatments are recommended for relapsed or refractory ATL?",
+   "content": "Recommendation grade: Category 2B. Chemotherapy and molecular targeted agents are options for relapsed or refractory ATL, and allogeneic HSCT may be considered for patients responding to these treatments. Multiple regimens have been developed for relapsed/refractory aggressive ATL. Studies have reported transient responses with short duration. Small Japanese phase II trials of EPOCH, sobuzoxane (MST-16), and irinotecan reported overall response rate (ORR) values of 38–57%, with responses lasting only 1–6 months. Several new agents have been studied from 2012 onward. The anti-CCR4 antibody mogamulizumab achieved ORR of 31% in a phase I trial and ORR of 50% with median OS of 13.7 months in a phase II trial. Long-term follow-up found that 31% of phase I participants survived for 3 years or longer; the phase II trial had a 3-year OS rate of 23%. Lenalidomide, an immunomodulatory drug, produced ORR of 33% in a phase I trial and ORR of 42% with median OS of 20.3 months in a phase II trial. Tucidinostat, an oral histone deacetylase inhibitor, achieved ORR of 30% and median OS of 7.9 months in a phase II trial enrolling patients with relapsed or refractory ATL previously treated with mogamulizumab. Valemetostat inhibits the histone methyltransferases EZH1 and EZH2. In a phase II trial of patients with relapsed or refractory ATL previously treated with mogamulizumab, it achieved ORR of 48% and median OS of 16.4 months. As of June 2023, these four drugs are covered by the NHI in Japan for relapsed or refractory ATL; mogamulizumab is additionally covered for previously untreated ATL. Brentuximab vedotin, an anti-CD30 antibody–drug conjugate, demonstrated efficacy in a phase II trial of CD30-positive relapsed or refractory PTCL and is available for CD30-positive relapsed or refractory ATL. Several studies indicate that patients with aggressive ATL relapsed on or refractory to chemotherapy can achieve long-term survival if they respond to treatment. Prognosis after relapse following allogeneic HSCT is very poor, although donor lymphocyte infusion may be effective. Radiotherapy is considered for local control and symptom relief because studies have demonstrated control of chemotherapy-refractory local ATL-related lesions."
+  },
+  {
+   "heading": "CQ6 Is early therapeutic intervention beneficial for indolent ATL?",
+   "content": "Recommendation grade: Category 2B. Early treatment is not recommended for indolent ATL."
+  },
+  {
+   "heading": "Explanation",
+   "content": "A retrospective analysis of 337 patients with smoldering or chronic ATL at 40 institutions in Kyushu and Okinawa reported MST of 5.2 years for smoldering ATL and 3.6 years for chronic ATL. In subgroup analysis, OS did not differ between observation without treatment and anticancer drug therapy for smoldering ATL. For chronic ATL, OS was significantly longer without treatment, with MST of 7.4 years versus 2.0 years with anticancer drug therapy. A multicenter study conducted in Kyushu between 1988 and 1997 included 26 patients with smoldering ATL and reported MST of 7.3 years with median observation time of 6.5 years. A single-center retrospective study followed 90 patients diagnosed between 1974 and 2003 without treatment until progression. These included smoldering ATL (n = 25) and chronic ATL with unfavorable prognostic factors in 37 patients, without unfavorable prognostic factors in 26, and with unknown unfavorable prognostic factor status in 2. Median observation time was 4.1 years, and 12 patients survived for 10 years or longer. Nevertheless, long-term outcomes were poor: 2-, 5-, 10-, and 15-year OS rates were approximately 60%, 47%, 23%, and 13%, respectively. MST was 4.1 years and progression-free MST was 3.3 years. MST after progression is therefore estimated at approximately 1 year. Although a proportion of patients survive long term, prognosis following progression is poor. A retrospective analysis of 248 patients with indolent ATL, including smoldering or chronic disease diagnosed between 2000 and 2009, used sIL2R to define high-, intermediate-, and low-risk groups. Their MST values were 1.6 years, 5.5 years, and not reached, respectively, indicating poor prognosis in the high-risk group. Long-term prognosis in indolent ATL is not favorable. However, because effective treatments are lacking, the Japanese medical community considers watch-and-wait until progression to aggressive ATL the best approach. For skin-directed treatment of smoldering ATL presenting only with skin lesions, consultation of the Guidelines for the Management of Cutaneous Malignancies is recommended, together with the manual describing collaborative use of those guidelines by hematologists and dermatologists treating ATL with skin involvement. Most patients with indolent ATL and skin lesions survive for a long time, but numerous reports link particular features, including tumoral lesions, to poor prognosis. An extranodal primary cutaneous category of lymphoma ATL has been proposed, although matters such as definitions of skin lesion characteristics remain unestablished."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}

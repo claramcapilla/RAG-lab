@@ -88,11 +88,11 @@ storage/qdrant/
 # Evitar subir documentos clínicos y datasets
 # potencialmente sensibles.
 
-data/input/*
-!data/input/.gitkeep
+# data/input/*
+# !data/input/.gitkeep
 
-data/ground_truth/*
-!data/ground_truth/.gitkeep
+# data/ground_truth/*
+# !data/ground_truth/.gitkeep
 
 # data/taxonomy/ no se ignora:
 # permite versionar las etiquetas clínicas.

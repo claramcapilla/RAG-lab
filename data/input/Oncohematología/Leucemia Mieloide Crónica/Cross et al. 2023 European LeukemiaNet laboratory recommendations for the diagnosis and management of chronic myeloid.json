@@ -1,0 +1,2384 @@
+{
+ "document_type": "clinical_guideline",
+ "metadata": {
+  "title": "European LeukemiaNet laboratory recommendations for the diagnosis and management of chronic myeloid leukemia",
+  "organization": "European LeukemiaNet",
+  "doi": "10.1038/s41375-023-02048-y",
+  "authors": [
+   {
+    "name": "Nicholas C. P. Cross",
+    "role": "Corresponding author; contributed to drafting the initial manuscript",
+    "affiliation": "Faculty of Medicine, University of Southampton, Southampton, UK."
+   },
+   {
+    "name": "Thomas Ernst",
+    "role": "Contributed to drafting the initial manuscript",
+    "affiliation": "Klinik für Innere Medizin II, Universitätsklinikum Jena, Jena, Germany."
+   },
+   {
+    "name": "Susan Branford",
+    "role": null,
+    "affiliation": "Centre for Cancer Biology and SA Pathology, Adelaide, SA, Australia."
+   },
+   {
+    "name": "Jean-Michel Cayuela",
+    "role": null,
+    "affiliation": "Laboratory of Hematology, University Hospital Saint-Louis, AP-HP and EA3518, Université Paris Cité, Paris, France."
+   },
+   {
+    "name": "Michael Deininger",
+    "role": null,
+    "affiliation": "Huntsman Cancer Center Salt Lake City, Salt Lake City, UT, USA."
+   },
+   {
+    "name": "Alice Fabarius",
+    "role": null,
+    "affiliation": "III. Medizinische Klinik, Medizinische Fakultät Mannheim, Universität Heidelberg, Mannheim, Germany."
+   },
+   {
+    "name": "Dennis Dong Hwan Kim",
+    "role": null,
+    "affiliation": "Department of Medical Oncology and Hematology, Princess Margaret Cancer Centre, University Health Network, University of Toronto, Toronto, Canada."
+   },
+   {
+    "name": "Katerina Machova Polakova",
+    "role": null,
+    "affiliation": "Institute of Hematology and Blood Transfusion, Prague, Czech Republic."
+   },
+   {
+    "name": "Jerald P. Radich",
+    "role": null,
+    "affiliation": "Fred Hutchinson Cancer Center, Seattle, WA, USA."
+   },
+   {
+    "name": "Rüdiger Hehlmann",
+    "role": null,
+    "affiliation": "III. Medizinische Klinik, Medizinische Fakultät Mannheim, Universität Heidelberg, Mannheim, Germany.; ELN Foundation, Weinheim, Germany."
+   },
+   {
+    "name": "Andreas Hochhaus",
+    "role": null,
+    "affiliation": "Klinik für Innere Medizin II, Universitätsklinikum Jena, Jena, Germany."
+   },
+   {
+    "name": "Jane F. Apperley",
+    "role": null,
+    "affiliation": "Centre for Haematology, Imperial College London, London, UK.; Department of Clinical Haematology, Imperial College Healthcare NHS Trust, London, UK."
+   },
+   {
+    "name": "Simona Soverini",
+    "role": "Contributed to drafting the initial manuscript",
+    "affiliation": "Department of Medical and Surgical Sciences, Institute of Hematology “Lorenzo e Ariosto Seràgnoli”, University of Bologna, Bologna, Italy."
+   }
+  ],
+  "year": 2023,
+  "version": null,
+  "language": "en",
+  "audience": "clinician",
+  "specialty": "Hematology",
+  "jurisdiction": null,
+  "source_pages": null,
+  "quality_flags": [],
+  "summary": "This European LeukemiaNet expert guidance addresses laboratory confirmation of CML, pretreatment characterization and the prognostic relevance of additional genetic abnormalities. It explains how to measure and report residual disease, including deep responses and monitoring of atypical BCR::ABL1 transcripts, and how to investigate resistance, relapse or progression through mutation testing. It also discusses assay validation, laboratory quality assurance and the strengths and limitations of established and emerging testing methods.",
+  "extraction_date": "2026-11-27"
+ },
+ "scope": {
+  "conditions_covered": [
+   "chronic myeloid leukemia (CML)",
+   "chronic phase (CP) CML",
+   "blast crisis or blastic phase (BP)",
+   "myeloid BP",
+   "lymphoid BP",
+   "mixed phenotype BP",
+   "CML with atypical BCR::ABL1 fusions"
+  ],
+  "care_settings": [
+   "Accredited laboratories performing tests used for clinical management",
+   "Reference laboratories providing specialized molecular testing",
+   "Resource-limited settings",
+   "Investigational studies and clinical trials"
+  ],
+  "target_population": [
+   "Patients undergoing investigation for suspected CML",
+   "Patients with newly diagnosed CML before treatment",
+   "Patients receiving TKI therapy",
+   "Patients with refractory disease, resistance, relapse or suspected progression",
+   "Patients presenting in, or progressing to, BP",
+   "Patients expressing atypical BCR::ABL1 variants",
+   "Patients being assessed for treatment cessation or monitored during TFR",
+   "Patients monitored for relapse after allogeneic stem cell transplant"
+  ],
+  "therapeutic_areas": [
+   "tyrosine kinase inhibitor (TKI) therapy",
+   "allogeneic stem cell transplant",
+   "treatment-free remission (TFR)"
+  ]
+ },
+ "safety": {
+  "toxicities": [],
+  "prophylaxis": [],
+  "infection_management": []
+ },
+ "therapies_index": [
+  {
+   "name": "imatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "First-generation TKI that inhibits BCR::ABL1 kinase activity by targeting the ATP-binding pocket.",
+   "approved_indications": [
+    "First-line therapy for newly diagnosed CML."
+   ],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Monitor peripheral blood BCR::ABL1 mRNA sequentially using RT-qPCR or RT-dPCR; report e13a2/e14a2 results on the International Scale. Monitoring frequency should follow current ELN clinical recommendations, resources permitting.",
+    "BCR::ABL1 TKD mutation testing is indicated for ELN-defined failure or warning during first- or second-line treatment. A targeted dPCR screen may have limited value in warning responses to imatinib because many different resistance-associated mutations are possible.",
+    "For third-line treatment and beyond, consider BCR::ABL1 TKD mutation testing if response does not improve after 3–6 months; testing is indicated if response deteriorates, for example a ≥5-fold increase in BCR::ABL1IS with loss of MR3."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "nilotinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Second-generation TKI targeting the ATP-binding pocket of BCR::ABL1.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Assess peripheral blood BCR::ABL1 mRNA sequentially by RT-qPCR or RT-dPCR, expressing e13a2/e14a2 results on the International Scale. Follow current ELN clinical monitoring intervals, resources permitting.",
+    "Perform BCR::ABL1 TKD mutation testing for ELN-defined failure or warning during first- or second-line therapy.",
+    "In third-line therapy and beyond, consider mutation testing after 3–6 months without response improvement; perform testing if response worsens, such as a ≥5-fold increase in BCR::ABL1IS with loss of MR3."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "dasatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Second-generation TKI targeting the ATP-binding pocket of BCR::ABL1.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Use sequential peripheral blood BCR::ABL1 mRNA measurements by RT-qPCR or RT-dPCR, with International Scale reporting for e13a2/e14a2. Follow current ELN clinical monitoring intervals when resources allow.",
+    "BCR::ABL1 TKD mutation testing is indicated for ELN-defined failure or warning on first- or second-line treatment.",
+    "From third-line therapy onward, consider mutation testing when response has not improved after 3–6 months; testing is indicated for worsening response, for example a ≥5-fold increase in BCR::ABL1IS with loss of MR3."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "bosutinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Second-generation TKI targeting the ATP-binding pocket of BCR::ABL1.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Monitor peripheral blood BCR::ABL1 mRNA serially with RT-qPCR or RT-dPCR. Report e13a2/e14a2 measurements on the International Scale and follow current ELN clinical monitoring intervals, resources permitting.",
+    "Investigate ELN-defined failure or warning during first- or second-line therapy with BCR::ABL1 TKD mutation testing.",
+    "For third-line treatment and later, consider mutation testing after 3–6 months without improvement and perform testing for deterioration, such as a ≥5-fold increase in BCR::ABL1IS with loss of MR3."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "ponatinib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Third-generation TKI targeting the ATP-binding pocket of BCR::ABL1.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Follow peripheral blood BCR::ABL1 mRNA sequentially using RT-qPCR or RT-dPCR, with International Scale reporting for e13a2/e14a2. Monitoring frequency should follow current ELN clinical recommendations, resources permitting.",
+    "BCR::ABL1 TKD mutation testing is indicated for ELN-defined failure or warning during first- or second-line treatment.",
+    "During third-line treatment and beyond, consider mutation testing if no improvement occurs after 3–6 months; perform testing if response worsens, for example a ≥5-fold increase in BCR::ABL1IS with loss of MR3."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "asciminib",
+   "type": "drug",
+   "components": [],
+   "mechanism": "Fourth-generation allosteric inhibitor that binds the myristoyl-binding pocket of BCR::ABL1 rather than its ATP-binding pocket.",
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Monitor peripheral blood BCR::ABL1 mRNA sequentially using RT-qPCR or RT-dPCR; express e13a2/e14a2 measurements on the International Scale. Follow current ELN clinical monitoring intervals, resources permitting.",
+    "In patients resistant to asciminib, extend mutation screening beyond the TKD to include relevant regions outside it.",
+    "For third-line therapy and beyond, consider mutation testing after 3–6 months without response improvement; testing is indicated when response worsens, for example a ≥5-fold increase in BCR::ABL1IS with loss of MR3."
+   ],
+   "pathway_refs": []
+  },
+  {
+   "name": "interferon-α",
+   "type": "drug",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [],
+   "pathway_refs": []
+  },
+  {
+   "name": "allogeneic stem cell transplant",
+   "type": "transplant",
+   "components": [],
+   "mechanism": null,
+   "approved_indications": [],
+   "administration": null,
+   "key_toxicities": [],
+   "monitoring": [
+    "Sequential molecular assessment by RT-qPCR can identify early relapse after stem cell transplantation.",
+    "After allogeneic stem cell transplant, BCR::ABL1 TKD mutation testing is indicated for relapse with BCR::ABL1IS ≥ 0.1% if a mutation was detectable before transplant."
+   ],
+   "pathway_refs": []
+  }
+ ],
+ "treatment_pathways": [
+  {
+   "pathway_id": "path_01",
+   "condition": "chronic myeloid leukemia",
+   "setting": "first_line",
+   "patient_population": "Patients with newly diagnosed CML starting TKI therapy.",
+   "biomarker_condition": "BCR::ABL1-positive disease; identify the BCR::ABL1 transcript type before treatment.",
+   "decision_rules": [
+    "Treatment selection should not be determined by the BCR::ABL1 transcript type.",
+    "Pretreatment gene panel analysis, including ASXL1 screening, is not recommended for routine management but should be undertaken in investigational studies.",
+    "BCR::ABL1 TKD mutation testing is not indicated before TKI treatment.",
+    "For patients who do not reach ≤10% BCR::ABL1IS at 3 months, the decline from baseline may help distinguish those who could continue treatment from those who might need another TKI. However, standardized recommendations for this approach cannot currently be made, and it remains a research tool."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "Before treatment",
+     "method": "Cytogenetics together with FISH and/or RT-PCR; determine the BCR::ABL1 mRNA transcript type and screen for ACAs.",
+     "interpretation": "Establish the diagnosis and select an appropriate molecular monitoring assay."
+    },
+    {
+     "timepoint": "3 months",
+     "method": "RT-qPCR or RT-dPCR measurement of BCR::ABL1.",
+     "interpretation": "The early molecular response milestone is ≤10% BCR::ABL1IS. Failure to achieve this level should prompt consideration of BCR::ABL1 TKD mutation testing."
+    },
+    {
+     "timepoint": "6 months",
+     "method": "RT-qPCR or RT-dPCR measurement of BCR::ABL1.",
+     "interpretation": "If ≤1% BCR::ABL1IS has not been reached, consider BCR::ABL1 TKD mutation testing. If it has been reached, mutation testing is not required and reassessment should occur at 12 months."
+    },
+    {
+     "timepoint": "12 months and subsequent monitoring",
+     "method": "RT-qPCR or RT-dPCR measurement of BCR::ABL1.",
+     "interpretation": "The algorithm uses ≤0.1% BCR::ABL1IS as the response threshold. Mutation testing is not generally recommended when BCR::ABL1IS is ≤0.1%."
+    },
+    {
+     "timepoint": "Throughout treatment",
+     "method": "Molecular monitoring with ABL1, BCR or GUSB as the reference gene; report e13a2/e14a2 results on the International Scale.",
+     "interpretation": "≤1% BCR::ABL1IS is broadly equivalent to complete cytogenetic remission. DMR generally means MR4 or deeper, regardless of whether BCR::ABL1 is detected. Monitoring frequency should follow current ELN clinical recommendations when resources permit."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "The article describes imatinib as approved first-line treatment and discusses other TKI generations as background, without defining a preferred initial treatment regimen. Standardized early response kinetics remain investigational; GUSB or BCR may be more useful than ABL1 for this purpose, but prospective confirmation is needed.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_02",
+   "condition": "chronic myeloid leukemia",
+   "setting": "first_line",
+   "patient_population": "Patients with failure or warning during first-line TKI treatment according to current ELN clinical recommendations.",
+   "biomarker_condition": "BCR::ABL1 mRNA levels ≥0.1% IS for mutation screening.",
+   "decision_rules": [
+    "Failure usually requires a treatment change, while possible non-adherence should also be investigated.",
+    "For a warning response, continuing or changing treatment are both possible; assess patient characteristics, comorbidities, tolerability and molecular response kinetics.",
+    "Perform BCR::ABL1 TKD mutation testing in failure or warning. A mutation resistant to the current TKI constitutes failure and supports switching treatment.",
+    "An immediate treatment change depends on the severity of the inadequate response, the identity and abundance of the mutation, and the alternatives available for the individual patient.",
+    "A positive mutation result may justify closer monitoring because it may indicate greater genetic instability."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "At failure or warning",
+     "method": "Validated targeted NGS of BCR::ABL1; Sanger sequencing is acceptable if NGS is unavailable or inaccessible.",
+     "interpretation": "Use the mutation profile to exclude TKIs unlikely to work. Digital PCR may be considered for rapid screening of specific actionable mutations when a treatment switch is needed."
+    },
+    {
+     "timepoint": "At failure according to ELN, overt hematological relapse, or suspected/overt progression",
+     "method": "Cytogenetics.",
+     "interpretation": "Assess for acquired prognostically important ACAs and abnormalities in Ph-negative cells."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "A narrowly targeted dPCR screen may have limited value for warning responses to imatinib because many different mutations can confer imatinib resistance. Finding an imatinib-resistant mutation in this setting would provide a decisive reason to switch TKI.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_03",
+   "condition": "chronic myeloid leukemia",
+   "setting": "second_line",
+   "patient_population": "Patients with failure or warning during second-line TKI treatment according to current ELN clinical recommendations.",
+   "biomarker_condition": "BCR::ABL1 mRNA levels ≥0.1% IS for mutation screening.",
+   "decision_rules": [
+    "Investigate BCR::ABL1 TKD mutations when second-line treatment produces a failure or warning response.",
+    "Failure generally calls for a treatment change, with assessment of possible non-adherence.",
+    "For warning responses, weigh continuation against switching using patient characteristics, comorbidities, treatment tolerance and molecular response kinetics.",
+    "Detection of a mutation resistant to the ongoing TKI favors a treatment switch.",
+    "Loss of MMR during TKI treatment is an important failure criterion and is relatively often associated with acquisition of a resistant mutation."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "At failure, warning or loss of MMR during treatment",
+     "method": "BCR::ABL1 TKD mutation testing, preferably using validated targeted NGS.",
+     "interpretation": "Select subsequent treatment in light of the detected mutation's resistance profile and the patient's clinical circumstances."
+    },
+    {
+     "timepoint": "After a TKI switch if standard BCR::ABL1 transcript monitoring shows no response improvement",
+     "method": "Repeat assessment of a previously positive BCR::ABL1 TKD mutation result.",
+     "interpretation": "Serial mutation assessment may help explain the absence of improvement."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Sanger sequencing remains an acceptable option when NGS cannot be obtained; its use does not constitute inappropriate patient management.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_04",
+   "condition": "chronic myeloid leukemia",
+   "setting": "third_line_plus",
+   "patient_population": "Patients receiving third-line or later TKI therapy.",
+   "biomarker_condition": "BCR::ABL1 mRNA levels ≥0.1% IS for mutation screening.",
+   "decision_rules": [
+    "Consider BCR::ABL1 TKD mutation testing if response has not improved after 3–6 months of treatment.",
+    "Mutation testing is indicated when response deteriorates, for example a ≥5-fold rise in BCR::ABL1IS accompanied by loss of MR3.",
+    "Use mutation identity, mutation abundance, response status and available treatment alternatives to determine whether treatment should change."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After 3–6 months without improvement, or when response worsens",
+     "method": "BCR::ABL1 transcript quantification and BCR::ABL1 TKD mutation testing.",
+     "interpretation": "A mutation profile can inform subsequent TKI selection. Compound mutations may have resistance profiles different from those of the individual mutations."
+    },
+    {
+     "timepoint": "1–3 months after detection of a low-level mutation of uncertain or doubtful significance",
+     "method": "Resampling and sequential mutation analysis.",
+     "interpretation": "The timing depends on response depth and kinetics; expansion without a treatment change would be expected for a true resistance-driving mutation."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Many compound mutations may resist 2G TKIs, and some involving T315I may resist ponatinib. Clinical evidence remains limited, so precise treatment rules for compound mutations cannot be provided.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_05",
+   "condition": "chronic myeloid leukemia",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients with an inadequate TKI response and a detected BCR::ABL1 mutation.",
+   "biomarker_condition": "A BCR::ABL1 mutation detected by Sanger sequencing, NGS or dPCR.",
+   "decision_rules": [
+    "Consider an immediate treatment change when Sanger sequencing detects a mutation resistant to the ongoing TKI, or when such a mutation is present in ≥15% of transcripts by NGS or dPCR.",
+    "For a resistant mutation present in <15% of transcripts by NGS or digital PCR, consider changing treatment if an immediate switch is preferable to observation, such as with continuously increasing BCR::ABL1IS or suspected/overt progression.",
+    "Confirm mutations present in <15% of transcripts that are not recognized as recurrent in CML using an independent sample before further clinical consideration.",
+    "A mutation with unknown clinical relevance should not prompt an immediate switch unless the clinician judges the risks of continuing the current TKI to substantially exceed its benefits.",
+    "Use resistance profiles to exclude TKIs unlikely to be effective: dasatinib resistance is associated with V299L, T315I/A and F317L/V/I/C; nilotinib resistance with Y253H, E255K/V, T315I and F359V/I/C; bosutinib resistance with E255K, V299L and T315I; ponatinib resistance with T315M/L.",
+    "The provisional asciminib resistance list includes G109D, Y115N, M244V, V289I, A337V/T, E355G, F359V, E462K, G463D/S, P465S, V468F, S501R and I502L. Additional data are needed because the reported patients had received multiple previous TKIs.",
+    "Published clinical response evidence should be considered whenever available because cellular IC50 values do not invariably predict clinical response.",
+    "The 35ins variant should not be treated as a TKI-resistant mutation or used as a reason to switch therapy."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "When a low-level mutation has uncertain clinical significance",
+     "method": "Independent sampling and, where useful, serial BCR::ABL1 mutation testing after 1–3 months.",
+     "interpretation": "Distinguish reproducible or expanding mutant populations from transient findings or artefacts."
+    },
+    {
+     "timepoint": "During evaluation of resistance to asciminib",
+     "method": "Mutation screening that includes relevant regions outside the TKD.",
+     "interpretation": "Resistance-associated mutations may lie outside the region screened for ATP-competitive TKIs."
+    },
+    {
+     "timepoint": "After switching TKI when molecular response does not improve",
+     "method": "BCR::ABL1 transcript monitoring with possible sequential monitoring of the previously detected mutation.",
+     "interpretation": "Repeat mutation assessment may be informative when standard molecular monitoring shows no improvement."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "Interpret mutation results through a multidisciplinary team with laboratory and CML clinical expertise. Compound mutations require caution because in cis combinations may behave differently from mutations in separate clones; available in vivo evidence is insufficient for precise treatment selection rules.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_06",
+   "condition": "chronic myeloid leukemia",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients presenting in, or progressing to, BP, or with overt hematological relapse and suspected/overt disease progression.",
+   "biomarker_condition": "BCR::ABL1-positive CML; additional myeloid or lymphoid genetic abnormalities may be present.",
+   "decision_rules": [
+    "Perform NGS panel analysis in patients presenting in, or progressing to, BP to identify potential treatment targets beyond BCR::ABL1.",
+    "At overt hematological relapse and suspected/overt progression, a myeloid and lymphoid gene panel may help confirm progression and occasionally identify a therapeutic target.",
+    "Do not routinely test BCR::ABL1 TKD mutations before any TKI treatment, including in de novo BP.",
+    "For relapse with no evidence of a secondary BCR::ABL1 TKD mutation, consider non-adherence as a possible explanation. No specific investigation of other resistance mechanisms is mandatory, although gene panel testing may occasionally reveal a target in overt relapse with progression."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "At presentation in BP or progression to BP",
+     "method": "NGS panel covering myeloid and lymphoid targets.",
+     "interpretation": "Potentially actionable abnormalities are uncommon, and clinical actionability is very limited."
+    },
+    {
+     "timepoint": "At overt relapse or suspected/overt progression",
+     "method": "Cytogenetics and, where appropriate, myeloid and lymphoid gene panel analysis.",
+     "interpretation": "Detect acquired ACAs and other abnormalities that may support progression or occasionally guide treatment."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "The document does not specify a BP treatment regimen. In remission, persistent thrombocytosis or other findings suggestive of an MPN warrant testing for JAK2 V617F and other MPN driver mutations.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_07",
+   "condition": "chronic myeloid leukemia",
+   "setting": "maintenance",
+   "patient_population": "Patients with atypical BCR::ABL1 transcripts receiving TKI therapy, including those being assessed for treatment discontinuation.",
+   "biomarker_condition": "An atypical BCR::ABL1 fusion established as the predominant pretreatment isoform.",
+   "decision_rules": [
+    "Monitor atypical fusions with bespoke, validated RT-qPCR or RT-dPCR assays, expressing response relative to the patient's pretreatment baseline.",
+    "Do not apply standard IS-based time-dependent molecular milestones or standard treatment-discontinuation guidance directly to atypical transcripts.",
+    "Although ELN 2020 restricted TFR consideration to standard e13a2 and/or e14a2 transcripts, the panel suggests that atypical-transcript patients might also be considered for treatment cessation.",
+    "Alongside other clinical requirements, persistent molecularly undetectable disease for >2 years and a ≥4 log reduction from baseline might support eligibility to stop treatment.",
+    "The monitoring assay must be validated for low disease levels. Evaluable samples must contain ≥10,000 ABL1 and/or ≥24,000 GUSB transcripts, ideally ≥32,000 ABL1 and/or ≥77,000 GUSB transcripts.",
+    "FISH is generally insufficiently sensitive to guide treatment discontinuation."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "During TKI treatment",
+     "method": "Bespoke RT-qPCR or RT-dPCR in a suitably qualified reference laboratory, preferably using GUSB.",
+     "interpretation": "Report individual molecular response relative to baseline rather than an IS result; standard assays may miss atypical fusions or detect them inefficiently."
+    },
+    {
+     "timepoint": "Before treatment cessation",
+     "method": "Validated low-level molecular testing with adequate reference gene transcript numbers.",
+     "interpretation": "Persistent molecularly undetectable disease for >2 years and ≥4 log reduction from baseline may support consideration of stopping treatment, together with other clinical criteria."
+    },
+    {
+     "timepoint": "After treatment cessation",
+     "method": "Frequent molecular monitoring using the appropriate bespoke assay.",
+     "interpretation": "Promptly identify molecular relapse."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": "BCR::ABL1 transcript type alone should not determine treatment selection. Monitoring of atypical fusions should be undertaken in a suitably qualified reference laboratory.",
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_08",
+   "condition": "chronic myeloid leukemia",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients losing MMR during an attempt at TFR.",
+   "biomarker_condition": "Loss of MMR after TKI discontinuation.",
+   "decision_rules": [
+    "Distinguish loss of MMR after treatment cessation from loss of MMR while receiving a TKI.",
+    "BCR::ABL1 TKD mutation testing is not indicated simply because a TFR attempt fails, since patients generally respond well to their previous TKI.",
+    "If MMR is not regained within 3–6 months after restarting TKI treatment, BCR::ABL1 TKD mutation testing is indicated."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After TKI discontinuation",
+     "method": "Frequent molecular monitoring.",
+     "interpretation": "Detect molecular relapse."
+    },
+    {
+     "timepoint": "3–6 months after restarting TKI therapy",
+     "method": "BCR::ABL1 molecular response assessment.",
+     "interpretation": "Failure to regain MMR warrants BCR::ABL1 TKD mutation testing."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  },
+  {
+   "pathway_id": "path_09",
+   "condition": "chronic myeloid leukemia",
+   "setting": "relapsed_refractory",
+   "patient_population": "Patients relapsing after allogeneic stem cell transplant who had a detectable BCR::ABL1 mutation before transplantation.",
+   "biomarker_condition": "Post-transplant relapse with BCR::ABL1IS ≥ 0.1% and a mutation detectable before transplant.",
+   "decision_rules": [
+    "Perform BCR::ABL1 TKD mutation testing when relapse occurs after allogeneic stem cell transplant under these conditions.",
+    "Use the mutation findings to inform clinical treatment decisions; the document does not specify a post-transplant relapse regimen."
+   ],
+   "recommended_regimens": [],
+   "alternative_regimens": [],
+   "not_recommended": [],
+   "response_assessment": [
+    {
+     "timepoint": "After allogeneic stem cell transplant",
+     "method": "Sequential molecular monitoring of BCR::ABL1.",
+     "interpretation": "Molecular testing can identify early relapse."
+    },
+    {
+     "timepoint": "At relapse with BCR::ABL1IS ≥ 0.1%",
+     "method": "BCR::ABL1 TKD mutation analysis if a mutation was detectable before transplant.",
+     "interpretation": "The result may support subsequent treatment selection."
+    }
+   ],
+   "supportive_care": [],
+   "special_considerations": null,
+   "condition_ref": "cond_01"
+  }
+ ],
+ "artifacts": [
+  {
+   "artifact_id": "art_01",
+   "type": "table",
+   "title": "Table 1. Laboratory investigations for establishing CML diagnosis",
+   "source_heading": "DIAGNOSTIC WORK UP AND PRE-TREATMENT TESTS",
+   "data": {
+    "columns": [
+     null,
+     "ROUTINE DIAGNOSTIC WORKUP",
+     "EXPERIMENTAL/CLINICAL TRIALS"
+    ],
+    "rows": [
+     [
+      "Interphase FISH",
+      "Recommended for initial screening. Advantages: detects BCR::ABL1 rearrangements regardless of breakpoint position; testing generally uses PB. It can serve as the initial BCR::ABL1 screen or resolve discrepancies between cytogenetics and RT-PCR. Limitations: neither ACAs nor transcript identity are established, so positive findings require subsequent cytogenetics and RT-PCR.",
+      "Acceptable for initial screening"
+     ],
+     [
+      "Qualitative RT-PCR",
+      "Recommended for initial screening. Strongly recommended for determining BCR::ABL1 transcript type in all confirmed CML patients. Mandatory to detect atypical BCR::ABL1 variants. Advantages: the only routine method that establishes the precise BCR::ABL1 transcript; generally uses PB. Limitations: commercial tests do not cover most atypical variants, although such coverage is essential when this is the primary screen. Sequence verification may be necessary. ACAs cannot be identified, requiring cytogenetics after a positive result. Nested RT-PCR should generally be avoided because of contamination and artefact risks.",
+      "Mandatory"
+     ],
+     [
+      "Cytogenetics",
+      "Mandatory for all CML cases. Advantages: the only routine investigation identifying prognostically relevant ACAs. PB is often sufficient, although BM may be necessary. Testing may follow an initial FISH or RT-PCR screen. Metaphase FISH can help characterize variant translocations. Limitations: up to 5% of CML patients have a normal karyotype, making cytogenetics unsuitable as the sole initial screening method. Positive findings require RT-PCR to establish the BCR::ABL1 transcript.",
+      "Mandatory"
+     ],
+     [
+      "Quantitative RT-qPCR",
+      "Not generally recommended. Advantages: a pretreatment measurement may add prognostic information by establishing a baseline for early response kinetics. Following identification by FISH or cytogenetics, it may help select patients requiring atypical BCR::ABL1 variant investigation by exclusion. Limitation: early response kinetic assessment is not standardized.",
+      "Strongly recommended. GUSB or BCR are recommended over ABL1 as reference genes when assessing early response kinetics within the first 1-3 months."
+     ],
+     [
+      "NGS panel for myeloid and lymphoid genes",
+      "Not recommended for CP. Suggested for de novo BP. Advantages: may add prognostic information and reveal treatment targets. Limitation: clinical actionability remains very limited, including in BC.",
+      "Strongly recommended for CP and de novo BP. ASXL1 mutations have been linked to adverse prognosis in some settings, but their actionability requires further investigation."
+     ],
+     [
+      "BCR::ABL1 TKD mutations",
+      "Not recommended for either CP or de novo BP. Detectable mutations are very unlikely before TKI exposure.",
+      "Not generally recommended (but should be considered)"
+     ]
+    ]
+   },
+   "description": "FISH and qualitative RT-PCR are alternative initial screening approaches for identifying CML. RNAseq may be preferable to qualitative RT-PCR for atypical variant detection, but availability is limited. Recommendations in the experimental/clinical trial column depend on trial objectives and design.",
+   "summary": "Compares diagnostic laboratory tests for routine care and experimental or clinical trial settings, including their recommendation categories, capabilities and limitations.",
+   "clinical_relevance": "Supports complementary testing to confirm CML, identify ACAs and establish the transcript required for subsequent molecular monitoring, while distinguishing routine requirements from investigational testing."
+  },
+  {
+   "artifact_id": "art_02",
+   "type": "flowchart",
+   "title": "Figure 3. Alternative biological routes to CML",
+   "source_heading": "Technical aspects of NGS",
+   "data": null,
+   "description": "Step 1: One route begins when a normal hematopoietic stem cell acquires BCR::ABL1, producing CP CML. Step 2: Further mutations and epigenetic alterations can block differentiation and lead to BP. TP53, RUNX1, ASXL1 and MECOM are associated with myeloid BP, whereas IKZF1 and CDKN2A/B are associated with lymphoid BP. Step 3: In an alternative route, BCR::ABL1 arises against a background of CH, either within a CH subclone or independently of that clone; examples of CH-associated genes are DNMT3A, TET2, ASXL1 and JAK2. Step 4: Mutations predating BCR::ABL1 can remain detectable during remission on TKI therapy. By contrast, additional pretreatment mutations in the first route become undetectable during remission. Step 5: A proposed branch allows the CH clone, which may also acquire ACAs, to evolve into a BCR::ABL1-negative myeloid neoplasm such as MPN or MDS.",
+   "summary": "Illustrates CML arising either directly from BCR::ABL1 acquisition or in association with pre-existing CH, and shows subsequent routes to disease progression.",
+   "clinical_relevance": "Helps explain why some mutations persist despite effective CML suppression and why a detectable variant during remission may reflect CH rather than residual CML."
+  },
+  {
+   "artifact_id": "art_03",
+   "type": "table",
+   "title": "Table 2. Laboratory investigations during CML treatment",
+   "source_heading": "MOLECULAR MONITORING OF MEASURABLE RESIDUAL DISEASE",
+   "data": {
+    "columns": [
+     null,
+     "ROUTINE INVESTIGATIONS ON THERAPY",
+     "EXPERIMENTAL/CLINICAL TRIALS"
+    ],
+    "rows": [
+     [
+      "Interphase FISH",
+      "Not recommended. It may help assess response when quality-controlled RT-qPCR is unavailable, including for atypical BCR::ABL1 fusions. It cannot establish MMR or DMR.",
+      "Not recommended"
+     ],
+     [
+      "Qualitative RT-PCR",
+      "Not recommended. Its usefulness for assessing treatment response is very limited.",
+      "Not recommended"
+     ],
+     [
+      "Cytogenetics",
+      "Suggested at overt hematological relapse, failure according to ELN, or suspected/overt disease progression. Considered in cases in remission but abnormal blood counts. It is the only method that identifies prognostically relevant ACAs acquired during disease and chromosome abnormalities in Ph-negative cells.",
+      "Should be considered"
+     ],
+     [
+      "Quantitative RT-qPCR or RT-dPCR",
+      "Mandatory for routine molecular monitoring. These are the only methods that quantify disease throughout the response range specified by ELN and other clinical recommendations, including DMR.",
+      "Mandatory"
+     ],
+     [
+      "NGS panel for myeloid and lymphoid genes",
+      "Suggested at overt hematological relapse and suspected or overt disease progression. It may support confirmation of progression and occasionally reveal therapeutic targets.",
+      "Recommended. Analysis during remission can help distinguish whether variants identified before treatment are somatic, germline or associated with clonal hematopoiesis."
+     ],
+     [
+      "BCR::ABL1 TKD mutations",
+      "Strongly recommended in cases who fail to reach defined ELN milestones or loss of MMR on TKI therapy. Results frequently guide subsequent treatment.",
+      "Strongly recommended"
+     ]
+    ]
+   },
+   "description": null,
+   "summary": "Sets out recommended monitoring and relapse investigations during treatment, with separate categories for routine practice and experimental or clinical trial use.",
+   "clinical_relevance": "Distinguishes mandatory quantitative molecular monitoring from additional investigations used to evaluate inadequate response, relapse, progression and potentially actionable resistance."
+  },
+  {
+   "artifact_id": "art_04",
+   "type": "flowchart",
+   "title": "Figure 4. Converting BCR::ABL1 measurements to the International Scale",
+   "source_heading": "The International Scale for BCR::ABL1 measurement",
+   "data": null,
+   "description": "Step 1: Measure BCR::ABL1 relative to ABL1, BCR or GUSB using RT-qPCR or RT-dPCR; local methods may use different primers, probes and platforms. Step 2: For a local assay, multiply the measured ratio by the laboratory-specific conversion factor (CF) to obtain the IS result. Alternatively, use a validated, calibrated kit or system that directly reports IS values. Step 3: Express results as percentages and/or molecular response levels relative to the IRIS standardized baseline: MR1 corresponds to 10%, MR2 to 1%, MR3/MMR to 0.1%, MR4 to 0.01% and MR5 to 0.001%. The figure identifies the deep molecular response range.",
+   "summary": "Shows how local molecular measurements or calibrated commercial systems produce results on the IS and relates percentage values to molecular response levels.",
+   "clinical_relevance": "Provides the common reporting framework needed to interpret molecular response across laboratories and apply response thresholds consistently."
+  },
+  {
+   "artifact_id": "art_05",
+   "type": "table",
+   "title": "Table 3. Reference transcript requirements for deep molecular response assessment",
+   "source_heading": "The International Scale for BCR::ABL1 measurement",
+   "data": {
+    "columns": [
+     null,
+     "MR4",
+     "MR4.5",
+     "MR5"
+    ],
+    "rows": [
+     [
+      "Minimum combined reference transcript count, whether BCR::ABL1 is detected or undetected",
+      "10,000 ABL1; 24,000 GUSB",
+      "32,000 ABL1; 77,000 GUSB",
+      "100,000 ABL1; 240,000 GUSB"
+     ],
+     [
+      "BCR::ABL1IS threshold in positive samples",
+      "≤0.01%",
+      "≤0.0032%",
+      "≤0.001%"
+     ]
+    ]
+   },
+   "description": "Reference transcript counts must refer to the same cDNA volume examined for BCR::ABL1. Each individual replicate must contain at least 10,000 ABL1 or 24,000 GUSB transcripts; corresponding BCR requirements have not been established. Positive-sample thresholds apply only when the minimum reference transcript requirements in the preceding row are satisfied.",
+   "summary": "Defines the reference transcript counts and positive-sample BCR::ABL1IS thresholds required to assign MR4, MR4.5 and MR5.",
+   "clinical_relevance": "Prevents assignment of DMR from inadequately sensitive samples and enables appropriate interpretation of both detectable and undetectable BCR::ABL1 results."
+  },
+  {
+   "artifact_id": "art_06",
+   "type": "algorithm",
+   "title": "Figure 6. Timing BCR::ABL1 TKD mutation testing according to molecular response",
+   "source_heading": "BCR::ABL1 MUTATIONS AND MECHANISMS OF RESISTANCE TO TKIS",
+   "data": null,
+   "description": "Step 1: At 3 months, assess whether BCR::ABL1IS is ≤ 10%; failure to reach the threshold leads to consideration of BCR::ABL1 TKD mutation testing, while achievement leads to the next scheduled assessment. Step 2: At 6 months, assess whether BCR::ABL1IS is ≤ 1%; if this has not been achieved, consider TKD mutation testing. If achieved, TKD testing is not required and reassessment proceeds at 12 months. Step 3: At 12 months, assess whether BCR::ABL1IS is ≤ 0.1%; failure to reach the threshold leads to consideration of TKD mutation testing. Step 4: At any time, use the ≤ 0.1% BCR::ABL1IS threshold to assess the need for testing. TKD mutation testing is generally not recommended when BCR::ABL1IS is ≤ 0.1%, partly because detection sensitivity is low and amplification of the large BCR::ABL1-specific fragment may be difficult.",
+   "summary": "Uses time-dependent BCR::ABL1IS response thresholds to identify patients who should be considered for TKD mutation analysis.",
+   "clinical_relevance": "Links molecular monitoring to resistance investigation while avoiding testing at disease levels where analytical sensitivity and amplification may be inadequate."
+  },
+  {
+   "artifact_id": "art_07",
+   "type": "table",
+   "title": "Table 4. Mutations associated with resistance to 2G TKIs, ponatinib and asciminib",
+   "source_heading": "How to perform BCR::ABL1 TKD mutation testing",
+   "data": {
+    "columns": [
+     "Resistance-associated treatment",
+     "Mutations"
+    ],
+    "rows": [
+     [
+      "dasatinib",
+      "V299L, T315I/A, F317L/V/I/C"
+     ],
+     [
+      "nilotinib",
+      "Y253H, E255K/V, T315I, F359V/I/C"
+     ],
+     [
+      "bosutinib",
+      "E255K, V299L, T315I"
+     ],
+     [
+      "ponatinib",
+      "T315M/L"
+     ],
+     [
+      "asciminib",
+      "G109D, Y115N, M244V, V289I, A337V/T, E355G, F359V, E462K, G463D/S, P465S, V468F, S501R, I502L"
+     ]
+    ]
+   },
+   "description": "Compound mutations occurring in cis on the same BCR::ABL1 molecule may have resistance profiles unlike those of the individual mutations occurring in trans in separate clones. Clinical evidence complementing in vitro IC50 predictions is sparse, preventing precise guidance. The great majority of compound mutations are likely to resist imatinib and 2G TKIs. T315I-containing compound mutations have been reported in patients resistant to ponatinib and in patients resistant to asciminib. The asciminib list is provisional and includes mutations inside and outside the TKD selected in published trials among patients previously exposed to multiple TKIs; additional evidence is needed to establish a more definitive list.",
+   "summary": "Lists mutations repeatedly associated with resistance to individual TKIs and provides important qualifications for compound mutations and asciminib.",
+   "clinical_relevance": "Helps exclude TKIs unlikely to be effective against a detected mutation while preserving uncertainty about compound mutations and the evolving asciminib resistance spectrum."
+  },
+  {
+   "artifact_id": "art_08",
+   "type": "flowchart",
+   "title": "Figure 7. Amplification and sequencing workflows for BCR::ABL1 TKD analysis",
+   "source_heading": "How to perform BCR::ABL1 TKD mutation testing",
+   "data": null,
+   "description": "Step 1: Reverse-transcribe RNA into cDNA. Step 2: Amplify the fusion using a forward primer in BCR near the breakpoint, generally exon 12 or 13 to cover both e13- and e14- transcript variants, and a reverse primer in ABL1 immediately downstream of the TKD-encoding sequence, generally exon 10. Step 3: One branch fragments and indexes this first amplicon before NGS. The alternative branch uses a second amplification with internal primer pairs to generate fragments of suitable length for Sanger sequencing or NGS.",
+   "summary": "Outlines commonly used laboratory workflows for selectively amplifying and sequencing the BCR::ABL1 TKD by Sanger sequencing or NGS.",
+   "clinical_relevance": "Shows how mutation analysis targets the fusion transcript and how the amplified material can enter different sequencing workflows."
+  }
+ ],
+ "special_populations": [
+  {
+   "population": "Patients expressing atypical BCR::ABL1 fusions",
+   "considerations": "Atypical BCR::ABL1 fusions occur in around 2% of CML patients and must be identified before treatment so that subsequent molecular monitoring is appropriate. Their prognostic importance is generally unestablished; reports of poorer outcomes with e1a2 are inconsistent. A diagnosis involving p190 or another rare variant requires expression of the atypical isoform consistent with the pretreatment disease burden, rather than low-level expression attributable to alternative splicing. Standard RT-qPCR or RT-dPCR assays may miss atypical fusions or detect them inefficiently, falsely suggesting a very good response. Monitoring requires bespoke, validated RT-qPCR or RT-dPCR assays, preferably in a suitably qualified reference laboratory using GUSB as the reference gene. Results should describe individual molecular responses relative to pretreatment expression, not the International Scale; standard time-dependent molecular milestones and treatment-discontinuation criteria therefore cannot be applied. FISH may help when suitable molecular assays are unavailable, but its sensitivity is insufficient to guide treatment cessation.",
+   "treatment_modifications": "BCR::ABL1 transcript type should not determine treatment selection. Although ELN 2020 restricted consideration of TKI discontinuation to standard e13a2 and/or e14a2 cases, this document suggests that patients with atypical variants might also be considered if molecularly undetectable disease persists for >2 years with a ≥4 log reduction from baseline, alongside other clinical requirements. The assay must be validated for low disease burdens, and evaluable samples must contain ≥10,000 ABL1 and/or ≥24,000 GUSB transcripts, ideally ≥32,000 ABL1 and/or ≥77,000 GUSB transcripts. Frequent molecular monitoring after cessation is essential.",
+   "conditions": [
+    "chronic myeloid leukemia"
+   ],
+   "condition_refs": [
+    "cond_01"
+   ]
+  }
+ ],
+ "keywords": {
+  "from_document": []
+ },
+ "recommendations": [
+  {
+   "rec_id": "rec_01",
+   "statement": "Tests used to guide clinical management should be performed in appropriately accredited laboratories, for example to ISO15189.2022, and fully validated before clinical implementation.",
+   "context": "Laboratory testing that informs patient management.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "General laboratory recommendations",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_02",
+   "statement": "Laboratories performing these tests should take part in suitable external quality assurance (EQA) programmes.",
+   "context": null,
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": null,
+   "source_heading": "General laboratory recommendations",
+   "condition_ref": null
+  },
+  {
+   "rec_id": "rec_03",
+   "statement": "Confirm CML in every case using cytogenetics together with FISH and/or RT-PCR. Recognise the limitations of each method when used alone and describe them in clinical reports when appropriate.",
+   "context": "Initial diagnostic confirmation.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Each individual diagnostic method has limitations when used without complementary testing.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "DIAGNOSTIC WORK UP AND PRE-TREATMENT TESTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_04",
+   "statement": "Include assessment for ACAs in cytogenetic testing at diagnosis.",
+   "context": "Pretreatment diagnostic workup.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Cytogenetics can identify ACAs with prognostic relevance.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "DIAGNOSTIC WORK UP AND PRE-TREATMENT TESTS — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_05",
+   "statement": "Establish the BCR::ABL1 mRNA transcript type before treatment in every confirmed CML case, using qualitative RT-PCR to define the transcript.",
+   "context": "Pretreatment testing; Table 1 classifies qualitative RT-PCR for transcript identification.",
+   "strength": "Strongly recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Transcript identification enables appropriate subsequent molecular monitoring.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "DIAGNOSTIC WORK UP AND PRE-TREATMENT TESTS — Recommendations; Table 1",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_06",
+   "statement": "Exclude a rare BCR::ABL1 variant. When testing for rare variants is unavailable, the diagnostic report should explain that BCR::ABL1 may still be present and that additional testing at a suitable reference laboratory should be undertaken.",
+   "context": "Diagnostic investigation for atypical BCR::ABL1 fusions; Table 1 classifies qualitative RT-PCR detection of atypical variants.",
+   "strength": "Mandatory",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Failure to recognise an atypical fusion can compromise diagnosis and subsequent monitoring.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "DIAGNOSTIC WORK UP AND PRE-TREATMENT TESTS — Recommendations; Table 1",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_07",
+   "statement": "Do not use pretreatment gene panel testing, including ASXL1 mutation screening, as a routine requirement for clinical management; undertake it in investigational studies.",
+   "context": "Pretreatment genomic assessment in CP.",
+   "strength": "Not recommended for CP",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "The clinical actionability of ASXL1 and other additional gene mutations has not been established.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Genomics and additional genetic abnormalities — Recommendations; Table 1",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_08",
+   "statement": "Perform NGS panel testing in patients presenting in BP or progressing to BP to look for treatment targets beyond BCR::ABL1.",
+   "context": "Table 1 describes testing at de novo BP as suggested.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Additional genomic findings may occasionally reveal potentially targetable abnormalities.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Genomics and additional genetic abnormalities — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_09",
+   "statement": "Use ABL1, BCR or GUSB as internal reference genes for CML MRD testing. RT-dPCR is an acceptable substitute for RT-qPCR and may have technical advantages when measuring very low disease levels.",
+   "context": "Molecular monitoring of treatment response.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Reference gene measurements support sample quality assessment and interpretation of molecularly undetectable disease.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "MOLECULAR MONITORING OF MEASURABLE RESIDUAL DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_10",
+   "statement": "Report RT-qPCR or RT-dPCR MRD measurements on the International Scale for BCR::ABL1 in patients expressing e13a2/e14a2 BCR::ABL1.",
+   "context": "Monitoring of patients with standard BCR::ABL1 transcripts.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "MOLECULAR MONITORING OF MEASURABLE RESIDUAL DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_11",
+   "statement": "For deep molecular response assessment, optimise assays to achieve a limit of detection of MR4.5 or better in clinical samples while preserving an appropriate limit of blank.",
+   "context": "Assay performance for DMR assessment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Background false-positive results can impair reliable assessment of deep molecular response.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "MOLECULAR MONITORING OF MEASURABLE RESIDUAL DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_12",
+   "statement": "Maintain ongoing internal quality control to assess assay stability over time.",
+   "context": "Molecular monitoring assays.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Internal quality control detects assay drift and variability.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "MOLECULAR MONITORING OF MEASURABLE RESIDUAL DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_13",
+   "statement": "Monitor patients with atypical BCR::ABL1 fusions using individually tailored, validated RT-qPCR or RT-dPCR assays, and express results as individual molecular responses relative to pretreatment levels.",
+   "context": "MRD monitoring of atypical BCR::ABL1 transcripts.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Standard assays may fail to detect atypical fusions or detect them inefficiently; these results cannot be expressed on the IS.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "MOLECULAR MONITORING OF MEASURABLE RESIDUAL DISEASE — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_14",
+   "statement": "Do not routinely use FISH to monitor response. It may be useful when quality-controlled molecular monitoring is unavailable, including when molecular assays for atypical BCR::ABL1 fusions are inaccessible.",
+   "context": "Routine investigations during treatment.",
+   "strength": "Not recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "FISH has substantially lower sensitivity than molecular monitoring and cannot establish MMR or DMR.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "MOLECULAR MONITORING OF MEASURABLE RESIDUAL DISEASE — Recommendations; Table 2",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_15",
+   "statement": "Use targeted NGS for BCR::ABL1 TKD mutation testing whenever it is available or accessible, provided that the assay is reliable and validated.",
+   "context": "Selection of a mutation testing method.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "NGS can detect emerging resistant mutations at levels below the detection threshold of Sanger sequencing.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "How to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_16",
+   "statement": "Restrict mutation screening to cases with BCR::ABL1 mRNA levels ≥0.1% IS in the setting of ELN-defined failure or warning.",
+   "context": "Eligibility for BCR::ABL1 TKD mutation screening.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "How to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_17",
+   "statement": "Use RNA from peripheral blood or bone marrow leukocytes for mutation testing; genomic DNA analysis is not recommended for routine use.",
+   "context": "Input material for BCR::ABL1 TKD mutation testing.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "RNA-derived cDNA permits specific amplification and analysis of BCR::ABL1 fusion transcripts, whereas genomic DNA also includes unrearranged ABL1 alleles.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "How to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_18",
+   "statement": "Consider digital PCR as an initial screen for specific mutations of interest when a TKI change is needed, particularly if a rapid change is required.",
+   "context": "Targeted testing for actionable resistance mutations.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Optimised RT-dPCR can provide rapid and sensitive detection, but is restricted to predefined variants.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "How to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_19",
+   "statement": "Sanger sequencing remains an acceptable method when NGS is unavailable or inaccessible and should not be regarded as inappropriate patient management.",
+   "context": "Alternative method for BCR::ABL1 TKD mutation testing.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "The clinical utility of Sanger sequencing for mutation detection is well established.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "How to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_20",
+   "statement": "For broad, untargeted mutation screening relevant to 1st, 2nd and 3rd generation TKIs, cover at least the sequence encoding the TKD, residues 232 to 516. In asciminib-resistant patients, extend coverage to relevant regions beyond the TKD.",
+   "context": "Minimum mutation screening coverage.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Mutations associated with asciminib resistance can occur outside the TKD.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "How to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_21",
+   "statement": "Perform BCR::ABL1 TKD mutation testing for failure or warning during 1st or 2nd line TKI therapy, as defined by the current ELN clinical recommendations.",
+   "context": "Table 2 also strongly recommends testing when defined ELN milestones are not reached or MMR is lost during TKI therapy.",
+   "strength": "Strongly recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Mutation findings can guide subsequent treatment selection.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "When to perform BCR::ABL1 TKD mutation testing — Recommendations; Table 2",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_22",
+   "statement": "Perform BCR::ABL1 TKD mutation testing at relapse after allogeneic stem cell transplant when BCR::ABL1IS ≥ 0.1% and a mutation was detectable before transplantation.",
+   "context": "Relapse following allogeneic stem cell transplant.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "When to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_23",
+   "statement": "Do not perform BCR::ABL1 TKD mutation testing at diagnosis before TKI treatment, whether the patient presents in CP or de novo BP.",
+   "context": "Routine pretreatment investigation.",
+   "strength": "Not recommended for either CP or de novo BP",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Mutations are very unlikely to be detectable before TKI exposure.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "When to perform BCR::ABL1 TKD mutation testing — Recommendations; Table 1",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_24",
+   "statement": "Do not routinely perform BCR::ABL1 TKD mutation testing for failure after TFR. Testing is indicated if MMR has not been achieved within 3–6 months after restarting TKI therapy.",
+   "context": "Molecular relapse following a treatment discontinuation attempt.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Patients relapsing after treatment discontinuation generally respond to their previous TKI.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "When to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_25",
+   "statement": "Do not perform BCR::ABL1 TKD mutation testing in patients with BCR::ABL1IS < 0.1%.",
+   "context": "Low molecular disease burden.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Detection sensitivity is low at these disease levels, and amplification of the fragment needed for fusion-specific mutation analysis may be difficult.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "When to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_26",
+   "statement": "During third-line TKI therapy or later, consider BCR::ABL1 TKD mutation testing if response has not improved after 3–6 months. Testing is indicated if response deteriorates, for example with a ≥5-fold increase of BCR::ABL1IS accompanied by loss of MR3.",
+   "context": "Third-line and subsequent TKI treatment.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "When to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_27",
+   "statement": "Sequential testing after a positive BCR::ABL1 TKD result may help assess low-level mutations of uncertain or doubtful clinical significance. Obtain another sample after 1–3 months, according to response depth and kinetics.",
+   "context": "Follow-up of low-level mutations with unclear significance.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "When to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_28",
+   "statement": "Sequential mutation testing after a positive result may also be useful when standard BCR::ABL1 transcript monitoring shows no improvement after a TKI change.",
+   "context": "Persistent inadequate response following a TKI switch.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "When to perform BCR::ABL1 TKD mutation testing — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_29",
+   "statement": "Consider an immediate treatment change when a mutation known to confer resistance to the current TKI is detected by Sanger sequencing or in ≥15% of transcripts by NGS or dPCR.",
+   "context": "Action on a clinically relevant positive mutation result.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "How to use BCR::ABL1 TKD mutation results — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_30",
+   "statement": "For mutations found in <15% of transcripts by NGS or digital PCR, consider changing treatment if the mutation confers resistance to the current TKI and an immediate switch is preferable to observation, such as with persistently rising BCR::ABL1IS or suspected/overt progression.",
+   "context": "Low-level mutations with recognised resistance to the ongoing TKI.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "How to use BCR::ABL1 TKD mutation results — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_31",
+   "statement": "Confirm mutations found in <15% of transcripts on an independent sample when they are not recognised as recurrent in CML. Mutations with previously unreported clinical relevance should not prompt an immediate treatment change unless the clinician judges the risks of continuing the current TKI to substantially exceed its benefits, for example in a warning response.",
+   "context": "Low-level non-recurrent mutations and variants of unknown clinical relevance.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Low-level findings may represent minor subclones without a selective advantage or technical artefacts rather than resistance-driving mutations.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "How to use BCR::ABL1 TKD mutation results — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_32",
+   "statement": "Do not report the ‘35ins’ variant as a mutation conferring TKI resistance.",
+   "context": "Interpretation of BCR::ABL1 mutation testing.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Functional investigation demonstrated that its truncated protein lacks kinase activity and oncogenic properties.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "How to use BCR::ABL1 TKD mutation results — Recommendations",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_33",
+   "statement": "Use interphase FISH as an initial diagnostic screening option; FISH and qualitative RT-PCR may serve as alternative initial screening approaches. Follow a positive FISH result with cytogenetics and RT-PCR.",
+   "context": "Routine diagnostic workup.",
+   "strength": "Recommended for initial screening",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "FISH detects BCR::ABL1 rearrangements irrespective of breakpoint but does not identify ACAs or the transcript type.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_34",
+   "statement": "Interphase FISH is an acceptable initial screening method in experimental studies or clinical trials.",
+   "context": "Application depends on trial design and objectives.",
+   "strength": "Acceptable for initial screening",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_35",
+   "statement": "Use qualitative RT-PCR as an initial diagnostic screening option, ensuring that atypical variants are covered when it is the primary screen. Follow positive findings with cytogenetics; sequence confirmation may be needed.",
+   "context": "Routine diagnostic workup. RNAseq may be a better alternative for transcript identification but is not widely available.",
+   "strength": "Recommended for initial screening",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Qualitative RT-PCR identifies the precise transcript but cannot identify ACAs, and commercial tests do not cover most atypical BCR::ABL1 variants.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_36",
+   "statement": "Generally avoid nested RT-PCR in the diagnostic workup.",
+   "context": "Qualitative RT-PCR testing at diagnosis.",
+   "strength": null,
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Nested RT-PCR carries risks of artefacts and contamination.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_37",
+   "statement": "Include qualitative RT-PCR in the diagnostic workup for experimental studies or clinical trials.",
+   "context": "Application depends on trial design and objectives.",
+   "strength": "Mandatory",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_38",
+   "statement": "Perform cytogenetic analysis in every CML case, including in experimental studies or clinical trials. It may follow initial FISH or RT-PCR screening, but should not be the sole initial screening test. Follow positive cytogenetic results with RT-PCR to identify the BCR::ABL1 transcript.",
+   "context": "Routine and experimental diagnostic workup; trial application depends on design and objectives.",
+   "strength": "Mandatory",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Cytogenetics is the only routine method that detects prognostically important ACAs, but up to 5% of CML patients have a normal karyotype.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_39",
+   "statement": "Do not generally include pretreatment quantitative RT-qPCR as a routine diagnostic requirement. It may supply a baseline for early response kinetics or help identify patients requiring investigation for atypical BCR::ABL1 variants after FISH or cytogenetic identification.",
+   "context": "Routine diagnostic workup.",
+   "strength": "Not generally recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "The approach to assessing early response kinetics is not standardised.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_40",
+   "statement": "Include pretreatment quantitative RT-qPCR in experimental studies or clinical trials; prefer GUSB or BCR over ABL1 as reference genes when evaluating early response kinetics within the first 1-3 months.",
+   "context": "Application depends on trial design and objectives.",
+   "strength": "Strongly recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_41",
+   "statement": "Consider an NGS panel covering myeloid and lymphoid genes at de novo BP.",
+   "context": "Routine diagnostic workup; the dedicated genomic recommendations also recommend panel analysis for patients presenting in or progressing to BP.",
+   "strength": "Suggested for de novo BP",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Testing may add prognostic information or identify therapeutic targets, although clinical actionability is very limited.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_42",
+   "statement": "Include an NGS panel covering myeloid and lymphoid genes for CP and de novo BP in experimental studies or clinical trials.",
+   "context": "Application depends on trial design and objectives.",
+   "strength": "Strongly recommended for CP and de novo BP",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "ASXL1 mutations have been linked to adverse prognosis in some settings, but their actionability requires further study.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_43",
+   "statement": "Pretreatment BCR::ABL1 TKD mutation testing is not generally recommended in experimental studies or clinical trials, although it should be considered.",
+   "context": "Application depends on trial design and objectives.",
+   "strength": "Not generally recommended (but should be considered)",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Mutations are very unlikely to be detected before TKI therapy.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 1. Recommended tests for diagnostic workup of CML patients",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_44",
+   "statement": "Do not use interphase FISH as the monitoring method in experimental studies or clinical trials.",
+   "context": "Investigations during treatment.",
+   "strength": "Not recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "FISH cannot establish MMR or DMR.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_45",
+   "statement": "Qualitative RT-PCR is not recommended for routine treatment-response monitoring or for monitoring in experimental studies or clinical trials.",
+   "context": "Investigations during treatment.",
+   "strength": "Not recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Qualitative RT-PCR has very limited value for monitoring treatment response.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_46",
+   "statement": "Use cytogenetics when there is overt hematological relapse, ELN-defined failure, or suspected/overt disease progression.",
+   "context": "Routine investigations during treatment.",
+   "strength": "Suggested",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Cytogenetics detects prognostically significant acquired ACAs and chromosome abnormalities in Ph-negative cells.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_47",
+   "statement": "Consider cytogenetic testing in patients who remain in remission but have abnormal blood counts.",
+   "context": "Routine investigations during treatment.",
+   "strength": "Considered",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Cytogenetics can detect chromosome abnormalities in Ph-negative cells as well as acquired ACAs.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_48",
+   "statement": "Consider cytogenetic investigations during treatment in experimental studies or clinical trials.",
+   "context": "Experimental or clinical trial investigations.",
+   "strength": "Should be considered",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_49",
+   "statement": "Use quantitative RT-qPCR or RT-dPCR for routine molecular monitoring.",
+   "context": "Treatment-response monitoring.",
+   "strength": "Mandatory for routine molecular monitoring",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "These methods quantify disease across the response range specified by ELN and other clinical recommendations, including DMR.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_50",
+   "statement": "Include quantitative RT-qPCR or RT-dPCR monitoring in experimental studies or clinical trials.",
+   "context": "Investigations during treatment.",
+   "strength": "Mandatory",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_51",
+   "statement": "Consider an NGS panel covering myeloid and lymphoid genes at overt hematological relapse and suspected or overt disease progression.",
+   "context": "Routine investigations during treatment.",
+   "strength": "Suggested",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Panel testing may help confirm progression and occasionally reveal potential therapeutic targets.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_52",
+   "statement": "Include an NGS panel covering myeloid and lymphoid genes in experimental studies or clinical trials during treatment.",
+   "context": "Panel testing during remission can help establish whether pretreatment variants are somatic, germline or associated with clonal hematopoiesis.",
+   "strength": "Recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": null,
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment",
+   "condition_ref": "cond_01"
+  },
+  {
+   "rec_id": "rec_53",
+   "statement": "Include BCR::ABL1 TKD mutation testing among investigations during treatment in experimental studies or clinical trials.",
+   "context": "Experimental or clinical trial investigations.",
+   "strength": "Strongly recommended",
+   "evidence_level": null,
+   "grading_system": null,
+   "rationale": "Mutation results can inform subsequent treatment in many cases.",
+   "condition": "chronic myeloid leukemia",
+   "source_heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment",
+   "condition_ref": "cond_01"
+  }
+ ],
+ "conditions": [
+  {
+   "condition_id": "cond_01",
+   "name": "Chronic myeloid leukemia",
+   "synonyms": [
+    "CML"
+   ],
+   "description": "A BCR::ABL1-positive myeloid neoplasm driven primarily by a fusion protein with deregulated tyrosine kinase activity. The fusion usually results from the acquired reciprocal t(9;22)(q34;q11), which generates the Philadelphia (Ph) chromosome.",
+   "epidemiology": "At presentation, up to 85–90% of cases have a conventional t(9;22)(q34;q11), 5-10% have a variant translocation, and 1-5% have a cryptic BCR::ABL1 fusion. The e13a2 and e14a2 transcripts together account for 98% of cases, with e14a2 predominating; around 10% express both. Around 2% express atypical fusions. An international survey found e13a2 to be significantly more prevalent in males than females and less prevalent in elderly patients.",
+   "clinical_presentation": "Disease may be refractory at presentation or acquire secondary resistance during treatment. Poor response can accompany progression from CP to an aggressive, usually terminal acute leukemia designated BP, with myeloid, lymphoid or mixed phenotype.",
+   "subtypes": [
+    {
+     "name": "CP",
+     "distinguishing_features": "The chronic phase may contain high-risk clinical or cytogenetic features despite the availability of effective TKI treatment."
+    },
+    {
+     "name": "BP",
+     "distinguishing_features": "An aggressive acute leukemic phase that may be myeloid, lymphoid or mixed in phenotype."
+    },
+    {
+     "name": "atypical BCR::ABL1 fusions",
+     "distinguishing_features": "Uncommon fusion transcripts require specific identification and individually validated molecular monitoring."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Cytogenetics",
+     "purpose": "Confirm the chromosome rearrangement and detect prognostically relevant ACAs.",
+     "when_indicated": "Mandatory at diagnosis in all cases, together with FISH and/or RT-PCR; suggested at overt hematological relapse, ELN-defined failure, or suspected/overt progression, and considered during remission with abnormal blood counts.",
+     "interpretation": "Analyse a minimum of 20 metaphases, ideally 25. Most patients have ≥95% Ph-positive cells at diagnosis. Bone marrow aspirate is preferred and can also support morphological phase assessment. Peripheral blood may yield a diagnostic karyotype, but follow-up cytogenetics requires bone marrow. A normal karyotype does not exclude CML because cryptic BCR::ABL1 rearrangements are not visible. Report findings using the current International System for Human Cytogenomic Nomenclature (ISCN) and recommended fusion-gene nomenclature."
+    },
+    {
+     "test": "Morphological analysis",
+     "purpose": "Establish disease phase.",
+     "when_indicated": "At diagnosis, using the bone marrow aspirate also obtained for cytogenetics.",
+     "interpretation": null
+    },
+    {
+     "test": "Interphase FISH",
+     "purpose": "Screen for BCR::ABL1 and investigate discrepancies between cytogenetics and RT-PCR.",
+     "when_indicated": "Recommended as an initial screening option, usually on peripheral blood leukocytes.",
+     "interpretation": "Detects essentially all BCR::ABL1 rearrangements regardless of breakpoint, but neither ACAs nor transcript type. Positive findings require cytogenetics and RT-PCR. Exceptionally rare FISH-negative, BCR::ABL1-positive disease has been described."
+    },
+    {
+     "test": "Metaphase FISH",
+     "purpose": "Verify the presence and chromosomal location of BCR::ABL1.",
+     "when_indicated": "May assist investigation of variant translocations or cryptic rearrangements.",
+     "interpretation": null
+    },
+    {
+     "test": "Qualitative RT-PCR",
+     "purpose": "Identify BCR::ABL1 and establish the exact transcript type before treatment.",
+     "when_indicated": "Recommended as an initial screening alternative to FISH; strongly recommended for transcript identification in confirmed disease and mandatory for detecting atypical variants within the routine diagnostic approach described.",
+     "interpretation": "Primary screening must cover typical and atypical fusions. Restricting testing to p210, or p210 plus p190, may misclassify up to 2% of genuine cases. A limited assay report must explain that CML is not definitively excluded and that reference-laboratory testing is required where appropriate. Nested RT-PCR should generally be avoided because of artefacts, contamination and amplification of clinically insignificant minor splice products."
+    },
+    {
+     "test": "Multiplex RT-PCR and sequence analysis",
+     "purpose": "Characterize atypical BCR::ABL1 transcripts.",
+     "when_indicated": "When routine assays do not identify the fusion or when a rare transcript is suspected.",
+     "interpretation": "Laboratory-developed assays may require sequence confirmation; most rare isoforms are not covered by CE-marked or FDA-approved systems."
+    },
+    {
+     "test": "Quantitative RT-qPCR",
+     "purpose": "Measure baseline BCR::ABL1 expression, help recognize atypical transcripts, and provide a baseline for research on early response kinetics.",
+     "when_indicated": "Not generally recommended as a routine diagnostic baseline investigation, but strongly recommended in experimental/clinical-trial settings according to study objectives.",
+     "interpretation": "Absent or unexpectedly low typical-transcript expression, for example <1% on the International Scale, warrants investigation for atypical fusions and may also indicate a coexisting BCR::ABL1-negative hematological neoplasm. Baseline measurements can aid interpretation after 3 months of treatment, but early response-kinetic methods are not standardized. GUSB or BCR is preferred over ABL1 for investigational kinetics within the first 1-3 months."
+    },
+    {
+     "test": "RT-qPCR or RT-dPCR",
+     "purpose": "Quantify MRD across the molecular response range, including DMR.",
+     "when_indicated": "Mandatory for routine molecular monitoring during treatment; also used to detect early relapse after stem cell transplantation.",
+     "interpretation": "Use ABL1, BCR or GUSB as reference genes. For e13a2/e14a2, report results on the International Scale relative to the IRIS standardized baseline, not the patient's pretreatment value. Include reference-gene transcript counts and measurement uncertainty. RT-dPCR is an acceptable alternative that may be advantageous at very low disease levels, but is not intrinsically more sensitive than RT-qPCR."
+    },
+    {
+     "test": "NGS panel for myeloid and lymphoid genes",
+     "purpose": "Investigate additional abnormalities and occasionally identify therapeutic targets.",
+     "when_indicated": "Pretreatment testing is not recommended for routine CP management but should be undertaken in investigational studies. Recommended for patients presenting in, or progressing to, BP; suggested at overt hematological relapse and suspected/overt progression.",
+     "interpretation": "Clinical actionability is limited. Standard targeted panels commonly have a 3–5% VAF LoD; error-corrected NGS can achieve LoD ≤0.5%, but detecting low-level mutations has no established clinical benefit in CML. Interpret variants alongside BCR::ABL1 burden because they may originate from CH or another disorder. Consider an irrelevant germline variant when VAF is close to 50% or 100%. Reports should include HGVS nomenclature, VAF, relevance and pathogenicity classification."
+    },
+    {
+     "test": "Whole exome sequencing (WES), whole genome sequencing (WGS), whole transcriptome sequencing (WTS) and targeted RNA sequencing",
+     "purpose": "Characterize somatic mutations, fusion genes and additional genomic abnormalities.",
+     "when_indicated": "Research investigations; RNAseq may provide an alternative to qualitative RT-PCR for transcript identification but is not widely available.",
+     "interpretation": "DNA-based and RNA-based genomic risk classification, gene-expression signatures, single cell genomics and long read WGS remain investigational rather than established routine risk tools."
+    },
+    {
+     "test": "BCR::ABL1 TKD mutation testing",
+     "purpose": "Identify actionable resistance mutations and support selection of subsequent TKI treatment.",
+     "when_indicated": "Indicated for ELN-defined failure or warning on 1st or 2nd line TKI treatment, and for relapse with BCR::ABL1IS ≥ 0.1% after allogeneic stem cell transplant when a mutation was detectable before transplant. Consider on third-line therapy and beyond if response has not improved after 3–6 months; indicated if response deteriorates, for example a ≥5-fold increase of BCR::ABL1IS with loss of MR3.",
+     "interpretation": "Not indicated before TKI exposure, at BCR::ABL1IS < 0.1%, or for loss of MMR after a TFR attempt unless MMR has not been regained within 3–6 months after restarting treatment. The formal screening recommendation uses BCR::ABL1 mRNA levels ≥0.1% IS; the practical algorithm states that testing is generally not recommended at ≤ 0.1% BCR::ABL1IS. At 6 months, failure to achieve ≤ 1% BCR::ABL1IS should prompt consideration of testing; if this level is achieved, reassess at 12 months."
+    },
+    {
+     "test": "Targeted NGS",
+     "purpose": "Perform broad BCR::ABL1 resistance-mutation screening.",
+     "when_indicated": "Recommended for TKD mutation testing when a reliable validated assay is available or accessible.",
+     "interpretation": "Use RNA from peripheral blood or bone marrow leukocytes, with cDNA-based analysis specific to the fusion rather than routine genomic DNA testing. Cover at least residues 232 to 516 for 1st, 2nd and 3rd generation TKIs, and extend coverage outside the TKD for asciminib resistance. Standard NGS has a 3–5% VAF LoD and error-corrected NGS ≤0.5%. Read length and PCR-mediated recombination limit assessment of compound mutations. Prefer a single amplification when possible."
+    },
+    {
+     "test": "Sanger sequencing",
+     "purpose": "Detect BCR::ABL1 resistance mutations when NGS cannot be used.",
+     "when_indicated": "Acceptable when NGS is unavailable or inaccessible.",
+     "interpretation": "The usual LoD is around 15–20% VAF, although around 10% may sometimes be detected depending on sequence quality and context. Its clinical utility is well established."
+    },
+    {
+     "test": "Digital PCR",
+     "purpose": "Rapidly screen for specific actionable resistance mutations.",
+     "when_indicated": "May be considered as a first-level test when a rapid TKI switch is needed and assays exist for the relevant mutations.",
+     "interpretation": "Testing is restricted to predefined sequence variants and cannot replace broad sequencing for a complete mutation profile. A described RT-dPCR approach covers 16 nucleotide substitutions linked to 2G TKI resistance."
+    },
+    {
+     "test": "Sequenom MassArray",
+     "purpose": "Screen a predefined panel of resistance mutations using primer extension and mass spectrometry.",
+     "when_indicated": "Described primarily as an approach more suitable for large research studies than routine diagnostics.",
+     "interpretation": "A published assay scans 31 mutations associated with imatinib and 2G TKI resistance."
+    },
+    {
+     "test": "Nanopore and PacBio sequencing",
+     "purpose": "Assess BCR::ABL1 TKD mutations using long reads.",
+     "when_indicated": "Reported emerging approaches.",
+     "interpretation": "Their eventual role relative to current routine methods remains uncertain."
+    },
+    {
+     "test": "Patient-specific DNA-based qPCR or dPCR",
+     "purpose": "Measure MRD using individually characterized genomic breakpoints.",
+     "when_indicated": "Investigational, including studies of TFR biology and prediction.",
+     "interpretation": "Requires patient-specific breakpoint characterization and assay validation; the document considers routine cost-effectiveness unlikely."
+    },
+    {
+     "test": "JAK2 V617F and other MPN driver mutations",
+     "purpose": "Investigate a possible coexisting MPN.",
+     "when_indicated": "Persistent thrombocytosis or other MPN-suggestive features during CML remission.",
+     "interpretation": "BCR::ABL1 and JAK2 V617F coexist significantly more often than expected by chance."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "BCR::ABL1",
+     "technique": "Cytogenetics, FISH and/or RT-PCR",
+     "clinical_significance": "Required to define CML in the appropriate clinical and laboratory context. Cases previously called BCR::ABL1-negative CML should instead be assigned to another myeloid neoplasm according to their findings."
+    },
+    {
+     "marker": "e13a2",
+     "technique": "RT-PCR, RT-qPCR or RT-dPCR",
+     "clinical_significance": "Also historically designated b2a2; encodes p210. Studies reported inferior molecular responses compared with e14a2, but amplification-efficiency differences explain part of this observation, and inferior clinical outcomes have not followed. Transcript type should not determine treatment."
+    },
+    {
+     "marker": "e14a2",
+     "technique": "RT-PCR, RT-qPCR or RT-dPCR",
+     "clinical_significance": "Also historically designated b3a2; encodes p210 and contains 25 additional amino acids relative to e13a2. Some studies associate it with greater TFR success, but the effect is not considered sufficient to alter management."
+    },
+    {
+     "marker": "ABL1::BCR",
+     "technique": null,
+     "clinical_significance": "The reciprocal fusion is expressed in approximately 70% of patients but is not considered a disease driver. Its absence is linked to breakpoint deletions on der9,t(9;22)(q34;q11); these were associated with poorer interferon-α outcomes, while TKIs largely overcome that adverse effect."
+    },
+    {
+     "marker": "BCR::ABL1 TKD mutations",
+     "technique": "Targeted NGS, Sanger sequencing or mutation-specific digital PCR",
+     "clinical_significance": "The clinically actionable resistance mechanism described is impaired inhibitor binding caused by secondary mutations. Findings must be interpreted with response kinetics, mutation abundance and available treatment alternatives. Use ABL1 isoform a numbering, with NP_005148.2, NM_005157.6 or ENST00000318560.6 as the stated reference versions; full HGVS notation and the familiar abbreviated protein notation should appear in reports."
+    },
+    {
+     "marker": "V299L, T315I/A, F317L/V/I/C",
+     "technique": "BCR::ABL1 mutation analysis",
+     "clinical_significance": "Consistently reported to confer resistance to dasatinib."
+    },
+    {
+     "marker": "Y253H, E255K/V, T315I, F359V/I/C",
+     "technique": "BCR::ABL1 mutation analysis",
+     "clinical_significance": "Consistently reported to confer resistance to nilotinib."
+    },
+    {
+     "marker": "E255K, V299L, T315I",
+     "technique": "BCR::ABL1 mutation analysis",
+     "clinical_significance": "Consistently reported to confer resistance to bosutinib."
+    },
+    {
+     "marker": "T315M/L",
+     "technique": "BCR::ABL1 mutation analysis",
+     "clinical_significance": "Reported to confer resistance to ponatinib."
+    },
+    {
+     "marker": "G109D, Y115N, M244V, V289I, A337V/T, E355G, F359V, E462K, G463D/S, P465S, V468F, S501R, I502L",
+     "technique": "BCR::ABL1 mutation analysis",
+     "clinical_significance": "A provisional list of variants selected in patients failing asciminib, including sites inside and outside the TKD. These patients had received multiple previous TKIs, so additional evidence is required."
+    },
+    {
+     "marker": "P223S",
+     "technique": "BCR::ABL1 mutation analysis extending outside the TKD",
+     "clinical_significance": "An example of an asciminib-resistance-associated mutation outside the TKD."
+    },
+    {
+     "marker": "compound mutations",
+     "technique": "NGS with adequate read length and control of PCR-mediated recombination",
+     "clinical_significance": "Two mutations in cis may have resistance profiles different from separate mutant clones. Many may resist 2G TKIs, and some containing T315I may resist ponatinib or asciminib, but in vivo evidence is insufficient for precise general recommendations."
+    },
+    {
+     "marker": "35ins",
+     "technique": "NGS or Sanger sequencing",
+     "clinical_significance": "Retention of 35 intronic nucleotides between exon 8 and 9 produces a truncated protein lacking kinase activity and oncogenic properties. It should not be reported as a TKI-resistant mutation."
+    },
+    {
+     "marker": "HMGCLL1, BIM, ASXL1, KIR",
+     "technique": "Constitutional genetic analysis",
+     "clinical_significance": "Specific haplotypes or polymorphisms have been associated with treatment response or outcomes after cessation, but insufficient validation and actionability preclude routine risk stratification."
+    },
+    {
+     "marker": "JAK2 V617F",
+     "technique": "Mutation testing",
+     "clinical_significance": "Testing is indicated when persistent thrombocytosis or other MPN features remain despite CML remission."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [
+     {
+      "stage": "CP",
+      "description": "Chronic phase, from which disease may progress to BP."
+     },
+     {
+      "stage": "BP",
+      "description": "An aggressive, usually terminal acute leukemic phase with myeloid, lymphoid or mixed phenotype."
+     }
+    ],
+    "additional_rules": "Bone marrow morphological assessment is used to establish phase."
+   },
+   "prognostic_tools": [
+    {
+     "name": "EUTOS Long-Term Survival Score (ELTS)",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "high",
+       "criteria": "High ELTS.",
+       "expected_outcome": "A significant risk of CML-related death may persist despite currently available drug treatment."
+      }
+     ],
+     "interpretation": "Identifies high-risk CP disease."
+    },
+    {
+     "name": "high-risk ACAs",
+     "components": [
+      "+Ph",
+      "+8",
+      "i(17q)",
+      "+19",
+      "+21",
+      "+17",
+      "-7/7q-",
+      "3q26.2",
+      "11q23 rearrangements",
+      "complex karyotypes"
+     ],
+     "risk_groups": [
+      {
+       "group": "major-route ACAs",
+       "criteria": "Presence of +Ph, +8, i(17q) or +19 at diagnosis.",
+       "expected_outcome": "Associated with longer time to CCR and MMR and shorter progression-free and overall survival, at least with imatinib."
+      },
+      {
+       "group": "high-risk ACAs",
+       "criteria": "Also includes +21, +17, -7/7q-, 3q26.2, 11q23 rearrangements and complex karyotypes.",
+       "expected_outcome": "Considered adverse cytogenetic findings."
+      }
+     ],
+     "interpretation": "Variant translocations and cryptic BCR::ABL1 rearrangements are not considered prognostically significant. -Y in men does not affect prognosis. Abnormalities in Ph-negative cells generally do not significantly affect overall prognosis, except that -7/del(7q) has been linked in some cases to inferior response, dysplasia, MDS and AML progression."
+    },
+    {
+     "name": "International Scale",
+     "components": [
+      "BCR::ABL1",
+      "ABL1",
+      "GUSB",
+      "BCR"
+     ],
+     "risk_groups": [
+      {
+       "group": "MR2",
+       "criteria": "≤1% BCR::ABL1IS.",
+       "expected_outcome": "Broadly corresponds to complete cytogenetic remission."
+      },
+      {
+       "group": "MR3/MMR",
+       "criteria": "0.1% BCR::ABL1IS.",
+       "expected_outcome": null
+      },
+      {
+       "group": "MR4",
+       "criteria": "BCR::ABL1IS ≤0.01% with at least 10,000 ABL1 or 24,000 GUSB reference transcripts in the tested cDNA volume.",
+       "expected_outcome": "Qualifies as DMR."
+      },
+      {
+       "group": "MR4.5",
+       "criteria": "BCR::ABL1IS ≤0.0032% with at least 32,000 ABL1 or 77,000 GUSB reference transcripts in the tested cDNA volume.",
+       "expected_outcome": "Qualifies as DMR."
+      },
+      {
+       "group": "MR5",
+       "criteria": "BCR::ABL1IS ≤0.001% with at least 100,000 ABL1 or 240,000 GUSB reference transcripts in the tested cDNA volume.",
+       "expected_outcome": "Qualifies as DMR."
+      }
+     ],
+     "interpretation": "These are molecular response categories rather than baseline risk strata. DMR generally means MR4 or deeper, whether BCR::ABL1 is detected or not. Each replicate requires at least 10,000 ABL1 or 24,000 GUSB transcripts; equivalent BCR requirements are not established. An undetectable result without adequate reference transcripts cannot establish DMR."
+    },
+    {
+     "name": "halving time",
+     "components": [
+      "Pretreatment BCR::ABL1 mRNA",
+      "Early on-treatment BCR::ABL1 mRNA"
+     ],
+     "risk_groups": [],
+     "interpretation": "Studies associate the initial rate of molecular reduction with early and late response, including TFR. It may distinguish outcomes among patients missing ≤10% BCR::ABL1IS at 3 months, but lack of standardization keeps it a research tool."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Use the monitoring frequency specified by current ELN clinical recommendations when resources permit. The practical molecular algorithm assesses BCR::ABL1IS ≤ 10% at 3 months, ≤ 1% at 6 months, and ≤ 0.1% at 12 months and thereafter. Reassess low-level mutations of uncertain significance after 1–3 months according to response and kinetics. On third-line therapy and beyond, consider mutation testing if response has not improved after 3–6 months. Frequent molecular monitoring is important after treatment cessation.",
+    "recommended_tests": [
+     "Serial peripheral blood RT-qPCR or RT-dPCR with ABL1, BCR or GUSB reference-gene measurement and International Scale reporting for e13a2/e14a2.",
+     "Assays optimized to detect MR4.5 or better in clinical samples while maintaining an acceptable background false-positive rate.",
+     "Adequate non-heparin-anticoagulated peripheral blood, for example ≥4-5mls, delivered ideally within 24 hours and no later than 48 hours; extract RNA from total leukocytes rather than mononuclear cells or other fractions.",
+     "Dried blood spots sent to a reference laboratory may be used in resource-poor settings, with lower sensitivity than fresh samples.",
+     "Cytogenetics at overt hematological relapse, ELN-defined failure, suspected/overt progression, or remission with abnormal blood counts.",
+     "BCR::ABL1 TKD mutation testing at the specified failure, warning, relapse and response-deterioration indications.",
+     "Sequential mutation analysis may help when standard transcript monitoring shows no response improvement after a TKI switch.",
+     "NGS panel analysis at overt relapse or suspected/overt progression to seek additional abnormalities and occasional therapeutic targets.",
+     "FISH is not generally recommended for follow-up but may assist where quality-controlled molecular testing is unavailable; it cannot establish MMR or DMR.",
+     "Qualitative RT-PCR is not recommended for routine monitoring, although it may help exclude relapse or non-adherence in resource-limited settings.",
+     "Ongoing internal quality control, external quality assurance, assay validation and appropriate laboratory accreditation; conversion factors may need reassessment, for example annually, particularly after methodological or equipment changes."
+    ],
+    "long_term_effects": [
+     "Clonal chromosome abnormalities in Ph-negative cells have been associated with hematological toxicity during TKI treatment.",
+     "-7/del(7q) in Ph-negative cells has been linked to dysplasia, MDS and progression to AML in some cases."
+    ],
+    "survivorship_notes": "Most patients in developed countries now have near-normal life expectancy with TKIs, whereas response and survival are often suboptimal in low- and middle-income countries. Management goals include depth and stability of molecular remission and the possibility of TFR. Loss of MMR after planned cessation differs from loss during ongoing TKI treatment and usually does not warrant mutation testing unless MMR is not recovered within 3–6 months after restarting therapy."
+   }
+  },
+  {
+   "condition_id": "cond_02",
+   "name": "CP CML",
+   "synonyms": [
+    "CP"
+   ],
+   "description": "The chronic phase of BCR::ABL1-positive CML, which can acquire additional genetic and epigenetic abnormalities and progress to BP.",
+   "epidemiology": "Around 7% of CP cases have ACAs in the CML clone at diagnosis. Published studies describe non-BCR::ABL1 TKD cancer-gene variants in 20-30%, but many studies preferentially included patients who later relapsed or progressed. ASXL1 abnormalities occur in about 10% of adults and appear significantly more frequent in children and young adults.",
+   "clinical_presentation": "Patients with high ELTS or high-risk ACAs may retain a significant risk of CML-related death despite available treatments.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Cytogenetics",
+     "purpose": "Identify ACAs that modify prognosis.",
+     "when_indicated": "At diagnosis.",
+     "interpretation": "High-risk abnormalities should be distinguished from changes without an established adverse effect, such as -Y in men."
+    },
+    {
+     "test": "NGS panel for myeloid and lymphoid genes",
+     "purpose": "Characterize additional somatic mutations.",
+     "when_indicated": "Not recommended for routine pretreatment management; should be performed in investigational studies.",
+     "interpretation": "Strongly recommended in the experimental/clinical-trial context according to study objectives. The actionability of ASXL1 and other mutations remains unestablished."
+    },
+    {
+     "test": "BCR::ABL1 TKD mutation testing",
+     "purpose": "Investigate acquired treatment resistance.",
+     "when_indicated": "Not recommended at diagnosis before TKI therapy; indicated subsequently for ELN-defined failure or warning.",
+     "interpretation": "Pretreatment mutations are very unlikely to be detectable with current methods."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "ASXL1",
+     "technique": "NGS panel analysis or other somatic mutation testing",
+     "clinical_significance": "The most frequently reported somatically mutated gene in CP. Some studies associate pretreatment mutations with inferior TKI response or outcome, but routine clinical actionability is not established."
+    },
+    {
+     "marker": "RUNX1",
+     "technique": "Somatic mutation analysis",
+     "clinical_significance": "Reported as a recurrent mutation in 2% of CP cases."
+    },
+    {
+     "marker": "TET2",
+     "technique": "Somatic mutation analysis",
+     "clinical_significance": "Reported in 2% of CP cases; may reflect CH preceding BCR::ABL1 and persist during effective TKI suppression of CML."
+    },
+    {
+     "marker": "DNMT3A",
+     "technique": "Somatic mutation analysis",
+     "clinical_significance": "Reported in 2% of CP cases; may reflect CH preceding BCR::ABL1 and remain detectable in remission."
+    },
+    {
+     "marker": "IKZF1",
+     "technique": "Mutation and deletion analysis",
+     "clinical_significance": "Mutations or deletions have been reported in 4% of CP cases."
+    },
+    {
+     "marker": "NM_015338.6:ASXL1 c.1934dup;p.Gly646Trpfs*12",
+     "technique": "Validated sequencing with appropriate control samples",
+     "clinical_significance": "A genuine recurrent myeloid-neoplasm variant that can also arise through PCR slippage. Artefactual VAF may exceed 10%; laboratories must establish background rates and report only calls with a high probability of being real."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "EUTOS Long-Term Survival Score (ELTS)",
+     "components": [],
+     "risk_groups": [
+      {
+       "group": "high",
+       "criteria": "High ELTS.",
+       "expected_outcome": "Persistent significant risk of CML-related mortality despite current treatment."
+      }
+     ],
+     "interpretation": null
+    },
+    {
+     "name": "high-risk ACAs",
+     "components": [
+      "+Ph",
+      "+8",
+      "i(17q)",
+      "+19",
+      "+21",
+      "+17",
+      "-7/7q-",
+      "3q26.2",
+      "11q23 rearrangements",
+      "complex karyotypes"
+     ],
+     "risk_groups": [],
+     "interpretation": "Major-route abnormalities at diagnosis are associated with delayed CCR and MMR and reduced progression-free and overall survival, at least among imatinib-treated patients."
+    }
+   ],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Serial BCR::ABL1 RT-qPCR or RT-dPCR.",
+     "Cytogenetics and additional molecular investigations when resistance, relapse or progression is suspected."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Mutations arising in a pre-existing CH clone may remain detectable despite effective suppression of BCR::ABL1-positive disease; persistence does not necessarily indicate residual CML."
+   }
+  },
+  {
+   "condition_id": "cond_03",
+   "name": "BP",
+   "synonyms": [
+    "blast crisis",
+    "blastic phase",
+    "CML-BP"
+   ],
+   "description": "An aggressive, usually terminal acute leukemic phase of CML that may be present at diagnosis or develop from CP.",
+   "epidemiology": "Most patients presenting with, or progressing to, BP have additional cancer-associated somatic mutations. ASXL1, RUNX1, BCOR/BCORL1 and IKZF1 are each reported in 15-20% of cases.",
+   "clinical_presentation": "May have myeloid, lymphoid or mixed phenotype and may accompany poor treatment response or acquired resistance.",
+   "subtypes": [
+    {
+     "name": "myeloid BP",
+     "distinguishing_features": "Associated with a mutation and rearrangement profile that overlaps AML."
+    },
+    {
+     "name": "lymphoid BP",
+     "distinguishing_features": "Associated with a molecular profile distinct from myeloid BP, including IKZF1 and CDKN2A/B abnormalities."
+    },
+    {
+     "name": "mixed phenotype",
+     "distinguishing_features": "A mixed lineage phenotype is described as another possible form of BP."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "NGS panel for myeloid and lymphoid genes",
+     "purpose": "Identify additional abnormalities and potential treatment targets beyond BCR::ABL1.",
+     "when_indicated": "Recommended for presentation in BP or progression to BP; Table 1 describes routine testing in de novo BP as Suggested.",
+     "interpretation": "Potentially targetable abnormalities are uncommon, and clinical actionability remains limited."
+    },
+    {
+     "test": "Cytogenetics",
+     "purpose": "Detect acquired ACAs and structural rearrangements associated with progression.",
+     "when_indicated": "At diagnosis and suspected/overt progression.",
+     "interpretation": "ACAs occur more often in BP than CP."
+    },
+    {
+     "test": "WTS or targeted RNA sequencing",
+     "purpose": "Identify acquired fusion genes.",
+     "when_indicated": "Described in genomic studies of BP.",
+     "interpretation": "Studies identify more acquired fusions than previously recognized, including RUNX1-targeting fusions and others of uncertain pathogenicity."
+    },
+    {
+     "test": "BCR::ABL1 TKD mutation testing",
+     "purpose": "Assess resistance arising under TKI selection.",
+     "when_indicated": "Not recommended before TKI exposure, including de novo BP; indicated subsequently according to failure, warning or worsening-response criteria.",
+     "interpretation": "Evidence about pretreatment TKD mutations in de novo BP is extremely limited."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "ASXL1, RUNX1, BCOR/BCORL1, IKZF1",
+     "technique": "Somatic mutation analysis",
+     "clinical_significance": "Each is reported in 15-20% of BP cases."
+    },
+    {
+     "marker": "SETD1B, UBE2A",
+     "technique": "Genomic sequencing",
+     "clinical_significance": "Mutations may be relatively specific to CML-BP."
+    },
+    {
+     "marker": "IDH1/2, NRAS",
+     "technique": "NGS panel analysis",
+     "clinical_significance": "Reported as potentially targetable abnormalities in 5% of cases."
+    },
+    {
+     "marker": "FLT3",
+     "technique": "NGS panel analysis",
+     "clinical_significance": "Potentially targetable mutations occur in very rare cases."
+    },
+    {
+     "marker": "RUNX1",
+     "technique": "WTS or targeted RNA sequencing",
+     "clinical_significance": "May be involved in acquired fusion genes during BP transformation."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Serial BCR::ABL1 molecular monitoring.",
+     "Cytogenetics and NGS panel analysis when relapse or progression is suspected.",
+     "BCR::ABL1 TKD mutation testing when indicated by treatment response."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_04",
+   "name": "myeloid BP",
+   "synonyms": [],
+   "description": "The myeloid phenotype of CML blastic transformation.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "NGS panel for myeloid and lymphoid genes",
+     "purpose": "Characterize transformation-associated mutations and seek potential therapeutic targets.",
+     "when_indicated": "At presentation in, or progression to, BP.",
+     "interpretation": "Molecular abnormalities overlap those encountered in AML."
+    },
+    {
+     "test": "Cytogenetics",
+     "purpose": "Identify transformation-associated rearrangements.",
+     "when_indicated": "At presentation or progression.",
+     "interpretation": "Can detect CBFB::MYH11 and rearrangements involving MECOM."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "ASXL1, TP53",
+     "technique": "Somatic mutation analysis",
+     "clinical_significance": "Mutations are usually associated with myeloid rather than lymphoid BP."
+    },
+    {
+     "marker": "RUNX1, MECOM",
+     "technique": "Genomic analysis",
+     "clinical_significance": "Included among abnormalities associated with myeloid BP in the document's transformation model."
+    },
+    {
+     "marker": "CBFB::MYH11",
+     "technique": "Cytogenetics",
+     "clinical_significance": "An AML-associated rearrangement also recognized in myeloid BP."
+    },
+    {
+     "marker": "MECOM",
+     "technique": "Cytogenetics",
+     "clinical_significance": "Rearrangements targeting this locus can be acquired during myeloid BP transformation."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_05",
+   "name": "lymphoid BP",
+   "synonyms": [
+    "de novo lymphoid BP-CML"
+   ],
+   "description": "The lymphoid phenotype of CML blastic transformation, which may require distinction from de novo BCR::ABL1-positive ALL.",
+   "epidemiology": null,
+   "clinical_presentation": null,
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "Interphase FISH on blood granulocytes",
+     "purpose": "Help distinguish de novo lymphoid BP-CML from de novo BCR::ABL1-positive ALL.",
+     "when_indicated": "When differentiating these presentations.",
+     "interpretation": "Granulocytes are BCR::ABL1-positive in de novo lymphoid BP-CML and BCR::ABL1-negative in de novo BCR::ABL1-positive ALL."
+    },
+    {
+     "test": "NGS panel for myeloid and lymphoid genes",
+     "purpose": "Identify additional molecular abnormalities and possible therapeutic targets.",
+     "when_indicated": "At presentation in, or progression to, BP.",
+     "interpretation": "The mutational profile differs from myeloid BP."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "IKZF1, CDKN2A/B",
+     "technique": "Mutation/deletion analysis",
+     "clinical_significance": "Mutations or deletions are associated with lymphoid BP."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [],
+    "long_term_effects": [],
+    "survivorship_notes": null
+   }
+  },
+  {
+   "condition_id": "cond_06",
+   "name": "patients with atypical BCR::ABL1 fusions",
+   "synonyms": [],
+   "description": "CML with an uncommon predominant BCR::ABL1 transcript requiring specific pretreatment identification and bespoke MRD testing.",
+   "epidemiology": "Around 2% of CML patients express atypical fusions.",
+   "clinical_presentation": "Case reports describe both unusually aggressive and unusually benign courses, but ascertainment and publication bias are likely. Overall, these variants are not considered established prognostic markers.",
+   "subtypes": [
+    {
+     "name": "e1a2",
+     "distinguishing_features": "Encodes p190."
+    },
+    {
+     "name": "e6a2",
+     "distinguishing_features": "An atypical transcript involving BCR exon 6 and ABL1 exon 2."
+    },
+    {
+     "name": "e8a2",
+     "distinguishing_features": "BCR exon 8 is out of frame with ABL1 exon 2; breaks within exon 8 or retained intronic sequence can preserve the reading frame."
+    },
+    {
+     "name": "e19a2",
+     "distinguishing_features": "Encodes p230 and can coexist with low-level typical transcripts."
+    },
+    {
+     "name": "e13a3",
+     "distinguishing_features": "Joins BCR exon 13 to ABL1 exon 3."
+    },
+    {
+     "name": "e14a3",
+     "distinguishing_features": "Joins BCR exon 14 to ABL1 exon 3."
+    }
+   ],
+   "diagnostic_workup": [
+    {
+     "test": "Multiplex RT-PCR with sequence analysis where appropriate",
+     "purpose": "Identify the predominant atypical transcript before treatment.",
+     "when_indicated": "When screening must cover atypical variants or when typical-transcript testing is negative or unexpectedly low despite evidence of CML.",
+     "interpretation": "Most rare isoforms lack commercial approved assays. A limited negative screen does not definitively exclude CML and should lead to appropriate reference-laboratory investigation."
+    },
+    {
+     "test": "Cytogenetics and FISH",
+     "purpose": "Confirm the underlying BCR::ABL1-positive disease.",
+     "when_indicated": "At diagnosis alongside transcript characterization.",
+     "interpretation": "FISH generally detects rearrangements independently of transcript structure but does not identify the transcript or ACAs."
+    },
+    {
+     "test": "Bespoke RT-qPCR or RT-dPCR",
+     "purpose": "Measure individual molecular response.",
+     "when_indicated": "During follow-up after the atypical predominant transcript has been identified.",
+     "interpretation": "Standard assays may miss or markedly underdetect these fusions. Use validated bespoke assays and compare with pretreatment BCR::ABL1 expression as IMR; results cannot be reported on the IS, so standard timed molecular milestones and discontinuation rules do not apply. A qualified reference laboratory is preferred, ideally using GUSB."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "e1a2, e6a2, e8a2, e19a2, e13a3, e14a3",
+     "technique": "Multiplex RT-PCR, sequence analysis and bespoke RT-qPCR or RT-dPCR",
+     "clinical_significance": "The more commonly encountered atypical fusions. Identification is essential for accurate follow-up, but transcript type should not determine therapeutic decisions."
+    },
+    {
+     "marker": "e19a2",
+     "technique": "Transcript characterization",
+     "clinical_significance": "Low-level e13a2/e14a2 expression can obscure the predominant e19a2 fusion if only typical transcripts are investigated."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [
+    {
+     "name": "individual molecular response (IMR)",
+     "components": [
+      "Pretreatment BCR::ABL1 expression",
+      "Follow-up expression measured with a bespoke assay"
+     ],
+     "risk_groups": [],
+     "interpretation": "Assesses response depth and tempo against the individual's baseline rather than the IS."
+    }
+   ],
+   "follow_up": {
+    "schedule": "Frequent molecular monitoring is important after treatment cessation.",
+    "recommended_tests": [
+     "Validated bespoke RT-qPCR or RT-dPCR in an appropriately qualified reference laboratory, preferably with GUSB.",
+     "FISH may assist if molecular assays are unavailable, but is insufficiently sensitive to guide treatment cessation."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Although ELN 2020 restricted consideration of cessation to standard e13a2/e14a2 cases, this document suggests that selected atypical-transcript cases may also be considered. Persistent molecularly undetectable disease for >2 years and ≥4 log reduction from baseline might support eligibility alongside other clinical requirements. Assays must detect low disease burdens, with evaluable samples containing ≥10,000 ABL1 and/or ≥24,000 GUSB transcripts, ideally ≥32,000 ABL1 and/or ≥77,000 GUSB."
+   }
+  },
+  {
+   "condition_id": "cond_07",
+   "name": "p190 CML",
+   "synonyms": [],
+   "description": "CML in which e1a2 encoding p190 is the predominant disease-associated BCR::ABL1 isoform, rather than a minor alternatively spliced product.",
+   "epidemiology": "The e1a2 isoform is found in 1% of CML cases.",
+   "clinical_presentation": "Originally described with features intermediate between CML and CMML. Some subsequent studies reported relatively poor outcomes, possibly associated with epigenetic-modifier gene mutations, but other studies did not confirm this association.",
+   "subtypes": [],
+   "diagnostic_workup": [
+    {
+     "test": "BCR::ABL1 transcript identification and quantification",
+     "purpose": "Distinguish genuine p190 CML from low-level e1a2 expression accompanying a predominant p210 fusion.",
+     "when_indicated": "When e1a2 is detected.",
+     "interpretation": "Diagnose p190 CML only when e1a2 expression matches the pretreatment disease burden and is comparable to predominant fusion expression in standard e13a2/e14a2 cases. In p210 disease, minor e1a2 expression is typically >1000x lower than the predominant isoform and is generally considered clinically insignificant. Genuine evolution from p210 to p190 is exceedingly rare."
+    },
+    {
+     "test": "Bespoke RT-qPCR or RT-dPCR",
+     "purpose": "Monitor the predominant atypical transcript.",
+     "when_indicated": "During treatment and subsequent follow-up.",
+     "interpretation": "Report response relative to the individual pretreatment baseline rather than the IS."
+    }
+   ],
+   "pathology_markers": [],
+   "genetic_molecular": [
+    {
+     "marker": "e1a2",
+     "technique": "RT-PCR and transcript quantification",
+     "clinical_significance": "Encodes a 190 kDa p190 BCR::ABL1 protein. Conflicting outcome evidence means it should not independently determine treatment."
+    }
+   ],
+   "staging": {
+    "system": null,
+    "definitions": [],
+    "additional_rules": null
+   },
+   "prognostic_tools": [],
+   "follow_up": {
+    "schedule": null,
+    "recommended_tests": [
+     "Validated transcript-specific RT-qPCR or RT-dPCR with individual baseline comparison."
+    ],
+    "long_term_effects": [],
+    "survivorship_notes": "Accurate assignment of the predominant transcript is essential to avoid inappropriate molecular follow-up. Transcript type alone should not influence therapeutic decisions."
+   }
+  }
+ ],
+ "document_sections": [
+  {
+   "heading": "European LeukemiaNet laboratory recommendations for the diagnosis and management of chronic myeloid leukemia",
+   "content": "Laboratory support for chronic myeloid leukemia (CML) management requires reliable diagnosis, evaluation of prognostic markers, serial measurement of residual disease, and investigation of potential causes of resistance, relapse or progression. The scientific and clinical basis for these activities continues to develop alongside laboratory technologies. An expert panel assembled by the European LeukemiaNet reviewed genetic laboratory approaches for diagnosing and managing CML. Its recommendations describe current best practice and explain the advantages and limitations of commonly employed tests."
+  },
+  {
+   "heading": "BACKGROUND",
+   "content": "CML is defined by the Philadelphia (Ph) chromosome, first described in 1960 as a recurrent chromosomal abnormality linked to human cancer. More precisely designated der22,t(9;22)(q34;q11), it is the smaller derivative chromosome generated by an acquired reciprocal translocation between chromosomes 9 and 22. This rearrangement joins Breakpoint Cluster Region (BCR) at 22q11 to Abelson Proto-oncogene 1 Nonreceptor Tyrosine Kinase (ABL1) at 9q34. The resulting Ph-associated BCR::ABL1 fusion produces a chimeric protein with deregulated tyrosine kinase activity, which is the principal pathogenic driver of CML. Understanding how BCR::ABL1 causes myeloproliferation led to efforts to inhibit its enzymatic activity selectively. The first-generation tyrosine kinase inhibitor (TKI), imatinib, was developed partly through rational drug design. Following the International Randomized Study of Interferon and STI571 (IRIS trial), imatinib gained approval for first-line treatment of newly diagnosed CML. Together with second generation (2G; nilotinib, dasatinib, bosutinib), third generation (3G; ponatinib), and fourth generation (4G; asciminib) TKIs, it has enabled most patients in developed countries to approach normal life expectancy. Response and survival in many low- and middle-income countries nevertheless remain suboptimal because of multiple contributing factors. Treatment objectives now extend beyond survival to the molecular depth and durability of remission and the prospect of treatment-free remission (TFR). Individual responses remain heterogeneous. Patients with chronic phase (CP) CML and high-risk characteristics, such as a high EUTOS Long-Term Survival Score (ELTS) or high-risk additional cytogenetic abnormalities (ACA), still face a substantial risk of CML-related death despite available treatments. Some patients have refractory disease at presentation or develop secondary resistance, frequently involving single nucleotide variants in the BCR::ABL1 tyrosine kinase domain (TKD) that impair drug binding. In some cases, inadequate response accompanies progression from CP to an aggressive, usually terminal acute leukemia termed blast crisis or blastic phase (BP). BP can have a myeloid, lymphoid or mixed phenotype."
+  },
+  {
+   "heading": "General laboratory recommendations:",
+   "content": "Tests whose results inform clinical management should be undertaken in appropriately accredited laboratories, for example under ISO15189.2022, and should undergo full validation before clinical application. Laboratories performing these investigations should take part in suitable external quality assurance (EQA) programmes."
+  },
+  {
+   "heading": "DIAGNOSTIC WORK UP AND PRE-TREATMENT TESTS",
+   "content": "Since 2008, the definition of CML has been restricted to BCR::ABL1-positive disease. Diagnosis therefore requires demonstration of t(9;22)(q34;q11) and/or BCR::ABL1 in a compatible clinical and laboratory context. Disorders formerly labelled BCR::ABL1-negative CML should instead be assigned to another myeloid neoplasm according to their hematological and molecular characteristics. Historically, cytogenetic detection of t(9;22)(q34;q11) in peripheral blood or bone marrow cells was central to diagnosis. Many centres now initially investigate suspected CML using fluorescence in situ hybridisation (FISH), which demonstrates juxtaposition of BCR and ABL1 in interphase cells, and/or reverse transcription polymerase chain reaction (RT-PCR), which detects BCR::ABL1 mRNA. Cytogenetic assessment then confirms the findings and identifies ACAs. Each of these three methods has limitations when used alone."
+  },
+  {
+   "heading": "Cytogenetics",
+   "content": "At diagnosis, up to 85–90% of patients show t(9;22)(q34;q11) on cytogenetic assessment, corresponding to a conventional Ph chromosome, also described as 22q- or der22. At least 20 metaphases should be examined, ideally 25, to detect ACAs. In most patients, ≥95% of cells are Ph-positive, reflecting BCR::ABL1-driven expansion of clonal myeloid progenitors. A bone marrow aspirate is preferred for cytogenetics and can also provide the morphological assessment needed to establish disease phase. Peripheral blood often yields a karyotype at diagnosis, whereas follow-up cytogenetics requires bone marrow. In 5-10% of patients, a variant translocation usually involves one or both of 9q34 and 22q11 together with one or more other chromosomes. The remaining 1-5% have a cryptic BCR::ABL1 fusion without visible cytogenetic involvement of chromosomes 9 or 22. These rearrangements usually result from small double recombination events inserting ABL1 into BCR and cannot establish a CML diagnosis through conventional cytogenetics. Around 7% of CP patients have ACAs in the CML clone at presentation that are separate from t(9;22). ACAs are acquired more frequently as disease evolves and are much more prevalent in BP. Clonal chromosomal abnormalities can also occur in Ph-negative cells. Major-route ACAs [+Ph, +8, i(17q), +19] present at diagnosis are linked to delayed complete cytogenetic remission (CCR) and major molecular response (MMR), and to shorter progression-free and overall survival, at least among imatinib-treated patients. They are consequently classified as high-risk ACAs. More recent studies support extending this category to +21, +17, -7/7q-, 3q26.2, 11q23 rearrangements and complex karyotypes. Other findings, including -Y in men, do not influence prognosis. Variant translocations and cryptic BCR::ABL1 rearrangements are not considered prognostically important. Clonal abnormalities in Ph-negative cells occur more often during treatment than at diagnosis and may occasionally be transient. They have been associated with hematological toxicity during TKI therapy but generally do not significantly affect overall prognosis. The exception is -7/del(7q), which has been linked in some cases to inferior response, dysplasia, myelodysplastic syndrome (MDS), and progression to acute myeloid leukemia (AML). Cytogenetic reports should follow the current International System for Human Cytogenomic Nomenclature (ISCN) and the recommended fusion-gene nomenclature."
+  },
+  {
+   "heading": "Fluorescence in situ hybridization (FISH)",
+   "content": "Commercial FISH probes efficiently identify essentially every type of BCR::ABL1 rearrangement regardless of its cytogenetic or molecular configuration, but they do not identify ACAs. Interphase FISH is commonly used for initial CML screening, usually on peripheral blood leukocytes. Testing blood granulocytes by interphase FISH may help distinguish de novo lymphoid BP-CML, in which granulocytes contain BCR::ABL1, from de novo BCR::ABL1-positive acute lymphoblastic leukemia (ALL), in which granulocytes lack BCR::ABL1. Metaphase FISH can help establish the presence and location of BCR::ABL1 in variant translocations or cryptic rearrangements. Very small double recombination events could theoretically produce FISH-negative, BCR::ABL1-positive disease, but such cases are exceedingly rare. The authors identify only a single fully validated report of FISH-negative CML."
+  },
+  {
+   "heading": "Qualitative RT-PCR and BCR::ABL1 isoforms",
+   "content": "Genomic breakpoints in t(9;22) are widely distributed, especially within ABL1, but primary-transcript splicing produces a limited set of BCR::ABL1 mRNA isoforms. The commonest are e13a2, joining BCR exon 13 to ABL1 exon 2, and e14a2, joining BCR exon 14 to ABL1 exon 2. Their historical names are b2a2 and b3a2: b2, corresponding to BCR exon 13, and b3, corresponding to BCR exon 14, are the second and third exons of the conventionally defined major breakpoint cluster region (M-BCR). Both encode a 210 kDa BCR::ABL1 protein (p210), although e14a2 BCR::ABL1 contains 25 additional amino acids encoded by BCR exon 14. Together, e13a2 and e14a2 BCR::ABL1 occur in 98% of CML cases, most of which express e14a2. Around 10% express both. A large international survey found small but significant age- and gender-related differences in their relative prevalence: e13a2 was more frequent in males than females and less frequent in elderly patients. Several studies reported poorer molecular responses in patients expressing e13a2 BCR::ABL1 than in those expressing e14a2. Around 2% of patients have atypical BCR::ABL1 fusions arising from BCR breakpoints outside M-BCR or from breakpoints downstream of ABL1 exon 2. The most frequent atypical forms are e1a2, e6a2, e8a2, e19a2, e13a3, and e14a3. These join BCR exons 1, 6, 8, or 19 to ABL1 exon 2, or BCR exons 13 or 14 to ABL1 exon 3. Very rare forms include patient-specific fusion exons and incorporation of intronic sequences or exons from other genes through complex genomic rearrangements. Atypical fusions produce proteins of different sizes; e1a2 and e19a2 encode 190 kDa (p190) and 230 kDa (p230) BCR::ABL1, respectively. Approximately 70% of patients express the reciprocal t(9;22) product ABL1::BCR, which is not itself thought to contribute to the disease. Lack of ABL1::BCR expression is associated with deletions at genomic breakpoints on der9,t(9;22)(q34;q11). These deletions are principally of historical relevance: they were associated with poorer outcomes during interferon-α treatment, whereas TKIs largely overcome their adverse effect."
+  },
+  {
+   "heading": "Fig. 1 BCR::ABL1 fusions.",
+   "content": "The figure depicts the genomic organization of ABL1, with 11 exons, and BCR, with 23 exons, together with common and atypical fusion transcripts. In the great majority of CML cases, breakpoints lie 5’ of ABL1 exon 2 and between BCR exons 13 and 15, generating e13a2 and/or e14a2 BCR::ABL1 mRNA. Recurrent variant breakpoints can involve other BCR exons and/or ABL1 exon 3. Examples shown are e1a2, e6a2, e8a2, e19a2, e13a3, and e14a3, although additional variants occur occasionally. BCR exon 8 is not in frame with ABL1 exon 2; e8a2 fusions generally preserve the reading frame through a breakpoint within BCR exon 8 or retention of additional intron-derived sequences. The drawings are schematic rather than to scale."
+  },
+  {
+   "heading": "Initial identification of CML patients",
+   "content": "Where RT-PCR is the primary or only BCR::ABL1 screening method for suspected CML, it is essential to cover both conventional and atypical variants. Restricting testing to transcripts encoding p210, or p210 together with p190 BCR::ABL1, constitutes poor practice and could misclassify up to 2% of genuine CML cases as another disorder. If a restricted transcript screen is used, the report must explicitly explain that atypical BCR::ABL1 fusions would escape detection and that CML has not been conclusively excluded. Where cytogenetics and/or FISH provide the initial screen, positive cases should have their BCR::ABL1 transcript type established before treatment so that measurable residual disease (MRD) can be assessed accurately. Ideally, every patient's precise transcript should be identified. In practice, many groups first quantify e13a2 and/or e14a2 mRNA before treatment by reverse transcriptase quantitative PCR (RT-qPCR), then investigate atypical fusions only when BCR::ABL1 mRNA is absent or unexpectedly low, for example <1% on the International Scale. Low diagnostic BCR::ABL1 mRNA can also indicate a concurrent BCR::ABL1-negative hematological neoplasm. Pretreatment quantification may help interpret early MRD findings, such as results after 3 months of therapy. Identifying atypical variants can be difficult, and no CE-marked or Food and Drug Administration (FDA)-approved kits or systems detect most rare isoforms. Published laboratory-developed tests (LDTs) use multiplex RT-PCR, with sequence analysis when appropriate. Two step, nested RT-PCR should generally be avoided in patients with high disease burden because it can generate artefacts or amplify clinically insignificant splice variants present at very low levels. Genomic methods, including whole transcriptome sequencing, are expected to become increasingly routine for identifying BCR::ABL1 isoforms and other fusion genes."
+  },
+  {
+   "heading": "Features of patients with atypical BCR::ABL1 fusions",
+   "content": "Case reports have linked particular atypical BCR::ABL1 fusions to unusually aggressive or indolent disease, but substantial ascertainment or publication bias is likely. Atypical variants are generally not regarded as prognostic markers. Systematically collected outcome information is nevertheless limited because these variants are rare and affected patients have often been excluded from trials. A possible exception is e1a2, which encodes p190 BCR::ABL1. This is the predominant BCR::ABL1-positive ALL isoform but is also found in 1% of CML cases. Early descriptions associated it with a phenotype between CML and chronic myelomonocytic leukemia (CMML). More recent studies reported relatively poor outcomes, potentially linked to mutations in epigenetic modifier genes, whereas other studies did not confirm this association. The authors therefore advise that BCR::ABL1 transcript type should not determine treatment choices. Atypical variants must still be identified before therapy to permit suitable monitoring. An individual's BCR::ABL1 isoform remains stable over time because it is determined by the genomic t(9;22) breakpoint positions. RT-qPCR sensitivity and specificity can nevertheless cause confusion. Rearrangements producing e13a2 and/or e14a2 may also generate e1a2 and other mRNAs by alternative splicing. Very low e1a2 transcript levels are detectable before treatment in most CML cases and are generally considered clinically unimportant, although one study associated co-expression of p210 and p190 mRNA with poorer prognosis. Such findings should not be classified as p190 CML."
+  },
+  {
+   "heading": "Fig. 2 Low level expression of e1a2 BCR::ABL1 in e13a2/e14a2 cases.",
+   "content": "The upper illustration shows how alternative splicing can generate low-level e1a2 mRNA in a patient with abundant e14a2 BCR::ABL1. The lower illustration demonstrates that intact e14a2 mRNA can yield an apparent e1a2 signal, depending on primer and probe locations, cDNA quality, and amplification kinetics. Misreading low-level products can lead to incorrect assignment of the BCR::ABL1 transcript type and inappropriate molecular monitoring during treatment."
+  },
+  {
+   "heading": "Features of patients with atypical BCR::ABL1 fusions",
+   "content": "In these cases, e1a2 expression is typically >1000x lower than expression of the predominant p210 isoform, and genuine clonal evolution from p210 to p190 is exceedingly rare. A diagnosis of P190 or another rare variant CML requires expression of the atypical isoform at a level compatible with pretreatment disease burden, comparable to conventional e13a2/e14a2 cases. Conversely, patients with atypical fusions such as e19a2 may express small amounts of e13a2 and/or e14a2 BCR::ABL1 mRNA, potentially concealing the predominant atypical fusion."
+  },
+  {
+   "heading": "Recommendations:",
+   "content": "Every suspected CML diagnosis should be confirmed using cytogenetics together with FISH and/or RT-PCR. The limitations of each method used alone must be understood and, when relevant, stated in clinical reports. Diagnostic cytogenetics should assess ACAs. BCR::ABL1 mRNA transcript type should be established in every case before therapy to support appropriate monitoring. A rare BCR::ABL1 variant should be excluded. If rare-variant testing is unavailable, the report should explicitly state that BCR::ABL1 could still be present and that further testing should be undertaken by an appropriate reference laboratory."
+  },
+  {
+   "heading": "Genomics and additional genetic abnormalities",
+   "content": "After CML is diagnosed, further laboratory tests may refine prognosis; Table 1 summarizes recommended diagnostic investigations. Multiple studies have investigated cancer-associated genes using targeted next generation sequencing (NGS), whole exome sequencing (WES), or whole genome sequencing (WGS). Although patient selection, gene coverage, methods, and criteria for identifying relevant mutations differ, these studies extend earlier Sanger sequencing, DNA-array, and cytogenetic findings. They show a broad range of somatically mutated genes, most often in BP but also in CP; different mutational profiles in myeloid and lymphoid BP; and mutations associated with age-related clonal hematopoiesis (CH) that may arise before or after BCR::ABL1. Some studies also associate ASXL1 mutations in CP with poorer TKI responses. Variants in cancer-associated genes other than BCR::ABL1 TKD mutations have been reported in 20-30% of CP patients. Most published investigations, however, are retrospective and preferentially include patients who later relapsed or progressed to BP. Prospective studies are needed to establish the true prevalence and clinical importance of CP variants. ASXL1 is the most frequently somatically mutated gene in CP, with abnormalities in about 10% of adult patients; prevalence appears significantly higher in children and young adults. Other recurrent CP findings include RUNX1 (2%), TET2 (2%), and DNMT3A (2%) mutations, and IKZF1 mutations or deletions (4%). DNMT3A, TET2 and ASXL1 mutations commonly occur in CH and can precede BCR::ABL1. In such patients, they generally remain detectable despite effective TKI-mediated suppression of the CML clone. Some studies nevertheless associate pretreatment ASXL1 mutations or overall somatic mutation burden with poor outcomes. The clinical actionability of ASXL1 and other mutations has not been established. Routine myeloid NGS-panel screening or equivalent testing at CP presentation is therefore generally regarded as research rather than a routine diagnostic requirement. Pretreatment targeted somatic-mutation screening may become more widespread once its clinical significance is better defined. Constitutional variation involving a specific HMGCLL1 haplotype, BIM, ASXL1, and killer immunoglobulin-like receptor (KIR) loci has been associated with TKI response or outcomes after treatment cessation. None is currently included in routine risk stratification because clear clinical actionability and systematic validation are lacking."
+  },
+  {
+   "heading": "Genomic abnormalities in BP",
+   "content": "The great majority of patients presenting in or progressing to BP have additional somatic mutations in cancer-associated genes. ASXL1, RUNX1, BCOR/BCORL1 and IKZF1 are each affected in 15-20% of cases. ASXL1 and TP53 mutations usually accompany myeloid BP, whereas IKZF1 and CDKN2A/B mutations/deletions are linked to lymphoid BP. Many other mutated genes overlap with AML and ALL, although SETD1B and UBE2A mutations may be relatively specific to CML-BP. Mutational patterns have been associated with prognosis, but potentially targetable alterations are uncommon. Examples include IDH1/2 and NRAS mutations in 5% of cases, while FLT3 mutations occur very rarely. Structural rearrangements are also frequently acquired at BP, and at least some are expected to drive transformation. Cytogenetic studies have long identified AML-associated abnormalities in myeloid BP, including CBFB::MYH11 and rearrangements involving MECOM. Whole transcriptome sequencing (WTS) and targeted RNA sequencing have more recently shown that acquired fusion genes are more frequent than previously recognized. Some involve established cancer genes such as RUNX1, while the pathogenic significance of others remains uncertain."
+  },
+  {
+   "heading": "Technical aspects of NGS",
+   "content": "Somatic-mutation screening requires consideration of the sequencing approach, whether targeted NGS panels, WES or WGS; the limit of detection (LoD), partly determined by sequencing depth; the use of total leukocytes or sorted cell fractions; and the potential contribution of germline samples. Most routine NGS testing for hematological neoplasms currently uses targeted panels with an LoD of 3–5% variant allele frequency (VAF). VAF is calculated as the number of mutant alleles divided by mutant plus wild type alleles x 100. This threshold reflects technical sensitivity rather than a clinically validated cut-off."
+  },
+  {
+   "heading": "Table 1. Recommended tests for diagnostic workup of CML patients.",
+   "content": "The table compares routine diagnostic investigations with experimental or clinical-trial testing. It describes the roles, recommendation strengths, advantages, and limitations of Interphase FISH, Qualitative RT-PCR, Cytogenetics, Quantitative RT-qPCR, NGS panels for myeloid and lymphoid genes, and BCR::ABL1 TKD mutation testing. It also addresses alternative initial screening approaches, RNAseq as a possible alternative for transcript identification, and the dependence of investigational testing on trial design and objectives."
+  },
+  {
+   "heading": "Technical aspects of NGS",
+   "content": "Error-corrected NGS can reach an LoD ≤0.5%, but there is no evidence in CML that identifying low-level mutations provides clinical benefit. Germline testing is generally confined to investigating specific germline predisposition syndromes. An ideal CML panel should include both myeloid and lymphoid targets, for example RUNX1, ASXL1, BCOR, BCORL1, TP53 and IZKF1, without being restricted to these genes. Screening RNA rather than DNA may offer advantages. The NM_015338.6:ASXL1 c.1934dup;p.Gly646Trpfs*12 (ASXL1 c.1934dup) variant is common in myeloid neoplasms, including CML, but can also arise as a frequent PCR replicative-slippage artefact. Artefactual VAFs depend strongly on methodology and may exceed 10%. Laboratories reporting this variant must establish their background call rate using appropriate controls, a task complicated by the association of ASXL1 variants with CH, and report only calls judged highly likely to be genuine. Published guidance on diagnostic validation of clinical NGS panels should be followed. Reports should use Human Genome Variation Society (HGVS) nomenclature, available at https://varnomen.hgvs.org/, and state variant relevance, pathogenicity, and VAF. Assigning pathogenicity to somatic variants is complex. Structured classification guidance should be used to distinguish oncogenic/strong clinical significance, likely oncogenic/potential clinical significance, uncertain significance, likely benign, and benign variants."
+  },
+  {
+   "heading": "Fig. 3 Model of two pathways to CML.",
+   "content": "The model shows that, in most cases, acquisition of BCR::ABL1 by a normal hematopoietic stem cell leads to CP CML. Subsequent mutations and epigenetic changes eventually block differentiation and promote BP. TP53, RUNX1, ASXL1 and MECOM are associated with myeloid BP, whereas IKZF1 and CDKN2A/B are associated with lymphoid BP. An alternative pathway involves BCR::ABL1 arising in the setting of CH, either within a CH subclone or independently of the CH clone. Examples of CH-driving mutations include DNMT3A, TET2, ASXL1 and JAK2. These preceding mutations remain detectable during TKI-induced remission. By contrast, in the pathway beginning with BCR::ABL1 in a normal stem cell, additional mutations present before treatment become undetectable in remission. The model also indicates a possible route from the CH clone, which may acquire ACAs, to a BCR::ABL1-negative myeloid neoplasm such as MPN or MDS."
+  },
+  {
+   "heading": "Technical aspects of NGS",
+   "content": "Variants found when BCR::ABL1 levels are reduced require cautious interpretation, because somatic variants may originate from non-leukemic cells and indicate CH or, occasionally, another disorder. When VAF approaches 50% or 100%, a probably irrelevant germline variant should also be considered and potentially excluded."
+  },
+  {
+   "heading": "Future perspective",
+   "content": "RNA investigations have identified potentially important markers for future diagnostic algorithms. These include expression signatures predictive of resistance and/or progression, and comprehensive fusion-gene detection, including Ph-associated rearrangements linked to adverse prognosis. Single cell genomics could improve prognostic assessment by connecting particular mutations with cell identity. Long read WGS may permit comprehensive characterization of the somatic landscape of CML. As supporting evidence expands, DNA- and RNA-based genomic tests are expected to become integral to CML risk classification. At present, however, these approaches remain research tools."
+  },
+  {
+   "heading": "Recommendations:",
+   "content": "Pretreatment gene-panel analysis, including ASXL1 mutation screening, is not currently recommended for routine management, but should be undertaken in investigational studies. NGS-panel testing is recommended for patients presenting in or progressing to BP to identify potential treatment targets beyond BCR::ABL1."
+  },
+  {
+   "heading": "MOLECULAR MONITORING OF MEASURABLE RESIDUAL DISEASE",
+   "content": "Serial CML monitoring by reverse transcription quantitative polymerase chain reaction (RT-qPCR), using LDTs or commercial kits/systems, has long been established for measuring the depth of response to TKIs and detecting early relapse after stem cell transplantation. During treatment, BCR::ABL1 mRNA in peripheral blood leukocytes is a surrogate for disease burden and correlates strongly with outcome. Reverse transcription digital PCR (RT-dPCR) is a valid alternative. When optimized, it can improve accuracy across a broad range of disease levels and may be especially useful for very low-level disease. FISH is generally not recommended for follow-up because of its very limited sensitivity, as summarized in Table 2. It may nevertheless have a role where quality-controlled RT-qPCR or RT-dPCR is unavailable, such as resource-limited settings, or in patients with atypical BCR::ABL1 variants. Qualitative RT-PCR is also not recommended for monitoring, although in resource-limited settings it may help exclude relapse or non-adherence. Conventional cytogenetics is no longer the only test capable of confirming complete cytogenetic remission when validated RT-qPCR is available. It may still help detect emerging ACAs in overt relapse and/or when progression is evident."
+  },
+  {
+   "heading": "The International Scale for BCR::ABL1 measurement",
+   "content": "Every sample should have ABL1, GUSB or BCR reference-gene transcripts measured alongside BCR::ABL1 to assess sample quality and estimate the upper MRD level when BCR::ABL1 mRNA is undetectable. Any of the 3 reference genes is acceptable for routine testing, although the great majority of laboratories use ABL1. Other reference genes are not recommended because they have not been calibrated to the International Scale (IS) for BCR::ABL1 measurement. In patients expressing e13a2 and/or e14a2, the BCR::ABL1/reference-gene expression ratio should be reported on the IS regardless of whether RT-qPCR or RT-dPCR is used. IS percentages are relative to the standardized IRIS trial baseline, rather than each patient's pretreatment level, unlike the usual approach to MRD in other hematological malignancies."
+  },
+  {
+   "heading": "Table 2. Recommended tests for monitoring or investigating CML patients on treatment.",
+   "content": "The table contrasts routine on-treatment investigations with experimental or clinical-trial applications. It summarizes the recommendations and clinical roles of Interphase FISH, Qualitative RT-PCR, Cytogenetics, Quantitative RT-qPCR or RT-dPCR, NGS panels for myeloid and lymphoid genes, and BCR::ABL1 TKD mutation testing. The comparisons cover response monitoring, investigation of relapse or progression, detection of acquired chromosomal abnormalities, identification of potential therapeutic targets, and characterization of variants during remission."
+  },
+  {
+   "heading": "Fig. 4 The International Scale for BCR::ABL1 mRNA measurement.",
+   "content": "The figure relates local assays and calibrated kits/systems to the International Scale. IS results are percentages and/or molecular response (MR) levels referenced to the standardized IRIS baseline. Laboratories may measure BCR::ABL1 mRNA relative to ABL1, GUSB or BCR by RT-qPCR or RT-dPCR, then multiply the raw ratio by a laboratory-specific conversion factor (CF). Alternatively, a validated calibrated kit/system can report IS values directly. The diagram associates MR1 with 10%, MR2 with 1%, MR3/MMR with 0.1%, MR4 with 0.01%, and MR5 with 0.001%, and identifies the deep molecular response range. Local assays can differ in primers, probes and platforms."
+  },
+  {
+   "heading": "The International Scale for BCR::ABL1 measurement",
+   "content": "When BCR::ABL1 is undetectable, termed molecularly undetectable leukemia, the reference-gene transcript count in the same cDNA volume tested for BCR::ABL1 establishes that sample's sensitivity, as summarized in Table 3. Important IS thresholds are designated as MR levels. For example, BCR::ABL1IS ≤0.01% represents a ≥ 4-log reduction from the standardized baseline and is termed MR4. BCR::ABL1IS ≤1%, or MR2, is broadly equivalent to complete cytogenetic remission. Deep molecular response (DMR) generally means MR4 or deeper, whether BCR::ABL1 remains detectable or not. Reports should not use ‘complete molecular response’ or 0% BCR::ABL1IS, because a negative result is interpretable only when the sample-specific sensitivity is known. Reference-gene transcript counts indicate this sensitivity and should appear in every clinical report. Failure to detect BCR::ABL1 despite residual disease can simply reflect a technical problem, such as RNA degradation. Undetectable BCR::ABL1 mRNA with 45,000 ABL1 reference-gene transcripts indicates MR4.5."
+  },
+  {
+   "heading": "Table 3. Summary of reference gene numbers required for scoring deep molecular response.",
+   "content": "The table sets out the reference gene transcript requirements for assigning deep molecular response categories and the corresponding BCR::ABL1IS thresholds for positive samples. Its notes specify requirements for the tested cDNA volume and individual replicates."
+  },
+  {
+   "heading": "The International Scale for BCR::ABL1 measurement",
+   "content": "An undetectable BCR::ABL1 result with <10,000 ABL1 reference gene transcripts cannot be evaluated for DMR and should be classified as a technical failure. Laboratories performing RT-qPCR or RT-dPCR generally obtain IS results through laboratory-specific conversion factors (CFs) established by exchanging samples with an established reference laboratory, through CFs derived from secondary reference reagents calibrated against the 1st World Health Organisation (WHO) International Genetic Reference Panel for the quantitation of BCR::ABL1, or through validated diagnostic kits or devices calibrated against that panel. Published technical guidance explains conversion of raw RT-qPCR or RT-dPCR measurements into IS values, including sample quality requirements, replicate scoring and handling of undetectable BCR::ABL1 mRNA. Where resources allow, monitoring frequency should comply with the current European LeukemiaNet (ELN) clinical guidelines."
+  },
+  {
+   "heading": "Technical considerations",
+   "content": "Assessment of DMR requires optimised assays capable of detecting MR4.5 in most clinical samples. This depends on detection of small numbers of BCR::ABL1 mRNA targets, satisfactory RNA/cDNA quality and consistent rules for separating low-level positivity from undetectable disease. LoD must be established using clinical samples. Sensitivity estimates based only on cell line mixtures are not meaningful and should neither be used nor included in clinical reports. Optimisation to achieve the required LoD must also address the limit of blank (LoB), meaning the background false-positive rate, because this can undermine DMR assessment. Automated sensitive IS-based RT-qPCR systems, including Cepheid GeneXpert Ultra, or IS-calibrated RT-qPCR/RT-dPCR kits validated for DMR are often preferred to the complicated and costly development, validation and IS calibration of an in-house assay. GeneXpert is especially useful in resource-poor settings and is also widely used in developed countries. Peripheral blood should be collected with a non-heparin anticoagulant, in an adequate volume such as ≥4-5mls, and reach the laboratory as quickly as possible, ideally within 24 hours and no later than 48 hours. RNA should come from total leukocytes rather than mononuclear cells or another selected fraction. Where local MRD testing is unavailable, dried blood spots can be mailed at ambient temperature to an appropriate reference laboratory, although sensitivity is inferior to testing fresh samples. Continuing internal quality control (IQC) is required to identify assay drift and variability. Standards representing high and low disease levels should be tested frequently, ideally with every run, and their results incorporated into run acceptance criteria. For laboratory-developed tests, CFs may require revalidation, for example annually, and adjustment at suitable intervals according to IQC results, particularly after methodological or equipment changes. Revalidation can use sample exchange with a reference laboratory, calibrated secondary reagents, kits or systems, or stored samples with established IS values. Published criteria distinguish optimal from satisfactory variation in CFs over time. Unstable assays tend to perform poorly and frequently have CFs that cannot be validated. Alongside maximising stability, laboratories must ensure comparable amplification efficiencies for BCR::ABL1 and the selected reference gene; input quantity partly affects this parameter. Unequal efficiencies can distort estimated disease burden at both high and low levels. Plasmids containing both targets, such as ERM-AD623, allow straightforward longitudinal checks. Because RT-dPCR measures an endpoint, amplification efficiency differences affect it less than RT-qPCR, although the wide dynamic range needed for MRD challenges every technology. RT-dPCR is not intrinsically more sensitive than RT-qPCR. Nevertheless, its relative ease of measuring very low disease levels and testing larger cDNA quantities through multiple replicates has supported published applications in patients with DMR before or after treatment withdrawal. A validated IS-calibrated diagnostic dPCR kit is available, but dPCR methods and analysis otherwise remain largely unstandardized, and inter-centre variability is uncertain. Assays must undergo full validation for clinical reporting. Laboratories should quantify assay variability and report it so clinicians understand uncertainty of measurement (UoM) at important decision thresholds, including 10% BCR::ABL1IS and 0.1% BCR::ABL1IS. An international laboratory survey found a mean standard deviation of 0.2 log, approximately 1.6 fold on a linear scale, with greater variation at lower disease levels. At 0.1% BCR::ABL1IS, corresponding to MR3 or major molecular response (MMR), this variation gives a range of 0.063–0.16%, which may represent UoM at that level. Further reporting recommendations and descriptions of variability at high and low disease burdens are available in the cited technical guidance."
+  },
+  {
+   "heading": "Velocity of disease reduction on treatment",
+   "content": "RT-qPCR studies of pretreatment relative clone size have demonstrated significant differences between patients. The initial rate of disease decline during therapy, usually expressed as halving time, has prognostic relevance for early and later responses, including TFR. In patients who fail to reach the early molecular response target of ≤10% BCR::ABL1IS at 3 months on treatment, the decline in BCR::ABL1 mRNA from baseline can help distinguish those likely to do relatively well without changing therapy from those who may need another TKI. Standardising pretreatment measurements by RT-qPCR or RT-dPCR is difficult because the 3 established reference genes behave differently. These differences do not matter for standard MRD measurements but introduce gene-specific distortions at high disease burden. Most ABL1 primer/probe combinations amplify both ABL1 and BCR::ABL1, causing BCR::ABL1/ABL1 to plateau at its upper limit. For BCR, both unrearranged alleles contribute when the CML clone is small relative to normal cells, whereas only the single unrearranged allele contributes at high clone size. Consequently, the IS becomes unreliable above 10% BCR::ABL1IS. GUSB alone is entirely independent of BCR::ABL1, but a recent international comparison found relatively high, unexplained interlaboratory variability with GUSB-based MRD results. Mathematical correction of ABL1 and BCR behaviour is theoretically possible but performs poorly in practice because BCR::ABL1 and reference gene amplification efficiencies differ between laboratories. A standardised, broadly applicable method for measuring the decline from baseline therefore remains very difficult, and specific general recommendations cannot be provided. This approach remains a research tool. GUSB or BCR is generally expected to be more useful than ABL1 for early response kinetics, but prospective confirmation is still needed."
+  },
+  {
+   "heading": "MRD for patients with atypical BCR::ABL1 transcripts",
+   "content": "Patients whose predominant pretreatment isoform is an atypical BCR::ABL1 variant must be recognised so that appropriate MRD follow-up can be arranged. Standard RT-qPCR or RT-dPCR designs either fail to detect these fusions or detect them very inefficiently, potentially leading to an erroneous impression of an excellent response. Monitoring requires individually adapted, validated RT-qPCR or RT-dPCR assays. Results cannot be placed on the IS, so the usual time-dependent molecular milestones and treatment withdrawal criteria cannot be applied. Response trajectory and depth can instead be expressed as individual molecular response (IMR) levels relative to pretreatment BCR::ABL1 expression. Given the rarity of these fusions, a suitably qualified reference laboratory is the most appropriate monitoring setting, preferably using GUSB to support linear measurements at high disease levels. Although ELN 2020 limits consideration of TKI discontinuation for TFR to patients with standard e13a2 and/or e14a2 BCR::ABL1, atypical-variant cases are increasingly recognised as potential candidates. From a technical standpoint, the authors suggest that persistently undetectable molecular disease for >2 years together with a ≥4 log reduction from baseline might support eligibility, alongside other clinical requirements. The assay must be validated for low disease burdens. Evaluable samples must contain ≥10,000 ABL1 and/or ≥24,000 GUSB transcripts, ideally ≥32,000 ABL1 and/or ≥77,000 GUSB transcripts. As with standard e13a2/e14a2 disease, frequent testing after withdrawal is very important for detecting molecular relapse. FISH, even when hundreds of cells are examined, is generally regarded as insufficiently sensitive to guide stopping treatment. Wider access to high-quality molecular monitoring for atypical variants requires improvement."
+  },
+  {
+   "heading": "Clinical associations with common BCR::ABL1 isoforms",
+   "content": "Several studies have reported poorer molecular responses at various timepoints after starting imatinib in patients with e13a2 BCR::ABL1 than in those with e14a2. Most commercial kits and LDTs use one primer pair and a single probe to detect both cDNA types without differentiating them. Recent evidence suggests that small differences in PCR amplification efficiency explain at least part of the response difference: the larger e14a2 product amplifies less efficiently and therefore appears to show a better response. Amplicon length can also influence transcript-specific assays. RT-dPCR may overcome these technical differences because it is inherently more tolerant of factors affecting RT-qPCR efficiency. However, the RT-qPCR differences are small relative to normal assay variation, do not result in inferior outcomes and are thought to have little impact on individual management. Some studies also associate transcript type with TFR success, with e14a2 cases more likely to remain in remission, but the effect is not considered sufficient to change clinical management."
+  },
+  {
+   "heading": "Other approaches to MRD testing",
+   "content": "DNA-based MRD measurement theoretically offers easier intrinsic standardisation and more direct linkage to cell numbers than RNA-based analysis. In CML, however, each patient's genomic breakpoints must first be characterised, followed by design and validation of patient-specific qPCR or dPCR assays, making the process costly and time-consuming. DNA testing has yielded useful information about TFR biology and may help predict TFR outcomes, but routine cost-effectiveness appears unlikely. Single cell genomic analysis is another developing approach that has advanced rapidly. It could assess MRD across a broad dynamic range while identifying the cellular nature of residual BCR::ABL1-positive cells, but routine clinical implementation is probably many years away."
+  },
+  {
+   "heading": "Recommendations:",
+   "content": "CML MRD testing should use ABL1, BCR or GUSB as an internal reference. RT-dPCR is an acceptable substitute for RT-qPCR and may provide technical benefits, particularly at very low disease levels. For e13a2/e14a2 BCR::ABL1, RT-qPCR and RT-dPCR results should be reported on the International Scale for BCR::ABL1 measurement. Assays intended to assess deep molecular response should be optimised with clinical samples to achieve an LoD of MR4.5 or better without compromising the LoB, or background false-positive rate. Continuing internal quality control is essential for tracking assay stability. Atypical BCR::ABL1 fusions should be followed with bespoke RT-qPCR or RT-dPCR tests, with response expressed relative to the individual baseline. FISH is not recommended because its sensitivity is very limited compared with molecular methods, although it may help when molecular testing for atypical fusions is unavailable."
+  },
+  {
+   "heading": "Fig. 5 BCR::ABL1 TKD mutations.",
+   "content": "The figure maps ABL1 mutations reported in the literature in association with resistance to the ATP-competitive TKIs imatinib, dasatinib, nilotinib, bosutinib and ponatinib. It places mutations in relation to the illustrated protein domains and structural regions, including SH3, SH2, SH1 (kinase), the N-lobe, C-lobe, P-loop and A loop. The displayed variants include L248V/R, L384M, A366G, L387F/M, M388L, D276G, D287G, L273M, Y253H/F, Q252H/R, E275K/Q, E279K, E281K, M343T, M351T, A380T, T315I/A/L/M, N336S, Y342H, D363Y, L364I, K247R, F311L/I/V, E355G/D, F359V/I/C, T277A, I242T, H396R/P, I293V, L298V, A365V, V299L, E255K/V, V280A, V289A, Y393C, E258D, A344V, F317L/V/C/I, M244V, M237V, A397P, G250E/R/V, E459K, M472I, G514S, F486S, S417F/Y, P480L, I418S/V, E453G/K/V, P441L, E450K/A/G/V and S438C. An additional label appears as V<379I."
+  },
+  {
+   "heading": "BCR::ABL1 MUTATIONS AND MECHANISMS OF RESISTANCE TO TKIS Background",
+   "content": "Of the various mechanisms that can underlie a non-optimal TKI response in CML, secondary point mutations in the BCR::ABL1 TKD-encoding region are the only clinically actionable ones. They may change essential inhibitor-contact residues or alter protein conformation, reducing TKI binding affinity. Rational development of 2G, 3G and 4G TKIs has expanded options for patients with unsatisfactory responses, including mutation-positive patients. Knowledge of which imatinib-resistant or newly identified mutations confer resistance to dasatinib, nilotinib, bosutinib or ponatinib comes from combining in vitro half-maximal inhibitory concentration (IC50) measurements with in vivo observations of mutations selected during nonresponsive treatment. IC50 is generally measured as the concentration that inhibits by 50% the proliferation of BaF3 cells engineered to express a particular BCR::ABL1 mutant. More recent in vitro IC50 studies have examined compound mutations, meaning two mutations in cis on a single BCR::ABL1 molecule. Such combinations occur in a proportion of patients, mainly those with advanced disease after failure of ≥2 TKI lines. These data suggest that many compound mutants might resist 2G TKIs, and some, particularly combinations containing T315I, appear to resist ponatinib; in vivo evidence remains limited. The clinical usefulness of BCR::ABL1 TKD mutation testing at appropriate on-treatment timepoints is widely accepted. Detection of a TKI-resistant mutation should usually prompt a treatment change, and its identity helps rule out TKIs unlikely to work. An ELN-appointed expert panel issued guidance on indications, methods and interpretation in 2011. Since then, definitions of non-optimal response have changed, evidence on 2G and 3G TKI mutation susceptibilities has expanded, and mutation-testing technologies have advanced substantially. NGS and dPCR are now displacing Sanger sequencing as the gold standard. Retrospective and prospective NGS studies indicate that greater sensitivity may describe mutation status more accurately and detect emerging resistant mutations earlier."
+  },
+  {
+   "heading": "Fig. 6 Practical algorithm indicating when BCR::ABL1 TKD mutation testing should be performed based on BCR::ABL1 transcript levels at each timepoint during therapy.",
+   "content": "The algorithm relates mutation testing to BCR::ABL1 transcript thresholds of ≤10% BCR::ABL1IS at 3 m, ≤1% at 6 m, ≤0.1% at 12 m and ≤0.1% at any time. Its example states that a patient who has not reached ≤1% BCR::ABL1IS after 6 months should be considered for BCR::ABL1 TKD testing. If that response has been reached, TKD testing is unnecessary and reassessment should occur at 12 months. Mutation testing is generally not recommended when BCR::ABL1IS is ≤0.1%, partly because detection sensitivity is poor and amplification of the large fragment needed for fusion-specific mutation analysis may be difficult."
+  },
+  {
+   "heading": "How to perform BCR::ABL1 TKD mutation testing",
+   "content": "Resistance-associated BCR::ABL1 mutations are conventionally numbered against ABL1 isoform a, encoded by the normal transcript containing alternative first exon 1a. At publication, the Matched Annotation from the NCBI and the EMBL-EBI (MANE) select references were NP_005148.2 for protein, NM_005157.6 for mRNA and ENST00000318560.6 for Ensembl. Reports must avoid numbering against ABL1 isoform b, which contains alternative first exon 1b, because residues would shift by 19 amino acids: T315I in isoform 1a would become T334I in isoform 1b. Isoform b numbering is nevertheless common in biochemical literature on ABL1 structure, regulation and signalling outside CML. Clinical reports should provide full HGVS nomenclature, including the DNA/cDNA description, preferably a three letter amino acid protein description, and the appropriate reference sequence. They should also clearly give the abbreviated single letter protein notation widely used in clinical guidance. For example, NM_005157.6:c.944 C > T p.Thr315Ile for cDNA detection, or NM_005157.6:c.944 C > T p.(Thr315Ile) for genomic DNA detection, is commonly shortened to T315I. The document subsequently uses simplified variant notation. The TKD covers residues 232–516, according to O. Hantschel, personal communication. Mutations between amino acids 217 and 514 have been described in imatinib-resistant patients. More frequently detected examples involve functional regions: G250E, Y253H and E255K/V in the P-loop; T315I and F317L at TKI-contact residues; M351T and F359V in the SH2-contact region; and L387M and H396R in the activation loop. Far fewer mutants are established as resistant to 2G TKIs. Published ponatinib-resistant cases include the compound mutations T315I/E255K, T315I/E255V, T315I/F359V, T315I/G250E and T315I/M351T. Single mutations T315M and T315L have also emerged from pre-existing T315I clones after an additional nucleotide change. Asciminib is an allosteric inhibitor that binds the myristoyl-binding pocket, whereas the other TKIs bind the ATP-binding pocket. Its reported resistance mutation spectrum is therefore largely different. P223S, A337V, P465S, V468F and I502L are specifically linked to asciminib resistance, and further mutations have been selected in patients failing asciminib in published trials. Some, including P223S, lie outside the TKD but within regions covered by most amplification strategies used in ATP-competitive inhibitor resistance. The complete asciminib resistance spectrum probably remains undefined. In vitro prediction and apparent in vivo confirmation indicate poor asciminib sensitivity of the imatinib- and nilotinib-resistant F359V mutant. Asciminib-resistant patients have also shown T315I/E255K, T315I/F359I, T315I/E355G, T315I/M351T and T315I/E453Q compound mutations. Sequencing is the only approach capable of providing a detailed overall view of TKD mutation status, which underpinned the 2011 recommendation of Sanger sequencing as the gold standard. Sanger testing is relatively quick and straightforward but has a relatively poor LoD, usually around 15–20% VAF, equivalent to 15–20 mutant transcripts per 100 total BCR::ABL1 transcripts. Depending on sequence context and quality, variants around 10% VAF may sometimes be found. Retrospective and prospective studies have examined targeted NGS. Its lower LoD, 3–5% VAF for standard NGS and ≤0.5% for error corrected NGS, enables more accurate mutation assessment and earlier detection below the Sanger threshold. NGS can theoretically identify clonal relationships and compound mutations. However, distinguishing in cis from in trans depends on sequencing chemistry and read length, with longer reads preferred, and PCR-mediated recombination can compromise detection of low-level compound mutants. Many protocols use nested or hemi-nested RT-PCR to analyse the fusion TKD rather than normal unrearranged ABL1. This gives excellent specificity but may increase technical artefacts, so a single amplification protocol is preferable whenever feasible. Wider NGS implementation faces the absence of commercial kits, requiring development and internal validation of an LDT, and instrument throughput that necessitates batching. Balancing affordability against turnaround makes centralisation in reference laboratories necessary for practical NGS testing. Implementation is particularly difficult in developing countries, where accessible new technologies are needed. Other methods improve sensitivity over Sanger but use allele-specific primers or probes, restricting them to selected mutations. Sequenom MassArray combines multiplex primer extension with mass spectrometric identification of extended nucleotides and has been described for 31 imatinib- and 2G TKI-resistant mutations. Its cost and high throughput arguably favour large research studies rather than routine diagnosis. A more recent RT-dPCR approach detects 16 nucleotide substitutions linked to 2G TKI resistance, targeting mutations most likely to influence selection once a switch for poor response has been decided. Optimised RT-dPCR is more accurate and sensitive than NGS and is also quicker and simpler. However, predefined variant panels restrict it to particular actionable mutations, limiting usefulness to patients receiving or being considered for a TKI with available resistance assays. Any secondary BCR::ABL1 mutation may nevertheless indicate genetic instability and identify higher-risk patients who need closer monitoring. Because many mutations confer imatinib resistance, targeted dPCR may be of limited value for an imatinib warning response, where finding an imatinib-resistant mutation would decisively favour switching. Multiple retrospective and prospective studies firmly establish the clinical value of Sanger-based mutation detection, whereas not every low-level NGS mutation predicts relapse. Irrespective of detection method, cDNA is generally considered the best input for TKD testing because it permits amplification and specific analysis of fusion transcripts. Genomic DNA testing sequences both ABL1 and BCR::ABL1, generally worsening LoD because fusion alleles occur only in leukemic cells while ABL1 alleles occur in both leukemic and normal cells. Error-corrected NGS or digital PCR might theoretically overcome this problem. DNA-based targeted dPCR for T315I has been described in advanced disease, but systematic comparison is needed before DNA-based approaches can receive general endorsement. Sequencing technologies continue to evolve. Third generation instruments providing real-time reads of several kilobases are beginning to enter routine use. Nanopore and PacBio long-read methods have been reported for BCR::ABL1 TKD screening, but whether these or other third generation methods will replace current approaches is uncertain."
+  },
+  {
+   "heading": "Table 4. Mutations that have been consistently reported in the literature to confer resistance to 2G TKIs, ponatinib and asciminiba.",
+   "content": "The table lists mutations repeatedly associated with resistance to dasatinib, nilotinib, bosutinib, ponatinib and asciminib. Its notes caution that compound mutations can have different resistance profiles from mutations occurring in separate clones, that clinical evidence for those combinations remains limited, and that the asciminib list is provisional and based on published trials in extensively pretreated patients."
+  },
+  {
+   "heading": "Fig. 7 Schematic representation of the strategies commonly employed to amplify and sequence the TKD, either by Sanger sequencing or by NGS.",
+   "content": "The schematic depicts e13a2 and e14a2 p210 fusion transcripts and their SH3, SH2 and KD regions, with amino acid landmarks 64, 120, 125, 208, 232, 516 and 1130. After RNA is reverse-transcribed to cDNA, initial amplification uses a forward primer in BCR near the breakpoint, usually exon 12 or 13 so that both e13- and e14- variants are amplified, and a reverse primer in ABL1 immediately 3’ of the TKD-encoding sequence, usually exon 10. The first product can be fragmented, indexed and sequenced by NGS, or undergo a second amplification with internal primer pairs to create products of appropriate lengths for Sanger sequencing or NGS."
+  },
+  {
+   "heading": "Recommendations:",
+   "content": "Where available or accessible, targeted NGS is the recommended method for BCR::ABL1 TKD mutation testing, provided a reliable, validated assay is in place. Screening should be restricted to cases with BCR::ABL1 mRNA ≥0.1% IS, corresponding to ELN-defined failure or warning. Recommended starting material is RNA from peripheral blood or bone marrow leukocytes; routine genomic DNA analysis is not recommended. Digital PCR may be considered as an initial screen for particular mutations when a rapid TKI change is needed. Sanger sequencing remains acceptable when NGS cannot be obtained and does not constitute inappropriate patient management. A broad untargeted screen for 1st, 2nd and 3rd generation TKIs should cover, at minimum, the TKD-encoding sequence at residues 232 to 516. For asciminib resistance, screening should additionally include relevant regions beyond the TKD."
+  },
+  {
+   "heading": "When to perform BCR::ABL1 TKD mutation testing",
+   "content": "Mutations are generally understood to emerge under the selective pressure of TKI treatment. Before any TKI exposure at diagnosis, mutations, if present, would be below detection by current methods. This probably applies both to CP and the very rare patients presenting in BP, although evidence for BP is extremely scarce. During treatment, TKD testing supports decisions when response is unsatisfactory. ELN separates such responses into failure and warning. Failure usually requires changing therapy, while also investigating possible non-compliance. Warning permits either continuation or change after careful consideration of patient characteristics, comorbidities, tolerance and molecular response kinetics. ELN clinical recommendations include detection of a TKI-resistant mutation as a failure criterion; finding one in a warning case therefore favours switching. Failure and warning definitions are available for first- and second-line treatment. Loss of MMR during TKI therapy is an important failure criterion and is relatively often associated with acquisition of a resistant mutation. This differs from loss of MMR during an attempt at TKI discontinuation, when mutation testing is unwarranted because patients are known to respond well to their previous TKI. Sanger studies estimate resistant mutation frequencies of 20–35% in failure and 10–20% in warning, with variation by TKI, treatment line and disease phase. NGS reports give 40-50% in failure and 3040% in warning."
+  },
+  {
+   "heading": "Recommendations:",
+   "content": "BCR::ABL1 TKD mutation testing is indicated for failure or warning during 1st or 2nd line TKI therapy as defined by current ELN clinical recommendations. It is also indicated for relapse with BCR::ABL1IS ≥0.1% after allogeneic stem cell transplant if a mutation was detectable before transplantation. Testing is not indicated at diagnosis before any TKI treatment, after failure of a TFR attempt, or in patients with BCR::ABL1IS <0.1%. The exception after TFR failure is failure to regain MMR within 3–6 months of restarting TKI, when mutation testing is indicated. During third-line or later TKI treatment, testing should be considered if response has not improved after 3–6 months, and is indicated if response deteriorates, for example a ≥5-fold increase in BCR::ABL1IS with loss of MR3. Serial reassessment of a positive result might help with low-level mutations of uncertain or doubtful relevance. A further sample should be obtained after 1–3 months, according to response depth and kinetics. Serial mutation monitoring might also help when ordinary BCR::ABL1 transcript monitoring shows no response improvement after a TKI switch."
+  },
+  {
+   "heading": "How to use BCR::ABL1 TKD mutation results",
+   "content": "Whether a positive mutation finding warrants an immediate treatment change depends on the severity of the non-optimal response, the mutation type and abundance, and clinical evaluation of each patient's available alternatives. Reverse transcription and PCR errors can occur with any subsequent detection method, even with high-fidelity enzymes, but Sanger sequencing and digital PCR are less susceptible to false positives than NGS. Without error correction, such as unique molecular identifiers that barcode individual molecules, NGS artefacts are not uncommon, particularly at low VAF or low overall BCR::ABL1 levels. Bioinformatic processing should minimise these errors through measures such as strict coverage and base-call quality thresholds. Comprehensive databases of TKD variants in TKI-resistant patients are unavailable, although IC50 data exist for many mutations. Cellular IC50 does not always predict clinical response, so available published clinical response evidence should always be considered. Rare variants may be benign polymorphisms or incidental mutations unrelated to the poor response that prompted testing. NGS finds more variants of unknown significance, mostly at low levels. These may be genuine small subclones contributing jointly to resistance, genuine transient subclones without a selective advantage, or artefacts. Low-level variants, for example <15% VAF, that are not established as recurrent in CML generally require confirmation in an independent sample before being considered potentially actionable. A true resistance-driving mutation would be expected to expand on serial testing if treatment remains unchanged. NGS also frequently identifies insertions and deletions probably caused by alternative or abnormal splicing. The ‘35ins’ variant retains 35 intronic nucleotides between exon 8 and 9. NGS has found this insertion in up to 70% of patients screened for mutations, often, but not always, in a minor fraction of transcripts. Its Sanger prevalence is much lower, 1–2% of resistant patients, because of poorer sensitivity or because mixed chromatograms can be mistaken for background fluorescence from unincorporated dyes even when the insertion affects >20% of transcripts. Initial reports suggested a resistance role, but a later functional study convincingly showed that the truncated protein has no kinase activity or oncogenic properties. The insertion creates a stop codon after 10 intron-encoded residues. Consequently, this variant should not be reported. Mutation results should always be interpreted by a multidisciplinary team including molecular pathologists or laboratory scientists and clinicians with expertise in CML biology and treatment."
+  },
+  {
+   "heading": "Recommendations:",
+   "content": "A mutation detected by Sanger sequencing, or present in ≥15% of transcripts by NGS or dPCR, should prompt consideration of an immediate treatment change when it is known to resist the current TKI. A known resistance mutation affecting <15% of transcripts by NGS or digital PCR should prompt consideration of switching when an immediate change is judged preferable to observation, for example with continuously rising BCR::ABL1IS or suspected/overt progression. Mutations affecting <15% of transcripts that are not recognised as recurrent in CML should be confirmed using an independent sample before further consideration. Mutations of unknown clinical relevance, meaning never previously reported in the literature, should not cause an immediate treatment change unless the clinician judges the risks of continuing the current TKI to greatly exceed its benefits, for example in a warning setting. The ‘35ins’ variant should not be reported as a TKI-resistant mutation."
+  },
+  {
+   "heading": "BCR::ABL1-independent mechanisms of relapse",
+   "content": "Approximately half of relapses occur without evidence of a secondary BCR::ABL1 TKD mutation. Some may reflect nonadherence rather than biological resistance, with nonadherence arising for various reasons. Other patients acquire diverse secondary abnormalities, including ACAs and known or novel fusion genes. None of these is clinically targetable, so no specific investigation is regarded as mandatory. A myeloid gene panel may nevertheless occasionally find a potentially targetable abnormality in overt relapse with evidence of progression. Patients with persistent thrombocytosis or other MPN-suggestive features while their CML is in remission should undergo testing for JAK2 V617F and other MPN driver mutations. For unknown reasons, BCR::ABL1 and JAK2 V617F co-occur significantly more often than chance would predict. Clonal chromosome abnormalities in Ph-negative cells generally do not alter long-term outcome, although some patients with -7/7q may develop BCR::ABL1-negative MDS or a related myeloid neoplasm."
+  }
+ ],
+ "schema_version": "rich-flat-v2"
+}
