@@ -40,6 +40,7 @@ import pandas as pd
 import psutil
 
 from chunking.json_chunking import HierarchicalJSONChunker
+from chunking.norm_chunking import process_norms_file
 
 from chunking.document_plans.ficha_tecnica import DOCUMENT_PLAN_FC
 from chunking.document_plans.guideline import DOCUMENT_PLAN_GL
@@ -364,7 +365,11 @@ def load_documents(settings: Settings) -> list[dict[str, Any]]:
     files = sorted(
         path
         for path in settings.input_dir.rglob("*")
-        if path.is_file() and path.suffix.lower() == ".json"
+        if (
+            path.is_file()
+            and path.suffix.lower() == ".json"
+            and path.name.lower() != "normas.json"
+        )
     )
 
     if not files:
@@ -880,6 +885,105 @@ def save_summary(
         encoding="utf-8-sig",
     )
 
+# ============================================================
+# CHUNKING DE NORMAS
+# ============================================================
+
+def process_norms(
+    settings: Settings,
+    use_cache: bool = True,
+) -> None:
+    """Procesa normas.json de todas las subespecialidades."""
+
+    norm_files = sorted(
+        path
+        for path in settings.input_dir.glob("*/*/normas.json")
+        if path.is_file()
+    )
+
+    if not norm_files:
+        print("No se encontraron archivos normas.json.")
+        return
+
+    print("\n" + "=" * 60)
+    print("CHUNKING DE NORMAS")
+    print("=" * 60)
+    print(f"Archivos encontrados: {len(norm_files)}")
+
+    # Preparar documentos pendientes.
+    pending = []
+
+    for input_file in norm_files:
+        relative_path = input_file.relative_to(
+            settings.input_dir
+        )
+
+        specialty_name = normalize_name(
+            relative_path.parts[0]
+        )
+        subspecialty_name = normalize_name(
+            relative_path.parts[1]
+        )
+
+        doc_id = (
+            f"{specialty_name}_"
+            f"{subspecialty_name}_normas"
+        )
+
+        output_file = (
+            settings.output_dir
+            / relative_path.parent
+            / "chunk_results"
+            / f"{doc_id}.json"
+        )
+
+        # Reutilizar resultados existentes si no han
+        # cambiado los archivos de entrada.
+        if (
+            use_cache
+            and output_file.is_file()
+            and output_file.stat().st_mtime_ns
+            >= input_file.stat().st_mtime_ns
+        ):
+            print(f"Normas ya procesadas: {relative_path}")
+            continue
+
+        pending.append(input_file)
+
+    if not pending:
+        print("Todas las normas ya están procesadas.")
+        return
+
+    # Cargar tokenizer una sola vez.
+    tokenizer = create_tokenizer(
+        settings.model_name
+    )
+
+    total_chunks = 0
+
+    for index, input_file in enumerate(pending, start=1):
+
+        result = process_norms_file(
+            input_file=input_file,
+            input_root=settings.input_dir,
+            output_root=settings.output_dir,
+            tokenizer=tokenizer,
+            max_tokens=settings.max_tokens,
+            overwrite=True,
+            dry_run=False,
+        )
+
+        total_chunks += result["number_of_chunks"]
+
+        print(
+            f"[{index}/{len(pending)}] "
+            f"{result['input_file']} "
+            f"→ {result['number_of_chunks']} chunks"
+        )
+
+    print("\nChunking de normas finalizado.")
+    print(f"Archivos procesados: {len(pending)}")
+    print(f"Chunks generados: {total_chunks}")
 
 # ============================================================
 # EJECUCIÓN PRINCIPAL
@@ -1089,7 +1193,7 @@ def main(
                     summary_rows.append(metrics)
 
     # --------------------------------------------------------
-    # GUARDAR RESUMEN
+    # GUARDAR RESUMEN DEL CHUNKING JERÁRQUICO
     # --------------------------------------------------------
 
     save_summary(
@@ -1098,10 +1202,18 @@ def main(
         summary_rows,
     )
 
-    print(
-        f"Chunking finalizado. Resumen: {summary_file}"
+    # --------------------------------------------------------
+    # CHUNKING DE NORMAS
+    # --------------------------------------------------------
+
+    process_norms(
+        settings=settings,
+        use_cache=use_cache,
     )
 
+    print(
+        f"\nChunking finalizado. Resumen: {summary_file}"
+    )
 
 # ============================================================
 # INTERFAZ DE LÍNEA DE COMANDOS
