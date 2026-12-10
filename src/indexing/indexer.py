@@ -47,6 +47,29 @@ COLLECTION_MODES = {
 # Límite máximo de longitud utilizado para los nombres de colección.
 MAX_COLLECTION_NAME_LENGTH = 255
 
+# ============================================================
+# METADATOS ESPECÍFICOS DE NORMAS
+# ============================================================
+
+NORM_METADATA_FIELDS = (
+    "norm_id",
+    "source_file",
+    "source_doi",
+    "source_url",
+    "source_citation",
+    "source_type",
+    "source_date",
+    "importance",
+    "priority",
+    "evidence_level",
+    "recommendation_grade",
+    "condition",
+    "scenario",
+    "norm_type",
+    "subcondition",
+    "tags",
+    "complementary_citations",
+)
 
 # ============================================================
 # FUNCIONES AUXILIARES
@@ -356,27 +379,34 @@ def validate_chunk(
 # GENERACIÓN DE IDENTIFICADORES
 # ============================================================
 
+
 def generate_chunk_ids(
     doc_id: str,
     chunk_index: int,
+    norm_id: str | None = None,
 ) -> tuple[str, str]:
-    """Genera el identificador legible y el UUID de Qdrant.
+    """Genera identificadores deterministas de chunks.
 
-    El chunk_id depende únicamente del documento y de
-    la posición del chunk dentro de ese documento.
-
-    No depende de la colección ni del modelo de embeddings.
-
-    Un mismo chunk mantiene así su identidad en diferentes
-    modalidades de indexación.
-
-    Nota:
-        Si el documento se vuelve a dividir, el índice puede
-        referirse a otro texto. En ese caso debe actualizarse
-        el punto de Qdrant y eliminar los puntos obsoletos.
+    Para normas utiliza su ID original.
+    Para el resto mantiene el índice del chunk.
     """
 
-    chunk_id = f"{doc_id}_chunk_{chunk_index:06d}"
+    if norm_id is not None:
+
+        norm_id = _require_string(
+            norm_id,
+            "norm_id",
+        )
+
+        chunk_id = (
+            f"{doc_id}_norm_{_collection_component(norm_id)}"
+        )
+
+    else:
+
+        chunk_id = (
+            f"{doc_id}_chunk_{chunk_index:06d}"
+        )
 
     point_id = str(
         uuid.uuid5(
@@ -386,7 +416,6 @@ def generate_chunk_ids(
     )
 
     return chunk_id, point_id
-
 
 # ============================================================
 # LECTURA Y NORMALIZACIÓN DE DOCUMENTOS
@@ -523,10 +552,19 @@ def iter_index_records(
                 source_file=file_path,
             )
 
-            # Crear identificadores estables.
+            # Crear identificadores
+            norm_id = None
+
+            if document["document_type"] == "normas":
+                norm_id = _require_string(
+                    chunk.get("norm_id"),
+                    f"norm_id ({file_path})",
+                )
+
             chunk_id, point_id = generate_chunk_ids(
                 doc_id=doc_id,
                 chunk_index=chunk_index,
+                norm_id=norm_id,
             )
 
             # Construir el payload que se almacenará
@@ -542,6 +580,13 @@ def iter_index_records(
                 "fields": list(chunk["fields"]),
                 "token_count": chunk["token_count"],
             }
+            # Incorporar metadatos adicionales de normas.json
+            if document["document_type"] == "normas":
+                payload.update({
+                    field: chunk[field]
+                    for field in NORM_METADATA_FIELDS
+                    if field in chunk
+                })
 
             # No se genera ningún embedding aquí.
             # El texto se enviará después a embedder.py.

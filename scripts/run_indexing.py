@@ -1,4 +1,3 @@
-
 """Runner de indexación de documentos clínicos en Qdrant.
 
 Lee los JSON generados por run_chunking.py, prepara los registros,
