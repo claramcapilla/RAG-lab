@@ -10,6 +10,7 @@ Salida:
     data/ground_truth/generated_questions.jsonl
 
 Campos:
+    - question_id
     - question
     - gold_answer
     - specialty
@@ -515,11 +516,21 @@ def build_mock_questions(
 
 
 def write_jsonl(path: Path, records: list[dict[str, Any]]) -> None:
-    """Escribe la salida final en JSONL, una línea por pregunta."""
+    """Escribe la salida final en JSONL con identificadores consecutivos."""
     path.parent.mkdir(parents=True, exist_ok=True)
+
     with path.open("x", encoding="utf-8") as handle:
-        for record in records:
-            handle.write(json.dumps(record, ensure_ascii=False) + "\n")
+
+        for i, record in enumerate(records, start=1):
+
+            record_with_id = {
+                "question_id": f"Q-{i:03d}",
+                **record,
+            }
+
+            handle.write(
+                json.dumps(record_with_id, ensure_ascii=False) + "\n"
+            )
 
 
 def discover_documents(input_dir: Path) -> list[tuple[Path, str, str]]:
