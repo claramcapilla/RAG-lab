@@ -7,7 +7,7 @@
   "judge": {
     "model_name": "AtlaAI/Selene-1-Mini-Llama-3.1-8B",
     "version": "judge_v1",
-    "top_k": null,
+    "top_k": 10,
     "include_reason": false
   },
   "execution": {

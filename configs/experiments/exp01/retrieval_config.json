@@ -7,10 +7,10 @@
     "output_name": "retrieval01.json",
 
     "collection_mode": "specialty",
-    "search_scope": null,
+    "search_scope": "specialty",
 
     "method": "dense",
-    "top_k": 5,
+    "top_k": 10,
     "prefetch_limit": 30,
     "rrf_k": 2,
     "rrf_weights": [3.0, 1.0],
@@ -18,7 +18,7 @@
     "bm25_field": "text",
     "prepare_bm25_index": false,
 
-    "specialty": "oncohematologia",
+    "specialty": null,
     "subspecialty": null,
     "document_type": null,
     "group_name": null,

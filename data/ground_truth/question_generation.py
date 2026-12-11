@@ -23,9 +23,9 @@ Funcionalidades:
     - Reutilización de embeddings previamente calculados.
 
 Uso:
-    python data/ground_truth/generate_questions.py --dry-run
-    python data/ground_truth/generate_questions.py
-    python data/ground_truth/generate_questions.py --model gpt-4o-mini
+    python data/ground_truth/question_generation.py --dry-run
+    python data/ground_truth/question_generation.py
+    python data/ground_truth/question_generation.py --model gpt-4o-mini
 """
 
 from __future__ import annotations

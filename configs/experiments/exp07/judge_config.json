@@ -1,0 +1,19 @@
+
+{
+  "paths": {
+    "retrieval_file": "output/retrieval/exp07/retrieval07.json",
+    "output_file": "output/judge/exp07/judge07.csv"
+  },
+  "judge": {
+    "model_name": "AtlaAI/Selene-1-Mini-Llama-3.1-8B",
+    "version": "judge_v1",
+    "top_k": 10,
+    "include_reason": false
+  },
+  "execution": {
+    "gpu_ids": [0],
+    "batch_size": 1,
+    "sample_questions": null,
+    "seed": 42
+  }
+}

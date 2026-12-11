@@ -1,16 +1,16 @@
 {
-  "indexing_config": "configs/experiments/exp01/indexing_config.json",
-  "qdrant_config": "configs/experiments/exp01/qdrant_config.json",
+  "indexing_config": "configs/experiments/exp09/indexing_config.json",
+  "qdrant_config": "configs/experiments/exp09/qdrant_config.json",
   "retrieval": {
     "ground_truth_file": "questions_oncohematologia.jsonl",
-    "output_dir": "output/retrieval/exp01",
-    "output_name": "retrieval01.json",
+    "output_dir": "output/retrieval/exp09",
+    "output_name": "retrieval09.json",
 
-    "collection_mode": "specialty",
-    "search_scope": null,
+    "collection_mode": "subspecialty",
+    "search_scope": "specialty",
 
     "method": "dense",
-    "top_k": 5,
+    "top_k": 10,
     "prefetch_limit": 30,
     "rrf_k": 2,
     "rrf_weights": [3.0, 1.0],
@@ -18,7 +18,7 @@
     "bm25_field": "text",
     "prepare_bm25_index": false,
 
-    "specialty": "oncohematologia",
+    "specialty": null,
     "subspecialty": null,
     "document_type": null,
     "group_name": null,
