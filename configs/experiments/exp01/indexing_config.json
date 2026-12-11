@@ -5,13 +5,13 @@
     "output_dir": "output/indexing/oncohematologia_specialty"
   },
   "collection_mode": "specialty",
-  "collection_prefix": "exp01",
+  "collection_prefix": "A",
   "output_name": "indexing_specialty.json",
   "embeddings": {
     "model_name": "Qwen/Qwen3-Embedding-4B",
     "normalize_embeddings": true,
     "trust_remote_code": false,
-    "document_prefix": "exp01"
+    "document_prefix": "A"
   },
   "execution": {
     "num_workers": 1,

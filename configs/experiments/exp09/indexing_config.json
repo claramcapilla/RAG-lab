@@ -5,13 +5,13 @@
     "output_dir": "output/indexing/oncohematologia_subspecialty"
   },
   "collection_mode": "subspecialty",
-  "collection_prefix": "exp02",
-  "output_name": "indexing_specialty.json",
+  "collection_prefix": "B",
+  "output_name": "indexing_subspecialty.json",
   "embeddings": {
     "model_name": "Qwen/Qwen3-Embedding-4B",
     "normalize_embeddings": true,
     "trust_remote_code": false,
-    "document_prefix": "exp02"
+    "document_prefix": "B"
   },
   "execution": {
     "num_workers": 1,
@@ -23,5 +23,5 @@
     "use_cache": true,
     "recreate_collections": false
   },
-  "qdrant_config": "configs/experiments/exp02/qdrant_config.json"
+  "qdrant_config": "configs/experiments/exp09/qdrant_config.json"
 }
