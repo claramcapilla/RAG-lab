@@ -1,9 +1,7 @@
-
 """Reranking de chunks recuperados mediante CrossEncoder."""
 
 from __future__ import annotations
 
-import copy
 import time
 
 from typing import Any
@@ -39,9 +37,13 @@ def rerank_hits(
     hits: list[dict[str, Any]],
     reranker: CrossEncoder,
     batch_size: int,
-    candidate_k: int,
 ) -> tuple[list[dict[str, Any]], float]:
-    """Reordena los candidatos según su relevancia."""
+    """Reordena todos los chunks según su relevancia."""
+
+    if batch_size <= 0:
+        raise ValueError(
+            "batch_size debe ser mayor que 0."
+        )
 
     if not hits:
         return [], 0.0
@@ -55,14 +57,11 @@ def rerank_hits(
         key=lambda hit: int(hit["rank"]),
     )
 
-    # Seleccionar los primeros candidate_k.
-    selected_hits = ordered_hits[:candidate_k]
-
     # Comprobar que todos contienen texto.
     if any(
         not isinstance(hit.get("text"), str)
         or not hit["text"].strip()
-        for hit in selected_hits
+        for hit in ordered_hits
     ):
         raise ValueError(
             "Hay chunks sin texto para reranking."
@@ -74,7 +73,7 @@ def rerank_hits(
 
     pairs = [
         (question, hit["text"])
-        for hit in selected_hits
+        for hit in ordered_hits
     ]
 
     # --------------------------------------------------------
@@ -98,7 +97,7 @@ def rerank_hits(
 
     if (
         scores.ndim != 1
-        or len(scores) != len(selected_hits)
+        or len(scores) != len(ordered_hits)
     ):
         raise ValueError(
             "El reranker debe devolver un score por chunk."
@@ -115,9 +114,9 @@ def rerank_hits(
 
     reordered = []
 
-    for hit, score in zip(selected_hits, scores):
+    for hit, score in zip(ordered_hits, scores):
 
-        item = copy.deepcopy(hit)
+        item = dict(hit)
 
         item["retrieval_rank"] = int(hit["rank"])
         item["retrieval_score"] = hit.get("score")
@@ -136,8 +135,11 @@ def rerank_hits(
         ),
     )
 
+    # Actualizar ranking y score.
     for rank, item in enumerate(reordered, start=1):
+
         item["rank"] = rank
+        item["score"] = item["rerank_score"]
 
     return reordered, elapsed
 
@@ -150,9 +152,8 @@ def rerank_question(
     result: dict[str, Any],
     reranker: CrossEncoder,
     batch_size: int,
-    candidate_k: int,
 ) -> tuple[dict[str, Any], float]:
-    """Aplica reranking a una pregunta del retrieval."""
+    """Aplica reranking conservando la estructura del retrieval."""
 
     question = result.get("question")
 
@@ -161,58 +162,22 @@ def rerank_question(
             "La pregunta no contiene un texto válido."
         )
 
-    # Formato actual de RAG-lab.
-    if "retrieved_chunks" in result:
+    hits = result.get("retrieved_chunks")
 
-        hits = result["retrieved_chunks"]
-
-        if not isinstance(hits, list):
-            raise ValueError(
-                "'retrieved_chunks' debe ser una lista."
-            )
-
-        reordered, elapsed = rerank_hits(
-            question=question,
-            hits=hits,
-            reranker=reranker,
-            batch_size=batch_size,
-            candidate_k=candidate_k,
+    if not isinstance(hits, list):
+        raise ValueError(
+            "'retrieved_chunks' debe ser una lista."
         )
 
-        return {
-            "retrieved_chunks": reordered
-        }, elapsed
-
-    # Compatibilidad con el formato antiguo.
-    if "strategies" in result:
-
-        strategies = result["strategies"]
-
-        if not isinstance(strategies, dict):
-            raise ValueError(
-                "'strategies' debe ser un diccionario."
-            )
-
-        reranked_strategies = {}
-        total_seconds = 0.0
-
-        for strategy, hits in strategies.items():
-
-            reordered, elapsed = rerank_hits(
-                question=question,
-                hits=hits,
-                reranker=reranker,
-                batch_size=batch_size,
-                candidate_k=candidate_k,
-            )
-
-            reranked_strategies[strategy] = reordered
-            total_seconds += elapsed
-
-        return {
-            "strategies": reranked_strategies
-        }, total_seconds
-
-    raise ValueError(
-        "Estructura de resultados de retrieval desconocida."
+    reordered, elapsed = rerank_hits(
+        question=question,
+        hits=hits,
+        reranker=reranker,
+        batch_size=batch_size,
     )
+
+    # Conservar todos los campos originales.
+    return {
+        **result,
+        "retrieved_chunks": reordered,
+    }, elapsed

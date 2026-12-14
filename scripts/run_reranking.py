@@ -1,18 +1,18 @@
-
-"""Ejecuta reranking sobre los resultados de retrieval."""
+"""Ejecuta reranking sobre todos los chunks recuperados."""
 
 from __future__ import annotations
 
 import argparse
-import copy
 import json
 import sys
 import time
+import logging
 
 from pathlib import Path
 from typing import Any
 
 import torch
+from tqdm import tqdm
 
 
 # ============================================================
@@ -89,12 +89,14 @@ def resolve_device(configured_device: str) -> str:
         )
 
     if configured_device.startswith("cuda"):
+
         if not torch.cuda.is_available():
             raise RuntimeError(
                 "Se ha solicitado CUDA, pero no está disponible."
             )
 
         if ":" in configured_device:
+
             gpu_id = int(configured_device.split(":")[1])
 
             if gpu_id < 0 or gpu_id >= torch.cuda.device_count():
@@ -103,6 +105,7 @@ def resolve_device(configured_device: str) -> str:
                 )
 
     elif configured_device != "cpu":
+
         raise ValueError(
             "device debe ser auto, cpu o cuda:N."
         )
@@ -110,13 +113,11 @@ def resolve_device(configured_device: str) -> str:
     return configured_device
 
 
-def build_output_paths(
+def build_output_path(
     output_dir: Path,
     output_name: str,
-    candidate_k: int,
-    output_k: list[int],
-) -> dict[int, Path]:
-    """Construye los nombres de los resultados."""
+) -> Path:
+    """Construye la ruta del archivo de resultados."""
 
     if (
         not isinstance(output_name, str)
@@ -130,12 +131,7 @@ def build_output_paths(
             "como 'reranking01'."
         )
 
-    return {
-        k: output_dir / (
-            f"{output_name}_c{candidate_k}_top{k}.json"
-        )
-        for k in output_k
-    }
+    return output_dir / f"{output_name}.json"
 
 
 def save_results(
@@ -150,6 +146,7 @@ def save_results(
     )
 
     with output_file.open("x", encoding="utf-8") as file:
+
         json.dump(
             results,
             file,
@@ -161,6 +158,45 @@ def save_results(
 # ============================================================
 # ARGUMENTOS CLI
 # ============================================================
+
+def setup_logger(log_file: Path) -> logging.Logger:
+    """Configura el registro de ejecución en archivo y terminal."""
+
+    log_file.parent.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
+
+    logger = logging.getLogger("reranking")
+    logger.setLevel(logging.INFO)
+    logger.propagate = False
+
+    # Evitar duplicar handlers.
+    for handler in logger.handlers[:]:
+        handler.close()
+        logger.removeHandler(handler)
+
+    formatter = logging.Formatter(
+        fmt="%(asctime)s | %(levelname)s | %(message)s",
+        datefmt="%Y-%m-%d %H:%M:%S",
+    )
+
+    # Guardar mensajes en un archivo.
+    file_handler = logging.FileHandler(
+        log_file,
+        mode="a",
+        encoding="utf-8",
+    )
+    file_handler.setFormatter(formatter)
+
+    # Mostrar mensajes por terminal.
+    console_handler = logging.StreamHandler(sys.stdout)
+    console_handler.setFormatter(formatter)
+
+    logger.addHandler(file_handler)
+    logger.addHandler(console_handler)
+
+    return logger
 
 def parse_args() -> argparse.Namespace:
 
@@ -228,54 +264,29 @@ def main() -> None:
         "max_length",
     )
 
-    candidate_k = positive_int(
-        options["candidate_k"],
-        "candidate_k",
-    )
-
-    raw_output_k = options["output_k"]
-
-    if (
-        not isinstance(raw_output_k, list)
-        or not raw_output_k
-    ):
-        raise ValueError(
-            "output_k debe ser una lista no vacía."
-        )
-
-    for k in raw_output_k:
-        positive_int(k, "output_k")
-
-    output_k = sorted(set(raw_output_k))
-
-    if any(k > candidate_k for k in output_k):
-        raise ValueError(
-            "Los valores de output_k no pueden "
-            "superar candidate_k."
-        )
-
     device = resolve_device(
         options.get("device", "auto")
     )
 
     # --------------------------------------------------------
-    # 4. PREPARAR ARCHIVOS DE SALIDA
+    # 4. PREPARAR ARCHIVO DE SALIDA
     # --------------------------------------------------------
 
-    output_paths = build_output_paths(
+    output_file = build_output_path(
         output_dir=output_dir,
         output_name=output_name,
-        candidate_k=candidate_k,
-        output_k=output_k,
     )
 
-    for output_file in output_paths.values():
+    if output_file.exists():
 
-        if output_file.exists():
-            raise FileExistsError(
-                f"El resultado ya existe: {output_file}\n"
-                "Utiliza otro output_name para no sobrescribirlo."
-            )
+        raise FileExistsError(
+            f"El resultado ya existe: {output_file}\n"
+            "Utiliza otro output_name para no sobrescribirlo."
+        )
+
+    # Configurar archivo de log.
+    log_file = output_file.with_suffix(".log")
+    logger = setup_logger(log_file)
 
     # --------------------------------------------------------
     # 5. CARGAR RESULTADOS DE RETRIEVAL
@@ -293,54 +304,55 @@ def main() -> None:
             "El archivo de retrieval está vacío."
         )
 
-    max_output_k = max(output_k)
-
+    # Validar la estructura antes de cargar el modelo.
     for result in results:
 
-        if "retrieved_chunks" in result:
-            hits = result["retrieved_chunks"]
-            hit_groups = [hits]
-
-        elif "strategies" in result:
-            hit_groups = list(result["strategies"].values())
-
-        else:
+        if not isinstance(result, dict):
             raise ValueError(
-                "Estructura de retrieval desconocida."
+                "Cada resultado debe ser un diccionario."
             )
 
-        for hits in hit_groups:
-            if not isinstance(hits, list):
-                raise ValueError(
-                    "Los chunks deben estar en una lista."
-                )
+        if "retrieved_chunks" not in result:
+            raise ValueError(
+                "Falta 'retrieved_chunks' en la pregunta "
+                f"{result.get('question_id')}."
+            )
 
-            if len(hits) < max_output_k:
-                raise ValueError(
-                    "El retrieval no contiene suficientes "
-                    f"candidatos para generar top-{max_output_k}. "
-                    f"Pregunta: {result.get('question_id')}. "
-                    f"Chunks disponibles: {len(hits)}."
-                )
+        if not isinstance(result["retrieved_chunks"], list):
+            raise ValueError(
+                "'retrieved_chunks' debe ser una lista."
+            )
+
+    total_chunks = sum(
+        len(result["retrieved_chunks"])
+        for result in results
+    )
 
     # --------------------------------------------------------
     # 6. MOSTRAR CONFIGURACIÓN
     # --------------------------------------------------------
 
-    print("\n" + "=" * 70)
-    print("INICIO DE RERANKING")
-    print("=" * 70)
+    logger.info("=" * 70)
+    logger.info("INICIO DE RERANKING")
+    logger.info("=" * 70)
 
-    print(f"Retrieval:    {input_file}")
-    print(f"Modelo:       {model_name}")
-    print(f"Dispositivo:  {device}")
-    print(f"Candidatos:   {candidate_k}")
-    print(f"Top-k:        {output_k}")
-    print(f"Preguntas:    {len(results)}")
+    logger.info(f"Retrieval:      {input_file}")
+    logger.info(f"Configuración:  {config_file}")
+    logger.info(f"Salida:         {output_file}")
+    logger.info(f"Modelo:         {model_name}")
+    logger.info(f"Dispositivo:    {device}")
+    logger.info(f"Batch size:     {batch_size}")
+    logger.info(f"Max length:     {max_length}")
+    logger.info(f"Preguntas:      {len(results)}")
+    logger.info(f"Chunks totales: {total_chunks}")
 
     # --------------------------------------------------------
     # 7. CARGAR CROSSENCODER
     # --------------------------------------------------------
+
+    logger.info("Cargando modelo de reranking...")
+
+    model_start = time.perf_counter()
 
     reranker = load_reranker(
         model_name=model_name,
@@ -348,86 +360,79 @@ def main() -> None:
         max_length=max_length,
     )
 
+    model_load_seconds = time.perf_counter() - model_start
+
+    logger.info(
+        f"Modelo cargado correctamente en "
+        f"{model_load_seconds:.2f} s."
+    )
+
     # --------------------------------------------------------
     # 8. EJECUTAR RERANKING
     # --------------------------------------------------------
 
-    outputs = {
-        k: []
-        for k in output_k
-    }
-
+    output_results = []
     total_inference_seconds = 0.0
 
     for index, result in enumerate(
-        results,
+        tqdm(
+            results,
+            desc="Aplicando reranking",
+            unit="pregunta",
+        ),
         start=1,
     ):
 
-        reranked_data, elapsed = rerank_question(
-            result=result,
-            reranker=reranker,
-            batch_size=batch_size,
-            candidate_k=candidate_k,
-        )
+        try:
+            reranked_result, elapsed = rerank_question(
+                result=result,
+                reranker=reranker,
+                batch_size=batch_size,
+            )
 
-        total_inference_seconds += elapsed
+            total_inference_seconds += elapsed
 
-        for k in output_k:
+            original_count = len(
+                result["retrieved_chunks"]
+            )
 
-            output_result = copy.deepcopy(result)
+            reranked_count = len(
+                reranked_result["retrieved_chunks"]
+            )
 
-            # Formato actual de RAG-lab.
-            if "retrieved_chunks" in reranked_data:
-
-                output_result["retrieved_chunks"] = (
-                    copy.deepcopy(
-                        reranked_data["retrieved_chunks"][:k]
-                    )
+            if original_count != reranked_count:
+                raise RuntimeError(
+                    "El número de chunks ha cambiado durante "
+                    f"el reranking de {result.get('question_id')}. "
+                    f"Originales: {original_count}. "
+                    f"Reordenados: {reranked_count}."
                 )
 
-            # Formato antiguo con varias estrategias.
-            else:
+            output_results.append(reranked_result)
 
-                output_result["strategies"] = {
-                    strategy: copy.deepcopy(hits[:k])
-                    for strategy, hits
-                    in reranked_data["strategies"].items()
-                }
+            # Registrar el progreso cada 10 preguntas.
+            if index % 10 == 0 or index == len(results):
+                logger.info(
+                    f"Preguntas procesadas: {index}/{len(results)}"
+                    f" | Tiempo acumulado de inferencia: "
+                    f"{total_inference_seconds:.2f} s"
+                )
 
-            # Registrar configuración aplicada.
-            output_result["reranker_model"] = model_name
-
-            output_result["reranking_candidates"] = (
-                candidate_k
+        except Exception:
+            logger.exception(
+                f"Error durante el reranking de "
+                f"{result.get('question_id')}"
             )
-
-            output_result["reranking_top_k"] = k
-
-            output_result["reranking_seconds"] = elapsed
-
-            outputs[k].append(output_result)
-
-        if index % 10 == 0 or index == len(results):
-            print(
-                f"Preguntas procesadas: "
-                f"{index}/{len(results)}"
-            )
+            raise
 
     # --------------------------------------------------------
     # 9. GUARDAR RESULTADOS
     # --------------------------------------------------------
 
-    for k, output_results in outputs.items():
-
-        output_file = output_paths[k]
-
-        save_results(
-            output_file=output_file,
-            results=output_results,
-        )
-
-        print(f"Guardado: {output_file}")
+    save_results(
+        output_file=output_file,
+        results=output_results,
+    )
 
     # --------------------------------------------------------
     # 10. RESUMEN FINAL
@@ -435,25 +440,56 @@ def main() -> None:
 
     total_seconds = time.perf_counter() - start_time
 
-    print("\n" + "=" * 70)
-    print("RERANKING FINALIZADO")
-    print("=" * 70)
-
-    print(
-        f"Preguntas: {len(results)}"
+    total_reranked_chunks = sum(
+        len(result["retrieved_chunks"])
+        for result in output_results
     )
 
-    print(
-        f"Tiempo de inferencia: "
+    logger.info("=" * 70)
+    logger.info("RERANKING FINALIZADO")
+    logger.info("=" * 70)
+
+    logger.info(
+        f"Preguntas procesadas:  {len(output_results)}"
+    )
+
+    logger.info(
+        f"Chunks originales:     {total_chunks}"
+    )
+
+    logger.info(
+        f"Chunks reordenados:    {total_reranked_chunks}"
+    )
+
+    logger.info(
+        f"Tiempo de carga del modelo: "
+        f"{model_load_seconds:.2f} s"
+    )
+
+    logger.info(
+        f"Tiempo de inferencia:  "
         f"{total_inference_seconds:.2f} s"
     )
 
-    print(
-        f"Tiempo total: {total_seconds:.2f} s"
+    logger.info(
+        f"Tiempo medio/pregunta: "
+        f"{total_inference_seconds / len(results):.4f} s"
     )
 
-    print("=" * 70)
+    if total_reranked_chunks > 0:
+        logger.info(
+            f"Tiempo medio/chunk:    "
+            f"{total_inference_seconds / total_reranked_chunks:.4f} s"
+        )
 
+    logger.info(
+        f"Tiempo total:          {total_seconds:.2f} s"
+    )
+
+    logger.info(f"Archivo de salida:     {output_file}")
+    logger.info(f"Archivo de log:        {log_file}")
+
+    logger.info("=" * 70)
 
 # ============================================================
 # PUNTO DE ENTRADA

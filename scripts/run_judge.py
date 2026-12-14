@@ -40,7 +40,7 @@ if str(SRC_DIR) not in sys.path:
 # IMPORTS DEL PROYECTO
 # ============================================================
 
-from evaluation.judge import (
+from judge.judge import (
     initialize_judge_worker,
     warmup_judge_worker,
     judge_batch,

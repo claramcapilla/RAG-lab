@@ -1,10 +1,10 @@
 {
-  "indexing_config": "configs/experiments/exp15/indexing_config.json",
-  "qdrant_config": "configs/experiments/exp15/qdrant_config.json",
+  "indexing_config": "configs/experiments/exp14/indexing_config.json",
+  "qdrant_config": "configs/experiments/exp14/qdrant_config.json",
   "retrieval": {
     "ground_truth_file": "questions_oncohematologia.jsonl",
-    "output_dir": "output/retrieval/exp15",
-    "output_name": "retrieval15.json",
+    "output_dir": "output/retrieval/exp14",
+    "output_name": "retrieval14.json",
 
     "collection_mode": "subspecialty",
     "search_scope": "subspecialty",
