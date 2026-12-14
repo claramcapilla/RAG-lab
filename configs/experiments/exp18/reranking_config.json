@@ -7,7 +7,7 @@
     "reranking": {
         "model_name": "Qwen/Qwen3-Reranker-8B",
         "device": "auto",
-        "batch_size": 16,
-        "max_length": 512
+        "batch_size": 4,
+        "max_length": 1024
     }
 }
