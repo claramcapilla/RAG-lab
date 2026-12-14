@@ -2,7 +2,7 @@
   "paths": {
     "retrieval_file": "output/retrieval/exp17/retrieval17.json",
     "output_dir": "output/reranking/exp17",
-    "output_name": "reranking17"
+    "output_name": "reranking17.json"
   },
     "reranking": {
         "model_name": "BAAI/bge-reranker-v2-m3",
