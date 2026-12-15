@@ -103,6 +103,7 @@ storage/qdrant/
 
 output/*
 !output/.gitkeep
+jobs/*
 
 # Los scripts de eval/ sí se versionan.
 # Las gráficas generadas deben guardarse en output/.
