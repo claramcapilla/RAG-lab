@@ -9,16 +9,16 @@
     "collection_mode": null,
     "search_scope": "specialty",
 
-    "method": "dense",
+    "method": "weighted_rrf",
     "top_k": 5,
     "prefetch_limit": 30,
     "rrf_k": 2,
     "rrf_weights": [3.0, 1.0],
 
     "bm25_field": "text",
-    "prepare_bm25_index": false,
+    "prepare_bm25_index": true,
 
-    "specialty": "oncohematologia",
+    "specialty": null,
     "subspecialty": null,
     "document_type": null,
     "group_name": null,
